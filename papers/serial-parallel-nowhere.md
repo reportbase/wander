@@ -14472,6 +14472,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper's §6.1 to §6.3 repaired** (27 Dec 2026; Tom, asked whether to make them: "yes";
+  `plans/physics-cold-3.md`, "What was done"; no ruling). *Reads and Writes in Physics*, §6.1 to §6.3, with the lines
+  of §6.4.1 and §11 they reach: all thirty-one. The corner is said to be the receiver's cosine's; Kelvin's image stands
+  for the gathered charge; the counts by flux are counts; §6.3 is written anew, the slopes with their errors, the
+  giants' range not complete, the nearby stars' slopes as looked at afterwards, and a flat layer not by itself the
+  account of the counts by light. Two references are added (van Leeuwen 2007; Williams, Faller and Hill 1971). *Reads
+  and Writes* §13 has the same two phrases. No run was made, and no run's figure is changed. No premise moves; no new
+  number.
 - **The physics paper read cold, its §6.1 to §6.3** (27 Dec 2026; Tom, asked whether to read them next: "yes, read
   sections 6.1 to 6.3 cold"; `plans/physics-cold-3.md`, `runs/physics-cold/third.py`; no ruling). *Reads and Writes in
   Physics*, lines 905 to 1019, the inverse square, the near field and the stars, read by a Claude new to it and by the

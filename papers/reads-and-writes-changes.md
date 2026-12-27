@@ -2022,11 +2022,18 @@ home, level as an answer, the same places at an even K, the handover as the slop
 like things joined. New claim C2.43, on section 10 of `runs/nexus-facts/check.py`. No premise is moved and no ruling is
 recorded.*
 
+<<<<<<< HEAD
+*27 December 2026: §13's passage on light, two phrases (Tom, asked whether to make the repairs to the physics paper's
+§6.1 to §6.3: "yes"; `plans/physics-cold-3.md`). The falloff is in both counts of a source's directions, where the
+passage had it belong to every read, which holds no distance. The stars' two slopes have their errors, and the giants'
+range is not complete. No claim, premise or limit is moved.*
+=======
 *27 December 2026, and after that: why every read has its K places (Tom: "yes, record the ruling and add it to section
 2"; R1904; `plans/why-k-places.md`). §2 has a new passage, "Why every read has its K places", after "Two clauses for
 the weight". The Closing's question of why every read should have them is answered: because no place is preferred,
 which is held. New claim C2.44, new check `runs/why-k-places/check.py`, new reference Furstenberg 1976. The first page
 is as it was.*
+>>>>>>> origin/main
 
 ## *Reads and Writes in Physics*
 
@@ -2172,3 +2179,18 @@ the pull. The rapidity and the rotation of two boosts are coordinates of a map b
 the resonance and the star's runs is said in words, not by its label. §4.4 gives Carter et al. as 2017, and S2's shape
 without the dates as 0.869, 0.879 being with them. The four later loops are told in §8.5 and §11 only. Twelve references
 are added, and §4 and §5 have the lines they lacked in "Code and data". No run's figure is changed.*
+
+*27 December 2026: §6.1 to §6.3 read cold and their 31 repairs made (Tom, asked whether to make them: "yes";
+`plans/physics-cold-3.md`). Put right: the corner is the receiver's cosine's, and not any share of directions'; what
+Kelvin's image stands for is the charge gathered on a grounded ball, whose potential is nought; the K0 giants' range was
+not complete, and the stars' slopes have their errors; the nearby stars' slopes were looked at after the run's four
+predictions had failed, and are not marked as tested; a flat layer does not by itself account for the counts by light,
+which are alike in the plane and toward the poles; counts by flux are counts and need no distance, where the paper
+called them reads; the root of the foot's power is the paired source's corner, and a shape that does not pair misses by
+a third of its third central moment, or half that at the best c. Conditions put back: clear space, a spread without end
+and undimmed, a line too thin to show a breadth and a receiver open to every direction, the near and far edges pairing
+for a source beside the foot, and far off, for the distance from two discs. In space the front hemisphere is one
+vantage's reads taken together (R1772). Near and far by distance along a ray are said to be another sense than the
+light's. Letters are said. §6.3 is written anew, with §11's lines on the giants. The height's third telling is cut from
+§6.1, and the plain count's second from §6.4.1. Two references are added, and ISD and the star table have their place in
+"Code and data". No run's figure is changed.*

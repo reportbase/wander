@@ -906,117 +906,147 @@ exactly, and what stayed tangled was the hole's spacetime and the light of its g
 
 ### 6.1 The inverse square, as heat and paint [exact]
 
-Physics derives the inverse square from conservation and three dimensions and tests its exponent to extraordinary
-precision; it is not this paper's to test. What the sort says is where it lives.
+Physics derives the inverse square from conservation and three dimensions, and tests its exponent: for the electric
+force it is within a few times 10⁻¹⁶ of 2 (Williams, Faller and Hill 1971). It is not this paper's to test. What the
+sort says is where it lives. (In §6.1 and §6.2 a and b are lengths, a disc's radius and half a line's length, and no
+members.)
 
 - **The paint per direction does not carry the law.** Along each direction a source covers, the brightness is the same
-  at every distance (the radiance theorem). Distance changes how many directions the source covers, never the paint on
-  each.
-- **The law is in the count of directions.** Irradiance is the paint times the solid angle the source covers, about
+  at every distance in clear space (the radiance theorem). Distance changes how many directions the source covers, never
+  the paint on each.
+- **The law is in the count of directions.** Irradiance, the light on unit area, is the paint times the solid angle the
+  source covers, each direction counted by the receiver's cosine. For a round source of half-breadth Δ that is about
   π(Δ/d)² far off, a reading of the pair (size, distance).
 - **An even emitter on a flat receiver is the Cauchy, and the law is its height.** A source sending alike in every
   direction is the uniform turn aimed outward. Laid on a flat receiver at distance d, its power per unit area is P/2
   times the (D − 1)-dimensional Cauchy of scale d, and on the axis that is the inverse (D − 1)-th power: 1/d² in three
-  dimensions. The receiver catches exactly half, in shares that scaling does not move. This is the cos³ law of
-  illumination, by a change of variable. A lens adds one cosine more, cos⁴, for the aperture seen obliquely: three
-  cosines are the heat, the fourth the lens's.
-- **The corner lives in the count.** An even line of half-length b at distance d gives (λ/4πd)·2·arctan(b/d): paint
-  falling as 1/d on every direction it covers, and the share of directions it covers (in the dual hemispherical vantage's formula (2/π)·arctan(b/d)), whose median is exactly at
-  b = d. Its slope on logarithmic axes at b = d is −1.637: −1 from the paint and −2/π from the directions.
-- **The dimension.** The cosine-weighted share sin^(D−1)θ is symmetric under the reciprocal only in three dimensions:
-  D = 3 is singled out by Lambert's cosine, not by the turn, whose one-axis marginal is the Cauchy in every dimension.
-- **The height in space.** The height goes as 1/d² only in three dimensions, and gravity and light are that height
-  carrying an amount: §6.4.1, "Cauchy, then the inverse square, then gravity" (R1343, R1344; ISD).
-- **A payload summed with no face keeps the falloff and loses the corner.** Counted by plain solid angle with no face, a disc of angular
-  radius α takes (1 − cos α)/2 of the sky, still (a/d)²/4 far off: the inverse square survives, the exchange and the half
-  at one radius do not. The falloff belongs to every read, the corner to a face; a write, its faces cancelled, is read at its place in all directions this way, its payload a sum (R1345, R1435, R1632).
-- **1/d² needs distance; counts by flux are a read.** Scale every length by k with the paint fixed, and every solid angle,
-  irradiance and flux is unchanged. So 1/d² compares standpoints with the source's size held fixed, and needs d as a
-  ratio at least, an extent, from two standpoints a baseline apart or a kind carried in (a standard candle), and as an
-  amount in a unit. The count of sources brighter than a flux needs no
-  distance at all: for any population spread evenly, N(> S) falls as S^(−3/2) at every S, unmoved by scaling.
+  dimensions only. Gravity and light are that height carrying an amount: §6.4.1, "Cauchy, then the inverse square, then
+  gravity" (R1343, R1344; ISD). The receiver catches exactly half, in shares that scaling does not move. This is the
+  cos³ law of illumination, by a change of variable. A lens adds one cosine more, cos⁴, for the aperture seen obliquely:
+  three cosines are the Cauchy's, the fourth the lens's.
+- **The corner lives in the count.** An even line of half-length b, too thin to show a breadth and sending alike in
+  every direction, gives a receiver open to every direction, a distance d straight out from its middle,
+  (λ/4πd)·2·arctan(b/d), λ its power per length. The light per angle along it falls as 1/d, as the angle its breadth
+  would cover does, and the share it covers of the half turn (in the dual hemispherical vantage's formula
+  (2/π)·arctan(b/d)) has its median exactly at b = d. The light's slope on logarithmic axes at b = d is −1.637: −1 from
+  the light per angle and −2/π from the count of directions.
+- **The dimension.** A round source of angular radius θ has the cosine-weighted share sin^(D−1)θ, symmetric under the
+  reciprocal only in three dimensions: D = 3 is singled out by Lambert's cosine, not by the turn, whose one-axis
+  marginal is the Cauchy in every dimension.
+- **A payload summed with no face keeps the falloff and loses the corner.** Counted by plain solid angle with no face, a
+  disc of angular radius θ takes (1 − cos θ)/2 of the sky, still (a/d)²/4 far off: the inverse square survives, the
+  exchange and the half at one radius do not. The falloff is in both counts, the corner only in the one with a face. A
+  write, its faces cancelled, is summed the plain way, by the reads of two vantages at its place, back to back (R1345,
+  R1435, R1632, R1774).
+- **1/d² needs distance; counts by flux do not.** Make the world k times as large with the paint fixed, and every solid
+  angle, irradiance and flux is unchanged. So 1/d² compares standpoints with the source's size held fixed, and needs d:
+  as an extent, from two standpoints a baseline apart, or as an amount, from a thing of known size or a baseline in a
+  unit. The count of sources brighter than a flux needs no distance at all. For any population spread evenly without
+  end, of one mix of brightnesses throughout and with nothing dimmed on the way, N(> S) falls as S^(−3/2) at every S, an
+  exponent that no unit moves.
 
-**Near and far, one share and its exchange.** On its axis a flat, evenly bright disc of radius a gives exactly its
-share of the front hemisphere, E/(πL) = 1/(1 + s²) with s = d/a: the heat of §2, met as light. Far off that share is
-the inverse square, close in it is flat, and the exchange s ↔ 1/s makes the two complements, E(s) + E(1/s) = πL, half
-each at the corner d = a: *Reads and Writes* §11's 1/(1 + s²) + s²/(1 + s²) = 1, with near and far its two sides.
-Scaled with its distance the disc moves no share; only with its size held fixed does the inverse square in d appear.
-Two discs facing each other read each other reciprocally: the ratio of the two reads leaves the sizes, their product
-the distance in their geometric mean. **Checked** (ISX, `plans/isx-plan.md`, exact at 50 digits, nothing killed).
+The emitter, the line, the dimension and the counts by flux were checked to 10⁻⁵⁰. One prediction failed, by my
+arithmetic: for a source sending by the cosine, half the light lands within d/√3 to either side of the axis, measured
+along one line across, and not √(2/3)·d. [exact: ISR]
 
-*Which sources pair.* A flat source is met from the foot of the axis only through its edge's slope ρ(φ)/d along each
-direction of the uniform turn about the axis. Near and far are complements, E(d) + E(c²/d) = πL at every d, exactly
-when the law of ln ρ over that turn is symmetric; the corner c is the geometric mean of the radii. The round disc is the
-plainest case, not the only one: shapes with ln ρ = ln c + ½cos nφ pair, and so does a disc seen off its axis with the
-foot inside, at the power of the foot √(a² − b²). With the foot outside the source the exchange mirrors instead,
-E(d) = E(c²/d), brightest at d = c (a disc beyond its rim at the tangent length; an annulus at √(r₁r₂)): §6.5's crossover
-and best point, met in one source. Where the law of ln ρ is skew the pairing fails by about 0.16 times its third central
-moment (the ellipse 1 : 2 by 8·10⁻⁴, the square by 1.2·10⁻⁴ at its own corner). **Checked** (PRX, `plans/prx-plan.md`,
-exact at 40 digits; two predictions killed by my bound, none by a pairing); the rule a reading.
+**Near and far, one share and its exchange.** On its axis a flat, evenly bright disc of radius a gives exactly its share
+of the front hemisphere, each direction counted by the receiver's cosine: E/(πL) = 1/(1 + s²) with s = d/a, E the light
+on unit area and L the brightness. It has the form of §2's heat, though it is a share and not a weight per unit. Far off
+that share is the inverse square, close in it is flat, and the exchange s ↔ 1/s makes the two complements, E(s) + E(1/s)
+= πL, half each at the corner d = a: *Reads and Writes* §11's 1/(1 + s²) + s²/(1 + s²) = 1, with near and far its two
+sides. Of two discs facing each other, each catches a share of the other's light. The ratio of the two shares is that of
+the discs' areas, at any distance; their product, far off, gives the distance in units of the geometric mean of their
+radii. **Checked** (ISX, `plans/isx-plan.md`, exact at 50 digits, nothing killed).
 
-All checked to 10⁻⁵⁰ in exact arithmetic; one prediction (the cosine-weighted per-axis median) was killed by my
-arithmetic, recorded as such.
+*Which sources pair.* A flat source is met from a height d above the foot of the axis only through ρ(φ)/d, ρ(φ) how far
+its edge lies from the foot in the direction φ, crossed once in each. Near and far are complements, E(d) + E(c²/d) = πL
+at every d, exactly when the law of ln ρ over the uniform turn of φ is symmetric; the corner c is the geometric mean of
+the radii ρ. The round disc is the plainest case, not the only one: shapes with ln ρ = ln c + ½cos nφ pair, and so does
+a disc seen off its axis with the foot inside, f from its centre, at the root of the foot's power, √(a² − f²). With the
+foot outside, and the near and far edges' distances multiplying to c² along every direction, the exchange mirrors
+instead, E(d) = E(c²/d), brightest at d = c (a disc beyond its rim at the tangent length; an annulus at √(r₁r₂)): §6.5's
+crossover and best point, met in one source. Where the law of ln ρ is skew the pairing fails, by about a third of its
+third central moment in units of πL, or half that with c moved to where the worst miss is least (the ellipse 1 : 2 then
+by 8·10⁻⁴, the square by 1.2·10⁻⁴). **Checked** (PRX, `plans/prx-plan.md`, exact at 40 digits; two predictions killed by
+my bound, none by a pairing). The rule follows from the integral; whether it is stated elsewhere was not searched for.
 
 ### 6.2 The near field turns at the corner [exact]
 
-A Lambertian disc of radius a, seen on its axis at distance d, has a light whose logarithmic slope is −2s²/(1 + s²),
-s = d/a: halfway between the near field's flat light and the far field's inverse square exactly at s = 1, and symmetric
-about it, σ(s) + σ(1/s) = −2. A sphere counted from its surface does the same. Counted instead as an angle, or as an
-unprojected solid angle, the switch moves off s = 1 and is not symmetric. The corner holds where the light counted is a
-share of the directions.
+§6.1's disc, told by its slope: the logarithmic slope σ of its light is −2s²/(1 + s²), s = d/a, halfway between the near
+field's flat light and the far field's inverse square exactly at s = 1, and symmetric about it, σ(s) + σ(1/s) = −2. A
+sphere counted from its surface has the same middle and the same symmetry by another slope, −2s/(1 + s), s the gap over
+its radius, and a switch twice as wide.
 
-The near field and the far field have their own surfaces, both set by one pick. Pick a point one thumb H along the look
-from a standpoint P. (It is called the pick in this section. It is at home, and the picked point of *Reads and Writes*
-§7 is the nexus; R1889.) The flat screen through it square to the look is the far field's (the read's Cauchy lies on it,
-d ≥ H on every ray); the sphere through P and the pick with the thumb as its diameter is the near field's (d ≤ H).
-Inversion in the ball of radius H about P carries either onto the other: the pick stays, P and the horizon trade places,
-and on each ray the distances multiply to H². That inversion is Kelvin's, the one behind the method of images for a
-grounded sphere and the reason a point charge's potential outside a ball is that of its image inside; here it is the
-pick's own map, set with nothing else chosen. In one sweep the read's even turn lands evenly round the sphere's circle;
-in space the read's law per unit of the sphere's area is its even law times √(1 + s²)/2, so the points invert exactly
-and the measure does not (SCI, `plans/sci-plan.md`, `runs/sci/sci.py`). [exact; classical: Kelvin 1845, the Riemann
-sphere]
+Two things can be asked of any source: where the count of its directions is a half, and where its light's slope is half
+way. The disc, counted by the receiver's cosine, has both at s = 1. A thin line received from every direction alike has
+its half there (§6.1), and its slope half way at 0.72. A disc counted by plain solid angle has neither, 0.58 and 0.79,
+and no symmetry. So the corner is the cosine's: with it the count is one of two parts, 1/(1 + s²) and s²/(1 + s²), and
+the exchange swaps them. [exact: NRF; three of its five predictions failed: that the line and the plain disc would do as
+the first did, and that no switch would be as wide as the sphere's is]
 
-Which vantage holds which (R1511). The screen's Cauchy is the single vantage's, open to a horizon it never reaches. The
-sphere held whole, closed and even, is the dual vantage's synthesis; the sphere about the standpoint (every direction,
-front and back) is the dual vantage's outright. The sphere through the standpoint is reached whole by one read, every
-direction in front landing once; what that read lacks is its closing (the horizon returned to P) and an even measure.
-Kelvin's method of images may be read as the same split in physics (a reading, not ruled): the image charge is placed by the inversion alone, a read's map,
-while the potential over the whole grounded sphere is a sum held whole.
+Near and far have another sense, by distance along a ray: within one thumb of the standpoint, or past it. In this sense
+each has its own surface, both set by one pick, and the two meet at home and not at the corner. Pick a point one thumb H
+along the look from a standpoint P. (It is called the pick in this section. It is at home, and the picked point of
+*Reads and Writes* §7 is the nexus; R1889.) The flat screen through it square to the look is the far field's (the
+two-dimensional Cauchy lies on it, d ≥ H on every ray); the sphere through P and the pick with the thumb as its diameter
+is the near field's (d ≤ H). Inversion in the ball of radius H about P carries either onto the other: the pick stays, P
+and the horizon trade places, and on each ray the distances multiply to H². That inversion is Kelvin's, the one behind
+the method of images for a grounded sphere and the reason the charge gathered on a grounded ball acts, outside it, as
+one image inside; here it is the pick's own map, set with nothing else chosen. In one sweep the read's even turn lands
+evenly round the sphere's circle; in space the law of one vantage's reads, taken together (R1772), per unit of the
+sphere's area is the sphere's even law times √(1 + s²)/2, s here the slope off the look (SCI, `plans/sci-plan.md`,
+`runs/sci/sci.py`). [exact; classical: Kelvin 1845, the Riemann sphere]
 
-A third sphere sits between those two, touching both at the pick: the thumb's sphere, x² + y² + z² = H² about P, the thumb on every
-direction (R1512). Divided by x² (x along the look) it is 1 + a² + b² = (H/x)² in the two slopes, and its area
-is H²·da·db/(1 + a² + b²)^(3/2), H only a factor: over the front half, 2πH², the read's two-dimensional Cauchy exactly.
-The map is projection from P onto the screen at the pick, not the inversion. This is §6.1's cos³ law of illumination
-read backwards: an even source spread over the thumb's sphere lights the flat screen as the two-dimensional Cauchy, the
-inverse square its height on the axis; the sphere carries the measure whole, and the screen is where it lands. The near
-sphere through P matches the screen point for point (inversion); the thumb's sphere matches it measure for measure
-(projection). SCI run 2, `runs/sci/sci2.py`, exact. [exact; classical: central projection]
+Which vantage holds which (R1511). The screen's Cauchy is the single vantage's, open, its horizon at no distance along
+the screen, though the pair reaches it (R1736). The sphere held whole, closed and even, is the dual vantage's synthesis;
+the sphere about the standpoint (every direction, front and back) is the dual vantage's outright. The sphere through the
+standpoint is reached whole by one vantage's reads, taken together, every direction in front landing once; what they
+lack is its closing (the horizon returned to P) and an even measure. Kelvin's method of images may be read as the same
+split in physics (a reading, not ruled): the image charge is placed by the inversion alone, a read's map, while the
+charge gathered over the whole ball, which the image stands for, is a sum held whole.
 
-What the pick gives and what takes π (R1513). We have the pivot and the thumb; the pick is one thumb along one direction.
-With it come the read's heat about the look, its corner and its shares round the look (1 − 1/√(1 + r²), half within √3),
-none with π. Every total takes π: the sphere's area 4πH² and its closing, and equally the Cauchy's 1/(2π) that makes the
-heat a probability. So the thumb's sphere is not had; it is the thumb inferred on every direction, and π is that
-inference. In physics the same line runs through every law with a 4π in it: the inverse square's 1/(4πd²) is the
-source's total spread over the inferred sphere, while what one receiver catches, its share of the sky, is fixed by the
-directions alone (§6.1). The single vantage is the pick and its Cauchy; the dual vantage is the sphere inferred with π.
+Between the screen and the sphere through P lies the sphere about P, touching both at the pick: the thumb's sphere, x² +
+y² + z² = H², the thumb on every direction (R1512). Divided by x² (x along the look) it is 1 + s₁² + s₂² = (H/x)² in the
+two slopes s₁ = y/x and s₂ = z/x (§2's v/h and v₂/h), and its area is H²·ds₁·ds₂/(1 + s₁² + s₂²)^(3/2), H only a factor:
+over the front half, 2πH², the two-dimensional Cauchy exactly, one vantage's reads taken together. The map is projection
+from P onto the screen at the pick, not the inversion. This is §6.1's cos³ law of illumination read backwards: an even
+source spread over the thumb's sphere lights the flat screen as the two-dimensional Cauchy, the inverse square its
+height on the axis; the sphere carries the measure whole, and the screen is where it lands. The near sphere through P
+matches the screen point for point (inversion); the thumb's sphere matches it measure for measure (projection). SCI run
+2, `runs/sci/sci2.py`, exact. It was predicted to be the only surface on which the front lands evenly by area, and is
+not: Bernoulli's lemniscate spun about the look is another (SCI run 1). [exact; classical: central projection]
+
+What the pick gives and what takes π (R1513). We have the pivot and the thumb; the pick is one thumb along one
+direction. With it come the read's heat about the look, its corner and its shares round the look (1 − 1/√(1 + r²), half
+within √3), none with π. Every total takes π: the sphere's area 4πH² and its closing, and equally the Cauchy's 1/(2π)
+that makes the heat a probability. So the thumb's sphere is not had; it is the thumb inferred on every direction, and π
+is that inference. In physics the same line runs through the laws whose 4π spreads a source's total over every
+direction: the inverse square's 1/(4πd²) is that total on the inferred sphere, while what one receiver catches, its
+share of the sky, is fixed by the directions alone (§6.1).
 
 ### 6.3 Light and number on the stars [data]
 
-- **Light falls as the inverse square of distance, for one kind.** On the Hipparcos stars (ESA 1997), with distance
-  from parallax and kind from the spectrum, G0–G5 dwarfs within 23 pc fall in light as d^(−2.02) (83 stars), and K0
-  giants where the catalogue is complete as d^(−1.93) (533). A kind is a bridge with a spread: about one in ten stars
-  labelled K0 III is something fainter.
-- **Number grows as the cube of distance, within 100 pc.** On the Gaia Catalogue of Nearby Stars (Gaia Collaboration,
-  Smart et al. 2021), main-sequence stars by colour, counted within d, grow as d^2.93 to d^3.00 for each colour class,
-  plane and poles alike, once no quality cut that depends on distance is used.
-- **Counts by light are a read.** Hipparcos's stars brighter than V 7.3 grow in number as S^(−1.23) in flux, alike in
-  the plane (1.229) and toward the poles (1.227), not the even spread's S^(−1.5). No distance enters a count by light;
-  the 1.2 reads the world's shape, between a sphere's 1.5 and a slab's 1.0. Most of those stars lie past 100 pc in a
-  thin layer of luminous kinds seen through dust; which of the layer and the dust does how much is open.
+- **Light falls as the inverse square of distance, for one kind.** On the Hipparcos stars (ESA 1997), with distance from
+  parallax (in the reduction of van Leeuwen 2007, through the HYG database) and kind from the spectrum, G0–G5 dwarfs
+  within 23 pc fall in light as d^(−2.02 ± 0.16) (83 stars). K0 giants from 20 to 140 pc fall as d^(−1.93 ± 0.15) (533).
+  That range was taken to be complete and is not: one giant in five there is fainter than the catalogue's limit. This
+  checks the bookkeeping, and not the law. A kind is a bridge with a spread: the giants' light scatters by 1.4
+  doublings, where under one was predicted, and about one star in ten labelled K0 III is too faint to be a giant. [data:
+  MAG, CNT]
+- **Number grows nearly as the cube of distance, within 100 pc.** On the Gaia Catalogue of Nearby Stars (Gaia
+  Collaboration, Smart et al. 2021), four classes of main-sequence stars, told by colour and absolute magnitude, grow in
+  number within d as d^2.93 to d^3.00 from 25 to 100 pc. The four together do so alike in the plane (2.94 ± 0.03) and
+  toward the poles (2.92 ± 0.02). This was looked at after the run. The run's own four predictions failed, two of them
+  through a quality cut that takes out more near stars than far ones, and one because a colour alone is not a kind
+  (§11). [GCN, not predicted]
+- **Counts by light need no distance.** From V 4 to 7.3 Hipparcos's stars grow in number as S^(−1.23) in flux, alike in
+  the plane (1.23 ± 0.03) and toward the poles (1.23 ± 0.04), where an even spread gives S^(−1.5). A flat layer of stars
+  would bring that down to 1.0 over the whole sky, but toward the poles first and in the plane last, so the layer alone
+  is not the account. Most of those stars lie past 100 pc, in a thin layer of luminous kinds seen through dust. How much
+  each does is open. [data: CNT]
 
-The distance-based results are extents, through parallax and a kind, and amounts once the parsec is in metres; the counts
-by light are reads.
+The distances are extents, in the baseline's length, and amounts once the parsec is in metres. No unit moves the
+exponents. A count by light is a count, and it was had with no distance.
 
 ### 6.4 A pull on the same stage [exact, data]
 
@@ -1136,9 +1166,9 @@ premise while gravity's stands. [exact: CLM, LGS, COS, ISD]
 - **It sums; it joins nothing.** Joining facings is a synthesis (R1332); a write adds every direction and keeps only
   totals, a pull's three numbers and its moments from afar (FCL). So it is not the DHV (R1286).
 - **It keeps the inverse square and loses the corner** (§6.1, "A payload summed with no face"). A face weights what
-  arrives by the cosine (Lambert), which gives a disc's share its exchange and its half at s = 1 (ISX, ISD Q5); with
-  no face there is no complementary pair. The falloff is every read's; the corner, the near/far split and the median
-  at 1 are a face's. The share of the sky times the source's amount (R1088) is how a write's payload is summed.
+  arrives by the cosine (Lambert), which gives a disc's share its exchange and its half at s = 1 (ISX, ISD Q5); with no
+  face there is no complementary pair, no near and far split and no median at 1. The share of the sky times the source's
+  amount (R1088) is how a write's payload is summed.
 - **Direction comes back only by taking a facing**, through the sign of F(n) − F(−n) (FCL run 6).
 
 The heat map is the read's alone, and single-vantage by definition: a point taken, another picked, and 1/(1 + s²)
@@ -2475,10 +2505,11 @@ Predictions are written before the runs, so some fail. The ones that teach most:
 - **The quasar dipole's colours** (§5.2). The colour slices disagree, by the errors fixed beforehand and much less
   surely by wider ones, and the direction is 21–28° off: part of the dipole may not be the observer's motion. One
   estimator of mine missed the published amplitude by 22%.
-- **Star counts.** The disc was predicted to flatten counts toward the poles more than in the plane; both give 1.23. On
-  Gaia within 100 pc all four predictions failed: a quality cut on the astrometry removes more near stars than far ones
-  and steepened the counts, and a fifth of the G and K colours within 50 pc are white dwarfs. Colour alone is not a kind,
-  and a kind is the bridge.
+- **Star counts.** The disc was predicted to flatten counts toward the poles more than in the plane; both give 1.23. The
+  K0 giants, against an even spread's 3 and 1.5, gave 2.58 by distance from 40 to 140 pc and 1.10 by light within 140
+  pc: the label is not one kind, and the catalogue is not complete that far. On Gaia within 100 pc all four predictions
+  failed: a quality cut on the astrometry removes more near stars than far ones and steepened the counts, and a fifth of
+  the G and K colours within 50 pc are white dwarfs. Colour alone is not a kind, and a kind is the bridge.
 - **The ladder** (§7.3). Hubble's rungs are not one factor each.
 - **Relief on real worlds.** On seven published shape models, relief per octave of spherical-harmonic degree was
   predicted to follow one power law, falling by half each octave, on every body. Earth, Mars and Venus hold near power
@@ -3775,14 +3806,15 @@ written before it was run and its runs recorded as they came out, the killed one
   leftovers in fractions, `plans/hlx-plan.md`, `runs/hlx/`; a Regge hinge in half-slopes, `plans/rgh-plan.md`,
   `runs/rgh/`, in tetrahedra `plans/rg3-plan.md`, `runs/rg3/`, prior work `plans/rgh-literature.md`; a black hole's
   three layers, `plans/eho-plan.md`, `runs/eho/`, from `plans/discussion-note.md` item 21.
-- §6: the inverse square, `plans/isr-plan.md`, `runs/isr/`; the near field, `plans/nrf-plan.md`; the sphere and the
-  screen from one pick, `plans/sci-plan.md`, `runs/sci/`, `thumb-sphere.html`; light and number on the stars,
-  `plans/mag-plan.md`, `plans/cnt-plan.md`, `plans/gcn-plan.md`; gravity on the stage, `plans/grv-plan.md`,
-  `plans/fcl-plan.md`, `plans/gdi-plan.md`, `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`,
-  `plans/cos-plan.md`, `plans/clm-plan.md`, `plans/lgs-plan.md`, `plans/lns-plan.md`, `plans/kpl-plan.md`, with their
-  `runs/`; the full account as it stood in the old *Reads and Writes*'s §7, `papers/archive/rw/rw-gravity-record.md`;
-  one share elsewhere, `plans/isx-plan.md`, `plans/prx-plan.md`, `plans/rwx-plan.md`, `plans/bls-plan.md`,
-  `plans/abr-plan.md`.
+- §6: the inverse square, `plans/isr-plan.md`, `runs/isr/`, in two to five dimensions, `plans/isd-plan.md`, `runs/isd/`;
+  the near field, `plans/nrf-plan.md`, `plans/nrf/`; the sphere and the screen from one pick, `plans/sci-plan.md`,
+  `runs/sci/`, `thumb-sphere.html`; light and number on the stars, `plans/mag-plan.md`, `plans/cnt-plan.md`,
+  `plans/gcn-plan.md`, the Hipparcos stars from the HYG database v3.8 (astronexus, CC BY-SA 2.5), their slopes' errors
+  `runs/physics-cold/third.py`; gravity on the stage, `plans/grv-plan.md`, `plans/fcl-plan.md`, `plans/gdi-plan.md`,
+  `plans/mvm-plan.md`, `plans/ldl-plan.md`, `plans/acc-plan.md`, `plans/cos-plan.md`, `plans/clm-plan.md`,
+  `plans/lgs-plan.md`, `plans/lns-plan.md`, `plans/kpl-plan.md`, with their `runs/`; the full account as it stood in the
+  old *Reads and Writes*'s §7, `papers/archive/rw/rw-gravity-record.md`; one share elsewhere, `plans/isx-plan.md`,
+  `plans/prx-plan.md`, `plans/rwx-plan.md`, `plans/bls-plan.md`, `plans/abr-plan.md`.
 - §6.4: the read–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late reads against
   the ephemerides), `plans/tck-plan.md`, `runs/tck/`; gravity as a read–write cycle, `plans/rwc-plan.md`, `runs/rwc/`;
   one Cauchy reading another, `plans/crc-plan.md`, `runs/crc/`.
@@ -4346,6 +4378,9 @@ Umeno, K. (1998). Exactly solvable chaos and addition theorems of elliptic funct
 Ungerer, J. H. et al. (2023). Performance of high impedance resonators in dirty dielectric environments. Data: Zenodo
 10.5281/zenodo.7602079.
 
+Van Leeuwen, F. (2007). Validation of the new Hipparcos reduction. *Astronomy and Astrophysics* 474, 653–664.
+arXiv:0708.1752.
+
 Varićak, V. (1910). Anwendung der Lobatschefskijschen Geometrie in der Relativtheorie. *Physikalische Zeitschrift* 11, 93–96.
 
 Vasiliev, E. and Baumgardt, H. (2021). Gaia EDR3 view on galactic globular clusters. *Monthly Notices of the Royal
@@ -4389,6 +4424,9 @@ Wildberger, N. J. (2005). *Divine Proportions: Rational Trigonometry to Universa
 Wildberger, N. J. (2008). Chromogeometry. arXiv:0806.3617.
 
 Will, C. M. (2014). The confrontation between general relativity and experiment. *Living Reviews in Relativity* 17, 4.
+
+Williams, E. R., Faller, J. E. and Hill, H. A. (1971). New experimental test of Coulomb's law: a laboratory upper limit
+on the photon rest mass. *Physical Review Letters* 26, 721–724.
 
 Wootters, W. K. (1981). Statistical distance and Hilbert space. *Physical Review D* 23, 357–362.
 

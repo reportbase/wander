@@ -17,6 +17,30 @@ error, and one that is given as d^(−2.02) is −2.02 ± 0.16. §6.2 says that 
 a share of the directions", and one of its two counts that fail is just such a share. And the two sentences on
 Kelvin's image give a grounded ball a potential it does not have.
 
+## What was done
+
+27 December 2026 (Tom, asked whether to make them: "yes"). All 31 are made as listed below, with these differences.
+
+- Row 1: ESA 1997 stays, for the catalogue, with van Leeuwen 2007 for the distances.
+- Row 5: "a receiver open to every direction, a distance d straight out from its middle", since the formula is for
+  that place only.
+- Row 7: the ratio of the two shares is "that of the discs' areas", which is what "leaves the sizes" meant.
+- Row 13: "as an extent, from two standpoints a baseline apart, or as an amount, from a thing of known size or a
+  baseline in a unit", which is §1.3's sorting.
+- Row 14: the even spread is also "of one mix of brightnesses throughout", which the second reader had and the row
+  left out.
+- Row 24: a and b stay as lengths in §6.1 and §6.2, and the opening of §6.1 says that they are no members there. The
+  two slopes of the thumb's sphere are s₁ and s₂, named once as §2's v/h and v₂/h.
+- Row 27: the exponent is "within a few times 10⁻¹⁶ of 2". The paper cited was not opened.
+- Row 28: all three of NRF's failures are in the paragraph on the corner, the third being that no switch would be as
+  wide as the sphere's.
+- Not on the list: "three cosines are the heat" in §6.1 is now "the Cauchy's", since §2's heat is two of them.
+
+*Reads and Writes* §13 has the two phrases of "Seen on the way", with a change note. Checked: every figure in §6.1 to
+§6.3 before and after, so that the only ones gone are 1.229 and 1.227, rounded to 1.23 with their errors, and one
+telling of 1.2 and of 1.5. Titles and pages of the two references are from arXiv and Crossref. `papers/physics.md`,
+the working record, is as it was. `npm test` was not run, since no page is touched.
+
 ## Repairs: said as so, and not so as it stands (16)
 
 | | Where | What is wrong | Repair |

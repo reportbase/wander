@@ -820,6 +820,13 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §6.1 to §6.3 repaired (27 Dec 2026, Tom, asked whether to make them: "yes").*
+`papers/reads-and-writes-physics.md`: §6.1 counts each direction by the receiver's cosine and says its letters, and has
+the ISR run's failed prediction in words; §6.2 asks two things of a source, where its count is a half and where its
+slope is half way, and says that near and far along a ray are another sense; §6.3 is written anew; §6.4.1 no longer
+tells the plain count again; §11 has the K0 giants' two failures. What was done otherwise than listed is in
+`plans/physics-cold-3.md`, "What was done". The rest of the paper, from §6.4, is still to be read.
+
 *`plans/physics-cold-3.md`, `runs/physics-cold/third.py` (27 Dec 2026, Tom, asked whether to read them next: "yes, read
 sections 6.1 to 6.3 cold"): §6.1 to §6.3 of *Reads and Writes in Physics* (lines 905 to 1019), read as its earlier parts
 were, by a Claude new to it and by the one that keeps the paper. The paper not changed. Thirty-one repairs listed and
