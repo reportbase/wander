@@ -238,24 +238,19 @@ from the other. a and b are not two amounts, each with a size of its own, nor tw
 sides of one relation.
 
 It is met in different stuff and is the same in each. The run and rise of a slope stand so: flat is all run, sheer is
-all rise, and every other slope is some of each. A swing's height and rate stand so: at the top it is all height and no
-rate, through the middle all rate and no height, and the rate is the rate at which that same height changes. The swing
-goes from one of these ways to another, and the going is the swing's own. Its relation space is all of them at once. How
-large the swing is does not enter, where its pull grows in proportion to its height, as it nearly does in a small one
-(§2).
+all rise, and every other slope is some of each. How long the slope is does not enter.
 
 **In the paper's words.** The first page says what is put in and what follows. Here are the words it leaves out. a and b
 are the two parts of the one relation a read has, home and what lies across. a and b are its *members*. How many members
 there are is told by kept reads and is not in a read; as those reads count it, a member is a *facing* (§2; R1764,
 R1817). a and b are *anchored*, neither to be had without the other; *different*, not two lots of the same stuff
 (R1689); and *composed by the turn* (§2). Only one relation space has been identified, and whatever two things are so
-related are a and b themselves in other stuff: a swing's height and rate, a direction's two components, a spin's two
-amplitudes with the phase held (R1692, R1693, R1839). That one of a counts as one of b is the read's unit, the **thumb**
-(R1761). The law a read lays on a relation space, always the same, is the **stage**, and no data settle it (R1695).
-Whatever shows up there is the **paint**: where the swing is found, and how often, is the swing's affair (§2). A
-**write** is what the reads do not hold, kept in the world whether or not anyone knows it. A thing with a size is itself
-a write; a stone is one, and no thing reads (§4; R1746, R1884). What does the keeping in general is not known, and what
-rests on it is provisional (R1713).
+related are a and b themselves in other stuff: a direction's two components, a spin's two amplitudes with the phase held
+(R1692, R1693, R1839). That one of a counts as one of b is the read's unit, the **thumb** (R1761). The law a read lays
+on a relation space, always the same, is the **stage**, and no data settle it (R1695). Whatever shows up there is the
+**paint**: which slopes are found, and how often, is the land's affair (§2). A **write** is what the reads do not hold,
+kept in the world whether or not anyone knows it. A thing with a size is itself a write; a stone is one, and no thing
+reads (§4; R1746, R1884). What does the keeping in general is not known, and what rests on it is provisional (R1713).
 
 **Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a
 and b no size, and reads how they stand. The **dual vantage** (the DHV, dual hemispherical vantage) holds both
