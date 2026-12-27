@@ -9,7 +9,8 @@ number, without a gap, tells how a and b stand: "yes, look for a reason for the 
 there is of the one to the other, with nothing added (R1681), and that is told by more, less or level, with no size; so the
 ways on one side of home are in a row, and two that no read tells apart are one. The amplitudes of quantum mechanics fail
 it, the phase changing how the two stand and not how much there is of either. Without a gap has no reason: the K places fill
-some gaps and never all. A reason and no proof, no premise saved. A wording is offered, no ruling; the paper is unchanged.
+some gaps and never all. A reason and no proof, no premise saved. R1915 (27 Dec 2026), in §2, "Why one number should tell
+it", C2.49.
 
 *`plans/lean-turned.md`, `runs/lean-turned/check.py` (27 Dec 2026, Tom, asked whether to work out what a leaning
 answer does when the line turns: "yes, work out the lean"):* one condition for any lines. Home cannot run away while

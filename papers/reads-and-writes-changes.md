@@ -2154,6 +2154,11 @@ places meet just where the product of the thumbs is 1, which is Ceva's theorem (
 sentence is added to the first page's paragraph on an answer that leans, and §5 now says that the condition is enough
 and not always needed. No premise is moved.*
 
+*27 December 2026, and after that: why one number should tell how a and b stand (Tom, asked whether to record the
+reason for the one number as a ruling and add it to section 2: "yes"; R1915; `plans/why-one-number.md`). §2 has a new
+passage, "Why one number should tell it", after "One number". New claim C2.49, new check
+`runs/why-one-number/check.py`, Cantor 1895 and Eilenberg 1941 in the references. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
