@@ -10645,6 +10645,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1922** (27 Dec 2026; Tom, asked whether to make the four repairs from the cold read of §10 and §11 and record its
+  two wordings: "Repair and record"). **A record's key holds the rule for the place across where no record tells it:
+  under the handover, and for a thing that moves. For a thing that holds still, read by the first page's write, kept
+  places tell most of it (R1919). And of the moving thing's runs say that the rules not caught in a hundred acts were
+  not caught in that time, never that they never are.** Refines R1903's key and the wording of R1919's paragraph in §10.
+  *Reads and Writes* §11 "What no record tells" and C11.3 carry the first; §10 "What sets the place across" the second.
+  With it four repairs: "under the handover" said where the next place is even over the whole (§10), "kept reads tell"
+  twice (§11; R1807, R1872), the small loop's letters (§10), and Niven's rational values said of slopes (§11). No
+  premise moves; no new number (R1698). `plans/section-10-11-cold.md`, `runs/section-10-11-cold/check.py`.
 - **R1921** (27 Dec 2026; Tom: "yes, look for a reason why there is no gap"; asked whether to record the reason for no
   gap as a ruling and add it to section 2: "yes"). **There should be no gap, because the relation space is every way
   a, b and c can stand. A gap is a way that every read allows and that is yet left out, so something besides a, b and
