@@ -4671,8 +4671,8 @@ Pair-keeping algorithms (Bresenham, atan2, rational turns, the median, inverse d
 where their angle forms misrounded, drifted, lost the side or overflowed; CORDIC's gain, the DFT's roots of unity and
 the mean are completions (ALG, 15 of 16, the sixteenth's successor not killed).
 
-**What no record tells** (R1784, R1903, R1905, R1909). Some numbers belong to no read and to no record of reads. Move
-everything, vantages and all, turn it, make it a thousand times larger or see it in a mirror, and every read is the
+**What no record tells** (R1784, R1903, R1905, R1909, R1913). Some numbers belong to no read and to no record of reads.
+Move everything, vantages and all, turn it, make it a thousand times larger or see it in a mirror, and every read is the
 same. So no record tells where the whole stands, which way it is turned, how large it is, which is the thumb's length
 (R1635), or which of a mirror's two it is, which is the orientation's bit (R1771). In space that is three numbers,
 three, one and a bit; in the plane two, one, one and a bit.
@@ -4696,11 +4696,13 @@ record's to tell, being the paint's or an amount (R1705, R1675, R1709). That the
 key is complete for a thing that holds still on a pair's ring, by sorting every input of an act. It is complete too for
 one record of a thing that moves, read by the first page's write: the record and its key place the thing at every act,
 and how it moves is the paint. Which acts of two records go together is told by three vantages in the plane or two in
-space, as finely as the places go; with two in the plane it is kept with the records. With K held the key holds one
-number more, the most the thing can move: the record is not read without it and none tells it, so with K free nothing of
-the move is kept, and with K held that much is. The sorting is a reading, not searched for. **Checked**
-(`runs/untold/check.py`; `plans/untold.md`; `runs/key-complete/check.py`; `plans/key-complete.md`;
-`runs/key-moving/check.py`; `plans/key-moving.md`; `runs/key-held/check.py`; `plans/key-held.md`).
+space, as finely as the places go; with two in the plane it is kept with the records. With K held the key holds what
+fits the step, the most the thing can move or the two shares that can stand in for it (§5, "What could fit the step"):
+the record is not read without it and none tells it. So with K free nothing of the move is kept, and with K held that
+much is; the shares have no size, so they read a thing of any speed. The sorting is a reading, not searched for.
+**Checked** (`runs/untold/check.py`; `plans/untold.md`; `runs/key-complete/check.py`; `plans/key-complete.md`;
+`runs/key-moving/check.py`; `plans/key-moving.md`; `runs/key-held/check.py`; `plans/key-held.md`;
+`runs/key-shares/check.py`; `plans/key-shares.md`).
 
 **What no record tells about time** (R1788). A record has an order. Each act begins from what the ones before it kept,
 by a move of home or by the handover (§5; R1831, R1882), so which came first is told. How far apart the acts were is
