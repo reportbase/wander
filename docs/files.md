@@ -167,6 +167,14 @@ thing (0.75, ½ and ¼ at the second act, and nearly every one by the twelfth); 
 way, and with the paint free the handover makes every record, so the way is not told. Every prediction in
 `plans/key-complete.md` held; output in `check.txt`, about fifteen seconds.
 
+*`runs/key-moving/check.py`, is the key complete for a thing that moves (27 Dec 2026, Tom: "Plan the moving case", then
+"yes" to the run):* one record by the first page's write, four move laws: the record and its key alone place the thing
+at every act, and the handover makes every such record from a still place (exact, in fractions). Then one moving thing
+read from two or three vantages, each with its own record, one record shifted by up to two acts and caught where the
+kept places share no point (a linear check, scipy): never caught with two vantages in the plane; caught at about half
+the acts with three in the plane and with two in space, on every path. Every prediction in `plans/key-moving.md` held;
+output in `check.txt`, about two minutes.
+
 *`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
 "it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
 `whole.txt`, under a second; §3 "The Cauchy is the read's mechanism, said as a weight", C3.25; §6a "What the

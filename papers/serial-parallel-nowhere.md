@@ -14533,6 +14533,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
+- **Is the key complete for a thing that moves** (27 Dec 2026; Tom: "Plan the moving case", then "yes" to the run;
+  `plans/key-moving.md`, `runs/key-moving/check.py`; no ruling). R1903 left the moving case open. Read by the first
+  page's write, one record of a thing that moves, with R1903's key and nothing of the move, places the thing at every
+  act, under four move laws; so the move is the paint, not the key, and the handover still makes every such record.
+  Which acts of two records go together is not told by two vantages in the plane (no wrong shift ever caught), and is
+  told by three in the plane or two in space (a shift of one act caught at 0.44 and 0.60 of acts, every path caught), as
+  finely as the places go: the counts at which the whole is left with its seven numbers and a bit. The vantages' places
+  were given. Made-up places and moves, never evidence about the world.
 - **Is the key complete** (27 Dec 2026; Tom: "Back to the cycle", then "yes" to the key, to the plan and to the run,
   "Draft the ruling" and "Rule and record"; `plans/key-complete.md`, `runs/key-complete/check.py`; ruled as R1903, and
   *Reads and Writes* §11 says so). R1784's key is K, the rule for the place across and which thing is which, and it was
