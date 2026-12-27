@@ -1,3 +1,10 @@
+*`plans/clause-forced.md`, `runs/clause-forced/check.py` (27 Dec 2026, Tom, asked whether to work out whether the read itself
+forces the write's third clause: "yes"):* it does not. All that is put in for the read is said of one read, and K held keeps
+every line of it and breaks the clause. But the clause is the same as this: the next read has at least two places within home's
+last step, and two is the fewest any read has (exact). So the line at one step has a reason. Up to it a read of a still thing
+brings a whole bit or more on the mean, over it log₂(2/f), and at twice nothing. What is put in is that the next read is a read
+of what was kept; no premise is saved. A wording is offered, no ruling; the paper is unchanged.
+
 *The kinds of place in §2 (27 Dec 2026, Tom, asked whether to add the count of kinds to section 2: "yes").*
 `papers/reads-and-writes.md` §2, a paragraph after "K is a read's, and not three members' at once", claim C2.42: a read
 to each pair, kept together, leaves (K² + 1)/2 kinds of place at an odd K and as many at the even K after it. Section 9
