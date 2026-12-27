@@ -1223,8 +1223,8 @@ the handover. What goes by *equal* is for any count of members: comparing, order
 K = 2, whose places are alike for every n, 2^(n − 1) and 2^(n − 1)·n! of them. One of the sets that touch one same place
 still has a, b and c alike in it. From a = b = c, which way the three lean is one number, √3(b − c)/(2a − b − c), told
 at any K, with how far they are from equal left untold; for a screen's red, green and blue it is the hue. Exact, the
-pieces classical (`plans/k-for-three.md`, `runs/k-for-three/check.py`); the reading was not found on two short web
-searches.
+pieces classical (`plans/k-for-three.md`, `runs/k-for-three/check.py`); `places-for-three.html` shows it. The reading was
+not found on two short web searches.
 
 *Counted by facings.* This is another count, of pieces laid side by side at π/2 each and not of members (R1733). One is
 π/2, two π, four 2π, eight 4π, the sphere held whole, and the count stops there because the next orthant is π²/8.
@@ -6930,8 +6930,8 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
-`apex.html` for §1, `members.html` for §2; `compare.html` and `tipping.html` for §4 and §5a; `join.html`, `sieve.html`
-and `reels.html` for §5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a.
+`apex.html` for §1, `members.html` and `places-for-three.html` for §2; `compare.html` and `tipping.html` for §4 and §5a;
+`join.html`, `sieve.html` and `reels.html` for §5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

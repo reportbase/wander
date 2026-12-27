@@ -1,3 +1,13 @@
+*`places-for-three.html`, places for three (27 Dec 2026, Tom: "Build the page").* `plans/claim-demos.md`, section 23; §2's
+"K is a read's, and not three members' at once", C2.41. A ball for every way a, b and c can stand, opposite places one,
+cut three ways: `pairs`, a read to each pair at K; `lean`, 2K places about a = b = c; `once`, the nine counts of places
+all alike (the places nearest each copy of one place under nine mirrors or the golden fifteen). A copy of the cut is
+turned to lay the place picked last on the one picked now (`onto`: middle on middle, longest edge along longest edge,
+the least of the turns there are), and lands on the cut where places are alike. Beside it a pair's ring of 2K, all the
+places laid on one another on a map that keeps weight (Lambert), K from 1 to 8 for one triangle, and the nine sets. A
+place's tone is its weight, a step darker a doubling. `?K=` 1 to 8, `?told=lean`, `?n=` one of the nine, `?turn=1`.
+`window.__places` has `state`, `make`, `onto`, `alike`, `begin`, `cells` and `move`. No text on it.
+
 *`plans/k-for-three.md`, `runs/k-for-three/check.py` (27 Dec 2026, Tom: "Explore K for three"):* what K would be for
 three members at once, places on the whole of a, b and c and not on one read. There is none in the sense K has for a
 pair. Places all alike come in nine counts only, sixty at most, unless they all touch one place; reads at K = 1 and K =
