@@ -1,3 +1,10 @@
+*`plans/why-one-number.md`, `runs/why-one-number/check.py` (27 Dec 2026, Tom, asked whether to look for a reason that one
+number, without a gap, tells how a and b stand: "yes, look for a reason for the one number"):* how they stand is how much
+there is of the one to the other, with nothing added (R1681), and that is told by more, less or level, with no size; so the
+ways on one side of home are in a row, and two that no read tells apart are one. The amplitudes of quantum mechanics fail
+it, the phase changing how the two stand and not how much there is of either. Without a gap has no reason: the K places fill
+some gaps and never all. A reason and no proof, no premise saved. A wording is offered, no ruling; the paper is unchanged.
+
 *`plans/lean-turned.md`, `runs/lean-turned/check.py` (27 Dec 2026, Tom, asked whether to work out what a leaning
 answer does when the line turns: "yes, work out the lean"):* one condition for any lines. Home cannot run away while
 what a read leaves along its line is, by the mean square, under a third of the last step's square, for a lean alike to
