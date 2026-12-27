@@ -2831,6 +2831,21 @@ any p under ¾, which takes in every case where the right place is kept most oft
 places can be ⅝ of a step, and the argument reaches only p under 0.39.) This is a reason for places narrower than the
 step where an answer leans by places. It is no reason for the half: which part is narrow enough hangs on the lean.
 
+*On any line, one condition* (exact). The next read need not be along the same line (R1910), and then there is less
+room for a lean. Take what a read leaves, how far home then is from the thing along that line, by the mean of its
+squares and at the worst place the thing can be in. If the faults are alike to either side, home cannot run away on
+any lines, by moves not told by the ones before, while that is under a third of the last step's square. For any other
+lean under a quarter is enough. A sharp answer by places as wide as the step leaves just a quarter, so a lean has only
+what lies between a quarter and a third.
+
+So by places as wide as the step the place next door may be kept in one read of twelve, and no more where the lines
+may lie anyhow: past that, lines can be picked by which home runs away. By quarter turns it is about two reads in
+five, and by lines drawn by chance a little more (computed), where one line allows about half. By places half as wide
+as the step any chance of next door is taken, on any lines and so on one line too. If only the right place is kept
+most often, 0.6 of a step is narrow enough. A lean with a width of its own cannot make home run away on any lines
+(exact). The loss, the least a read misses, stays about a tenth of the whole move while the lean is small, 0.116 of it
+with next door kept once in twenty (computed; `runs/lean-turned/check.py`; `plans/lean-turned.md`).
+
 *What no part mends.* One answer in ten kept anywhere on the ring sends home that far off each time, at any part. A
 lean that falls off only as the inverse square of the distance, counted in places, has no mean square but the ring's,
 and at a quarter of the step home's steps were still 6 to 10 times the moves (computed).
@@ -4501,9 +4516,9 @@ long as home is off (computed).
 
 The third clause has to be a little tighter here. On one line any limit under twice the step serves. On lines that may
 lie anyhow the limit has to be under 2/√3 of the step, about 1.15: just past that, lines can be picked by which a
-still thing is never closed in on (exact). One step, the first page's, is inside it. Closing in on a place by lines
-taken in turn is old (Kaczmarz 1937). The rest was not searched for. **Checked** (`runs/turned-line/check.py`;
-`plans/turned-line.md`).
+still thing is never closed in on (exact). One step, the first page's, is inside it. An answer that leans has what
+room is left between the two (§5, "A lean and the next places"). Closing in on a place by lines taken in turn is old
+(Kaczmarz 1937). The rest was not searched for. **Checked** (`runs/turned-line/check.py`; `plans/turned-line.md`).
 
 A screen of half-width slope 1.2 on a 16:9 window takes about 1.78 of the 2π in front, some 28% of directions and
 weight; no flat screen reaches the horizon (`sky-city.html`). An equal-area disc reads as a ball and gives the read a
