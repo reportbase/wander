@@ -129,75 +129,52 @@ below are that step, and are argued. What comes after them is exact or classical
 3. *Its places.* The next read's places are no wider than the step home has just taken. So K may change from one read
    to the next. It is a whole number, 2 at least and large enough for that, and all its places are there to be kept.
 
-Say first that the place it is in is kept for certain. Then a thing that holds still is closed in on. One bound on
-home's step and on how far home is off falls by at least a half every two reads, though either may rise at first
-(exact; §5, "K from home's last step"). How fast, and at what loss, hangs on how narrow the places are. The numbers
-here are for K at the first count that keeps the third clause (R1898). That is what K is, where home's last step sets
-the threshold (below, "Left to physics"). Its places are as wide as the step, or a little narrower, K being whole. A
-larger K keeps the clause too, loses less and leaves more bits.
+Say first that the place it is in is kept for certain, and that K is the first count that keeps the third clause, as
+it is where home's last step sets the threshold (below, "Left to physics"; R1898). Its places are as wide as the step,
+or a little narrower, K being whole. The clause leaves a larger K open, which loses less and leaves more bits (§5,
+"Half the last step").
 
-After the first read a thing that holds still is always in one of the two places beside home. So each step is half a
-place, K doubles, and each read leaves one bit, but for some near the start, at most about log₂ of the first K, that
-leave nothing new (exact, the count of them computed; §5, "As wide as the step"). A read's quantization loss is what
-halving the place again and again would still bring (§5, "The loss is the steps still to come"; R1853), and those
-halvings are the steps home goes on to take. What a read misses is what the reads after it bring, and it goes to 0.
+*A thing that holds still* is closed in on without end (exact). After the first read it is always in one of the two
+places beside home. So each step is half a place, K doubles, and each read leaves one bit, but for a few near the
+start. A read's quantization loss is what the reads after it bring, and it goes to 0 (§5, "As wide as the step", "The
+loss is the steps still to come"; R1853).
 
-For a thing that moves, the move sets the step, the step sets K, and K sets the loss. *What the move takes* is its
-mean square, once right round being 2π, so that here a place is π/K wide. For a small move the mean square is the
-share it takes from what is held. By moves small beside the ring and not told by the ones before, the loss settles, on
-the mean, at about a tenth of that, between 0.086 and 0.122 by the laws run (computed). By larger moves it is a
-smaller part. The loss is mostly the width of a place, whose mean square about its middle is a twelfth of the width's
-square. By such moves of mean zero it is never over a half (exact; §5, "As wide as the step").
+*For a thing that moves*, the move sets the step, the step sets K, and K sets the loss. What the move takes is its
+mean square, once right round being 2π. By small moves not told by the ones before, the loss settles, on the mean, at
+about a tenth of that (computed), and where their mean is zero it is never over a half (exact). By larger moves it is
+a smaller part. After a jump home can be off by more than the loss (§5, "What is lost", "As wide as the step", "Home
+can be farther off than the loss").
 
-Nor can home run away, whatever the thing's moves are, large or small. In the long run home's steps are never more
-than six times the moves, by the root of the mean of their squares (exact), and the worst found was about three times
-(computed). The limit need not be the step itself. Any limit under twice the step serves, a worse one the nearer it is
-to twice. At twice there is no bound, and even a thing that holds still need never be closed in on (§5, "K from home's
-last step"). Narrower places hold home closer. With places half as wide as the step, about twice the first count,
-home's steps are in the long run never more than twice the moves (exact), the loss is about a forty-fifth, and each
-read of a still thing leaves about a bit and a half (computed; §5, "Half the last step").
+*Home cannot run away*, whatever the moves are, large or small. In the long run its steps are never more than six
+times the moves, by the root of the mean of their squares (exact). Any limit under twice the step would serve, and at
+twice there is no bound (§5, "K from home's last step").
 
-The loss is of a thing as likely anywhere in its place, and home can be off by more. After a jump the next places are
-wide and home is at the edge between two, so the next read takes home off the thing by half the jump. Where a few
-moves are much larger than the rest the mean square of how far home is off, after a read, comes to as much as a third
-of what the move takes (§5, "Home can be farther off than the loss").
+*What the third clause puts in* is a comparison. It has no size and no ratio to pick, and nothing of the thing's is in
+it. Home and its last step are all that is kept. The limit stands at one step because a thing that holds still is
+within that step of home, to either side, and the clause says just that the next read has at least two places there,
+the fewest any read has (exact; R1900). So what is put in is that the next read is a read of what was kept. How much
+narrower the places are is left open (R1862), and how small a loss is enough is not the read's to say, nor the loss's
+(R1810).
 
-Nothing of the thing's is put in, and home and its last step are all that is kept. That the places are no wider than
-the step is put in. It is a comparison. It has no size, and no ratio has to be picked for it. The limit stands at one
-step because of the read (R1900). A thing that holds still is within that step of home, to either side, and the clause
-says just that the next read has at least two places there (exact). Two is the fewest any read has. So what is put in
-is that the next read is a read of what was kept, which is home and its last step. It is not said of the kept place:
-two places within that would have K at least double at every read, and never come down for a thing that moves (exact;
-§5, "K from home's last step"). How much narrower the places are, and whether by the same part at every read, is left
-open: the first count is only the widest the clause allows (R1862, R1898). How small a loss is enough is not the
-read's to say, nor the loss's (R1810).
+*Where K is not free to grow* the clause cannot always be kept. If K has a most, a thing that holds still is told to
+half a place and never closer, and the loss stops at the quantization loss of that most (exact; §5, "A most to K"). If
+K has to stay as it is, at 2 say, the step is fitted in its place, half way between the last step and the most the
+thing can move between reads. That most is then put in, or two shares are that stand in for it at some cost (§5, "One
+rule for the step", "What could fit the step"; R1847, R1852).
 
-*The third clause takes K to have no most.* If K has one, the places stop narrowing at π/K for the most K, and once
-home's step is under that the clause cannot be kept. A thing that holds still is then told to half a place and never
-closer, and the loss stops at the quantization loss of the most K, π²/(12K²) for a large one, and does not go to 0
-(exact; §5, "A most to K").
+*An answer may lean*, the place a thing is in being kept only more often than any other (§5, "An answer that leans"
+and "A lean and the next places"; R1848, R1893). Nothing said of the read asks how sharply a place is kept, so long as
+the lean is alike at every place. A read then misses the quantization loss and the lean's own part together (R1914).
 
-*Where K has to stay as it is*, at 2 say, the step is fitted in its place: each step half way between the last step
-and the most the thing can move between reads (§5, "One rule for the step"; R1847). Then that most is put in, and it
-is the thing's, or two shares, which have no size, stand in its place at some cost: the step grows by one when the
-thing is on the same side again, and shrinks by the other when it is not (§5, "What could fit the step"; R1852). That
-is for a place kept for certain.
+For the write it matters which kind of lean it is. One with a width of its own only stops the places narrowing, and
+home cannot run away. One that goes with the places keeps the place next door as often however narrow they are, and by
+it home can run away. By places as wide as the step it cannot, on any line, while the lean's part is the smaller,
+which is next door in under one read of twelve; on one line, or by quarter turns, there is more room. By places half
+as wide any chance of next door is taken (R1912). Some leans no narrowing mends.
 
-*An answer may lean*, the place a thing is in being kept only more often than any other (§5, "An answer that leans";
-R1848, R1893). Nothing said of the read asks how sharply a place is kept, so long as the lean is alike at every place.
-What a lean does to the third clause hangs on whether it has a width of its own or goes with the places (§5, "A lean
-and the next places"). If it has a width of its own, the places stop narrowing when they are about as wide as the
-lean, and home still cannot run away. If it goes with the places, the place next door being kept as often however
-narrow they are, the clause still serves while that is in up to about half the reads, and past that home can run away.
-That is on one line. Where the line turns there is less room: about two reads in five by quarter turns, and one in
-twelve where the lines may lie anyhow. By places half as wide as the step, any chance of it is taken (R1912). What a
-leaning read misses is the quantization loss and the lean's own part together, and by places as wide as home's last
-step home cannot run away, on any line, while the lean's part is the smaller (R1914). Running away is said of the mean
-of the squares over many runs: just past the limit most runs still close in, and a few go far. Some leans no narrowing
-mends. Where K stays at 2, and a read tells only which side of home a thing is on, one step as large as the spread of
-the thing's moves still serves, and for a thing that holds still the steps have to shrink more slowly than by halves.
-Sharpness is a limit. It is wanted only where every read of a thing that holds still is to leave all its bits, and by
-the stretch (the next paragraph). An answer that leans tells such a thing without end as well, more slowly.
+Running away is said of the mean of the squares over many runs: just past the limit most runs still close in, and a
+few go far. A sharp answer is wanted only where every read of a thing that holds still is to leave all its bits, and
+by the stretch (the next paragraph). Without one such a thing is still told without end, more slowly.
 
 *The stretch in place of the step.* The last kept place can be laid over the whole again, the *handover*, and each
 read then leaves log₂ K bits. The places before it can be dropped. This needs a stretch, which no move is, and of a
