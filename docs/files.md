@@ -4,8 +4,8 @@ pair. Places all alike come in nine counts only, sixty at most, unless they all 
 2, one to each pair, give 4 and 24 of them, and past K = 2 a read to each pair is as fine as one likes with its places
 unlike. No place is a small copy of the whole, and the handover is a pair's: three relations handed over no longer
 multiply to 1. K = 1 and 2 have their places alike for any count of members (tried to six). About a = b = c one number,
-the hue, tells which way three lean at any K. Closes the first open item of `plans/nexus-facts.md`. No ruling, and not
-in the paper.
+the hue, tells which way three lean at any K. Closes the first open item of `plans/nexus-facts.md`. In the paper since the
+same day (Tom: "Add K for three"): §2 "K is a read's, and not three members' at once", C2.41. No ruling.
 
 *Essay 70, The stone between two villages (27 Dec 2026, Tom: "Write nexus essay").*
 `papers/essays/70-the-stone-between-two-villages.md`, on `essays.html` and in the essays' README. What

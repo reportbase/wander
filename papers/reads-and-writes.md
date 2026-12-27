@@ -1205,6 +1205,27 @@ equal is at a slope of √(n − 1) from a member. That is half way for two and 
 = 3, and for any other n it is an edge of no read (Niven). A balance can tell three at once (§5a, "A plate for three").
 Exact (`runs/nexus-facts/check.py`).
 
+*K is a read's, and not three members' at once.* A pair's relation space can be cut into any whole number of places, all
+alike. That of three members cannot. Alike is said here as it is of a read's places, by moves of the whole that take
+reads to reads and the set of places to itself (R1826). Then either every place in the set touches one same place, which
+is so preferred, or there are 3, 4, 6, 10, 12, 15, 24, 30 or 60 of them and no other count (the finite turns: Klein
+1884). A read to each pair gives two of these: at K = 1 four places, on which side of home a place stands for each
+member, and at K = 2 twenty-four, the sides and the order, six of them in the triangle with none negative. Past K = 2
+such reads, kept together, tell three members as finely as one likes, and the places they leave are never alike. So a K
+that can be any whole number is had only where one number tells, and that is a reason a read takes three members pair by
+pair.
+
+The reason is in the places. On a pair's read every place is the whole again but for its length. With three members, how
+a place's edges meet settles its weight (by its angles, in geometry: Girard 1629), so none is a smaller copy of the
+whole. The handover needs such a copy, and only for two does it leave the stage as it was (§5, "With three members the
+cycle is still a pair's"). So what goes by *half way* is a pair's: the thumb's end, a K that can be any whole number,
+the handover. What goes by *equal* is for any count of members: comparing, order, a balance, and the reads at K = 1 and
+K = 2, whose places are alike for every n, 2^(n − 1) and 2^(n − 1)·n! of them. One of the sets that touch one same place
+still has a, b and c alike in it. From a = b = c, which way the three lean is one number, √3(b − c)/(2a − b − c), told
+at any K, with how far they are from equal left untold; for a screen's red, green and blue it is the hue. Exact, the
+pieces classical (`plans/k-for-three.md`, `runs/k-for-three/check.py`); the reading was not found on two short web
+searches.
+
 *Counted by facings.* This is another count, of pieces laid side by side at π/2 each and not of members (R1733). One is
 π/2, two π, four 2π, eight 4π, the sphere held whole, and the count stops there because the next orthant is π²/8.
 
@@ -7203,6 +7224,8 @@ order, the map from the records and the checklist of what must survive are in `p
   arXiv:2310.11251, gives it.)
 - Klein, F. (1871). Über die sogenannte Nicht-Euklidische Geometrie. *Mathematische Annalen* 4, 573–625.
 - Klein, F. (1872). *Vergleichende Betrachtungen über neuere geometrische Forschungen.* Erlangen.
+- Klein, F. (1884). *Vorlesungen über das Ikosaeder und die Auflösung der Gleichungen vom fünften Grade.* Leipzig:
+  Teubner. (Not opened; the list of finite turns from memory, and checked for the sets used.)
 - Knorr, N., Brune, H., Epple, M., Hirstein, A., Schneider, M. A. and Kern, K. (2002). Long-range adsorbate interactions
   mediated by a two-dimensional electron gas. *Physical Review B* 65, 115420. (Read.)
 - Kramer, L., Ben-Jacob, E., Brand, H. and Cross, M. C. (1982). Wavelength selection in systems far from equilibrium.
