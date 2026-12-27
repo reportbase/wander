@@ -1,3 +1,11 @@
+*`plans/turned-line.md`, `runs/turned-line/check.py` (27 Dec 2026, Tom, asked whether to work out what the first
+page's write does when the next read is taken along another line: "yes, work it out"):* one count, e² + ⅜ s², falls at
+every read whatever the line, so home cannot run away, and the loss is about a tenth of the whole move however the
+line is turned. Only a line that never turns leaves home across from the thing, with no record saying so. By quarter
+turns a still thing is closed in on both ways. Places may be up to 2/√3 of the step on any lines, where one line
+allows up to twice. In §10, "The first page's write on a line that turns", C10.16 and C10.17, and a row of the first
+page's table. No ruling.
+
 *`plans/crossing-homes.md`, `runs/crossing-homes/check.py` (27 Dec 2026, Tom, asked whether to work out whether reads
 crossing without a jump holds from any two homes: "yes, work out whether it holds from any two homes"):* it does. A place is
 told by b : c and c : a, two numbers, and two numbers leave near reads no room to pass each other by; so near reads cross

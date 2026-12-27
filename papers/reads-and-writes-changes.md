@@ -2088,6 +2088,12 @@ it (R1908, refining R1576). Newton's present pull adds nothing to a pulsar's per
 it gives no decay, where the paper had it as the one that passes; the bounds on a tick are said to be at one error.
 C15.2 changed. No premise or limit is moved.*
 
+*27 December 2026, the same day: the first page's write on a line that turns (Tom, asked whether to work it out: "yes,
+work it out"). §10 has a new passage of that name after "What sets the place across", with C10.16 and C10.17, and the
+first page's table has a row for the next read along another line, its thirty-first. The worry was that home's step
+would shrink while home was off the other way; that is so only of a line that never turns. No premise is changed
+(`plans/turned-line.md`).*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

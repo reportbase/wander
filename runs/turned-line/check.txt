@@ -1,0 +1,43 @@
+A. V = |e|^2 + 3/8 s^2 falls by at least t^2/8 at any read, on any line: what is over, in s^2, m = j + 1/2: (2*m - 3)*(2*m - 1)/8
+   at m = 1/2, 3/2, 5/2, 7/2: [0, 0, 1, 3]
+   places f steps wide: alpha from -f**2/((f - 2)*(f + 2)) to 3*f**2/((3*f - 2)*(3*f + 2)) ; they meet at f = [2*sqrt(3)/3]
+   quarter turns, any moves: home's step over the moves, root mean squares, at most 12.8486311450192
+   f = 1.0005 times 2/sqrt 3, lines picked against it, a still thing: step at reads 1, 2, 399, 400: 0.5776 1.0010 0.7048 1.2213
+B. a still thing, flat: how far home is, start 1 and first step 1; doublings of K a read, the mean from read 10 to 40; middle of 20,000
+   same       read 10: off 4.0e-01 step 9.8e-04  read 30: off 4.0e-01 step 9.3e-10  read 60: off 4.0e-01 step 2.6e-18   a read: 1.000  breaks of A: 0
+   quarter    read 10: off 7.8e-03 step 8.8e-03  read 30: off 1.3e-06 step 2.0e-06  read 60: off 2.7e-12 step 4.1e-12   a read: 0.626  breaks of A: 0
+   tenth      read 10: off 2.5e-01 step 7.9e-02  read 30: off 9.0e-02 step 2.7e-02  read 60: off 1.9e-02 step 5.4e-03   a read: 0.078  breaks of A: 0
+   fiftieth   read 10: off 4.0e-01 step 2.6e-02  read 30: off 3.8e-01 step 2.1e-02  read 60: off 3.6e-01 step 2.1e-02   a read: 0.005  breaks of A: 0
+   by chance  read 10: off 2.4e-02 step 2.6e-02  read 30: off 3.0e-05 step 3.1e-05  read 60: off 1.5e-09 step 1.6e-09   a read: 0.478  breaks of A: 0
+   quarter turns: step over the one before: {0.5: 0.764, 1.5: 0.236, 2.5: 0.0}  most over three reads: 0.3750
+C. quarter turns, a still thing, places f steps wide: the worst step left at read 400 of 20,000 (first step 1)
+   f = 1     1.0e-60   f = 1.15  3.8e-49   f = 1.3   1.9e-46   f = 1.38  7.9e-52   f = 1.39  6.5e-54   f = 1.41  1.1e-56   f = 1.5   1.1e-50   f = 1.7   5.9e-29   f = 1.9   1.2e-09
+D. a moving thing, small beside the ring; T the move's mean square, both ways together, none told by the ones before
+   lines       moves     loss/T   step^2/T   home off^2/T, along and in all
+   same       bell           0.0506   0.607   0.052  592.471 (grows without end)
+   quarter    bell           0.1016   1.219   0.104  0.708
+   tenth      bell           0.0996   1.195   0.099  5.485
+   fiftieth   bell           0.0999   1.199   0.098  130.286
+   by chance  bell           0.1022   1.226   0.106  1.211
+   same       rests 9 in 10  0.0562   0.674   0.141  559.560 (grows without end)
+   quarter    rests 9 in 10  0.1115   1.338   0.174  0.850
+   tenth      rests 9 in 10  0.1004   1.205   0.103  5.557
+   fiftieth   rests 9 in 10  0.1026   1.231   0.112  133.109
+   by chance  rests 9 in 10  0.1059   1.271   0.125  1.254
+   same       one way only   0.0925   1.110   0.094  100.060
+   quarter    one way only   0.1095   1.314   0.131  0.762
+   tenth      one way only   0.0999   1.199   0.100  5.445
+   fiftieth   one way only   0.0978   1.173   0.095  124.141
+   by chance  one way only   0.1021   1.225   0.105  1.210
+E. quarter turns, moves of size 1 picked against home (best of 24 ways, 3 reads ahead by chance): home's step, root mean square
+   greedy step  worst 1.84, mean 1.68
+   greedy V     worst 2.81, mean 2.54
+F. from the start, on the whole relation space of three (directions, a turn halved), a still thing anywhere, first K = 2 or 8
+   K 2 same       read 10: 4.9e-01, worst 1.0e+00  read 20: 4.9e-01, worst 1.0e+00  read 40: 4.9e-01, worst 1.0e+00  read 80: 4.9e-01, worst 1.0e+00
+   K 2 quarter    read 10: 7.9e-03, worst 5.4e-02  read 20: 9.8e-05, worst 1.4e-03  read 40: 1.6e-08, worst 1.7e-06  read 80: 5.7e-13, worst 1.0e-12
+   K 2 tenth      read 10: 3.2e-01, worst 7.3e-01  read 20: 1.9e-01, worst 4.8e-01  read 40: 6.6e-02, worst 2.0e-01  read 80: 7.9e-03, worst 3.7e-02
+   K 2 by chance  read 10: 2.4e-02, worst 5.6e-01  read 20: 8.5e-04, worst 9.6e-02  read 40: 1.1e-06, worst 3.3e-03  read 80: 1.9e-12, worst 2.0e-07
+   K 8 same       read 10: 5.0e-01, worst 1.0e+00  read 20: 5.0e-01, worst 1.0e+00  read 40: 5.0e-01, worst 1.0e+00  read 80: 5.0e-01, worst 1.0e+00
+   K 8 quarter    read 10: 8.0e-03, worst 5.4e-02  read 20: 1.0e-04, worst 1.4e-03  read 40: 1.7e-08, worst 1.4e-06  read 80: 5.8e-13, worst 1.0e-12
+   K 8 tenth      read 10: 3.3e-01, worst 7.3e-01  read 20: 2.0e-01, worst 4.8e-01  read 40: 7.0e-02, worst 2.0e-01  read 80: 8.3e-03, worst 3.7e-02
+   K 8 by chance  read 10: 2.2e-02, worst 4.5e-01  read 20: 8.2e-04, worst 8.6e-02  read 40: 1.1e-06, worst 7.7e-04  read 80: 1.9e-12, worst 1.8e-08
