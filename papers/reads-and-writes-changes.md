@@ -1941,3 +1941,9 @@ and the space that shrinks by turns is the Mixmaster, twice round the other way.
 wider than the step (R1862). "The stretch in the world" and "What a record is told from" stand at the section's end.
 Eleven references are added, and three that pointed to §1 point to §14. Claims C5.25, C5.29, C5.37, C5.40, C5.44, C5.51,
 C5.63, C5.78 and C5.79 are changed and C5.80 is new. No premise is moved.*
+
+*27 December 2026, and after that: §2 says that K is a read's, and not three members' at once, after "The nexus with
+three" (Tom: "Explore K for three", then "Add K for three"; `plans/k-for-three.md`). Places all alike stop at sixty for
+three members, a read to each pair gives such places at K = 1 and 2 alone, and what goes by *half way* is a pair's where
+what goes by *equal* is for any count. New claim C2.41, new check `runs/k-for-three/check.py`, and Klein (1884) in the
+references. No ruling is recorded and no premise is moved.*

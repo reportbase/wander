@@ -57,12 +57,14 @@ triangle at its three nexuses, and by its real weight the middle piece is 1.62 t
 
 ## The handover is a pair's too
 
-The handover lays the kept place over the whole again. With three at once there is nothing to lay over: the kept place
-is not the whole's shape. And handed over pair by pair the three come apart. The relations of three members, b/a, c/b
-and a/c, multiply to 1. For a, b and c of 1, 2 and 3 they are 2, 3/2 and 1/3. Handed over at K = 2 they are 3/4, 5/12
-and −4/3, which multiply to −5/12. Those are not the relations of any three members. So a cycle by the handover holds
-three members as pairs, each with a record of its own. Taken by a move (R1836), home goes to another place and the three
-stay three.
+The paper had this already, and this plan first missed it: §5, "With three members the cycle is still a pair's", has
+that only for two members does a handover leave the stage as it was. What is added here is a reason, and what becomes of
+the three. The handover lays the kept place over the whole again. With three at once there is nothing to lay over: the
+kept place is not the whole's shape. And handed over pair by pair the three come apart. The relations of three members,
+b/a, c/b and a/c, multiply to 1. For a, b and c of 1, 2 and 3 they are 2, 3/2 and 1/3. Handed over at K = 2 they are
+3/4, 5/12 and −4/3, which multiply to −5/12. Those are not the relations of any three members. So a cycle by the
+handover holds three members as pairs, each with a record of its own. Taken by a move (R1836), home goes to another
+place and the three stay three.
 
 ## One read to each pair, kept together
 
@@ -98,8 +100,8 @@ from places the whole already has.
 ## What goes on to any count of members
 
 K = 1 and K = 2 are more than the first two of a row. With a read to each pair, K = 1 cuts n members into 2^(n−1)
-places, all alike, and K = 2 into 2^(n−1)·n!, all alike, for any n (tried to n = 6). They are the sides, and the orders
-with the sides.
+places, all alike, and K = 2 into 2^(n−1)·n!, all alike, for any n: a renaming and a change of sides take any order to
+any other (counted to n = 6). They are the sides, and the orders with the sides.
 
 That fits what the nexus facts found. A pair's nexus is *equal* and *half way* at one place, and with three members
 *equal* goes on and *half way* stops. An edge at K = 2 is where two members are equal, and order asks for nothing else.
@@ -141,4 +143,5 @@ are these 24. (Classical, from memory; no source was opened.)
   searches (standard, 27 December 2026) for the reading, that a count of places free to be any whole number belongs to
   one relation and not to three, did not find it stated, and that is a thin search.
 
-No premise is moved and no ruling is needed for any of it. It is not in the paper.
+Added to the paper the same day (Tom: "Add K for three"): §2 "K is a read's, and not three members' at once", with claim
+C2.41. No premise is moved and no ruling is recorded.
