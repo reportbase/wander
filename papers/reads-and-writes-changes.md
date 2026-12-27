@@ -2132,6 +2132,11 @@ The first page's paragraph on an answer that leans says that its "about half the
 chances where the line turns and by places half as wide. The table's row on no sharp answer follows, and §5 is tagged.
 No premise is moved.*
 
+*27 December 2026, and after that: §11 "What no record tells" says that with K held the key holds what fits the step,
+the most the thing can move or the two shares that can stand in for it, which have no size (Tom: "Plan the two shares",
+"yes" to the run, "Draft the ruling", then "Rule and record"; drafted as R1912, recorded as R1913 since R1912 was taken
+meanwhile; `plans/key-shares.md`). C11.3 changed. No premise moves.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
