@@ -2037,6 +2037,15 @@ range is not complete. No claim, premise or limit is moved.*
 build a page that shows the same read from a and from the nexus: "yes"; `plans/claim-demos.md`, section 24). The passage
 and the list of pages name it. No claim changed and no premise moves.*
 
+*27 December 2026: the first page read cold after R1898 and R1900, and its repairs (Tom: "yes, read the first page
+cold"; "yes, make the repairs"). "A read of what was kept" now says what is meant, home and its last step, and not the
+kept place, by which K would never come down for a thing that moves. The loss of about a tenth has back its condition,
+moves small beside the ring. A home's miss of a third is a mean square. "Handed over" is no longer said of a K, since
+the handover is the stretch. The first read's home and K are said to be any. What is exact after the argued step is so
+once that step is granted. *Record* is said before the table uses it. That crossing names the ratios is said once. Two
+rows of the table that measured themselves against the half say so, or no longer do. No premise, number or ruling is
+changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
