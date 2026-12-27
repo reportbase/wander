@@ -1,0 +1,5 @@
+A. a third put anywhere, ratios named by crossing: two steps are one step related with itself, 300 rings, 0 against
+B. crossing: edges [0.199, 0.414, 0.668, 1.0]; named by relating the first with each [0.414, 0.668, 1.0]
+B. the cubic swing: edges [0.168, 0.365, 0.624, 1.0]; named by relating the first with each [0.346, 0.568, 0.885]
+B. steps counted, j to 8 - j: edges [0.143, 0.333, 0.6, 1.0]; named by relating the first with each [0.292, 0.5, 0.812]
+C. at 16 steps, home again: by crossing -0.0 , by steps counted -2.0
