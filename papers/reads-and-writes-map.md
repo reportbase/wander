@@ -19,7 +19,7 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 1706–2135 | 4. Things are writes | 32 | 62 |
 | 2136–3376 | 5. The cycle | 127 | 119 |
 | 3377–3521 | 5a. A mechanism | 11 | 21 |
-| 3522–3736 | 6. The two vantages | 15 | 57 |
+| 3522–3736 | 6. The two vantages | 15 | 58 |
 | 3737–3826 | 6a. Whole numbers in the same terms | 4 | 28 |
 | 3827–3836 | **Part II. Geometry, a and b completed** | 0 | 5 |
 | 3837–4043 | 7. Two points | 20 | 52 |
@@ -366,7 +366,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 ### 6. The two vantages (line 3522)
 
 - 3529: Sizes or none — R1578, R1600, R1607, R1613, R1633, R1642, R1674, R1681, R1694, R1743, R1761, R1766, R1885 — [C6.1]
-- 3551: The nexus, to each vantage — R1765, R1824 — [C6.10]
+- 3551: The nexus, to each vantage — R1765, R1824, R1894 — [C6.10]
 - 3572: By its curve, or by its coming home — R1643, R1704, R1804, R1810, R1814, R1830, R1870 — `runs/read-alone/closes.py`; `two-vantages.html` — [C6.7]
 - 3598: The swelling added round — R1603, R1607, R1814, R1851, R1853 — `runs/read-alone/round.py`; `plans/swelling-search.md`; `all-round.html` — [C6.8]
 - 3615: K and N relation spaces — R215, R1613, R1614, R1633, R1639, R1658, R1666, R1728, R1764, R1766, R1768, R1769, R1806, R1814 — `plans/kn-search.md` — [C6.2]
@@ -1106,6 +1106,7 @@ read again.
 - R1891: 6313 (15b, Why 3, 7, 11 have no prime ratio)
 - R1892: 3775 (6a, Why there are four exact points); 6299 (15b, A prime ratio is one relation); 6357 (15b, Why 2 comes from the nexus)
 - R1893: 171 (The model on one page, An answer may lean); 218 (The model on one page, To explore it, drop one thing); 2556 (5, What does need it)
+- R1894: 3551 (6, The nexus, to each vantage)
 
 ## Runs the paper cites
 

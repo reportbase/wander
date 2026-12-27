@@ -1888,3 +1888,6 @@ no preferred place on it. Shv gives it a preferred place, the nexus. In dhv, the
 to the paper"). The new passage, "The nexus, to each vantage", adds two things to Tom's words: that the first preferred
 place is home, with which the nexus comes, and that some stuff, a swing or a beam's two weights, marks a nexus by
 itself. New claim C6.10, a reading. No ruling is recorded and no premise is moved.*
+
+*27 December 2026, later still: what the nexus is to each vantage is ruled as R1894 (Tom: "Record the ruling on the
+nexus"), in the words §6's passage has. The passage and C6.10 now name it. No premise is moved.*

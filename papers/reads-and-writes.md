@@ -3548,9 +3548,9 @@ single rests on what is put in, for the read and for the write, and the dual on 
 size: a completed shape held whole, both sizes and N known (R1578), and one counted round, find by find, by a record
 ("One look, and once round" below; R1607).
 
-**The nexus, to each vantage.** The relation space is uniform: no place in it is preferred, and any place can be home
-with its K places alike (§2; R1824). Uniform is said of that, and not of how its weight lies along the chord or a line
-(§1, "Laid straight").
+**The nexus, to each vantage** (R1894). The relation space is uniform: no place in it is preferred, and any place can be
+home with its K places alike (§2; R1824). Uniform is said of that, and not of how its weight lies along the chord or a
+line (§1, "Laid straight").
 
 - The **single vantage** gives it a preferred place, and the first one is home, the way it faces. What lies across comes
   with home, and so does the nexus, half way between them. With home elsewhere the nexus is elsewhere: home at a slope
