@@ -2330,6 +2330,12 @@ case, and one thing that follows and was not said: a clock that goes only while 
 leaves nothing in its list either. C5.60 has one more check, `runs/one-write/train.py`. No ruling is made and no premise
 is moved.*
 
+*27 December 2026, the same day: the weight is a count of places (Tom: "yes, record the ruling and change the first
+page's clause"; R1924). The first page no longer puts in that places alike weigh alike: the weight of a stretch is the
+share of the read's places that lie in it, as K grows. §2 gains "The weight is a count", and "Two clauses for the
+weight" is "One clause for the weight". §1, §2, §3 and §5 follow, and four things stand beside the one sentence where
+there were five. C2.52 is new; C0.4, C2.33 and C2.50 are changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
