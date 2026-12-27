@@ -15799,6 +15799,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   leaves home where it is (R1746, R1874). C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 changed, C5a.10
   new; both rules files, with R1654's, R1692's, R1752's, R1753's, R1755's, R1756's, R1758's, R1759's and R1768's rules
   put right; essay 43. No premise moves.
+- **The Opening and the claims page read cold** (27 Dec 2026; Tom: "yes, read the Opening and the claims page cold").
+  The first page and the Opening of *Reads and Writes*, and the claims page's head and 348 rows, read by four readers
+  apart, three of them new to it, each point then checked: `plans/opening-claims-cold.md`,
+  `runs/opening-claims-cold/check.py`. A hundred and five repairs listed, and one wording drafted, on what a sharp
+  answer is wanted for (R1848); nothing changed yet. The first page's table has one case the wrong way round, places
+  as wide as the mean of home's steps losing nearly five times what half the last step loses and not a third. The
+  claims page translates the quantization loss as the information about a location, where it is the nexus's; marks as
+  `measured` eleven rows with no measured data; and has no kind for what is argued. No premise moves.
 - **R1891 and R1892 recorded, and Part III read cold** (27 Dec 2026; Tom: "yes, read Part III cold"; of the 68 repairs
   and the two wordings, "yes"). §12 to the Closing of *Reads and Writes* read by three readers apart, two of them new
   to it, each point then checked: `plans/part-3-cold.md`, `runs/part-3-cold/check.py`. Most of what was wrong was a
