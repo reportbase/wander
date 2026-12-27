@@ -1,3 +1,11 @@
+*`plans/turned-line.md`, `runs/turned-line/check.py` (27 Dec 2026, Tom, asked whether to work out what the first
+page's write does when the next read is taken along another line: "yes, work it out"):* one count, e² + ⅜ s², falls at
+every read whatever the line, so home cannot run away, and the loss is about a tenth of the whole move however the
+line is turned. Only a line that never turns leaves home across from the thing, with no record saying so. By quarter
+turns a still thing is closed in on both ways. Places may be up to 2/√3 of the step on any lines, where one line
+allows up to twice. In §10, "The first page's write on a line that turns", C10.16 and C10.17, and a row of the first
+page's table. No ruling.
+
 *How far a home is from the nexus (27 Dec 2026, Tom, asked whether to add essay 72's two facts to section 2 and correct
 its line on the cost: "yes").* `papers/reads-and-writes.md` §2, a new passage of that name, claim C2.47, and "A read
 whose home is the nexus" put right, C2.43: with the names not given, the same half of the answers is left from a as from

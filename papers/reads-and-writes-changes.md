@@ -2080,6 +2080,12 @@ bit. New passage "How far a home is from the nexus": two reads, the two things p
 leave twice the gap from the home to the nexus. C2.43 is added to and C2.47 is new, both on section 11 of
 `runs/nexus-facts/check.py`. No premise is moved and no ruling is recorded.*
 
+*27 December 2026, the same day: the first page's write on a line that turns (Tom, asked whether to work it out: "yes,
+work it out"). §10 has a new passage of that name after "What sets the place across", with C10.16 and C10.17, and the
+first page's table has a row for the next read along another line, its thirty-first. The worry was that home's step
+would shrink while home was off the other way; that is so only of a line that never turns. No premise is changed
+(`plans/turned-line.md`).*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
