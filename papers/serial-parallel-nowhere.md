@@ -10644,6 +10644,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1905** (27 Dec 2026; Tom: "Plan the moving case", "yes" to the run, "yes" to drafting the ruling, then "yes" to
+  recording it; drafted as R1904, which was taken meanwhile). **For a thing that moves, read by the first page's write,
+  R1903's key is enough for one record. Read from the record and its key alone, each kept place holds the thing at its
+  act, whatever the move, so how a thing moves is the paint and not the key. Across records, which act of one goes with
+  which of another is told by more reads: three vantages in the plane, or two in space, as finely as the places go. With
+  two in the plane nothing tells it, and it is kept with the records. Never say the key is complete for the move with K
+  held, which puts in the most the thing can move, nor where the vantages' places are not given.** Refines R1903, which
+  left the moving case open; on R1788, since a record tells its acts' order and not their spacing, and R1772, a
+  direction in space taking two reads. Read from the record and its key alone the kept place held a moving thing at
+  every act under four move laws; a shift of one act between records was never caught with two vantages in the plane,
+  and caught at 0.44 of acts with three in the plane and 0.60 with two in space, on every path. The vantages' places
+  were given. Classical in matching cameras not run together, no source opened. Made-up places and moves, never evidence
+  about the world. No premise moves; no new number (R1698). `plans/key-moving.md`, `runs/key-moving/check.py`.
 - **R1904** (27 Dec 2026; Tom: "go back to the read"; asked whether to record this as a ruling and add it to section
   2: "yes, record the ruling and add it to section 2"). **Every read has its K places because no place is preferred.
   Where a third is possible and reads close, K places on every read, with what lies across carried along and places
@@ -14572,14 +14585,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
-- **Is the key complete for a thing that moves** (27 Dec 2026; Tom: "Plan the moving case", then "yes" to the run;
-  `plans/key-moving.md`, `runs/key-moving/check.py`; no ruling). R1903 left the moving case open. Read by the first
-  page's write, one record of a thing that moves, with R1903's key and nothing of the move, places the thing at every
-  act, under four move laws; so the move is the paint, not the key, and the handover still makes every such record.
-  Which acts of two records go together is not told by two vantages in the plane (no wrong shift ever caught), and is
-  told by three in the plane or two in space (a shift of one act caught at 0.44 and 0.60 of acts, every path caught), as
-  finely as the places go: the counts at which the whole is left with its seven numbers and a bit. The vantages' places
-  were given. Made-up places and moves, never evidence about the world.
+- **Is the key complete for a thing that moves** (27 Dec 2026; Tom: "Plan the moving case", then "yes" to the run, to
+  drafting the ruling and to recording it; `plans/key-moving.md`, `runs/key-moving/check.py`; ruled as R1905, and *Reads
+  and Writes* §11 says so). R1903 left the moving case open. Read by the first page's write, one record of a thing that
+  moves, with R1903's key and nothing of the move, places the thing at every act, under four move laws; so the move is
+  the paint, not the key, and the handover still makes every such record. Which acts of two records go together is not
+  told by two vantages in the plane (no wrong shift ever caught), and is told by three in the plane or two in space (a
+  shift of one act caught at 0.44 and 0.60 of acts, every path caught), as finely as the places go: the counts at which
+  the whole is left with its seven numbers and a bit. The vantages' places were given. Made-up places and moves, never
+  evidence about the world.
 - **Is the key complete** (27 Dec 2026; Tom: "Back to the cycle", then "yes" to the key, to the plan and to the run,
   "Draft the ruling" and "Rule and record"; `plans/key-complete.md`, `runs/key-complete/check.py`; ruled as R1903, and
   *Reads and Writes* §11 says so). R1784's key is K, the rule for the place across and which thing is which, and it was
