@@ -2115,6 +2115,12 @@ C10.17 follow. One thing put in is taken away again; no figure is changed.*
 asked whether to add a button to change the ball and the box over and a hanger that can be made faulty: "yes, add it to
 the page"). The passage names it. Nothing else in the paper is changed.*
 
+*27 December 2026, and after that: why reads should cross without a jump (Tom, asked whether to record the crossing
+from any two homes as a ruling and add it to section 2: "yes"; R1911; `plans/crossing-homes.md`). §2 has a new passage
+of that name after "Why any two places should have a read between them", whose last paragraph said that crossing from
+any two homes was not shown and now points to it. New claim C2.48, new check `runs/crossing-homes/check.py`, Brouwer
+1912 in the references. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

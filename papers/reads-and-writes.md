@@ -969,11 +969,33 @@ relation space at K = 2 they are 3, 9, 21, 45 and on, as near as one likes to an
 with nothing else said is not shown.
 
 It gives a part of how reads cross as well. A place is told by b : c and c : a together, so a read out of a and a read
-out of b, other than the one that joins the two, cross in one place, and near reads cross near by. For two homes that
-stand to each other in some other way that is not shown, and stays put in. It is a reason and no proof. That to hold b
-: c and let a run *is* a read is what it rests on, and that is held. It is R1741's two conditions met from another
-side, with nothing said of shares, and no premise is saved. Argued; not searched for (`plans/why-one-read.md`,
+out of b, other than the one that joins the two, cross in one place, and near reads cross near by. The same goes for
+any two homes, by a longer way ("Why reads should cross without a jump", next). It is a reason and no proof. That to
+hold b : c and let a run *is* a read is what it rests on, and that is held. It is R1741's two conditions met from
+another side, with nothing said of shares, and no premise is saved. Argued; not searched for (`plans/why-one-read.md`,
 `runs/why-one-read/check.py`).
+
+*Why reads should cross without a jump* (R1911). Because how a, b and c stand is all there is to a place. A place is
+told by b : c and c : a, which is two numbers. Take two homes p and q, and a read out of each that cross at a place x,
+neither p nor q. Where no place is preferred, joining makes no jump from any home, since it makes none from a. So each
+place near x is told by its two reads, the one out of p and the one out of q, and no two places have the same two. Two
+numbers told by two numbers, without a jump and never twice the same, fill some room round where they start
+(classical: Brouwer 1912). So every read out of p near the first crosses every read out of q near the second, and near
+x. Reads near those two that miss p and q cross too, since near x each goes from one side of the other to the other
+side.
+
+And any two reads do cross. Reads close, so no row of places runs off to one that is not there. Then the pairs of
+reads out of p and q that cross have room round them and leave no edge out, and they are in one piece, so they are all
+the pairs, but for the read that joins p and q.
+
+It takes a, b and c to be all the members. With a fourth, a read out of p and one out of q that cross can be moved a
+little and pass each other by. So this is "One number" the other way round. There how reads cross gave two numbers to
+a place; here two numbers to a place give how reads cross. With the rest given, *reads cross, near ones near by* and
+*a, b and c are all the members* are one statement said two ways, and either can be put in. It is a swap, and no
+premise is saved. Why there is no fourth has no reason here. No read is changed by one, so no read could give it.
+Argued, on Brouwer's theorem, with the reads that miss p and q, and the crossing of all pairs, in short form; that
+crossing comes by itself on a surface is classical in kind (Salzmann 1969; Löwen 1983), and was not searched for
+(`plans/crossing-homes.md`, `runs/crossing-homes/check.py`).
 
 *Crossing names the ratios* (R1829). That reads crossing name the ratios need not be put in. Not every continuous
 plane of reads is of that kind, but by a theorem of Salzmann's (1962, 4.3) one is, if its moves carry any place to
@@ -1274,10 +1296,10 @@ It is a reason and no proof. A pair alone can also name its places by counting s
 and no third, but it makes a and b two lots of one stuff, which they are not (§1), and carried on right round it does
 not come home. So crossing is not the one way with no size: of the ways looked at it alone keeps a and b different and
 comes home. And it is a reason for a pair's ratio only. That any two places have a read between them, and that reads
-join and cross without a jump, stay put in, with a reason of their own ("Why any two places should have a read between
-them", above). It is the reason the K places have as well: with no size nothing marks a place, so places are alike,
-and there is no size to divide by, so ratios are told by crossing. No premise is saved. Argued; not searched for
-(`plans/why-a-third.md`, `runs/why-a-third/check.py`).
+join and cross without a jump, stay put in, each with a reason of its own ("Why any two places should have a read
+between them", "Why reads should cross without a jump", above). It is the reason the K places have as well: with no
+size nothing marks a place, so places are alike, and there is no size to divide by, so ratios are told by crossing. No
+premise is saved. Argued; not searched for (`plans/why-a-third.md`, `runs/why-a-third/check.py`).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
@@ -7341,6 +7363,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Brinkman, T. (2026). *Observation from Somewhere: addresses given, payloads met.* Working paper, archived.
 - Bullock, J. M., Mallada González, L., Tamme, R., Götzenberger, L., White, S. M., Pärtel, M. and Hooftman, D. A. P.
   (2017). A synthesis of empirical plant dispersal kernels. *Journal of Ecology* 105(1), 6–19.
+- Brouwer, L. E. J. (1912). Beweis der Invarianz des *n*-dimensionalen Gebiets. *Mathematische Annalen* 71, 305–313.
+  (Not read; cited for the theorem.)
 - Bruin, H. and Kalle, C. (2014). Natural extensions for piecewise affine maps via Hofbauer towers. *Monatshefte für
   Mathematik* 175(1), 65–88. arXiv:1306.5451. (Introduction and Definition 1 read: the smallest invertible system that
   holds a given one, any two such alike by Rokhlin, and the baker's map for the doubling.)
