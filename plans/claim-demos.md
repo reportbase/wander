@@ -66,6 +66,7 @@ concepts of the papers."):
 | Packaging adds and the cycle multiplies; two reads go in no order only where their counts share no factor (§15b, C6a.3, R1795) | `two-dials.html` | yes: two counts that share a factor, read in no order; one of the two not looked at |
 | Two turns of space, in the two orders, end apart, and a loop of them comes back turned (§10, C10.10, R1486) | `book-turns.html` | yes: both turns about one line. Two half turns about square lines agree as well |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
+| An amount needs a unit carried in, and one bridge puts every length right (§9, "The zero: a unit carried in", C9.6; §6, R1613, R1766, R1768) | `coin-photo.html` | yes: no coin, and a size declared; the coin held nearer the camera |
 
 ## To make, in the order proposed
 
@@ -725,3 +726,25 @@ page is unchanged; its descriptions say so.
 **What is put in.** That every direction is as likely as any other, for the spins the page draws; a flick by hand is what it is. That a spin past the end of a wall leaves no mark and is not counted.
 
 **Checked.** The middle and the average against their own working out for ten cases of a thousand marks; the bands against 0.6745 (π/2)/√n for the middle and one thumb for the average; the twelve walls against their formulas, both ways of taking the marks; one doubling, 0.445 on the page against (2/π) ln 2 = 0.4413. Every button, a flick, a spinner set down gently, a tap, the keys, a wall pressed in the last figure, play to its end, taps on a phone's screen, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 32. A coin in a photo (`coin-photo.html`)
+
+27 December. Tom, asked whether to build a photo with a coin in it, where one measured thing gives every size: "yes, build the coin photo". The passages are §9's "The zero: a unit carried in" (C9.6) and §6's "B = A and B*" (R1613, R1766, R1768).
+
+**What it shows.** A key, a leaf, a stamp and a pencil lie on a table, photographed from straight above. The photo tells how they stand to each other and no size. A coin of known width lies among them, and each thing told against it has its size. Under the photo stand the things themselves, with the size the photo gives drawn over each. They fit.
+
+**What is taken away, first.** The coin. Then a size has to be declared, and every one is off by the same factor. Pull any one of them until it fits, and all the rest fit with it. So the coin is nothing special: any one known thing does.
+
+**What is taken away, second.** That the coin lies with the things. Held nearer the camera it comes out larger in the photo, and everything told by it comes out small. At a share u of the way up, every length is 1 − u of itself. How the things stand to each other is right all the while, so nothing among them shows it.
+
+**How much.** Three jars, for a length, an area and a volume, off by the factor, its square and its cube. Beside them every factor from about a third to three, by doublings, with the part a coin held up can reach shaded.
+
+**The camera.** Moved nearer or farther off, with the coin on the table, it changes how large everything is in the photo and no size told.
+
+**Your own.** The visitor's own photo, with a ring to lay on the coin in it. A coin like it is held to the screen and the second ring drawn to fit, and then the photo is at the size of life: the thing itself can be laid on its picture. The photo stays in the page.
+
+**What it does not show.** A read telling a size: none does (R1674). The bridge is an amount carried in and not a read (R1768).
+
+**What is put in.** That the camera is straight above and the things are flat. Seen aslant there is no one factor, and a thing with height has a top nearer the camera, which is why a stamp stands where a die was first drawn.
+
+**Checked.** `runs/coin/check.py`, in fractions: 26,400 lengths and 400 areas for a coin at 400 heights, each off by the one factor, and with any one thing known the rest right. On the page, the size measured off the drawn photo against 1 − u for 273 photos, to 0.00004; every drag, press, key and button; each of the four things pulled until all fit; a photo opened, its ring laid, and a coin of 180 pixels drawn as wide as the ring held to it; a file that is no picture; reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone, nor a real photo with a real coin.

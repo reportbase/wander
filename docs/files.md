@@ -126,6 +126,18 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`coin-photo.html`, a coin in a photo (27 Dec 2026, Tom, asked whether to build a photo with a coin in it, where one
+measured thing gives every size: "yes, build the coin photo").* `plans/claim-demos.md`, section 32; §9's "The zero: a
+unit carried in" (C9.6) and §6's "B = A and B*" (R1613, R1766, R1768). A photo of a table from straight above; the same
+from the side, with the camera and the coin to drag; the things at their true size with the size the photo gives them
+over each, in green; what a length, an area and a volume are off by; every factor at once. The coin's height is a share
+u of the way up to the camera, 0 to 0.6, and the camera's height D is 1.28 to 2.5. The things are all flat: a die was
+tried, and its top is nearer the camera than the table is, so it would come out large. *Your own* takes a photo off the
+visitor's device and draws it at the size of life beside a coin held to the screen, by the ring round each; it is read
+in the page and nothing is sent. `?coin=` table, held or none, `?up=` the share, `?camera=` near or far, `?size=` the
+size declared with no coin, `?go=0`. `window.__coin` (`state`, `mine`, `told`, `drawn`, `things`, `height`, `size`,
+`show`). Its check is `runs/coin/check.py`. No text on it.
+
 *`spinner.html`, a spinner and a long wall (27 Dec 2026, Tom, asked whether to build a spinner and a long wall, where
 the middle mark settles and the average never does: "yes, build the spinner").* `plans/claim-demos.md`, section 31; §2's
 "There is no mean" (C2.6) and §6's "The median is the read's, the mean the dual vantage's" (C6.4, R1605). A spinner one
