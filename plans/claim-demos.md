@@ -67,6 +67,7 @@ concepts of the papers."):
 | Two turns of space, in the two orders, end apart, and a loop of them comes back turned (§10, C10.10, R1486) | `book-turns.html` | yes: both turns about one line. Two half turns about square lines agree as well |
 | Two even turns, one after the other, do not spread directions evenly; a turn and a height do, or three amounts together (§10, C10.3, C10.1) | `globe-dots.html` | yes: two turns; three amounts each even |
 | Read always toward one place across, the acts never place a direction; toward two in turn they do, each act with all of K (§10, C10.5, R1780, R1783) | `find-star.html` | yes: along only; up only; which was asked when lost |
+| A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 | An amount needs a unit carried in, and one bridge puts every length right (§9, "The zero: a unit carried in", C9.6; §6, R1613, R1766, R1768) | `coin-photo.html` | yes: no coin, and a size declared; the coin held nearer the camera |
 | Point and band are one thing, told by the wait against how many failures must come together (§4, C4.21, C4.24, R1812) | `two-heaters.html` | yes: a longer wait; fewer looks to fail together; bars so large that no whole count is right |
@@ -834,3 +835,25 @@ page is unchanged; its descriptions say so.
 **What is put in.** Which question comes when; the handover; that the star holds still; K = 2.
 
 **Checked.** `runs/sharing-k/star.py`: the halving to 2 in 100,000 by the drawn edge, and the widths for 1,500 stars each way; its middle widths agree with `runs/sharing-k/check.py`'s, which came by another route. The page: 200 stars each of seven ways against those lines, within a tenth; the halving within 1.5 in 100 as drawn; the star inside what is left in every case tried but two or three of 160 along one line only or once in 16, where the patch is thinner than the drawing of its edge; every button, press, drag and key, a play from the start, a switch while it runs, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 37. A train and its stops (`train-stops.html`)
+
+27 December. Tom, asked whether to build a page about a train that only needs a clock when it stops: "yes, build the train page". The passage is §5's "What a beat is for" (C5.60, R1866), and with no clock the one before it, "When the thing has gone a place".
+
+**What it shows.** A train goes along a line of stations. A mark on the line is home, and two flags stand one place either side of it. When the train comes to a flag an entry is made, home goes there, and the flags move on with it. When the clock strikes an entry is made too: home goes to the middle of the place the train is in, and the flags come in. A glass under the line shows the same as large as the flags allow. The train makes a stop on its way. With the clock on the wall the flags close in on it, by half at every strike, for as long as it stands.
+
+**The same way with no stop.** Beside the run is the same way gone evenly, its stops left out, and under each is its list. Green is what the one list has and the other has not.
+
+**What is taken away.** The clock. The two lists are then the same: nothing in the first says that the train stood still, and the flags stay a station from home however long it does. A clock on the train's own wheels is the finer break. It strikes, and makes entries, and still the lists are the same, because it rests when the train does. An uneven clock breaks nothing.
+
+**What goes in.** The visitor drives. The train can be dragged, and time goes on from the first touch, so holding it still is a stop of one's own.
+
+**Every case at once.** How far apart the flags are after a stop of up to twenty beats, for a clock that strikes every beat, every second, fourth and eighth, unevenly, and never. Only the last stays where it is.
+
+**What a stop costs.** After nine strikes at rest the train sets off through nine entries, close together, before the next strike: the places double at each flag. It is the run of small steps in the first list.
+
+**What it does not show.** That this is the better write: read for read the first page's does as well or better. What in the world gives the beat, or a tick: the strikes are only counted, never timed. A jump.
+
+**What is put in.** The clock, that coming to a flag brings a read, a way with no jump in it, and that home begins at a station.
+
+**Checked.** `runs/one-write/train.py`, in exact fractions with `check.py`'s own write: 2,000 ways with stops, each beside the same way with none, leave one list all 2,000 times with no clock and with one on the wheels, and never with one on the wall, even or uneven; home never more than a place off. The page's own way leaves 10 and 10 entries, 19 and 19, and 34 and 19. The page gives the same counts and widths, and the same over 2,000 ways of its own. Every button, a drag by mouse and by touch, the keys, a run of one's own to its end and its clock then taken away, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

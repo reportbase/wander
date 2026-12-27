@@ -3072,6 +3072,12 @@ as home has gone, at the farthest, since the last beat.* For a thing that makes 
 So a beat is for rests and for nothing else. While the thing goes on without a jump, the order of the places it comes
 to is enough.
 
+*A train and its stops* is the case (`train-stops.html`, `runs/one-write/train.py`). Two flags stand one place either
+side of home, and an entry is made when the train comes to one. A way with a stop in it, and the same way gone evenly
+with none, leave the same list, all 2,000 times tried. A clock on the train's own wheels does no better: it strikes, and
+still the lists are the same, since it rests when the train does. With a clock on the wall they part, and a train that
+has stood for twenty strikes is told to a millionth of the way between two stations, at even strikes or uneven. So what
+is needed is not a clock but something that does not stop when the thing does.
 *It is no better write.* The first page's write is this rule with the leavings bringing no read, and it does both
 things already, by reading at every beat. Worked with places half as wide as the step, and to as many reads, home is
 off by about as much for a thing that goes by chance, 0.27 of what the move takes against 0.25, and by more for a
@@ -7452,9 +7458,9 @@ Pages that show what the paper says, with no text of their own: *A relation spac
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
-`reels.html`, `which-way-round.html` and `two-trains.html` for §5; `any-centre.html` for §3; `plank.html` and
-`plate.html` for §5a; `coin-photo.html` for §9; `book-turns.html`, `globe-dots.html` and `find-star.html` for §10;
-`tune-by-order.html` for §11; `two-dials.html` for §15b.
+`reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html` for §5; `any-centre.html` for §3;
+`plank.html` and `plate.html` for §5a; `coin-photo.html` for §9; `book-turns.html`, `globe-dots.html` and
+`find-star.html` for §10; `tune-by-order.html` for §11; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

@@ -1,0 +1,18 @@
+1. 2,000 ways with stops in them, each beside the same way gone evenly with none: how many leave the same list
+   no clock                        2000   home never more than a place off: True
+   a clock on the train's wheels   2000   home never more than a place off: True
+   a clock on the wall                0   home never more than a place off: True
+   an uneven one                      0   home never more than a place off: True
+2. THE PAGE'S TRAIN, stopped at 3.3 stations for n strikes of the wall clock: how far apart a flag and home are, in stations; and the entries when it goes on, till the next strike
+    0 strikes: 1.12; then 0 entries
+    1 strikes: 0.562; then 2 entries
+    2 strikes: 0.281; then 3 entries
+    5 strikes: 0.0352; then 6 entries
+    9 strikes: 0.0022; then 9 entries
+   20 strikes: 1.07e-06; then 20 entries
+   no clock, 20 beats: 1
+   on the wheels, 20 beats: 0.75
+3. THE PAGE'S WAY, with its stop of nine beats and without: entries kept
+   none    10 and 10, the same list: True
+   wheels  19 and 19, the same list: True
+   wall    34 and 19, the same list: False

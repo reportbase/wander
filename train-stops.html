@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A train and its stops</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 5, "What a beat
+   is for", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#track, #all { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #track { touch-action: pan-y; cursor: grab; } #all { cursor: pointer; }
+#track:focus:not(:focus-visible), #all:focus:not(:focus-visible) { outline: none; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { gap: 8px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A train and its stops</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegC">The clock</span><div class="seg" id="segC" role="group" aria-labelledby="lsegC"><button type="button" data-v="1">On the wall</button><button type="button" data-v="uneven">Uneven</button><button type="button" data-v="wheels">On the wheels</button><button type="button" data-v="none">None</button></div></div>
+      <div class="ctl"><span id="lsegT">The train</span><div class="seg" id="segT" role="group" aria-labelledby="lsegT"><button type="button" data-v="on">Goes on</button><button type="button" data-v="while">Stops a while</button><button type="button" data-v="good">Stops for good</button><button type="button" id="bAgain">Again</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="track" tabindex="0" role="group" aria-label="A train on a line of nine stations, a mark for home and a flag one place either side of it. Drag the train, or use the arrow keys, to drive it yourself; time goes on from your first touch. Under it the same through a glass as strong as the flags allow."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="run" viewBox="0 0 360 250" role="img" aria-label="Your train: when across, where up. The ground between the flags is shaded, and the strikes of the clock are at the foot."></svg></div>
+    <div class="figure"><svg id="same" viewBox="0 0 360 250" role="img" aria-label="The same way gone evenly, with the stops left out."></svg></div>
+  </div>
+  <div class="duo">
+    <div class="figure"><svg id="kept0" viewBox="0 0 360 200" role="img" aria-label="What is kept of the first: a step across for each entry, an arrow where the train came to a flag and a dot where the clock struck, home as high as its place. Green where the other list has no such entry."></svg></div>
+    <div class="figure"><svg id="kept1" viewBox="0 0 360 200" role="img" aria-label="What is kept of the second."></svg></div>
+  </div>
+  <div class="figure"><svg id="all" tabindex="0" role="group" aria-label="How far apart the flags are as a stop goes on, each division a sixteenth of the last: for a clock that strikes every beat, every second, fourth and eighth, unevenly, and never. The one taken is dark, and the strikes of this stop are ringed. Press to take a clock and a length of stop, or use the arrow keys."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A TRAIN AND ITS STOPS (27 Dec 2026, Tom, asked whether to build a page about a train that only needs a clock when it stops: "yes, build the train page"; plans/claim-demos.md, section 37).
+  // The paper's section 5, "What a beat is for" and "When the thing has gone a place" (C5.60; R1866, R1862); runs/one-write/train.py.
+  //
+  // Home is a mark on the line and two flags stand one place either side of it. A read comes when the train is at a flag, and home goes there.
+  // With no clock the places are a station wide and stay so. With one, a read comes at a strike too: home goes to the middle of the place the
+  // train is in, and the next places are as wide as home has gone, at the farthest, since the last strike. So a strike at rest halves them.
+  // The record is the order of flags come to and strikes, and nothing else. Beside the run is the same way gone evenly, with its stops left out.
+  // Put in: the clock, that coming to a flag brings a read, a way with no jump in it, and that a strike is told from a flag. No clock is found
+  // here, and none is needed while the train goes on. The rule is no better a write than the first page's. A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), LAST = 24, FAR = 8, STOP = 3.3, BEAT = 500;
+  const CLOCKS = ['1', 'uneven', '2', '4', '8', 'wheels', 'none'], LONG = { on: 0, while: 9, good: 20 };
+  const TICKS = (() => { let s = 7, t = 0; const o = []; while (t < 40) { s = (s * 16807) % 2147483647; t += .25 + 1.5 * (s / 2147483647); o.push(t); } return o; })();       // the uneven clock's strikes, one a beat on the mean
+  const state = { clock: CLOCKS.includes(q.get('clock')) ? q.get('clock') : '1', train: q.get('train') in LONG ? q.get('train') : 'while', rest: 0, t: 0, going: false, mine: null };
+  const most = () => state.train === 'while' ? 13 : state.train === 'good' ? 20 : 0;
+  state.rest = q.has('rest') && isFinite(+q.get('rest')) ? clamp(+q.get('rest'), 0, most()) : LONG[state.train];
+
+  // ── a way is a list of [when, where], straight between ──
+  function way() {
+    if (state.mine) return state.mine;
+    const o = [[0, 0]], add = (dt, x) => o.push([o[o.length - 1][0] + dt, x]);
+    add(STOP, STOP); if (state.rest) add(state.rest, STOP);
+    if (state.train !== 'good') { add(3.7 / 1.6, 7); add(2.5 / .7, 4.5); add(1.5, 6); }
+    return o;
+  }
+  const ends = p => p[p.length - 1][0];
+  function cut(p, t) { const o = []; for (let i = 0; i < p.length; i++) { if (p[i][0] <= t) { o.push(p[i]); continue; } const a = p[i - 1], b = p[i]; if (a && t > a[0]) o.push([t, a[1] + (b[1] - a[1]) * (t - a[0]) / (b[0] - a[0])]); break; } return o; }
+  // the same places in the same order, a station a beat and never a stop
+  function evenly(p) { const o = [[0, p[0][1]]]; let s = 0; for (let i = 1; i < p.length; i++) { const d = Math.abs(p[i][1] - p[i - 1][1]); if (d) { s += d; o.push([s, p[i][1]]); } } return o; }
+  // the reads: [{t when, x where, k '+' or '-' at a flag, 'U' or 'D' at a strike, h home after, w the next places' width}]
+  function reads(p, clock) {
+    let h = Math.round(p[0][1]), hb = h, w = 1, g = 0, s = 0, n = 0; const out = [], every = +clock, first = { t: 0, x: p[0][1], k: '', h, w };
+    const gone = () => { g = Math.max(g, Math.abs(h - hb)); w = g; };
+    const next = () => every ? every * (n + 1) : clock === 'uneven' ? TICKS[n] : clock === 'wheels' ? n + .5 : Infinity;
+    for (let i = 1; i < p.length; i++) {
+      const [t0, x0] = p[i - 1], [t1, x1] = p[i], d = Math.abs(x1 - x0), dir = Math.sign(x1 - x0), at = x => d ? t0 + (t1 - t0) * Math.abs(x - x0) / d : t0;
+      const to = x => { while (Math.abs(x - h) >= w) { const up = x > h; h += up ? w : -w; if (clock !== 'none') gone(); out.push({ t: at(h), x: h, k: up ? '+' : '-', h, w }); } };
+      for (;;) {
+        const z = next(); let t, x;
+        if (clock === 'wheels') { if (!(z <= s + d) || !d) break; x = x0 + dir * (z - s); t = at(x); } else { if (!(z <= t1)) break; t = z; x = x0 + (x1 - x0) * (t1 > t0 ? (z - t0) / (t1 - t0) : 1); }
+        to(x); const up = x >= h; h += up ? w / 2 : -w / 2; gone(); hb = h; g = 0; n++; out.push({ t, x, k: up ? 'U' : 'D', h, w });
+      }
+      to(x1); s += d;
+    }
+    return { first, out };
+  }
+  // which reads of the one have no fellow in the other: the longest run of like reads, kept in order
+  function parts(A, B) {
+    const n = A.length, m = B.length, L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1)), same = (i, j) => A[i].k === B[j].k && A[i].h === B[j].h;
+    for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = same(i, j) ? 1 + L[i + 1][j + 1] : Math.max(L[i + 1][j], L[i][j + 1]);
+    const a = new Array(n).fill(true), b = new Array(m).fill(true); let i = 0, j = 0;
+    while (i < n && j < m) { if (same(i, j)) { a[i++] = b[j++] = false; } else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++; }
+    return [a, b];
+  }
+  // the longest stop, and the places' width at each strike in it, a part of what it was when the stop began
+  function longest(p, R) {
+    let a = 0, b = 0; for (let i = 1; i < p.length; i++) { let j = i; while (j < p.length && p[j][1] === p[i - 1][1]) j++; if (j > i && p[j - 1][0] - p[i - 1][0] > b - a) { a = p[i - 1][0]; b = p[j - 1][0]; } i = Math.max(i, j - 1); }
+    if (b - a < 1e-9) return []; let w = R.first.w; const o = [];
+    for (const r of R.out) { if (r.t <= a) w = r.w; else if (r.t <= b && /[UD]/.test(r.k)) o.push([r.t - a, r.w / w]); } return o;
+  }
+  function work(t = state.t) { const full = way(), p = cut(full, t), e = evenly(p), A = reads(p, state.clock), B = reads(e, state.clock), [pa, pb] = parts(A.out, B.out); return { p, e, A, B, pa, pb, x: p[p.length - 1][1], end: ends(full) }; }
+
+  // ── drawn ──
+  const wide = el => { const w = Math.max(300, Math.min(832, el.clientWidth || 832)); return w; };
+  let view = null, seen = null;
+  function track(W) {
+    const el = $('track'), w = wide(el), H = 214, L = w < 500 ? 44 : 70, X = x => L + x / FAR * (w - L - 26), y = 74, R = W.A.out.length ? W.A.out[W.A.out.length - 1] : W.A.first, small = w < 500;
+    el.setAttribute('viewBox', `0 0 ${w} ${H}`); seen = { L, w, X };
+    if (!view || calm || !state.going) view = { h: R.h, l: Math.log(R.w) }; else { const k = .28; view.h += (R.h - view.h) * k; view.l += (Math.log(R.w) - view.l) * k; }
+    let s = `<rect x="${f(X(R.h - R.w))}" y="${y - 40}" width="${f(X(R.h + R.w) - X(R.h - R.w))}" height="40" fill="${css('faint')}"/><line x1="6" y1="${y}" x2="${w - 6}" y2="${y}" stroke="${css('line')}" stroke-width="2.5"/>`;
+    for (let i = 0; i <= FAR; i++) s += `<rect x="${f(X(i) - 9)}" y="${y + 4}" width="18" height="6" rx="2" fill="${css('line')}"/>`;
+    const tx = X(W.x), tl = small ? 34 : 54, th = small ? 17 : 22;
+    s += `<path d="M${f(tx - tl)},${y - 5} v${4 - th} q0,-4 4,-4 h${tl - 14} q8,0 10,${th} z" fill="${css('fg')}"/>`;
+    for (const u of [.2, .45, .7]) s += `<rect x="${f(tx - tl + u * (tl - 6) - 3)}" y="${y - th}" width="${small ? 5 : 8}" height="${small ? 5 : 7}" rx="1.5" fill="${css('panel')}"/>`;
+    s += `<circle cx="${f(tx - tl + 9)}" cy="${y - 3.5}" r="3.5" fill="${css('fg')}"/><circle cx="${f(tx - 12)}" cy="${y - 3.5}" r="3.5" fill="${css('fg')}"/>`;
+    for (const g of [-1, 1]) { const x = X(R.h + g * R.w); if (x > 2 && x < w - 2) s += `<path d="M${f(x)},${y} V${y - 46} l${g * 13},5 l${-g * 13},5" fill="${css('muted')}" stroke="${css('muted')}" stroke-width="2" stroke-linejoin="round"/>`; }
+    s += `<circle cx="${f(X(R.h))}" cy="${y}" r="5" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2"/>`;
+    // the clock: on the wall, or on the train's wheels
+    if (state.clock !== 'none') {
+      const on = state.clock === 'wheels', cx = on ? tx - tl / 2 : w - 26, cy = on ? y - th - 16 : 22, r = on ? 9 : 14, p = W.p; let part;
+      if (on) { let d = 0; for (let i = 1; i < p.length; i++) d += Math.abs(p[i][1] - p[i - 1][1]); part = (d + .5) % 1; }
+      else if (state.clock === 'uneven') { const i = TICKS.findIndex(v => v > state.t), a = i ? TICKS[i - 1] : 0; part = (state.t - a) / (TICKS[i] - a); } else part = state.t / +state.clock % 1;
+      const l = W.A.out.filter(e => /[UD]/.test(e.k)).pop(), hit = l && state.going && state.t - l.t < .3 && !(on && Math.abs(W.x - l.x) > .3);
+      s += `<circle cx="${f(cx)}" cy="${f(cy)}" r="${r}" fill="${hit ? css('fg') : css('panel')}" stroke="${css('fg')}" stroke-width="2"/><line x1="${f(cx)}" y1="${f(cy)}" x2="${f(cx + (r - 4) * Math.sin(part * 2 * Math.PI))}" y2="${f(cy - (r - 4) * Math.cos(part * 2 * Math.PI))}" stroke="${hit ? css('panel') : css('fg')}" stroke-width="2" stroke-linecap="round"/>`;
+    }
+    // the same through a glass as strong as the flags allow
+    const gy = 118, gh = 84, v = Math.exp(view.l), G = x => w / 2 + (x - view.h) / v * w * .42, a = view.h - v * .5 / .42, b = view.h + v * .5 / .42; let g = '';
+    s += `<path d="M${f(clamp(X(a), 2, w - 2))},${y + 13} L8,${gy} M${f(clamp(X(b), 2, w - 2))},${y + 13} L${w - 8},${gy}" stroke="${css('hair')}" stroke-width="1.5" fill="none"/>`;
+    g += `<rect x="0" y="${gy}" width="${w}" height="${gh}" fill="${css('bg')}"/><rect x="${f(G(R.h - R.w))}" y="${gy}" width="${f(G(R.h + R.w) - G(R.h - R.w))}" height="${gh}" fill="${css('faint')}"/>`;
+    const lev = Math.floor(Math.log10(v)); for (let m = lev + 1; m >= lev - 1; m--) { const u = Math.pow(10, m); if (u > 1) continue; const n0 = Math.ceil(a / u), n1 = Math.floor(b / u); if (n1 - n0 > 60) continue; for (let n = n0; n <= n1; n++) { const st = Math.abs(n * u - Math.round(n * u)) < u * 1e-6; g += st ? `<rect x="${f(G(n * u) - 13)}" y="${gy + gh - 9}" width="26" height="9" rx="2" fill="${css('line')}"/>` : `<line x1="${f(G(n * u))}" x2="${f(G(n * u))}" y1="${gy + gh}" y2="${gy + gh - (m > lev ? 24 : m === lev ? 15 : 7)}" stroke="${css('line')}" stroke-width="${m >= lev ? 1.5 : 1}"/>`; } }
+    const nose = clamp(G(W.x), -20, w + 20); g += `<rect x="-30" y="${gy + 26}" width="${f(nose + 30)}" height="26" fill="${css('fg')}" opacity="0.16"/><line x1="${f(nose)}" x2="${f(nose)}" y1="${gy + 20}" y2="${gy + 58}" stroke="${css('fg')}" stroke-width="3"/>`;
+    for (const k of [-1, 1]) { const x = G(R.h + k * R.w); g += `<path d="M${f(x)},${gy + gh} V${gy + 8} l${k * 15},6 l${-k * 15},6" fill="${css('muted')}" stroke="${css('muted')}" stroke-width="2.5" stroke-linejoin="round"/>`; }
+    g += `<circle cx="${f(G(R.h))}" cy="${gy + gh - 9}" r="6" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2.5"/>`;
+    el.innerHTML = `<defs><clipPath id="pane"><rect x="8" y="${gy}" width="${w - 16}" height="${gh}" rx="10"/></clipPath></defs>${s}<g clip-path="url(#pane)">${g}</g><rect x="8" y="${gy}" width="${w - 16}" height="${gh}" rx="10" fill="none" stroke="${css('line')}" stroke-width="1.5"/>`;
+  }
+  // when across, where up; the ground between the flags pale, and the strikes at the foot
+  function graph(el, p, R) {
+    const X = t => 10 + t / LAST * 340, Y = x => 226 - x / FAR * 206, end = ends(p); let s = '';
+    for (let i = 0; i <= FAR; i++) s += `<line x1="10" x2="350" y1="${f(Y(i))}" y2="${f(Y(i))}" stroke="${css('hair')}" stroke-width="1"/>`;
+    let r = R.first; const band = (r, t0, t1) => t1 > t0 ? `<rect x="${f(X(t0))}" y="${f(clamp(Y(r.h + r.w), 6, 240))}" width="${f(X(t1) - X(t0) + .3)}" height="${f(Math.max(1.2, clamp(Y(r.h - r.w), 6, 240) - clamp(Y(r.h + r.w), 6, 240)))}" fill="${css('fg')}" opacity="0.15"/>` : '';
+    let t = 0; for (const e of R.out) { s += band(r, t, e.t); r = e; t = e.t; if (/[UD]/.test(e.k)) s += `<line x1="${f(X(e.t))}" x2="${f(X(e.t))}" y1="246" y2="236" stroke="${css('fg')}" stroke-width="2"/>`; } s += band(r, t, end);
+    s += `<path d="M${p.map(v => f(X(v[0])) + ',' + f(Y(v[1]))).join('L')}" fill="none" stroke="${css('fg')}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${f(X(end))}" cy="${f(Y(p[p.length - 1][1]))}" r="4.5" fill="${css('fg')}"/>`; el.innerHTML = s;
+  }
+  // what is kept: a step across for each read, home's place up; arrows at the flags, dots at the strikes; green where the other record has no such read
+  function kept(el, R, odd, most) {
+    const d = Math.min(12, 330 / Math.max(1, most)), X = i => 14 + d * (i + .5), Y = x => 190 - x / FAR * 174, z = clamp(d * .42, 1.6, 4.6); let s = '', a = '', m = `M${f(X(-.9))},${f(Y(R.first.h))}`;
+    for (let i = 0; i <= FAR; i++) s += `<line x1="10" x2="350" y1="${f(Y(i))}" y2="${f(Y(i))}" stroke="${css('hair')}" stroke-width="1"/>`;
+    R.out.forEach((e, i) => { const x = X(i), y = Y(e.h), c = css(odd[i] ? 'over' : 'fg'); m += `L${f(x)},${f(y)}`; if (/[UD]/.test(e.k)) a += `<circle cx="${f(x)}" cy="${f(y)}" r="${f(z)}" fill="${c}"/>`; else { const u = e.k === '+' ? -1 : 1; a += `<path d="M${f(x)},${f(y + u * z * 1.15)}l${f(z * 1.15)},${f(-u * z * 2)}h${f(-z * 2.3)}z" fill="${c}"/>`; } });
+    el.innerHTML = s + `<path d="${m}" fill="none" stroke="${css('line')}" stroke-width="1.3"/>` + a;
+  }
+  // how wide the places are, over a stop of any length, begun when the train's is, for every clock; each division a sixteenth of the last
+  const strikes = c => (c === 'uneven' ? TICKS : +c ? Array.from({ length: 24 }, (_, i) => (i + 1) * c) : []).map(t => t - STOP).filter(t => t > 0 && t <= 20);
+  let plot = null;
+  function all(W) {
+    const el = $('all'), w = wide(el), H = 226, X = t => 18 + t / 20 * (w - 36), Y = n => 20 + n / 20 * 184; el.setAttribute('viewBox', `0 0 ${w} ${H}`); plot = { X, Y, w, H }; let s = '';
+    for (let n = 0; n <= 20; n += 4) s += `<line x1="18" x2="${w - 18}" y1="${f(Y(n))}" y2="${f(Y(n))}" stroke="${css('hair')}" stroke-width="1"/>`;
+    const line = c => { let d = `M${f(X(0))},${f(Y(0))}`, n = 0; for (const t of strikes(c)) { d += `H${f(X(t))}V${f(Y(++n))}`; if (n >= 20) break; } return d + `H${f(X(20))}`; };
+    const me = c => c === state.clock || (c === 'none' && state.clock === 'wheels');
+    for (const c of CLOCKS.filter(c => c !== 'wheels').sort((a, b) => me(a) - me(b))) s += `<path d="${line(c)}" fill="none" stroke="${css(me(c) ? 'fg' : 'line')}" stroke-width="${me(c) ? 3 : 1.6}" ${c === 'uneven' ? 'stroke-dasharray="5 4"' : ''}/>`;
+    if (state.train !== 'on' && !state.mine) s += `<line x1="${f(X(state.rest))}" x2="${f(X(state.rest))}" y1="14" y2="210" stroke="${css('line')}" stroke-width="1.5" stroke-dasharray="2 4"/>`;
+    for (const [t, v] of longest(W.p, W.A)) if (t <= 20.001) s += `<circle cx="${f(X(t))}" cy="${f(Y(-Math.log2(v)))}" r="4.2" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2.4"/>`;
+    el.innerHTML = s;
+  }
+  let now = null;
+  function draw() {
+    now = work(); track(now); graph($('run'), now.p, now.A); graph($('same'), now.e, now.B);
+    const m = Math.max(27, now.A.out.length, now.B.out.length); kept($('kept0'), now.A, now.pa, m); kept($('kept1'), now.B, now.pb, m); all(now);
+    for (const b of $('segC').children) b.setAttribute('aria-pressed', b.dataset.v === state.clock); for (const b of $('segT').children) if (b.dataset.v) b.setAttribute('aria-pressed', !state.mine && b.dataset.v === state.train);
+  }
+  // ── running ──
+  let raf = 0, was = 0;
+  function tick(n) {
+    raf = 0; if (!state.going) return; const dt = clamp(n - was, 0, 200) / BEAT; was = Math.max(was, n);
+    if (state.mine) { state.t = Math.min(LAST, state.t + dt); hold(); if (state.t >= LAST) stopMine(); }
+    else { state.t += dt; if (state.t >= ends(way())) { state.t = ends(way()); state.going = false; } }
+    draw(); if (state.going) go();
+  }
+  const go = () => { if (!raf) { raf = requestAnimationFrame(tick); } };
+  function play(on = true) { state.mine = null; grab = null; if (on && !calm) { state.t = 0; state.going = true; was = performance.now(); go(); } else { state.t = ends(way()); state.going = false; } draw(); }
+  // ── the visitor drives: time goes on from the first touch, whether the train does or not ──
+  let grab = null;
+  const last = () => state.mine[state.mine.length - 1];
+  function begin() { const x = now ? now.x : 0; state.mine = [[0, x]]; state.t = 0; state.going = true; was = performance.now(); go(); }
+  function hold() { const l = last(); if (l[0] >= state.t) return; const a = state.mine[state.mine.length - 2]; if (a && a[1] === l[1]) l[0] = state.t; else state.mine.push([state.t, l[1]]); }
+  function drive(x) { x = clamp(x, 0, FAR); if (state.t >= LAST || !state.going) return; if (state.t - last()[0] < 1e-6) { if (x !== last()[1]) state.mine.push([last()[0] + 1e-6, x]); } else state.mine.push([state.t, x]); }
+  function stopMine() { state.going = false; grab = null; }
+  const T = $('track'), px = e => { const b = T.getBoundingClientRect(); return (e.clientX - b.left) / b.width * seen.w; };
+  T.addEventListener('pointerdown', e => { const b = T.getBoundingClientRect(); if ((e.clientY - b.top) / b.height > .5) return; if (!state.mine || !state.going) begin(); const x0 = now.x; grab = { id: e.pointerId, d: clamp(seen.X(x0) - px(e), -60, 60) }; try { T.setPointerCapture(e.pointerId); } catch (_) {} e.preventDefault(); });
+  T.addEventListener('pointermove', e => { if (!grab || e.pointerId !== grab.id) return; const n = performance.now(); if (state.going) { state.t = Math.min(LAST, state.t + clamp(n - was, 0, 200) / BEAT); was = Math.max(was, n); } drive((px(e) + grab.d - seen.L) / (seen.X(FAR) - seen.L) * FAR); });
+  for (const n of ['pointerup', 'pointercancel']) T.addEventListener(n, () => { grab = null; });
+  T.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (!d) return; e.preventDefault(); if (!state.mine || !state.going) begin(); hold(); drive(last()[1] + d * .25); draw(); });
+  const redo = on => play(on);
+  $('segC').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; state.clock = b.dataset.v; if (state.mine) draw(); else redo(true); });
+  $('segT').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.v) { state.train = b.dataset.v; state.rest = LONG[state.train]; } redo(true); });
+  function take(c, r) { state.clock = c; if (state.train === 'on') state.train = r > 13 ? 'good' : 'while'; state.rest = clamp(r, 1, 20); if (state.train === 'while' && state.rest > 13) state.train = 'good'; redo(false); }
+  $('all').addEventListener('click', e => {
+    const b = $('all').getBoundingClientRect(), x = (e.clientX - b.left) / b.width * plot.w, y = (e.clientY - b.top) / b.height * plot.H, t = Math.round(clamp((x - 18) / (plot.w - 36) * 20, 1, 20)); let best = null, m = 1e9;
+    for (const c of CLOCKS) { if (c === 'wheels') continue; const n = Math.min(20, strikes(c).filter(v => v <= t).length), d = Math.abs(plot.Y(n) - y); if (d < m) { m = d; best = c; } } take(best, t);
+  });
+  $('all').addEventListener('keydown', e => { const k = e.key, L = CLOCKS.filter(c => c !== 'wheels'), i = Math.max(0, L.indexOf(state.clock === 'wheels' ? 'none' : state.clock)); if (k === 'ArrowUp' || k === 'ArrowDown') take(L[clamp(i + (k === 'ArrowUp' ? 1 : -1), 0, L.length - 1)], state.rest || 1); else if (k === 'ArrowLeft' || k === 'ArrowRight') take(state.clock, state.rest + (k === 'ArrowRight' ? 1 : -1)); else return; e.preventDefault(); });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__stops = { state, way, cut, evenly, reads, parts, longest, work, draw, play, get now() { return now; } };
+  play(q.get('go') !== '0');
+})();
+</script>
+</body>
+</html>
