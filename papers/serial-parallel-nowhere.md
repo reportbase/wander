@@ -14462,6 +14462,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §4 and §5** (27 Dec 2026; Tom, asked whether to read them next: "yes";
+  `plans/physics-cold-2.md`, `runs/physics-cold/second.py`; no ruling). *Reads and Writes in Physics*, lines 519 to
+  874, motion and time and the moving sky, read by a Claude new to it and by the one that keeps the paper; the paper
+  not changed. Forty-six repairs listed, and none needs a ruling. The three that matter most: the loop of two quarter
+  turns and back comes home turned 120° and not 90°; the quasars' excess has been found again by others, and is not
+  seen in two other samples, and the odds against its colour slices are about 0.06 on the errors the run's own check
+  gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
+  the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
+  premise moves; no new number.
 - **R1901 and R1902 recorded, and the physics paper's first 47 repairs made** (27 Dec 2026; Tom, asked whether to make
   them and record both wordings: "yes, make the repairs and record both wordings"; `plans/physics-cold-1.md`). *Reads
   and Writes in Physics*, its opening and §1 to §3: three paragraphs stand before the abstract and the 105 lines of

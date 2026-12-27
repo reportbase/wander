@@ -1,0 +1,114 @@
+
+1. TWO QUARTER TURNS AND BACK ABOUT EACH
+  about h, about v, back about h, back about v: a turn of 120.0000 degrees
+  the paper's own formula, 4 arcsin(sin^2(45) |sin 90|): 120.0000
+  the octant's loop, three quarter turns each about the corner across: 90.0000, its area pi/2
+    turns of  1 degrees: the loop leaves   0.0175; the product of the two, as an area,   0.0175
+    turns of 10 degrees: the loop leaves   1.7409; the product of the two, as an area,   1.7453
+    turns of 45 degrees: the loop leaves  33.6842; the product of the two, as an area,  35.3429
+    turns of 90 degrees: the loop leaves 120.0000; the product of the two, as an area, 141.3717
+
+2. WHAT A BOOST KEEPS OF THE ANGLES BETWEEN STARS (z -> z/k, k = 2, that is 0.6 of light's speed)
+  two stars one degree apart, the first   0.0 from ahead: seen 0.5000 degrees apart
+  two stars one degree apart, the first  45.0 from ahead: seen 0.5632 degrees apart
+  two stars one degree apart, the first  90.0 from ahead: seen 0.8042 degrees apart
+  two stars one degree apart, the first 135.0 from ahead: seen 1.3985 degrees apart
+  two stars one degree apart, the first 179.0 from ahead: seen 1.9998 degrees apart
+  the corner of a small triangle of stars: 64.64332 before, 64.65082 after
+
+3. TIME TO CONTACT, x/xdot
+  from the angle instead of the ratio, at x =  0.01:  1.0001 times the right one
+  from the angle instead of the ratio, at x =  0.50:  1.1591 times the right one
+  from the angle instead of the ratio, at x =  1.00:  1.5708 times the right one
+  from the angle instead of the ratio, at x =  3.00:  4.1635 times the right one
+  from the angle instead of the ratio, at x = 10.00: 14.8584 times the right one
+  a thing at 10 closing at 1 and speeding up by 0.1 a tick a tick: x/xdot says 10; it arrives at 7.321
+  slowing by 0.1 instead: x/xdot says 10 all the same; it stops at 5 and never comes
+
+4. ONE SLOPE COMPOSED WITH ITSELF: which land on the corner or the horizon
+  of the fractions from -3 to 3 with denominators to 12, over 120 steps: ['-1 at step 1', '1 at step 1']
+
+5. THE LIGHT-CONE PAIR UNDER A BOOST THAT IS NOT ALONG THE MOTION (m = 1, p = 1, k = 2)
+  along the motion  E + pc goes from 2.4142 to 1.2071 (over k it would be 1.2071); the product stays 1.0000
+  square to it      E + pc goes from 2.4142 to 3.2255 (over k it would be 1.2071); the product stays 1.0000
+
+6. IS 1/gamma^2 A PRODUCT UNDER COMPOSITION? two speeds of 0.6
+  1/gamma^2 of each 16/25, their product 256/625 = 0.4096; of the composed speed 15/17: 64/289 = 0.2215, the product over (1 + sa)^2 = 1156/625
+
+7. THE TWO SIDES OF THE ENERGY CIRCLE ARE NOT SHARES
+  corner, pc = mc^2  pc/E + mc^2/E = 1.4142; their squares add to 1.0000
+  pc = 3 mc^2/4      pc/E + mc^2/E = 1.4000; their squares add to 1.0000
+
+8. THE WIDTH AND THE FADING (1/(damping)) OF A LINE: a phase fading as exp(-gamma t), gamma = 1
+  the line's half width at half its height 1.0000 = gamma; its full width Gamma 2.0000 = 2 gamma
+  the state empties as the square, exp(-2 gamma t): tau = 1/(2 gamma), and Gamma tau = 1; gamma tau is 1/2
+  sodium: 1/(2 pi 16.237 ns) = 9.8020 MHz, the full width
+  the pion: 6.582e-22 MeV s over a width of 7.80 eV = 8.44e-17 s
+
+9. THE FIVE LINES: how far each is from 1, and together
+  sodium      1.001 +- 0.0025: +0.40 of its errors
+  pion        1.076 +- 0.037: +2.05 of its errors
+  cadmium     1.19 +- 0.1: +1.90 of its errors
+  krypton     1.06 +- 0.14: +0.43 of its errors
+  dysprosium  0.964 +- 0.055: -0.65 of its errors
+  sum of squares 8.60
+
+10. THE QUASAR DIPOLE'S COLOUR SLICES, with the errors the run's own check gives
+  the run's errors from Poisson resampling 0.0017, from leaving out a twelfth of the sky at a time 0.0029: ratio 1.71
+  errors times 1.0: chi^2 16.50 on 2, p = 0.00026
+  errors times 1.7: chi^2 5.71 on 2, p = 0.058
+  brightness slices' speed over the background's: 3.31/1.2336 = 2.68; with the catalogue makers' own recipe 0.01558/5.971/0.0012336 = 2.12
+
+11. A TETRAHEDRON WITH A FRACTION FOR 36V^2 AND NO RATIONAL COORDINATES
+  three edges from one corner, square to each other, of squared lengths 1, 3, 3: 36V^2 = 1*3*3 = 9, its root 3
+  rational coordinates would need the first a rational unit vector, so the other two in a rational plane like the
+  plain one, and 3 = x^2 + y^2 in fractions: X^2 + Y^2 = 3Z^2 in whole numbers with no common factor
+  squares leave [0, 1] on division by 3, so X and Y both divide by 3, then Z too: none. A search to Z = 400: 0
+
+12. THE SMALL LOOP OF BOOSTS LEAVES A BOOST AS WELL AS A TURN
+  angle  60.0, steps   0.1: turn/(e^2 sin) = 1.004593, next coefficient 0.459296 (1/3 + cos/4 = 0.458333); boost left 0.0007519 = 0.7519 e^3
+  angle  60.0, steps  0.01: turn/(e^2 sin) = 1.0000458, next coefficient 0.458343 (1/3 + cos/4 = 0.458333); boost left 7.5e-7 = 0.75 e^3
+  angle  90.0, steps   0.1: turn/(e^2 sin) = 1.0033419, next coefficient 0.334193 (1/3 + cos/4 = 0.333333); boost left 0.0007089 = 0.7089 e^3
+  angle  90.0, steps  0.01: turn/(e^2 sin) = 1.0000333, next coefficient 0.333342 (1/3 + cos/4 = 0.333333); boost left 7.071e-7 = 0.7071 e^3
+  angle 120.0, steps   0.1: turn/(e^2 sin) = 1.0020888, next coefficient 0.208882 (1/3 + cos/4 = 0.208333); boost left 0.0004341 = 0.4341 e^3
+  angle 120.0, steps  0.01: turn/(e^2 sin) = 1.0000208, next coefficient 0.208339 (1/3 + cos/4 = 0.208333); boost left 4.33e-7 = 0.433 e^3
+
+13. HYDROGEN'S 2P INTERVAL
+  Dirac's value for a proton that never moves 10949.66 MHz; measured 10969.045, over it 1.00177
+  the electron's moment adds 2 a_e = 0.002319; the proton's own motion takes off m/M = 0.000545; together 1.00177
+
+14. THE SPEED'S OTHER NAME: asinh(s) against the lay it is compared with, s to 1 and 1 + ln s after
+  s =       0.1: rapidity   0.0998, that lay   0.1000, apart 0.0002 (1 - ln 2 = 0.3069); the read's share arctan 0.0997
+  s =       1.0: rapidity   0.8814, that lay   1.0000, apart 0.1186 (1 - ln 2 = 0.3069); the read's share arctan 0.7854
+  s =      10.0: rapidity   2.9982, that lay   3.3026, apart 0.3044 (1 - ln 2 = 0.3069); the read's share arctan 1.4711
+  s = 1000000.0: rapidity  14.5087, that lay  14.8155, apart 0.3069 (1 - ln 2 = 0.3069); the read's share arctan 1.5708
+
+15. LEEK ET AL.'S SLOPE
+  1.013 +- 0.003 is 4.3 of its errors from 1; the figure's axes, read off a picture, are good to about 1%
+
+16. TWO BOOSTS, tan^2(Omega/2) FOR a = 1/5, b = 2/3
+  the angle between them with cosine 2/3: 20/2401
+  the angle between them with cosine   0: 4/225
+  the angle between them with cosine 1/2: 3/256
+  so the angle has to be said for the figure to follow
+
+17. TWO TURNS OF HALF-SLOPES 2 AND 3/4, axes of cosine 2/3: joined, and gone there and back
+  joined: cos(Theta/2) = 0.000000, a half turn; there and back: 0.680000 = 17/25
+  the two boosts of the same sentence are joined, not taken there and back (part 16)
+
+18. THE PHASE NO PURITY MOVES: at what solid angle? each pure state has half the angle, one plus and one minus
+  pi, a quarter of the sphere : purity 1, 0.5, 0.13 give 90.0 (visibility 1.00), 90.0 (visibility 0.50), 90.0 (visibility 0.13)
+  2 pi, a hemisphere          : purity 1, 0.5, 0.13 give 180.0 (visibility 1.00), 180.0 (visibility 1.00), 180.0 (visibility 1.00)
+
+19. THE LAW EVERY TURN LEAVES ALONE is the Cauchy on both sides of home; one side of it, turned by a slope of 0.7
+  its share past the horizon 0.389; so the even law's median is home, and the corner halves one side of it
+
+20. S2, AGAINST THE PAPER IT IS SET BESIDE
+  distance 8.6/8.32 = 1.034; mass 4.6/4.28 = 1.075, and against its S2 elements 4.6/4.45 = 1.034
+
+21. HOW MUCH TOO LARGE A SPEED THE COUNTS GIVE, read as directions alone
+  the four slices' factors over 2: 2.89, 2.64, 2.70, 3.28 ; the paint's part of each: 0.65, 0.62, 0.63, 0.70
+  against the background's speed itself: 7.4, 9.4, 8.1, 7.8
+
+22. HOW MANY POWERS OF TEN OF TIME
+  from the pion's 8.4e-17 s to sodium's 1.62e-08 s: 8.28

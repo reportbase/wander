@@ -798,6 +798,16 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/physics-cold-2.md`, `runs/physics-cold/second.py` (27 Dec 2026, Tom, asked whether to read them next: "yes"):
+§4 and §5 of *Reads and Writes in Physics* (lines 519 to 874), read as its first part was, by a Claude new to it and by
+the one that keeps the paper. The paper not changed. Forty-six repairs listed and none needs a ruling. The loop of two
+quarter turns and back leaves 120° and not 90°; the quasars' excess has been found again by others and is not seen in
+two other samples, and the odds against its colour slices are about 0.06 on the errors its run's own check gives; the
+phase no purity moves is where the loop encloses a quarter of the sphere; Γ is twice the height of the line's
+standpoint; a boost keeps the shapes of small figures of stars and not how far apart they stand; Liouville's theorem is
+not the sphere's; hydrogen's 1.0018 is the electron's moment less the proton's motion. A wording is drafted for the
+quasars. The check's output is beside it, in under a second (it needs numpy and mpmath).*
+
 *The physics paper's opening and §1 to §3 repaired, R1901 and R1902 (27 Dec 2026, Tom, asked whether to make the 47
 repairs and record both wordings: "yes, make the repairs and record both wordings").*
 `papers/reads-and-writes-physics.md`: before the abstract stand three paragraphs, what is new, letters and words, and
