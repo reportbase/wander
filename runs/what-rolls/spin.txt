@@ -1,0 +1,17 @@
+W1. Even waits: the spin gives a fixed roll, w * dt taken by the half turn; same share as that fixed roll
+   w dt = 90 deg: spinning 0.4915 +- 0.0001, fixed 90 deg 0.4915 +- 0.0001: held
+   w dt = 30 deg: spinning 0.4282 +- 0.0002, fixed 30 deg 0.4281 +- 0.0002: held
+   w dt = 200 deg: spinning 0.2659 +- 0.0004, fixed 20 deg 0.2655 +- 0.0004: held
+W2. Waits at random (exponential), w * mean wait = 4 pi: the roll as if drawn from outside, within 0.01 of 0.3757
+   0.3756 +- 0.0003: held
+W3. Waits even on the mean, a quarter turn long, each off by up to d of itself
+   d = 0.0: 0.4915 +- 0.0001: held
+   d = 0.5: 0.4526 +- 0.0002: held
+   d = 1.0: 0.3761 +- 0.0003: held
+W4. A slow spin, waits at random, w * mean wait = 0.05: under 0.1
+   0.0123 +- 0.0002: held
+W5. The records cannot tell any of these apart: ten acts, a million places, chi2 on 1023 within 843 to 1203
+   even, a quarter               976: held
+   random, 4 pi                  969: held
+   jittered by 1, a quarter      999: held
+   slow, 0.05                   1046: held
