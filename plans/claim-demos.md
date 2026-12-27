@@ -64,6 +64,7 @@ concepts of the papers."):
 | Which way round a read runs is told only between two, by something that is not its own mirror (§5, C5.10 to C5.12, R1770, R1771, R1773) | `which-way-round.html` | yes: a letter that is its own mirror; four places right round |
 | A record tells the order of its acts and nothing of their spacing (§11, C11.4, C11.14, R1788) | `tune-by-order.html` | yes: the wheel taken away; its rounds not counted; the wheel slowing |
 | Packaging adds and the cycle multiplies; two reads go in no order only where their counts share no factor (§15b, C6a.3, R1795) | `two-dials.html` | yes: two counts that share a factor, read in no order; one of the two not looked at |
+| Two turns of space, in the two orders, end apart, and a loop of them comes back turned (§10, C10.10, R1486) | `book-turns.html` | yes: both turns about one line. Two half turns about square lines agree as well |
 
 ## To make, in the order proposed
 
@@ -681,3 +682,25 @@ page is unchanged; its descriptions say so.
 **What it does not show.** The ring. It is flat, near home; on a ring K is never under 2, so a place cannot grow without end. Nor which lean anything in the world has.
 
 **Checked.** At all 84 settings the frame's square was within 0.04 of w²/12 + p w², or of w²/12 and the blur's own square, by the square of a place's width, on one line and by quarter turns; on lines picked against it it is ¼ and p, the worst place a thing can be in, to 0.05. The three crossings above. The ball was in view at each of 60 looks at the fastest growing case. Every button, a press on the last figure and its keys, reduced motion, light and dark, and windows of 1,000, 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 30. A book turned twice (`book-turns.html`)
+
+27 December. Tom, asked whether to build a book turned two ways, one after the other, in either order: "yes, build the book turns". The passage is §10's "Turns of space by their half-slopes" (C10.10; R1486).
+
+**What it shows.** Two books alike, given the same two turns, one in each order, about lines that stay where they are in the room. They end facing differently, and a wedge between them is the one turn from either to the other: for two quarter turns about square lines, 120°. Under each it stands as it was, after one turn and after both.
+
+**The loop.** One book is given the first turn, the second, the first taken back and the second taken back. What it is left with is as large a turn as the two orders are apart, exactly, since the two are one question.
+
+**Small turns.** The same two, halved again and again. The gap goes as the two turns multiplied, so it falls to 0.281, 0.259, 0.252 and 0.251 of the last, toward a quarter.
+
+**What is taken away.** That the two lines differ. About one line the turns are a ring's steps, and they come to the same place in either order at every size.
+
+**Every case.** Every two of the three lines, and every two turns in sixteenths from a half turn one way to a half turn the other. Dark is where the orders agree.
+
+**What it found.** The four corners of that figure are dark: two half turns about lines square to each other come to the same in either order. The passage said that a loop in two planes comes back turned, with no exception. This is classical (the half turns about three square lines, with no turn, are Klein's group of four), and the law for the loop in the same section has it already. It is now said in the passage and in C10.10, with an exact check: over 246,016 pairs of turns about 62 lines the orders agree just for one line, for no turn, and for that one kind of pair (`runs/rgc/two-orders.py`).
+
+**What is put in.** That the book is stiff; that the lines are the room's and are square to each other. By the book's own lines the two orders change places. At the half turn the half-slope has no number, so a turn is held there as a pair, a unit quaternion, as the passage says.
+
+**What it does not show.** Anything turned in a relation space. The turns are the book's, in the room, and the book is a play. Nor why space has three dimensions. Nor lines that are not square to each other: there small turns end less far apart, and two half turns do not agree.
+
+**Checked.** For every two lines and every two turns drawn, 2,601 in all: the gap against matrices worked separately, against the loop's own turn, and against 1 − 2 sin² sin², with the dark cells just where the rule has them. Every button, *Play* stopped part way, the mark dragged from one end to the other, a book dragged, the keys, both grids pressed, taps on a phone's screen, reduced motion, light and dark, and windows of 390 and 320, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

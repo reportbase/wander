@@ -119,6 +119,15 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`book-turns.html`, a book turned twice (27 Dec 2026, Tom, asked whether to build a book turned two ways, one after the
+other, in either order: "yes, build the book turns").* `plans/claim-demos.md`, section 30; §10's "Turns of space by
+their half-slopes", C10.10 (R1486). Two books given the same two turns, one in each order, with a wedge for the one turn
+between them; one book taken round the loop of both turns and both taken back; the two turns halved again and again;
+every two lines and every two turns. Turns are in sixteenths of a whole one, −8 to 8, about `upright`, `across` or
+`toward`, held as unit quaternions. `?first=&second=` a line, `?by=&then=` the turns, `?at=0` to `2` how far through,
+`?go=0`. `window.__book` (`state`, `turn`, `then`, `ends`, `gap`, `loop`, `facing`, `set`). Its exact check is
+`runs/rgc/two-orders.py`. No text on it.
+
 *`two-dials.html`, two dials (27 Dec 2026, Tom, asked whether to build two dials that show the cycle multiplying where
 packaging only adds: "yes").* `plans/claim-demos.md`, section 28; §15b's "Packaging adds and the cycle multiplies",
 C6a.3 (R1795). A big wheel with K₁K₂ places and a hand, and a chain to small wheels with dials of K₁ and K₂. `how` is
