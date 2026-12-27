@@ -182,3 +182,11 @@ for v in (F(1), F(2), F(5), F(20)):
     t1, t2 = tell(off_ * v), tell(off_ / v); print(f'     s = {v}: {deg(t1):+.2f} and {deg(t2):+.2f}, together {deg(rel(t1, t2)):.2f}')
 hoff = sp.solve(sp.Eq((1 - h_**2) / (2 * h_), sp.Rational(*(lambda q: (q.numerator, q.denominator))(rel(tell(off_), tell(off_))))), h_)
 print('   the home that is as far off for two that are level: h =', *hoff, '; for it the two together are the same at every s')
+print('   homes that leave one same pair of kept places, the two changed over between the reads, lie at most this far apart, in places, up to the other end of the same read:', end=' ')
+u = 12; most = []      # u parts to a place; home e parts from the nexus, the first thing at x2/2 parts and at -x2/2 once the two are changed over
+for K in range(2, 9):
+    R = 2 * K * u; H = R // 2; kept = {}
+    for e in range(H):
+        for x2 in range(1, 2 * R, 2): kept.setdefault((((x2 - 2 * e) % (2 * R)) // (2 * u), ((-x2 - 2 * e) % (2 * R)) // (2 * u)), set()).add(e)
+    most.append(max(H - max((b - a) % H or H for a, b in zip(q, q[1:] + q[:1])) for q in map(sorted, kept.values())))
+print(*sorted({F(m, u) for m in most}), 'at every K from 2 to 8, home taken in twelfths of a place, so under one place')

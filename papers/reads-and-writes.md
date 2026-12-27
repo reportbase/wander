@@ -667,10 +667,16 @@ the Cayley transform; what is the series' is the reading (`runs/nexus-facts/chec
 stand one thumb off, one to each side. From a, the nexus and its mirror stand one thumb off in the same way. So each two
 are the nexuses of the other, and relation space prefers neither (R1894). This is the one read that prefers no name.
 Write the names the other way round, and what was a home at a is called a home at b. Only the nexus and its mirror are
-called as they were, and they are one read's two ends. What it costs is the name. With home at a member, home has it.
-With home at the nexus, all that the names change is which way round the ring runs from there, the bit that nothing in a
-cycle gives (R1770, R1897). So from there a read tells how unlike two are, and which is the more only where a way round
-is given from outside. A beam's is the side it is taken from: from behind it, the heavy pan is on the other hand.
+called as they were, and they are one read's two ends. With home at a member, home has the name in it. With home at the
+nexus, all that the names change is which way round the ring runs from there, the bit that nothing in a cycle gives
+(R1770, R1897). So from there a read tells how unlike two are, and which is the more only where a way round is given
+from outside. A beam's is the side it is taken from: from behind it, the heavy pan is on the other hand.
+
+That is no cost that a home at a member escapes. Where the names are not given, an answer is one with what it turns into
+when they are written the other way round. At an even K that leaves half the answers from either home, and the same
+half: how unlike the two are, and whether they are of one sign. (At an odd K one more is left from a, which has a middle
+place on each side of home.) From a the names run through the places, and the read has to be folded over about the nexus
+to be rid of them. From the nexus they are one bit, and the rest is free of them already.
 
 Two answers change places with the home. From a, the side of home says whether a and b are of one sign, and the one edge
 of a K = 2 read says which is the greater. From the nexus the side says which is the greater, and the edge whether they
@@ -686,6 +692,23 @@ other. Those are the nexus and its mirror, as they have to be where changing the
 axes of a symmetric form). It is not said that any read takes home there, nor that it is the better home. Exact
 (`runs/nexus-facts/check.py`, section 10; `plans/nexus-facts.md`). `nexus-home.html` shows the same two things read from
 a and from the nexus. The reading was not found on one short web search.
+
+**How far a home is from the nexus.** Take two reads from one home, the same way round, and between them put the two
+things in each other's place. The first tells s and the second 1/s. From the nexus these are one slope with its sign
+turned, and related together (s ⊕ t, below) they leave nothing, whatever the two things are. From any other home, h as
+told from a, they leave (1 − h²)/2h, again whatever the two things are. That is twice the gap from the home to the
+nexus. Only from the nexus and from what lies across from it, one read's two ends, do they leave nothing. So a home can
+be told against *equal*, with no size known and nothing ever level. One read cannot tell it. It takes two, kept
+together, and at K they tell it to within one place.
+
+It is not the same as writing the names the other way round. The names take the home with them, and nothing is learnt by
+changing them. Here the home stays, and the things change places. So it holds only where two things can be put in each
+other's place, as two loads on a beam can. A fault that goes with one of the things, wherever that is put, is not told.
+And a home a step off is not the only fault there is. Where one side counts l times, so that a name is preferred, they
+leave s(l² − 1)/(l(1 + s²)) from the nexus. That is greatest where the two are level, and falls as they grow unlike. So
+one pair cannot tell the two faults apart, and a second pair, less alike, can. Exact (`runs/nexus-facts/check.py`,
+section 11), and old: weighers know it as Gauss's double weighing (the name from one web search, no source opened). The
+reading was not searched for.
 
 **Four ways two parts fill a whole.** The chord, a + b = 1, is how two parts stand end to end, and it is the relation
 space's own frame. Three other forms are set by other ways of standing: the arc, a² + b² = 1, for one thing's two legs

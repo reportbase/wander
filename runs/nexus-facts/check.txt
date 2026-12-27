@@ -76,3 +76,4 @@
      s = 5: +34.22 and -33.14, together 1.08
      s = 20: +42.27 and -41.99, together 0.28
    the home that is as far off for two that are level: h = 20/21 ; for it the two together are the same at every s
+   homes that leave one same pair of kept places, the two changed over between the reads, lie at most this far apart, in places, up to the other end of the same read: 5/6 at every K from 2 to 8, home taken in twelfths of a place, so under one place

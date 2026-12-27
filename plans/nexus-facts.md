@@ -161,12 +161,13 @@ vantage's words tan 2θ). It is what the two shapes are that is said here, and n
 **The names taken off, and the two changed over**, worked out for essay 72 the same day (section 11 of the check). With
 the names not given, an answer is one with what it turns into when they are changed over. At an even K that leaves half
 the answers from either home, and the same half, so home at the nexus costs nothing that home at a does not: it puts the
-names in one bit and leaves the rest free of them. "What it costs is the name", above and in §2, reads as if home at a
-paid nothing. And of two reads kept, the two changed over between them, home at h, what they tell related together is (1 − h²)/2h,
-whatever s is: twice the way from home to the nexus, and nothing from the nexus itself. So a home can be checked against
-*equal* with no size known, where the two can be put in each other's place (Gauss's double weighing). A name counted l
-times leaves s(l² − 1)/(l(1 + s²)) instead, which falls as the two grow unlike, so one pair cannot tell the one fault
-from the other and a second pair, less alike, can.
+names in one bit and leaves the rest free of them. "What it costs is the name", above, reads as if home at a paid
+nothing. And of two reads kept, the two changed over between them, home at h, what they tell related together is (1 −
+h²)/2h, whatever s is: twice the way from home to the nexus, and nothing from the nexus or its mirror alone. Kept at K
+they tell the home to within one place. So a home can be checked against *equal* with no size known, where the two can
+be put in each other's place (Gauss's double weighing). A name counted l times leaves s(l² − 1)/(l(1 + s²)) instead,
+which falls as the two grow unlike, so one pair cannot tell the one fault from the other and a second pair, less alike,
+can.
 
 **What this does not show.** That a read ever does take home there: which place is home is the orientation's, and a
 cycle comes to the nexus only as its writes bring it. Nor that a home there is better. It says level where a member's,
@@ -189,5 +190,6 @@ use to tell a side and how far (a radar that compares two beams), and did not fi
 
 Four passages, 27 December 2026: §2 "Two facts at one place", "Comparing is the ratio told from the nexus" and "The
 nexus with three", and §5a "A plate for three", with claims C2.38, C2.39, C2.40 and C5a.11. A fifth the same day (Tom:
-"yes"), §2 "A read whose home is the nexus", claim C2.43, shown by `nexus-home.html`. Left out of it: the knot, the pieces of Part III where ab
-turns up again, and what is open. No ruling is recorded.
+"yes"), §2 "A read whose home is the nexus", claim C2.43, shown by `nexus-home.html`. A sixth the same day (Tom: "yes"),
+§2 "How far a home is from the nexus", claim C2.47, with the line on what a home at the nexus costs put right. Left out
+of it: the knot, the pieces of Part III where ab turns up again, and what is open. No ruling is recorded.

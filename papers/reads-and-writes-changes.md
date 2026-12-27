@@ -2072,6 +2072,14 @@ nothing in relation space sets that (R1783), and that it is put in too. The page
 nothing said it. A cold reader found it missing. §10, "What sets the place across", names it as the rule the first
 page puts in. The state page and C0.4 follow. It is said and not new: no figure is changed.*
 
+*27 December 2026, and after that: what a home at the nexus costs, and how a home is told against it (Tom, asked whether
+to add the two facts to section 2 and correct its line on the cost: "yes"; found in writing essay 72). §2's "A read
+whose home is the nexus" said "What it costs is the name", as if a home at a paid nothing. It now says that the same
+half of the answers is left from either home when the names are not given, and that the nexus only puts the names in one
+bit. New passage "How far a home is from the nexus": two reads, the two things put in each other's place between them,
+leave twice the gap from the home to the nexus. C2.43 is added to and C2.47 is new, both on section 11 of
+`runs/nexus-facts/check.py`. No premise is moved and no ruling is recorded.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
