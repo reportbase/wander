@@ -2163,6 +2163,12 @@ passage, "Why one number should tell it", after "One number". New claim C2.49, n
 asked whether to build two dials that show the cycle multiplying where packaging only adds: "yes"). The passage names
 it. Nothing else in the paper is changed.*
 
+*27 December 2026, the same day: two lines of §13 follow the physics paper's §6.4.2 (`plans/physics-cold-5.md`, its rows
+21 and 24). What is 17.8σ off is the double pulsar's advance worked without the delay's term, which belongs to the
+harmonic coordinates used, and not a sum "at the moment rather than on arrival". And spin 1 is cancelled by four
+directions at the least and spin 2 by twelve, of which the tetrahedron's and the icosahedron's are the fewest and not
+the only ones. No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -2339,3 +2345,20 @@ vantages, back to back (R1774), a thing has no heat of its own (R1234), a read i
 told once. Letters are said, and those used twice are changed. What failed in RWC, CLK, CLM, GRV and TCK is said in
 words. The two dead pointers to the runs file, in "Code and data" and under BLS, are put right, eight references are
 added, and §12.2 says what the figure-eight is. No run's verdict is changed.*
+
+*27 December 2026: §6.4.2 read cold and its 49 repairs made (Tom, asked whether to make them, with the cut in §13.4:
+"yes"; `plans/physics-cold-5.md`). Put right: the double pulsar does not show that a payload is summed as it arrives,
+since the term for the delay is the harmonic coordinates' and the same motion comes in the standard post-Newtonian ones
+with every sum taken at one moment; what Cassini's link chooses, for a mass at rest, is the rule from the sum to the
+metric and not the paint; a ball's radius takes two strengths, one inside it and one outside; the sum for the field
+weighs each length of a column by its distance, where the sum for the pull does not; the misses where one Cauchy reads
+another are a made case's each, and as whole vectors 100% and 109%, where the paper had the largest part's 82% and 96%;
+the flux outward is −4π times the mass; the 2π in the orbit's 6π is the turn, and the 3 the law's; spin 1 and spin 2
+need four and twelve faces at the least; a spin carrying the pull would weigh nothing one way and double the other; and
+the lens's longer path is what is never less than Shapiro's delay. Conditions put back: a column alike all round, two
+masses at rest and the line between them, a mass at rest for the moment, a circle and a frame that turns, one density or
+the masses kept, and both bounds at two errors. In step with later rulings: a look is one vantage's reads taken together
+(R1772), a read is laid on its map (R1881), the direction faced is no facing (R1744), and a pull has no "take" (R1632).
+Letters are said, and those used for several things are changed. The passage on fingers is folded into the one before
+it. §13.4 keeps what each route needs and the runs that go one hemisphere at a time, and points to §6.4.2 for the
+figures. Three references are added, and "Code and data" has the section's plans. No run's verdict is changed.*

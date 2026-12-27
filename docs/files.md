@@ -960,6 +960,13 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §6.4.2 repaired (27 Dec 2026, Tom, asked whether to make the repairs, with the cut in §13.4: "yes";
+no new rule).* `papers/reads-and-writes-physics.md`: §6.4.2 is written anew with all forty-nine, its table redrawn, and
+§13.4's "Gravity, reproduced" is cut to what each route needs and to the three runs told nowhere else, with the figures
+in §6.4.2. *Reads and Writes* §13, essays 6 and 33, `papers/physics.md` and the plans of TWB, TWP, CRC and FRS have the
+lines that go with them. What was done otherwise than listed is in `plans/physics-cold-5.md`, "What was done". The rest
+of the paper, from §6.4.3, is still to be read.
+
 *`plans/physics-cold-5.md`, `runs/physics-cold/fifth.py` (27 Dec 2026, Tom, asked whether to read it next: "yes"; no
 ruling):* the fifth part of the cold reading of *Reads and Writes in Physics*, its §6.4.2, read geometry reading gravity
 and the two densities. Forty-nine repairs, with drafts for seven passages. The script's twenty-one parts work out what

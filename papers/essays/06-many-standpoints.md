@@ -487,10 +487,11 @@ astronomical unit is the bridge that makes V known, and with it the classical fo
 precision the unit and the parallax are known (§1.3).
 
 Gravity sorts the same way when its directions are read from many places (GDI, exact; essay 33 §14). Plumb lines at two
-places point to a ball's centre and never give its radius; a ratio of pull strengths inside it does, in counted steps. A
-lens's two images place the lens, unseen, by their directions and brightness ratio; the ring is the geometric mean of
-their distances. A pair in orbit gives its mass ratio and places from six directions. In each, directions give places
-and ratios give sizes in steps; a mass needs an amount carried in, as a size in metres does.
+places point to a ball's centre and never give its radius; the ratio of two strengths does, one inside it and one
+outside, in counted steps. A lens's two images place the lens, unseen, by their directions and brightness ratio; the
+ring is the geometric mean of their distances. A pair in orbit gives its mass ratio and places from six directions. In
+each, directions give places and ratios give sizes in steps; a mass needs an amount carried in, as a size in metres
+does.
 
 ---
 

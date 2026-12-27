@@ -5192,13 +5192,14 @@ The passages sit in four homes (R1485; physics §6.4.1–6.4.4):
 - *The first nonlinear order.* GR's source gives the post-Newtonian β = 1 and Mercury's 42.98″ a century, 0.5σ from the
   ephemerides' β − 1 = (−4.1 ± 7.8)·10⁻⁵, where field energy read as mass gives β = −1/4, 16,000σ off (PRH; Gupta 1954,
   Deser 1970). The Einstein–Infeld–Hoffmann acceleration comes out exactly and the double pulsar's periastron advance at
-  16.918 ± 0.039° a year against 16.899323(13) measured, 0.49σ; without the momentum paint it is 5.65 (865σ off), summed
-  at the moment rather than on arrival 17.62 (17.8σ off) (TWB; Kidder 1995; Kramer et al. 2021). Both used the
-  whole-sphere Green's function; the same orders come out of two pivots' reads in slopes, β = 1 and 42.980577″ with no π
-  in the result, each pivot's π/4 cancelling in the sum (PSL), and TWB's paints by two pivots to 10⁻⁴⁰, the double
-  pulsar again at +0.49σ (TWP): two routes, one answer (R1651). Radiation by the read route gives Peters and Mathews'
-  f(e) exactly, B1913+16 at 0.99829 of it (−1.0σ) and the double pulsar at 0.999977 (−0.4σ) (GWR). Both roads stop where
-  the tensor and the second-order source are put in rather than derived, short of strong fields.
+  16.918 ± 0.039° a year against 16.899323(13) measured, 0.49σ; without the momentum paint it is 5.65 (865σ off),
+  without the delay's term, which belongs to the harmonic coordinates used, 17.62 (17.8σ off) (TWB; Kidder 1995; Kramer
+  et al. 2021). Both used the whole-sphere Green's function; the same orders come out of two pivots' reads in slopes,
+  β = 1 and 42.980577″ with no π in the result, each pivot's π/4 cancelling in the sum (PSL), and TWB's paints by two
+  pivots to 10⁻⁴⁰, the double pulsar again at +0.49σ (TWP): two routes, one answer (R1651). Radiation by the read route
+  gives Peters and Mathews' f(e) exactly, B1913+16 at 0.99829 of it (−1.0σ) and the double pulsar at 0.999977 (−0.4σ)
+  (GWR). Both roads stop where the tensor and the second-order source are put in rather than derived, short of strong
+  fields.
 - *Bookkeeping and measured ground.* Overlapping Cauchys pulled apart, each a standpoint m + iγ, the difficulty a
   function of their half-plane distance alone where the noise is the paint's own count, and with the same noise in every
   channel parting from that by 20% to 29% (SEP); a row of stations' twin x/sin x (ACS); past the corner a read cannot
@@ -5226,11 +5227,11 @@ them together, so this is not yet the dual vantage, which declares that the 1 is
 constant; then ∫ P(u) u dΩ = ∫ ρ (x − p)/|x − p|³ dV, mass giving Newton and energy and momentum linearized GR. A sum of
 contributions is never a write.
 
-By Funk–Hecke, W cancels iff Σᵢ Y_ℓ(nᵢ) = 0 for every ℓ ≥ 1 with a nonzero coefficient: the spin-j face ((1 +
-x)/2)^(2j) cancels exactly on a spherical 2j-design (Delsarte, Goethals and Seidel 1977), spin ½ on any balanced set,
-spin 1 the tetrahedron, spin 2 the icosahedron, spin 3 none of the regular solids; Lambert's max(0, x) never cancels
-on a finite set (spread 0.34, 0.16, 0.091 on the tetrahedron, icosahedron, dodecahedron) (QFC, RAD; the three-case
-statement assembled, not found).
+By Funk–Hecke, W cancels iff Σᵢ Y_ℓ(nᵢ) = 0 for every ℓ ≥ 1 with a nonzero coefficient: the spin-j face ((1 + x)/2)^(2j)
+cancels exactly on a spherical 2j-design (Delsarte, Goethals and Seidel 1977), spin ½ on any set whose directions add to
+nought, spin 1 on four directions at the least, the tetrahedron's, spin 2 on twelve, the icosahedron's, spin 3 on none
+of the regular solids; Lambert's max(0, x) never cancels on a finite set (spread 0.34, 0.16, 0.091 on the tetrahedron,
+icosahedron, dodecahedron) (QFC, RAD; the three-case statement assembled, not found).
 
 Measured: a spin face carrying the pull is excluded by 19 to 21 orders of magnitude (Heckel et al. 2008; Venema et al.
 1992), and the random residue per thing is under 0.14 (MICROSCOPE), the prediction of under 0.1 killed (FRS).
