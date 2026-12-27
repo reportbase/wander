@@ -2188,6 +2188,13 @@ said there and in C10.10, with an exact check, `runs/rgc/two-orders.py`: 246,016
 *27 December 2026, the same day: the first page's paragraph on an answer that leans says what running away is said of,
 the mean of the squares over many runs (Tom: "yes, add the sentence to the first page"). No premise is moved.*
 
+*27 December 2026, the same day: `spinner.html` for §2's "There is no mean", C2.6, and §6's "The median is the read's,
+the mean the dual vantage's", C6.4 (Tom, asked whether to build a spinner and a long wall, where the middle mark settles
+and the average never does: "yes, build the spinner"). §2 gains a passage that names it: the average of any number of
+marks falls just as one does; on a line that is cut there is an average, and of how far out it says where the line was
+cut; cut nearer than about 3.4 thumbs the average is the better of the two. All classical, with a check,
+`runs/no-mean/check.py`. No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
