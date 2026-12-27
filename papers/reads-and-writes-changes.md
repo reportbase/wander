@@ -2150,6 +2150,10 @@ Each passage names its page. "Closing agrees" and C2.3 say as well that on a tri
 places meet just where the product of the thumbs is 1, which is Ceva's theorem (section 8 of
 `runs/closing-thumb/check.py`, exact). No premise is moved.*
 
+*27 December 2026, the same day: what a leaning read misses is ruled (Tom: "yes. help me understand"; R1914). One
+sentence is added to the first page's paragraph on an answer that leans, and §5 now says that the condition is enough
+and not always needed. No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

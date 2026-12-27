@@ -73,3 +73,11 @@ By places F of a step it is 4/F² − 3 times the loss: 13 times by the half. It
   (`plans/leaning-k.md`).
 - That lumping and noise add is ordinary (Bennett 1948, Widrow 1956). The condition said by the two losses was not
   searched for.
+
+## Ruled, 27 December 2026 (R1914; Tom: "yes.   help me understand")
+
+*What a leaning read misses is the quantization loss and the lean's own part together, and by places as wide as home's
+last step home cannot run away, on any line, while the lean's part is the smaller.*
+
+It is enough and not always needed: a lean with a width of its own misses more than the loss, and home does not run
+away.

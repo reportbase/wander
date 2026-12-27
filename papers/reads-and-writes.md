@@ -190,12 +190,13 @@ and the next places"). If it has a width of its own, the places stop narrowing w
 lean, and home still cannot run away. If it goes with the places, the place next door being kept as often however
 narrow they are, the clause still serves while that is in up to about half the reads, and past that home can run away.
 That is on one line. Where the line turns there is less room: about two reads in five by quarter turns, and one in
-twelve where the lines may lie anyhow. By places half as wide as the step, any chance of it is taken (R1912). Some
-leans no narrowing mends. Where K stays at 2, and a read tells only which side of home a thing is on, one step as
-large as the spread of the thing's moves still serves, and for a thing that holds still the steps have to shrink more
-slowly than by halves. Sharpness is a limit. It is wanted only where every read of a thing that holds still is to
-leave all its bits, and by the stretch (the next paragraph). An answer that leans tells such a thing without end as
-well, more slowly.
+twelve where the lines may lie anyhow. By places half as wide as the step, any chance of it is taken (R1912). What a
+leaning read misses is the quantization loss and the lean's own part together, and by places as wide as home's last
+step home cannot run away, on any line, while the lean's part is the smaller (R1914). Some leans no narrowing mends.
+Where K stays at 2, and a read tells only which side of home a thing is on, one step as large as the spread of the
+thing's moves still serves, and for a thing that holds still the steps have to shrink more slowly than by halves.
+Sharpness is a limit. It is wanted only where every read of a thing that holds still is to leave all its bits, and by
+the stretch (the next paragraph). An answer that leans tells such a thing without end as well, more slowly.
 
 *The stretch in place of the step.* The last kept place can be laid over the whole again, the *handover*, and each
 read then leaves log₂ K bits. The places before it can be dropped. This needs a stretch, which no move is, and of a
@@ -2853,19 +2854,21 @@ most often, 0.6 of a step is narrow enough. A lean with a width of its own canno
 (exact). The loss, the least a read misses, stays about a tenth of the whole move while the lean is small, 0.116 of it
 with next door kept once in twenty (computed; `runs/lean-turned/check.py`; `plans/lean-turned.md`).
 
-*What a leaning read misses* is two parts. Let the lean be alike at every place and to either side, and the thing as
-likely anywhere. A read then keeps what a sharp one keeps, sinc²(π/2K), times the square of the mean of cos(jπ/K), j
-being how many places over the kept one is (exact). The first is the stage's and the second the lean's. For a fine
-read what they miss adds: w²/12, the quantization loss, and q²w², q² being the mean square of the fault in places. In
-the cycle the two together are just how far off home is after a read, by the mean of the squares, within three in a
-hundred (computed). With next door kept once in twenty, by places as wide as the step and by quarter turns, they are
-0.116 and 0.070 of the whole move, 0.186 in all, where a sharp answer misses 0.101. By the half it is 0.036 in all. A
-lean with a width of its own misses its own square, whatever the places are, so there narrower ones bring little.
+*What a leaning read misses* is two parts (R1914). Let the lean be alike at every place and to either side, and the
+thing as likely anywhere. A read then keeps what a sharp one keeps, sinc²(π/2K), times the square of the mean of
+cos(jπ/K), j being how many places over the kept one is (exact). The first is the stage's and the second the lean's.
+For a fine read what they miss adds: w²/12, the quantization loss, and q²w², q² being the mean square of the fault in
+places. In the cycle the two together are just how far off home is after a read, by the mean of the squares, within
+three in a hundred (computed). With next door kept once in twenty, by places as wide as the step and by quarter turns,
+they are 0.116 and 0.070 of the whole move, 0.186 in all, where a sharp answer misses 0.101. By the half it is 0.036
+in all. A lean with a width of its own misses its own square, whatever the places are, so there narrower ones bring
+little.
 
 So the condition can be said by what is missed (exact, for small places). By places as wide as home's last step, home
-cannot run away on any lines while the lean misses less than the quantization loss. By the half the lean may miss 13
-times as much as the loss there. The two parts are ordinary (Bennett 1948; Widrow 1956), and the condition said so was
-not searched for (`runs/lean-loss/check.py`; `plans/lean-loss.md`).
+cannot run away on any lines while the lean misses less than the quantization loss. It is enough and not always
+needed: a lean with a width of its own misses more than that, and home does not run away. By the half the lean may
+miss 13 times as much as the loss there. The two parts are ordinary (Bennett 1948; Widrow 1956), and the condition
+said so was not searched for (`runs/lean-loss/check.py`; `plans/lean-loss.md`).
 
 *What no part mends.* One answer in ten kept anywhere on the ring sends home that far off each time, at any part. A
 lean that falls off only as the inverse square of the distance, counted in places, has no mean square but the ring's,
