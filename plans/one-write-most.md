@@ -48,7 +48,9 @@ is then the write with a most, the thing having moved up to w/2 more than it did
 world has a most to its K or goes so. Whether the rule was stated before was not looked up; a coder that goes from
 places to a growing step is an ordinary thought. No new number (R1698).
 
-## A wording for the first page, not made
+## The wording on the first page
+
+(Put in the same day; Tom: "yes, put them on the first page".)
 
 In "Where K is not free to grow", after "the loss stops at the quantization loss of that most": "Home goes under that
 if it steps by shares, and not to the middle, once its step is down to the narrowest place and the place kept is

@@ -2304,6 +2304,10 @@ gains a paragraph that gives its case, dots on a globe, and one thing more: a sp
 time and each of three the most a third of it, and still not be even. C10.3 has one more check, `runs/swp/globe.py`. No
 ruling is made and no premise is moved.*
 
+*27 December 2026, the same day: the first page says, where K has a most, that home goes under the floor by steps of
+shares, the two shares put in, and the table's row says one rule goes from the one way to the other (Tom: "yes, put
+them on the first page"). No premise is changed.*
+
 *27 December 2026, the same day: one figure in §13 (Tom, of the physics paper's §6.5 to §6.8: "yes, make the 45 repairs
 and record the ruling"; `plans/physics-cold-8.md`). Gold's counts lie within 0.89 to 1.28 of Rutherford's law, where the
 paper had 0.90 to 1.29. No claim changes.*
