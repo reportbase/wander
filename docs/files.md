@@ -445,7 +445,9 @@ by R1866's rule with A's leavings its beats. Exact in fractions: a still A told 
 resting leaves the same record; B with no beat of its own leaves k + 1 times by 2ᵏ, so A is told as the log of B's
 distance. By chance, 100 paths: B's rate with K held, about 0.83 a unit; A's home within a place and its places within
 six times the most covered between beats, under each the other's beat and either resting nine units in ten. Asks what in
-the framing can be a beat, never what in the world gives one. Plan merged before the run.
+the framing can be a beat, never what in the world gives one. Run the same day ("Run the check"): all held, no kill met;
+each the other's beat gave beats bunched, 8.48 a unit, and a loss twenty times that of even beats at the same rate.
+Output in `check.txt`, about 16 seconds.
 
 *`runs/beat-across/beat.py`, when the thing's own moves bring the reads, does that beat set the place across (27 Dec
 2026, Tom: "Back to the cycle", then "Yes" to the plan and "yes" to the run):* `runs/what-rolls/spin.py`'s act, the
