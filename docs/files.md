@@ -4,6 +4,15 @@ joining passages that say a thing twice (the largest, one passage for the four o
 shortening side results. The passages on whole numbers could go to §6a, which saves nothing in Part I. Each has what points to it and
 its claim rows. A list for Tom to choose from: the paper is unchanged, and there is no new rule.*
 
+*`plans/nexus-facts.md`, `runs/nexus-facts/check.py` (27 Dec 2026, Tom: "Gather the nexus facts"):* everything *Reads
+and Writes* says the nexus does, side by side, and what each follows from. Two facts and one use: *equal* (the swap
+leaves it), *half way* (from home to what lies across), and *as a home*, where difference over total is the ratio told
+from it and the chord is what is seen from there, for the Cauchy alone among the laws that recombine a and b. For a pair
+the two facts are one place because neither name is preferred, which is why a balance's tip and a read's bit agree. With
+three members equal and comparing go on (the shares are the slopes told from a = b = c) and half way stops; a plate with
+a weight at each corner, held at one point, tells three at once, as §5a's plank tells two. Exact, classical, not
+searched; the paper is not changed.
+
 *`runs/slope-and-swing/check.py` (27 Dec 2026, Tom: "Contrast and compare swings and geometry as types of relation
 spaces"):* the check under §1's "A slope and a swing, side by side" (C1.12). By symbols, a slope tilted on and a swing
 let go from a top put two ways of standing together by one rule, with the slope's length and the swing's width and pace

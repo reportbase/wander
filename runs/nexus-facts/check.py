@@ -1,0 +1,117 @@
+"""What the nexus does, and which of it is one fact (plans/nexus-facts.md, 27 Dec 2026). Exact, by symbols and in
+fractions, but where a line says "computed". Every piece is classical; this shows which statements go together and is
+evidence of nothing about the world. Run: python3 -I runs/nexus-facts/check.py"""
+from fractions import Fraction as F
+from itertools import permutations
+from math import acos, atan, log, pi, sqrt
+import sympy as sp
+from mpmath import mp, mpf, ellipfun, ellipk, findroot
+
+s, t = sp.symbols('s t', positive=True)
+al = sp.symbols('alpha', real=True)
+
+print('1. Two facts, "the swap leaves it" and "half way", and the laws under which they are one place')
+# laws by which a and b recombine and home and the horizon are the ends: s + t = (s + t + alpha s t)/(1 - s t)
+rel = lambda x, y, A=al: (x + y + A * x * y) / (1 - x * y)
+mid = sp.solve(sp.denom(sp.together(rel(s, s))), s)
+print('   overlap alpha, any: twice the place is the horizon at s =', mid, '; the swap s -> 1/s leaves s =',
+      sp.solve(sp.Eq(1 / s, s), s))
+T = sp.symbols('T', positive=True)
+relT = lambda x, y: (x + y) / (1 - x * y / T**2)
+print('   one a counted as T b  : twice the place is the horizon at s =', sp.solve(sp.denom(sp.together(relT(s, s))), s),
+      '; the swap leaves s =', sp.solve(sp.Eq(1 / s, s), s), ': one place only if T = 1')
+
+print('2. The nexus as home: what a ratio s is, told from there')
+inv = sp.solve(sp.numer(sp.together(rel(s, t))), t)[0]            # what undoes s
+back = sp.simplify(rel(s, inv.subs(s, 1)))
+print('   with overlap alpha    :', sp.factor(back))
+print('   difference over total : (s - 1)/(s + 1), the same only at alpha =',
+      sp.solve(sp.numer(sp.together(back - (s - 1) / (s + 1))), al))
+swapped = sp.together(back + back.subs(s, 1 / s))
+print('   swapping the names only turns its sign, only at alpha =',
+      sorted(set(sp.solve(sp.numer(swapped), al)), key=str))
+for v in (F(1, 3), F(3), F(5, 7)):
+    b, a = v / (1 + v), 1 / (1 + v)
+    assert (v - 1) / (1 + v) == b - a
+print('   at alpha = 0 it is b - a on the chord a + b = 1, in fractions (1/3 gives -1/2, 3 gives 1/2)')
+mp.dps = 25
+Q = ellipk(mpf(1) / 2); h = lambda w: ellipfun('cn')(w, m=mpf(1) / 2); S = lambda w: h(Q - w) / h(w)
+w = findroot(lambda z: S(z) - 3, Q * mpf('.7'))
+print('   the lemniscate rule, which does not recombine a and b: s = 3 told from its nexus is',
+      mp.nstr(S(w - Q / 2), 6), 'and not 1/2; the swap still only turns the sign:',
+      mp.nstr(S((Q - w) - Q / 2), 6), '(computed)')
+
+print('3. The chord is how the relation space looks from the nexus')
+x = sp.symbols('x', real=True)
+a, b = (1 - x) / 2, (1 + x) / 2
+print('   density per unit of share 1/(a^2 + b^2) =', sp.factor(sp.simplify(1 / (a**2 + b**2))),
+      ', x = b - a : the Cauchy with its home at the nexus, 2 there and 1 at each end')
+
+print('4. Total and difference')
+A, B = sp.symbols('A B', real=True)
+z = sp.expand((A + sp.I * B) * (1 - sp.I))
+one = (sp.re(z), sp.im(z)); two = sp.expand(z * (1 - sp.I))
+print('   (a, b) told from the nexus: (', one[0], ',', one[1], '), its norm',
+      sp.factor(sp.expand(one[0]**2 + one[1]**2)))
+print('   told so twice             : (', sp.re(two), ',', sp.im(two), '), the pair again, a quarter turn on, times 2')
+
+print('5. Where a change of ratio crosses the most of the weight')
+for n in (2, 3, 4):
+    v = sp.symbols('v1:%d' % n, positive=True)
+    f = sp.prod(v) / (1 + sum(q**2 for q in v))**sp.Rational(n, 2)
+    g = [sp.simplify(sp.diff(sp.log(f), q).subs({r: 1 for r in v})) for q in v]
+    H = sp.hessian(sp.log(f).subs({q: sp.exp(q) for q in v}), v).subs({q: 0 for q in v})
+    print('  ', n, 'members: per change of the logs of the ratios the weight is the members multiplied together,',
+          'level where all are equal:', all(q == 0 for q in g), ', and greatest there:', H.is_negative_definite)
+
+print('6. Three members, from the place where all are equal')
+p = sp.Matrix(sp.symbols('a b c', positive=True)); one3 = sp.Matrix([1, 1, 1]) / sp.sqrt(3)
+off = p / p.dot(one3) - one3
+share = p / sum(p)
+print('   the slopes from the triple nexus are sqrt(3) (share - 1/3):',
+      sp.simplify(off - sp.sqrt(3) * (share - sp.ones(3, 1) / 3)) == sp.zeros(3, 1))
+def slope(u, v):
+    u, v = sp.Matrix(u), sp.Matrix(v); d = u.dot(v)
+    return sp.sqrt(sp.Rational(u.dot(u) * v.dot(v), d**2) - 1)
+print('   it stands at slope', slope((1, 0, 0), (1, 1, 1)), 'from each member and',
+      slope((0, 1, 1), (1, 1, 1)), 'from the nexus of the other two; multiplied they are 1, so those two lie across')
+print('   read from a member the way to it holds', round(acos(1 / sqrt(3)) / (pi / 2), 6), 'of the weight, not half')
+print('   the renaming a to b to c leaves, with none negative, only a = b = c:',
+      [list(v.T) for v in sp.Matrix([[0, 0, 1], [1, 0, 0], [0, 1, 0]]).eigenvects()[0][2]]
+      if sp.Matrix([[0, 0, 1], [1, 0, 0], [0, 1, 0]]).eigenvects()[0][0] == 1 else '')
+print('   the three lines a = b, b = c, a = c cut the triangle into', len(list(permutations('abc'))),
+      'alike pieces, one for each order of a, b and c')
+seen = {(u > v, v > w_, w_ > u) for u, v, w_ in permutations((1, 2, 3))}
+print('   so three reads at K = 2, one to a pair, leave', len(seen), 'answers of', 2**3,
+      ': round in a ring, a over b over c over a, cannot be')
+
+print('7. A plate with a weight at each corner, held at one point; and three pulls on one knot')
+A3, B3, C3, x3, y3 = sp.symbols('A B C x y', positive=True)
+corners = [sp.Matrix(q) for q in ((0, 0), (1, 0), (sp.Rational(1, 2), sp.sqrt(3) / 2))]
+tip = sum((m * (q - sp.Matrix([x3, y3])) for m, q in zip((A3, B3, C3), corners)), sp.zeros(2, 1))
+at = sp.solve(list(tip), [x3, y3], dict=True)[0]
+sh = [m / (A3 + B3 + C3) for m in (A3, B3, C3)]
+want = sum((m * q for m, q in zip(sh, corners)), sp.zeros(2, 1))
+print('   the plate tips no way at one point only, the shares laid on it:',
+      sp.simplify(sp.Matrix([at[x3], at[y3]]) - want) == sp.zeros(2, 1),
+      '; the same at ten times the size:', all(sp.simplify(at[q].subs({A3: 10 * A3, B3: 10 * B3, C3: 10 * C3},
+                                               simultaneous=True) - at[q]) == 0 for q in (x3, y3)),
+      '; all equal, the middle:', [at[q].subs({A3: 1, B3: 1, C3: 1}) for q in (x3, y3)])
+def told(p_, q_, r_):                       # the knot at rest: the pulls close into a triangle, its corners tell them
+    ang = lambda o, u, v: acos((u * u + v * v - o * o) / (2 * u * v))
+    return [pi - ang(p_, q_, r_), pi - ang(q_, p_, r_), pi - ang(r_, p_, q_)]
+for p3 in ((1, 1, 1), (5, 5, 5), (3, 4, 5), (6, 8, 10)):
+    print('   pulls', p3, ': the angles between the other two strings, in degrees', [round(v * 180 / pi, 3) for v in told(*p3)])
+def solid(u, v, w_):                        # van Oosterom and Strackee 1983
+    u, v, w_ = [sp.Matrix(q) / sp.sqrt(sum(i * i for i in q)) for q in (u, v, w_)]
+    return 2 * atan(float(abs(sp.Matrix.hstack(u, v, w_).det()) / (1 + u.dot(v) + v.dot(w_) + u.dot(w_))))
+over = solid((1, 0, 0), (1, 1, 0), (1, 0, 1)) / (pi / 2)
+print('   one member more than the other two together:', round(over, 5), 'of the weight each; the knot rests in the other',
+      round(1 - 3 * over, 5), ', the middle, a quarter of the triangle by its area')
+
+print('8. For how many members is the place where all are equal an edge of a read from one of them?')
+# cos^2 = 1/n, so cos of twice the turn is 2/n - 1, rational; a part of the round only at 0, 1/2, 1 (Niven)
+ok = [n for n in range(2, 10001) if abs(F(2, n) - 1) in (F(0), F(1, 2), F(1))]
+print('   n up to 10,000:', ok, '; n = 2 half way (every even K), n = 4 two thirds of the way (K = 3, 6, 9, ...),',
+      'and no other at any K')
+for n in (2, 3, 4, 5): print('     n =', n, ': slope sqrt(%d),' % (n - 1), round(atan(sqrt(n - 1)) / (pi / 2), 6), 'of the way')
