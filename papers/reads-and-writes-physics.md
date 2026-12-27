@@ -1119,8 +1119,8 @@ takes little to state: one length turned evenly, its slope s landing with weight
 the 1 + s² being the circle's h² + v² = 1 divided through by h². A look is even by that premise; a point mass's pull
 because nothing about a point prefers a direction (that its total is kept, and the count of dimensions, are physics),
 and that evenness, met on a plane, is the 2D Cauchy. Light or sound sent alike every way from a point lands so too. So
-the stage is the law of a standpoint's directions, not of anything in them, and the "different reasons" of the two
-densities (§6.4.2) are one reason at root, evenness from a point, with two plays on it.
+the stage is the law of a standpoint's directions, not of anything in them, and the two densities of §6.4.2 have one
+reason at root, evenness from a point, with two plays on it.
 
 The connection is a shared stage, not a mechanism: the Cauchy says how an even spread lands, not why mass pulls. Where a
 pull, light from a source, a resonance's phase or diffusion's landings fall as the Cauchy, that is a play painting
@@ -1244,230 +1244,262 @@ is Whitehead (1929). [float64: RWC runs 3–4; data: TCK]
 
 #### 6.4.2 Read geometry reading gravity, and the two densities
 
-*A lens reads the column.* Light passing a mass is bent by the column along the line of sight, laid on the sky's
-plane, by the pull's law one dimension down, 1/r: only the column inside the impact radius bends it, the plane's shell
-theorem (LNS). The ring is where the two images exchange, their places multiplying to −1 in its units, half of all
-images inside it whatever the sky (FCL run 5). What a look sees bent is a column's pull, carried to it as directions.
-[exact: LNS, FCL]
+*A lens reads the column.* Light passing a mass is bent by the column along the line of sight, laid on the sky's plane,
+by the pull's law one dimension down, 1/r, and by twice what the pull across it would give: 4GM/(c²b) in all for a point
+mass, b the distance it passes at. Where the column is alike all round that line, only what lies inside b bends the ray,
+the plane's shell theorem (LNS). A point lens's ring is where its two images exchange, their places multiplying to −1 in
+its units, so one of each pair lies inside it whatever the sky (FCL run 5). What a look sees bent is a column's pull,
+carried to it as directions. [exact, at small angles: LNS, FCL]
 
-*What directions give, and what is carried in.* Directions and ratios give places and ratios of masses, never a mass.
-Two pulls cancel where the distances' ratio is the root of the masses', ρ = √μ, an exchange's fixed point; directions
-at four places give both places and the mass ratio in steps (FCL runs 3, 9). Two plumb lines give a ball's centre,
-never its radius, which a ratio of pull strengths inside it gives. A point lens's images give the ring √(θ₊|θ₋|), the
-geometric mean of their distances, and place an unseen lens by their brightness ratio, the square of their distances'
-ratio; an isothermal sphere's ring is the arithmetic mean. A turning pair's mass ratio and places come from six
-directions (GDI). Masses stand to pulls as V to a read: one strength in a unit gives GM, and G and a length are
-carried in. Two pull strengths a counted step apart give a distance in steps, d/B = 1/(√ρ − 1), gravity's own parallax
-with no mass in it (FCL run 12). [exact: FCL, GDI]
+*What directions give, and what is carried in.* Directions and ratios give places and ratios of masses, never a mass. On
+the line between two masses at rest the pulls cancel where the distances' ratio is √μ, μ the masses' ratio, an
+exchange's fixed point. The pull's directions at four places, a counted step apart, gave both masses' places and μ in
+each of twenty made cases (FCL runs 3, 9). Two plumb lines give a ball's centre, never its radius. An even ball's radius
+takes two strengths, one inside it and one outside; two inside give only how far each place is from the centre. A point
+lens's two images, θ₊ and θ₋ off it, give its ring √(θ₊|θ₋|), the geometric mean of their distances, and place it unseen
+by their brightness ratio, the square of their distances' ratio; an isothermal sphere's ring, while it has two images,
+is the arithmetic mean. A pair turning about each other in circles gives its mass ratio and places from six directions
+of the pull as it is felt turning with them, the outward part in it (GDI). A mass stands to its pull as V to a read: one
+strength, and the distance it is met at in the same unit of length, give GM, and the mass then needs G. Two strengths g₁
+and g₂ a counted step ℓ apart, the second nearer, straight toward the mass, give the nearer place's distance d in steps,
+d/ℓ = 1/(√(g₂/g₁) − 1), gravity's own parallax with no mass in it (FCL run 12). [exact: FCL, GDI; float64: FCL run 9 and
+GDI's pair]
 
-*Where a look and a pull part.* A read's halves add (an order statistic), a pull's subtract (a first moment, a sum,
-gravity on the paint's side; FCL runs 6, 10). A hidden body adds nothing to a look and its whole share to a pull.
-Gravity's depth is laid flat, every length of matter alike, a read's by the thumb (FCL run 12). When the source moves
-the directions part. A uniformly moving mass's look points where the light left; its weak-field pull points where it
-is now, off only at the speed's square (past c/√3 on the line of motion a body at rest is pushed, a known result;
-MVM). A mass at rest but accelerating is looked at, and pulled by an opposite charge, toward ½aT² along its
-acceleration, T the light-time; its gravity pulls toward (7/2)aT², and an orbiting pair at first post-Newtonian order
-keeps the 7/2, the whole agreeing with the Einstein–Infeld–Hoffmann equation for a test body (ACC). Each departure is
-a ratio of lengths, a·r/c², which scaling moves nowhere. A point lens's two images arrive apart by ½(q − 1/q) + ln q
-in units of 4GM(1 + z)/c³, never less than Shapiro's delay, its shape from the images' directions and its size the
-mass alone, no distance (LDL). [exact: MVM, ACC, LDL]
+*Where a look and a pull part.* A look and the look the other way add to all there is (an order statistic), a pull's
+halves subtract (a first moment, a sum, gravity on the paint's side; FCL runs 6, 10). A hidden body adds nothing to a
+look and its whole share to a pull. Along one direction a pull counts every length of matter alike, near or far, where a
+read's places grow longer with distance, in thumbs (FCL run 12).
+
+When the source moves the directions part. A look at a mass in even motion points where its light left it. Its pull,
+while weak, points where the mass is now, off only at the speed's square (and past c/√3 a body at rest on the line of
+motion is pushed, a known result; MVM). Take next a mass at rest for the moment and speeding up at a, its light a time T
+on the way. From the place it has now, a look at it points ½aT² along the acceleration, and so does a charge's pull on
+an opposite charge; its gravity points (7/2)aT² along. That leaves out whatever speeds the mass up. In an orbiting pair,
+where each speeds the other up and nothing is left out at the first post-Newtonian order, the 7/2 stays, and the whole
+is the Einstein–Infeld–Hoffmann equation for a test body at rest, checked at six places in fractions (ACC). Each
+departure is a ratio with no unit: v/c and its square for the even motion, a·r/c² for the mass speeding up, r its
+distance.
+
+A point lens's two images arrive apart by ½(q − 1/q) + ln q in units of 4GM(1 + z)/c³, q the ratio of their distances
+from the lens and z the lens's redshift. The first part is the longer path's, the second Shapiro's, and the first is
+never the less. So the delay's shape comes from the images' directions and its size from M(1 + z), and no distance is in
+it (LDL). [exact: MVM, ACC, LDL]
 
 *Two geometries, kept apart* (R1234). The usual formula holds two geometries in one, a kernel times a density over the
 body. The read geometry is the stage: a standpoint's directions and their weight, the same for every body, unmoved by
-scaling, holding no distance or size; it takes only D and, for a lens, the plane's law. The write geometry is the
-matter's: shape, density, size, amounts, and in general relativity spacetime's curvature (*Reads and Writes* §7).
-Everything hard lies on that side: why a cube's pull over its light moves with distance where a ball's does not, why
-different bodies pull alike (the inverse problem, R1197), what a lens's mass is laid as. Under the column premise the
-two meet only in what each direction carries, two factors on every direction, not two problems that never touch: the
-matter still decides how the columns vary, so a simple stage does not make a pull simple. A ball's write geometry
-comes down to one number, Gρ(4R/3); a cube's shape comes back through the columns, never through the stage. The
-parting holds where the premise does; a medium adding an amount per length breaks it. The read adds nothing to the
-matter (R1313), and its geometry does not come from the matter's: relation space comes before every play, and each
-play has its own geometry beside it (R1636, R1682).
+scaling, holding no distance or size. A body comes into it only by the solid angle it fills, D₀ above (§6.4.1), and a
+lens by the plane's law. The write geometry is the matter's: shape, density, size, amounts, and in general relativity
+spacetime's curvature (*Reads and Writes* §7). Everything hard lies on that side: why a cube's pull over its light moves
+with distance where a ball's does not, why different bodies pull alike (the inverse problem, R1197), what a lens's mass
+is laid as. Under the column premise the two meet only in what each direction carries, two factors on every direction,
+its weight and the column met along it, not two problems that never touch: the matter still decides how the columns
+vary, so a simple stage does not make a pull simple. A ball's write geometry comes down to one number, Gρ(4R/3); a
+cube's shape comes back through the columns, never through the stage. The parting holds where the premise does; a medium
+that dims light by a share for every length breaks it for light, and not for gravity (LGS). The read adds nothing to the
+matter (R1313), and its geometry does not come from the matter's: relation space comes before every play, and each play
+has its own geometry beside it (R1636, R1682).
 
-*A read, a pull's payload and the DHV* (R1235, R1240, R1632). The stage's weight per direction is one, the same in every facing
-(R1105); what is done with it is two in the world, and the DHV is a third thing, no use of it at all. This table is
-the one place the three are set apart.
+*A read, a pull's payload and the DHV* (R1235, R1240, R1632). The stage's weight per direction is one, the same
+whichever way is faced (R1105); what is done with it is two in the world, and the DHV is a third thing, no use of it at
+all. This table is the one place the three are set apart.
 
-| | the read's density | gravity's density (its payload, read at a place by two vantages back to back, R1774) | the DHV |
+| | a look's density (one vantage's reads, taken together, R1772) | gravity's density (its payload, read at a place by two vantages back to back, R1774) | the DHV |
 |---|---|---|---|
-| Directions | one hemisphere, in front of a facing | every direction, both hemispheres, summed | every direction, both hemispheres, held apart |
+| Directions | one hemisphere, about the direction faced | every direction, both hemispheres, summed | every direction, both hemispheres, held apart |
 | Where | a standpoint, now | one place, now | nowhere: drawn and completed |
 | What it weighs | nothing: a law of directions | the column along each direction, an amount | the whole, in amounts |
-| How the halves join | they add, front and behind together all there is | opposites subtract, u against −u (nothing inside a shell) | facings joined into the closed turn (π its total) |
-| Its statistic | order: a median at the corner, no mean | a first moment: a sum, with a mean | the mean (R1439) |
-| Its symmetry | the exchange s ↔ 1/s, fixed at the corner | opposite directions u ↔ −u, fixed nowhere | every turn of space alike: no facing, so no direction or exchange singled out |
-| Total | once, at the total: the relation space integrated, a proper integral on the chord (no ∞ declared), a completion, the same number in every chart, named π/2 in the angle's chart, the DHV's (R1524, R1639) | every facing's, the whole sphere | the whole, completed (π and e its completions, R909) |
-| Scaling | unmoved | moved: the pull × k as lengths × k | moved: its amounts in a unit |
-| Who holds it | a standpoint | the matter at a place, held by no one (R950) | no one: a synthesis of reads (R1239) |
-| How it is met | it is the read | only through a read of its effects (a plumb line, a lens) | never stood at, only drawn (R967) |
+| How the halves join | a look and the look the other way add to all there is | opposites subtract, u against −u (nothing inside an even shell) | every direction joined into the closed turn (π its total) |
+| Its statistic | order, and no mean: the median at the corner in each read, at √3 over the hemisphere | a first moment: a sum, with a mean | the mean (R1439) |
+| Its symmetry | each read's exchange s ↔ 1/s, fixed at the corner | opposite directions u ↔ −u, fixed nowhere | every turn of space alike: no one way faced, so no direction or exchange singled out |
+| Its total | a completion: π/2, the relation space's, a proper integral on the chord (no ∞ declared), the same in every chart and named so in the angle's, the DHV's (R1524, R1639); 2π over the hemisphere | the directions' 4π; the pull itself comes to three numbers | the whole, completed (π and e its completions, R909) |
+| Making the world k times larger | unmoved | the pull × k at one density, × 1/k² with the masses kept | moved: its amounts in a unit |
+| Who holds it | a standpoint | no one: the matter's, at a place (R950) | no one: a synthesis of reads (R1239) |
+| How it is met | a read's places are laid on it (R1881) | only through a read of its effects (a plumb line, a lens) | never stood at, only drawn (R967) |
 
-The first two columns' rows were each found in their own run (FCL runs 6 and 10, COS, LGS, LNS, CLM). Gravity's
-density stays the turn's law of directions with an amount carried along each, never a Cauchy of amounts (R1203). "The
-Cauchy" is only the name for a density: the read's over its directions, from an even turn; gravity's over a plane,
-from the inverse square. Both are a/(2π(a² + ρ²)^(3/2)) on a plane, for different reasons resting on one premise,
-evenness from a point (R1184), and the shared form is why they compose (CRC); "the same for a look and a pull" (R1195,
-R1234) means that. Observing gravity is a read of its payload: a plumb line or a bent ray shows the look the whole
-sphere's columns summed at a place, reaching one hemisphere as directions. The third column is where the second gets its geometry (R1640–R1642; Tom: "but
-look at what the dhv, it gives mass the geometry, by accounting for both hemispheres."): gravity's column is a sum over
-both hemispheres held by no one, which a read never meets as a thing; the DHV holds both hemispheres as one sphere and
-gives that sum a centre, a size and a place, mass with a geometry, general relativity the furthest case (R1626). It
-stays a vantage on the payload, never the payload (R1632): the SHV is the read's vantage, the DHV mass's. [reading]
+The first two columns rest on FCL runs 6 and 10, COS, LGS, LNS and CLM, and on the rulings named. Gravity's density
+stays the turn's law of directions with an amount carried along each, never a Cauchy of amounts (R1203). "The Cauchy" is
+only the name for a density: a look's over its directions, from an even turn; one point mass's pull through a plane, the
+part square to it, as a share, from the inverse square. On a plane both are d/(2π(d² + r²)^(3/2)), d the height and r
+the distance from the foot, for the one reason §6.4.1 gives (R1184). The shared form is why they compose (CRC), and "the
+same for a look and a pull" (R1195, R1234) means that. Observing gravity is a read of its effects: a plumb line shows
+the whole sphere's columns summed at one place, a bent ray the pull across it summed along its way, and twice that. The
+third column is where the second gets its geometry (R1640–R1642): gravity's column is a sum over both hemispheres held
+by no one, which a read never meets as a thing; the DHV holds both hemispheres as one sphere and gives that sum a
+centre, a size and a place, mass with a geometry, general relativity the furthest case (R1626). It stays a vantage on
+the payload, never the payload (R1632): the SHV is the read's vantage, the DHV mass's. [reading]
 
-*A rock dropped from the hand* (R1241). What is observed is gravity's effects, never its summed payload itself. Let go at arm's length
-L, the rock is a direction going down, s = y/L = (g/2L)·t², a parabola in the slope counted in ticks, all fractions,
-no angle. One standpoint reads g/L per tick squared, never g: scale arm and fall together and the readings stay, only
-the ticks a second differ; g in m/s² needs L and the second carried in. The corner s = 1 is the rock fallen one arm,
-the near field the fall against the arm, the far field (1/s) the arm against the fall. Seen from straight above the
-rock is its breadth over its distance, and that ratio's rate gives the time to contact y/ẏ = t/2: half the ticks since
-the release, the same for every rock, height and steady pull, with g, size and distance in none of it (Galileo's fall;
-Lee's τ on a body falling away). The landing is the write: a dent, a sound, the rock at rest. Gravity is in the paint;
-the read lays the stage and recovers g/L and t/2, never the amount g (R1197).
+*A rock dropped from the hand* (R1241). What is observed is gravity's effects, never its summed payload. From the side,
+level with the hand and an arm L off, a rock let go is a direction going down, s = y/L = (g/2L)·t², y the fall and t
+counted in a clock's beats: a parabola in the slope, in fractions all through, with no angle. One standpoint reads g/L
+for a beat squared, never g: make arm and fall k times larger, and the rock goes through the same slopes with the clock
+√k times slower; g in m/s² needs L and the second carried in. The corner s = 1 is the rock fallen one arm, the near
+field the fall against the arm, the far field (1/s) the arm against the fall. From the place where it was let go,
+straight above it, the rock is its breadth over its distance. That ratio over its rate, which for a thing coming nearer
+is the time to contact (§4.1), is here y/ẏ = t/2, with the sign turned: half the time since the release, the same for
+every rock, height and steady pull, with g, size and distance in none of it (Galileo's fall). The landing is the write:
+a dent, a sound, the rock at rest. Gravity is in the paint; what is read is g/L and t/2, never the amount g (R1197).
 
-*Two apples: the stage, the play and the occupant* (R1446). Two apples of different mass let go together fall
-together; a read of one against the other stays at 1. The pull at a place has three roles. The stage is the weight per
-direction, the unit vector times its solid angle, the same at every place for every set of sources: the read's own
-weight (GRV, COS), the Cauchy on a plane, the inverse square in space (ISD, CLM). The play is the column of mass met
-(R1192). The occupant is the body taking the pull, in neither: its mass multiplies pull and inertia alike and cancels,
+*Two apples: the stage, the play and the occupant* (R1446). Two apples of different mass let go together, with no air,
+stay level: how far the one has fallen to how far the other stays 1. Three things are told apart at a place. The stage
+is the weight per direction, the unit vector times its solid angle, the same at every place for every set of sources:
+the read's own weight (GRV, COS), the Cauchy on a plane, the inverse square in space (ISD, CLM). The play is the column
+of mass met (R1192). The occupant is the body there, in neither: its mass multiplies pull and inertia alike and cancels,
 and what it carries from step to step is its velocity, a running sum of pulls per unit mass (RWC; essay 38), so the
-record too is mass-free. The usual account writes one object, g(x) = ∫ Gρ(y)(y − x)/|y − x|³ dy, then says the test
-body does not enter (Galileo; Newton's pendulums, *Principia* III, Proposition 6; Eötvös; the weak equivalence
-principle); fused, it does not say which part answers which question. Why the inverse square: the column premise
-(§6.4.1), laid on the stage's directions, which light shares and so falls alike (LGS). How much: the play. Why the
-mass drops out: the occupant is part of neither. A pull's read thus has both properties a stage must have, an even
-weight per direction and independence from whoever stands there; they come from separate facts (any force m·f(x) drops
-the body's mass whatever its falloff), and the pair is what fits a stage. Equal fall is a premise of the play (CLM),
-not derived, and no evidence for the stage (R1695). Claude's reading, not ruled.
+record too is mass-free. The usual account writes one object, g(x) = ∫ Gρ(y)(y − x)/|y − x|³ dy, then says the test body
+does not enter (Galileo; Newton's pendulums, *Principia* III, Proposition 6; Eötvös, Pekár and Fekete 1922; the weak
+equivalence principle); fused, it does not say which part answers which question. Why the inverse square: the column
+premise (§6.4.1), laid on the stage's directions, which light shares and so falls alike (LGS). How much: the play. Why
+the mass drops out: the occupant is part of neither. A pull read at a place thus has both properties a stage must have,
+an even weight per direction and independence from whatever stands there; they come from separate facts (any force
+m·f(x) drops the body's mass whatever its falloff), and the pair is what fits a stage. Equal fall is a premise of the
+play (CLM), not derived, and no evidence for the stage (R1695). [reading]
 
 *A Cauchy reading a Cauchy* (R1237; CRC; on a line, `gravity-ring.html`, R1267). Over a plane painted with the pull
-found there from matter below, a reader at height a looks down, its heat per unit of the plane a/(2π(a² + ρ²)^(3/2)).
-Exactly: the two densities compose to one, heights added (P_a ∗ P_h = P_(a+h)); the heat-weighted reading of the paint
-is the pull at the reader's own place, every component; on the line it is the Cauchy at (X − m₂) + i(a + h + c), feet
-subtracting and heights adding, the reader's, the plane's and the matter's (a relay of standpoints, one the matter's).
-Three things stop it. The identity is a sum, a write's statistic: the read's own, the median of the painted pulls,
-misses by 59%. It holds only with nothing on the reader's side: a mass between misses by 82%, one above the reader by
-96%. And what lies on that side the reading takes for its mirror in the plane, the vertical part flipped (found after
-the run). The read's heat carries a write's pull only through a write's operation, and being one hemisphere folds the
-near side onto the far. Every part is in print: Poisson's integral for a half-space, which Kellogg (1929, p. 243) puts
-as taken over the solid angle; the mirror in a plane (Kellogg, p. 229); upward continuation (Peters 1949, Henderson and
-Zietz 1949, Dean 1958, Blakely 1995); equivalent sources (Dampney 1969); the Cauchy's widths adding (Cauchy 1853, eqs.
-14 and 25); and a random path's first landing place (Kakutani 1944), which on lines at growing depth is the Cauchy
-process (Spitzer 1958). What was read of each is in the references. None is sorted by reads and writes: the kernel and
-density both held as gravity's (R1195), the survey plane data rather than a write others read, the continuation height a
-sensor's setting rather than a standpoint, the mirror a boundary condition with no reader; and Holtsmark's law of random
-pulls (1919; Chandrasekhar 1943) is a law of amounts, index 3/2, not the turn's (R1203). [exact: CRC]
+found there from matter below, a vantage at height d looks down, its heat per unit of the plane
+P_d = d/(2π(d² + r²)^(3/2)). Exactly: the two densities compose to one, heights added (P_d ∗ P_h = P_(d+h), h the
+plane's height over a mass); the heat-weighted reading of the paint is the pull at the vantage's own place, every
+component; on the line it is the Cauchy at (x₁ − x₂) + i(d + h₁ + h₂), feet subtracting and heights adding: x₁ and x₂
+the feet of the vantage and of the matter, d the vantage's height over the plane, h₁ the plane's over the ground and h₂
+the matter's depth under it (a relay of standpoints, one the matter's). Three things stop it. The identity is a sum, a
+write's statistic: the read's own, the median of the painted pulls, misses, in the case worked, by 59% in the part
+square to the plane, and by more or less as the matter lies nearer or deeper. It holds only with nothing on the
+vantage's side: in the cases worked, a mass between it and the plane puts the reading off by 100%, and one above it by
+109%. And what lies on that side the reading has as its mirror in the plane, the vertical part flipped. The read's heat
+carries a write's pull only through a write's operation, and being one hemisphere folds the near side onto the far. Nor
+can any vantage count the planes between it and the matter, or share the height out among them: a plane at 1 over matter
+at 2 reads as a plane at 2 over matter at 1, the inverse problem in this form (R1238). Each passes on directions, and
+the amount enters once, where the matter is met (R1197). Every part is in print: Poisson's integral for a half-space,
+which Kellogg (1929, p. 243) puts as taken over the solid angle; the mirror in a plane (Kellogg, p. 229); upward
+continuation (Peters 1949, Henderson and Zietz 1949, Dean 1958, Blakely 1995); equivalent sources (Dampney 1969); the
+Cauchy's widths adding (Cauchy 1853, eqs. 14 and 25); and a random path's first landing place (Kakutani 1944), which on
+lines at growing depth is the Cauchy process (Spitzer 1958). What was read of each is in the references. None is sorted
+by reads and writes: the kernel and density both held as gravity's (R1195), the survey plane data rather than a write
+others read, the continuation height a sensor's setting rather than a standpoint, the mirror a boundary condition with
+no reader; and Holtsmark's law of random pulls (1919; Chandrasekhar 1943) is a law of amounts, index 3/2, not the turn's
+(R1203). [exact, the misses by quadrature: CRC]
 
-*Fingers reading fingers reading the payload* (R1238). Read as layers, the reader's fingers (one hemisphere, no
-amount), the plane's (each weighing its column) and the payload stack into one set, heights summed: a plane at 1 over
-matter at 2 reads as a plane at 2 over matter at 1, and no reader can count the layers or share out the reach (the
-inverse problem in this form). Every layer passes on directions; the amount enters once, where the last fingers meet
-the matter (R1197).
+*Newton's equations from faced reads summed.* From here G = c = 1. Let the pull at a place be the reads of two vantages
+there, back to back, whose payload's faces cancel (R1624, R1632, R1774): along each direction the payload is the mass
+the ray meets, ∫ρ dr, and faces summed over every orientation weigh every direction alike, so the sum is ∫ (∫ρ dr) u dΩ,
+u the direction. A volume element seen from a point is r² dr dΩ, so this is ∫ ρ (x − p)/|x − p|³ dV, Newton's field: the
+r² of the volume cancels the 1/r² of the pull, and no inverse square is put in, the column premise standing in for it
+(§6.4.1) (a ball of radius R and density 1, its centre D away: (4π/3)R³/D² exactly; a Gaussian: to 10⁻⁴⁰, inside the
+mass as well). Its flux outward through any closed surface is −4π times the mass inside and 0 for mass outside (a
+sphere, a cube with the mass at and off its centre), and its divergence is −4πρ, Poisson's equation; the 4π is the total
+over every orientation, the whole sphere declared, and no single read holds it. The toy world of faced reads (TOY) gives
+the same flux through a sphere of sampled composites, −52.640 ± 0.077 against −4πM = −52.638. What this sum does not
+give by itself: light bent twice the Newtonian angle, which needs general relativity's rule from the sum to the metric,
+and not the mass in g_00 alone (below); and, because the sum is linear, Einstein's nonlinear equations (gravity's own
+energy gravitating), the perihelion advance and strong fields; the equality of inertial and gravitational mass stays a
+premise; and reads of arriving paint point at retarded places, where a steadily moving mass's pull points at its present
+place, but for the speed's square (MVM). [exact: GEQ; simulation: TOY; the reading R1621's]
 
-*Newton's equations from faced reads summed.* Let the pull at a place be the reads of two vantages there, back to
-back, whose payload's faces cancel (R1624, R1632, R1774): along each direction the payload is the mass the ray meets,
-∫ρ dr, and faces summed over every orientation weigh every direction alike, so the sum is ∫ (∫ρ dr) u dΩ. A volume
-element seen from a point is r² dr dΩ, so this is ∫ ρ (x − p)/|x − p|³ dV, Newton's field: the r² of the volume
-cancels the 1/r² of the pull, and no inverse square is put in, the column premise standing in for it (§6.4.1) (a ball:
-(4π/3)a³/D² exactly; a Gaussian: to 10⁻⁴⁰, inside the mass as well). Its flux through any closed surface is 4π times
-the mass inside and 0 for mass outside (a sphere, a cube with the mass at and off its centre), and its divergence is
-−4πρ, Poisson's equation; the 4π is the total over every orientation, the whole sphere declared, and no single read
-holds it. The toy world of faced reads (TOY) gives the same flux through a sphere of sampled composites, −52.640 ±
-0.077 against −4πM = −52.638. What the sum of mass alone cannot give: light bent twice the Newtonian angle, which
-needs the paint to be the whole source and not its mass alone (below); and, because the sum is linear, Einstein's
-nonlinear equations (gravity's own energy gravitating), the perihelion advance and strong fields; the equality of
-inertial and gravitational mass stays a premise; and reads of arriving paint point at retarded places, where a moving
-mass's pull points at its present place (MVM). [exact: GEQ; simulation: TOY; the reading R1621's]
-
-*The tensor paint and light's full bend.* Let each read carry the whole source, energy and momentum T_μν, and sum it
-the same way: each component gives ∫ T_μν/|x − x′| dV, and four times that is linearized general relativity's
-trace-reversed field in harmonic gauge. For a static mass this is h_00 = h_ii = 2M/r, the Schwarzschild field's weak
-form in isotropic coordinates, PPN γ = 1; light grazing at b is bent 4M/b, rational in b with no π. Mass alone carried
-into g_00 gives γ = 0 and 2M/b; mass alone as Nordström's conformally flat scalar gives γ = −1 and no bend. The
-Cassini link measured γ − 1 = (2.1 ± 2.3) × 10⁻⁵ (Bertotti, Iess and Tortora 2003): the tensor paint lies 0.9σ from
-it, the two scalar paints about 4 × 10⁴ and 9 × 10⁴ σ. The Shapiro delay from the same field is (1 + γ)M ln(4r₁r₂/b²)
-one way. A reproduction of linearized general relativity (Einstein 1916; Misner, Thorne and Wheeler 1973, ch. 18; Will
-2014), with the sum of reads as its Green's function. [exact: TNS; data: Cassini]
+*The tensor paint and light's full bend.* Let what is met along each direction be the whole source, energy, momentum and
+stress T_μν, and sum over every direction for the field and not for the pull. Each length of a column then counts by its
+distance, ∫∫ T_μν r dr dΩ = ∫ T_μν/|x − x′| dV, where for the pull it counts alike at any. Four times that is linearized
+general relativity's field with its trace reversed, in harmonic gauge. For a mass at rest the source is its mass alone,
+ρ, and this is 4M/r in the time part and nothing else. With the trace put back, h_00 = h_ii = 2M/r, the Schwarzschild
+field's weak form in isotropic coordinates, PPN γ = 1, and light passing at b is bent 4M/b, rational in b with no π. The
+same sum carried into g_00 alone, 2M/r, gives γ = 0 and 2M/b; as Nordström's conformally flat scalar it gives γ = −1 and
+no bend. So for a mass at rest the three differ in the rule from sum to metric and not in the paint, and what the
+Cassini link chooses is the rule: it measured γ − 1 = (2.1 ± 2.3) × 10⁻⁵ (Bertotti, Iess and Tortora 2003), general
+relativity's lies 0.9σ from it, and the two others about 4 × 10⁴ and 9 × 10⁴ σ. That the paint has to be the whole
+source shows when a mass moves (TWB, QFC, below). The Shapiro delay from the same field is (1 + γ)M ln(4r₁r₂/b²) one
+way, r₁ and r₂ the distances of its two ends. A reproduction of linearized general relativity (Einstein 1916; Misner,
+Thorne and Wheeler 1973, ch. 18; Will 2014), with this sum of reads as its Green's function. [exact: TNS; data: Cassini]
 
 *A pull on a pull: Mercury's perihelion* (PRH). The second order is the pull's own energy read as paint in its turn.
-The sum of that paint, |∇U|² outside a mass of radius R, is 4πM²/(Rr) − 2πM²/r²: the 1/r part goes into the mass seen
-from afar, the 1/r² part reaches g_00's second order, PPN β. Read as mass, the Newtonian field energy −|∇U|²/(8π)
-gives β = −1/4 exactly, and Mercury 17/12 of its advance, 60.89″ a century; β = 1 would need four times that energy
-with the opposite sign. Read as general relativity gives it, the source of the relaxed field equations in harmonic
-gauge (Landau and Lifshitz 1975, §96; Poisson and Will 2014), worked out from TNS's first-order field, is τ^{00} =
-−(7/8π)|∇U|² and τ^{kk} = −(1/8π)|∇U|²; summed and converted to the metric, g_00 = −1 + 2M/r − 2M²/r², β = 1, as
-Schwarzschild's field has it. With γ = 1 the perihelion advances 6πM/(a(1 − e²)) an orbit, 42.98″ a century for
-Mercury's orbit (Standish's elements); the planetary ephemerides give β − 1 = (−4.1 ± 7.8) × 10⁻⁵ (Will 2014), β = 1
-at 0.5σ, β = −1/4 at 16,000σ. A reproduction of the first post-Newtonian order of the static field (Gupta 1954;
-Kraichnan 1955; Deser 1970: linear gravity iterated with its own energy as source gives Einstein's). The 6π is the
-orbit's full turn, a declared total; the coefficient −7/(8π) and the conversion are put in from general relativity, as
-the tensor was. The moving bodies at the same order followed (TWB, next); not reached: strong fields; radiation
-reaction was reached later, by both routes (GWR, §13.4). The same β by two pivots' reads in slopes is PSL's (§13.4).
-[exact: PRH; data: the ephemerides]
+That paint is |∇U|² outside a mass M of radius R, U = M/r its potential, and summed as the field's was, each length by
+its distance, it comes to 4πM²/(Rr) − 2πM²/r²: the 1/r part goes into the mass seen from afar, the 1/r² part reaches
+g_00's second order, PPN β. Read as mass, the Newtonian field energy −|∇U|²/(8π) gives β = −1/4 exactly, and Mercury
+17/12 of its advance, 60.89″ a century; β = 1 would need four times that energy with the opposite sign. Read as general
+relativity gives it, the source of the relaxed field equations in harmonic gauge (Landau and Lifshitz 1975, §96; Poisson
+and Will 2014), worked out from TNS's first-order field, is τ^{00} = −(7/8π)|∇U|² and τ^{kk} = −(1/8π)|∇U|², the three
+of k added; summed and converted to the metric, g_00 = −1 + 2M/r − 2M²/r², β = 1, as Schwarzschild's field has it. With
+γ = 1 the perihelion advances 6πM/p an orbit, p the orbit's semi-latus rectum, its longer half-axis times 1 − e², e the
+eccentricity: 42.98″ a century for Mercury's orbit (Standish's elements). The planetary ephemerides give β − 1 = (−4.1 ±
+7.8) × 10⁻⁵ (Will 2014), β = 1 at 0.5σ, β = −1/4 at 16,000σ. A reproduction of the first post-Newtonian order of the
+static field (Gupta 1954; Kraichnan 1955; Deser 1970: linear gravity iterated with its own energy as source gives
+Einstein's). The 2π in the 6π is the orbit's full turn, a declared total, and the 3 is the law's; the coefficient
+−7/(8π) and the conversion are put in from general relativity, as the tensor was. The moving bodies at the same order
+are TWB's, next; strong fields are not reached. The same β by two pivots' reads in slopes is PSL's (§13.4). [exact: PRH;
+data: the ephemerides]
 
-*Two moving bodies: the Einstein–Infeld–Hoffmann equations and the double pulsar* (TWB). Moving bodies add three
-paints, each summed as the first was: their momentum ρv^j (the vector potential, g_0j); their motion and their place
-in each other's pull, ρ(3v²/2 − U); and the delay of arrival. The payload is summed as it arrives, and what arrives
-left earlier: the sum on arrival, expanded once in the delay, adds ½∂²X/∂t² of the superpotential X = ∫ρ|x − x′| dV.
-Each body moving in the other's field so summed, its own infinite self-terms dropped (the point-mass regularization),
-the relative acceleration is the Einstein–Infeld–Hoffmann one (Einstein, Infeld and Hoffmann 1938; Damour and Deruelle
-1985; Kidder 1995, Eq. (2.2a)), a = −(M/r²)n + (M/r²){n[(4 + 2η)M/r − (1 + 3η)v² + (3/2)ηṙ²] + (4 − 2η)ṙv}, exactly,
-with its first post-Newtonian energy conserved and the centre of mass Σ m_a x_a(1 + v_a²/2 − m_other/(2r))
-unaccelerated. The periastron advances 6πM/(a(1 − e²)) an orbit, the η terms cancelling: the total mass alone. Each
-paint is needed. Without the momentum read there is no centre of mass of that form, so the pair's motion depends on
-the vantage's uniform motion, and the advance is 1 − 8η/3 of it; summed at the moment instead of on arrival, again no
-centre of mass, and 1 + η/6. The double pulsar J0737−3039A/B (Kramer et al. 2021, Table IV; the mass ratio from Kramer
-et al. 2006): masses from the Shapiro range and the mass ratio alone, with no use of ω̇, give ω̇ = 16.918 ± 0.039°
-yr⁻¹ against the measured 16.899323(13), 0.49σ; the variants give 5.65 (865σ off) and 17.62 (17.8σ off). A
-reproduction of the first post-Newtonian two-body problem. The 6π is the orbit's full turn, declared; the coefficients
-and the regularization are put in from general relativity, as in PRH. The arrival term is retardation, which general
-relativity has: the payload is summed as it arrives, not as a world held at one moment, and the double pulsar rejects
-the sum at the moment by 17.8σ. A reading, not a new number. Not reached: the second post-Newtonian order, spins,
-strong fields and finite bodies. The same equations by two pivots' reads in slopes are TWP's, and radiation reaction,
-the double pulsar's Ṗ_b with it, was reached later by both routes (GWR): the measured decay is 0.9983 of the predicted
-for B1913+16 and 0.99998 for the double pulsar (§13.4). [exact: TWB; data: the double pulsar]
+*Two moving bodies: the Einstein–Infeld–Hoffmann equations and the double pulsar* (TWB). Moving bodies add three paints:
+their momentum ρv^j (the vector potential, g_0j); their motion and their place in each other's pull, ρ(3v²/2 − U); and,
+in the harmonic coordinates used here, the delay of arrival: the sum taken as it arrives, expanded once in the delay,
+adds ½∂²X/∂t² of the superpotential X = ∫ρ|x − x′| dV. Each body moving in the other's field so summed, its own infinite
+self-terms dropped (the point-mass regularization), the relative acceleration is the Einstein–Infeld–Hoffmann one
+(Einstein, Infeld and Hoffmann 1938; Damour and Deruelle 1985; Kidder 1995, Eq. (2.2a)),
+a = −(M/r²)n + (M/r²){n[(4 + 2η)M/r − (1 + 3η)v² + (3/2)ηṙ²] + (4 − 2η)ṙv}, exactly, M the total mass, η the product of
+the two over M², n the unit vector between them and ṙ the rate of their distance r. Its first post-Newtonian energy is
+conserved and the centre of mass Σ m_a x_a(1 + v_a²/2 − m_other/(2r)) unaccelerated. The periastron advances 6πM/p an
+orbit, the η terms cancelling: the total mass alone.
+
+Each paint is needed in this form. Without the momentum read there is no centre of mass of that form, so the pair's
+motion depends on how the vantage moves, and with the centre of mass at rest the advance is 1 − 8η/3 of it; without the
+delay's term, again no centre of mass, and 1 + η/6. The double pulsar J0737−3039A/B (Kramer et al. 2021, Table IV; the
+mass ratio from Kramer et al. 2006): masses from the Shapiro range and the mass ratio alone, with no use of the
+periastron's rate ω̇, give ω̇ = 16.918 ± 0.039° yr⁻¹ against the measured 16.899323(13), 0.49σ; the variants give 5.65
+(865σ off) and 17.62 (17.8σ off). The delay's term belongs to the coordinates. In the standard post-Newtonian
+coordinates (Will 2014) every sum is taken at one moment, the momentum's part of g_0j is −(7/2)V_j − ½W_j where the
+harmonic has −4V_j, V_j = Σ m v_j/r and W_j = Σ m n_j(n·v)/r, r and n here from each mass to the place, and the motion
+is the same exactly. So the pulsar refuses the harmonic form with a term left out, and does not say whether a payload is
+summed as it arrives or at one moment. A reproduction of the first post-Newtonian two-body problem; the coefficients and
+the regularization are put in from general relativity, as in PRH. Not reached: the second post-Newtonian order, spins,
+strong fields and finite bodies. The same equations by two pivots' reads in slopes (TWP), and radiation, with the
+pulsars' measured decay (GWR), are in §13.4. [exact: TWB, and for the two coordinates `runs/physics-cold/fifth.py`;
+data: the double pulsar]
 
 *The same field from one hemisphere at a time.* GEQ and TNS sum the reads at each point over the whole sphere, the
-sphere held whole. Done the SHV's way instead (SHF), each face's hemisphere is read by itself in its own slope chart,
-where the even measure is (1 + |s|²)^{−3/2} with no constant (OFS Proposition 5(e)) and its radial total is 1; π
-enters only when the angle is totalled, 2π, declared. A ball read through one hemisphere gives Newton's M/D² (exactly
-on the pole, to 10⁻¹³ tilted), with no π in terms of M; a ball on the boundary is read half by each of two opposite
-pivots, each giving half the pull and opposite sideways parts that cancel, so the whole-sphere sum is two SHVs added.
-Spin faces whose directions add to zero weigh N/2 in every direction exactly; Lambert faces keep RAD's residue. A
-reader crossing at speed β, its time–space slope, couples to the tensor paint as (2M/r)(1 + β²), to mass in g_00 alone
-as 2M/r, to Nordström's scalar as (2M/r)(1 − β²), and is bent by that factor times 2M/(bβ²): at β = 1, light, 4M/b,
-2M/b and 0. A known formula (Will 2014); the reading is ours, marked as one: the tensor's factor is the arc's 1 + s²,
-Nordström's the boost's 1 − s², and light's doubling is 1 + s² at s = 1, a match of form, since β is a boost's slope,
-not a share of a relation space, and has no corner (R1692). Along the ray, in slopes s = z/b, the bend's integrand is
-(1 + s²)^{−3/2}/b, its antiderivative s/√(1 + s²) algebraic and its total 2. π's ledger: none in the field, the
-metric, the coupling or the bend; only at declared totals (a hemisphere's 2π, Gauss's 4π, a ball's mass from its
-density). Not derived: why the paint is a tensor; the coupling takes the reader's direction twice, and no face tried
-is quadratic. [exact: SHF; the reading marked]
+sphere held whole. Done the SHV's way instead (SHF), the hemisphere about each direction faced is read by itself in its
+own slope chart, where the even measure is (1 + |s|²)^{−3/2} with no constant (OFS Proposition 5(e)) and its radial
+total is 1; π enters only when the angle is totalled, 2π, declared. A ball read through one hemisphere gives Newton's
+M/D² (exactly on the pole, to 10⁻¹³ tilted), with no π in terms of M; a ball on the boundary is read half by each of two
+opposite pivots, each giving half the pull and opposite sideways parts that cancel, so the whole-sphere sum is two SHVs
+added. A spin's face reaches behind it as well, down to nothing straight behind, and N of them whose directions add to
+zero weigh N/2 in every direction exactly; Lambert's face, cut off at its hemisphere, leaves something over on any
+finite set (RAD, §8.1). A reader crossing at speed v, its time–space slope, couples to the tensor paint as
+(2M/r)(1 + v²), to mass in g_00 alone as 2M/r, to Nordström's scalar as (2M/r)(1 − v²), and is bent by that factor times
+2M/(bv²): at v = 1, light, 4M/b, 2M/b and 0. A known formula (Will 2014); the reading is ours, marked as one: the
+tensor's factor is the arc's 1 + s², Nordström's the boost's 1 − s², and light's doubling is 1 + s² at s = 1, a match of
+form, since v is a boost's slope, not a share of a relation space, and has no corner (R1692). Along the ray, in slopes
+s = z/b, z the distance along it, the bend's integrand is (1 + s²)^{−3/2}/b, its antiderivative s/√(1 + s²) algebraic
+and its total 2. π's ledger: none in the field, the metric, the coupling or the bend; only at declared totals (a
+hemisphere's 2π, Gauss's 4π, a ball's mass from its density). Not derived: why the paint is a tensor; the coupling takes
+the reader's direction twice, and the quadratic face, tried next, is not tied to it. [exact: SHF; the reading marked]
 
-*The quadratic face* (QFC). The spin-j face is ((1 + n·u)/2)^{2j} = 1/(1 + t²)^{2j} in the stereographic slope, spin 1
-the quadratic one (Radcliffe 1971; Arecchi et al. 1972). A set of faces sums to the same weight in every direction, a
-sum with no face, exactly when it is a spherical 2j-design (Delsarte, Goethals and Seidel 1977), checked over Q(√3,
-√5) on the pair, the tetrahedron, octahedron, cube, icosahedron and dodecahedron for j = ½ to 3: spin ½ is cancelled
-by any balanced set, spin 1 needs the tetrahedron, spin 2 the icosahedron, spin 3 none of them. The higher the face,
-the more faces a composite needs before its faces cancel (a reading of R1621, as R1679 revised it, marked). On the
-source's side the quadratic face is already there: for light, the tensor paint of a mass moving at 4-velocity u_s
-couples as 4M(u_s·k)²/r′, its 4-velocity dotted with light's direction twice, the Doppler factor squared; the bend is
-(4M/b)γ(1 − v_z) (Pyne and Birkinshaw 1993; Kopeikin and Schäfer 1999), for motion along the ray √((1 − v)/(1 + v)),
-which is √(h/v) on the boost chord, e^{−w} in the rapidity. Nordström's scalar is blind to light for any motion of the
-source. Not derived: that the smallest things' faces are quadratic, or any tie from spin 1's face to the graviton's
-spin 2. [exact: QFC; the readings marked]
+*The quadratic face* (QFC). The spin-j face is ((1 + n·u)/2)^{2j} = 1/(1 + t²)^{2j}, n the way it faces, u the direction
+and t the stereographic slope, spin 1 the quadratic one (Radcliffe 1971; Arecchi et al. 1972). A set of faces sums to
+the same weight in every direction, a sum with no face, exactly when it is a spherical 2j-design (Delsarte, Goethals and
+Seidel 1977), checked over Q(√3, √5) on the pair, the tetrahedron, octahedron, cube, icosahedron and dodecahedron for
+j = ½ to 3. Spin ½ is cancelled by all six, as by any set whose directions add to nought; spin 1 by all but the pair,
+four being the fewest that do it; spin 2 by the icosahedron and the dodecahedron alone; spin 3 by none. The higher the
+face, the more faces a composite needs before its faces cancel (R1621, R1679; a reading, marked). On the source's side
+the quadratic face is already there: for light, the tensor paint of a mass moving at 4-velocity u_s couples as
+4M(u_s·k)²/r′, k light's direction and r′ the distance in the mass's own frame, its 4-velocity dotted with light's
+direction twice, the Doppler factor squared. The bend is (4M/b)(1 − v_z)/√(1 − v²), v the mass's speed and v_z its part
+along the ray (Pyne and Birkinshaw 1993; Kopeikin and Schäfer 1999). For motion along the ray the factor on 4M/b is
+√((1 − v)/(1 + v)), Doppler's, the root of the ratio of the light-cone's two shares, and e^{−w} in the rapidity w.
+Nordström's scalar is blind to light for any motion of the source. Not derived: that the smallest things' faces are
+quadratic, or any tie from spin 1's face to the graviton's spin 2. [exact: QFC; the readings marked]
 
 *Is the cancellation complete?* (FRS). If the pull went through the spin face of electrons and nucleons, a spin would
-weigh more pointing toward a source than away from it, by its whole Newtonian energy: 5.04 × 10⁻³ eV for an electron
-toward the Sun, 0.65 eV for a nucleon toward the Earth's centre. The spin-polarized torsion pendulum (Heckel et al.
-2008) measured the Sun term at (−0.62 ± 1.30) × 10⁻²² eV and an electron's gravitational mass toward and away from the
-galactic centre equal to 10⁻²¹; mercury's nuclear spins (Venema et al. 1992) bound theirs below 2.2 × 10⁻²¹ eV. The
-spin face carrying the pull is excluded by 19 to 21 orders of magnitude: if the smallest writes are faced (R1621,
-R1679), the pull is not laid through the spin face of known particles. A residue left per smallest thing with random
-body-fixed directions, ε/√N, is bounded by MICROSCOPE (Touboul et al. 2022) to ε < 0.14 and by the Eöt-Wash balance
-(Schlamminger et al. 2008) to ε < 0.94 (2σ); I predicted below 0.1 from each and that was killed. Exact cancellation
-is not excluded. [data: FRS]
+weigh nothing turned one way and twice Newton's turned the other: its whole Newtonian energy to each side of the mean,
+5.04 × 10⁻³ eV for an electron and the Sun, 0.65 eV for a nucleon and the Earth. The spin-polarized torsion pendulum
+(Heckel et al. 2008) measured the Sun term at (−0.62 ± 1.30) × 10⁻²² eV and an electron's gravitational mass toward and
+away from the galactic centre equal to 10⁻²¹; mercury's nuclear spins (Venema et al. 1992) bound theirs below 2.2 ×
+10⁻²¹ eV. The spin face carrying the pull is excluded by 19 to 21 orders of magnitude: if the smallest writes are faced
+(R1621, R1679), the pull is not laid through the spin face of known particles. A leftover ε in each smallest thing, in
+random directions fixed in the body, comes to ε/√N, N the number of them, and is bounded by MICROSCOPE (Touboul et
+al. 2022) to ε < 0.14 and by the Eöt-Wash balance (Schlamminger et al. 2008) to ε < 0.94, both at two errors and rough
+to a factor of √3; below 0.1 was foretold of each, and killed. Exact cancellation is not excluded. [data: FRS]
 
-*What the faces are* [open]. What the faces are is open. As tested, the face-sum is a decomposition: a set of faces that cancels (W constant) gives the whole-sphere Green's function identically, so SHF and TNS show the sum consistent with gravity, not that gravity is made of faced reads. FRS excludes spin-½'s face as the carrier; no other physical carrier has been named or tested. Whether anything physical supplies the faces, or the face-sum is only a way to compute, is a question for a plan of its own, and until then this stays a way to think about gravity (R1184).
+*What the faces are* [open]. As tested, the face-sum is a decomposition: a set of faces that cancels, their summed
+weight the same in every direction, gives the whole-sphere Green's function identically, so SHF and TNS show the sum
+consistent with gravity, not that gravity is made of faced reads. FRS excludes spin-½'s face as the carrier; no other
+physical carrier has been named or tested. Whether anything physical supplies the faces, or the face-sum is only a way
+to compute, is a question for a plan of its own, and until then this stays a way to think about gravity (R1184).
 
 #### 6.4.3 One curve, the joins with no π, and the fine read
 
@@ -3257,12 +3289,12 @@ The kinds are §13.1's: N for what each route needs, Q for two questions, # for 
 | Light's full bend from a tensor paint | each read carries T_μν; summed, the linearized metric, γ = 1, deflection 4M/b with no π; a scalar paint gives γ = 0 or −1 | linearized general relativity, Green's function 1/\|x − x′\|; Cassini γ − 1 = (2.1 ± 2.3) × 10⁻⁵ | reproduction | TNS |
 | The field from one hemisphere at a time | each face reads its hemisphere in slopes, measure (1 + \|s\|²)^{−3/2}; Newton from one hemisphere; a reader's coupling 1 + β² (tensor), 1 − β² (Nordström); π only at declared totals | the whole-sphere Green's function, 4π; the massive-particle bend (1 + β²)2M/(bβ²) | N (no whole sphere) | SHF |
 | The quadratic face | spin-j faces 1/(1 + t²)^{2j}; faceless exactly on a 2j-design; light reads a moving mass as (u_s·k)², bend (4M/b)γ(1 − v_z), √(h/v) on the boost chord | coherent-state overlaps; spherical designs; the moving lens | reading | QFC |
-| Two moving bodies | three paints summed (momentum, motion and mutual pull, the delay of arrival): the EIH equations exactly, the advance 6πM/(a(1 − e²)); without the momentum read 1 − 8η/3 of it, summed at the moment 1 + η/6; the double pulsar's ω̇ 16.918 ± 0.039° yr⁻¹ from masses got without it | the 1PN two-body equations (Kidder 1995); J0737−3039 ω̇ = 16.899323(13)° yr⁻¹ | N | TWB |
+| Two moving bodies | three paints summed (momentum, motion and mutual pull, the delay of arrival): the EIH equations exactly, the advance 6πM/(a(1 − e²)); without the momentum read 1 − 8η/3 of it, without the term for the delay, which is the harmonic coordinates', 1 + η/6; the double pulsar's ω̇ 16.918 ± 0.039° yr⁻¹ from masses got without it | the 1PN two-body equations (Kidder 1995); J0737−3039 ω̇ = 16.899323(13)° yr⁻¹ | N | TWB |
 | A pull on a pull: Mercury's perihelion | the read sum of the field's own energy, iterated: with general relativity's source, β = 1 and 42.98″ a century; read as mass, β = −1/4 and 60.89″ | the relaxed Einstein equations; Schwarzschild in harmonic coordinates; β − 1 = (−4.1 ± 7.8) × 10⁻⁵ | N | PRH |
 | The pull on a pull, one hemisphere at a time | two pivots' reads in gnomonic slopes: β = 1, g_00 free of π (the azimuth's 2π and the source's 8π met only as their ratio), the advance 3M/p of a turn, 42.98″ a century with no π in the arithmetic; the stage the same as at first order; the ball's own geometry met on it: an arctangent a ray (the angle subtended at its centre), and its paint surrounding the reader, so both pivots read it, the far one (π/4 − 1/2)M²/D², each share a completion naming π/4 that cancels in the sum; two routes, one answer (R1651) | the whole-sphere Green's function, its 4π built in, both hemispheres summed at once; the advance 6πM/p radians | N | PSL |
 | Gravitational radiation and a binary's decay | the quadrupole flux read by two pivots in slopes, each exactly half at any tilt (the pattern even): (1/5)⟨Q⃛²⟩, the circular 32/5 and the shape 1 + 6c² + c⁴ with no π (the plane's 2π against the flux's 8π); the orbit in the half-slope t = tan(φ/2), the conic rational: f(e) exactly, the one π its total cancelled by Kepler's 2π; B1913+16 0.9983 (−1.0σ), the double pulsar 0.99998 (−0.4σ) | the sphere held whole, ∫n_in_j dΩ = 4π/3 δ_ij and the fourth moment; the true anomaly φ averaged as an angle; the same values (Weisberg and Huang 2016; Kramer et al. 2021) | N | GWR |
 | The two moving bodies, one hemisphere at a time | TWB's paints read by two pivots in gnomonic slopes, each body a ball: a ray's reads polynomials (no arctangent), the pivot facing it exact (the polar weight −dc), m/D, m, m(D + b²/(5D)); tilted, each hemisphere a share; the delay of arrival a length along each ray, its middle term the mass's rate, nonzero in each hemisphere and cancelling only in the two; the EIH acceleration exactly, 3M/p of a turn, the double pulsar +0.49σ; two routes, one answer (R1651) | the whole-sphere Green's function, the retarded sum expanded in the delay at once; the same EIH and 6πM/p radians | N | TWP |
-| Is the cancellation complete? | the spin face carrying a pull predicts a spin's weight changing by its whole Newtonian energy with its orientation | spin-polarized pendulum and Hg spins: excluded by 19–21 orders; a random residue per thing ε < 0.14 (MICROSCOPE) | data, a bound | FRS |
+| Is the cancellation complete? | the spin face carrying a pull predicts a spin's weight changing with its orientation, by its whole Newtonian energy to each side of the mean | spin-polarized pendulum and Hg spins: excluded by 19–21 orders; a random residue per thing ε < 0.14 at two errors (MICROSCOPE) | data, a bound | FRS |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
 | A contact between two balls | each ball's own push, in its own radii, the other's motion by v/h and the mass ratio (h/v)³ from the sizes; the same push as the DHV's to rounding over 1.29 million contacts on the tilt table; a mass not following its size must be carried in | one impulse in the table's frame, masses as amounts; at the tick's edge its one rounding and the SHV's can class a contact differently (75 of 1.29 million; on fresh boards 95 of 2.04 million, every one on the edge, and every other contact within a bound from the rounding) | N | TTC, POL, EOS |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
@@ -3457,39 +3489,43 @@ numbers. The agreement is the expected baseline, and a statement about the mathe
 are shared and put in, and what the two offer differently is the conception, the sphere held whole against one
 hemisphere at a time in slopes, not the number (R1652). [reading]
 
-*Gravity, reproduced* (R1622; Tom: "That's actually a great result,", then "Yes, record it"). Across GEQ, TNS, SHF and
-QFC every gravitational number came out as the DHV has it: Newton's field, Gauss and Poisson; linearized general
-relativity, γ = 1, light bent 4M/b, the Shapiro delay, Cassini's γ − 1 = (2.1 ± 2.3) × 10⁻⁵ met at 0.9σ; the moving
-lens's (4M/b)γ(1 − v_z); the spherical designs. None is new and none differs. Where the roads part is in what each
-needs: the SHV carried no π in the field, the metric, the coupling or the bend, π entering only at a total over
-directions, declared or completed (R1639) (the DHV's Green's function has its 4π built in); it read each face's own hemisphere, never the
-sphere held whole; and the bend closes algebraically, its total 2, the Shapiro delay needing one logarithm. That is the
-SHV's case at the size measured (R1625): fewer declarations for the same numbers, not a number the DHV gets wrong, which
-no measurement here could tell apart. The first nonlinear order followed (PRH): the sum, iterated with the field's own
-energy as paint, gives β = 1 and Mercury's 42.98″ a century, within 0.5σ of the ephemerides; read as mass instead, that
-energy gives β = −1/4, excluded by 16,000σ. The two-body problem at that order followed (TWB): with the bodies' momentum, motion and the delay
-of arrival summed, the Einstein–Infeld–Hoffmann equations exactly, and the double pulsar's periastron advance at 0.49σ
-from masses got without it; summed at the moment instead of on arrival, 17.8σ off. Both roads stop at the same places:
-the tensor and the second-order source are put in, not derived from the faces, and strong fields are not
-reached by these runs; radiation was reached later, by both routes (GWR). PRH and TWB used the whole-sphere Green's function: they show the framing's reach into nonlinear
-gravity, not the SHV's method there, which would read one hemisphere at a time in slopes (SHF). PSL then did so for PRH's static field:
-two pivots' reads in slopes give β = 1 and the 42.98″, g_00 free of π and the advance 3M/p of a turn: the read geometry
-and the write geometry, two routes, reach one answer, and that agreement is the result (R1651). The stage is the same as
-at first order; the ball brings its own geometry, the angle a ray subtends at its centre (an arctangent a ray, π/4 in
-each pivot's share totalled, cancelling in the sum), and its paint surrounds the reader, so both pivots read it (PSL run
-1). Radiation followed (GWR): the quadrupole flux read by two pivots in slopes, each exactly half at any tilt, totals
-(1/5)⟨Q⃛²⟩ and the circular 32/5 with no π (the plane's 2π against the flux's 8π); the orbit followed in the half-slope
-t = tan(φ/2), where the conic is rational, gives Peters and Mathews's f(e), its one π cancelled by Kepler's period; and
-the binary pulsars' decay, B1913+16 at 0.9983 (−1.0σ) and the double pulsar at 0.99998 (−0.4σ) of the read route's
-value. Two routes, one answer (R1651); the flux and the source are general relativity's, put in, and the π^{8/3} left
-in Ṗ_b written in the measured period is the orbit's own turn. The two-body terms followed by the same route (TWP):
-TWB's paints read by two pivots, each body a ball, a ray's reads polynomials; the delay of arrival a length along each
-ray, its middle term the mass's rate, nonzero in each hemisphere and cancelling only in the two; the EIH equations
-exactly and the double pulsar at +0.49σ, two routes and one answer. In all three the routes share the
-physics and its premises (general relativity's source, put in) and so are expected to share the result; what differs is
-the mathematics that carries it and the conception behind it, the sphere held whole against one hemisphere at a time in
-slopes. The agreement says the read's mathematics carries the computation, not something new about the universe (R1652). [exact: GEQ, TNS, SHF,
-QFC, PRH, TWB, PSL, GWR, TWP; data: Cassini, the ephemerides, the double pulsar, B1913+16; the assessment R1622's]
+*Gravity, reproduced* (R1622). Across GEQ, TNS, SHF and QFC every gravitational number came out as the DHV has it:
+Newton's field, Gauss and Poisson, light's full bend and the Shapiro delay, the moving lens, and which sets of faces
+cancel. The figures are in §6.4.2. None is new and none differs. Where the roads part is in what each needs: the SHV
+carried no π in the field, the metric, the coupling or the bend, π entering only at a total over directions, declared or
+completed (R1639) (the DHV's Green's function has its 4π built in); SHF read each hemisphere by itself, never the sphere
+held whole; and the bend closes algebraically, the Shapiro delay needing one logarithm. That is the SHV's case at the
+size measured (R1625): fewer declarations for the same numbers, not a number the DHV gets wrong, which no measurement
+here could tell apart. The same holds at the first nonlinear order, for one mass at rest and for two bodies moving (PRH,
+TWB; §6.4.2). Those two used the whole-sphere Green's function: they show the framing's reach into nonlinear gravity,
+not the SHV's method there, which reads one hemisphere at a time in slopes (SHF). Both roads stop at the same places:
+the tensor and the second-order source are put in, not derived from the faces, and strong fields are not reached by
+these runs.
+
+*And one hemisphere at a time.* Three runs do the first nonlinear order and radiation by the SHV's own method, two
+pivots' reads in slopes, and in each the two routes reach one answer (R1651).
+
+For PRH's static field (PSL) the two reads give β = 1 and the 42.98″, g_00 free of π and the advance 3M/p of a turn: the
+read geometry and the write geometry reach one answer, and that agreement is the result. The stage is the same as at
+first order; the ball brings its own geometry, the angle a ray subtends at its centre (an arctangent a ray, π/4 in each
+pivot's share totalled, cancelling in the sum), and its paint surrounds the reader, so both pivots read it (PSL run 1).
+
+For radiation (GWR) the quadrupole flux is read by the two, each exactly half at any tilt, and totals (1/5)⟨Q⃛²⟩, 32/5
+on a circle, with no π (the plane's 2π against the flux's 8π). The orbit, taken in the half-slope t = tan(φ/2), φ its
+angle from the nearest place, where the conic is rational, gives Peters and Mathews's f(e), its one π cancelled by
+Kepler's period. The binary pulsars' measured decay is 0.9983 of the leading order's so worked out for B1913+16 (−1.0σ)
+and 0.99998 for the double pulsar (−0.4σ). The flux and the source are general relativity's, put in, and the π^{8/3}
+left in Ṗ_b written in the measured period is the orbit's own turn.
+
+For the two moving bodies (TWP) TWB's paints are read by the two, each body a ball, a ray's reads polynomials; the delay
+is a length along each ray, its middle term the mass's rate, nonzero in each hemisphere and cancelling only in the two;
+the EIH equations come out exactly and the double pulsar at +0.49σ.
+
+In all three the routes share the physics and its premises (general relativity's source, put in) and so are expected to
+share the result; what differs is the mathematics that carries it and the conception behind it, the sphere held whole
+against one hemisphere at a time in slopes. The agreement says the read's mathematics carries the computation, not
+something new about the universe (R1652). [exact: GEQ, TNS, SHF, QFC, PRH, TWB, PSL, GWR, TWP; data: the ephemerides,
+the double pulsar, B1913+16; the assessment R1622's]
 
 *Where the SHV is the preferred path* (R1627; Tom: "seems that the latest results already show that shv is preferred
 derivation path for some things,", then "Yes, record it"). The series' assessment, each part measured. The SHV is the
@@ -3837,10 +3873,13 @@ record. By section:
   `plans/lgs-plan.md`, `plans/lns-plan.md`, `plans/kpl-plan.md`, `plans/den-plan.md`, with their `runs/`; the full
   account as it stood in the old *Reads and Writes*'s §7, `papers/archive/rw/rw-gravity-record.md`; one share
   elsewhere, `plans/isx-plan.md`, `plans/prx-plan.md`, `plans/rwx-plan.md`, `plans/bls-plan.md`, `plans/abr-plan.md`.
-- §6.4: the read–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late reads against
-  the ephemerides), `plans/tck-plan.md`, `runs/tck/`; gravity as a read–write cycle, `plans/rwc-plan.md`, `runs/rwc/`;
-  the limit for a write that keeps a slot, `plans/zno-plan.md`, `runs/zno/`; one Cauchy reading another,
-  `plans/crc-plan.md`, `runs/crc/`; the section's figures worked again, `runs/physics-cold/fourth.py`.
+- §6.4: the read–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late reads against the
+  ephemerides), `plans/tck-plan.md`, `runs/tck/`; gravity as a read–write cycle, `plans/rwc-plan.md`, `runs/rwc/`; the
+  limit for a write that keeps a slot, `plans/zno-plan.md`, `runs/zno/`; one Cauchy reading another,
+  `plans/crc-plan.md`, `runs/crc/`; gravity from reads summed, `plans/geq-plan.md`, `plans/tns-plan.md`,
+  `plans/shf-plan.md`, `plans/qfc-plan.md`, `plans/prh-plan.md`, `plans/twb-plan.md`, `plans/psl-plan.md`,
+  `plans/gwr-plan.md`, `plans/twp-plan.md`, `plans/frs-plan.md`, with their `runs/`; the figures of §6.4.1 and §6.4.2
+  worked again, `runs/physics-cold/fourth.py` and `runs/physics-cold/fifth.py`.
 - §6.6: Rutherford's scattering in half-slopes, `plans/rut-plan.md`, `runs/rut/`.
 - §7: parallax as a sum of reads, `plans/pxs-plan.md`, `runs/pxs/`, after `plans/tri-plan.md`; parallax from the corner,
   `plans/pxc-plan.md`, `runs/pxc/`; the ladder, `plans/lth-plan.md`, `plans/ltr-plan.md`; many standpoints,
@@ -3962,6 +4001,8 @@ Carter, F. W., Khaire, T. S., Novosad, V. and Chang, C. L. (2017). scraps: an op
 for analyzing and plotting superconducting resonator data. *IEEE Transactions on Applied Superconductivity* 27(4). Data
 (2016): Zenodo 10.5281/zenodo.61575.
 
+Chandrasekhar, S. (1943). Stochastic problems in physics and astronomy. *Reviews of Modern Physics* 15, 1–89.
+
 Chenciner, A. and Montgomery, R. (2000). A remarkable periodic solution of the three-body problem in the case of equal
 masses. *Annals of Mathematics* 152, 881–901.
 
@@ -4049,6 +4090,9 @@ Englert, B.-G. (1996). Fringe visibility and which-way information: an inequalit
 Ericsson, M., Achilles, D., Barreiro, J. T., Branning, D., Peters, N. A. and Kwiat, P. G. (2005). Measurement of
 geometric phase for mixed states using single photon interferometry. *Physical Review Letters* 94, 050401.
 arXiv:quant-ph/0412216.
+
+Eötvös, R. v., Pekár, D. and Fekete, E. (1922). Beiträge zum Gesetze der Proportionalität von Trägheit und Gravität.
+*Annalen der Physik* 373 (68 of the fourth series), 11–66. (Not opened.)
 
 ESA (1997). *The Hipparcos and Tycho Catalogues*. ESA SP-1200.
 
@@ -4170,6 +4214,9 @@ Henderson, R. G. and Zietz, I. (1949). The upward continuation of anomalies in t
 *Geophysics* 14(4), 517–534. (The abstract only.)
 
 Hofsäss, S., Padilla-Castillo, J. E., Wright, S. C., Kray, S., Thomas, R., Sartakov, B. G., Ohayon, B., Meijer, G. and Truppe, S. (2023). High-resolution isotope-shift spectroscopy of Cd I. arXiv:2210.11425.
+
+Holtsmark, J. (1919). Über die Verbreiterung von Spektrallinien. *Annalen der Physik* 363 (58 of the fourth series),
+577–630. (Not opened.)
 
 Horodecki, R., Horodecki, P. and Horodecki, M. (1995). Violating Bell inequality by mixed spin-½ states: necessary and
 sufficient condition. *Physics Letters A* 200, 340–344.

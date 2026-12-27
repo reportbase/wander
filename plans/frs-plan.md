@@ -77,7 +77,8 @@ Sources read (after the plan was committed):
   ± 1.5 (syst)] × 10⁻¹⁵. The test masses' dimensions as published (SUEP inner PtRh10: radii 30.801 and 39.390 mm, length
   43.330 mm; outer TA6V: 60.802, 69.401, 79.831 mm), masses from those with nominal densities (19.99, 4.43 g/cm³).
 - Schlamminger et al. 2008, *Physical Review Letters* 100, 041101 (arXiv:0712.0607): η(Be, Ti) = (0.3 ± 1.8) × 10⁻¹³; four
-  Be and four Ti bodies of 4.84 g (the ar5iv text garbled the figure; worth a check against the PDF).
+  Be and four Ti bodies of 4.84 g (the ar5iv text garbled the figure; worth a check against the PDF). *(Checked in the
+  paper, 27 December 2026: η = (0.3 ± 1.8) × 10⁻¹³, as here.)*
 
 Results:
 - **R1 holds.** The paper's own V_N, 5.04 × 10⁻³ eV, is the plan's number. Model A puts β_sun at that size (η̃ = 2); the

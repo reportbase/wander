@@ -14596,6 +14596,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper's §6.4.2 repaired** (27 Dec 2026; Tom, asked whether to make the repairs, with the cut in §13.4:
+  "yes"; `plans/physics-cold-5.md`, "What was done"; no new rule). *Reads and Writes in Physics*, all forty-nine. The
+  double pulsar refuses the harmonic form of the two-body equations with one of its terms left out, and does not say
+  whether what is read is summed as it arrives or at one moment, since the same motion comes, exactly, with every sum
+  taken at one moment in other coordinates; so TWB's reading of retardation is withdrawn and its verdict stands. For a
+  mass at rest the source is its mass alone, and what Cassini's link chooses is the rule from the sum to the metric. A
+  ball's radius takes one strength inside it and one outside. CRC's three misses are one made case's each, 59% in the
+  part square to the plane, 100% and 109%. A look, a pull and the dual vantage's sphere have their table redrawn, the
+  first column now one vantage's reads (R1772). §13.4 keeps what each route needs and the three runs that go one
+  hemisphere at a time, and points to §6.4.2 for the figures. Three references are added. *Reads and Writes* §13,
+  essays 6 and 33, the older physics notes and four plans follow. No run was made, and no run's verdict is changed. No
+  premise moves; no new number.
 - **The physics paper read cold, its §6.4.2** (27 Dec 2026; Tom, asked whether to read it next: "yes";
   `plans/physics-cold-5.md`, `runs/physics-cold/fifth.py`; no ruling). *Reads and Writes in Physics* §6.4.2, lines 1245
   to 1470, checked sentence by sentence by a Claude that had not seen the work and by me: forty-nine repairs. The

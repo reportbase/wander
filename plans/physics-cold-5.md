@@ -1,13 +1,14 @@
 # *Reads and Writes in Physics*, read cold: section 6.4.2
 
 27 December 2026 (Tom, asked whether to read it next: "yes"). `papers/reads-and-writes-physics.md` as it stood at
-51802db5, lines 1245 to 1470: §6.4.2, read geometry reading gravity, and the two densities. The opening and §1 to
-§6.4.1 were read before (`plans/physics-cold-1.md` to `plans/physics-cold-4.md`), and §6.4.3 on is to follow. A Claude
-that had not seen the work read these pages too, with what they lean on. My list was made first and was not shown to
-it. Late in its reading it came on the end of my check script's output, and it says which of its points it had before
-that; one it took from there. Each point below was then checked in the paper, in the rulings, in the run's own plan,
-or by calculation (`runs/physics-cold/fifth.py`, its parts named in brackets). Line numbers are the paper's as it
-stood. There are 49 repairs. None changes the words of a ruling. Nothing in the paper was changed by the reading.
+51802db5, lines 1245 to 1470: §6.4.2, read geometry reading gravity, and the two densities. The opening and §1 to §6.4.1
+were read before (`plans/physics-cold-1.md` to `plans/physics-cold-4.md`), and §6.4.3 on is to follow. A Claude that had
+not seen the work read these pages too, with what they lean on. My list was made first and was not shown to it. Late in
+its reading it came on the end of my check script's output, and it says which of its points it had before that; one it
+took from there. Each point below was then checked in the paper, in the rulings, in the run's own plan, or by
+calculation (`runs/physics-cold/fifth.py`, its parts named in brackets). Line numbers are the paper's as it stood. There
+are 49 repairs. None changes the words of a ruling. Nothing in the paper was changed by the reading. The repairs were
+made the same day, below.
 
 **In short.** The figures hold: each was worked again and is right, and so are the runs' verdicts. What is wrong is
 what some of them are said to show, and conditions that have been dropped. Three matter most. The section says that
@@ -17,6 +18,41 @@ same motion comes out, exactly, with every sum taken at one moment, in other coo
 is the same in all three, and what is chosen is the rule from the sum to the metric (row 17). And it says that a
 ball's radius comes from two strengths inside it, which give nothing of the radius; it takes one inside and one
 outside (row 1).
+
+## What was done
+
+27 December 2026 (Tom, asked whether to make them, with the cut in §13.4: "yes"). All 49 are made as listed below, with
+these differences.
+
+- Row 10: the row is named "Making the world k times larger", and its cell reads "the pull × k at one density, × 1/k²
+  with the masses kept".
+- Row 15: that the median is off by more or by less as the matter lies nearer or deeper is said in words. The three
+  figures, 93%, 50% and 21%, are left to `runs/physics-cold/fifth.txt`.
+- Rows 20 and 49: the pulsars' measured decay is out of §6.4.2, which points to §13.4, and is there said to be of the
+  leading order's.
+- Row 24: spin 1 is cancelled "by all but the pair, four being the fewest that do it", and spin 2 by the icosahedron and
+  the dodecahedron alone.
+- Row 27: the column is "a look's density", as drafted, and the π/2 in its total's row is said to be the relation
+  space's, since a read is given no such number (R1603).
+- Row 38: in the passage on one Cauchy reading another the vantage's height is d and the feet x₁ and x₂; the orbit's
+  6πM/(a(1 − e²)) is 6πM/p, p its semi-latus rectum; the reader's speed is v, and β is left to the relativity parameter.
+- Row 44: the root of h over v is out, and the light-cone's two shares are named in words. §13.2's table still has it.
+- Row 46: Eötvös's entry is the paper of 1922 with Pekár and Fekete. It and Holtsmark's were found on Crossref and not
+  opened, and the entries say so.
+- Row 47: §13.4's passage, which was one paragraph, is five. The first says what the two routes need and points to
+  §6.4.2 for the figures. The others keep what is told nowhere else, the three runs that go one hemisphere at a time
+  (PSL, GWR, TWP). Tom's words at its head are out, by the rule of row 32.
+- Row 48: §6.4.1 no longer speaks of the "different reasons" of the two densities, which §6.4.2 has stopped giving.
+
+The lines of "Seen on the way" are put right too: two rows of §13.2's table; *Reads and Writes* §13, with a change note;
+essays 6 and 33; and a dated note in `plans/twb-plan.md`, `plans/twp-plan.md`, `plans/crc-plan.md` and
+`plans/frs-plan.md`. So are two lines of `papers/physics.md`, the older notes, which had rows 1 and 15 in the same
+words. "Code and data" has the ten plans of §6.4.2 it lacked. Left for the reading of §13: "every facing" and "the delay
+of arrival" in the table's other rows.
+
+Checked: every ruling and every citation named before is still named in the two passages, and the only figures gone are
+those of the rows above and the ones §13.4 now points to; the map and the claims page. `npm test` was not run, since no
+page is touched.
 
 ## Repairs: said as so, and not so as it stands (26)
 

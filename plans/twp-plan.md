@@ -88,3 +88,7 @@ g > 0. The prediction unchanged.
   zero; the advance 6π(m₁ + m₂)/p, a share 3M/p of a turn.
 - **P6 holds.** The double pulsar, M = 2.5914 ± 0.0089 from the Shapiro range and mass ratio: 3M/p = 1.315634·10⁻⁵ of
   a turn an orbit, ω̇ = 16.9183 ± 0.0389° yr⁻¹ against the measured 16.899323, +0.49σ (TWB's number).
+
+*(Added 27 December 2026.) The arrival term read here is the harmonic coordinates'. In the standard post-Newtonian ones
+there is none and the motion is the same (the note at the end of `plans/twb-plan.md`). No figure and no verdict here
+changes.*

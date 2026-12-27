@@ -113,3 +113,10 @@ are summed: momentum, motion and mutual pull, and the delay of arrival. Each is 
 advance at the double pulsar's η is a third of the measured; summed at the moment instead of on arrival, 4% too large,
 17.8σ off. The coefficients (the 1PN metric's) and the point-mass regularization are put in from general relativity, as in
 PRH. P6 (2PN, radiation reaction, spins, strong fields and finite bodies) was not tested.
+
+*(Added 27 December 2026.) P4's verdict stands: what was foretold is that the harmonic form fails without ½∂²X/∂t², and
+it does. What it was said to show does not follow. The term belongs to the coordinates: in the standard post-Newtonian
+ones every sum is taken at one moment, the momentum's part of g_0j is −(7/2)V_j − ½W_j and not −4V_j, and the motion is
+the same exactly (`runs/physics-cold/fifth.py`, part 19). So the double pulsar refuses the harmonic form with a term
+left out, and does not say whether what is read is summed as it arrives or at one moment. The last lines of "What a hold
+would mean" and of P4 are to be read so (`plans/physics-cold-5.md`, row 21).*

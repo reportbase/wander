@@ -371,10 +371,10 @@ Six more runs on 25 November (GDI, MVM, LDL, ACC twice, COS, all exact, their pr
 masses at rest to bodies with size, to masses that move and speed up, and to light's own delay.
 
 A ball. Two plumb lines outside a ball point at its centre exactly. No set of directions gives its radius: a place
-inside reads the same direction as a place outside, and the radius appears in neither. What gives the radius is a
-ratio of strengths along a line through the centre: outside, the strength times the distance squared stays the same;
-inside it falls as the cube of the distance over the radius. One such ratio inside gives the radius in counted steps,
-with no mass.
+inside reads the same direction as a place outside, and the radius appears in neither. What gives the radius is a ratio
+of strengths along a line through the centre: outside, the strength times the distance squared stays the same; inside it
+falls as the cube of the distance over the radius. One such ratio, of a place inside against a place outside, gives the
+radius in counted steps, with no mass.
 
 A lens. A point mass makes two images of one source, on a line through it. Their directions alone give the ring's
 size, the geometric mean of their two distances from the lens, and the source's place. Their brightness ratio is the
@@ -472,11 +472,12 @@ once, where the last fingers meet the matter. Tom, later: "forget pointers, its 
 average lies on the masses read from a + d to fifteen digits, and raising the reader sinks every mass by as much
 (Tom, 27 November: "Gravity has its own cautchy. So fingers browsing fingers browsing gravity array").
 
-It stops in two places, and both were predicted. The median of the painted pulls is 59% off: the reading is the heat's
-average, a sum, so a read passed through a summed payload comes out a sum, and the order a read keeps is lost on the way. And the
-plane must have nothing on the reader's side of it: matter between the plane and the reader puts the reading 82% off,
-matter above the reader 96%. Afterwards, not predicted: what lies on a layer's own side is read as its mirror in the
-plane. Classical throughout: the Poisson kernel's semigroup, geophysics' upward continuation, Kelvin's images.
+It stops in two places, and both were predicted. The median of the painted pulls is off, in the case worked by 59% in
+the part square to the plane: the reading is the heat's average, a sum, so a read passed through a summed payload comes
+out a sum, and the order a read keeps is lost on the way. And the plane must have nothing on the reader's side of it:
+matter between the plane and the reader puts the reading 100% off in the case worked, matter above the reader 109%.
+Afterwards, not predicted: what lies on a layer's own side is read as its mirror in the plane. Classical throughout: the
+Poisson kernel's semigroup, geophysics' upward continuation, Kelvin's images.
 
 The plane's matter need not be smooth. Tom, the next day: "seems to me you can have a SHV sweep of a DHV sweep. in
 other words a continuous read heat sweeping a discrete write heat." Lay the read's weight over writes standing at the

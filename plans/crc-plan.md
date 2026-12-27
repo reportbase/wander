@@ -66,3 +66,9 @@ Reading: a Cauchy reading a Cauchy is one Cauchy, the heights added, and it retu
 standpoint, but only as a heat-weighted sum (a write's statistic, not a read's), only with nothing on the reader's side
 of the painted plane, and what is on that side it sees as its mirror. Classical in every part (Poisson's integral,
 upward continuation, the method of images); the sorting is the stage's, support by the same results (R1229).
+
+*(Added 27 December 2026.) C4 says that its misses are |R − g|/|g|; the script took the largest single part's. The 59%
+is of the part square to the plane, and as whole vectors the other two are 100% and 109%, not 82% and 96%
+(`runs/physics-cold/fifth.py`, part 20). Each is of the one case worked: straight above one mass the median is off by
+93%, 50% or 21% as the mass lies a quarter, one or four of the reader's heights below the plane (part 17). The verdict
+stands, all being far over 1%.*

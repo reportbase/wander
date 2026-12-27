@@ -459,29 +459,30 @@ Then (SPN R440; Tom: "proceed with recommended changes") a real-data test of the
 ### 2.2 Exact arithmetic
 
 - **Gravity by direction, and on the stage** (GRV, FCL runs 1–12, GDI, MVM, LDL, ACC runs 1–2, COS, 23–25 November; SPN
-  R1180–R1224; *Reads and Writes* §7, essay 33). A pull is a fixed weight over directions times the matter met along each;
-  through a plane that weight is the Cauchy, the same law a look lays on the plane (half within √3 heights), and above a
-  sheet the pull is 2πG times its Cauchy-weighted density. A pull is not a read: it has no facing, sums both hemispheres
-  and carries an amount, and with a facing for a moment its two halves subtract where a look's add. Directions give
-  places and ratios sizes: two masses meet where the pull flips, at a distance ratio √μ, the exchange's fixed point; a
-  ball's centre from two plumb lines, its radius only from strength ratios inside; a point lens's ring √(θ₊|θ₋|) and an
-  unseen lens's place from its images' directions and brightness ratio q²; no mass without G. A moving mass's look points
-  at its retarded place, its weak-field pull at its present place to the speed's square (past β = 1/√3 it pushes on the
-  line of motion, known). A mass at rest but accelerating is looked at, and pulled by an opposite charge, toward ½aT²
-  along a; its gravity pulls toward (7/2)aT², kept when a partner in orbit does the accelerating (the
-  Einstein–Infeld–Hoffmann equation, checked exactly at rational points). A lens's delay has its shape from the images'
-  directions, ½(q − 1/q) + ln q for a point mass, and its size from the mass, 4GM(1 + z)/c³. A read's own cosine weight
-  with no amount is the occupancy's first moment, the projected solid angle D; a pull is D's integral weighed by each
-  direction's column, for a ball G·ρ·(4R/3)·D at every distance outside (Newton's shell theorem read so), for a cube not.
-  The Cauchy form fixes the heat and never the paint: different matter can pull alike. Classical throughout; the
-  sorting ours; no new physics.
+  R1180–R1224; *Reads and Writes* §7, essay 33). A pull is a fixed weight over directions times the matter met along
+  each; through a plane that weight is the Cauchy, the same law a look lays on the plane (half within √3 heights), and
+  above a sheet the pull is 2πG times its Cauchy-weighted density. A pull is not a read: it has no facing, sums both
+  hemispheres and carries an amount, and with a facing for a moment its two halves subtract where a look's add.
+  Directions give places and ratios sizes: two masses meet where the pull flips, at a distance ratio √μ, the exchange's
+  fixed point; a ball's centre from two plumb lines, its radius only from two strengths, one inside it and one outside;
+  a point lens's ring √(θ₊|θ₋|) and an unseen lens's place from its images' directions and brightness ratio q²; no mass
+  without G. A moving mass's look points at its retarded place, its weak-field pull at its present place to the speed's
+  square (past β = 1/√3 it pushes on the line of motion, known). A mass at rest but accelerating is looked at, and
+  pulled by an opposite charge, toward ½aT² along a; its gravity pulls toward (7/2)aT², kept when a partner in orbit
+  does the accelerating (the Einstein–Infeld–Hoffmann equation, checked exactly at rational points). A lens's delay has
+  its shape from the images' directions, ½(q − 1/q) + ln q for a point mass, and its size from the mass, 4GM(1 + z)/c³.
+  A read's own cosine weight with no amount is the occupancy's first moment, the projected solid angle D; a pull is D's
+  integral weighed by each direction's column, for a ball G·ρ·(4R/3)·D at every distance outside (Newton's shell theorem
+  read so), for a cube not. The Cauchy form fixes the heat and never the paint: different matter can pull alike.
+  Classical throughout; the sorting ours; no new physics.
 - **A Cauchy reading a Cauchy** (CRC, 26 November; SPN R1236; `plans/crc-plan.md`). A reader at height a above a plane
-  painted with the pull of matter below lays its heat, the flat screen's cos³ (the 3D Poisson kernel P_a), over gravity's
-  take there (P_h): the two compose to one, heights adding, and the heat-weighted reading is exactly the pull at the
-  reader's own place, every component; on the line the Cauchy at (X − m₂) + i(a + h + c). It stops where the statistic is
-  a read's (the median of the painted pulls 59% off: the identity is a first moment, a sum) and where matter lies on the
-  reader's side of the plane (82% and 96% off; that matter read as its mirror in the plane, vertical flipped, post hoc).
-  [exact] Classical (Poisson's integral, upward continuation, the method of images); not new physics.
+  painted with the pull of matter below lays its heat, the flat screen's cos³ (the 3D Poisson kernel P_a), over
+  gravity's take there (P_h): the two compose to one, heights adding, and the heat-weighted reading is exactly the pull
+  at the reader's own place, every component; on the line the Cauchy at (X − m₂) + i(a + h + c). It stops where the
+  statistic is a read's (the median of the painted pulls off, in the case worked by 59% in the part square to the plane:
+  the identity is a first moment, a sum) and where matter lies on the reader's side of the plane (100% and 109% off in
+  the two cases worked; that matter read as its mirror in the plane, vertical flipped, post hoc). [exact] Classical
+  (Poisson's integral, upward continuation, the method of images); not new physics.
 - **One premise for light and gravity** (CLM, LGS, LNS, 25 November; SPN R1227–R1231; *Reads and Writes* §7, "Gravity on
   the stage, in one account"; essay 33 §15). What a direction carries does not depend on how far along it its source
   lies: for gravity a direction's pull is its column, wherever the matter sits along the line, which holds exactly for
