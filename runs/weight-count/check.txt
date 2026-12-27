@@ -1,0 +1,20 @@
+1, 2. whole places below a ratio at K = 2^n, in fractions, over K; and the Cauchy's share
+      3 0.750000 0.750000 0.792969 0.795166   0.795167   within 1/K
+    1/2 0.250000 0.250000 0.292969 0.295166   0.295167   within 1/K
+      2 0.500000 0.687500 0.703125 0.704773   0.704833   within 1/K
+    7/5 0.500000 0.562500 0.601562 0.605103   0.605137   within 1/K
+1. 40 stretches, 18 counts: largest |count(K) - count(M)| over (1/K + 1/M): 0.9890
+3. doublings : largest K x |count - the Cauchy's share| 0.958 0.989 0.957
+3. thirds    : largest K x |count - the Cauchy's share| 0.957 0.982 0.979
+3. primes    : largest K x |count - the Cauchy's share| 0.999 0.951 0.993
+4. the same read, its steps drawn out by a stretch c, so that what lies across from s is -c^2/s: the count up to b/a = 3, K = 1024
+   c = 1: 0.7949   across from 1 is -1
+   c = 2: 0.6250   across from 1 is -4
+   c = 3: 0.5000   across from 1 is -9
+   a pair with no such clause, steps of 1/(1 + as + s^2): the count up to 3 on home to horizon, against the Cauchy's
+   a = 0.0: 0.7949, 0.7952
+   a = 1.0: 0.7676, 0.7952
+5. the loss of K places against a read M times finer, the paint falling as the count: 1 - (mean over M of the finer places)^2
+   K = 2: 0.14645 0.17893 0.18878 0.18943   the paper's 0.18943
+   K = 4: 0.03806 0.04730 0.05017 0.05036   the paper's 0.05036
+   K = 8: 0.00961 0.01199 0.01274 0.01278   the paper's 0.01279
