@@ -5260,19 +5260,23 @@ The passages sit in four homes (R1485; physics §6.4.1–6.4.4):
   count, and with the same noise in every channel pairs at one distance were 20% to 29% apart (SEP); a row of stations'
   twin x/sin x (ACS); marks one step apart pass for a continuum once their ripple, about 2e^(−2πA) either way for a
   thumb of A steps, is too small to be told (CDW). Tunnels from gravity: Březno's depths 18.9 ± 2.3 m and 13.6 ± 1.8 m
-  against 16.25 and 17.25 m (FCL run 11); 1.64 ± 0.39 m against 2.0 m on Stray et al.'s quantum gravimeter (FCL runs 13
-  and 14); the mass line −3,778 ± 1,434 kg/m against −7,454, killed at 2.6σ and within half an error of the site model's
-  −4,377 (DEN); the curve's total gives the missing mass, 71 and 61 t/m against 75–97 (OCD). Gauss's total with no π,
-  whether a mass lies inside a closed surface told by half-slope pairs joined by multiplying (Van Oosterom and Strackee
-  1983), to 5.6·10⁻¹⁵; it is a sum over the surface, and not the one the pull at a place is, over the directions there
-  (GSH; R1917). A smear and a row of N like rods seen end on part at a K in proportion to N, 4.807·N for the layout
-  tried first and from 2.5·N to 38·N over six, each foretold within 0.4%. It is where |x/sinh x − 1| = 1 for the complex
-  number x = (K/N)·ℓ·u/2, with ℓ the row's length and u the rate, at the row's slower end, of ln q along it, q the
-  factor by which the read's error falls with each place more. These are the first numbers here worked out ahead rather
-  than recovered, and they come from the classical pull (§16); the closed form was not found in a snippet-depth search
-  (ACT; Trefethen and Weideman 2014). S2 about Sgr A\* gives 8.6 kpc, within 4% of the published distance, and 4.6·10⁶
-  suns, within 4% of what the published S2 orbit implies there and 8% above the 4.28·10⁶ published from all the stars,
-  the period in the observer's years from the reads alone (KPL; Gillessen et al. 2017).
+  against 16.25 and 17.25 m, the values seen before the predictions were written (FCL run 11); 1.64 ± 0.39 m against 2.0
+  m by Stray et al.'s gravity gradiometer (FCL runs 13 and 14); the mass line −3,778 ± 1,434 kg/m against −7,454 for a
+  tunnel with no wall, killed at 2.6σ, or 2.1σ where the depth moves with it, and within half an error of the authors'
+  whole site model's −4,377 (DEN); the curve's total, divided by the share the survey keeps at the built depth, gives
+  the missing mass, 71 and 61 t/m, where the clay's density as logged makes 61 to 68 and as found in two laboratories 70
+  to 97 (OCD). A neighbour moves a curve's width as it moves its height, so neither the depth nor the mass is one body's
+  until the others are taken out (R1919). Gauss's total with no π, whether a mass lies inside a closed surface told by
+  half-slope pairs joined by multiplying (Van Oosterom and Strackee 1983), to 5.6·10⁻¹⁵; it is a sum over the surface,
+  and not the one the pull at a place is, over the directions there (GSH; R1917). A smear and a row of N like rods seen
+  end on part at a K in proportion to N, 4.807·N for the layout tried first and from 2.5·N to 38·N over six, each
+  foretold within 0.4%. It is where |x/sinh x − 1| = 1 for the complex number x = (K/N)·ℓ·u/2, with ℓ the row's length
+  and u the rate, at the row's slower end, of ln q along it, q the factor by which the read's error falls with each
+  place more. These are the first numbers here worked out ahead rather than recovered, and they come from the classical
+  pull (§16); the closed form was not found in a snippet-depth search (ACT; Trefethen and Weideman 2014). S2 about Sgr
+  A\* gives 8.6 kpc, within 4% of the published distance, and 4.6·10⁶ suns, within 4% of what the published S2 orbit
+  implies there and 8% above the 4.28·10⁶ published from all the stars, the period in the observer's years from the
+  reads alone (KPL; Gillessen et al. 2017).
 
 *Two vantages, checked.* A ball lying across the plane between two opposite vantages gives each of them half its pull,
 with sideways parts that cancel, and the two halves add to Newton's M/D² (SHF, to 10⁻¹⁶). Which way the two face makes

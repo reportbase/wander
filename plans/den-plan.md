@@ -94,3 +94,11 @@ tunnel alone they part, and they part unequally: the site's other bodies move th
 mass read 46% (−8,042 → −4,377). The width is the stage's and barely notices the neighbours; the height is the paint's
 and takes up everything else in view. The measured mass is the site's, not the tunnel's, and the density read from it
 with the tunnel's area alone (912 kg/m³) is half the soil's for that reason, as far as these 17 stations can say.
+
+*27 December 2026, from the physics paper's cold reading (`plans/physics-cold-7.md`, `runs/physics-cold/seventh.py`,
+part 3; R1919): the line told after the fact, "with D₁ held at the plans' 2.0 m the fit is poor (χ² 75.5) and λ falls
+to −343 ± 670", came of a search that had stuck at a wrong place along the road. The best fit there is −5,130 ± 680
+kg/m at χ² 24.9, 31% short. With the mass held at −7,454 and the depth left free the fit is worse by 4.5 in χ², 2.1
+errors where the straight-line error has 2.6. The lined −4,077 of M5 puts the wall inside the void of 2.05 m by 2.02 m;
+the article has the tunnel 2 m by 2 m inside its wall, which makes it about −6,300. And "the width barely notices the
+neighbours" does not hold in general, nor is the measured mass the site's. The verdicts stand.*

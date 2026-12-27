@@ -274,13 +274,14 @@ figure: two gravity profiles across the Březno railway tunnel, from a preprint 
 were written after the values had been seen, which the lab's rules do not allow as a test, and the plan says so.
 
 Fitted with the Cauchy's curve, the two profiles put the tunnel 18.9 ± 2.3 m and 13.6 ± 1.8 m down, against true
-mid-heights of 16.25 and 17.25 m. Their mean is 15.6 ± 1.4 m against 16.75 m, about 12% off. Multiply every measured
-value by 7 and the depth read does not move, as it should not: the depth is in the shape. The data could not tell a
-buried line from a buried ball; both curves fitted. One prediction was killed (§17). A second site, Medford Cave, read
-7 ft against 24 ft; a cave is not a clean line, and the miss stands as it came.
+mid-heights of 16.25 and 17.25 m. Their mean is 15.6 ± 1.4 m against 16.75 m, 7% short and within its error, one being
+16% too deep and the other 21% too shallow. Multiply every measured value by 7 and the depth read does not move, as it
+should not: the depth is in the shape. The data could not tell a buried line from a buried ball; both curves fitted. One
+prediction was killed (§17). A second site, Medford Cave, read 7 ft against 24 ft; a cave is not a clean line, and the
+miss stands as it came.
 
-So the rule holds once, to about an eighth, on one clean site. It is the classical rule and nothing more. A second
-clean site is still wanted.
+So the rule holds once, to about a fifth on each profile, on one clean site. It is the classical rule and nothing more.
+A second clean site is still wanted.
 
 ## 12. The front and the depth
 
@@ -566,42 +567,43 @@ slice's curvature −r_s/(2r³) at second order. In tetrahedra the deficit sits 
 one root, the edge's own length. π returns with the deficit as an angle and with Regge's action, the part that makes
 it gravity rather than geometry.
 
-Three checks followed (R1302). On real ground, the Březno tunnel's profiles: the curve's area gives the tunnel's missing
-mass, 71 and 61 tonnes a metre against 75 to 97 from its size and the clay, roughly right; but a survey a hundred metres
-wide, its trend taken from its ends, keeps only about half the area, and how much depends on the depth, so on real
-ground the depth has to be brought in. On a fine read: a smooth smear of mass and a row of separate rods, seen end on,
-look alike until the read has places enough, about 4.8 places for every rod (ACT: 9, 27 and 66 for 4, 8 and 16, climbing
-to 4.81 a rod as the row grows, the midpoint rule's aliasing in closed form), so discreteness acts only on a read fine
-enough to see it. And the 4.8 is not fixed: it is set by where the read stands and where the matter ends. Worked out
-from the far end of the row alone, it was predicted for six different layouts, from 2.5 to 38 places a rod, and each
-came out within half a percent. For point masses in space it is another law, the smear's error falling only as 1/K⁴. The
-arithmetic behind it is the textbook midpoint rule; surveyors of gravity have long had rules of thumb for when point
-masses can stand in for a body (equivalent sources a few station spacings deep); the threshold in closed form was not
-found in one search. It is the first number in this essay worked out ahead rather than recovered, and it was worked out
-from the classical pull of a row of rods, not from the framing. A real survey does not stand at the read's places but on
-stations spaced evenly along the ground (ACS). There the same law turns from a hyperbolic sine to an ordinary one: the
-row and the smear part at about 0.6 stations for every rod, and at exactly one station a rod the row resonates, reading
-a thousand times worse than the smear. At the read's own places there is a peak of the kind too, a low one, a few times
-the smear's. The law belongs to each end of the row; a whole row adds its two ends, and where they cancel it can stray
-as far as it likes. And the surveyors' rule of thumb for how deep to put their stand-in masses can be set beside a row
-of rods, where it is one curve: too shallow and the rods ripple between stations by 1/sinh(2πu), too deep and fitting
-them is ill-conditioned by cosh(πu), and the one is the other squared, near enough. (Their own stand-ins are point
-masses on a plane, and there the two are not one curve.) Put together: how many places a rod it takes to see a row as
-pieces is a matter of layout; even spacing buys a sharp resonance; a finite row keeps the law only where its two ends do
-not cancel; and the surveyors' lower bound has some reason other than discreteness. None of it has yet been looked for
-in a measured profile.
+Three checks followed (R1302). On real ground, the Březno tunnel's profiles: the curve's area should give the tunnel's
+missing mass. But a survey a hundred metres wide, its trend taken from its ends, keeps only about half the area, and how
+much depends on the depth, so on real ground the depth has to be brought in. With it, the areas make 71 and 61 tonnes a
+metre. The tunnel's size and the clay make 61 to 68 by the clay's density as logged in the borehole, which the surveyors
+trust most, and up to 97 by what two laboratories found. On a fine read: a smooth smear of mass and a row of separate
+rods, seen end on, look alike until the read has places enough, about 4.8 places for every rod (ACT: 9, 27 and 66 for 4,
+8 and 16, climbing to 4.81 a rod as the row grows, the midpoint rule's aliasing in closed form), so discreteness acts
+only on a read fine enough to see it. And the 4.8 is not fixed: it is set by where the read stands and where the matter
+ends. Worked out from the far end of the row alone, it was predicted for six different layouts, from 2.5 to 38 places a
+rod, and each came out within half a percent. For point masses in space it is another law, the smear's error falling
+only as 1/K⁴. The arithmetic behind it is the textbook midpoint rule; surveyors of gravity have long had rules of thumb
+for when point masses can stand in for a body (equivalent sources a few station spacings deep); the threshold in closed
+form was not found in one search. It is the first number in this essay worked out ahead rather than recovered, and it
+was worked out from the classical pull of a row of rods, not from the framing. A real survey does not stand at the
+read's places but on stations spaced evenly along the ground (ACS). There the same law turns from a hyperbolic sine to
+an ordinary one: the row and the smear part at about 0.6 stations for every rod, and at exactly one station a rod the
+row resonates, reading a thousand times worse than the smear. At the read's own places there is a peak of the kind too,
+a low one, a few times the smear's. The law belongs to each end of the row; a whole row adds its two ends, and where
+they cancel it can stray as far as it likes. And the surveyors' rule of thumb for how deep to put their stand-in masses
+can be set beside a row of rods, where it is one curve: too shallow and the rods ripple between stations by 1/sinh(2πu),
+too deep and fitting them is ill-conditioned by cosh(πu), and the one is the other squared, near enough. (Their own
+stand-ins are point masses on a plane, and there the two are not one curve.) Put together: how many places a rod it
+takes to see a row as pieces is a matter of layout; even spacing buys a sharp resonance; a finite row keeps the law only
+where its two ends do not cancel; and the surveyors' lower bound has some reason other than discreteness. None of it has
+yet been looked for in a measured profile.
 
 A measured profile did test the other half of the curve (DEN). Over the Birmingham tunnel, the gradiometer's curve had
 given its depth from its width, with no mass and no G. Its height, once the depth is read, gives the missing mass along
-each metre of tunnel, with G carried in: about 3,800 kilograms a metre, give or take 1,400. The building plans, a box
-2 m across where 1,800 kg of soil a cubic metre is missing, say 7,450. Killed, 49% short. But the authors' own model of
-the whole site, walls and ground and all, read the same way, gives 4,400, within half an error of the data. The site's
-other bodies move the depth read by 14% and the mass read by 46%. The width is the stage's and hardly notices the
-neighbours; the height is the paint's and takes up everything in view. And no density comes out of the curve at all:
-divide in the tunnel's area from the plans and it reads 900 kg a cubic metre, half the soil's, because the mass the curve
-carries is the site's. Put as a rule: the width reads where, and the neighbours barely touch it; the height reads
-how much, of everything in view, and a mass read from a curve is the whole site's until the other bodies are known and
-taken out (R1315). And for a body of 27 masses the join ends all, none or half mass by mass, and counts the ones inside.
+each metre of tunnel, with G carried in: about 3,800 kilograms a metre, give or take 1,400. The authors' model of the
+tunnel, a box 2 m across where 1,800 kg of soil a cubic metre is missing, says 7,450. Killed, 49% short; about a third
+of that would be the tunnel's concrete wall, which the box leaves out. But the authors' own model of the whole site,
+walls and ground and all, read the same way, gives 4,400, within half an error of the data. In their model the site's
+other bodies move the depth read by 14% and the mass read by 46%. And no density comes out of the curve at all: divide
+in the tunnel's area and it reads 900 kg a cubic metre, half the soil's. Put as a rule: a neighbour moves a curve's
+width as it moves its height, so neither the depth nor the mass read from a curve is one body's until the others are
+known and taken out (R1919, refining R1315). And for a body of 27 masses the join ends all, none or half mass by mass,
+and counts the ones inside.
 
 ## 17. What was killed
 
@@ -630,9 +632,9 @@ stay recorded as killed.
   sooner; the parting point, worked out in run 2, is 4.8 places a rod.
 - In ACS, Claude guessed the even stations' law would hold on the whole segment; it fails where the two ends cancel,
   and holds end by end (run 3). A loop in Claude's code stepped past its own bracket and was run again.
-- In DEN, Claude set the tunnel's mass from the plans against a curve that carries the whole site's; it read 49% short,
-  as the authors' site model does. A second clause said the data could not tell the plans from a lined tunnel; they
-  can, by its letter, though the unlined site model sits there too.
+- In DEN, Claude set the tunnel's mass from the authors' model against a curve its neighbours help to draw; it read 49%
+  short, as the authors' site model does. A second clause said the data could not tell the plans from a lined tunnel;
+  they can, by its letter, though the unlined site model sits there too.
 - In CLM, both numerical checks of the outside shell were killed by Claude's numerics: an inverse square root at the
   edge direction loses half the digits. The exact identity they checked stands.
 
@@ -686,9 +688,9 @@ right, and then a look at it as another (R1313, R1314; Tom, 29 November: "Read g
 geometry is the same as write geometry but it has a face"; "the write geometries play is the ubiverse itself. The read
 geometries play is the write geometry."). The masses, their pulls and their motions are write geometry, and they go on
 perfectly well with no observer looking on: that play is the universe. A look has a face, and its paint is the light
-from those same masses. Both are laid on the one stage. So gravity is told first with no observer at all, each pull
-read at its place (R1632), then looked at, and only then named and measured by someone, the unusual part, where the
-tunnel's mass came out half what the plans said because the curve held the whole site's. The dual vantage is neither
+from those same masses. Both are laid on the one stage. So gravity is told first with no observer at all, each pull read
+at its place (R1632), then looked at, and only then named and measured by someone, the unusual part, where the tunnel's
+mass came out half what the plans said because its neighbours helped to draw the curve. The dual vantage is neither
 play: it is a synthesis of looks.
 
 The stage is wider than the look. The Cauchy was met as the weight a standpoint lays over directions. It is also the

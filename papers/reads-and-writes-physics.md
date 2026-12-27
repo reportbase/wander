@@ -258,10 +258,10 @@ at infinity, zero at the ground) that plays the part of the vertical. On the sta
 slope is −2s/(1 + s²)², zero at home and steepest at s = 1/√3. Per unit of ln s the density is ½·sech(ln s), and its
 gradient is zero at the corner. So a gradient is quoted with its chart. Following a gradient to find a source moves the
 pivot, a write between reads. The gradient has been read on measured data already: a buried tunnel's depth from a
-gradient's zero crossings, with no density and no G (FCL runs 13–14, Stray et al. 2022's tunnel, within one error of the
-plans' depth; §6.4.4, "A depth from a gradient's zero crossings"), beside the same rule on the pull itself, at another
-tunnel (FCL run 11, Březno, one profile 16% high and one 21% low; §6.4.4). It is the classical half-width rule moved to
-the gradient.
+gradient's shape along a road, with no density and no G (FCL runs 13–14, Stray et al. 2022's tunnel, 18% short of the
+depth in the authors' model and within one error of it; §6.4.4, "A depth from a gradient"), beside the same rule on the
+pull itself, at another tunnel (FCL run 11, Březno, one profile 16% high and one 21% low; §6.4.4). It is the classical
+half-width rule moved to the gradient.
 
 ### 1.4 Standings
 
@@ -674,12 +674,12 @@ no look has: they choose which of two mirror orientations the star took (χ² 32
 a year, give the distance (8.6 kpc) and with it the size in au and the mass (4.6·10⁶ suns): within 4% of the paper's
 distance and of the 4.45·10⁶ its S2 elements imply at that distance, and 8% above the 4.28·10⁶ it quotes, which is from
 all its stars together. Every place doubled halves the distance and moves nothing else. The amounts leave the shape
-where the looks put it: a gap of 1–3% to the paper's orbit stays, and it is neither the frame, nor the want of the
-velocities, nor the light's travel time across the orbit (a few days, moving the fit by a tenth of the gap); the paper's
-joint fit of several stars is untested. What failed: the first estimator's shape, angles, period and size, by its own
-fault, which a second put right; one angle of the orbit from undated places, 5.6° off where 5° was allowed; and the four
-predictions that freeing the frame, or adding the velocities, would bring the orbit to the paper's. [data: KPL, runs
-2–6]
+where the looks put it: a gap to the paper's orbit stays, about half a percent in the shape and the period and 2% in the
+size, and it is neither the frame, nor the want of the velocities, nor the light's travel time across the orbit (a few
+days, moving the fit by a tenth of the gap); the paper's joint fit of several stars is untested. What failed: the first
+estimator's shape, angles, period and size, by its own fault, which a second put right; one angle of the orbit from
+undated places, 5.6° off where 5° was allowed; and the four predictions that freeing the frame, or adding the
+velocities, would bring the orbit to the paper's. [data: KPL, runs 2–6]
 
 ## 5. The moving sky
 
@@ -1160,13 +1160,13 @@ away, fills the solid angle D₀ = π(R/d)², each direction counted by the rece
 of lengths. Its light is B·D₀, B its brightness, and its pull Gρ(4R/3)·D₀, at every distance outside (COS, LGS). A
 cube's light is B times its own D₀ too, and its pull is no fixed amount times it. A shell pulls from outside as its mass
 at its centre and from inside not at all, since a chord meets a sphere at equal angles at its two ends, so opposite
-directions carry equal columns (CLM): Newton's shell theorems (1687, book I, Propositions 70 and 71), the inside one the
-shorter route and the one that uses the premise whole; the outside theorem alone would allow a force growing as r.
-Inside a cube's shell opposite columns need not be equal: 12 of 40 pairs differed, where half or more were foretold
-(GRV). One ball's pull over its light, Gρ(4R/3)/B, is 4πG times its mass-to-light ratio, with no distance in it; a
-face-on cube's moves 76% between half a side and twenty sides off, and an absorbing medium breaks light's half of the
-premise while gravity's stands. Two sums made as a check on CLM's shell missed the closeness foretold, by their own
-arithmetic; the theorem is by algebra. [exact: CLM, LGS, COS, GRV, ISD]
+directions carry equal columns (CLM): Newton's shell theorems (1687, book I, Propositions 70 and 71). The inside one is
+the shorter to show, and uses the premise whole; the outside theorem alone would allow a force growing as r. Inside a
+cube's shell opposite columns need not be equal: 12 of 40 pairs differed, where half or more were foretold (GRV). One
+ball's pull over its light, Gρ(4R/3)/B, is 4πG times its mass-to-light ratio, with no distance in it; a face-on cube's
+moves 76% between half a side and twenty sides off, and an absorbing medium breaks light's half of the premise while
+gravity's stands. Two sums made as a check on CLM's shell missed the closeness foretold, by their own arithmetic; the
+theorem is by algebra. [exact: CLM, LGS, COS, GRV, ISD]
 
 *A write is read with its faces cancelled* (R1286, R1345, R1632). A write is faceless (R1039, R1240, R1316, R1319), and
 two things follow for its pull.
@@ -1595,9 +1595,9 @@ at u = 2.5, 8·10⁻¹⁷ and 7.7·10⁷ at u = 6. Dampney's own stand-ins are p
 on a square grid the product grows, 3.4 at u = 1 and 1.5·10⁶ at 6. On either, the ripple at 2.5 spacings is far under
 what a survey can tell, so it is not what sets the lower limit (Dampney's reasons not read). The ripple is in print
 (Feynman, Leighton and Sands 1964, §7-5; Chapman, Hewett and Trefethen 2015); the product, and the law in stations to a
-rod, were not found. The law of parting is untested on a measured profile. The one profile here on even stations over a
-depth known from plans (DEN, §6.4.4) lies too deep for its stations to show anything of it, its half-ripple 2·10⁻⁹.
-[exact: ACS]
+rod, were not found. The law of parting is untested on a measured profile. The three profiles here on even stations over
+a known depth (§6.4.4) lie too deep for their stations to show anything of it, their half-ripples under 10⁻⁷. [exact:
+ACS]
 
 *What passes for a continuum* (R1268–R1271; CDW runs 1–3; on a line, `gravity-ring.html`'s row). Let marks stand at the
 whole numbers, and let the stage's density, scaled to a total of 1, its thumb H steps long and its home f of the way
@@ -1649,39 +1649,67 @@ shape. So what is said above of counted noise is untested on data. [exact, data:
 
 #### 6.4.4 Bookkeeping and measured ground
 
-*What it takes as given.* The inverse square, as the column premise or Gauss's law; the masses and G as amounts. It
-gives no mechanism for why mass pulls, and a pull is still not a look (R1183, R1435). What it gives is the same
-results from one stage and a shorter route in one place, the inside of a shell from a chord's two angles (R1229); the
-outside is no shorter than Gauss's law. Each part is in print (Newton's Propositions 70, 71, the brightness theorem,
-the thin lens, the Einstein–Infeld–Hoffmann equation); setting them on one stage beside the read was not found in the
-searches made (`plans/fcl-literature.md`, CLM's). On measured ground the curve's two numbers part: the width reads
-where, unmoved by the neighbours; the height reads how much, of everything in view (R1315). A mass read from a curve
-is the whole site's until the other bodies are taken out, and naming it one body's is bookkeeping.
+*What it takes as given.* The inverse square, as the column premise (§6.4.1) or as Gauss's law; that pulls add; the
+masses and G, as amounts; and, where §6.4.2 goes past Newton, general relativity's rule from the sum to the metric and
+its source at the second order. It gives no mechanism for why mass pulls, and a pull is still not a look (R1183, R1632,
+R1774). What it gives is the same results from one stage. In one place the way is shorter than solving a field equation:
+a shell does not pull what is inside it, since a chord meets a sphere at equal angles at its two ends, and that is
+Newton's own proof (Proposition 70; R1229). Outside the shell it is no shorter than Gauss's law. Each part is in print,
+and so, for light, is an even spread from a point landing as the Cauchy. Setting them on one stage beside the read was
+not found in two searches, one round each and mostly at snippet depth (`plans/fcl-literature.md`, `plans/clm-plan.md`).
 
-*A depth from a dip's width* (FCL run 11). The Březno railway tunnel's two profiles (Blecha and Mašín, read from a
-figure): 18.9 ± 2.3 m and 13.6 ± 1.8 m against 16.25 and 17.25 m, the first 16% high and the second 21% low (1.2 and
-2.0 of their errors), with no density. [data: FCL run 11]
+*Whose curve it is* (R1315, R1919). On measured ground a curve is drawn by everything near it. Its width tells how deep
+a rod is, and its height, with that depth, how much mass there is (§6.4.3). A neighbour moves both. Beside a rod one
+deep, a second as deep, with three tenths of its mass, moves the depth read by 20%, 36% and 13% from 1, 1.5 and 3 to the
+side, and the mass by 41%, 47% and 5%. Only what is the same all along the line moves neither, where a constant is
+fitted. So a depth or a mass read from a curve is no one body's until the others are known and taken out, and naming it
+one body's is bookkeeping. [float64: `runs/physics-cold/seventh.py`]
 
-*A mass from the same profiles* (R1302; OCD). The curve's total gives the missing mass, 71 and 61 t/m against 75–97
-t/m from the tunnel's size, lining and the clay's measured density, and its height from total and depth lands within
-11% of the peaks. But a 100 m window with the regional trend taken from its ends keeps only about half the area, a
-share that moves 36% between the tunnel's roof and floor (O2 killed by my 15%), so the mass-without-depth reading
-holds for the whole plane, not a finite survey, where the depth is carried in (R1197). [data: OCD]
+*A depth from a dip's width* (FCL run 11). Blecha and Mašín (2013) measured gravity at 21 stations 5 m apart on each of
+two lines across the railway tunnel at Březno, and took out the trend along each. The values, read from their figure and
+fitted with a rod's curve and a constant, give the depth as the curve's half-width, with no density: 18.9 ± 2.3 m and
+13.6 ± 1.8 m, against 16.25 and 17.25 m to the bore's mid-height, the first 16% high and the second 21% low (1.1 and 2.0
+of their errors). It was no blind test: the values and a rough half-width had been seen before the predictions were
+written. Nor does it test the rod's law, which is put in. A ball's curve fits as well and gives 23.5 and 17.5 m; that
+the ball's would lie under the tunnel's floor was foretold, and killed. And where neighbours make the dip the rule
+fails, as it was seen to before it was fitted: over Medford Cave, 24 ft down by borings, it gives 7 ± 1.6 ft, the dip
+being mostly of shallow clay pockets, by the surveyor's own account (Butler 1983). [data: FCL run 11]
 
-*A depth from a gradient's zero crossings* (FCL runs 13–14). Stray et al. 2022's tunnel, a sensor pair, crossings at
-±√(D₁D₂): 1.64 ± 0.39 m against the plans' 2.0 m, within half an error of the authors' site model read the same way
-(1.82 m; the tunnel alone 2.11 m, the walls and ground the rest). [data: FCL runs 13–14]
+*A mass from the same profiles* (R1302; OCD). The curve's total tells the mass missing for each metre of tunnel, and
+over the whole line it would tell it with no depth. But a line 100 m long, with the trend through its ends taken out,
+keeps only about half the total, a share that hangs on the depth: from the tunnel's roof to its floor it moves 36%,
+where no more than 15% was foretold, and killed. So on a survey the depth is carried in (R1197). As they stand the
+totals are 36 and 29 t/m. Divided by the share kept at the built depth they are 71 ± 4 and 61 ± 4 t/m, and the heights
+that go with them are within 8% and 11% of the peaks; by the share at the depth of each curve's own width, 81 and 51.
+The tunnel's size, its lining and the clay's density make 61 to 68 t/m by the density logged in the borehole, 70 to 77
+by water content and 89 to 97 by weighing. The authors take the log for the nearest, in part because it fits these same
+profiles. [data: OCD; the densities by eye from their Figure 3, `runs/physics-cold/seventh.py`]
 
-*A mass from its height* (R1311; DEN). With the depth read, the gradient's height gives the missing mass per metre, A
-= 2Gλ, G carried in: −3,778 ± 1,434 kg/m against the plans' −7,454, killed at 2.6 errors, but within half an error of
-the site model read the same way (−4,377). The neighbours move the depth 14% and the mass 46%: the curve held the
-whole site's mass, and naming it the tunnel's made it 49% short. A density needs the cross-section carried in. [data:
-DEN]
+*A depth from a gradient* (FCL runs 13–14). Stray and others (2022) carried two sensors, 0.5 m and 1.5 m over a road,
+across a buried tunnel, and give the difference of the pulls on the two at 17 stations. Over a long rod that is nought
+at √(D₁D₂) to either side of the foot, D₁ and D₂ the sensors' heights over the rod. The values are told from one
+station, so a constant is fitted with the curve, and the crossings are the curve's less that constant. With no density
+and no G, D₁ is 1.64 ± 0.39 m, where the authors' model of the site, from building plans checked by radar, has 2.0 m:
+0.9 of its error short, or 1.14 m under the road against 1.5. (The first fit gave 2.64 m, a mirror solution of the same
+curve, put right after the data were seen.) Curves computed from their model, with no noise, say what the site does: the
+tunnel alone gives 2.11 m, and with the rest of the site, its walls, basements, drain and sloping ground, 1.82 m, 14%
+less. The data, known to 24%, are too rough to show it. That the whole model's 1.82 m would lie within 10% of the
+measured depth was foretold, and killed at 11%. [data: FCL runs 13–14]
 
-*S2's orbit about Sgr A** (Gillessen et al. 2017). The places give the clock in the observer's years and the shape, the
-size only as an angle; the radial velocities, amounts, give the distance and the mass (8.6 kpc, 4.6·10⁶ suns), the
-distance within 4% of the paper's and the mass 8% above it (§4.5); a gap of 1–3% stays, and it is not the frame, the
-amounts or the light's travel time. [data: KPL]
+*A mass from the same gradient* (R1311; DEN). The same fit's amplitude is 2Gλ, so with G carried in it gives the mass
+missing for each metre, λ = −3,780 ± 1,430 kg/m. The tunnel in the authors' model, 2.05 m by 2.02 m of nothing in soil
+of 1,800 kg/m³, lacks 7,450; the wall their article gives it, 0.2 m of concrete, would make that about 6,300. That the
+data would come within two errors of 7,450 was foretold, and killed: they are 49% short, 2.6 errors, or 2.1 where the
+depth is let move with the mass. With the model's depth put in they give −5,130 ± 680, 31% short. Read the same way, the
+whole model gives −4,380, within half an error of the data, and the tunnel alone −8,040. So what is short is mostly the
+site's doing; the wall would account for about a third of it. From the tunnel alone to the whole site the mass read
+moves 46%: 30% at the curve's height, and the rest by the depth, which the mass takes in too. No density comes from the
+curve without a cross-section put in. With the tunnel's size and the ground put in, the authors have the soil's from
+these same readings, 1.80 ± 0.15 g/cm³. [data: DEN; `runs/physics-cold/seventh.py`]
+
+*An orbit sorts the same way* (§4.5). The places of the star S2 about Sgr A\*, with their dates, give its period and its
+orbit's shape, and the size only as an angle. It takes amounts, its velocities along the line of sight, to give the
+distance and the mass. [data: KPL]
 
 ### 6.5 The same share elsewhere, and where it breaks [exact, data]
 
@@ -1711,15 +1739,15 @@ its record in `plans/bls-plan.md`); the sorting a reading, and not blind (a case
 else could need a fourth kind).
 
 **On a real surface the exchange breaks, and the dip shows where** (ABR, `plans/abr-plan.md`, R1490, R1501, R1502). An
-absorbing material, n + ik, breaks t₁t₂ = 1 at first order in κ = k/n (coefficient (n² + 1)/n²): R_p no longer
-vanishes, its floor is that breaking squared, ((n² − 1)/(2n²))²κ², and the angle of least R_p moves only at second
-order, by (n² − 2)/(2n)·κ² in the slope [exact]. On a measured germanium wafer (variable-angle ellipsometry, 665–1530 nm)
-against independent bulk tables, the dip's place follows from n and κ alone to a fifth of a degree across a factor of ten
-in κ; its depth is two to three times the bare surface's, and one native oxide of 4.56 nm, the same at every wavelength,
+absorbing material, n + ik, breaks t₁t₂ = 1 at first order in κ = k/n (coefficient (n² + 1)/n²): R_p no longer vanishes,
+its floor is that breaking squared, ((n² − 1)/(2n²))²κ², and the angle of least R_p moves only at second order, by
+(n² − 2)/(2n)·κ² in the slope [exact]. On a measured germanium wafer (variable-angle ellipsometry, 665–1530 nm) against
+independent bulk tables, the dip's place follows from n and κ alone to a fifth of a degree across a factor of ten in κ;
+its depth is two to three times the bare surface's, and one native oxide of 4.56 nm, the same at every wavelength,
 accounts for it. The place reads the material; the depth reads everything on the surface at once, here the loss and the
-film's d/λ added in quadrature, and names the loss only once the film is taken out: the lesson of a curve's width and
-height in gravity (R1315), met again in optics. Both κ and d/λ are ratios unmoved by scaling; what tells them apart is
-which feature depends on which. [data: ABR]
+film's d/λ added in quadrature, and names the loss only once the film is taken out, as a curve over buried mass names
+one body only once the others are (§6.4.4, R1919). There the width is moved by the others too, where here the place is
+not. Both κ and d/λ are ratios unmoved by scaling; what tells them apart is which feature depends on which. [data: ABR]
 
 ### 6.6 A deflection in half-slopes [exact, data]
 
@@ -3927,8 +3955,9 @@ record. By section:
   `plans/gwr-plan.md`, `plans/twp-plan.md`, `plans/frs-plan.md`, with their `runs/`; Gauss's total with no π,
   `plans/gsh-plan.md`, `runs/gsh/`; the fine read, `plans/gar-plan.md`, `plans/act-plan.md`, `plans/acs-plan.md`, the
   search `plans/act-literature.md`, with their `runs/`; marks that pass for a continuum, `plans/cdw-plan.md`,
-  `runs/cdw/`; overlapping Cauchys, `plans/sep-plan.md`, `runs/sep/`; the figures of §6.4.1 to §6.4.3 worked again,
-  `runs/physics-cold/fourth.py`, `runs/physics-cold/fifth.py` and `runs/physics-cold/sixth.py`.
+  `runs/cdw/`; overlapping Cauchys, `plans/sep-plan.md`, `runs/sep/`; a tunnel's mass from a dip's total,
+  `plans/ocd-plan.md`, `runs/ocd/`; the figures of §6.4.1 to §6.4.4 worked again, `runs/physics-cold/fourth.py` to
+  `runs/physics-cold/seventh.py`.
 - §6.6: Rutherford's scattering in half-slopes, `plans/rut-plan.md`, `runs/rut/`.
 - §7: parallax as a sum of reads, `plans/pxs-plan.md`, `runs/pxs/`, after `plans/tri-plan.md`; parallax from the corner,
   `plans/pxc-plan.md`, `runs/pxc/`; the ladder, `plans/lth-plan.md`, `plans/ltr-plan.md`; many standpoints,
@@ -4025,6 +4054,9 @@ Blakely, R. J. (1995). *Potential Theory in Gravity and Magnetic Applications.* 
 Bjorken, J. D. (1983). Highly relativistic nucleus–nucleus collisions: the central rapidity region. *Physical Review
 D* 27, 140–151.
 
+Blecha, V. and Mašín, D. (2013). Observed and calculated gravity anomalies above a tunnel driven in clays – implication
+for errors in gravity interpretation. *Near Surface Geophysics* 11(5), 569–578.
+
 Bloch, F. (1946). Nuclear induction. *Physical Review* 70, 460–474.
 
 Bondi, H. (1964). *Relativity and Common Sense*. Doubleday.
@@ -4045,6 +4077,9 @@ Review* 4, 345–376.
 
 Bullock, J. M., Mallada González, L., Tamme, R., Götzenberger, L., White, S. M., Pärtel, M. and Hooftman, D. A. P.
 (2017). A synthesis of empirical plant dispersal kernels. *Journal of Ecology* 105(1), 6–19.
+
+Butler, D. K. (1983). *Cavity Detection and Delineation Research, Report 1: Microgravimetric and Magnetic Surveys,
+Medford Cave Site, Florida.* Technical Report GL-83-1, U.S. Army Engineer Waterways Experiment Station.
 
 Carter, F. W., Khaire, T. S., Novosad, V. and Chang, C. L. (2017). scraps: an open-source Python-based analysis package
 for analyzing and plotting superconducting resonator data. *IEEE Transactions on Applied Superconductivity* 27(4). Data

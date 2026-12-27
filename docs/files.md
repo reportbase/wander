@@ -1050,6 +1050,13 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §6.4.4 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording: "yes,
+make the 27 repairs and record the ruling"; R1919).* `papers/reads-and-writes-physics.md`: §6.4.4 is written anew with
+all 27, and has a passage of its own on whose curve it is. R1919 is the rule that comes of it, that a neighbour moves a
+curve's width as it moves its height. *Reads and Writes* §13, essays 4 and 33 with the corrections list,
+`papers/physics.md`, and the plans of DEN, OCD and ABR have the lines that go with them. What was done otherwise than
+listed is in `plans/physics-cold-7.md`, "What was done". The rest of the paper, from §6.5, is still to be read.
+
 *`plans/physics-cold-7.md`, `runs/physics-cold/seventh.py` (27 Dec 2026, Tom, asked whether to read it next: "yes, read
 section 6.4.4 cold"; no ruling):* the seventh part of the cold reading of *Reads and Writes in Physics*, its §6.4.4:
 what is taken as given, and the runs on measured ground, Březno, Birmingham and S2. Twenty-seven repairs, the section

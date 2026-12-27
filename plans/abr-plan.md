@@ -244,3 +244,8 @@ the material's n and κ alone, the depth on those and on d/λ, what lies on the 
 (DEN) measured in optics: a feature's *where* reads one thing, untouched by the rest in view; its *how much* reads
 everything in view at once, and names one part only once the others are taken out. Modest support for the sorting's
 use; not a test of the framing, which no outcome here could have gone against (R1229).
+
+*27 December 2026: "a feature's where reads one thing, untouched by the rest in view" holds of this dip's place, by its
+own run, and is no lesson of the gravity curve's: there a neighbour moves the width as it moves the height (R1919,
+refining R1315). What the two have alike is that one body, or one part of the loss, is named only once the others are
+taken out.*
