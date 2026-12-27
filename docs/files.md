@@ -1,3 +1,10 @@
+*`plans/reasons-cold.md`, `runs/reasons-cold/check.py` (27 Dec 2026, Tom, asked whether to read section 2's six new passages
+cold and list what to fix: "yes, read section 2 cold"):* the passages of R1904, R1906, R1907, R1911, R1915 and R1916, read
+by two Claudes apart. No result falls. Two points are for Tom: that the one sentence uses five things beside it and not
+three, and that the reasons go round in a ring until it is said where they start, with the six put together, the sentence
+first. Eighteen repairs, three of them steps to mend (amplitudes and order, twice; where a kept weight can lie). Nothing in
+the paper is changed yet.
+
 *`plans/one-sentence.md`, `runs/one-sentence/check.py` (27 Dec 2026, Tom, asked whether to work out whether one sentence can
 stand for all that is put in for the read: "yes, work out the one sentence"):* for most of it. "How a, b and c stand is how
 much there is of each to the others, with nothing added, and any way they can stand can be home." It has two halves, and
@@ -118,6 +125,16 @@ one move wide; `lineOf` the next line, `against` being the worst there is; `grow
 mean of the squares and in the middling run. Running away is of the mean, and the middling run closes in well past it.
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
+
+*`spinner.html`, a spinner and a long wall (27 Dec 2026, Tom, asked whether to build a spinner and a long wall, where
+the middle mark settles and the average never does: "yes, build the spinner").* `plans/claim-demos.md`, section 31; §2's
+"There is no mean" (C2.6) and §6's "The median is the read's, the mean the dual vantage's" (C6.4, R1605). A spinner one
+thumb from a straight wall, flicked or spun, leaves a mark where the line it stops along meets the wall. The middle of
+the marks and their average stand under the wall, and beside each other by doublings of the spins, over other people's.
+The last figure has twelve walls, from one thumb each way to no end. A place is held as s = tan of the direction, in
+thumbs; the marks are kept in order, so the middle is exact. `?wall=` 0 (no end) or 1, 2, 4 to 1024, `?take=out`, `?n=`
+marks to begin with `?go=0`, `?seed=`. `window.__spinner` (`state`, `add`, `some`, `middle`, `average`, `crowd`,
+`walls`, `wall`, `show`). Its check is `runs/no-mean/check.py`. No text on it.
 
 *`book-turns.html`, a book turned twice (27 Dec 2026, Tom, asked whether to build a book turned two ways, one after the
 other, in either order: "yes, build the book turns").* `plans/claim-demos.md`, section 30; §10's "Turns of space by

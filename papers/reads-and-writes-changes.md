@@ -2188,6 +2188,26 @@ said there and in C10.10, with an exact check, `runs/rgc/two-orders.py`: 246,016
 *27 December 2026, the same day: the first page's paragraph on an answer that leans says what running away is said of,
 the mean of the squares over many runs (Tom: "yes, add the sentence to the first page"). No premise is moved.*
 
+*27 December 2026, the same day: the first page's paragraph on an answer that leans is shorter, about 245 words for
+350, in three paragraphs (Tom: "yes, put the shorter version on the first page"). Left to §5 are the figures for one
+line and for quarter turns, the one step that serves where K stays at 2, and that the steps have to shrink more slowly
+than by halves for a thing that holds still; the first page's table keeps all of these but the quarter turns. No
+premise is moved.*
+
+*27 December 2026, the same day: what the first page says after the write's three clauses is shorter, about 550 words
+for 1,010, in six paragraphs for eight (Tom: "yes, put the shorter write on the first page"). The clauses are as they
+were. Left to §5 are the bound that falls by a half every two reads, the range of the loss and why most of it is a
+place's width, the worst case found for home's steps, the figures for places half as wide as the step, how far off a
+jump leaves home, why the third clause is not said of the kept place, the loss where K has a most, as a formula, and
+how the two shares work. No premise is moved.*
+
+*27 December 2026, the same day: `spinner.html` for §2's "There is no mean", C2.6, and §6's "The median is the read's,
+the mean the dual vantage's", C6.4 (Tom, asked whether to build a spinner and a long wall, where the middle mark settles
+and the average never does: "yes, build the spinner"). §2 gains a passage that names it: the average of any number of
+marks falls just as one does; on a line that is cut there is an average, and of how far out it says where the line was
+cut; cut nearer than about 3.4 thumbs the average is the better of the two. All classical, with a check,
+`runs/no-mean/check.py`. No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

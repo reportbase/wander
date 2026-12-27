@@ -1,0 +1,29 @@
+1. How far out, whichever side, on a wall that ends at L: where the average and the middle come to
+   L = 2^0   average   0.4413  summed   0.4413   middle 0.414214
+   L = 2^1   average   0.7268  summed   0.7268   middle 0.618034
+   L = 2^2   average   1.0685  summed   1.0685   middle 0.780776
+   L = 2^4   average   1.8394  summed   1.8394   middle 0.939451
+   L = 2^5   average   2.2514  summed   2.2514   middle 0.969238
+   L = 2^8   average   3.5390  summed   3.5390   middle 0.996101
+   L = 2^10  average   4.4155                     middle 0.999024
+   L = 2^15  average   6.6192                     middle 0.999969
+   L = 2^20  average   8.8254                     middle 0.999999
+   one more doubling, far out, adds 0.4413 to the average; (2/pi) ln 2 = 0.4413
+2. Left and right counted, no end: the average of n marks falls just as one mark does (the sum of two, by integration)
+   at 0: 0.31830989 against 0.31830989  at 0.5: 0.25464791 against 0.25464791  at 1: 0.15915494 against 0.15915494  at 3: 0.03183099 against 0.03183099
+   drawn, 2,000 people each: half of them have the average, and the middle, within so many thumbs of straight in front
+      1 marks: average 0.997   middle 0.9973
+     10 marks: average 1.063   middle 0.3395
+    100 marks: average 0.991   middle 0.1039
+   1000 marks: average 1.075   middle 0.0337
+   the middle, for many marks: 0.6745 (pi/2)/sqrt(n) = 0.0335 at 1000
+   how far out, no end: the middle of 2,000 people's averages, by doublings, goes up by (2/pi) ln 2 = 0.4413 each time
+   0.99 1.38 1.75 2.13 2.63 3.02 3.45 3.97 4.43 4.87 5.31   from 8 marks to 1,024, 0.453 a doubling
+3. A wall that ends: the spread of the average is sqrt((L - atan L)/atan L), and of the middle atan L, each over sqrt(n)
+   L = 1     average 0.5227   middle 0.7854
+   L = 2     average 0.8980   middle 1.1071
+   L = 4     average 1.4202   middle 1.3258
+   L = 32    average 4.4481   middle 1.5396
+   L = 1024  average 25.5207   middle 1.5698
+   the two do alike on a wall that ends at L = 3.4101 thumbs; nearer, the average does better
+   with no end the middle has 1/(pi/2)^2 against the best there is, 2 (the Cauchy centre): efficiency 0.8106 = 8/pi^2 = 0.8106
