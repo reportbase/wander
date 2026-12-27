@@ -1,3 +1,9 @@
+*`plans/section-5-cuts.md` (27 Dec 2026, Tom: "List section 5 cuts"): what could be cut from §5 of *Reads and Writes*, read whole
+for it at 1,241 lines. Nothing need be thrown away: about 120 lines could move to Part III with their words, about 125 come off by
+joining passages that say a thing twice (the largest, one passage for the four on how wide the next places are), and about 60 by
+shortening side results. The passages on whole numbers could go to §6a, which saves nothing in Part I. Each has what points to it and
+its claim rows. A list for Tom to choose from: the paper is unchanged, and there is no new rule.*
+
 *`plans/nexus-facts.md`, `runs/nexus-facts/check.py` (27 Dec 2026, Tom: "Gather the nexus facts"):* everything *Reads
 and Writes* says the nexus does, side by side, and what each follows from. Two facts and one use: *equal* (the swap
 leaves it), *half way* (from home to what lies across), and *as a home*, where difference over total is the ratio told
