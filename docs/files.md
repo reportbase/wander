@@ -153,6 +153,20 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`find-star.html`, a star by either-or questions (27 Dec 2026, Tom, asked whether to build a page about finding a star
+by two questions in turn: "yes, build the star page").* `plans/claim-demos.md`, section 36; §10's "One K, and a ring of
+reads" (C10.5) and "What sets the place across". A quarter of the sky laid flat with its areas kept, north (a, home) at
+the left, east (c) at the right, overhead (b) at the top, and a star to drag. Each question is a read at K = 2 from home
+toward c (along) or b (up), and the kept half is laid over the whole again, the handover. What is left is drawn as the
+whole quarter sky brought back through the answers, the next question's line dashed in the colour of the place across.
+Beside it a glass as strong as what is left lets it be, with a disc as wide as the Moon. The answers in two rows, up
+over along; with the order lost, in one, and then every order's place on the sky, all of them up to nine questions and
+512 past that. Under them how wide what is left is after 0 to 40 questions, each division a tenth of the last, for six
+ways of asking, by the mean of the logarithm over 1,500 stars, from the check's `--json`, and this star's as dots.
+`?way=` along, up, turn, coin, 4, 8 or 16 (up asked once in so many), `?ask=` 0 to 40, `?star=` three amounts, `?coin=`
+a seed, `?order=lost`, `?go=0`. `window.__star` (`state`, `laws`, `ways`, `now`, `record`, `order`, `undo`, `flat`,
+`lift`, `wide`, `edge`, `work`, `draw`, `view`). Its check is `runs/sharing-k/star.py`. No text on it.
+
 *`globe-dots.html`, a globe and its dots (27 Dec 2026, Tom, asked whether to build a page of dots scattered on a globe,
 where two even turns crowd them at the poles and an even height does not: "yes").* `plans/claim-demos.md`, section 35;
 §10's "Two thumbs crossed" and "Three members" (C10.3, C10.1). Dots by one of four ways: two even turns; a turn and an

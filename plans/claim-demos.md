@@ -66,6 +66,7 @@ concepts of the papers."):
 | Packaging adds and the cycle multiplies; two reads go in no order only where their counts share no factor (§15b, C6a.3, R1795) | `two-dials.html` | yes: two counts that share a factor, read in no order; one of the two not looked at |
 | Two turns of space, in the two orders, end apart, and a loop of them comes back turned (§10, C10.10, R1486) | `book-turns.html` | yes: both turns about one line. Two half turns about square lines agree as well |
 | Two even turns, one after the other, do not spread directions evenly; a turn and a height do, or three amounts together (§10, C10.3, C10.1) | `globe-dots.html` | yes: two turns; three amounts each even |
+| Read always toward one place across, the acts never place a direction; toward two in turn they do, each act with all of K (§10, C10.5, R1780, R1783) | `find-star.html` | yes: along only; up only; which was asked when lost |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 | An amount needs a unit carried in, and one bridge puts every length right (§9, "The zero: a unit carried in", C9.6; §6, R1613, R1766, R1768) | `coin-photo.html` | yes: no coin, and a size declared; the coin held nearer the camera |
 | Point and band are one thing, told by the wait against how many failures must come together (§4, C4.21, C4.24, R1812) | `two-heaters.html` | yes: a longer wait; fewer looks to fail together; bars so large that no whole count is right |
@@ -813,3 +814,23 @@ page is unchanged; its descriptions say so.
 **What is put in.** That the numbers are even or fall by a bell, and that none hangs on another. Nothing in the relation space turns; the turning is the globe's.
 
 **Checked.** `runs/swp/globe.py`: the shares and the thickness worked out, and four million dots each way. The page: 300,000 of its own dots each way, the slices and the shares within 0.004 of the check's; the patch's area measured on the globe at eight places; every button, press, drag and key, a play from the start, a switch while the dots fall, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 36. A star by either-or questions (`find-star.html`)
+
+27 December. Tom, asked whether to build a page about finding a star by two questions in turn: "yes, build the star page". The passages are §10's "One K, and a ring of reads" (C10.5, R1780) and "What sets the place across" (R1783).
+
+**What it shows.** A quarter of the sky, from north round to east and up to overhead, laid flat with its areas kept. A star stands in it, to drag. Each question has two answers: nearer north or nearer east, or nearer north or nearer overhead. The half the star is in is kept, laid over the whole again, and the next question asked of that. Every answer halves what is left, whichever question it is to.
+
+**The two in turn.** What is left closes in both ways. A glass beside the sky goes in as far as what is left lets it, some 180 times after 32 questions for the star tried.
+
+**What is taken away.** One of the two questions: along only, or up only. What is left then narrows at every question and stays as long as it was, a quarter of the way round. The glass never goes in. You know which way to look and never how high.
+
+**Which was asked when, lost.** The same answers, all in one row. Every order gives another place, and all are drawn, up to 512. In twenty answers the middle one is 22 degrees off the star. Two places drawn with no answers are 37 apart.
+
+**Every way at once.** How wide what is left is after 0 to 40 questions, by the mean of the logarithm over 1,500 stars: up never asked, once in 16, once in 8, once in 4, in turn, and by a coin. Only the first never closes in. In turn is the quickest of the six and the coin next. The dots are this star's.
+
+**What it does not show.** A read that gives a direction: it takes two (R1772). Two reads at once: they are taken in turn, an act each. What sets which question comes when: nothing in the relation space does. That a line that turns by some other rule is better or worse is §10's, not this page's.
+
+**What is put in.** Which question comes when; the handover; that the star holds still; K = 2.
+
+**Checked.** `runs/sharing-k/star.py`: the halving to 2 in 100,000 by the drawn edge, and the widths for 1,500 stars each way; its middle widths agree with `runs/sharing-k/check.py`'s, which came by another route. The page: 200 stars each of seven ways against those lines, within a tenth; the halving within 1.5 in 100 as drawn; the star inside what is left in every case tried but two or three of 160 along one line only or once in 16, where the patch is thinner than the drawing of its edge; every button, press, drag and key, a play from the start, a switch while it runs, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

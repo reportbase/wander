@@ -2312,6 +2312,12 @@ them on the first page"). No premise is changed.*
 and record the ruling"; `plans/physics-cold-8.md`). Gold's counts lie within 0.89 to 1.28 of Rutherford's law, where the
 paper had 0.90 to 1.29. No claim changes.*
 
+*27 December 2026, the same day: `find-star.html` for §10's "One K, and a ring of reads", C10.5 (Tom, asked whether to
+build a page about finding a star by two questions in turn: "yes, build the star page"). §10 gains a paragraph that
+gives its case at K = 2, a star in a quarter of the sky, and two things more: up asked only once in four still closes
+in, more slowly, and how far off the places are when the order of the questions is lost. C10.5 has one more check,
+`runs/sharing-k/star.py`. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
