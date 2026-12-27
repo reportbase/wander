@@ -123,7 +123,8 @@ below are that step, and are argued. What comes after them is exact or classical
 2. *A next read.* For the next read home goes to the middle of that place, the one point in it that stands to its two
    ends alike (§5, "What the next read is"). So there is a cycle. The first read's home and K are any (R1903). The
    step it takes is home's, and not one of the K. Home stays there until the next read. That is put in too, and it
-   favours a thing that holds still.
+   favours a thing that holds still. The next read is taken along the same line. Nothing in relation space sets that
+   (R1783), so it is put in too.
 3. *Its places.* The next read's places are no wider than the step home has just taken. So K may change from one read
    to the next. It is a whole number, 2 at least and large enough for that, and all its places are there to be kept.
 
@@ -4434,7 +4435,8 @@ about home can bring another place across. The kept slot could set the roll: slo
 of the way round. But nothing says it must. After an act the next place is even over the whole, so any rule that does
 not look at the paint gives the same log₂ K bits and the same records; eight rules, ten acts each on a million places,
 could not be told apart. A rule that turns the place across to where the thing lies shows at once, near being kept for
-0.293 of the weight and not half.
+0.293 of the weight and not half. The first page puts one rule in: the next read is taken along the same line, which
+is no roll at all.
 
 So what set the place across is not in the record, and has to be kept with it if the record is to place a direction: the
 same record under two rules is two places. In this it is like the orientation (§5; R1771). What a rule does change is

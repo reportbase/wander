@@ -2066,6 +2066,12 @@ as a ruling and add it to section 2: "yes"; R1907; `plans/why-one-read.md`). §2
 "One read between any two", and "Why a third should be possible" points to it. New claim C2.46, new check
 `runs/why-one-read/check.py`. The first page is as it was.*
 
+*27 December 2026, the same day: which line the next read is taken along (Tom, asked whether to add the sentence to
+the first page: "yes"). The write's second clause now says that the next read is taken along the same line, that
+nothing in relation space sets that (R1783), and that it is put in too. The page's figures had always taken it so, and
+nothing said it. A cold reader found it missing. §10, "What sets the place across", names it as the rule the first
+page puts in. The state page and C0.4 follow. It is said and not new: no figure is changed.*
+
 *27 December 2026, and after that: what a home at the nexus costs, and how a home is told against it (Tom, asked whether
 to add the two facts to section 2 and correct its line on the cost: "yes"; found in writing essay 72). §2's "A read
 whose home is the nexus" said "What it costs is the name", as if a home at a paid nothing. It now says that the same
