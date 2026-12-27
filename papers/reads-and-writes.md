@@ -573,10 +573,14 @@ is, so a pair's closing does not say what its thumb is. Three pairs' closing doe
 c and a a thumb each and go round from a to b to c to a: a comes back as the product of the three thumbs, and unless
 that is 1 it comes back different every time and the turns never close. So two of the thumbs fix the third, which is
 §1's rule for ratios said of thumbs; and if the three are one thumb, t³ = 1 and so t = 1, and the three pairs' nexuses
-meet at a = b = c. Thumbs of 1.01 each do not close. Closing alone does not make it 1, since 2, 3 and 1/6 close too,
-the same relation space with each member told in a unit of its own; that none has a unit is the relation's, as above.
-Why thumb 1 gives four exact points is in §6a (R1785), and which thumbs give any others in §15b (R1787). Checked in
-fractions (`plans/closing-thumb.md`, `runs/closing-thumb/check.py`).
+meet at a = b = c. Thumbs of 1.01 each do not close. Closing alone does not make it 1, since 2, 3 and 1/6 close too, the
+same relation space with each member told in a unit of its own; that none has a unit is the relation's, as above. Put
+the three pairs along the sides of a triangle, each a scale level at its own thumb. The lines from the corners through
+the level places meet in one place just where the product is 1 (Ceva's theorem), which is where one set of three piles
+keeps all three scales level. `round-three.html` shows it: with a pivot each, two of them tell the third; with one for
+all three, the lines meet only when it is in the middle. Why thumb 1 gives four exact points is in §6a (R1785), and
+which thumbs give any others in §15b (R1787). Checked in fractions (`plans/closing-thumb.md`,
+`runs/closing-thumb/check.py`).
 
 **The weight.** A read weights the ways a and b can stand by one law. In the ratio s = b/a it is
 
@@ -3405,7 +3409,8 @@ nearer told by the square of each two counts' difference over the two together. 
 and 0.16. So what tells two reads how they face is how the paint leans, its median off the nexus or its shape uneven,
 and that is the world's, the play's, and never the stage's. Hypothesis testing's rate is classical (Chernoff 1952).
 Checked with K = 8, the reads by simulation (`plans/orientation.md`, `runs/orientation/shared.py`,
-`runs/section-5-cold/fourth.py`); the reading was not searched for.
+`runs/section-5-cold/fourth.py`); the reading was not searched for. `which-way-round.html` shows this passage and the
+two before it by a sign on a glass door, read from either face.
 
 **With three members the cycle is still a pair's.** A ratio composes with a ratio; a direction of three members does not
 compose with a direction. What composes there is a turn, a quadruple (a; v), and in slope vectors the law is the pair's
@@ -4747,11 +4752,12 @@ thing that wanders, the time 100 even acts took is told to about 14%, and one ga
 
 The dual vantage's clock is itself a second thing, declared even and given a pace. At the same fineness neither route
 was the better: the clock's errors on single gaps ran from 0.96 to 1.17 of the second thing's, by where the gaps
-happened to fall among the slots. (That they would agree within 3% was predicted, and failed where the gaps come in
-only one or two sizes.) What the clock adds is an amount, and with its pace wrong by one part in 1,000 that amount was
-wrong by the same, where the shares of the whole time were not. If the second thing slows to half, even acts are told
-as quickening, with no sign of it in the record. A third thing shows that the two disagree, and not which of them is
+happened to fall among the slots. (That they would agree within 3% was predicted, and failed where the gaps come in only
+one or two sizes.) What the clock adds is an amount, and with its pace wrong by one part in 1,000 that amount was wrong
+by the same, where the shares of the whole time were not. If the second thing slows to half, even acts are told as
+quickening, with no sign of it in the record. A third thing shows that the two disagree, and not which of them is
 uneven. The pieces are classical (an even lumping's error; the random walk). **Checked** (`runs/uts/uts.py`).
+`tune-by-order.html` shows a tune had back from its order alone, and with a second thing kept beside it.
 
 **The Tangent Bridge: proved from no standpoint, run from one.** Draw's *Tangent Bridge* proves, in the angle chart,
 the Dirichlet kernel K_N(φ) = sin(Nφ/2)/(N·tan(φ/2)) exact at its places, its error within the Lebesgue constant, ≈
@@ -7237,9 +7243,9 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
-`apex.html` for §1, `members.html`, `nexus-home.html` and `places-for-three.html` for §2; `compare.html` and
-`tipping.html` for §4 and §5a; `join.html`, `sieve.html` and `reels.html` for §5; `any-centre.html` for §3; `plank.html`
-and `plate.html` for §5a.
+`apex.html` for §1, `members.html`, `round-three.html`, `nexus-home.html` and `places-for-three.html` for §2;
+`compare.html` and `tipping.html` for §4 and §5a; `join.html`, `sieve.html`, `reels.html` and `which-way-round.html` for
+§5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `tune-by-order.html` for §11.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

@@ -43,3 +43,10 @@
    4 facings: toward one place 0.413 0.996 2.417  totalled 1.218 2.259 4.953
    8 facings: toward one place 0.414 0.995 2.408  totalled 2.107 3.718 7.954
    20 facings: toward one place 0.411 0.996 2.410  totalled 3.666 6.349 13.483
+8. ON A TRIANGLE: the line from each corner through the level place of the side across from it
+   ['1', '1', '1'] the three lines meet in one place: True
+   ['2', '3', '1/6'] the three lines meet in one place: True
+   ['2', '3', '1/5'] the three lines meet in one place: False
+   ['101/100', '101/100', '101/100'] the three lines meet in one place: False
+   2,000 triples whose product is 1, and as many whose is not: wrong 0 ; the meeting place not where the piles 1, x and xy balance, 0
+   one thumb for all three, from 1/60 to 4 by sixtieths: they meet at 1 alone, wrong 0
