@@ -14412,6 +14412,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its opening and §1 to §3** (27 Dec 2026; Tom: "yes, read the physics paper cold";
+  `plans/physics-cold-1.md`, `runs/physics-cold/first.py`; no ruling). *Reads and Writes in Physics*, lines 1 to 590,
+  read by a Claude new to it and by the one that keeps the paper; the paper not changed, and the rest to follow a part
+  at a time. Two points for Tom, each with a wording drafted: whether the 107 lines of history before the abstract
+  become a third of a page, "Start here" (R1440) going with them; and whether the first test is said as a change of
+  units, each base unit by its own factor, since multiplying the lengths alone lets a mass or a lifetime through (it
+  would refine R788 and R896 for physics). Forty-seven repairs listed, among them the abstract's "a mass speeding up
+  pulls toward a place seven times as far along its acceleration as the look points", which is so of a mass at rest
+  for the moment. No premise moves; no new number.
 - **R1899 recorded** (27 Dec 2026; Tom: "yes, record the ruling and correct section 5"): *Reads and Writes* §15a has a
   last passage, "A body that grows"; §5 "Two writes, two questions" no longer says that what weighs a record in the
   world was not found, and "An answer that leans" says that the shrinking step needs no count; C5.83 is new; two

@@ -1,0 +1,126 @@
+
+1. IS THE ANGLE TRANSCENDENTAL AT EVERY POINT? (463-470)
+  the slope tan(1/2) = 0.546302489844 has the angle 1/2, a fraction; tan 1 has the angle 1
+  so it is so at every rational slope but home, and a rational angle has a transcendental slope instead
+  and the angle is not the only chart with a transcendental coordinate: ln s at s = 2 is 0.69314718056 (Lindemann), and ln s is a chart §2 uses (391) and the flat one of §2's boosts (480)
+  of the four charts of the sentence, slope, chord, half-slope and angle, it is the only one
+
+2. THE DENSITY AT HOME AND AT THE CORNER, by what it is counted per (377, 391, 448)
+  per unit of slope, 1/(1 + s^2)         home 1.000  corner 0.500  a hundred thumbs off 0.0001
+  per unit of ln s, s/(1 + s^2)          home 0.000  corner 0.500  a hundred thumbs off 0.0100
+  per unit of the chord, 1/(h^2 + v^2)   home 1.000  corner 2.000  a hundred thumbs off 1.0200
+  per unit of the turn, 1                home 1.000  corner 1.000  a hundred thumbs off 1.0000
+  'hottest along the look' is so per unit of slope; over the directions themselves, per unit of turn, it is even
+
+3. HOW FAR A SUM CLOSES: Euler's split, 24 terms of each (464)
+  off by 5.85e-17
+  Machin: 4 of 1/5 is 120/119 and less 1/239 is 1
+
+4. HOW CLOSE A THING WILL PASS (dictionary, 563 on; §4.1)
+  omega*tau = 0.1: the closest approach is 0.0995 of the present distance; how far to the side it is when level, 0.1000
+  omega*tau = 0.5: the closest approach is 0.4472 of the present distance; how far to the side it is when level, 0.5000
+  omega*tau = 1.0: the closest approach is 0.7071 of the present distance; how far to the side it is when level, 1.0000
+  omega*tau = 3.0: the closest approach is 0.9487 of the present distance; how far to the side it is when level, 3.0000
+
+5. A BOOST AND PSEUDORAPIDITY (dictionary)
+  mass 0.0 GeV, pT 0.5, eta 1, a boost of rapidity 1 along the axis: eta moves by 1.0000
+  mass 0.14 GeV, pT 0.5, eta 1, a boost of rapidity 1 along the axis: eta moves by 1.0078
+  mass 0.94 GeV, pT 0.5, eta 1, a boost of rapidity 1 along the axis: eta moves by 1.2459
+
+6. A DISTANCE FROM TWO SLOPES (§2 'Joining reads', §7.1)
+  slopes off the link, d/x and d/(B - x): 1/s1 + 1/s2 = 0.4000 = B/d = 0.4000
+  slopes off the look square to the link, x/d and (B - x)/d: their sum = 0.4000, and 1/s1 + 1/s2 = 10.9890
+
+7. WHAT TRAVELS WITH THE PHASOR (424-432): the characteristic function of each kernel, over the phasor it would need
+  Cauchy       -ln phi(t)/t at t = 1/2, 1, 2, 4: 1.0 1.0 1.0 1.0
+  Gaussian     -ln phi(t)/t at t = 1/2, 1, 2, 4: 0.25 0.5 1.0 2.0
+  sech         -ln phi(t)/t at t = 1/2, 1, 2, 4: 0.56223 0.91996 1.2252 1.3975
+  Laplace      -ln phi(t)/t at t = 1/2, 1, 2, 4: 0.44629 0.69315 0.80472 0.7083
+  Student t3   -ln phi(t)/t at t = 1/2, 1, 2, 4: 0.48443 0.727 0.98402 1.2144
+  two Cauchys  -ln phi(t)/t at t = 1/2, 1, 2, 4: 1.7598 1.5662 1.3375 1.1732
+
+8. TURNS AND POINTS (486-493)
+  z = 1j, a = 0.3: 0.000000 + 1.000000i
+  z = 1j, a = 2.0: -0.000000 + 1.000000i
+  z = (1+1j), a = 1.0: -1.000000 + 2.000000i
+
+9. THE EVEN SPREAD OF STATES (abstract 152-154; §8.1)
+  two real parts: the slope's median 1.002 , quartile 0.416 (the line's Cauchy, 0.414)
+  three real parts: half within 1.727 (the 2D Cauchy, sqrt 3 = 1.732)
+  two complex parts: half within 1.001 (Born's weight squared, 1)
+
+10. THE PREDICTION'S STANDING (7-10; §12.2)
+  Planck 2018: 1/pi = 0.3183 is +0.4 of its errors off
+  DESI BAO: 1/pi = 0.3183 is +2.4 of its errors off
+  DESI with the CMB: 1/pi = 0.3183 is +4.3 of its errors off
+
+11. THE READ'S HALVES AND THE CHORD (447-450)
+  slope 0.4142: the chord's h is 0.7071, the arc's 0.9239, the square's 1.0000
+  slope 1.0000: the chord's h is 0.5000, the arc's 0.7071, the square's 1.0000
+  slope 2.4142: the chord's h is 0.2929, the arc's 0.3827, the square's 0.4142
+
+12. A MASS THAT ACCELERATES (139-140; §6.4.2's 'at rest but accelerating'), in units of a T^2, T the light-time
+  at rest now: looked at +0.500, an opposite charge's pull +0.500, a mass's pull +3.500
+  from rest one light-time ago, speeding up: looked at -0.500, an opposite charge's pull +0.500, a mass's pull +3.500
+  the mass's 7/2 is §6.4.2's, taken from there (first post-Newtonian order, and first order in the acceleration)
+  both measured from where it is now, along its acceleration: 'seven times as far' is so of a mass at rest now, and
+  of one speeding up the look falls behind and the pull ahead
+
+13. MULTIPLYING THE LENGTHS ALONE (125-126, 262-273)
+  a distance             lengths alone: x k_L      every base unit its own: x k_L
+  a mass                 lengths alone: x 1        every base unit its own: x k_M
+  a lifetime             lengths alone: x 1        every base unit its own: x k_T
+  a frequency            lengths alone: x 1        every base unit its own: x 1/k_T
+  a speed                lengths alone: x k_L      every base unit its own: x k_L/k_T
+  a ratio of distances   lengths alone: x 1        every base unit its own: x 1
+  a Reynolds number      lengths alone: x 1        every base unit its own: x 1
+  a ball bouncing to height A under one pull g takes P = sqrt(8A/g): the whole four times as large, the pull kept, P is 2 times as many ticks (§4.1); the unit of length changed instead, the ticks are the same
+
+14. AN EXTENT IS NO FUNCTION OF THE SLOPES' RATIO (120, 197, 264, 549)
+  slopes 1 and 1, ratio 1: d/B = 1/2
+  slopes 2 and 2, ratio 1: d/B = 1
+  slopes 3 and 6, ratio 1/2: d/B = 2
+  slopes 1 and 2, ratio 1/2: d/B = 2/3
+
+15. THE GRADIENT OF THE HEAT, BY CHART (339-341)
+  d/ds of 1/(1 + s^2): -2*s/(s**2 + 1)**2; at the corner -1/2; steepest at [sqrt(3)/3]
+  d/d ln s of 1/(1 + s^2): -2*s**2/(s**2 + 1)**2; at the corner -1/2; steepest at [1]
+  d/d ln s of s/(1 + s^2), the density per ln s: -s*(s - 1)*(s + 1)/(s**2 + 1)**2; at the corner 0; zero at [1]
+
+16. SPREADS WHOSE WIDTHS ADD AS SQUARES (147-148, 530-531)
+  two uniform spreads: variances 0.3334 + 0.3333 = 0.6667, their sum's 0.6668; its excess kurtosis -0.60, a Gaussian's 0
+
+17. STACKING: WHAT THE THREE CLAUSES LEAVE FREE (502-507)
+  phi = 1 (all the weight at the foot) has phi_a(t) = phi(at), is real, and phi(at) phi(bt) = phi((a + b)t)
+  phi = exp(-0.5|t|): phi(1) phi(2) - phi(3) = 2.8e-17, the scale from height a being 0.5a
+  phi = exp(-1|t|): phi(1) phi(2) - phi(3) = 6.9e-18, the scale from height a being 1a
+  phi = exp(-3|t|): phi(1) phi(2) - phi(3) = 0.0e+00, the scale from height a being 3a
+
+18. ONE SIDE, BOTH SIDES, AND THE PLANE (391-397, 487-489)
+  a turn by the slope 0.5 takes home to 0.5 and the slope 1 to 3.0 and carries the slope 3 past the horizon to -7.0 : the half line does not stay, the whole line does
+  2/(pi(1 + s^2)) over one side is 1.0 and over both 2.0 ; 1/(2 pi (1 + r^2)^(3/2)) over the plane is 1.0 and where both shares are positive 0.25
+  two even turns, one after the other: within sqrt 3 of the look 0.409 ; every direction in front alike 0.5
+
+19. HOW SMALL THE RIPPLE IS (241-242)
+  the thumb 0.5 spacings of the writes: about 0.086 of the mean
+  the thumb 1 spacings of the writes: about 0.0037 of the mean
+  the thumb 2 spacings of the writes: about 7e-06 of the mean
+  the thumb 8 spacings of the writes: about 3e-22 of the mean
+
+20. FRESNEL AT NORMAL INCIDENCE, n = 1.5 (444)
+  r^2 + t^2 = 0.68; r^2 + n t^2 = 1.00
+
+21. ONE TURN OF AN ELLIPTICITY (588)
+  the galaxy turned by 0: (e1, e2) = (+1, +0); a vector (+1.00, +0.00)
+  the galaxy turned by 45: (e1, e2) = (+0, +1); a vector (+0.71, +0.71)
+  the galaxy turned by 90: (e1, e2) = (-1, +0); a vector (+0.00, +1.00)
+  the galaxy turned by 180: (e1, e2) = (+1, -0); a vector (-1.00, +0.00)
+
+22. THE CHORD'S AND THE ARC'S hv (409)
+  slope 0.5: the arc's hv = 0.400 = sech(ln s)/2 = 0.400; the chord's 0.222
+  slope 1.0: the arc's hv = 0.500 = sech(ln s)/2 = 0.500; the chord's 0.250
+  slope 2.0: the arc's hv = 0.400 = sech(ln s)/2 = 0.400; the chord's 0.222
+
+23. WHAT PART OF THE COUNT DIPOLE FOLLOWS THE SLICE (277-279, 5.2)
+  5.3 beta in all: 2 beta of it the directions', 62% the paint's
+  6.6 beta in all: 2 beta of it the directions', 70% the paint's
