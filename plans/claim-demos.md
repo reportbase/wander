@@ -68,6 +68,7 @@ concepts of the papers."):
 | Two even turns, one after the other, do not spread directions evenly; a turn and a height do, or three amounts together (§10, C10.3, C10.1) | `globe-dots.html` | yes: two turns; three amounts each even |
 | Read always toward one place across, the acts never place a direction; toward two in turn they do, each act with all of K (§10, C10.5, R1780, R1783) | `find-star.html` | yes: along only; up only; which was asked when lost |
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
+| A record can be weighed without being kept: home and its last step do as well for a still thing (§15a, C5.83, R1899) | `running-guess.html` | yes: half the last step; the same step; the stick grows; the guess is jolted |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 | An amount needs a unit carried in, and one bridge puts every length right (§9, "The zero: a unit carried in", C9.6; §6, R1613, R1766, R1768) | `coin-photo.html` | yes: no coin, and a size declared; the coin held nearer the camera |
 | Point and band are one thing, told by the wait against how many failures must come together (§4, C4.21, C4.24, R1812) | `two-heaters.html` | yes: a longer wait; fewer looks to fail together; bars so large that no whole count is right |
@@ -857,3 +858,25 @@ page is unchanged; its descriptions say so.
 **What is put in.** The clock, that coming to a flag brings a read, a way with no jump in it, and that home begins at a station.
 
 **Checked.** `runs/one-write/train.py`, in exact fractions with `check.py`'s own write: 2,000 ways with stops, each beside the same way with none, leave one list all 2,000 times with no clock and with one on the wheels, and never with one on the wall, even or uneven; home never more than a place off. The page's own way leaves 10 and 10 entries, 19 and 19, and 34 and 19. The page gives the same counts and widths, and the same over 2,000 ways of its own. Every button, a drag by mouse and by touch, the keys, a run of one's own to its end and its clock then taken away, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 38. A running guess (`running-guess.html`)
+
+27 December. Tom, asked whether to build a page about keeping one running guess in place of the whole list: "yes, build the guess page". The passage is §15a's "A body that grows" (C5.83, R1899).
+
+**What it shows.** A stick lies along a rule and its end is looked for. Each look is jolted, and tells one thing: longer than the guess, or shorter. The guess goes a step that way, and the steps shrink: ½ of the first push, ⅓, ¼ and so on, each had from the last alone. After a thousand looks the guess is within a twenty-fifth of a jolt in the usual case. A glass goes in on the stick's end as the looks go on, and the guess stays in it.
+
+**The whole list.** Beside the two numbers that are kept is everything that could be: up to a thousand answers, an arrow each. Weighed all together they give the length too, the open mark. It is no closer.
+
+**What is taken away.** The next step. With each half the last, the steps give out and the guess stops short, though the list, had it been kept, still tells the length. With each the same, the guess rattles about the end and never settles.
+
+**Or something moves.** The stick grows a little at each look, or the guess is itself jolted. The guess that shrinks its steps falls behind, and so does the list, which was weighed as if nothing moved. The step that stays the same is then the one that keeps up. So no one step is best, and the page says of which each is.
+
+**What goes in.** The stick and the first guess can be dragged. From far off the guess is slow to come and the list is not: a limit, and the page shows it.
+
+**Every case at once.** How far off, against the looks, for the three next steps and the list, as the mean over 1,500 sticks, for each thing that may move.
+
+**What it does not show.** A cycle: no place of the K is kept. A better write: the first page's finds a thing far off and follows one that moves. That a body that grows does this by its weight, which is the paper's.
+
+**What is put in.** The first push, 1.25 of a jolt; that jolts fall by a bell; the next step; how much moves; for the list, a bell eight jolts wide about the first guess.
+
+**Checked.** `runs/growing-body/guess.py`: over 1,500 sticks, after 1,000 looks, the guess 0.0394 of a jolt off and the list 0.0394, by hand 0.0396; half the last 0.590 and 0.042; the same 0.705 and 0.042; from eight jolts off 0.51 and 0.05. It agrees with `after.py`'s 0.0395. The page's own runs, 300 sticks each of the nine cases, are within a tenth of those lines. Every button, a drag of the stick and of the first guess, touch, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
