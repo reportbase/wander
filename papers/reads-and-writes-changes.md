@@ -2304,6 +2304,10 @@ gains a paragraph that gives its case, dots on a globe, and one thing more: a sp
 time and each of three the most a third of it, and still not be even. C10.3 has one more check, `runs/swp/globe.py`. No
 ruling is made and no premise is moved.*
 
+*27 December 2026, the same day: the first page says, where K has a most, that home goes under the floor by steps of
+shares, the two shares put in, and the table's row says one rule goes from the one way to the other (Tom: "yes, put
+them on the first page"). No premise is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
