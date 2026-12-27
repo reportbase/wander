@@ -2370,6 +2370,15 @@ That steps larger than the gap make a thing hunt is known of controls. That a th
 holds for another, exponentially more seldom the more stands between them, is Kramers's (1940, §5); the
 reading is not searched.
 
+A heater makes it plain (`two-heaters.html`, worked out in `runs/pob/heater.py`). It has some of its bars lit, and each
+hour it takes n looks at a thermometer that draughts shake. Where more than half of them are too cold a bar goes on, and
+where more than half are too hot one goes off. Two alike, begun with too few bars and with too many, stay apart if left
+for a short while and come to one count if left for longer. In the case worked, with 25 looks an hour, about half of the
+band is left after a day and none after a year; with 150, two fifths of it is left after a century. With bars so large
+that the band's ends stand less than one count apart, both come to one count within hours if a whole count stands
+between the ends. If none does, a bar goes on and off without end. The count is of bars and not a K, and the heaters are
+made up.
+
 Superconducting rings show both ways to a point (`plans/scr-plan.md`, `runs/scr/`). Their count is times round and not
 a K, as with the trapped flow above, so what is tried is how a found count gives way; what must fail together is told
 by the wire and its warmth (Langer and Ambegaokar 1967). Nine published rings were worked out before what was seen in
@@ -7339,9 +7348,9 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
-for §2; `compare.html` and `tipping.html` for §4 and §5a; `join.html`, `sieve.html`, `reels.html` and
-`which-way-round.html` for §5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `coin-photo.html` for
-§9; `book-turns.html` for §10; `tune-by-order.html` for §11; `two-dials.html` for §15b.
+for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
+`reels.html` and `which-way-round.html` for §5; `any-centre.html` for §3; `plank.html` and `plate.html` for §5a;
+`coin-photo.html` for §9; `book-turns.html` for §10; `tune-by-order.html` for §11; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

@@ -141,6 +141,18 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`two-heaters.html`, two heaters, left alone (27 Dec 2026, Tom, asked whether to build a page on how a thing seems able
+to rest anywhere within a range, and goes to one place if it is watched for longer: "yes, build the point and band
+page").* `plans/claim-demos.md`, section 33; §4's "Point and band are one thing" (C4.21, C4.24, R1812). Two rooms alike,
+each with its heater, its thermometer and the last hour's looks as dots; the count of bars lit as the wait goes on, from
+an hour to a century by its logarithm, over how long each count lasts on the mean; and two maps of every wait and every
+number of looks, under light draughts and strong, with how much of the band is left. A run is made at once for a
+century, 330 or so times shown, from the hour's chances raised to the hours between them, so any wait can be gone back
+to. A marble in a tray of dips was thought of first and dropped: between two dips it would come to rest, where a count
+has to go back and forth. `?wait=` day, month, year or century, `?looks=` 1 to 157, `?bars=` small, large or none,
+`?draughts=` light or strong, `?one=` and `?two=` the bars begun with, `?seed=`, `?go=0`. `window.__heaters` (`state`,
+`law`, `left`, `run`, `before`, `hour`, `times`, `start`, `index`). Its check is `runs/pob/heater.py`. No text on it.
+
 *`coin-photo.html`, a coin in a photo (27 Dec 2026, Tom, asked whether to build a photo with a coin in it, where one
 measured thing gives every size: "yes, build the coin photo").* `plans/claim-demos.md`, section 32; §9's "The zero: a
 unit carried in" (C9.6) and §6's "B = A and B*" (R1613, R1766, R1768). A photo of a table from straight above; the same

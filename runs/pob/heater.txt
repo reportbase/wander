@@ -1,0 +1,21 @@
+1. Twenty small bars, the room wanting ten, begun with 5 and with 15: what is left of the band
+   light  draughts,  10 looks: a day 0.53, a month 0.18, a year 0.01, a century 0.00; ln T/nD at a century 1.97; the middle count lasts 10^4.5 hours
+   light  draughts,  25 looks: a day 0.59, a month 0.38, a year 0.25, a century 0.10; ln T/nD at a century 0.79; the middle count lasts 10^8.6 hours
+   light  draughts,  50 looks: a day 0.70, a month 0.57, a year 0.43, a century 0.39; ln T/nD at a century 0.39; the middle count lasts 10^16.9 hours
+   light  draughts, 150 looks: a day 0.79, a month 0.68, a year 0.60, a century 0.60; ln T/nD at a century 0.13; the middle count lasts 10^47.2 hours
+   strong draughts,  10 looks: a day 0.40, a month 0.00, a year 0.00, a century 0.00; ln T/nD at a century 4.36; the middle count lasts 10^2.4 hours
+   strong draughts,  25 looks: a day 0.47, a month 0.14, a year 0.00, a century 0.00; ln T/nD at a century 1.74; the middle count lasts 10^4.2 hours
+   strong draughts,  50 looks: a day 0.60, a month 0.38, a year 0.23, a century 0.05; ln T/nD at a century 0.87; the middle count lasts 10^8.1 hours
+   strong draughts, 150 looks: a day 0.73, a month 0.60, a year 0.55, a century 0.40; ln T/nD at a century 0.29; the middle count lasts 10^22.0 hours
+2. The wait at which a quarter of the band is left, by its logarithm, for each look an hour more: near a straight line, its slope D two counts off the middle
+   light : 11.3, 16.6, 21.8, 27.0, 32.2; a look more adds 0.265, 0.262, 0.260, 0.260; D 0.255
+   strong: 6.4, 8.8, 11.3, 13.6, 16.0; a look more adds 0.123, 0.121, 0.119, 0.118; D 0.114
+3. Four large bars, the band's ends 0.83 of a count apart, begun with none lit and with all four
+   the room wants two,  10 looks: after a month at 2 0.9963 of the time, at 3 0.0019; a bar goes on or off in 0.0075 of the hours
+   the room wants two,  25 looks: after a month at 2 0.9999 of the time, at 3 0.0000; a bar goes on or off in 0.00013 of the hours
+   the room wants two,  50 looks: after a month at 2 1.0000 of the time, at 3 0.0000; a bar goes on or off in 1.5e-08 of the hours
+   the room wants two, 150 looks: after a month at 2 1.0000 of the time, at 3 0.0000; a bar goes on or off in 2.2e-22 of the hours
+   it wants two and a half,  10 looks: after a month at 2 0.5000 of the time, at 3 0.5000; a bar goes on or off in 0.58 of the hours
+   it wants two and a half,  25 looks: after a month at 2 0.5000 of the time, at 3 0.5000; a bar goes on or off in 0.79 of the hours
+   it wants two and a half,  50 looks: after a month at 2 0.5000 of the time, at 3 0.5000; a bar goes on or off in 0.84 of the hours
+   it wants two and a half, 150 looks: after a month at 2 0.5000 of the time, at 3 0.5000; a bar goes on or off in 0.97 of the hours
