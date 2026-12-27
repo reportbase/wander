@@ -7,8 +7,8 @@ any thing at all is completed" (SPN R1515); §6 adds his "Only a very uniform re
 of the sphere's eight facings (R1516), his "Measuring a rotating irregular sphere synchronously is one such mechanical
 process" (R1517), "But that creates a circle, not a sphere" (R1519) "Gravity also seems to force spheroids not
 spheres" (R1520) and "the sweep itself is invarient, always the same. How the sweeps organize is the difference" (R1521), and "The sweeps are the same structurally, but they each have their own selected thumb. Can writes be laid down uniformly? Can you write a sphere?" (R1522). It draws on R1513 (the sphere inferred with π), R1239 (the DHV a synthesis,
-not a vantage), R1049–R1050 (every DHV held is a record), RWC's read–write cycle and GSH's pull with no π. Nothing in it is
-new physics, and the classical history is told from memory. The whole essay is a reading, not ruled.*
+not a vantage), R1049–R1050 (every DHV held is a record), RWC's read–write cycle and GSH's total with no π. Nothing in
+it is new physics, and the classical history is told from memory. The whole essay is a reading, not ruled.*
 
 Blow a soap bubble and it comes out round. Nothing told it to. No part of the film knows the size of the bubble, or
 where its far side is, or that a sphere encloses the most air for the least skin. Each small patch of film pulls on the
@@ -38,9 +38,10 @@ far all have its shape:
   down a step on along its velocity. Its velocity is the running sum of the pulls read there (essay 38). Stepped this
   way the orbit keeps its momentum and angular momentum exactly at every step, and Newton's ellipse is what the steps
   tend to (RWC).
-- **The pull itself.** At a place, gravity adds every direction with no π in it (GSH: each triangle seen from a mass a
-  pair of whole numbers, joined by multiplying). The 4πG of Gauss's law appears only when someone adds the pull over a
-  whole closed surface, which no place ever does.
+- **The pull itself.** At a place a pull comes to three numbers. Gauss's total, the pull added over a whole closed
+  surface, is another sum, which no place ever does (R1917). Even that can be told with no π, all or none, each triangle
+  of the surface seen from a mass a pair of whole numbers, joined by multiplying (GSH); the 4π comes in where the
+  directions are counted against the whole round.
 - **A falling rock.** The rock writes its landing; the one who watches it fall reads g/L a tick squared, never g
   (R1241). Neither the rock nor the watcher holds the fall whole.
 

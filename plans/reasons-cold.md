@@ -6,7 +6,7 @@ after #2315 (5dee0c46). A Claude that had not seen the work read the first page 
 read them too, and neither saw the other's list first. Each point was then checked in the paper, in the plans or by
 calculation (`runs/reasons-cold/check.py`, its parts named in brackets). Line numbers are the paper's as it stood. Two
 points are for Tom to settle, with a wording drafted for each. The other 18 are repairs. All of it was made in the
-paper the same day (R1917; Tom, asked whether to settle both points of the cold reading as worded, put the six
+paper the same day (R1918; Tom, asked whether to settle both points of the cold reading as worded, put the six
 passages together and make the 18 repairs: "yes, settle both and make the 18 repairs"), and the first page is not
 touched.
 

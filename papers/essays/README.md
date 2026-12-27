@@ -49,9 +49,9 @@ It exists only as drawn; a read is the single hemispherical vantage. It has no s
 otherwise; "classical" is not repeated essay by essay, and no essay claims new physics (the one new physical claim in
 the corpus, D6's Ω_m = 1/π, is a registered prediction whose derivation is not accepted). A few small results were
 searched for and not found in print, each in one snippet-depth search and so unconfirmed: ACT's K, in proportion to N,
-at which a row of N masses parts from its smear (4.807·N for its first layout), PRX's pairing condition (ln ρ symmetric
-about ln c), GRS's linear term ln(1 + 1/√2)·k, and ORB's stage as a wrapped Cauchy times r/a. What is the series' own is
-the sorting: read, write and the DHV, what each form needs, and the demos and engines built on it.
+at which a row of N rods, seen end on, parts from its smear (4.807·N for its first layout), PRX's pairing condition (ln
+ρ symmetric about ln c), GRS's linear term ln(1 + 1/√2)·k, and ORB's stage as a wrapped Cauchy times r/a. What is the
+series' own is the sorting: read, write and the DHV, what each form needs, and the demos and engines built on it.
 
 | # | essay | opens on | what it does |
 |---|---|---|---|

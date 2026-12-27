@@ -157,10 +157,10 @@ Held by a page at the limit, the number line whole, it is continuous: a count co
 is discrete in what is written and in each read's K places, and continuous only in the map the places lie on, read and
 write taking turns and never whole at once. A read can hardly decide between them: with the thumb H spacings of the
 writes, all that tells the writes from a continuum is a ripple of about 2e^(−2πH) of the mean, under half a percent at
-one spacing and under a thousandth of a percent at two [exact: CDW], and any test of the question is itself a read. This
-is a reading, a consequence of *Reads and Writes*' world-of-cycles hypothesis where the cycle holds the whole, and no
-claim about the world: whether space, time or matter is discrete is physics' question, settled, if at all, by
-measurement.
+one spacing and under a thousandth of a percent at two (§6.4.3) [exact: CDW], and any test of the question is itself a
+read. This is a reading, a consequence of *Reads and Writes*' world-of-cycles hypothesis where the cycle holds the
+whole, and no claim about the world: whether space, time or matter is discrete is physics' question, settled, if at all,
+by measurement.
 
 If physics is written, as the abstract says, two questions follow. Which parts of a known physical result could have
 been read, from a standpoint, or placed, from several, before any amount was carried in? And for the rest, what exactly
@@ -1501,105 +1501,151 @@ consistent with gravity, not that gravity is made of faced reads. FRS excludes s
 physical carrier has been named or tested. Whether anything physical supplies the faces, or the face-sum is only a way
 to compute, is a question for a plan of its own, and until then this stays a way to think about gravity (R1184).
 
-#### 6.4.3 One curve, the joins with no π, and the fine read
+#### 6.4.3 One curve, Gauss's total with no π, and the fine read
 
-*One curve: width, total, height* (R1300). Gravity's Cauchy on a plane above a mass has three readings. The width is
-how far off the mass is: a line mass c below a line pulls as C(x; m, c), half-width c exactly; a point mass d below a
-plane as the 2D Cauchy of scale d, along a profile through its foot (1 + x²/d²)^(−3/2), half-width 0.766·d. The total
-is how much mass: 2πG·M through the whole plane whatever the depth or shape (2πG times the mass per length for a
-line), Gauss's law. The height is what is felt at the foot, the total over its spread: 2GM′/c for the line, GM/d² for
-the point, so a near mass pulls harder there than a far one of the same mass, and the inverse square is that height.
-The width is a ratio, unmoved by scaling; the total an amount, G and a unit carried in. The body's own size and shape
-are not given: a ball and a point at one centre draw it alike (R1197), size showing only as a departure from one
-Cauchy (FCL runs 8, 12). Each piece is textbook gravity prospecting, stated apart: the excess mass by Gauss's law with
-no assumption on shape or density (Hammer 1945; Blakely 1995, §3.4, eq. 3.25), the half-width depth rules (Blakely
-1995, ch. 10, about 1.3 half-widths to a sphere's centre), a sphere's peak GM/d², upward continuation (§12.1, after
-Henderson); Blakely names Cauchy only for the Cauchy–Riemann conditions, and Wikipedia's *Gravity anomaly* (read 29
-November 2026) states none of the four. By R1206 the pieces are known within prospecting and not in the general
-account; nowhere found are they one curve's width, total and height, or the kernel the read's law. [exact: GRV, FCL]
+*One curve: width, total, height* (R1300). A point mass's pull, laid on a plane, has the stage's form (§6.4.1). Let all
+of a body lie on one side of a plane, and take at each point of the plane the part of its pull square to it. For a point
+mass M at depth d that is 2πGM times the 2D Cauchy of scale d. For a long thin rod, on a line across it, it is 2πGλ
+times the Cauchy itself, λ the rod's mass for each unit of length. The curve tells three things. Its width tells how
+deep the mass is: along a line through the foot, the place nearest the mass, it is down to half at 0.766 d for the point
+and at d for the rod. Its total tells how much mass there is, 2πGM over the plane at any depth and for any shape
+(Gauss's law), and 2πGλ along the rod's line. Its height, at the foot, is the total over the spread, which is 2πd² for
+the point's and πd for the rod's: GM/d² and 2Gλ/d. So of two equal masses the nearer pulls harder at its foot, and for a
+point the inverse square is that height. The width is a length, had as a ratio against a counted step; the total is an
+amount, with G and a unit carried in. The body's own size and shape are not told: a ball draws the curve of a point at
+its centre (R1197), and another shape leaves that curve by no more than about the square of its breadth over its depth.
+Each piece is textbook gravity prospecting, stated apart: the excess mass by Gauss's law with no assumption on shape or
+density (Hammer 1945; Blakely 1995, §3.4, eq. 3.25), the half-width depth rules (Blakely's ch. 10, about 1.3 half-widths
+to a ball's centre), a ball's peak, and upward continuation (Blakely's §12.1, after Henderson and Zietz 1949). Blakely
+names Cauchy only for the Cauchy–Riemann conditions. That they are one curve's width, total and height was not found
+stated there, nor in course notes or an encyclopedia's account (one search, 29 November 2026). [exact: GRV, FCL]
 
-*The whole pull with no π* (R1301; GSH). Gravity adds every direction at a place, now, and gives no vantage: no
-facing, no point picked, nothing hidden, no horizon; turning the place changes nothing (and by the equivalence
-principle the uniform part cannot be felt at one point, only differences between places). Gauss's 4πG is the DHV's
-account of that sum, and it has a form with no π. A point mass's pull through a patch is in proportion to the share of
-directions the patch fills; a triangle's share has the half-slope N/D of Van Oosterom and Strackee (1983), a
-whole-number pair when the corners have whole coordinates and whole distances from the mass, and triangles join by
-multiplying the pairs D + iN, tangent addition kept as a pair. The horizon here is that of the slope tan(Ω/4), Ω the
-solid angle, and D + iN is its landing pair. A closed surface around the mass comes home after passing it once, a
-positive real number ("all", the DHV's 4πG); one not around it comes home with no pass ("none"); a cap whose rim lies
-in a plane through the mass reaches it, a negative real number ("half", Euler's −1). So e^(iπ) = −1 is the slopes'
-join reaching the horizon and Gauss's law the shares' join coming home, the one root in either a corner's distance.
-Checked exactly on 200 tetrahedra around the mass and 200 not, an irregular octahedron and 20 caps; Newton's field
-integrated with no π gives the angle the pair names to 5.6·10⁻¹⁵ (run 1's P3 killed by my code, P4 by my quadrature).
-Gauss's law and Heaviside's rationalized units (which move the 4π between field law and point law) are in print; the
-reading beside Euler's identity was not found, and no number differs. It is the same result derived more simply
-(R1229) and says nothing of how gravity does the sum. For a body (run 3): 27 masses and an octahedron round 18 of
-them, each mass's join ending all, none or half by where it sits, the flux counting the 18. [exact: GSH]
+*Gauss's total with no π* (R1301; GSH). Two sums are to be told apart. The pull at a place is a sum over the directions
+there, of the column met along each. It is the reads of two vantages, back to back, whose ways of facing cancel
+(§6.4.1), with nothing hidden, and it comes to three numbers. (By the equivalence principle, what falls freely does not
+feel the part of a pull that is the same from place to place, but only how the pull differs between places.) Gauss's
+total is a sum over a closed surface, of the part of the pull square to it. With the inverse square put in, a point
+mass's share in that is the directions the surface fills, as seen from the mass: all of them for a mass inside, and none
+for a mass outside. Counted against the whole round, all the directions come to 4πGM, inward, and that is where the π
+comes in. Whether it is all or none can be had with no π. Cut the surface into triangles. One that fills a solid angle Ω
+as seen from the mass has tan(Ω/2) = N/D (Van Oosterom and Strackee 1983), and N and D are whole numbers where its
+corners have whole coordinates and whole distances from the mass. Those distances are the only roots in it. Kept as the
+pair D + iN, two triangles' angles add by multiplying their pairs. Round a mass the product comes to a positive number
+after the pair has gone once round ("all"). Round none it comes to a positive number without having gone round ("none"),
+so the going round has to be kept as the triangles are joined. Over a cap whose rim goes round the mass in a plane
+through it, the product is a negative number, half way round ("half"). So Gauss's law stands beside Euler's e^(iπ) = −1,
+the cap half a round and the closed surface a whole one [reading]. Checked exactly on 200 tetrahedra round the mass and
+200 beside it, an irregular octahedron and 20 caps, and on 27 masses and one octahedron, 18 ending all and 9 none, the
+total counting the 18; one more, put on a face, ends half. Newton's pull summed over triangles, no π in the code, gives
+the angle the pair names to 5.6·10⁻¹⁵ [float64]. Gauss's law and Heaviside's rationalized units, which move the 4π from
+the field's law to the point's, are in print, and no number differs. Nothing here says how gravity does its sum. [exact:
+GSH]
 
-*The fine read* (R1302, R1304, R1305; ACT runs 1–3). A smooth smear of mass and a row of N point masses over the same
-stretch read alike at few places, the smear's error fading at its far end's tanh(D/2) with a further 1/K for its edge,
-the row's faster, at its last mass's. They part at K = 9, 27, 66 places for N = 4, 8, 16 (A4 killed by my bound, which
-had them part earlier, at K = N), an apparent N^1.4 that is an approach to a line: the row is the smear's integral by
-the midpoint rule, the difference the rule's aliasing at the far end, summed in closed form to x/sinh x − 1 with x =
-4(K/N)·u′, u = ln a, so they part at K = 4.807·N (611 against 615 at N = 128, the gap halving each doubling, local
-exponent 1.01). The 4.807 is a law of the row's layout, not a constant: with x = κ·L·u′(e)/2 at the slow end e (the
-end farther from the read's foot), the row parts where |x/sinh x − 1| = 1, which predicted the parting from the slow
-end alone across six geometries (a deeper mass, a higher read, short and long segments, the slow end on either side),
-2.53 to 38.3 places a mass, each within 0.4% at N = 256: the first number here worked out ahead rather than recovered,
-and from the classical pull of a row of masses, so the classical account gives it too (R1698; *Reads and Writes* §16).
-The mechanism is the midpoint rule by Poisson summation (Trefethen and Weideman 2014, whose own example is a
-Lorentzian row read from a height); geophysics holds the question as empirical rules (Dampney 1969's 2.5 to 6 station
-spacings deep; Uieda et al. 2016's distance–size ratio); the closed-form threshold was not found in one search at
-snippet depth (`plans/act-literature.md`). [exact: ACT]
+*The fine read* (R1302, R1304, R1305; ACT runs 1–3). For a standpoint h above a line, lay K even places of the stage's
+density on it, to both sides of the foot (so K is here twice the count from home to the horizon), and take the mean of a
+pull over them. It is off from the mean over the whole line, which is the pull h up, by an error that falls as K grows.
+The pull here is that of N like rods, seen end on, spaced evenly from 3 on one side of the foot to 5 on the other in
+units of their depth, or of the same mass smeared evenly over that stretch, and h is 1.5. The mirror of a rod in the
+line is a point of the half-plane, as the standpoint is, and the half-plane distance D of the two sets how fast a rod's
+error falls, as tanh(D/2)ᴷ. The smear's falls by its far end's D, with a further 1/K, and the row's by its last rod's,
+half a space inside the end, and so faster.
 
-On a survey's evenly spaced stations the law's twin is x/sin x, x = π times the stations per mass (ACS runs 1–3): the
-row parts at 0.61 stations a mass (0.603 predicted) and at one station a mass resonates (1,234 times), which the
-read's own spacing never does. The law belongs to each end: end by end it holds everywhere, its first-order correction
-i·(r′/r)·(s/2)·(cot x − 1/x) turning the phase and hardly the size (each end within 0.13%; doubling the spacing
-doubles the departure, 1.98 to 2.02), while a whole segment adds the two ends' terms, which rotate apart and, where
-they cancel, leave x/sin x by any amount (E1, E3 killed there, E2 by my code; run 3 rebuilds those misses from the
-ends within a twelfth). Dampney's window in the same terms: a row of sources one per station u spacings deep has a
-half-ripple of exactly 1/sinh(2πu) of its mean, its fitting matrix's condition is exactly cosh(πu), and half-ripple ×
-condition² → ½, so his "too shallow" and "too deep" (a ripple of 3·10⁻⁷, a condition of 7.7·10⁷) are the two ends of
-one exponential, and his lower bound is not set by discreteness (his reasons unread). The ripple is in print
-(Feynman's grid; Chapman, Hewett and Trefethen 2015); the product and the stations-a-mass threshold were not found.
-Together (R1310): the parting is set by layout, not by the number of masses; even stations buy a resonance; on a
-finite survey the law holds where its ends do not cancel, a property of surveys, not an error of the law. Three of the
-four kills were Claude's, each caught by the predictions written first. Untested: a measured evenly spaced profile
-with an independently known depth. [exact: ACS]
+Row and smear do not go alike for long. Their errors are over a tenth apart from K = 2 for 4 rods and at K = 8 for 8,
+and not by K = 16 for 16 (that they would keep within a tenth up to K = N was foretold, and killed). They are apart by
+the whole of the smear's error at K = 9, 27 and 66 for 4, 8 and 16 rods, taking the largest of any twenty K together.
+That looks like a power of N, and is the approach to a line. The row is the smear's integral by the midpoint rule, and
+the difference is that rule's aliasing at the far end, which for many rods sums to x/sinh x − 1 times the smear's error.
+Here x = κLu′/2, κ = K/N, L is the stretch's length, and u′ is the rate, at the far end, at which the logarithm of the
+factor a place more brings changes as a rod is moved along. That factor is complex, tanh(D/2) its size, and so are u′
+and x. Row and smear part where |x/sinh x − 1| = 1, which for this layout is 4.807 places a rod: found, with the error
+taken as complex, 4.44, 4.66, 4.73 and 4.77 for 16 to 128 rods, the gap down by half or a little more at each doubling.
+The 4.807 is the layout's. Worked out beforehand for six layouts, five of them new (a deeper row, a higher standpoint,
+short and long stretches, the far end on either side), it is from 2.53 to 38.3, and each was found within 0.4% with 256
+rods: the first number here worked out ahead rather than recovered, and from the rods' classical pull, so the classical
+account gives it too (R1698; *Reads and Writes* §16). It wants one end plainly farther off than the other: where the two
+are alike their terms cancel, and row and smear can part far sooner. And it is a law of rods. For point masses in space
+the smear's error falls only as 1/K⁴ along the line over them, and with 64 of them the two have not parted by K = 308.
 
-*Writes the read takes for a continuum* (R1268–R1271; CDW runs 1–3; on a line, `gravity-ring.html`'s row). The read's
-heat over writes at the whole numbers sums exactly to sinh(2πH)/(cosh(2πH) − cos(2πf)), the wrapped Cauchy (Poisson
-summation): discreteness is left as a half-ripple of about 2e^(−2πH) of the mean, 0.0037 at one write a thumb, 3·10⁻²²
-at eight, so past one write a thumb a read cannot tell its writes from a continuum. Discreteness is an actor only for a
-read fine enough to see it. A row of masses s apart at depth d, read from a, is the same with u = (a + d)/s: an equal
-row's ripple (max − min, over the mean) is exactly 2/sinh(2πu), masses told apart go as e^(−πu). Pulled back out, the
-total mass always comes back; the arrangement fails near u ≈ ln(1/σ)/π (slope 0.925 of π at σ = 10⁻⁶; at 10⁻³ untested
-by my window): the inverse problem as discreteness falling below the read's reach. A chain of reads is one read: an
-objective h₁, a magnification M and later reads h₂, h₃ give exactly the read from h₁ + (h₂ + h₃)/M (to 2·10⁻¹² of the
-peak), so the layers never show, a later read counts 1/M, and none gives back what an earlier one smoothed. A detector
-between is a write: its pixels leave their own ripple, 2e^(−2πh₃/p), and its box adds sinc(πp/M). A search at snippet
-depth found the equation and its uses standard (upward continuation, e^(−kh) a wavelength, so e^(−2πh/s) for a row;
-downward continuation ill-posed; the Poisson kernel; the wrapped Cauchy; Abel summation) and the kernel as the point's
-geometry in part (an interval's harmonic measure in the half-plane is the angle it subtends over π; a double layer of
-unit moment has for its potential the solid angle it subtends, Kellogg 1929, p. 68, a 4π dividing it only where the unit
-is so chosen); not found: the continuation kernel named as the law a look uses, the row's ripple as a lattice against a
-sheet, and the sorting. By R1240 the two densities share a form for different reasons; this says what each reads of the
-other, not that they are one. [exact: CDW]
+The mechanism is in print, the midpoint rule by Poisson summation (Trefethen and Weideman 2014, whose own example, a
+Lorentzian summed at even steps, is a row of rods met at a height). Geophysics holds the question as rules of thumb:
+Dampney's stand-in masses, to lie "within certain limits relative to the station spacing" (1969, the abstract), 2.5 to 6
+spacings deep as the paper is quoted; Uieda and others' ratio of distance to size (2016). The closed form was not found
+in two searches, mostly at snippet depth; Oliveira and others (2026), which may have it, is known by its abstract alone
+(`plans/act-literature.md`). [exact: ACT]
 
-*Pulling overlapping Cauchys apart* (R1274–R1281; SEP runs 1–6; `separate.html`). Each line is a standpoint m + iγ,
-the read geometry, and an amount, the payload; with no noise both come back exactly (Prony). From one standpoint the
-difficulty of separating two is a function of their half-plane distance alone, cosh d = 1 + |z₁ − z₂|²/(2γ₁γ₂),
-whenever the noise is the paint's own count (draws, or counts binned: one bound for every width ratio, to 10⁻²⁵).
-Noise laid on channels is an amount and the channels a chart: evenly in frequency the same pairs part by 20–29%;
-evenly in the turn about one standpoint they keep its turns exactly and nearby pairs to 0.6–4%, no more, since no
-chart of the line is kept by every map. The total survives every method; the split needs the standpoints. McCullagh's
-equivariance and the Cramér–Rao bound are the DHV's statement; from one standpoint they reduce to one distance, and
-what does not reduce is the number line's chart (R1281). Measured: ethanol's ¹H (place and width read, the coupling a
-read, the area paint, its 2 : 3 a count of the spins) gave totals to 1.2% and splits to 6% at d ≈ 5.5; a counted Cu Kα
-doublet (PbSO₄, Hill 1992) gave its ½ back (median 0.474) above d ≈ 1.4 and failed below, its scatter the lines'
-shape, so the counted-noise claim is untested on data. A measured line is a chain of reads (R1271), the spectrometer's
-filter a write read as a record (R1065). Claude's reading, not ruled. [exact, data: SEP]
+*The same row at a survey's stations* (R1310; ACS runs 1–3). A survey's stations are spaced evenly along the line. For
+rods nearer the line than the standpoint is, here 1 deep and read from 4 up, the law is then x/sin x, with x as π times
+the stations to a rod. Row and smear part at 0.61 stations a rod, where 0.603 was foretold. At one station a rod every
+station stands alike to the rods, and the row's error is many times the smear's, 1,234 times for 64 rods and in
+proportion to their number. A read's own places have a peak of the kind too, a low one, x being complex there: in five
+of the six layouts the row's error is at most 2 to 9 times the smear's, and in the deeper one hardly over it. The law of
+stations is an end's. As far as it was tried, to x = 2.9, one end's row over its smear is x/sin x to within 4% up to
+x = 2.7 with the rods an eighth of their depth apart, and 8% at a quarter. With the next term, i(r′/r)(s/2)(cot
+x − 1/x), s the spacing, r the end's weight in the sum and r′ its rate along the line, it is so to within 0.16% and
+0.63%. That term goes as s, and at ends far from the foot it turns the phase and hardly changes the size. A finite row
+adds its two ends, which turn against each other as the stations' spacing changes. Where they nearly cancel the whole is
+off from x/sin x by any amount, and two of the run's predictions, made of the whole, were killed there; the two ends put
+together give those misses back to within 9%.
+
+Dampney's limits can be set beside this. A row of like rods, one to a station and u spacings deep, has a half-ripple of
+1/sinh(2πu) of its mean, and the table that fits the rods to the stations' readings has a condition number of cosh(πu),
+for a row without end. The first times the square of the second settles at ½. So for a row the two faults, too shallow
+to pass for a sheet and too deep for the fit to bear any noise, are the two ends of one exponential: 3·10⁻⁷ and 1.3·10³
+at u = 2.5, 8·10⁻¹⁷ and 7.7·10⁷ at u = 6. Dampney's own stand-ins are point masses on a plane, and there it is not so:
+on a square grid the product grows, 3.4 at u = 1 and 1.5·10⁶ at 6. On either, the ripple at 2.5 spacings is far under
+what a survey can tell, so it is not what sets the lower limit (Dampney's reasons not read). The ripple is in print
+(Feynman, Leighton and Sands 1964, §7-5; Chapman, Hewett and Trefethen 2015); the product, and the law in stations to a
+rod, were not found. The law of parting is untested on a measured profile. The one profile here on even stations over a
+depth known from plans (DEN, §6.4.4) lies too deep for its stations to show anything of it, its half-ripple 2·10⁻⁹.
+[exact: ACS]
+
+*What passes for a continuum* (R1268–R1271; CDW runs 1–3; on a line, `gravity-ring.html`'s row). Let marks stand at the
+whole numbers, and let the stage's density, scaled to a total of 1, its thumb H steps long and its home f of the way
+from one mark to the next, weigh them all. The sum is sinh(2πH)/(cosh(2πH) − cos(2πf)), the wrapped Cauchy (Poisson
+summation). Where home stands among the marks moves it by a half-ripple of about 2e^(−2πH) of the mean: 0.0037 at one
+mark a thumb, 3·10⁻²² at eight. So the marks pass for a continuum where that is too small to be told, at 0.84 marks a
+thumb for one part in a hundred and 2.3 for one in a million, and discreteness counts for something only where a finer
+ripple can be told. Rods s apart at depth d, their pull met h above the ground, do the same with u = (h + d)/s: the
+half-ripple is 1/sinh(2πu) of the mean, exactly. (Point masses in a row leave more, 3.3 times as much at u = 1.) Asked
+the other way, from the pull back to the rods, for a row that repeats and stands at known places, the total came back to
+within the noise at every depth tried. What is lost is how the mass is shared among them: a difference between one rod
+and the next reaches the line as e^(−πu), and with noise of σ, a share of the largest pull, it should be gone by about
+u = ln(1/σ)/π. Foretold, 4.4 spacings at σ = 10⁻⁶ and 2.2 at 10⁻³; found, 5.0 and 2.75, the error in the shares growing
+at 0.925 of the foretold rate at the first and too soon lost to be timed at the second [simulation]. That is the inverse
+problem of the pull (R1197), as marks too fine to be told.
+
+Blurs laid one after another, each a Cauchy, are one blur. With h₁ the first, M a magnification and h₂ and h₃ the later
+ones, it is one of h₁ + (h₂ + h₃)/M (to 2·10⁻¹² of the peak), as a relay's heights add (§2). So the layers do not show,
+a later one counts 1/M, and none gives back what an earlier one smoothed. That each blur is a Cauchy is put in: a round
+lens's is not. A detector's pixels, p apart, keep amounts, and leave a half-ripple of their own of about 2e^(−2πh₃/p);
+the pixel's width multiplies a ripple whose marks stood 1 apart by sin(πp/M)/(πp/M). In print: upward continuation, by
+which a ripple of wavelength λ fades as e^(−2πh/λ) at h up; its way back down, ill-posed; the Poisson kernel; the
+wrapped Cauchy; Abel summation; the row's ripple; and the kernel as a point's geometry in part (an interval's harmonic
+measure in the half-plane is the angle it subtends over π; a double layer of unit moment has for its potential the solid
+angle it subtends, Kellogg 1929, p. 68, a 4π dividing it only where the unit is so chosen). Not found, at snippet depth:
+the continuation kernel named as the law of a standpoint's directions. [exact: CDW]
+
+*Pulling overlapping Cauchys apart* (R1274, R1275, R1277, R1279–R1281; SEP runs 1–6; `separate.html`). Two rods under
+one profile are a sum of two Cauchys, and so are two lines of a spectrum that overlap (§4.3). Each has a place m and a
+half-width γ, together a point z = m + iγ of the half-plane, as a standpoint is, and it has an amount, its area. With no
+noise both come back exactly (Prony's method). With noise, the Cramér–Rao bound says how closely the split of the whole
+between them can be told. Where the noise is that of counting what arrives, the bound for two given shares hangs on one
+thing more, the half-plane distance of the two, cosh d = 1 + |z₁ − z₂|²/(2γ₁γ₂), and not on how much wider the one is
+(one bound at every ratio of widths tried, to 10⁻²⁵). Noise alike on every channel is an amount, and the channels are a
+chart, and then it hangs on more. With channels even in frequency, pairs at one distance were 20 to 29% apart. With
+channels even in the turn about one standpoint, pairs near it were 0.6 to 4% apart, where over 5% had been foretold, and
+one carried off by three half-widths by a factor of three. No chart of the line is kept by every map that keeps the
+distance. McCullagh's equivariance (1996) and the bound are classical, stated from no standpoint. What the read's terms
+add is the one distance in place of two places and two widths (R1281) [reading].
+
+Two measured spectra. Ethanol's protons (BMRB bmse000297): a fit of Cauchys gave the areas of its two groups as 0.675 to
+1, where the count of protons gives 0.667, and each line's share of its group to within 6%, the lines 5.5 apart in
+half-plane distance. A second method, the matrix pencil, gave 1.13 to 1, and by it four of the run's five predictions
+were killed. By a fit, then, the total is told far better than the split. A counted Cu Kα doublet (PbSO₄; Hill 1992),
+whose two lines stand as 1 to ½: with nothing held, the fit failed (median 0.33). With their spacing and one width held
+at the known values, 14 reflections whose lines stood over 1.4 apart gave a median of 0.467, from 0.41 to 0.59, and
+three nearer ones 0.96 to 1.66. That the scatter would be the count's was foretold, and killed: it is the lines' own
+shape. So what is said above of counted noise is untested on data. [exact, data: SEP]
 
 #### 6.4.4 Bookkeeping and measured ground
 
@@ -3878,8 +3924,11 @@ record. By section:
   limit for a write that keeps a slot, `plans/zno-plan.md`, `runs/zno/`; one Cauchy reading another,
   `plans/crc-plan.md`, `runs/crc/`; gravity from reads summed, `plans/geq-plan.md`, `plans/tns-plan.md`,
   `plans/shf-plan.md`, `plans/qfc-plan.md`, `plans/prh-plan.md`, `plans/twb-plan.md`, `plans/psl-plan.md`,
-  `plans/gwr-plan.md`, `plans/twp-plan.md`, `plans/frs-plan.md`, with their `runs/`; the figures of §6.4.1 and §6.4.2
-  worked again, `runs/physics-cold/fourth.py` and `runs/physics-cold/fifth.py`.
+  `plans/gwr-plan.md`, `plans/twp-plan.md`, `plans/frs-plan.md`, with their `runs/`; Gauss's total with no π,
+  `plans/gsh-plan.md`, `runs/gsh/`; the fine read, `plans/gar-plan.md`, `plans/act-plan.md`, `plans/acs-plan.md`, the
+  search `plans/act-literature.md`, with their `runs/`; marks that pass for a continuum, `plans/cdw-plan.md`,
+  `runs/cdw/`; overlapping Cauchys, `plans/sep-plan.md`, `runs/sep/`; the figures of §6.4.1 to §6.4.3 worked again,
+  `runs/physics-cold/fourth.py`, `runs/physics-cold/fifth.py` and `runs/physics-cold/sixth.py`.
 - §6.6: Rutherford's scattering in half-slopes, `plans/rut-plan.md`, `runs/rut/`.
 - §7: parallax as a sum of reads, `plans/pxs-plan.md`, `runs/pxs/`, after `plans/tri-plan.md`; parallax from the corner,
   `plans/pxc-plan.md`, `runs/pxc/`; the ladder, `plans/lth-plan.md`, `plans/ltr-plan.md`; many standpoints,
@@ -4003,6 +4052,9 @@ for analyzing and plotting superconducting resonator data. *IEEE Transactions on
 
 Chandrasekhar, S. (1943). Stochastic problems in physics and astronomy. *Reviews of Modern Physics* 15, 1–89.
 
+Chapman, S. J., Hewett, D. P. and Trefethen, L. N. (2015). Mathematics of the Faraday cage. *SIAM Review* 57(3),
+398–417.
+
 Chenciner, A. and Montgomery, R. (2000). A remarkable periodic solution of the three-body problem in the case of equal
 masses. *Annals of Mathematics* 152, 881–901.
 
@@ -4111,6 +4163,9 @@ Feller, W. (1971). *An Introduction to Probability Theory and Its Applications*,
 
 Feynman, R. P. (1969). Very high-energy collisions of hadrons. *Physical Review Letters* 23, 1415–1417.
 
+Feynman, R. P., Leighton, R. B. and Sands, M. (1964). *The Feynman Lectures on Physics*, vol. II. Reading,
+Massachusetts: Addison-Wesley. (§7-5, by a search's snippet.)
+
 Fienga, A., Laskar, J., Kuchynka, P., Manche, H., Desvignes, G., Gastineau, M., Cognard, I. and Theureau, G. (2011). The
 INPOP10a planetary ephemeris and its applications in fundamental physics. *Celestial Mechanics and Dynamical Astronomy*
 111, 363–385. (Its figure for Mercury taken from Iorio, arXiv:1612.03783, Table 1.)
@@ -4212,6 +4267,9 @@ Henderson, D. (1975). A simple equation of state for hard discs. *Molecular Phys
 
 Henderson, R. G. and Zietz, I. (1949). The upward continuation of anomalies in total magnetic intensity fields.
 *Geophysics* 14(4), 517–534. (The abstract only.)
+
+Hill, R. J. (1992). Rietveld refinement round robin. I. Analysis of standard X-ray and neutron data for PbSO₄. *Journal
+of Applied Crystallography* 25, 589–610.
 
 Hofsäss, S., Padilla-Castillo, J. E., Wright, S. C., Kray, S., Thomas, R., Sartakov, B. G., Ohayon, B., Meijer, G. and Truppe, S. (2023). High-resolution isotope-shift spectroscopy of Cd I. arXiv:2210.11425.
 
@@ -4347,6 +4405,10 @@ Oates, C. W., Vogel, K. R. and Hall, J. L. (1996). High precision linewidth meas
 lifetime discrepancy.
 *Physical Review Letters* 76, 2866.
 
+Oliveira, V. C., Gerhards, C., Barbosa, V. C. F., Reis, A. L. A., Luza, E. F. and Huang, X. (2026). Planar equivalent
+layers for potential fields: 1. Theoretical insights. *Pure and Applied Geophysics*, doi:10.1007/s00024-026-04151-4.
+(The abstract only.)
+
 Panter, P. F. and Dite, W. (1951). Quantization distortion in pulse-count modulation with nonuniform spacing of levels.
 *Proceedings of the IRE* 39, 44–48.
 
@@ -4453,6 +4515,9 @@ Review Letters* 57, 937–940.
 
 Touboul, P. et al. (MICROSCOPE Collaboration) (2022). MICROSCOPE mission: final results of the test of the equivalence principle. *Physical Review Letters* 129, 121102.
 
+Trefethen, L. N. and Weideman, J. A. C. (2014). The exponentially convergent trapezoidal rule. *SIAM Review* 56(3),
+385–458.
+
 Tsagris, M. and Alzeley, O. (2025). Circular and spherical projected Cauchy distributions: a novel framework for
 directional data modelling. *Australian & New Zealand Journal of Statistics* 67, 77–103. (Not opened.)
 
@@ -4462,6 +4527,9 @@ arXiv:2108.11483. (Not opened.)
 Tully, R. B. et al. (2023). Cosmicflows-4. *Astrophysical Journal* 944, 94.
 
 Turyshev, S. G. and Toth, V. T. (2010). The puzzle of the flyby anomaly. *Space Science Reviews* 148, 169–174.
+
+Uieda, L., Barbosa, V. C. F. and Braitenberg, C. (2016). Tesseroids: forward-modeling gravitational fields in spherical
+coordinates. *Geophysics* 81(5), F41–F48. (The abstract only.)
 
 Umeno, K. (1998). Exactly solvable chaos and addition theorems of elliptic functions. arXiv:chao-dyn/9704007, v3.
 

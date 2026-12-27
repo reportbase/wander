@@ -72,46 +72,37 @@ both leaves room for a third (§2, "Which pairs a third could join").
 **What follows for the read.** The step from the two things to the ordinary relation space, where any place can be
 carried to any other and the moves are turns, rests on theorems of Salzmann's (1962) and an argument between them that
 no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). The first four
-below are that step, and are argued. What comes after them is exact or classical once that step is granted.
+below are that step, and are argued. The rest is exact or classical once that step is granted.
 
 - *A surface.* Two numbers tell the places near any one, so the places of a, b and c are a surface, in one piece and
-  with no edge. This comes from one number to a read and from how reads cross, and is not put in (§2, "One number";
-  R1844).
-- *What lies across.* It is one place on each read, where the K steps end, and it changes without a jump from read to
-  read. Everything across from a home is itself a relation space, read as any other is. And any two reads, each
-  carried on until it comes home, cross in one place (§2, "One number", "The K places in place of the clause"; R1828,
-  R1830).
-- *No place is preferred.* The steps carry any place to any other. So any place can be home and any place across, and
-  every read is like every other (§2, "The K places in place of the clause", "Crossing names the ratios"; R1819, R1824,
-  R1829, R1830).
-- *No member is preferred.* The steps carry a, b and c to one another in any order, so any can be home and any of the
-  others across. So neither a nor b has a size, and naming a as b changes nothing (§2; R1739, R1761, R1830).
-- *Nearness.* The steps keep how near two places are, though all that was said is that they make no jump (§2, "What a
-  move has to keep"; R1826).
-- *The sides.* With a third, a place also says which side of home each member stands on. The K places alike give this,
-  and it is not put in. The ways a, b and c stand with none negative have no K places alike by themselves. The steps
-  carry them over four such triangles, the first among them, which are together the hemisphere that one vantage, a
-  standpoint a read is taken from, faces (§2, "Which side each stands on", §6; R1827, R1838).
-- *The ratio.* With no size, all that is left is that one number, and reads crossing make it a ratio, how b stands to
-  a, s = b/a, which need not be put in (§2, "Crossing names the ratios"; R1829). Swapping the names turns s into 1/s
-  and leaves one ratio where it was, a = b, the **nexus**. (On the ring, below, it leaves the join as well.) One of a
-  counts as one of b (§2).
-- *Mixture.* So a read is every mixture of its home and what lies across, all a to all b (§2, "One premise in place of
+  with no edge (§2, "One number"; R1844).
+- *What lies across* is one place on each read, where the K steps end. Everything across from a home is itself a
+  relation space. Any two reads, each carried on until it comes home, cross in one place (§2, "One number", "The K
+  places in place of the clause"; R1828, R1830).
+- *No place is preferred.* Any place can be home and any place across, and every read is like every other (§2, the
+  same passages and "Crossing names the ratios"; R1819, R1824, R1829, R1830).
+- *No member is preferred.* The steps carry a, b and c to one another in any order. So neither a nor b has a size, and
+  naming a as b changes nothing (§2; R1739, R1761, R1830).
+- *Nearness.* The steps keep how near two places are (§2, "What a move has to keep"; R1826).
+- *The sides.* With a third, a place also says which side of home each member stands on (§2, "Which side each stands
+  on"; R1827, R1838).
+- *The ratio.* Reads crossing make the one number a ratio, how b stands to a, s = b/a (§2, "Crossing names the
+  ratios"; R1829). Swapping the names turns s into 1/s and leaves one ratio where it was, a = b, the **nexus**. (On
+  the ring, below, it leaves the join as well.) One of a counts as one of b (§2).
+- *Mixture.* A read is every mixture of its home and what lies across, all a to all b (§2, "One premise in place of
   two").
-- *The turn.* K steps go from all a to all b and change nothing but the names: (a, b) becomes (−b, a), the sign saying
-  only which way round. The steps are turns, and the K places are the K equal parts of a quarter turn. With all a and
-  all b taken as one place, the join, the first comes again after the last, so the K places are a ring. Told apart,
-  they are the 2K right round. So a read has its places at every K, and K can change from one read to the next (§2,
-  §3, §5; R1704, R1736).
-- *The density.* Since places alike weigh alike, there is one density and no other, whichever K is used: 1/(1 + s²),
-  the Cauchy. It gives every K its equal places. Half of it lies each side of the nexus, and it has no mean (§2).
-- *The bit.* At K = 2 the one edge beside the join is the nexus. One read leaves which of its K places was kept, log₂ K
-  bits, and at K = 2 that is one bit (§3; R1821). Which of two places, each across from the other, is one bit more. This
+- *The turn.* K steps take (a, b) to (−b, a), which changes nothing but the names, the sign saying only which way
+  round. So the steps are turns, each a K-th of a quarter turn. With all a and all b taken as one place, the join, the
+  K places are a ring. Told apart, they are the 2K right round. A read has its places at every K, and K can change
+  from one read to the next (§2, §3, §5; R1704, R1736).
+- *The density.* There is one and no other, whichever K is used: 1/(1 + s²), the Cauchy. It gives every K its equal
+  places. Half of it lies each side of the nexus, and it has no mean (§2).
+- *The bit.* One read leaves which of its K places was kept, log₂ K bits. At K = 2 that is one bit, and the one edge
+  beside the join is the nexus (§3; R1821). Which of two places, each across from the other, is one bit more. This
   page leaves that bit out of every count, and §5 says "right round" where it is in.
-- *The quantization loss.* Let what arrives fall as the density does, with its middle a little off the nexus. The whole
-  tells how far off. A read of K places misses a share of what the whole tells of that, 1 − sinc²(π/2K): 0.189 at K = 2
-  and falling as 1/K² (§3, "What K slots hold of the whole"; §4; R1804). The π in it is the total's, a place being the
-  total over K, and no read has it (§2, "The total is a completion").
+- *The quantization loss.* Let what arrives fall as the density does, with its middle a little off the nexus. A read
+  of K places misses a share of what the whole tells of how far off it is, 1 − sinc²(π/2K): 0.189 at K = 2 and falling
+  as 1/K² (§3, "What K slots hold of the whole"; §4; R1804).
 - *The rest is paint.* Whatever shows up in the K places, the *paint*, says nothing of any line above (§2; R1695,
   R1705).
 
@@ -1206,14 +1197,14 @@ against mixture in the read; they show that the other premises do not bring it w
 
 **Why these things are worth putting in.** The passages above ask what the things put in give. The six from here to
 "One function, two uses" ask why they are put in, a reason for each and the sentence the reasons have in common. They
-start from one thing held and not shown, which is that sentence (R1917). The first page gets back from what it puts in
+start from one thing held and not shown, which is that sentence (R1918). The first page gets back from what it puts in
 that a and b have no size and that no place is preferred, and there they are results. Here they are where the reasons
 begin. So the reasons say why what is put in is worth holding, and are no derivation of it. Taken for one they would
 go round: the one number uses reads at every K, the K places come by a theorem that has one number to a read in it
-already, and each serves as a reason for the other. Of all six: each is a reason and no proof, no premise is saved,
-and each is argued, with its exact parts in the script named, and was not searched for.
+already, and so each would rest on the other. Of all six: each is a reason and no proof, no premise is saved, and each
+is argued, with its exact parts in the script named, and was not searched for.
 
-*One sentence for most of it* (R1916, R1917). *How a, b and c stand is how much there is of each to the others, with
+*One sentence for most of it* (R1916, R1918). *How a, b and c stand is how much there is of each to the others, with
 nothing added, and any way they can stand can be home.* "With nothing added" means here that nothing else is needed to
 say how they stand. (In §1 it means that no stuff is put in where there is more of a and less of b; R1681.) To be home
 is to be taken there by a move that keeps how much there is of every place at every other, all of it at the place
@@ -5248,22 +5239,24 @@ The passages sit in four homes (R1485; physics §6.4.1–6.4.4):
   gives Peters and Mathews' f(e) exactly, B1913+16 at 0.99829 of it (−1.0σ) and the double pulsar at 0.999977 (−0.4σ)
   (GWR). Both roads stop where the tensor and the second-order source are put in rather than derived, short of strong
   fields.
-- *Bookkeeping and measured ground.* Overlapping Cauchys pulled apart, each a standpoint m + iγ, the difficulty a
-  function of their half-plane distance alone where the noise is the paint's own count, and with the same noise in every
-  channel parting from that by 20% to 29% (SEP); a row of stations' twin x/sin x (ACS); past the corner a read cannot
-  tell discrete writes from a continuum, the ripple about 2e^(−2πA) (CDW). Tunnels from gravity: Březno's depths 18.9 ±
-  2.3 m and 13.6 ± 1.8 m against 16.25 and 17.25 m (FCL run 11); 1.64 ± 0.39 m against 2.0 m on Stray et al.'s quantum
-  gravimeter (FCL runs 13 and 14); the mass line −3,778 ± 1,434 kg/m against −7,454, killed at 2.6σ and within half an
-  error of the site model's −4,377 (DEN); the curve's total gives the missing mass, 71 and 61 t/m against 75–97 (OCD).
-  The whole pull with no π, by half-slope pairs joined by multiplying (Van Oosterom and Strackee 1983), to 5.6·10⁻¹⁵
-  (GSH). A smear and a row of N masses part at a K in proportion to N, 4.807·N for the layout tried first and from 2.5·N
-  to 38·N over six, each foretold within 0.4%. It is where |x/sinh x − 1| = 1 for the complex number x = (K/N)·ℓ·u/2,
-  with ℓ the row's length and u the rate, at the row's slower end, of ln q along it, q the factor by which the read's
-  error falls with each place more. These are the first numbers here worked out ahead rather than recovered, and they
-  come from the classical pull (§16); the closed form was not found in a snippet-depth search (ACT; Trefethen and
-  Weideman 2014). S2 about Sgr A\* gives 8.6 kpc, within 4% of the published distance, and 4.6·10⁶ suns, within 4% of
-  what the published S2 orbit implies there and 8% above the 4.28·10⁶ published from all the stars, the period in the
-  observer's years from the reads alone (KPL; Gillessen et al. 2017).
+- *Bookkeeping and measured ground.* Overlapping Cauchys pulled apart, each a point m + iγ as a standpoint is: how
+  closely two given shares can be told hangs on their half-plane distance alone where the noise is the paint's own
+  count, and with the same noise in every channel pairs at one distance were 20% to 29% apart (SEP); a row of stations'
+  twin x/sin x (ACS); marks one step apart pass for a continuum once their ripple, about 2e^(−2πA) either way for a
+  thumb of A steps, is too small to be told (CDW). Tunnels from gravity: Březno's depths 18.9 ± 2.3 m and 13.6 ± 1.8 m
+  against 16.25 and 17.25 m (FCL run 11); 1.64 ± 0.39 m against 2.0 m on Stray et al.'s quantum gravimeter (FCL runs 13
+  and 14); the mass line −3,778 ± 1,434 kg/m against −7,454, killed at 2.6σ and within half an error of the site model's
+  −4,377 (DEN); the curve's total gives the missing mass, 71 and 61 t/m against 75–97 (OCD). Gauss's total with no π,
+  whether a mass lies inside a closed surface told by half-slope pairs joined by multiplying (Van Oosterom and Strackee
+  1983), to 5.6·10⁻¹⁵; it is a sum over the surface, and not the one the pull at a place is, over the directions there
+  (GSH; R1917). A smear and a row of N like rods seen end on part at a K in proportion to N, 4.807·N for the layout
+  tried first and from 2.5·N to 38·N over six, each foretold within 0.4%. It is where |x/sinh x − 1| = 1 for the complex
+  number x = (K/N)·ℓ·u/2, with ℓ the row's length and u the rate, at the row's slower end, of ln q along it, q the
+  factor by which the read's error falls with each place more. These are the first numbers here worked out ahead rather
+  than recovered, and they come from the classical pull (§16); the closed form was not found in a snippet-depth search
+  (ACT; Trefethen and Weideman 2014). S2 about Sgr A\* gives 8.6 kpc, within 4% of the published distance, and 4.6·10⁶
+  suns, within 4% of what the published S2 orbit implies there and 8% above the 4.28·10⁶ published from all the stars,
+  the period in the observer's years from the reads alone (KPL; Gillessen et al. 2017).
 
 *Two vantages, checked.* A ball lying across the plane between two opposite vantages gives each of them half its pull,
 with sideways parts that cancel, and the two halves add to Newton's M/D² (SHF, to 10⁻¹⁶). Which way the two face makes
@@ -7174,8 +7167,8 @@ none (§4; R1877), and measured orbits bound any that is put in (§15; TCK).
 
 So the read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated
 predicts nothing of its own. Two numbers named elsewhere are not the cycle's: ACT's K, 4.807·N for its first layout
-(§13), was worked out ahead from the classical pull of a row of masses, so the classical account gives it too, and Ω_m =
-1/π is a registered prediction whose derivation is not accepted (the closing).
+(§13), was worked out ahead from the classical pull of a row of rods, so the classical account gives it too, and
+Ω_m = 1/π is a registered prediction whose derivation is not accepted (the closing).
 
 It becomes testable when a thing's K is named before its data by two routes physics does not already tie and whose tie
 hangs on no criterion (R1802, R1805); ACT's K, named ahead, shows that naming ahead is not enough.
@@ -7215,11 +7208,11 @@ together, 0.3027 ± 0.0036 in flat ΛCDM, it is 4.3σ off. It is to be killed if
 with Euclid and Roman, and today's best combination is already past that (physics §12.2).
 
 Small results not found in print, each from one snippet-depth search and so unconfirmed: the K, in proportion to N, at
-which a row of N masses parts from its smear, 4.807·N for the layout tried first (ACT); that a source's light pairs at
-two distances where the law of ln ρ is symmetric about ln c, ρ its outline's distance from the foot (PRX, §13); the
-linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS); the orbit as a wrapped-Cauchy stage times the
-payload r/a (ORB); the Cauchy as the only law on slopes unchanged by tangent addition of one fixed rational slope other
-than 0 and ±1 (Niven; Weyl and Kronecker's unique ergodicity; the Cayley map; four searches, 17 December).
+which a row of N rods, seen end on, parts from its smear, 4.807·N for the layout tried first (ACT); that a source's
+light pairs at two distances where the law of ln ρ is symmetric about ln c, ρ its outline's distance from the foot (PRX,
+§13); the linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS); the orbit as a wrapped-Cauchy stage
+times the payload r/a (ORB); the Cauchy as the only law on slopes unchanged by tangent addition of one fixed rational
+slope other than 0 and ±1 (Niven; Weyl and Kronecker's unique ergodicity; the Cayley map; four searches, 17 December).
 
 **Searched for.** On 10 and 11 December 2026, on the web, read as the searches' summaries and no paper read whole
 (physics §13.4), so thin. The assembly was not found stated for: the π-free path, in eleven searches (Wildberger,
@@ -7271,7 +7264,7 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   "Why a third should be possible"). With a third possible and K places on every read, linear recombination, and so
   the Cauchy, comes out (R1819, R1829, R1830), and every read has its K places because no place is preferred and reads
   close (§2, "Why every read has its K places"; R1904), where that no place is preferred is held and not shown (§2,
-  "Why these things are worth putting in"; R1917). That a third is possible has a reason too, that a and b have no
+  "Why these things are worth putting in"; R1918). That a third is possible has a reason too, that a and b have no
   size, and no proof: a pair alone could count its steps, and does not force the rule. No read holds a third (R1817).
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
   discrete and the continuous (§5; R1704, R1714). The first holds for slots, counts and contacts and not for a size

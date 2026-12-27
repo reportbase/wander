@@ -3,7 +3,7 @@ cold and list what to fix: "yes, read section 2 cold"):* the passages of R1904, 
 by two Claudes apart. No result falls. Two points are for Tom: that the one sentence uses five things beside it and not
 three, and that the reasons go round in a ring until it is said where they start, with the six put together, the sentence
 first. Eighteen repairs, three of them steps to mend (amplitudes and order, twice; where a kept weight can lie). All made
-the same day (Tom: "yes, settle both and make the 18 repairs"; R1917): in §2, "Why these things are worth putting in".
+the same day (Tom: "yes, settle both and make the 18 repairs"; R1918): in §2, "Why these things are worth putting in".
 
 *`plans/one-sentence.md`, `runs/one-sentence/check.py` (27 Dec 2026, Tom, asked whether to work out whether one sentence can
 stand for all that is put in for the read: "yes, work out the one sentence"):* for most of it. "How a, b and c stand is how
@@ -12,7 +12,7 @@ neither gives the other: amounts alone have ends no other place can be carried t
 Together they give one number to a pair, places alike at every K, what lies across, which weight, and how reads cross, the
 reads by a short argument with half turns in place of Salzmann's theorem. Outside it stay that there is no gap, how many
 members there can be, and that a read has a finite K. A swap, shorter to say than the first page and asking for more; no
-premise saved. R1916 (27 Dec 2026), in §2, "One sentence for most of it", C2.50; five things beside it since R1917.
+premise saved. R1916 (27 Dec 2026), in §2, "One sentence for most of it", C2.50; five things beside it since R1918.
 
 *`plans/lean-loss.md`, `runs/lean-loss/check.py` (27 Dec 2026, Tom, asked whether to work out how much a leaning read
 misses in all: "yes, work out how much a leaning read misses"):* two parts, the quantization loss and the lean's own,
@@ -1002,6 +1002,14 @@ paper, and the two lists put together. Forty-four repairs, made the same day, mo
 thing or without the condition it holds under (KAL's slots, Mercator's formula, the least error along a link, what a
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
+
+*The physics paper's §6.4.3 repaired (27 Dec 2026, Tom, asked whether to make the repairs and record the wording: "yes,
+make the 50 repairs and record the ruling"; R1917).* `papers/reads-and-writes-physics.md`: §6.4.3 is written anew with
+all fifty, its title now "One curve, Gauss's total with no π, and the fine read". R1917 is the rule that comes of it,
+that the pull at a place and Gauss's total are two sums. *Reads and Writes* §13, §16 and the closing, claims C13.6 and
+CL.3, essays 17, 33 and 39 with their corrections list, and the plans of GSH, ACT, ACS and SEP have the lines that go
+with them. What was done otherwise than listed is in `plans/physics-cold-6.md`, "What was done". The rest of the paper,
+from §6.4.4, is still to be read.
 
 *`plans/physics-cold-6.md`, `runs/physics-cold/sixth.py` (27 Dec 2026, Tom, asked whether to read it next: "yes, read
 section 6.4.3 cold"; no ruling):* the sixth part of the cold reading of *Reads and Writes in Physics*, its §6.4.3: one
