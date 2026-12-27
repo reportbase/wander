@@ -10645,7 +10645,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
-- **R1914** (27 Dec 2026; Tom, asked whether to record it as a ruling and add it to the first page: "yes. help me
+- **R1914** (27 Dec 2026; Tom, asked whether to record it as a ruling and add it to the first page: "yes.   help me
   understand"). **What a leaning read misses is the quantization loss and the lean's own part together, and by
   places as wide as home's last step home cannot run away, on any line, while the lean's part is the smaller.**
   What is kept is sinc²(π/2K) times the square of the mean of cos(jπ/K) over the lean, j the places over; for a
@@ -14652,7 +14652,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
   the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
   premise moves; no new number.
-- **R1914 recorded** (27 Dec 2026; Tom: "yes. help me understand"): *Reads and Writes*, first page, "An answer may
+- **R1914 recorded** (27 Dec 2026; Tom: "yes.   help me understand"): *Reads and Writes*, first page, "An answer may
   lean"; §5, "A lean and the next places"; the state page, C5.86, `docs/rules.md` and `CLAUDE.md`.
 - **R1912 recorded** (27 Dec 2026; Tom: "yes, add it and record the ruling"): *Reads and Writes*, first page, "An
   answer may lean" and the table's row on no sharp answer; §5, "A lean and the next places"; the state page, C5.85,
