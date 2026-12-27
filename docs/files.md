@@ -45,6 +45,13 @@ that keeps the K places alike. The fourth was killed at one number of twelve: tw
 better than said, since over one road they miss together (`after.txt`). `shows(co)` gives how far what lies across is
 off half way for a made-up pull; `follow(th)` is the first page's write after any row of places.
 
+*`runs/place-middle/check.py`, what the middle of a place is (27 Dec 2026, Tom: "back to the cycle", then "yes" to the
+definition offered):* the write sends home to the middle of the kept place, and the paper had not said which. The point
+that stands to a place's two ends alike, found exactly at K = 2 and 4 in surds, is half the place's turn; to K = 16 it
+is the middle of the place's weight and the exchange takes it to the mirror's middle, and the middle of the two ratios
+lies farther out in every place with two ends. Behind C5.68 and §5 "What the next read is"; output in `check.txt`, a few
+seconds.
+
 *`runs/read-alone/whole.py`, the Cauchy as the read's mechanism, and which K keep the composition (26 Dec 2026, Tom:
 "it can't be pulled out as a stand alone part . it is the mechanism."; "yes").* The check of R1878 and R1879 (output
 `whole.txt`, under a second; §3 "The Cauchy is the read's mechanism, said as a weight", C3.25; §6a "What the

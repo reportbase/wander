@@ -1802,6 +1802,13 @@ a relation space is put in, once. The calibration's staircase leaves home where 
 to a K. C1.1, C1.5, C1.6, C1.7, C1.11, C5a.2, C5a.3, C5a.8 and C5a.9 are changed and C5a.10 is new. No premise is
 moved.*
 
+*27 December 2026: what the middle of a place is (Tom: "back to the cycle"; of the definition offered, "yes"). The write
+sends home to the middle of the kept place, and the paper had not said which middle. §5 "What the next read is" now
+says: the one point that stands to the place's two ends alike, the middle of its weight and half its turn, and not the
+middle of its two ratios, which the place ending at the horizon does not have. The first page's clause 2 points to it.
+C5.68 is new (`runs/place-middle/check.py`). No figure moves, since §5's scripts already take this middle; no ruling and
+no premise is moved.*
+
 *27 December 2026: §2 read cold, 39 repairs made, and R1887 and R1888 recorded (Tom: "yes, make the repairs and record
 both rulings"; `plans/section-2-cold.md`). "Where the weight comes from" has two numbers free and not one, the thumb and
 α, and says what sets each; *relating* is the kind and *the turn* the one rule. "The stage is what is configured": what
