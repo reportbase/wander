@@ -4644,6 +4644,16 @@ always toward b, the acts never place a direction. Read toward b and c in turn t
 after 16 acts at K = 2 and 0.12° after 32 (27° and 3.8° in the worst of those drawn), with no root needed, the parts
 held as squares.
 
+*A star by either-or questions* is the case at K = 2 (`find-star.html`, worked out in `runs/sharing-k/star.py`). In a
+quarter of the sky, home is north, and a question is whether the star is nearer north or nearer east, or whether it is
+nearer north or nearer overhead, asked each time of the half just kept, laid over the whole again. Every answer halves
+the patch of sky that is left, by whatever order they are asked (exact). Asked only along the horizon, the patch narrows
+for ever and still goes from the horizon to overhead. With up asked too, once in four, it is as narrow as the Moon, half
+a degree, after 40 questions in the middle case; the two in turn have it at an eighth of a degree after 32; drawn by a
+coin, at 0.45 (computed). Lose which question each answer was to, and twenty answers leave places 22 degrees from the
+star in the middle case, where two places drawn with no answers at all are 37 apart. That the star holds still is put
+in.
+
 So the ring of reads is all there at once in the relation space, and a vantage holds one of them an act. That K is
 what one act holds is put in, and which place lies across in a given act is taken up next. The pieces are classical;
 the reading was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans/sharing-k.md`).
@@ -7443,8 +7453,8 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
 `reels.html`, `which-way-round.html` and `two-trains.html` for §5; `any-centre.html` for §3; `plank.html` and
-`plate.html` for §5a; `coin-photo.html` for §9; `book-turns.html` and `globe-dots.html` for §10; `tune-by-order.html`
-for §11; `two-dials.html` for §15b.
+`plate.html` for §5a; `coin-photo.html` for §9; `book-turns.html`, `globe-dots.html` and `find-star.html` for §10;
+`tune-by-order.html` for §11; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

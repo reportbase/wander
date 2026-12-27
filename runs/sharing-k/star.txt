@@ -1,0 +1,13 @@
+1. EVERY ANSWER HALVES WHAT IS LEFT: the patch after n questions, times 2^n, against the quarter sky (pi/2)
+   along only: 1: 2.7e-08 off at most, 4: 2.4e-08 off at most, 8: 2.4e-08 off at most, 12: 2.4e-08 off at most
+   the two in turn: 1: 2.7e-08 off at most, 4: 5.2e-08 off at most, 8: 3.4e-07 off at most, 12: 1.5e-06 off at most
+   by a coin: 1: 2.7e-08 off at most, 4: 1.2e-07 off at most, 8: 8.3e-07 off at most, 12: 1.8e-05 off at most
+2. HOW WIDE THE PATCH IS, in degrees, the middle star of 1500 (nine in ten under; the worst; the mean by the logarithm, which is the page's line)
+   along only           4: 90 (90; 90; 90); 8: 90 (90; 90; 90); 16: 90 (90; 90; 90); 32: 90 (90; 90; 90); 40: 90 (90; 90; 90)
+   up once in sixteen   4: 90 (90; 90; 90); 8: 90 (90; 90; 90); 16: 45 (90; 90; 63.6); 32: 45 (66.5; 89.8; 37.6); 40: 28 (49.6; 87.7; 30.8)
+   once in eight        4: 90 (90; 90; 90); 8: 45 (90; 90; 62.4); 16: 45 (65.5; 90; 37.3); 32: 12 (24.5; 74.3; 12.3); 40: 6.94 (16; 74; 7.25)
+   once in four         4: 46.1 (90; 90; 63.4); 8: 45.1 (66.9; 90; 38.3); 16: 12.7 (27.5; 82; 13.4); 32: 1.45 (4.43; 36.4; 1.55); 40: 0.491 (1.69; 15.9; 0.524)
+   the two in turn      4: 56.8 (90; 90; 51.8); 8: 22.3 (40.2; 90; 22.7); 16: 4.06 (10.9; 39.3; 4.13); 32: 0.123 (0.596; 5.29; 0.13); 40: 0.0227 (0.138; 1.25; 0.0239)
+   by a coin            4: 60 (90; 90; 61.1); 8: 31.4 (60; 90; 31.1); 16: 7.64 (23.6; 82.9; 7.57); 32: 0.445 (2.74; 38.5; 0.448); 40: 0.112 (0.835; 10.5; 0.107)
+3. THE ORDER LOST: one record of twenty answers, read back by every order drawn; how far those places are from the star
+   the middle one 21.7 degrees off, nine in ten under 53.2; within 2 degrees 0.0345. Two places drawn with no record: 36.8, 63.3, 0.0025
