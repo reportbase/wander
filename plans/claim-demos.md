@@ -212,7 +212,7 @@ Tom, asked whether to build it next: "yes". The page was there, with the half al
 - **Twice as wide:** K never grows again, whatever place is kept (exact). A thing that holds still is never closed in on, and home goes to and fro by half a place for ever.
 
 The lower figure tries seventeen widths at once, from a quarter of the step to two and a quarter, over 24 reads. For a thing that holds still every row up to 1.5 goes on filling, the last of them slowly, and
-every row from 1.625 stays empty. The paper puts the line at twice the step, and at 1.6 where K is the nearest whole number, as here: places come out at most 1.25 times as wide as asked (§5, "A part that is not fixed").
+every row from 1.625 stays empty. The paper puts the line at twice the step, and at 1.6 where K is the nearest whole number, as here: places come out at most 1.25 times as wide as asked (§5, "K from home's last step").
 With a thing that moves the same rows are part full or empty.
 
 **What it does not show.** That home can run away without end. On a ring K is 2 at the least, so all that is seen is K falling, to 2 once a move is large enough, and never growing. Nor that the half is best, or that anything in the world keeps the clause
