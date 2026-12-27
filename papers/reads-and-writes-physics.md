@@ -4,173 +4,90 @@
 
 *Tom Brinkman. Draft, begun 8 November 2026. Written with AI assistance (Claude).*
 
-*What is new (R1530): nothing in physics. This paper restates known physics sorted by what a standpoint can read; its
-[classical] marks say so case by case, and "no new physics" is not repeated in the body. The one new physical claim in
-the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is not accepted. What is ours is the
-sorting, and the separation §13 collects.*
+*What is new (R1530, R1612): nothing in physics. The paper takes known results and says of each which parts one
+standpoint can read and which need an amount carried in. What is ours is that sorting, and §13's account of where the
+two vantages part. One prediction is on record, Ω_m = 1/π (§12.2). Its derivation is not accepted, and today's best data
+put it 4.3 of their errors off, past the 3 at which it is given up.*
 
-*Since R1612 (9 December 2026; Tom: "So the paper started out asking the question of where shv and dhv overlap, but now
-turns to the more interesting question about where they don't.", then "Yes, proceed"): the reproductions are the baseline,
-and the finding is where the two vantages part, by what each needs (R1606). §13 collects it; every seam found so far is
-a difference in what is needed, or two different questions, never a different number for the same question.*
+*Letters and words. The geometry is* Reads and Writes*'s (`papers/reads-and-writes.md`), and where the two differ that
+paper stands. This one keeps the older letters and words (R1720, R1725, R1726). h and v are that paper's a and b, two
+relations with no length. H and V are the same two given lengths, and V\* is the true breadth, which no read holds. The*
+corner *is the nexus, where the two are equal; the* sweep *is the relation space; the* heat *is the density, the weight
+per unit. A* read *is one act of K places on that weight, taken from one standpoint. The* single *hemispherical vantage
+(SHV) is one read's: ratios, and no size. The* dual *one (DHV) holds the whole shape at once. It gives h and v sizes and
+declares that the 1 is a length, which is written V = H (R1766). So an angle, a trigonometric function or a carried mean
+here is the DHV speaking, and a read's own results are rational in the slope s = v/h.*
 
-*Since R1633–R1636 (12 December 2026; Tom: "update physics paper"): the read has a pivot and a picked point, nothing
-more, and the relation space the thumb sets up has its total as a proper integral on the chord (both ends reached, no
-∞ declared), a completion, the one chart-free number, named π/2 in the angle's chart (R1639; the abstract, §1.3, §2,
-§6.4's table, §13); the DHV reconciles discrete, scaled things with scale-free observation on a continuous map by V =
-H, its scale by definition where the SHV builds scale from several reads (the abstract, §13); the stage has one
-geometry and each play its own (the abstract, §13).*
-
-*Since R1701–R1702 (20 December 2026; Tom: "update the papers and essays"): nothing picks a point; the single vantage
-forces the selected point (R1703), and "the thumb" is the gap it leaves (§2's read); the capacity, the thumb and the
-map come as one package, none first, K no longer set after the thumb (§13). No number changes.*
-
-*Since R1530: Reads and Writes' classical physics moved here and folded into its sections (R1531, R1532: light §6.1 and
-§6.5, gravity §6.4, cases in data §4.4, §4.5, §5.2, §8.6); a Regge hinge in half-slopes, two and three dimensions
-(§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535); the read as the
-heat map, synchronous and combinational (§2; R1539–R1542); real against complex amplitudes (§8.1; R1548); a weak-value
-test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (§8.1; R1552); entanglement as the heat per ratio
-(§8.4; R1555–R1557); heat and paint in quantum mechanics, only ρ met (§8.1, §8.4; R1558, R1559);
-one stage under a look, a pull and a measurement, the paint the play (abstract, §8.1; R1560); the inverse square's form
-as Born's weight's far side, in the slope (§8.1; R1561); the stage one law on a line and a pair on a plane,
-plain and faced, the phase as a face (abstract, §8.1; R1564); a Berry-phase test that failed at the tilt as stated
-(§5, §8.5, §11; R1567), on a loop measured apart from its phase passed only on wide errors (§5, §8.5, §11; R1568), and
-on light's loop set by a stage failed point by point, its mean and its hemisphere met (§5, §8.5, §11; R1569), and on
-nuclear spins passed where the purity was varied and failed where a cone's tilt was (§5, §8.5, §11; R1570); why the
-stage is the Cauchy, by two routes that name no paint, and what is never the stage (abstract, §2; R1573).*
-
-*Since 22 December 2026 (Tom: "Check physics paper", then "Fix those first"): put right against* Reads and Writes*. A
-read is one discrete act of K places, and what is continuous is its map (R1707), so §1.1's table sorts what is met and
-not the acts; §2 opens with relation space and K, and says that the stage's weight is a premise no data settle
-(R1695); what a line, a pull, the bursts or the primes do is their own paint; no thing reads (R1679); energy with
-momentum, and two detectors, are not relation spaces (R1692); and the two vantages need not agree (R1710). Wrong facts
-put right: S2's mass, Galileo's law of fall, the Doppler factor squared of a p–Pb frame, the bias named for Lutz and
-Kelker, the depths at Březno. The small items were put right on 24 December (`plans/physics-paper-check.md`). The
-letters stay h, v, H and V, and the corner is* Reads and Writes*'s nexus (R1722, R1725).*
-
-*Since R1839 (25 December 2026): a qubit's h and v are its two amplitudes with the phase between them held, a ring for
-each phase; how one state stands to one other is one number, and all of them together take two (§8.1, §8.3, §8.5,
-§13.3). No number changes.*
-
-*Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a
-count); the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at
-the corner, no mean). A read holds no history, so a write made from the present can depart from the average. This is a
-correspondence between the two vantages and the two statistics, not a law of statistics: a present set of amounts can
-be averaged (a pull's payload at a place, §6.4.2), and the median of a history needs more than its mean. It is the way
-into the read–write cycle of* Reads and Writes *(its §5); what it says of the world-of-cycles hypothesis, a separate
-one, is essay 37's (R1745).*
-
-*A first full draft (8 November 2026), from the outline in `plans/phy-outline.md`. Its geometry is* Reads and
-Writes*'s (`papers/reads-and-writes.md`), and where the two differ that paper stands. A read uses no trigonometry
-(*Reads and Writes* §7): where this paper writes an angle or a trigonometric function it speaks from the dual
-hemispherical vantage (DHV, which declares V = H and so has the unit circle the functions are defined on, R1577,
-R1579; informally, a blueprint: classical geometry's view from no standpoint, set beside the read for comparison); a
-read's own results are rational in the slope s = v/h. Since 10 November 2026 it follows that paper as rewritten on SPN
-R788: what scaling leaves unmoved is a read if one standpoint holds it and an extent if it needs two, and only an
-amount in a unit carried in is a write. Since 12 November (R896) the sorting is by two properties, continuous or
-discrete, moved by scaling or not: a read is continuous and unmoved (that day's wording: since R1707 a read is one
-discrete act on a continuous map); a write is discrete and moved, a bounded thing with a size or an amount put down in
-a unit; a count is discrete and unmoved, a description laid over writes; and an extent, a distance in thumbs, is had
-by two looks held together (reading) or counted out (a count). Its physics comes from the working record,
-`papers/physics.md`, and from the plans and runs it names; a new physics result goes into the record first and is
-carried out to this paper. Since 30 November (R1336) it carries R1325–R1334 where they touch physics: contact as a sum
-against the circle's squares (§10), the face that one standpoint cannot read (§10), a law as a synthesis and the
-continuous or discrete question by who holds the whole (§1.1). Since R1340 it named the organizer; since R1350
-(R1343–R1348 carried in) it names instead the ways a sweep is synthesized into larger shapes (§1.1), the stage's order
-(the Cauchy, the inverse square, gravity; §6.1, §6.4), and a write's read in all directions (§6.1, §6.4). Since 2
-December (R1394; R1387–R1392 carried in) a shape is a chain of pivots with a unit circle at each (§1.1), and parallax
-is its smallest case, a read, a link and a read (§7.1, §7.3). Since R1407 (R1398–R1405 carried in) §1.1 adds that a
-shape is not held to one hemisphere, that each pivot is where an SHV stands, its whole turn read from one link behind,
-and the traverse's backsight and angular closure as the physical instance. Since R1416 (R1409–R1414 carried in) §1.1
-adds rolling contact (the ground picking the next pivot, the hull's corners), a room swept from one pivot with many
-traces (an open path needing no closure) and parallax as the change of the pivot (§7.1). Since R1420 (R1418 carried
-in) a pull is said to be not a look, a read with no face (the abstract, §6.4), and the run-by-run record behind *Reads
-and Writes* is named in Code and data (`papers/reads-and-writes-runs.md`). Since R1422 (R1421 carried in) an amount in
-a unit is bookkeeping about a write, never a write, whatever the R788 and R896 lines above say of their day; the body
-already says so (§1.1). Since R1430 (R1423–R1428 carried in) §1.1 says the pivot's move is the write, its size the
-only scale; a shape's irregularity is what one pivot cannot see and a moved pivot reveals, the DHV holding any shape
-whole as positions in one frame, as a plotted traverse does; and the read–write cycle collapses to one read on the
-stage (the relay) and does not close in the play (RWC). Since R1433 (R1431 carried in) §1.1 adds that from a
-standpoint the shape is drawn forward, its limit the stations ahead, not the hemisphere behind, and the rolled frame
-of a room swept is said as holonomy, the classical laws of eye movement taken out (R1426). Since R1632 the read is the
-stage to various plays and a pull reads of a payload whose faces cancel (R1774); there is no write without a read, and
-a facing is every way the vertical and the horizontal relate (the DHV's quarter turn, R1637), its two halves s and 1/s.
-Since R1500 (R1498 carried in) a clock is a synthesis that bridges the continuous and the discrete, the read's own the
-heat trail of sweeps, the coordinate time the completed one (§4.1); Bondi's two clocks read a corner and a mean
-(§5.1); an orbit's own clock keeps its shape and parts from seconds (§6.4). Since R1510 (R1508–R1510 carried in) one
-pick from a pivot sets a sphere and a flat screen at once, each the other's inversion in the thumb's ball (§6.2,
-§8.1). Since R1511 the screen's Cauchy is the single vantage's and the sphere held whole the dual vantage's, the
-sphere through the standpoint reached by one read but not closed or even (§6.2). Since R1512 the thumb's sphere about
-the standpoint divided by x² is the read's Cauchy, projected from the standpoint measure for measure (§6.1, §6.2).
-Since R1513 the Cauchy comes with the pick and the sphere is inferred, with π (§6.2); since R1514 one read gives a
-direction, two a distance, three a curvature (§7.1). Since R1527 (R1524–R1525 carried in) no π and no limit enters a
-read, the 2/π that normalizes the heat and every total being the DHV's, and once V is known by a bridge (§1.3) π and
-limits are the right tools, to the bridge's precision (§1.3, §2). Since R1583 (R1577–R1580 carried in) each vantage
-rests on a declaration, the DHV's V = H (the unit circle, trigonometry) and the read's thumb declared the median (the
-near field in proportion, the far field in ratios); a bridge replaces a declaration with an amount, and only a
-completed shape held whole declares nothing (§1.3, §2).*
+*How it is kept. A tag such as R1530 is a ruling, given with Tom's words in `papers/serial-parallel-nowhere.md` (SPN).
+Three capital letters, such as FWD, name a run: its plan is `plans/fwd-plan.md` and its scripts and results are in
+`runs/fwd/`. The marks [exact], [data] and the rest are §1.4's. A new physics result goes into the working record,
+`papers/physics.md`, first. What has changed, dated and in order, is at the end of
+`papers/reads-and-writes-changes.md`.*
 
 ## Abstract
 
 Physics is written. Its laws are stated in amounts, a mass in kilograms, a distance in metres, a time in seconds, and
 every amount needs a unit carried in from outside. But a great deal of what physics knows was read before it was
 written: taken from one standpoint as directions, ratios and orders, with no amount in it, and only afterwards given a
-size by something carried in. A *read* is taken from a standpoint, turning there, with a pivot and a picked point and nothing more, the
-gap between them the thumb (no H picked, no V; *Reads and Writes*, R1633); every reading is a direction [h : v], a ratio, and no amount survives into it. An *extent* is a distance
-in thumbs or steps, a ratio of distances with no unit in it: two looks held together have it by reading, as a ratio
-of their slopes, and counted out in steps it is a count, a description laid over the steps. A *write* is discrete and
-moved by scaling: a bounded thing with a size, a stride, a mark, a metre bar; an amount put down in a unit carried
-in is the observer's bookkeeping about one. This paper sorts known physics by the two.
+size by something carried in. A *read* is taken from a standpoint, with a pivot and a picked point and nothing more, the
+gap between them the thumb (no H picked, no V; *Reads and Writes*, R1633); every reading is a direction [h : v], h and v
+its two shares, so a ratio, and no amount survives into it. An *extent* is a distance in thumbs or steps, a ratio of
+distances with no unit in it: two looks held together have it by reading, as a number got from their two slopes, and
+counted out in steps it is a count, a description laid over the steps. A *write* is discrete and moved by scaling, that
+is, by a change of the units: a bounded thing with a size, a stride, a mark, a metre bar; an amount put down in a unit
+carried in is the observer's bookkeeping about one. This paper sorts known physics by the two.
 
-Two tests do the sorting, and both are tests physics already uses. Scale the world, every length multiplied by one
-factor: a read or an extent is unchanged and a write moves (the test of dimensional analysis, Bridgman's and Buckingham's).
-Change what arrives, keeping the standpoint and the turn: the directions stay, and what changes is the *payload*, the
-paint met along them. A law's form often comes from the first half and its values from the second, joined by a
-*bridge*: the speed of light, a rest frequency, the astronomical unit, a kind of star, a clock.
+Two tests do the sorting, and both are tests physics already uses. Change the units, each base unit by a factor of its
+own: the number of a read, an extent or a count is unchanged, and an amount's moves (the test of dimensional analysis,
+Bridgman's and Buckingham's). Change what arrives, keeping the standpoint and the turn: the directions stay, and what
+changes is the *payload*, the paint met along them. A law's form often comes from the first half and its values from the
+second, joined by a *bridge*: the speed of light, a rest frequency, the astronomical unit, a kind of star, a clock.
 
 Sorted this way, several familiar results come apart cleanly. A moving observer's sky is a Möbius map of directions
 (aberration, a read) carrying a payload weighting (Doppler, read from what arrives, its frequency an amount); the
 rotation left by two boosts joined, Thomas and Wigner's, is inferred from three stars' directions alone and belongs to
 the joining, never to one boost: a map between the looks, not an extent. A line's Lorentzian is the paint of a phase
 that turns evenly and fades, in the stage's form and no evidence for the stage, and its width and the decay time it
-answers to are one quantity read two ways. The quasar dipole's expected size is 2β from directions plus a payload term
+answers to are one quantity had two ways. The quasar dipole's expected size is 2β from directions plus a payload term
 read from the catalogue, the payload carrying 60–70% of it. Interference's visibility is bounded by 2hv, from the two
-paths' amplitudes, at most 1 at their corner. A pull stands on the stage a look lays (the Cauchy through a plane) and
-is not a look (reads of a summed payload, R1774): its directions give places and ratios, its mass an amount, and a
-mass speeding up pulls toward a place seven times as far along its acceleration as the look points. A measurement
-stands on the same stage: Born's weight is the stage's heat at one slope. The stage is the same under a look, a pull
-and a measurement; the paint, coloured light for a look, mass for a pull, the arriving state for a measurement, is the
-play, and it differs for each. That sameness is the stage's point: it has one geometry, and each play has its own,
-understood in its own terms (an array's discrete slots, a black hole's metric and event horizon, a table's cushions, a
-spin's state), where the DHV's one sphere makes each play's geometry the geometry (R1636). Either of two properties
-forces that stage, and neither names a paint: it is the one law that every turn about a standpoint leaves as it was,
-and the one weight, even about the foot and set by a height alone, that stacks as the heights add; a spread whose
-widths add as squares is the Gaussian, and never the stage (§2). Each property is itself put in, so the stage's weight
-is a premise, and no data settle it (R1695). The shared stage is exact on a line. On a plane the stage is a pair, an
-even spread counted plainly (the 2D Cauchy) or through a face (Born's weight squared), and each play has both; an even
-spread of states falls on the first with real amplitudes and on the second with complex ones, the phase doing what a
-face does. The cases that were run were checked on published data, in exact arithmetic or in simulation, with the
-prediction written before the run; those restated from the literature are marked so; and the cases where the sort
-failed are kept.
+paths' amplitudes, and is at most 1, at their *corner*, where the two are equal. A pull stands on the stage a look lays
+(the Cauchy through a plane) and is not a look (reads of a summed payload, R1774): its directions give places and
+ratios, its mass an amount, and a mass at rest for the moment, but accelerating, is seen a little way along its
+acceleration and pulls toward a place seven times as far. A measurement stands on the same stage: Born's weight is the
+stage's heat at one slope. The stage is the same under a look, a pull and a measurement; the paint, coloured light for a
+look, mass for a pull, the arriving state for a measurement, is the play, and it differs for each. That sameness is the
+stage's point: it has one geometry, and each play has its own, understood in its own terms (an array's discrete slots, a
+black hole's metric and event horizon, a table's cushions, a spin's state), where the DHV's one sphere makes each play's
+geometry the geometry (R1636). Either of two properties forces that stage, and neither names a paint: it is the one law
+that every turn about a standpoint leaves as it was, and the one weight, the same on both sides of the foot and set by a
+height alone, that stacks as the heights add (its conditions are in §2). A spread that keeps its shape while its widths
+add as squares is the Gaussian, and never the stage. Each property is itself put in, so the stage's weight is a premise,
+and no data settle it (R1695). The shared stage is exact on a line. On a plane the stage is a pair, an even spread
+counted plainly (the 2D Cauchy) or through a face (Born's weight squared), and each play has both; an even spread of
+states falls on the first with the real amplitudes of three outcomes and on the second with the complex ones of two, the
+phase doing what a face does. The cases that were run were checked on published data, in exact arithmetic or in
+simulation, with the prediction written before the run; those restated from the literature are marked so; and the cases
+where the sort failed are kept.
 
 The reproductions are the baseline, not the finding. With the numbers got again, the paper asks where the two vantages
 part: the single hemispherical vantage (the read, one standpoint, slopes, the median) and the dual one (the shape held
-whole, V declared equal to H, the mean). They part by what each needs: a total, π, a V, a record. A read's operations
-close without π; the total does not: evaluating it is a completion, the one chart-free number, named π/2 in the
-angle's chart (R1639; §2). One read has no scale; the SHV builds scale from several reads (parallax, a carried link),
+whole, the 1 declared a length, V = H, the mean). They part by what each needs: a total, π, a V, a record. A read's
+operations close without π; the total does not: evaluating it is a completion, the same number in every chart, named π/2
+in the angle's (R1639; §2). One read has no scale; the SHV builds scale from several reads (parallax, a carried link),
 where the DHV has it by definition, V = H the radius of one sphere held whole, and so reconciles things, discrete and
 with a scale, with observation, on a continuous map and without one, in one figure (R1634, R1635). The read is the
-baseline; reads synthesized (parallax) give scale in thumbs and no mass; writes measured directly bypass the read and
-have mass and two hemispheres, and the DHV, by holding both, gives mass a geometry: the SHV is the read's vantage, the
-DHV mass's (R1640–R1642); a shot and a flock run with no trigonometric call; a cluster's distance from noisy
-parallaxes is found by the median with no declaration, where a per-star distance with a mean needs a declared prior
-and, where the parallax is weak, follows it. In every seam found so far the numbers agree where both answer the same
-question; where they differ the two are answering different questions (a median against a mean, a present step against
-a carried average). §13 collects the seams. The paper is on the SHV's side (R1625): agreement in number is the
-expected baseline, and the case for the SHV is made by what it needs less of, and where it wins, at the size measured.
-The two share the physics and its premises; they differ in the mathematics that carries it and offer different
-fundamental conceptions. They need not agree, and where they do it is found, case by case (R1710); their agreement is
-a statement about the mathematics, not about the universe, and never an independent confirmation (R1652).
+baseline; reads synthesized (parallax) give scale in thumbs and no mass; a thing's size, measured directly, is no
+read's, and the thing has mass and two hemispheres; and the DHV, by holding both, gives mass a geometry: the SHV is the
+read's vantage, the DHV mass's (R1640–R1642); a shot and a flock run with no trigonometric call; a cluster's distance
+from noisy parallaxes is found by the median with no declaration, and the standard route, the parallaxes averaged, meets
+it, where a per-star distance with a mean needs a declared prior and, where the parallax is weak, follows it. §13
+collects the seams, and sorts them so: where two numbers differ, it says which question each answers (a median against a
+mean, a present step against a carried average), and it has met no case where that could not be done. The paper is on
+the SHV's side (R1625): agreement in number is the expected baseline, and the case for the SHV is made by what it needs
+less of, and where it wins, at the size measured. The two share the physics and its premises; they differ in the
+mathematics that carries it and offer different fundamental conceptions. They need not agree, and where they do it is
+found, case by case (R1710); their agreement is a statement about the mathematics, not about the universe, and never an
+independent confirmation (R1652).
 
 Nothing here is new physics. This sorts what is known; it says nothing of what the world is made of. What is offered
 is where each part of a known result lives: which parts a standpoint has, which parts need an amount carried in, and
@@ -182,19 +99,19 @@ what crosses between.
 
 Reading and writing are a division, worked out in *Reads and Writes* from relation space. What is read is a relation
 space, every way two relations can stand relative to each other, which comes before geometry (its §1; R1682). Met from
-one standpoint it is directions, the shares of one thumb, the corner where they are equal, the horizon, only
-approached in slopes and reached as a pair (R1736), and the Cauchy, the weight laid over the readings before anything
-arrives, a premise (§2). An extent is a distance as a ratio, in thumbs or steps, with no unit: two standpoints held at
-once have it by reading, and one standpoint moved has it only with its earlier look kept and the step taken. A write
-is a bounded thing with a size; an amount put down in a unit carried in is bookkeeping about one; a stride and a mark
-that keeps a look are writes, and a count laid over them is a description. (A write is what the reads do not hold,
-kept in the world whether or not anyone knows it, R1746; what does the keeping is not known, and what rests on it is
-provisional, R1713.) Reads, and extents held by two looks together, carry no amount; physics enters with the first
-write. (The sorting on these two properties, continuous or discrete and moved by scaling or not, is a reading.)
+one standpoint it is directions, the shares of one thumb, the corner where they are equal, the horizon, only approached
+in slopes and reached as a pair (R1736), and the Cauchy, the weight laid over the readings before anything arrives, a
+premise (§2). An extent is a distance as a ratio, in thumbs or steps, with no unit, had from two standpoints (§2,
+"Joining reads"). A write is a bounded thing with a size; an amount put down in a unit carried in is bookkeeping about
+one; a stride and a mark that keeps a look are writes, and a count laid over them is a description. (A write is what the
+reads do not hold, kept in the world whether or not anyone knows it, R1746; what does the keeping is not known, and what
+rests on it is provisional, R1713.) Reads, and extents held by two looks together, carry no amount; physics enters with
+the first write. (The sorting on these two properties, continuous or discrete and moved by scaling or not, is a reading.
+*Scaling* here is a change of the units, §1.2.)
 
 | | unmoved by scaling | moved by scaling |
 |---|---|---|
-| **continuous** | what a read meets: a direction; directions held together, a ratio of slopes (an extent) or a map | the number line in a unit: an exact real amount |
+| **continuous** | what a read meets: a direction; directions held together, a number got from their slopes (an extent) or a map | the number line in a unit: an exact real amount |
 | **discrete** | a count or an order: so many photons, contacts, ticks; which came first | a write: a thing with a size (an amount put down in a unit is bookkeeping about one) |
 
 Physics uses all four boxes. Its measured numbers are amounts: a length to so many digits, in metres. Its counts,
@@ -210,46 +127,46 @@ are descriptions, not acts. π and e sit in no box of the table: pure ratios tha
 reaches, they are how both hemispheres at once, completeness and no standpoint are put into numbers (*Reads and
 Writes* §11).
 
-A law is a synthesis (*Reads and Writes* §14, R1332). It holds every case at once, and a read holds one facing and
-meets one member of it. A sweep is synthesized into larger shapes in various ways (R1346), each adding one thing the
-sweep lacks and reaching only some shapes: facings joined (the signs and a total; the round), a new trace (a second
-value), a new pivot (a step; a perturbation, as in triangulation), more pivots (places; a fold), silhouettes (the
-convex hull), a count of steps (a size). The read–write cycle is among them and perhaps the form of most, adding
-keeping and closing a shape only as a limit (R1348; RWC's orbit, §6.4). Drawn as a shape, the cycle is a chain of
-pivots, told in *Reads and Writes* §9 (R1387–R1390, R1398, R1399, R1405, R1427, R1428, R1431): the relation space at
-each pivot is the read's, the link to the next pivot is the write, and a shape held whole is the chain completed and
-plotted. Physics has it in two familiar forms. One is triangulation's count: in exact arithmetic a polygon of n
-corners is 2n − 4 fractions, unmoved by place, facing and size, and one link given a length gives every other (CHN;
-several of its checks are identities); angles fix a figure, one base fixes its size (§7). The other is the surveyor's
+A law is a synthesis (*Reads and Writes* §14, R1332). It holds every case at once, and a read holds one relation and
+meets one case of it. A sweep is synthesized into larger shapes in various ways (R1346), each adding one thing the sweep
+lacks and reaching only some shapes: members joined (the signs and a total; the round), a new trace (a second value), a
+new pivot (a step; a perturbation, as in triangulation), more pivots (places; a fold), silhouettes (the convex hull), a
+count of steps (a size). The read–write cycle is among them and perhaps the form of most, adding keeping and closing a
+shape only as a limit (R1348; RWC's orbit, §6.4). Drawn as a shape, the cycle is a chain of pivots, told in *Reads and
+Writes* §9 (R1387–R1390, R1398, R1399, R1405, R1427, R1428, R1431): the relation space at each pivot is the read's, the
+link to the next pivot is the write, and a shape held whole is the chain completed and plotted. Physics has it in two
+familiar forms. One is triangulation's count: in exact arithmetic a polygon of n corners is 2n − 4 fractions, unmoved by
+place, turn and size, and one link given a length gives every other (CHN; several of its checks are identities); a
+triangle's angles fix its shape, as a rectangle's do not, and one base fixes its size (§7). The other is the surveyor's
 traverse: a station is oriented by a backsight to the previous station and the turn to the foresight is read from it,
 and the angular closure condition (the turns summing to a whole number of rounds) is checked against a count the
-surveyor keeps, never read off any one station. In the field it closes only if every station is read right; plotted,
-as positions in one frame, it closes exactly. (The pivot's read is then a moving frame's step, and the rounds are
-Hopf's turning number, R1409; Hopf 1935, *Compositio Mathematica* 2, 50–62.) A shape rolling without slipping is the chain made physical
-(R1410–R1412) [exact: RLL stage 1]: it pivots only on its convex hull's corners, in order, so in a roll the ground
-picks the next pivot, and the distance rolled is the sum of the hull's link lengths, the write (classical rolling
+surveyor keeps, never read off any one station. In the field it closes only if every station is read right; plotted, as
+positions in one frame, it closes exactly. (The pivot's read is then a moving frame's step, and the rounds are Hopf's
+turning number, R1409; Hopf 1935, *Compositio Mathematica* 2, 50–62.) A shape rolling without slipping is the chain made
+physical (R1410–R1412) [exact: RLL stage 1]: it pivots only on its convex hull's corners, in order, so in a roll the
+ground picks the next pivot, and the distance rolled is the sum of the hull's link lengths, the write (classical rolling
 contact; measured rolling untested, no data found). A room swept from where one stands is the other case (R1413): one
 pivot and many picked points, turns with no lengths. It gives up the check a loop would give on a misread leg, and in
 space it comes back with the frame rolled though it never closed, the leftover a loop of turns leaves in space
-(holonomy, §5.4; a reading, not ruled). Changing the pivot is parallax (R1414, §7.1), and the pivot's move is the
-write: a thing with a size, its size the only scale that enters, the distance counted in moves (R1426). The read–write
-cycle itself collapses to one read on the stage (the relay's heights add) and does not close in the play (RWC's
-precession, the step squared each round; R1425). No statement is made about what does the synthesizing; a read takes
-none of the ways. So whether the world physics describes is continuous or discrete depends on the way the whole is
-held (R1334). Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a
-read–write cycle, it is discrete in what is written and in each read's K places, and continuous only in the map the
-places lie on, read and write taking turns and never whole at once. No read can decide between them: past the corner a
-read cannot tell discrete writes from a continuum, the half-ripple about 2e^(−2πH) of the mean [exact: CDW], and any
-test of the question is itself a read. This is a reading, a consequence of *Reads and Writes*' world-of-cycles
-hypothesis where the cycle holds the whole, and no claim about the world: whether space, time or matter is discrete is
-physics' question, settled, if at all, by measurement.
+(holonomy, §5.4; a reading, not ruled). Changing the pivot is parallax (R1414, §7.1), and the pivot's move is the write:
+a thing with a size, its size the only scale that enters, the distance counted in moves (R1426). On the stage the
+read–write cycle comes to one read, as a relay's heights add (§2); in a play it need not close, and an orbit stepped by
+it comes home turned (§6.4.1; R1425). No statement is made about what does the synthesizing; a read takes none of the
+ways. So whether the world physics describes is continuous or discrete depends on the way the whole is held (R1334).
+Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a read–write cycle, it
+is discrete in what is written and in each read's K places, and continuous only in the map the places lie on, read and
+write taking turns and never whole at once. A read can hardly decide between them: with the thumb H spacings of the
+writes, all that tells the writes from a continuum is a ripple of about 2e^(−2πH) of the mean, under half a percent at
+one spacing and under a thousandth of a percent at two [exact: CDW], and any test of the question is itself a read. This
+is a reading, a consequence of *Reads and Writes*' world-of-cycles hypothesis where the cycle holds the whole, and no
+claim about the world: whether space, time or matter is discrete is physics' question, settled, if at all, by
+measurement.
 
-This paper takes the line at its word and turns to physics. If physics is the writing, two questions follow. Which
-parts of a known physical result could have been read, from a standpoint, or placed, from several, before any amount
-was carried in? And for the
-rest, what exactly was carried in, and where does it enter? The answers sort known physics; they add nothing to it.
-That is the claim and its limit: physics is already a mix of reading, placing and writing, often within one formula, and the
-boundary between the two is not marked. The two tests mark it, quantity by quantity.
+If physics is written, as the abstract says, two questions follow. Which parts of a known physical result could have
+been read, from a standpoint, or placed, from several, before any amount was carried in? And for the rest, what exactly
+was carried in, and where does it enter? The answers sort known physics, and that is the claim and its limit: physics is
+already a mix of reading, placing and writing, often within one formula, and the boundary between the two is not marked.
+The two tests mark it, quantity by quantity.
 
 The point of marking it is practical. A quantity read as a direction and handled as an amount is misplaced, and a
 known difficulty sometimes follows. Inverting a noisy parallax as if it were a distance gives a biased distance with
@@ -259,100 +176,102 @@ question this paper raises and does not settle.
 
 ### 1.2 Two tests, as physics uses them
 
-**Scale the world.** Multiply every length in a situation by one factor k, the observer's included, and keep every
-standpoint where it stands relative to the rest; the units stay outside. A quantity unchanged by k can be a read where
-it is continuous, a direction or a ratio of slopes, held by one standpoint or, as an extent, by two together; where it
-is discrete it is a count, a description laid over things. A quantity that changes with k is an amount, and somewhere
-an amount was carried in to give it its size, or it is itself a thing with a size, a write. (Until 10 November this
-paper, with *Reads and Writes*, called every joining a write; R788 keeps "write" for what scaling moves, and since
-R896 a count kept is not a write: the things it is kept in are.) Physics has used this test for a century as
-dimensional analysis: Bridgman (1922) and Buckingham (1914) sort quantities into dimensionless groups and the scale
-that sets them. The groups are reads or extents (with one base unit they are exactly the directions of a read;
-Buckingham's π groups, checked in `plans/bpi-plan.md`); the scale is the amount. The test is necessary for a reading
-and not sufficient: a number unmoved by scaling can still be no read, as π is none: it is the DHV's, the turn held
+**Change the units** (R1902). Give each base unit a factor of its own: the metre, the kilogram, the second. A quantity
+whose number moves is an amount, and somewhere an amount was carried in to give it its size, or it is itself a thing
+with a size, a write. A quantity that no such factor moves can be a read where it is continuous, a direction or a ratio,
+held by one standpoint or, as an extent, by two together. Where it is discrete it is a count, a description laid over
+things. A count kept is not a write; the things it is kept in are. This is dimensional analysis (Bridgman 1922;
+Buckingham 1914), which sorts quantities into dimensionless groups and the scale that sets them. The scale is the
+amount. With one base unit the groups are exactly the directions of a read (Buckingham's π groups, checked in
+`plans/bpi-plan.md`); with more they need not be any read's, and a Reynolds number is neither a read nor an extent.
+Where only lengths are met, the test is the same as making the whole world larger, the observer with it, and *Reads and
+Writes* says it so: scaling. Where a law has an amount in it the two part. Change the second and a bounce takes the same
+ticks. Make the ball and its height four times as large, under the same pull, and it takes twice as many (§4.1). The
+test is needed for a read and is not enough: π is moved by nothing, and it is no read. It is the DHV's, the turn held
 closed.
 
 **Change what arrives.** Keep the standpoint and the turn, and change the world that paints the directions: another
 source, another spectrum, another brightness, another medium. What stays is the read's own: the directions and their
-heat. What changes is the payload. This test is the one that discriminates. A dipole that keeps its direction and size
-whatever is counted belongs to the observer's motion; a dipole that changes with the slice counted belongs, in part, to
-what arrives.
+heat. What changes is the payload. This test is the one that discriminates. The directions' part must be the same
+whatever is counted; where it is not, part of the effect belongs to what arrives (the quasars' dipole, §5.2).
 
 ### 1.3 What crosses: the bridges
 
-A reading crosses into an amount only by a bridge, something carried in that the read did not give. The thumb itself
-is not one: the gap between the pivot and the picked point is a reference, not a measurement; H is a writer's name for
-it as a length; it becomes a unit only when carried as a link (a relation measured beforehand, R230) or declared for the
-whole as V = H; and it becomes a size in amounts only through a bridge below. None of these is the thing's true size,
-V\* (R1613, R1631, R1633). Likewise the V of V = H is a drawing, the other party drawn at the thumb's length so that the
-sweep is a turn (R215), not its breadth; V\* is that breadth, never read, a wrong V\* costing one factor that one bridge
-corrects. The bridges of the cases in this paper are few and named each time:
+A reading crosses into an amount only by a bridge, something carried in that the read did not give. The thumb itself is
+not one (§2, "The read"): it is a reference, not a measurement, and H is a writer's name for it as a length. It becomes
+a unit only when carried as a link (a relation measured beforehand, R230) or when the 1 is declared a length for the
+whole (V = H, below); and it becomes a size in amounts only through a bridge. None of these is the thing's true size,
+V\* (R1613, R1631, R1633). Likewise the V of V = H is a drawing, the other member drawn at the thumb's length so that
+the sweep is a turn (R215), not its breadth; V\* is that breadth, never read, a wrong V\* costing one factor that one
+bridge corrects. The bridges of the cases in this paper are few and named each time:
 
 - **a speed**, of light or sound, turning a direction's change into a time, or a delay into a range (a range is an
   amount carried in, by the signal's speed and a clock);
-- **a rest frequency**, turning a received frequency into a speed;
+- **a rest frequency**, turning a received frequency into a speed as a share of light's;
 - **a baseline**, the step between two standpoints, turning crossed directions into extents in the step's length
   (parallax), and into amounts once the step is in a unit (for the stars, the astronomical unit, now fixed by agreement);
 - **a kind**, a thing of known size or brightness, turning an angle or a flux into a distance (a standard candle or
   ruler);
 - **a clock**, turning an order of reads into durations.
 
-Each carries in an amount, and so gives an amount; a baseline left in its own length makes only extents. None is found by
-reading harder.
+Each carries in an amount, and so gives an amount, but for two: a rest frequency by itself gives a share of light's
+speed, and a baseline left in its own length only extents. None is found by reading harder.
 
-A bridge is also where π becomes appropriate (*Reads and Writes*, R1524–R1525). A read has a pivot and a picked point,
-the thumb their gap, no H and no V and nothing placed against V (the sweep a density map, not a path, R1584), so no π
-and no limit enters it. The total over every h-to-v relation is a completion, the one chart-free number (R1639; §2);
-π/2 is its name in the angle's chart, the DHV's, and no read writes it. Once a bridge makes V known, the circle closes
-on a size and the DHV's mathematics (π, e, limits, totals) is the right tool, the reads' account once V is written in.
-It is exact only for the exact V, itself a limit: a real bridge knows V to a tolerance (a measured speed, a baseline
-to its last digit, a kind to its scatter), and the classical formula holds to that precision. Physics' formulas with π
-in them stand where they are; this paper marks, where it matters, which bridge brought the V that lets π in.
+A bridge is also where π becomes appropriate (*Reads and Writes*, R1524–R1525). A read has no H and no V and nothing
+placed against V (the sweep a density map, not a path, R1584), so no π and no limit enters it. The total over every
+h-to-v relation is a completion, which no read makes, and its name π/2 is the DHV's (§2, "One weight, one total"). Once
+a bridge makes V\* known, the circle closes on a size and the DHV's mathematics (π, e, limits, totals) is the right
+tool, the reads' account once V\* is written in. It is exact only for the exact V\*, itself a limit: a real bridge knows
+V\* to a tolerance (a measured speed, a baseline to its last digit, a kind to its scatter), and the classical formula
+holds to that precision. Physics' formulas with π in them stand where they are; this paper marks, where it matters,
+which bridge brought V\* in.
 
-Before any bridge, say what each vantage stands on (*Reads and Writes*, R1577–R1580, R1885). The DHV declares V = H:
-that declaration, not a measurement, makes the unit circle, and with it the angle, the trigonometric functions and π.
-The read declares nothing of V, and nothing beside what is put in for a read and a write. That its thumb is the stage's
-median, one thumb halving every direction's heat in distance whatever H is, is a result of the exchange (R1718), and it
-lays the near field in proportion and the far field in ratios. It does not stand for where the thing is: the middle of
-the place that was kept does. Neither vantage is clean: V = H stands in for the other party's true breadth V\*, and the
-middle of the kept place for wherever in it the thing lies. A bridge is what replaces these with an amount, to the
-bridge's precision: the distance the kept place stood in for, the breadth V = H stood in for. Only a completed shape
-held whole, its V and H both known, declares nothing; its size in a unit still needs a unit carried in. So a physics
-formula with an angle in it carries V = H inside it, and where a bridge has set V that declaration is replaced by the
-bridge's amount.
+Before any bridge, say what each vantage stands on (*Reads and Writes*, R1577–R1580, R1885). The DHV gives h and v sizes
+and declares that the 1 is a length, which is written V = H (R1766). It does not declare the two equal. That
+declaration, not a measurement, makes the unit circle, and with it the angle, the trigonometric functions and π. The
+read declares nothing of V, and nothing beside what is put in for a read and a write. That the thumb, laid from home,
+ends at the stage's median is a result of the exchange (R1718, R1822), and it lays the near field in proportion and the
+far field in ratios. It does not stand for where the thing is: the middle of the place that was kept does. Neither
+vantage is clean: V = H stands in for the other member's true breadth V\*, and the middle of the kept place for wherever
+in it the thing lies. A bridge is what replaces these with an amount, to the bridge's precision: the distance the kept
+place stood in for, the breadth V = H stood in for. Only a completed shape held whole, its V and H both known, and a
+whole counted by a record (*Reads and Writes* §6, R1814), declare nothing; a size in a unit still needs a unit carried
+in. So a physics formula with an angle in it carries V = H inside it, and where a bridge has given V\* that declaration
+is replaced by the bridge's amount.
 
 Two inverses run through what follows, and they are kept apart (*Reads and Writes*, R1591–R1593). Calculus inverts
-operations: the derivative of ∫₀ˢ f is f(s) for every f, the fundamental theorem. The identities invert numbers: s ×
-1/s = 1 for every s, Ω × 1/Ω = 1 for any finite total. Both hold whatever passes through them, which is why each gives
-an exact result without holding what cancels. On the sweep the rate is the heat 1/(1 + s²), which a read has exactly
-at every slope; the total Ω is its integral from horizontal to vertical, and the fundamental theorem puts that total
-at the far end (arctan at the vertical minus arctan at home). In slopes that end is only approached; in shares it is
-reached, at h = 0; and on either, evaluating the total is a completion, which no read makes (R1639). So a read has the
-rate and not the total, and still has the thumb's faceless 1: Ω × 1/Ω = 1 holds whatever Ω is, and its 1 is the
-thumb's, since the heat at home is 1, not the fundamental theorem's. In physics the split is the familiar one between
-a local rate measured exactly and a total that needs its far boundary: a bridge that sets V supplies the far end, and
-with it the normalization (the 2/π, the 1/π) that a total's formula carries.
+operations: the derivative of ∫₀ˢ f is f(s) for every f, the fundamental theorem. The identities invert numbers: s × 1/s
+= 1 for every s, Ω × 1/Ω = 1 for any finite total. Both hold whatever passes through them, which is why each gives an
+exact result without holding what cancels. On the sweep the rate is the heat 1/(1 + s²), which a read has exactly at
+every slope; the total Ω is its integral from horizontal to vertical, and the fundamental theorem puts that total at the
+far end (arctan at the vertical minus arctan at home). In slopes that end is only approached; in shares it is reached,
+at h = 0; and on either, evaluating the total is a completion (§2). So a read has the rate and not the total, and still
+has the thumb's faceless 1: Ω × 1/Ω = 1 holds whatever Ω is, and its 1 is the thumb's, since the heat at home is 1, not
+the fundamental theorem's. In physics the split is the familiar one between a local rate measured exactly and a total
+that needs its far boundary. The declaration supplies the far end, and with it the normalization (the 2/π, the 1/π) that
+a total's formula carries, and a bridge supplies the size.
 
 The same split runs through gradients and potentials (R1597). What an instrument measures is a gradient: a force, a
 field, a pressure difference, a rate. A potential is a total from a far boundary and is fixed only up to a constant,
 which no measurement of the gradient settles; physics carries it as bookkeeping, and sets the constant by a choice (zero
 at infinity, zero at the ground) that plays the part of the vertical. On the stage the gradient of the heat per unit of
-slope is −2s/(1 + s²)², zero at home and steepest at s = 1/√3; per unit of ln s it is zero at the corner, so a gradient
-is quoted with its chart. Following a gradient to find a source moves the pivot, a write between reads. The gradient
-has been read on measured data already: a buried tunnel's depth from a gradient's zero crossings, with no density and
-no G (FCL runs 13–14, Stray et al. 2022's tunnel, within one error of the plans' depth; §6, "A depth from a gradient's
-zero crossings"), beside the same rule on the pull itself (FCL run 11, Březno). It is the classical half-width rule
-moved to the gradient.
+slope is −2s/(1 + s²)², zero at home and steepest at s = 1/√3. Per unit of ln s the density is ½·sech(ln s), and its
+gradient is zero at the corner. So a gradient is quoted with its chart. Following a gradient to find a source moves the
+pivot, a write between reads. The gradient has been read on measured data already: a buried tunnel's depth from a
+gradient's zero crossings, with no density and no G (FCL runs 13–14, Stray et al. 2022's tunnel, within one error of the
+plans' depth; §6.4.4, "A depth from a gradient's zero crossings"), beside the same rule on the pull itself, at another
+tunnel (FCL run 11, Březno, one profile 16% high and one 21% low; §6.4.4). It is the classical half-width rule moved to
+the gradient.
 
 ### 1.4 Standings
 
-Every result is marked by how it is known. **[exact]**: arithmetic checked to its last digit, often with many digits
-to spare. **[data]**: published measurements, the source, licence and checksum recorded in the result's plan, the
+Every result is marked by how it is known. **[exact]**: exact arithmetic, or arithmetic carried far past the figure
+given. **[data]**: published measurements, the source, licence and checksum recorded in the result's plan, the
 prediction written before the data were opened. **[simulation]**: a simulation of our own, checked against a full
 referee that computes the known physics directly. **[classical]**: a known result restated, not rerun. **[reading]**:
 the series' way of saying a known result, neither proved nor tested by it. **[open]**: a question the paper names and
-has not tested. Results from Wander's world, the flying page and its bodies, are illustrations and are not used here.
-A prediction that failed is reported as failed, and a fix is a new prediction with its own run.
+has not tested. Results from Wander's world, the flying page and its bodies, are illustrations and are not used as
+evidence. A prediction that failed is reported as failed, and a fix is a new prediction with its own run.
 
 ### 1.5 What follows
 
@@ -367,52 +286,55 @@ is the paper's finding: the seams between the two vantages, sorted by kind.
 
 What follows is *Reads and Writes*'s, stated only as far as this paper needs it.
 
-**What is read.** It is a *relation space*: relation a and relation b and every way they can stand, from all
-a to all b, given at once (*Reads and Writes* §1). a and b are unit relations, each from 0 to 1, with no length. This
-paper keeps the older letters (R1725): h and v for a and b, H and V for their breadths, and the *corner* for the place
-where the two are equal, which *Reads and Writes* calls the nexus wherever no direction is drawn. The two must be
-anchored, neither to be had without the other; they must be different; and they must compose by the turn. So two
-detectors' values are two buckets, and energy with momentum is a pair composed by a boost, and neither is a relation
-space, though a formula of either may have the same form (R1692). Relation space comes before geometry, which is its
-completion by lengths (R1682, R1694). A read is one act, with no duration. It holds the relation space whole in K
-places of equal weight, K its capacity, and the places close into a ring, the last next to the first (R1707). What a
-read costs is set by K and not by N, how many things there are. What is continuous is the map the places lie on.
+**What is read.** It is a *relation space*: relation a and relation b and every way they can stand, from all a to all b,
+given at once (*Reads and Writes* §1). a and b are unit relations, each from 0 to 1, with no length. This paper keeps
+the older letters (R1725): h and v for a and b, H and V for the same two given lengths, V\* for the true breadth, and
+the *corner* for the place where the two are equal, which *Reads and Writes* calls the nexus wherever no direction is
+drawn. The two must be anchored, neither to be had without the other; they must be different; and they must compose by
+the turn. So two detectors' values are two buckets, and energy with momentum is a pair composed by a boost, and neither
+is a relation space, though a formula of either may have the same form (R1692). Relation space comes before geometry,
+which is its completion by lengths (R1682, R1694). A read is one act, with no duration. It holds the relation space
+whole in K places of equal weight, K its capacity, and the places close into a ring, the last next to the first (R1707).
+What a read costs is set by K and not by N, how many things there are. What is continuous is the map the places lie on.
 
 **The read.** A read is taken from one standpoint, a *pivot*. It has that pivot and a picked point, nothing more
 (R1633), the point forced by the single vantage, nothing picking it (R1701, R1703): the gap between them is the thumb,
-the read's one 1; it picks no H (a picked H would imply a missing V) and holds no V. A reading is a direction met from
-the pivot, [h : v], h and v each a share of the thumb between 0 and 1, charted as the ratio v/h. Neither share can pass
-1, so every relation turns over at one point, v = h, the *corner*, the one reading the reciprocal x ↦ 1/x leaves where
-it is. At one end is *home*, v/h = 0, the direction faced; at the other the *horizon*, [0 : 1], which no slope reaches
-and the pair does, in K equal steps (R1736). V, the other party's breadth, never enters a read: every reading is a ratio
-of the thumb's own shares. Nothing is put in V's place. What stands for where the thing is, is the middle of the place
-that was kept (R1885, §1.3).
+the read's unit (R1757); it picks no H (a picked H would imply a missing V) and holds no V. A reading is a direction met
+from the pivot, [h : v], h and v each a share of the thumb between 0 and 1, charted as the ratio v/h. Neither share can
+pass 1, so every relation turns over at one point, v = h, the *corner*, the one reading the reciprocal x ↦ 1/x leaves
+where it is. At one end is *home*, v/h = 0, the direction faced; at the other the *horizon*, [0 : 1], which no slope
+reaches and the pair does, in K equal steps (R1736). V\*, the other member's breadth, never enters a read: every reading
+is a ratio of the thumb's own shares, and nothing is put in V\*'s place (what stands for where a thing is, is in §1.3).
 
-**The heat.** Turned uniformly, the thumb's readings follow the Cauchy law: on the relation space from h to v, normalized over the DHV's quarter turn, the density in v/h is
-(2/π)/(1 + (v/h)²), its median at the corner, its quartiles √2 − 1 and √2 + 1, and no mean, since the horizon carries a
-tail no average can settle. The read's own form is 1/(1 + (v/h)²) with no constant: the corner as the exchange's
-fixed point and the equal halves need none, and the 2/π that makes it a probability is the DHV's total, used by no
-read (R1524). With a second thumb crossed with the first, square to the look, the readings (v/h, v₂/h) on a
-screen square to the look follow the two-dimensional Cauchy, 1/(2π(1 + r²)^(3/2)) per unit of screen, r thumbs off the
-look (the dual hemispherical vantage's cos³α, α the angle off the look, r = tan α). The Cauchy is best read as a *heat*: a continuous weight over the directions, hottest along the
-look, given whole before anything arrives.
+**The heat.** Turned uniformly, the thumb's readings follow the Cauchy law. On the relation space from h to v, one side
+of home, normalized over the DHV's quarter turn, the density in v/h is (2/π)/(1 + (v/h)²), its median at the corner, its
+quartiles √2 − 1 and √2 + 1, and no mean, since the horizon carries a tail no average can settle. The read's own form is
+1/(1 + (v/h)²) with no constant: the corner as the exchange's fixed point and the equal halves need none, and the 2/π
+that makes it a probability comes with the DHV's total, used by no read (R1524). With a second thumb crossed with the
+first, square to the look, and every direction in front counted alike, the readings (v/h, v₂/h) on a screen square to
+the look follow the two-dimensional Cauchy, 1/(2π(1 + r²)^(3/2)) per unit of screen, both signs of v and of v₂ counted,
+r thumbs off the look (the dual hemispherical vantage's cos³α, α the angle off the look, r = tan α). The Cauchy is best
+read as a *heat*: a continuous weight over the directions, highest along the look per unit of slope, given whole before
+anything arrives.
 
-**The sweep, one unit** (R1643). The sweep is given whole and at once, not iterated, indexed or totalled as it goes
-(which is what the arctangent, written as a function of s, implies), and it cannot be divided: no part of it is a
-sweep, since a piece loses home or the horizon and with them the exchange that fixes the corner. What is laid on it in
-parts is an address or a slot, the play. So it is observation's unit, smallest as a unit and not as a size: a density
-map over every value between 0 and 1, whose own symmetry fixes the corner, the near field's border. Its ends are a
-bit's 0 and 1; the bit is the write's unit, the sweep the read's (*Reads and Writes* §3, §5). [reading]
+**The sweep, one whole** (R1643). The sweep is given whole and at once, not iterated, indexed or totalled as it goes
+(which is what the arctangent, written as a function of s, implies), and it cannot be divided: no part of it is a sweep,
+since a piece loses home or the horizon and with them the exchange that fixes the corner. (The stretch between two
+picked points, the pivot locked, is of a second kind, with no horizon; R1670.) What is laid on it in parts is an address
+or a slot, the play. So the sweep is one whole with no smaller one inside it: a density map over every value between 0
+and 1, whose own symmetry fixes the corner, the near field's border. Its ends are a bit's 0 and 1; the bit is the
+write's unit, the thumb the read's (*Reads and Writes* §3, §5). [reading]
 
 **A read is laid on the heat map, and synchronous.** (R1539–R1542, R1881.) A read holds the whole at once by its K
-places, the map being the weight they share, and it is not one value on the map; arctan, which turns the map into one number accumulated from home, is the DHV's. The same
-heat looks different by what it is counted per: per unit of v/h it is highest at home, per unit of ln(v/h) it is hv =
-½·sech(ln(v/h)), highest at the corner (in space h·v·v₂, highest on the thumbs' diagonal). In computing terms the read
-is one frame: the heat its fixed layout, the paint landing in every slot at once, with no order inside it, no stored
-state and no clock; state and order begin where a write latches it. For physics the one caution: the read is
-synchronous in arrival, not in the world's events. What lands together at a standpoint left its sources at different
-times, which is why a look points to where a moving mass was and its pull to where it is (§6.4, MVM). These describe
-how a standpoint works, not what the world computes.
+places, the map being the weight they share, and it is not one value on the map; arctan, which turns the map into one
+number accumulated from home, is the DHV's. The same heat looks different by what it is counted per: per unit of v/h it
+is highest at home, per unit of ln(v/h) it is hv = ½·sech(ln(v/h)), with the arc's h and v (below), highest at the
+corner (in space h·v·v₂, again with the arc's, highest on the thumbs' diagonal). In computing terms the read is one
+frame: the heat its fixed layout, the paint landing in every slot at once, with no order inside it, no stored state and
+no clock; state and order begin where a write latches it. For physics the one caution: the read is synchronous in
+arrival, not in the world's events. What lands together at a standpoint left its sources at different times, which is
+why a look points to where a moving mass was. (An evenly moving mass's pull points to where it is; §6.4.2, MVM.) These
+describe how a standpoint works, not what the world computes.
 
 **A point is the geometric index** (*Reads and Writes*, R1596). An array is points with an index on each, and a point
 is an index drawn. In physics the array is the instrument's: a detector's pixels, a spectrometer's channels, a
@@ -426,71 +348,76 @@ count. Changing it moves no direction and no heat. That is the second test of §
 a read adds nothing, and a change to the paint moves nothing a read holds.
 
 **The standpoint z = m + iγ.** A uniform turn from height γ above a line, over the point m, lands on the line as the
-Cauchy law of location m and scale γ, density (γ/π)·|1/(x − z)|², z = m + iγ. The whole law has one pole above the
-line, at the standpoint, and its conjugate below. One residue there gives its total (at t = 0) and its characteristic
-function e^(izt) (for t > 0), and below the line the conjugate pole gives the rest: e^(imt − γ|t|), a phasor turning
-at the rate m and fading at the rate γ. Of the kernels one meets in physics, only the Cauchy's response is a pure
-phasor: the Gaussian, sech, Laplace, Student's t₃ and a two-pole mixture each miss it, and a pole of higher order,
-several poles, endless poles or none each fail to give it [exact, to 10⁻³¹].
+Cauchy law of location m and scale γ, density (γ/π)·|1/(x − z)|², z = m + iγ. The whole law has one pole above the line,
+at the standpoint, and its conjugate below. One residue there gives its total (at t = 0) and its characteristic function
+e^(izt) (for t > 0), and below the line the conjugate pole gives the rest: e^(imt − γ|t|), a phasor turning at the rate
+m and fading at the rate γ. A law has one characteristic function and a characteristic function one law, so a law whose
+response is this pure fading phasor is the Cauchy. Five others met in physics show it: the Gaussian, sech, Laplace,
+Student's t₃ and a two-pole mixture each miss it, and a pole of higher order, several poles, endless poles or none each
+fail to give it [exact, to 10⁻³¹].
 
-**Relays and the exchange.** Two independent reads in sequence, the second taken from where the first landed, compose as
-one read whose points add: z₁ + z₂. A real Möbius map of the chart (a turn, a change of thumb, the reciprocal) carries
-the Cauchy family into itself and moves only its point. So sums of reads and reciprocals of reads stay reads.
+**Relays and the exchange.** Take two independent turns in sequence, the second from where the first landed. Where the
+second lands follows one Cauchy law, and its point is the two points added: z₁ + z₂. A real Möbius map of the chart (a
+turn, a change of thumb, the reciprocal) carries the Cauchy family into itself and moves only its point. So where such
+turns land, and the reciprocal of where one lands, stay in the Cauchy family.
 
-**h, v and 1: four ways to fill the 1** (R1617, R1618; FRM) [exact]. Two parts set against one whole are set four
-ways, and which is fixed by how the parts stand. End to end on one line they add, the **chord** h + v = 1 (two balls
-touching, the thin lens, parallel resistors, a centre of mass, R + T, the energy a head-on collision keeps and
-passes). Square to each other, as one thing's legs, their squares add, the **arc** h² + v² = 1 (the thumb's legs,
-Born's two-state amplitudes, Lorentz's β² + 1/γ² = 1, energy–momentum, Fresnel's amplitudes). The larger capped is the
-**square**, max(h, v) = 1, the corner's chart and no law's. A ratio against its inverse is the **exchange**, x · 1/x =
-1 (the lever, Snell, RUT's supplement). Malus holds one thing in two: amplitudes on the arc, intensities on the chord,
-since the heat 1/(1 + s²) is h² on the arc. FRM's census of seventeen rows found each where its parts put it, the form
-named first. The chord is the read's own frame: a direction held as shares of its sum, h = 1/(1 + s), v = s/(1 + s),
-needs no root and no V, and the turn's even weight sits on it as dh/(h² + v²) = dh/(1 − 2hv), rational, symmetric in h
-↔ v, 1 at the ends and 2 at the corner, its median at the corner and its quartiles at 1/√2 and 1 − 1/√2; its total is
-a completion (below). The arc is the DHV's drawing of the same turn, a square root a direction, V = H declared. The
-chord carries the sum share's weight, dh, as well: one frame, two laws told apart by the weight; FWD found both, as
-paint, in LIGO's samples (§9). A reading; the identities are textbook, the chord's weight a change of variable,
-barycentric coordinates its classical name (Möbius 1827). The four forms do not share one pair of numbers: h and v
-name the parts in the chart chosen, the chord's h = 1/(1 + s), the arc's 1/√(1 + s²), the square's 1/max(1, s), so one
-direction has a different h in each; what is the same across charts is the relation space, its weight and its total,
-and a formula in h and v is carried between charts only by the chain rule.
+**h, v and 1: four ways to fill the 1** (R1617, R1618; FRM) [exact]. Two parts set against one whole are set four ways,
+and which is fixed by how the parts stand. End to end on one line they add, the **chord** h + v = 1 (two balls touching,
+the thin lens, parallel resistors, a centre of mass, R + T, the energy a head-on collision keeps and passes). Square to
+each other, as one thing's legs, their squares add, the **arc** h² + v² = 1 (the thumb's legs, Born's two-state
+amplitudes, Lorentz's β² + 1/γ² = 1, energy–momentum, Fresnel's amplitudes weighted by the flux). The larger capped is
+the **square**, max(h, v) = 1, the corner's chart and no law's. A ratio against its inverse is the **exchange**, x · 1/x
+= 1 (the lever, Snell, and in Rutherford's scattering the half-slope of the deflection against that of the angle left to
+a half turn, §6.6). Malus holds one thing in two: amplitudes on the arc, intensities on the chord, since the heat 1/(1 +
+s²) is h² on the arc. FRM's census of seventeen rows found each where its parts put it, the form named first. The chord
+is the read's own frame: a direction held as shares of its sum, h = 1/(1 + s), v = s/(1 + s), needs no root and no V,
+and the turn's even weight sits on it as dh/(h² + v²) = dh/(1 − 2hv), rational, symmetric in h ↔ v, 1 at the ends and 2
+at the corner, its median at the corner and its quartiles at 1/√2 and 1 − 1/√2; its total is a completion (below). The
+arc is the DHV's drawing of the same turn, a square root a direction, the 1 declared a length (V = H). The chord carries
+a second weight as well, dh by itself, under which a share is even from 0 to 1 and the ratio's quartiles are 1/3 and 3
+(the *sum share's*): one frame, two laws told apart by the weight; FWD found both, as paint, in LIGO's samples (§9). A
+reading; the identities are textbook, the chord's weight a change of variable, barycentric coordinates its classical
+name (Möbius 1827). The four forms do not share one pair of numbers: h and v name the parts in the chart chosen, the
+chord's h = 1/(1 + s), the arc's 1/√(1 + s²), the square's 1/max(1, s), so one direction has a different h in each; what
+is the same across charts is the relation space, its weight and its total, and a value in h and v is carried between
+charts by putting one chart's h and v in terms of the other's, a density by the chain rule.
 
-**One weight, one total, a transcendental at every point only in the angle's chart** (R1619, R1633, R1639; FRM part D)
-[exact]. The chain rule carries the turn's weight from chart to chart: 1/(1 + s²) per unit slope, 1/(h² + v²) on the
-chord, 2/(1 + t²) on the arc by half-slope, and 1 on the angle. The integral from horizontal to vertical is the same
-in every chart, the one quantity no chart changes: 1.5707963…, a completion (the chord's ∫₀¹ dh/(h² + v²), a proper
-integral, the vertical reached at h = 0 and no ∞ declared; or, by the exchange and tangent addition, twice the
-rational series for the turns of slopes 1/2 and 1/3, Euler's split, right to sixteen digits at twenty-four terms of
-each, in fractions, a limit), named π/2 in the angle's chart; writing it as a decimal renames it and does not remove π
-(R1633, R1639). The angle is the only chart with a flat weight and the only one with a transcendental coordinate, θ =
-arctan s, an inverse-trigonometric function of the slope at every point and transcendental at every nonzero rational
-slope (Lindemann–Weierstrass; home, s = 0, the one exception), and a rational multiple of π only at s = 0 and 1
-(Niven): the DHV pays a transcendental at every point, π itself only at a named total; the rational charts pay π once,
-at the total, a completion. The classical routes to π are these charts: Archimedes the arc's length (the half-slope
-weight), Madhava–Leibniz the heat over the near field, and Machin the exchange, tangent addition landing in integers
-on the corner (1/5 four times less 1/239 is 28561/28561). The pieces are classical and trivial, and the package is
-obscure; *Reads and Writes* holds it in its §2.
+**One weight, one total, and which chart pays a transcendental** (R1619, R1633, R1639; FRM part D) [exact]. The chain
+rule carries the turn's weight from chart to chart: 1/(1 + s²) per unit slope, 1/(h² + v²) on the chord, 2/(1 + t²) on
+the arc by half-slope, and 1 on the angle. The weight of every stretch is the same in every chart, and so is the
+integral from horizontal to vertical: 1.5707963…, a completion (the chord's ∫₀¹ dh/(h² + v²), a proper integral, the
+vertical reached at h = 0 and no ∞ declared; or, by the exchange and tangent addition, twice the rational series for the
+turns of slopes 1/2 and 1/3, Euler's split, right to sixteen digits at twenty-four terms of each, in fractions, a
+limit), named π/2 in the angle's chart; writing it as a decimal renames it and does not remove π (R1633, R1639). Of
+these four the angle is the only chart with a flat weight and the only one with a transcendental coordinate, θ = arctan
+s, an inverse-trigonometric function of the slope, transcendental at every rational slope but home, s = 0
+(Lindemann–Weierstrass), and there a rational multiple of π only at s = 1 (Niven): the DHV pays a transcendental at
+every rational slope but home, π itself only at a named total; the rational charts pay π once, at the total, a
+completion. The classical routes to π are these charts: Archimedes the arc's length (the half-slope weight),
+Madhava–Leibniz the heat over the near field, and Machin the exchange, tangent addition landing in integers on the
+corner (1/5 four times less 1/239 is 28561/28561). The pieces are classical and trivial, and the package is obscure;
+*Reads and Writes* holds it in its §2.
 
-**Boosts: the same package with no total** (HYP) [exact]. The likeness is in the form only: a pair composed by a boost
-is not a relation space (R1692). Velocity addition, (a + b)/(1 + ab), is tangent addition with the sign beside the 1
-flipped. Its weight, dβ/(1 − β²), is unmoved by every boost and rational; boosts multiply the Doppler chart σ = (1 +
-β)/(1 − β) (Bondi's k²), with weight dσ/(2σ); on the chord h = (1 − β)/2, the light-cone share, the weight is 1/(2hv);
-the hyperbola γ² − (γβ)² = 1 is rational by half-slope, its length element the weight; rational velocities compose
-exactly (½ ⊕ ½ = 4/5, σ 3 · 3 = 9). The flat chart is the rapidity, artanh β = ½ ln σ, a logarithm where the turn's is
-an arctangent. The total differs: the light cone is never reached, the weight has no finite total, and no π appears. π
-is the turn's total, set by the closing sign; the boost's space stays open. On one chord, h² + v² (the turn's
-denominator) and 2hv (the boost's) are the two parts of (h + v)² = 1, both weights 2 at the corner. Every piece is
-classical (Varićak 1910, Robb 1911, Bondi 1964, Dirac 1949); the side-by-side is not found stated.
+**Boosts: the same package with no total** (HYP) [exact]. The likeness is in the form only (above, "What is read").
+Velocity addition, (a + b)/(1 + ab), is tangent addition with the sign beside the 1 flipped. Its weight, dβ/(1 − β²), is
+unmoved by every boost and rational; boosts multiply the Doppler chart σ = (1 + β)/(1 − β) (Bondi's k²), with weight
+dσ/(2σ); on the chord h = (1 − β)/2, the light-cone share, the weight is 1/(2hv); the hyperbola γ² − (γβ)² = 1 is
+rational by half-slope, its length element the weight; rational velocities compose exactly (½ ⊕ ½ = 4/5, σ 3 · 3 = 9).
+The flat chart is the rapidity, artanh β = ½ ln σ, a logarithm where the turn's is an arctangent. The total differs: the
+light cone is never reached, the weight has no finite total, and no π appears. π is the turn's total, set by the closing
+sign; the boost's space stays open. On one chord, h² + v² (the turn's denominator) and 2hv (the boost's) are the two
+parts of (h + v)² = 1, both weights 2 at the corner. Every piece is classical (Varićak 1910, Robb 1911, Bondi 1964,
+Dirac 1949); the side-by-side is not found stated.
 
 **Two rotations** (*Reads and Writes*, R1595). A turn is not the same motion for the two vantages. For the DHV a
-rotation adds an angle, θ ↦ θ + a, a shift of the even measure, and it needs V = H declared. For the SHV a turn is
-tangent addition on slopes, a real Möbius map, and it leaves the even turn's map unmoved: z = i goes to
-(i + a)/(1 − i·a) = i for every a, so a turn does not show on the stage and moves only the paint across it. A pick's
-sweep off home is moved as its point z, centre and width together (a = 1 takes 1 + i to −1 + 2i). A plain shift of the
-map, s ↦ s + c, is the other motion: the pivot moved along the line, a new pivot, parallax. In physics the distinction
-is that between turning an instrument, which leaves an isotropic background's statistics unchanged and moves only what
-is laid on it, and translating it, which is parallax and needs a baseline.
+rotation adds an angle, θ ↦ θ + a, a shift of the even measure, and it needs the 1 declared a length (V = H). For the
+SHV a turn is tangent addition on slopes, a real Möbius map, and with both sides of home counted it leaves the even
+turn's map unmoved (the relation space by itself, from h to v, is carried past the horizon): z = i goes to (i + a)/(1 −
+i·a) = i for every a, so a turn does not show on the stage and moves only the paint across it. A pick's sweep off home
+is moved as its point z, centre and width together (a = 1 takes 1 + i to −1 + 2i). A plain shift of the map, s ↦ s + c,
+is the other motion: the pivot moved along the line, a new pivot, parallax. In physics the distinction is that between
+turning an instrument, which leaves an isotropic background's statistics unchanged and moves only what is laid on it,
+and translating it, which is parallax and needs a baseline.
 
 **Why the Cauchy: two routes** (R1573). Either of two properties forces the Cauchy, and neither names a paint, which is
 what makes it a stage: it is set by the standpoint, and whatever arrives is laid over it.
@@ -498,14 +425,16 @@ what makes it a stage: it is set by the standpoint, and whatever arrives is laid
 - *Turning.* The one law on the line that every turn about the standpoint carries into itself is the Cauchy from that
   standpoint: a turn moves the chart by a real Möbius map, and of the spreads over the turn only the even one is unmoved
   by every turn (§6.4.1, "One stage, even from a point").
-- *Stacking.* Let the weight on the line be set by the standpoint's height alone, the weight from height a being the
-  weight from height 1 widened a times, with no other length; let it be the same on both sides of the foot; and let
-  heights stack, the weight from a + b being the weight from b laid over the weight from a (the relay above; CRC's
-  heights added, §6.4.2). Then it is the Cauchy. In transform the three say φ_a(t) = φ(at), φ real, and
+- *Stacking.* Let the weight on the line have a finite total and not all lie at the foot; let it be set by the
+  standpoint's height alone, the weight from height a being the weight from height 1 widened a times, with no other
+  length; let it be the same on both sides of the foot; and let heights stack, the weight from a + b being the weight
+  from b laid over the weight from a (the relay above; CRC's heights added, §6.4.2). Then it is the Cauchy, its scale
+  the height times a constant, which turning fixes at 1. In transform the last three say φ_a(t) = φ(at), φ real, and
   φ(at)·φ(bt) = φ((a + b)t). So φ(t) = φ(t/2)² is never negative, and a zero at t would give zeros at t/2, t/4, …
-  closing in on 0, where φ is 1; so φ has none, and ln φ is continuous. It adds over heights, so ln φ(t) = −γ|t|, and
-  φ = e^(−γ|t|), the standpoint's phasor above at the foot: the symmetric stable law of index 1, and no other. Had the
-  squares of the widths stacked instead, the same steps would give the Gaussian.
+  closing in on 0, where φ is 1; so φ has none, and ln φ is continuous. It adds over heights, so ln φ(t) = −γ|t|, with γ
+  above 0 since the weight is not all at the foot, and φ = e^(−γ|t|), the standpoint's phasor above at the foot: the
+  symmetric stable law of index 1, and no other. Had the squares of the widths stacked instead, the same steps would
+  give the Gaussian.
 
 Each property is itself put in. The weight is a premise, stated two ways, and each statement moves the premise and
 does not remove it (R1686). No data settle it, since whatever a measured stream does is its own paint (R1695; *Reads
@@ -524,68 +453,67 @@ pull meets both:
   it is 2G∫σ(X + as)·ds/(1 + s²), the weight the stage's and the mass the play (§6.4.1). By stacking: above the masses
   the pull satisfies Laplace's equation, so the pull at a + b is the pull at a continued up by b (CRC), and Newton's law
   has no length of its own. A pull is still not a look (§6.4).
-- *A fading line,* by stacking in frequency: independent fadings multiply, so their rates add, and the width is the
-  rate, the height of the line's standpoint (§4.3).
+- *A fading line,* by stacking in frequency: independent fadings multiply, so their rates add, and the line's half-width
+  is the rate at which the amplitude fades, the height of the line's standpoint (§4.3).
 
-A spread whose widths add as squares (a cloud diffusing for a set time, a gas's thermal velocities, an instrument's
-noise) is the Gaussian by the same steps, and it is never the stage: it is laid over one. A measured line's Voigt
-profile is a Lorentzian, paint in the stage's form, with the Gaussian of the atoms' velocities laid over it. One walk
-shows both: a Brownian walker's spread at a set time is Gaussian, and its landing on a line from a height is the
-Cauchy (§4.3), because what adds there is the height.
+A spread that keeps its shape while its widths add as squares (a cloud diffusing for a set time, a gas's thermal
+velocities, an instrument's noise) is the Gaussian by the same steps, and it is never the stage: it is laid over one. A
+measured line's Voigt profile is a Lorentzian, paint in the stage's form, with the Gaussian of the atoms' velocities
+laid over it. One walk shows both: a Brownian walker's spread at a set time is Gaussian, and its landing on a line from
+a height is the Cauchy (§4.3), because what adds there is the height.
 
-**What data can do** (R1573). Where both apply, the stage's account and the textbook's agree (R950), and the agreement
-is a result, each run one that could have failed (R1189). What data tests is the play: that it paints as its route
-says, with the shape fixed beforehand and its width, where it has one, given by an independent number. Five cases have
-been put to it: a line's width against its lifetime (Γτ = 1 on five transitions, §4.3); a tunnel's depth from its
-dip's width (one 16% high and one 21% low, §6.4.4); Born's weight's shape on hand-turned polarizers (§8.4); widths
-adding in pressure (VGT: held, the separate Doppler layer killed); and a pull carried up between two heights (GRH:
-held, its two accuracy bounds killed). The last two are stacking itself (§12.2, §12.3). Sources: the Cauchy carried
-into itself by real Möbius maps, Knight (1976) and McCullagh (1996); the stable laws, Lévy (1925) and Feller (1971,
-ch. VI §1); upward continuation, Blakely (1995). Reading the two routes as what makes the Cauchy a stage, the census
-by route and the sort of what is never the stage are **a reading**. [the proof above, not run; data: §4.3, §6.4.4,
-§8.4, §12.3]
+**What data can do** (R1573). Where both apply, the stage's account and the textbook's agree (R950), each run one that
+the data could have failed (R1189, §12.3). What data tests is the play: that it paints as its route says, with the shape
+fixed beforehand and its width, where it has one, given by an independent number. Five cases have been put to it: a
+line's width against its lifetime (Γτ = 1 on five transitions, §4.3); a tunnel's depth from its dip's width (at Březno,
+one profile 16% high and one 21% low, §6.4.4); Born's weight's shape on hand-turned polarizers (§8.4); widths adding in
+pressure (VGT: held, the separate Doppler layer killed); and a pull carried up between two heights (GRH: held, its two
+accuracy bounds killed). The last two are stacking itself (§12.2, §12.3). Sources: the Cauchy carried into itself by
+real Möbius maps, Knight (1976) and McCullagh (1996); the stable laws, Lévy (1925) and Feller (1971, ch. VI §1); upward
+continuation, Blakely (1995). Reading the two routes as what makes the Cauchy a stage, the census by route and the sort
+of what is never the stage are **a reading**. [the proof above, not run; data: §4.3, §6.4.4, §8.4, §12.3]
 
-**Joining reads.** A read holds no time. Two standpoints held at once, a baseline apart, need nothing kept and
-nothing counted: the distance they give in the baseline's length, an extent, is a continuous ratio of their two
-slopes, 1/(d/B) = 1/s₁ + 1/s₂, and it is reading still. One standpoint moved, or two moments joined, needs the earlier
-look kept, in things, and the step or the tick taken; those are writes, things with a size, and a count laid over them,
-so many steps or so many ticks, is a description. An order, a rate in one's own ticks, a distance in the step, a
-duration in ticks are each unmoved by scaling and held by no single look.
-Each becomes an amount when the step or the tick is given in a unit carried in.
+**Joining reads.** A read holds no time. Two standpoints held at once, a baseline apart, need nothing kept and nothing
+counted: the distance they give in the baseline's length, an *extent*, is a continuous number got from their two slopes,
+1/(d/B) = 1/s₁ + 1/s₂ with the slopes taken off the baseline (§7.1), and it is reading still. One standpoint moved, or
+two moments joined, needs the earlier look kept, in things, and the step or the tick taken; those are writes, things
+with a size, and a count laid over them, so many steps or so many ticks, is a description. An order, a rate in one's own
+ticks, a distance in the step, a duration in ticks are each unmoved by scaling and held by no single look. Each becomes
+an amount when the step or the tick is given in a unit carried in.
 
-**Two geometries.** *The read's geometry* has no V: directions from one standpoint, shares of one thumb, the corner,
-the horizon, the heat, order; joined, it gives extents, still unitless. Scaling the world moves nothing in it.
-*Physical geometry* has V in a unit: lengths, the box with a number line on each axis, the circle stated as x² + y² =
-r². Every figure in it has a size, and scaling the world moves it. Physics is written in the second. The bridge
+**Two geometries.** *The read's geometry* has no V: directions from one standpoint, shares of one thumb, the corner, the
+horizon, the heat, order; joined, it gives extents, still unitless. A change of the units moves nothing in it. *Physical
+geometry* has V in a unit: lengths, the box with a number line on each axis, the circle stated as x² + y² = r². Every
+figure in it has a size, and a change of the units moves its number. Physics is written in the second. The bridge
 between them is a share of the thumb times a breadth carried in.
 
 ## 3. The dictionary
 
 Each row pairs a piece of the read's geometry with what it meets in physics, says which test sorts it, and names what
-must be carried in to state it in amounts. "None" means that no amount is carried in; some of these rows take two
-looks, or two standpoints, held together. A row says that the two share a form. It does not say that the physics' pair
-is a relation space: the rows on energy, rest mass and boosts are pairs composed by a boost, alike in form only
-(R1692); and where a row's physics is a source's spread or a phase's turn, that is the play's paint in the stage's
-form (R1695).
+must be carried in to state it in amounts. Under "carried in", "none" means that no amount is; some of these rows take
+two looks, or two standpoints, held together. Under "sorted by" it means that neither test has anything to part, the row
+being directions or shares alone. A row says that the two share a form. It does not say that the physics' pair is a
+relation space: the rows on energy, rest mass and boosts are alike in form only (§2, "What is read"); and where a row's
+physics is a source's spread or a phase's turn, that is the play's paint in the stage's form (R1695).
 
 | the read's piece | in physics | sorted by | carried in |
 |---|---|---|---|
 | a reading over its own rate, x/ẋ, x = S/d | time to contact, d/u (Lee's τ) | unmoved by scaling; counted in the observer's own ticks | a clock, for seconds |
-| ωτ, a bearing's rate times τ | how close a thing will pass, as a share of its distance | unmoved by scaling and by the clock | none |
+| ωτ, a bearing's rate times τ | how close a thing will pass, as a share of its distance: ωτ/√(1 + (ωτ)²) | unmoved by scaling and by the clock | none |
 | two shares of one circle in the unit E | E² = (pc)² + (mc²)²: β = pc/E, 1/γ = mc²/E | unmoved by scaling | c |
 | a pair's geometric mean, fixed when the pair is multiplied by k and 1/k | rest mass, from E + pc and E − pc | unmoved by a boost | c |
-| the logarithm of a direction's stereographic coordinate | pseudorapidity; a boost along the axis adds the rapidity | none | none |
+| the logarithm of a direction's stereographic coordinate | pseudorapidity; a boost along the axis adds the rapidity, for a massless particle | none | none |
 | a Möbius map of directions | aberration | unmoved by what arrives | none |
 | a weighting of the paint per direction | Doppler shift and beaming | moves with what arrives | a rest frequency, to state a speed |
 | the turn left by joining two reads' maps | the Thomas–Wigner rotation | none: read from directions | none |
-| the form of the heat, 1/(1 + s²) | a Lorentzian line, a phase turning evenly and fading; its width and the decay it answers to | read in frequency or in time | a frequency standard or a clock |
+| the form of the heat, 1/(1 + s²) | a Lorentzian line, a phase turning evenly and fading; its width and the decay it answers to | had in frequency or in time | a frequency standard or a clock |
 | the paint per direction constant; the count of directions a source covers | the radiance theorem; irradiance | scaling moves neither | the source's size, to state 1/d² |
-| the uniform turn aimed outward, laid on a flat receiver | a point source on a plane, the cos³ law | none | the source's power |
+| the uniform turn aimed outward, laid on a flat receiver | a point source on a plane, the cos³ law | none | the source's power and height |
 | a census of directions with no cut on the paint | Ellis and Baldwin's 2 in the count dipole | unmoved by what arrives | none |
-| the reciprocal of a sum of two reads | a triangulated depth | its law unmoved by scaling | the baseline |
+| the reciprocal of a sum of two reads, slopes off the line square to the baseline | a triangulated depth | its law unmoved by scaling | the baseline |
 | the point at twice the angle (the dual hemispherical vantage's, Euclid III.20): height 2hv, foot h² − v² (Born's weight h² its share of the diameter) | the Bloch point; Born's weight; the visibility bound | none | Born's rule |
-| the sum cut of two standpoints' readings, h + v = 1 | hard-ball contact | unmoved by scaling | none |
-| a vector's two components read at one instant (h and v) | a galaxy's ellipticity (e₁, e₂); ground motion north and east | unmoved by averaging | none |
+| two standpoints' readings adding to 1, h + v = 1 | hard-ball contact (§10) | unmoved by scaling | none |
+| two components of one thing, read at one instant (h and v) | a galaxy's ellipticity (e₁, e₂); ground motion north and east | unmoved by scaling | none |
 | dimensionless groups | Buckingham's π groups | unmoved by scaling | the base units |
 
 ## 4. Motion and time
@@ -3227,7 +3155,7 @@ The kinds are §13.1's: N for what each route needs, Q for two questions, # for 
 | The middle on the sphere | the median cap slope √3, algebraic; the mean cosine ½ meets it | the mean polar angle 1 radian, slope tan 1 = 1.557, 10% off | Q | SHS |
 | A share of the sweep or the hemisphere | its heat, the identities (s × 1/s = 1) and the share itself, k/q from its cut (SHR) or in binary from the handover's signs, whatever the total | the share as an angle over the whole, E/(2π) or of π/2, which needs the total declared | N | SHX, SHS, R1592, R1603 |
 | A turn | tangent addition on a held pair or quaternion; exact on integer turns | an angle added; a transcendental call a turn | N | SHX, SHS |
-| A direction held as two shares | the chord h + v = 1, h = 1/(1 + s): no root, no V; the turn's weight on it dh/(h² + v²), rational, median at the corner | the arc h² + v² = 1, a square root a direction, V = H declared; the weight the even angle | N | FRM, R1617 |
+| A direction held as two shares | the chord h + v = 1, h = 1/(1 + s): no root, no V; the turn's weight on it dh/(h² + v²), rational, median at the corner | the arc h² + v² = 1, a square root a direction, the 1 declared a length (V = H); the weight the even angle | N | FRM, R1617 |
 | Where π is paid | once, at a declared total: every coordinate (s, h, t) and the weight rational | in the coordinate at every point: the angle θ = arctan s, transcendental at every nonzero rational slope, the weight flat | N | FRM part D, R1619 |
 | The total itself, evaluated | on the chord, ∫₀¹ dh/(h² + v²), each node a rational evaluation: float64's rounding at n = 20 Gauss–Legendre nodes (12 split at the corner), the error falling by (1 + √2)⁻² a node; in exact rationals Simpson at m⁻⁶, no π, root or float; still a completion (R1639) | the round trip, the hemisphere's arc ∫₋₁¹ dx/√(1 − x²) halved, singular at both ends: 1.4·10⁻² off at n = 40, about 1/n; or π/2 taken as a library constant | N | SWD |
 | The total in space, evaluated | the half-slope chart, 4 dt₁ dt₂/(1 + t²)², or Archimedes' uniform share: no root, no transcendental call; the octant's total a rational 1 times the line's; rounding at 12 to 13 nodes a dimension; the chord h + v + v₂ = 1 pays a root (odd dimensions) and takes 23 | spherical coordinates, sin θ dθ dφ: rounding at 7 nodes a dimension, a transcendental call a node, π in the limits | N; fewer nodes on the DHV's route | OCT |
@@ -3416,13 +3344,13 @@ stated plainly (R1625; Tom: "Withdraw r1616. Dhv has many flaws, let's not prete
   makes each play's geometry the geometry (R1636). [reading]
 - **It reconciles two opposites in one sphere.** Things are discrete, have scale and are held from both hemispheres;
   observation is on a continuous map, has no scale and has one hemisphere (the read itself is discrete, K places;
-  R1707). The DHV holds both by declaring V = H: the read is given a scale (the unit circle, π, totals), things are
-  given a continuum (the angle laid over every point), and the two hemispheres are joined into the sphere held whole.
-  The SHV keeps them apart and joins them only by a bridge that names what it carries in (R1634). Merging stage and
-  play is one case of it. [reading] Its case for itself, in geometry (R1635): one read has no scale, and the SHV
-  builds scale from several reads (parallax, a carried link); the DHV has scale by definition, the radius V = H of one
-  figure held whole, so one figure does what the SHV needs several reads for. The scale is defined, not read, off by
-  V\*/H until a bridge. [reading]
+  R1707). The DHV holds both by declaring the 1 a length (V = H): the read is given a scale (the unit circle, π,
+  totals), things are given a continuum (the angle laid over every point), and the two hemispheres are joined into the
+  sphere held whole. The SHV keeps them apart and joins them only by a bridge that names what it carries in (R1634).
+  Merging stage and play is one case of it. [reading] Its case for itself, in geometry (R1635): one read has no scale,
+  and the SHV builds scale from several reads (parallax, a carried link); the DHV has scale by definition, the radius V
+  = H of one figure held whole, so one figure does what the SHV needs several reads for. The scale is defined, not read,
+  off by V\*/H until a bridge. [reading]
 - **It gives mass a geometry** (R1640, R1641, R1642). The read is the baseline and reads synthesized give scale in thumbs
   with no mass; writes measured directly bypass the read, and that has mass and two hemispheres (the measurement needs the
   mass; a write need not have one, R1463). Mass is a payload's faces summed until they cancel (R1621, R1632), a sum no
@@ -3799,7 +3727,12 @@ The checks and measurements cited are in the repository that holds this paper (r
 written before it was run and its runs recorded as they came out, the killed ones too. The run-by-run record behind *Reads and Writes*' accounts of gravity, the chain of pivots and the completions is
 `papers/reads-and-writes-runs.md` (R1418). By section:
 
-- §2: the one pole and the phasor against five other kernels, `plans/opl-plan.md`, `runs/opl/`; relays, `plans/sum-plan.md`.
+- §1: a continuous read over discrete writes, `plans/cdw-plan.md`, `runs/cdw/`; a shape as a chain of pivots,
+  `plans/chn-plan.md`, `runs/chn/`; a shape rolling, `plans/rll-plan.md`, `runs/rll/`.
+- §2: the one pole and the phasor against five other kernels, `plans/opl-plan.md`, `runs/opl/`; relays,
+  `plans/sum-plan.md`; the four ways to fill the 1, `plans/frm-plan.md`, `runs/frm/`; boosts beside the turn,
+  `plans/hyp-plan.md`, `runs/hyp/`; widths adding in pressure, `plans/vgt-plan.md`, `runs/vgt/`; a pull measured at two
+  heights, `plans/grh-plan.md`, `runs/grh/`.
 - §4: motion from reads and special relativity in shares, `plans/mot-plan.md`, `runs/mot/`; E² = (pc)² + (mc²)²,
   `plans/emc-plan.md`, `runs/emc/`; time and the standpoint, `plans/tim-plan.md`, `runs/tim/`; the clock (the heat
   trail, Bondi's two clocks, an orbit's own clock), `plans/clk-plan.md`, `runs/clk/`.
@@ -3816,7 +3749,9 @@ written before it was run and its runs recorded as they came out, the killed one
   one share elsewhere, `plans/isx-plan.md`, `plans/prx-plan.md`, `plans/rwx-plan.md`, `plans/bls-plan.md`,
   `plans/abr-plan.md`.
 - §6.4: the read–write tick bounded by measured orbits (Mercury's perihelion, the double pulsar, late reads against
-  the ephemerides), `plans/tck-plan.md`, `runs/tck/`.
+  the ephemerides), `plans/tck-plan.md`, `runs/tck/`; gravity as a read–write cycle, `plans/rwc-plan.md`, `runs/rwc/`;
+  one Cauchy reading another, `plans/crc-plan.md`, `runs/crc/`.
+- §6.6: Rutherford's scattering in half-slopes, `plans/rut-plan.md`, `runs/rut/`.
 - §7: parallax as a sum of reads, `plans/pxs-plan.md`, `runs/pxs/`, after `plans/tri-plan.md`; parallax from the corner,
   `plans/pxc-plan.md`, `runs/pxc/`; the ladder, `plans/lth-plan.md`, `plans/ltr-plan.md`; many standpoints,
   `plans/stc-plan.md`, `runs/stc/`.
@@ -3829,7 +3764,7 @@ written before it was run and its runs recorded as they came out, the killed one
   `plans/wvd-plan.md`, `runs/wvd/`; the plane's two laws, `plans/pfl-plan.md`, `runs/pfl/`; Berry's phase as the share,
   `plans/bwl-plan.md`, `runs/bwl/`; a resonance's width, `plans/phr-plan.md`; Faraday rotation, `plans/frd-plan.md`.
 - §12.3 and §13: the chord in space, `plans/oct-plan.md`, `runs/oct/`.
-- §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`; h and v in a tide and in the pole, `plans/kdt-plan.md`, `plans/kdt2-plan.md`, `runs/kdt/`; buckets and one turn seen twice, `plans/bkt-plan.md`, `runs/bkt/`; a read in bits, `plans/bit-plan.md`, `runs/bit/`; one bit a cycle in a loop,
+- §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`; which even weight a measured ratio carries, `plans/fwd-plan.md`, `runs/fwd/`; h and v in a tide and in the pole, `plans/kdt-plan.md`, `plans/kdt2-plan.md`, `runs/kdt/`; buckets and one turn seen twice, `plans/bkt-plan.md`, `runs/bkt/`; a read in bits, `plans/bit-plan.md`, `runs/bit/`; one bit a cycle in a loop,
   `plans/btl-plan.md`, `runs/btl/`; K slots a cycle, `plans/btl2-plan.md`, `runs/btl2/`; a gear in the write, `plans/btl3-plan.md`, `runs/btl3/`; the fairer race, `plans/btl4-plan.md`, `runs/btl4/`; K and memory matched, `plans/btl5-plan.md`, `runs/btl5/`. The bit's own cycle: `plans/cbu-plan.md`, `runs/cbu/`; uniqueness and the tie, `plans/cbu2-plan.md`, `runs/cbu2/`; the corner's turn and the reader's depth, `plans/cbu3-plan.md`, `runs/cbu3/`; the next read and the last write, `plans/cbu4-plan.md`, `runs/cbu4/`; bytes and the arithmetic of slopes, `plans/cbu5-plan.md`, `runs/cbu5/`; the number system's shape and what needs a root, `plans/cbu6-plan.md`, `runs/cbu6/`; a word on the plane, `plans/cbu7-plan.md`, `runs/cbu7/`; the Cauchy as a number system, `plans/cns-plan.md`, `runs/cns/`.
 - §10: pool from inside, `plans/pol-plan.md`, `plans/por-plan.md`; the engines' tower, `plans/pex-plan.md`, `plans/pta-plan.md`,
   `plans/mja-plan.md`, the engine `pool-engine.js`; cooling, `plans/mrb-plan.md`; the face from home, `plans/cfh-plan.md`.

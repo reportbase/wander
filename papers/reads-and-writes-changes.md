@@ -1,10 +1,11 @@
 # Reads and Writes: what changed, and when
 
 The dated notes that stood at the front of *Reads and Writes* (`papers/reads-and-writes.md`) until 22 December 2026,
-moved here word for word (Tom: "Move the change notes"). Oldest first; a new one goes at the end. "The line above" and
-"the lines above" mean the notes in this file. Section numbers and words are those of each note's own day: a section
-may since have moved or been reworded, and the paper is what stands. The rulings are in
-`papers/serial-parallel-nowhere.md`.
+moved here word for word (Tom: "Move the change notes"). Oldest first; a new one goes at the end of them, above the last
+part, which holds the notes of *Reads and Writes in Physics* (`papers/reads-and-writes-physics.md`) and has been here
+since 27 December 2026 (R1901). "The line above" and "the lines above" mean the notes in this file. Section numbers and
+words are those of each note's own day: a section may since have moved or been reworded, and the paper is what stands.
+The rulings are in `papers/serial-parallel-nowhere.md`.
 
 *19 December 2026: §5 gains the handover's guarantee (HOV, UNQ) and the cycle closed with no ledger (Tom: "yes, write it
 into the paper").*
@@ -1992,3 +1993,134 @@ correct section 5"; R1899; `plans/growing-body.md`). §15a has a last passage, "
 two questions" no longer says that what does the weighing of a record in the world was not found, and "An answer that
 leans" says that a step that shrinks as one over the act needs no count kept. New claim C5.83 and two references. No
 premise is moved.*
+
+## *Reads and Writes in Physics*
+
+The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
+Tom: "yes, make the repairs and record both wordings"). The order is the one they stood in, so the first draft's note of
+8 November is the last of them. "The lines above" and "this paper" are the physics paper's. Section numbers and words
+are those of each note's own day, and some of what they say has since been ruled otherwise: the paper is what stands. A
+new note on the physics paper goes at the end.
+
+*What is new (R1530): nothing in physics. This paper restates known physics sorted by what a standpoint can read; its
+[classical] marks say so case by case, and "no new physics" is not repeated in the body. The one new physical claim in
+the corpus, Ω_m = 1/π (§12.2), is a registered prediction whose derivation is not accepted. What is ours is the
+sorting, and the separation §13 collects.*
+
+*Since R1612 (9 December 2026; Tom: "So the paper started out asking the question of where shv and dhv overlap, but now
+turns to the more interesting question about where they don't.", then "Yes, proceed"): the reproductions are the baseline,
+and the finding is where the two vantages part, by what each needs (R1606). §13 collects it; every seam found so far is
+a difference in what is needed, or two different questions, never a different number for the same question.*
+
+*Since R1633–R1636 (12 December 2026; Tom: "update physics paper"): the read has a pivot and a picked point, nothing
+more, and the relation space the thumb sets up has its total as a proper integral on the chord (both ends reached, no
+∞ declared), a completion, the one chart-free number, named π/2 in the angle's chart (R1639; the abstract, §1.3, §2,
+§6.4's table, §13); the DHV reconciles discrete, scaled things with scale-free observation on a continuous map by V =
+H, its scale by definition where the SHV builds scale from several reads (the abstract, §13); the stage has one
+geometry and each play its own (the abstract, §13).*
+
+*Since R1701–R1702 (20 December 2026; Tom: "update the papers and essays"): nothing picks a point; the single vantage
+forces the selected point (R1703), and "the thumb" is the gap it leaves (§2's read); the capacity, the thumb and the
+map come as one package, none first, K no longer set after the thumb (§13). No number changes.*
+
+*Since R1530: Reads and Writes' classical physics moved here and folded into its sections (R1531, R1532: light §6.1 and
+§6.5, gravity §6.4, cases in data §4.4, §4.5, §5.2, §8.6); a Regge hinge in half-slopes, two and three dimensions
+(§5.4; R1533, R1534); the Bell correlation's shape on hand-turned scans (§8.4; R1535); the read as the
+heat map, synchronous and combinational (§2; R1539–R1542); real against complex amplitudes (§8.1; R1548); a weak-value
+test that failed (§11; R1549); arctan replaced by slopes in quantum mechanics (§8.1; R1552); entanglement as the heat per ratio
+(§8.4; R1555–R1557); heat and paint in quantum mechanics, only ρ met (§8.1, §8.4; R1558, R1559);
+one stage under a look, a pull and a measurement, the paint the play (abstract, §8.1; R1560); the inverse square's form
+as Born's weight's far side, in the slope (§8.1; R1561); the stage one law on a line and a pair on a plane,
+plain and faced, the phase as a face (abstract, §8.1; R1564); a Berry-phase test that failed at the tilt as stated
+(§5, §8.5, §11; R1567), on a loop measured apart from its phase passed only on wide errors (§5, §8.5, §11; R1568), and
+on light's loop set by a stage failed point by point, its mean and its hemisphere met (§5, §8.5, §11; R1569), and on
+nuclear spins passed where the purity was varied and failed where a cone's tilt was (§5, §8.5, §11; R1570); why the
+stage is the Cauchy, by two routes that name no paint, and what is never the stage (abstract, §2; R1573).*
+
+*Since 22 December 2026 (Tom: "Check physics paper", then "Fix those first"): put right against* Reads and Writes*. A
+read is one discrete act of K places, and what is continuous is its map (R1707), so §1.1's table sorts what is met and
+not the acts; §2 opens with relation space and K, and says that the stage's weight is a premise no data settle
+(R1695); what a line, a pull, the bursts or the primes do is their own paint; no thing reads (R1679); energy with
+momentum, and two detectors, are not relation spaces (R1692); and the two vantages need not agree (R1710). Wrong facts
+put right: S2's mass, Galileo's law of fall, the Doppler factor squared of a p–Pb frame, the bias named for Lutz and
+Kelker, the depths at Březno. The small items were put right on 24 December (`plans/physics-paper-check.md`). The
+letters stay h, v, H and V, and the corner is* Reads and Writes*'s nexus (R1722, R1725).*
+
+*Since R1839 (25 December 2026): a qubit's h and v are its two amplitudes with the phase between them held, a ring for
+each phase; how one state stands to one other is one number, and all of them together take two (§8.1, §8.3, §8.5,
+§13.3). No number changes.*
+
+*Start here (R1440): the dual hemispherical vantage is the mean, what a history of writes can carry (a sum and a
+count); the single hemispherical vantage is the median, what one moment can compute (the read's heat, its median at
+the corner, no mean). A read holds no history, so a write made from the present can depart from the average. This is a
+correspondence between the two vantages and the two statistics, not a law of statistics: a present set of amounts can
+be averaged (a pull's payload at a place, §6.4.2), and the median of a history needs more than its mean. It is the way
+into the read–write cycle of* Reads and Writes *(its §5); what it says of the world-of-cycles hypothesis, a separate
+one, is essay 37's (R1745).*
+
+*A first full draft (8 November 2026), from the outline in `plans/phy-outline.md`. Its geometry is* Reads and
+Writes*'s (`papers/reads-and-writes.md`), and where the two differ that paper stands. A read uses no trigonometry
+(*Reads and Writes* §7): where this paper writes an angle or a trigonometric function it speaks from the dual
+hemispherical vantage (DHV, which declares V = H and so has the unit circle the functions are defined on, R1577,
+R1579; informally, a blueprint: classical geometry's view from no standpoint, set beside the read for comparison); a
+read's own results are rational in the slope s = v/h. Since 10 November 2026 it follows that paper as rewritten on SPN
+R788: what scaling leaves unmoved is a read if one standpoint holds it and an extent if it needs two, and only an
+amount in a unit carried in is a write. Since 12 November (R896) the sorting is by two properties, continuous or
+discrete, moved by scaling or not: a read is continuous and unmoved (that day's wording: since R1707 a read is one
+discrete act on a continuous map); a write is discrete and moved, a bounded thing with a size or an amount put down in
+a unit; a count is discrete and unmoved, a description laid over writes; and an extent, a distance in thumbs, is had
+by two looks held together (reading) or counted out (a count). Its physics comes from the working record,
+`papers/physics.md`, and from the plans and runs it names; a new physics result goes into the record first and is
+carried out to this paper. Since 30 November (R1336) it carries R1325–R1334 where they touch physics: contact as a sum
+against the circle's squares (§10), the face that one standpoint cannot read (§10), a law as a synthesis and the
+continuous or discrete question by who holds the whole (§1.1). Since R1340 it named the organizer; since R1350
+(R1343–R1348 carried in) it names instead the ways a sweep is synthesized into larger shapes (§1.1), the stage's order
+(the Cauchy, the inverse square, gravity; §6.1, §6.4), and a write's read in all directions (§6.1, §6.4). Since 2
+December (R1394; R1387–R1392 carried in) a shape is a chain of pivots with a unit circle at each (§1.1), and parallax
+is its smallest case, a read, a link and a read (§7.1, §7.3). Since R1407 (R1398–R1405 carried in) §1.1 adds that a
+shape is not held to one hemisphere, that each pivot is where an SHV stands, its whole turn read from one link behind,
+and the traverse's backsight and angular closure as the physical instance. Since R1416 (R1409–R1414 carried in) §1.1
+adds rolling contact (the ground picking the next pivot, the hull's corners), a room swept from one pivot with many
+traces (an open path needing no closure) and parallax as the change of the pivot (§7.1). Since R1420 (R1418 carried
+in) a pull is said to be not a look, a read with no face (the abstract, §6.4), and the run-by-run record behind *Reads
+and Writes* is named in Code and data (`papers/reads-and-writes-runs.md`). Since R1422 (R1421 carried in) an amount in
+a unit is bookkeeping about a write, never a write, whatever the R788 and R896 lines above say of their day; the body
+already says so (§1.1). Since R1430 (R1423–R1428 carried in) §1.1 says the pivot's move is the write, its size the
+only scale; a shape's irregularity is what one pivot cannot see and a moved pivot reveals, the DHV holding any shape
+whole as positions in one frame, as a plotted traverse does; and the read–write cycle collapses to one read on the
+stage (the relay) and does not close in the play (RWC). Since R1433 (R1431 carried in) §1.1 adds that from a
+standpoint the shape is drawn forward, its limit the stations ahead, not the hemisphere behind, and the rolled frame
+of a room swept is said as holonomy, the classical laws of eye movement taken out (R1426). Since R1632 the read is the
+stage to various plays and a pull reads of a payload whose faces cancel (R1774); there is no write without a read, and
+a facing is every way the vertical and the horizontal relate (the DHV's quarter turn, R1637), its two halves s and 1/s.
+Since R1500 (R1498 carried in) a clock is a synthesis that bridges the continuous and the discrete, the read's own the
+heat trail of sweeps, the coordinate time the completed one (§4.1); Bondi's two clocks read a corner and a mean
+(§5.1); an orbit's own clock keeps its shape and parts from seconds (§6.4). Since R1510 (R1508–R1510 carried in) one
+pick from a pivot sets a sphere and a flat screen at once, each the other's inversion in the thumb's ball (§6.2,
+§8.1). Since R1511 the screen's Cauchy is the single vantage's and the sphere held whole the dual vantage's, the
+sphere through the standpoint reached by one read but not closed or even (§6.2). Since R1512 the thumb's sphere about
+the standpoint divided by x² is the read's Cauchy, projected from the standpoint measure for measure (§6.1, §6.2).
+Since R1513 the Cauchy comes with the pick and the sphere is inferred, with π (§6.2); since R1514 one read gives a
+direction, two a distance, three a curvature (§7.1). Since R1527 (R1524–R1525 carried in) no π and no limit enters a
+read, the 2/π that normalizes the heat and every total being the DHV's, and once V is known by a bridge (§1.3) π and
+limits are the right tools, to the bridge's precision (§1.3, §2). Since R1583 (R1577–R1580 carried in) each vantage
+rests on a declaration, the DHV's V = H (the unit circle, trigonometry) and the read's thumb declared the median (the
+near field in proportion, the far field in ratios); a bridge replaces a declaration with an amount, and only a
+completed shape held whole declares nothing (§1.3, §2).*
+
+*27 December 2026: the opening and §1 to §3 read cold, 47 repairs made and R1901 and R1902 recorded (Tom, asked whether
+to make them and record both wordings: "yes, make the repairs and record both wordings"; `plans/physics-cold-1.md`). The
+front matter is three paragraphs, what is new, letters and words, and how the paper is kept, and its history is here.
+The first test is a change of the units, each base unit by a factor of its own, and no longer "scale the world": a mass
+and a lifetime are amounts by it, and a count of ticks moves only when the world is changed. Conditions put back: a mass
+at rest for the moment, for the pull seven times as far off as the look; three outcomes with real amplitudes and two
+with complex ones; a spread that keeps its shape, for the Gaussian; a finite total not all at the foot, for the stacking
+proof, whose scale is a constant that turning fixes at 1; both signs counted, and every direction in front alike, for
+the plane's law; both sides of home, for the turn that leaves the map as it was; the arc's shares, for hv; the density
+per ln s, whose gradient and not the heat's is zero at the corner; four charts, for the only transcendental coordinate;
+a massless particle, for the rapidity added; and the flux, for Fresnel's amplitudes. An extent is a number got from two
+slopes, and not their ratio. What the DHV declares is that the 1 is a length, written V = H; the declaration brings the
+2/π and a bridge the size; V\* is the true breadth in all these sections. A read tells the writes from a continuum by a
+ripple under half a percent at one spacing, where the paper had "cannot tell". What was told three to six times is told
+once in full, in §1.3 or §2. The dictionary says what "none" means, and eleven runs have their line in "Code and data".
+No result, number or figure of the paper's runs is changed.*

@@ -10644,6 +10644,34 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1902** (27 Dec 2026; Tom, of the wording offered, asked whether to make the 47 repairs to the physics paper's
+  opening and §1 to §3 and record both wordings: "yes, make the repairs and record both wordings"). **The first test,
+  in physics, is a change of the units, each base unit by a factor of its own. A quantity whose number moves is an
+  amount. One that no such factor moves can be a read, or by two together an extent, where it is continuous, and is a
+  count where it is discrete. Where only lengths are met this is the same as making the whole world larger, the
+  observer with it, and *Reads and Writes* says it so: scaling. Where a law has an amount in it the two part. Change
+  the second and a bounce takes the same ticks. Make the ball and its height four times as large, under the same pull,
+  and it takes twice as many.** Refines R788 and R896 for physics, where "moved by scaling" means moved by a change of
+  the units. Found when the physics paper was read cold (`plans/physics-cold-1.md`, T2): it said "scale the world,
+  every length multiplied by one factor" and named the test Bridgman's and Buckingham's, whose test is the change of
+  units; with the lengths alone multiplied, a mass in kilograms, a lifetime in seconds and a rest frequency do not
+  move, and the paper calls all three amounts (`runs/physics-cold/first.py`, part 13). The same reading found the
+  paper saying that a count of ticks is unmoved by scaling and that a larger ball takes twice as many, both right, of
+  the two changes. The test is needed for a read and is not enough: π and a Reynolds number are moved by nothing, and
+  neither is a read. In geometry nothing changes. Classical (Buckingham 1914; Bridgman 1922). No premise moves. No new
+  number (R1698).
+- **R1901** (27 Dec 2026; Tom, of the wording offered, asked whether to make the 47 repairs to the physics paper's
+  opening and §1 to §3 and record both wordings: "yes, make the repairs and record both wordings"). **What stands
+  before the physics paper's abstract is what is new, what its letters and words mean, and how it is kept, about a
+  third of a page, and none of its history. The history is at the end of `papers/reads-and-writes-changes.md`, word
+  for word, and a new note on that paper goes there. "Start here", the dual vantage as the mean and the single as the
+  median, goes out of the opening; what it says stands in §13, among the seams.** On R1235 and R1489. Changes the last
+  act of R1440, which put that line at the paper's head; R1605, five days later, says never to make that split an axis
+  of its own. Found when the paper was read cold (`plans/physics-cold-1.md`, T1): 107 lines of history stood before
+  the abstract, longer than the abstract, some of it since ruled otherwise (a read as the heat map, R1881; a facing as
+  every way the two relate, R1744; the thumb declared the median, R1885), and nowhere there that the paper's one
+  prediction, Ω_m = 1/π, is 4.3 of the best data's errors off, past the 3 at which it is given up (§12.2). The opening
+  now says so. No claim changes. No new number (R1698).
 - **R1899** (27 Dec 2026; Tom, asked whether to record the growing body as a ruling, add it to section 15a and correct
   section 5: "yes, record the ruling and correct section 5"). **A record can be weighed without being kept. For a
   thing that holds still, home and its last step tell it as closely as the whole record, if a step s is followed by
@@ -14412,6 +14440,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1901 and R1902 recorded, and the physics paper's first 47 repairs made** (27 Dec 2026; Tom, asked whether to make
+  them and record both wordings: "yes, make the repairs and record both wordings"; `plans/physics-cold-1.md`). *Reads
+  and Writes in Physics*, its opening and §1 to §3: three paragraphs stand before the abstract and the 105 lines of
+  history are in `papers/reads-and-writes-changes.md`; the first test is a change of the units. Twenty-three sentences
+  have the condition or the word they had lost, fifteen agree with the line they were against, six can be followed,
+  and what was told three to six times is told once in full. "Code and data" has a line for eleven more runs. §13.2
+  and §13.4 have R1766's words in two places. Both rules files. No run was made, and no run's figure is changed. No
+  premise moves; no new number.
 - **The physics paper read cold, its opening and §1 to §3** (27 Dec 2026; Tom: "yes, read the physics paper cold";
   `plans/physics-cold-1.md`, `runs/physics-cold/first.py`; no ruling). *Reads and Writes in Physics*, lines 1 to 590,
   read by a Claude new to it and by the one that keeps the paper; the paper not changed, and the rest to follow a part

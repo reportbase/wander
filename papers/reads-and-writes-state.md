@@ -32,7 +32,8 @@ request is merged without asking (CLAUDE.md):
    was checked, what to say and never say, and the rulings it refines; `CLAUDE.md` in a line or two (about 350
    characters), what holds and what to say and never say. An older rule it changes is marked in both.
 3. **SPN**: the ruling's entry after the last one, and a "R1234 recorded" bullet after the last such bullet.
-4. **`papers/reads-and-writes-changes.md`**: a dated italic line at the end.
+4. **`papers/reads-and-writes-changes.md`**: a dated italic line at the end of the paper's own notes, above the physics
+   paper's part.
 5. **`docs/files.md`**: an entry for each new file, before the newest entry.
 6. **The plan** in `plans/` the work came from: a section for the ruling.
 7. **This page**, where the ruling moves a premise, a limit or an open item; then
