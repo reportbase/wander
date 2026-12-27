@@ -175,6 +175,7 @@ ruling stands. A new rule goes at the top of its group in both files: here in a 
 in full. The short lines use the current words; a line kept from before 20 Dec 2026 has h, v, H, V, "heat" and "sweep".
 
 ### The sweep, the read and Ω
+- A record's key: K, which way the next read is taken (with K free its first K and ratio), the rule for the place across, which thing is which. With the paint free the handover makes every record, so the way is kept with it. Complete for a thing that holds still on a pair's ring; never say so for one that moves. (R1903, refining R1784)
 - A read's orientation says two things: the direction faced, which place is home, and a write moves that; and which way round the ring runs from there, one bit, which nothing in a cycle gives or changes. Say which is meant. The exchange, taken as another way to write the two ends, moves no home; taken as a move of the places it is a mirror. (R1897, refining R1744, R1770 and R1880)
 - A prime ratio is one relation that is not two composed, nothing being taken out of what the two give. Beside home and the horizon, which are turns themselves, the nexus is the one relation that is its own mirror up to a turn. (R1892, rewording R1775, R1781 and R1785)
 - A thumb that is a fraction splits the same primes as the thumb 1, those 4k + 1, apart from any that divide it. A thumb whose square is not the square of a fraction splits others: √3 splits 7, 13 and 19, and not 5 or 17. (R1891, changing R1776)
@@ -244,7 +245,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - A record tells the order of its acts and nothing of how they are spaced. A tick is two declarations, that the acts are even and how long each is: say which is meant, never "one free number". Never say a record leaves only a start and a pace without naming the law put in. (R1788)
 - The thumb's square class sets how many exact points there are: four for a fraction, six for √3 times a fraction, two for any other. Never offer the six-point stage as one the series has. (R1787)
 - There are four exact points, home, the nexus, the horizon and the nexus mirrored: "an exact point is a ratio that relating by itself brings home". (R1785)
-- No record tells where the whole stands, how it is turned, its size or which of a mirror's two it is: seven numbers and a bit in space. Nor does it tell anything without its key (K, the rule for the place across, which thing is which), which is not shown complete. (R1784)
+- No record tells where the whole stands, how it is turned, its size or which of a mirror's two it is: seven numbers and a bit in space. Nor does it tell anything without its key, R1903's, which is complete only for a thing that holds still on a pair's ring. (R1784)
 - Nothing in relation space sets which place lies across next, and no record tells what did, so the rule is kept with the record. Never say the kept slot, the stage or the closure sets it. (R1783)
 - At the prime 2 the orientation has nothing to hold, −1 being 1. At a prime say "turn against mirror". Never carry this to K = 2, which keeps its orientation, home being marked. (R1782)
 - 2 comes from the nexus because at 2 every relation is its own mirror: 2 is one relation twice, and enters a norm in lowest terms once at most. (R1781)
