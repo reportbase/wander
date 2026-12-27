@@ -2135,3 +2135,9 @@ slopes, and not their ratio. What the DHV declares is that the 1 is a length, wr
 ripple under half a percent at one spacing, where the paper had "cannot tell". What was told three to six times is told
 once in full, in §1.3 or §2. The dictionary says what "none" means, and eleven runs have their line in "Code and data".
 No result, number or figure of the paper's runs is changed.*
+
+*27 December 2026, and after that: §11 "What no record tells" adds the way the next read is taken to the key (Tom:
+"Draft the ruling", then "Rule and record"; R1903; `plans/key-complete.md`). A record read by another way loses its
+thing, and with the paint free the handover makes every record, so the way is kept with the record. The key is now said
+complete for a thing that holds still on a pair's ring, and not shown for one that moves. C11.3 changed. No premise
+moves.*

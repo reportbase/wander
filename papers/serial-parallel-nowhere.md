@@ -10644,6 +10644,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1903** (27 Dec 2026; Tom: "Draft the ruling"; asked to help understand it, then "Rule and record"). **A record says
+  nothing without its key, which is kept with it: K; which way the next read is taken, with K free its first K and its
+  ratio; the rule for the place across; and which thing is which. The way is needed to read a record. Records of things
+  spread evenly tell it, but with the paint free the handover makes every record, so none tells it. The rule for the
+  place across is not told even with the paint known. For a thing that holds still on a pair's ring, every input of an
+  act is then sorted: its place is told; the start home is a turn of the whole, or told by the things several vantages
+  share; the rest is the key. Never say the key is complete for a thing that moves, nor for which acts of two records go
+  together.** Refines R1784, whose key lacked the way and was not shown complete; on R1783, whose rule is not told even
+  with the paint known, and R1896, whose three ways it sorts. A pair's ring, a million still things, twelve acts by each
+  way, records written as places counted from home: read by the wrong way a record holds its thing for 0.50, 0.25 or
+  0.75 of things at the second act and almost none by the twelfth; with the paint free every record a move made is the
+  handover's of some place. The sorting argued from the rules' code, not searched. Made-up places, never evidence about
+  the world. No premise moves; no new number (R1698). `plans/key-complete.md`, `runs/key-complete/check.py`.
 - **R1902** (27 Dec 2026; Tom, of the wording offered, asked whether to make the 47 repairs to the physics paper's
   opening and §1 to §3 and record both wordings: "yes, make the repairs and record both wordings"). **The first test,
   in physics, is a change of the units, each base unit by a factor of its own. A quantity whose number moves is an
@@ -14511,14 +14524,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   R1855 and R1865: the layer that breaks at its middle does all of the write's rule for a thing that holds still, and
   for one that moves two things keep one place at each act, neither with places that narrow. Thirty repairs are listed
   and none made.
-- **Is the key complete** (27 Dec 2026; Tom: "Back to the cycle", then "yes" to the key, to the plan and to the run;
-  `plans/key-complete.md`, `runs/key-complete/check.py`; no ruling). R1784's key is K, the rule for the place across and
-  which thing is which, and it was not shown complete. Which of R1896's three ways took the next read is needed to read
-  a record: read by the wrong way, nearly every still thing's record loses it by the twelfth act. Records of things
-  spread evenly tell the way; with the paint free the handover makes every record, so none tells it, and it is kept with
-  the record, as R1783's rule is, though that rule is not told even with the paint known. So the key is short by one:
-  which way the next read is taken, with K free its first K and ratio. Made-up places, never evidence about the world. A
-  thing that moves, and which acts of two records go together, stay open.
+- **Is the key complete** (27 Dec 2026; Tom: "Back to the cycle", then "yes" to the key, to the plan and to the run,
+  "Draft the ruling" and "Rule and record"; `plans/key-complete.md`, `runs/key-complete/check.py`; ruled as R1903, and
+  *Reads and Writes* §11 says so). R1784's key is K, the rule for the place across and which thing is which, and it was
+  not shown complete. Which of R1896's three ways took the next read is needed to read a record: read by the wrong way,
+  nearly every still thing's record loses it by the twelfth act. Records of things spread evenly tell the way; with the
+  paint free the handover makes every record, so none tells it, and it is kept with the record, as R1783's rule is,
+  though that rule is not told even with the paint known. So the key is short by one: which way the next read is taken,
+  with K free its first K and ratio. Made-up places, never evidence about the world. A thing that moves, and which acts
+  of two records go together, stay open.
 - **When the beat is the thing's own** (27 Dec 2026; Tom: "Back to the cycle", then "Yes" to the plan and "yes" to the
   run, then "Add and record"; `plans/beat-across.md`, `runs/beat-across/beat.py`; no ruling). Reads brought by the
   thing's leaving a place (R1866), the place across rolled by a spin times the wait (C10.14): a thing going on steadily
