@@ -1,0 +1,54 @@
+
+[1] where a row of N masses parts from its smear: one number, or one for each layout?
+    ACT's own            K =   4.8072 N
+    deeper               K =   6.6406 N
+    read from higher     K =   2.5319 N
+    short                K =   5.1005 N
+    far end on the left  K =  11.1187 N
+    long                 K =  38.3257 N
+    for a real x, |x/sinh x - 1| at x = 1, 5, 20: 0.149082, 0.932617, 1.000000, never 1
+
+[2] a weight the exchange leaves alone, with a mean: ln s spread as a bell about 0
+    w(1/s)/s^2 over w(s) at s = 0.3, 2, 7: 1.000000000000, 1.000000000000, 1.000000000000
+    its median 1, its mean 1.6487
+    with any density at home, the far side falls as that density over s^2, and then there is no mean
+
+[3] three bits at 0.1757 bits a read
+    3/0.1757 = 17.07 reads, so 18 and not 17
+
+[4] an edge of M slots under the K-fold: does it come back?
+    K =  2, M = 7: edges back after 3 passes (6 of them); never back 7
+    K =  2, M = 6: edges back after 2 passes (2 of them); never back 9
+    K = 10, M = 7: edges back after 6 passes (6 of them); never back 7
+    K =  3, M = 8: edges back after 1 passes (1 of them), 2 passes (6 of them), 4 passes (8 of them); never back 0
+
+[5] laws the handover h = (s - 1/s)/2 keeps besides the Cauchy, with no density
+    h(1/sqrt 3) = -0.577350 and h(-1/sqrt 3) = 0.577350: half at each stays so for ever, and is no Cauchy
+
+[6] slopes that are fractions, with a share of the turn that is a fraction too
+    0 has the share 0 and 1 has the share 1/2; Niven's theorem allows no other but the horizon
+
+[7] the lean of a ratio of two totals of d squares, F(d, d), from the Cauchy, in bits
+    d = 1: four slots 0.1558, 256 slots 0.4984, no slots 0.5431
+    d = 2: four slots 0.0213, 256 slots 0.0323, no slots 0.0323
+    d = 3: four slots 0.0004, 256 slots 0.0167, no slots 0.0169
+    d = 4: four slots 0.0213, 256 slots 0.0743, no slots 0.0744
+
+[8] the primes below 100 that divide some a^2 + t^2, for a thumb t; those dividing t^2 left out
+    t = 1       5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97
+    t = 2       5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97
+    t = 3       5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97
+    t = root 3  7, 13, 19, 31, 37, 43, 61, 67, 73, 79, 97
+    t = root 2  3, 11, 17, 19, 41, 43, 59, 67, 73, 83, 89, 97
+
+[9] two relations in lowest terms, neither an exact point, that give a prime's ratio
+    1/3 and 1/7 give (20, 10), norm 500; with 10 taken out (2, 1), norm 5
+    2/3 and -1/8 give (26, 13), norm 845; with 13 taken out (2, 1), norm 5
+
+[10] where a relation of three members carries the legs, turning v to q v q*
+    (1/2; 1/2, 1/2, 1/2): a to (0, 1, 0); b to (0, 0, 1); c to (1, 0, 0)
+    (1; 1, 1, 0): a to (1/3, 2/3, -2/3); b to (2/3, 1/3, 2/3); c to (2/3, -2/3, -1/3)
+
+[11] the product of the densities along the handover's orbit, against U^2(1 + u^2)/(L^2 u^2(1 + U^2)), L = 256
+    U the last place read from  0.247161 against 0.955192
+    U one step past it          0.955192 against 0.955192
