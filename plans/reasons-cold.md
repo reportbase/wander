@@ -5,8 +5,10 @@ section 2 cold"). *Reads and Writes*, §2, the passages of R1904, R1906, R1907, 
 after #2315 (5dee0c46). A Claude that had not seen the work read the first page and then §2 from line 868 to 1389. I
 read them too, and neither saw the other's list first. Each point was then checked in the paper, in the plans or by
 calculation (`runs/reasons-cold/check.py`, its parts named in brackets). Line numbers are the paper's as it stood. Two
-points are for Tom to settle, with a wording drafted for each. The other 18 are repairs. Nothing is changed yet, and
-the first page is not touched by any of them.
+points are for Tom to settle, with a wording drafted for each. The other 18 are repairs. All of it was made in the
+paper the same day (R1918; Tom, asked whether to settle both points of the cold reading as worded, put the six
+passages together and make the 18 repairs: "yes, settle both and make the 18 repairs"), and the first page is not
+touched.
 
 No result falls. The mathematics of the six holds, with three steps to mend (3, 4 and 5). What is wrong is how they
 stand to each other: they lean on one another in a ring, and the last says it puts in less than it does.

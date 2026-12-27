@@ -2,7 +2,8 @@
 
 *27 December 2026 (Claude; Tom, asked whether to work out whether one sentence can stand for all that is put in for
 the read: "yes, work out the one sentence"). `runs/one-sentence/check.py`, two seconds. Exact mathematics and an
-argument, so no predictions were written. Ruled the same day, R1916, and in §2, "One sentence for most of it".*
+argument, so no predictions were written. Ruled the same day, R1916, and in §2, "One sentence for most of it". Since
+R1918, the same day, five things stand beside it and not three (`plans/reasons-cold.md`).*
 
 **The answer.** One sentence stands for most of it, and three things stay outside.
 

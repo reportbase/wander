@@ -863,11 +863,12 @@ premise is its sameness. K plays no part. Checked in symbols, in whole numbers a
 sphere and Cauchy's functional equation for the powers; the surface with free mobility; Salzmann 1975).
 
 **What the two things put in do.** The first page puts in two things for the read: a third is possible, and each read
-has K places of its own. The passages from here to "One function, two uses" ask what is then left to choose about the
-relation space, and what each part of the two does. What is left is K (argued). Any place can be carried to any other,
-crossing names the ratios, the moves are turns and the density is the Cauchy: call that the ordinary relation space (in
-standard words, the real projective plane with its rotations). First come the two things that have to be said of a
-third, then what the K places give, then what comes out with it, and last what is left when less is put in.
+has K places of its own. The passages from here to "Why these things are worth putting in" ask what is then left to
+choose about the relation space, and what each part of the two does; the ones after that, why they are put in. What is
+left is K (argued). Any place can be carried to any other, crossing names the ratios, the moves are turns and the
+density is the Cauchy: call that the ordinary relation space (in standard words, the real projective plane with its
+rotations). First come the two things that have to be said of a third, then what the K places give, then what comes
+out with it, and last what is left when less is put in.
 
 The places of three members are a surface in one piece with no edge, which comes out ("One number"). A *step* is a
 read's own move, and a *move* is of the whole, takes reads to reads and makes no jump. Where the steps are said to take
@@ -912,34 +913,9 @@ to close up and to need finitely many numbers. Something has to be put in either
 plainest.
 
 The amplitudes of quantum mechanics are the known case of two numbers. The whole of how two of them stand has a phase
-in it besides their sizes, and is not a relation space of this kind. Hold the phase and it is a ring, one number with
-its K places; so a spin's a and b stand on many rings, and the sizes alone do not say which (§13; R1839). Checked on
-random places (`plans/clauses.md`, `runs/clauses/check.py`).
-
-*Why one number should tell it* (R1915). Because how a and b stand is how much there is of the one to the other, with
-nothing added (R1681). How much is told by more, less or level, as a balance tells it, and that needs no size. So of
-two ways to stand, on one side of home, one has more of b to a, or the two are the same way, and the ways on a side
-are in a row, from all a to all b. From a place part of the way along there are two ways to go. Where no place is
-preferred there are two from home as well, so the whole is two such rows and closes into a ring.
-
-What stands in a row and is told by reads is told by one number. Reads at K of 2, 4, 8 and on leave a row of bits, and
-two ways that no read tells apart, however large K is, are not two (R1684). So each way has bits of its own, and they
-keep the order (classical: Cantor 1895). That the number is b/a comes from crossing (below).
-
-The amplitudes of quantum mechanics fail it at the first step. Turn the phase of b and leave a as it was: how much
-there is of either has not changed, and how they stand has (exact). So the phase is something added. Nor is there some
-other more and less there. A quarter turn of the phase keeps home and what lies across and is home after four goes,
-and if one go went to more, four would. In standard words, a space in one piece has such an order only if two of its
-points cannot change places without meeting (classical: Eilenberg 1941), and on a surface they can. Two buckets pass,
-since how much is in the one to how much is in the other is one number too. What tells a relation from them is the K
-places (§3).
-
-*Without a gap* has no reason here. The fractions alone have a home, a nexus and more and less, but no place half way
-from home to the nexus, which takes the root of 2. So the K places fill some gaps. They never fill all, since the
-places of every K can be counted off in a row and the whole cannot (classical: Cantor). It stays put in, and in the
-read's words it says that every endless row of kept places, each within the last, closes on a place. The one number
-has a reason and no proof: that how the two stand is how much, with nothing added, is held. No premise is saved.
-Argued; not searched for (`plans/why-one-number.md`, `runs/why-one-number/check.py`).
+in it besides their sizes, and is not a relation space of this kind ("Why one number should tell it", below). Hold the
+phase and it is a ring, one number with its K places; so a spin's a and b stand on many rings, and the sizes alone do
+not say which (§13; R1839). Checked on random places (`plans/clauses.md`, `runs/clauses/check.py`).
 
 *One read between any two* (R1840). This says two things. That there is never more than one is needed for a, b and c
 each to lie across from the others: on a ball with opposite places told apart, two opposite places have endlessly many
@@ -960,50 +936,6 @@ such pairs of numbers fill the room. The places are in one piece, so all of them
 close is needed: a flat stage with a bite taken out of it has open reads, and places either side of the bite with none
 between them. It is a clause made smaller and not one saved, so the first page keeps its plain words. Argued; two web
 searches did not find it stated (`plans/near-places.md`, `runs/near-places/check.py`).
-
-*Why any two places should have a read between them* (R1907). Because how b and c stand does not hang on how much of a
-there is. Take home at a. A place is one way a, b and c stand, so every other place has one b : c. Hold that as it is
-and let a run through every value: that is a read out of a, and it goes through the place. There is one such read for
-each b : c, so a has one read with every other place and never two (exact). Both halves of the clause come at once.
-The ring of rings above fails here: from a home most of its places have no b : c, and are not ways that a, b and c
-stand. And two opposite places of a ball have the same a : b : c, so they are one place.
-
-That is said from a, b and c. Nothing marks them as the only homes, a and b having no size (R1904). Where no place is
-preferred, moves that take reads to reads carry any place to any other, and what a has every place has. So there it is
-enough to ask the clause of one home. Without that it is not enough: let the only reads be those out of a, b and c,
-and each of the three has a read with every place, while most other places have none between them. The K places by
-themselves bring more such homes, since a step takes a to the next place along, reads and all. In the ordinary
-relation space at K = 2 they are 3, 9, 21, 45 and on, as near as one likes to any place. That they reach every home
-with nothing else said is not shown.
-
-It gives a part of how reads cross as well. A place is told by b : c and c : a together, so a read out of a and a read
-out of b, other than the one that joins the two, cross in one place, and near reads cross near by. The same goes for
-any two homes, by a longer way ("Why reads should cross without a jump", next). It is a reason and no proof. That to
-hold b : c and let a run *is* a read is what it rests on, and that is held. It is R1741's two conditions met from
-another side, with nothing said of shares, and no premise is saved. Argued; not searched for (`plans/why-one-read.md`,
-`runs/why-one-read/check.py`).
-
-*Why reads should cross without a jump* (R1911). Because how a, b and c stand is all there is to a place. A place is
-told by b : c and c : a, which is two numbers. Take two homes p and q, and a read out of each that cross at a place x,
-neither p nor q. Where no place is preferred, joining makes no jump from any home, since it makes none from a. So each
-place near x is told by its two reads, the one out of p and the one out of q, and no two places have the same two. Two
-numbers told by two numbers, without a jump and never twice the same, fill some room round where they start
-(classical: Brouwer 1912). So every read out of p near the first crosses every read out of q near the second, and near
-x. Reads near those two that miss p and q cross too, since near x each goes from one side of the other to the other
-side.
-
-And any two reads do cross. Reads close, so no row of places runs off to one that is not there. Then the pairs of
-reads out of p and q that cross have room round them and leave no edge out, and they are in one piece, so they are all
-the pairs, but for the read that joins p and q.
-
-It takes a, b and c to be all the members. With a fourth, a read out of p and one out of q that cross can be moved a
-little and pass each other by. So this is "One number" the other way round. There how reads cross gave two numbers to
-a place; here two numbers to a place give how reads cross. With the rest given, *reads cross, near ones near by* and
-*a, b and c are all the members* are one statement said two ways, and either can be put in. It is a swap, and no
-premise is saved. Why there is no fourth has no reason here. No read is changed by one, so no read could give it.
-Argued, on Brouwer's theorem, with the reads that miss p and q, and the crossing of all pairs, in short form; that
-crossing comes by itself on a surface is classical in kind (Salzmann 1969; Löwen 1983), and was not searched for
-(`plans/crossing-homes.md`, `runs/crossing-homes/check.py`).
 
 *Crossing names the ratios* (R1829). That reads crossing name the ratios need not be put in. Not every continuous
 plane of reads is of that kind, but by a theorem of Salzmann's (1962, 4.3) one is, if its moves carry any place to
@@ -1119,28 +1051,6 @@ read is kept by it. So without the first clause there need be no weight to have.
 and a weight that every turn keeps is the even one, 1/(1 + s²), alone (classical). One K is enough for that, where a
 third is possible; a pair alone, with one K and no cycle, has more (the first page's table)
 (`runs/carrying/check.py`).
-
-*Why every read has its K places* (R1904). Because no place is preferred. K places on every read give that no place is
-preferred (above, and next), and it holds the other way round too. Where a third is possible and reads close, put in
-only this: moves that keep a weight take any place to any other. Nothing is said of K, nor of what lies across. Both
-come out, and so does the Cauchy. So the K places with their two clauses and this are one premise said two ways. It is
-a swap, and no premise is saved.
-
-The argument, in short. Reads close, so any two cross, and moves take any place to any other: by Salzmann's theorem
-(1962, 4.3) this is the ordinary relation space. A run of moves that stretched without end would draw nearly every
-place toward one read or one place, and a weight they kept would lie wholly there (Furstenberg 1976). But this weight
-lies everywhere, since any place can be taken to any other. So no such runs are among the moves, and they are turns
-(classical), all of them, and the weight is the even one. The turns that keep a home and a read through it keep one
-other place on that read and no more (exact). That is what lies across, and every turn takes it along. Then for every
-K from 2 up some turn has its K-th step there and its 2K-th home.
-
-So the stage gives every K and picks none: a uniform ring can be cut in any count of like places, and the count comes
-in with the read. Without the weight home marks nothing on its read, since some move keeps both and takes any other
-place there to any other (exact). The first page keeps the K places, which are said of a read and ask for less, one K
-on each. What this adds is a reason for them: a and b have no size and nothing marks a place, and that every place is
-like every other is, said of a read, that its K places are alike. It is a reason to hold that no place is preferred,
-and no proof. A pair by itself needs more, as before. Argued; not searched for (`plans/why-k-places.md`,
-`runs/why-k-places/check.py`).
 
 *If some place were preferred* (R1824). That no place is preferred is a result, and it takes K places on the reads
 between members only. Where crossing names the ratios, let a, b and c each lie across from the others with none
@@ -1285,6 +1195,156 @@ pendulum swinging 90 degrees each way. By its rate it goes toward the cube, meet
 equal places over the cubic swing too, in which its time falls unevenly, as paint may. So the swings say nothing for or
 against mixture in the read; they show that the other premises do not bring it with them (`runs/swing-third/check.py`).
 
+**Why these things are worth putting in.** The passages above ask what the things put in give. The six from here to
+"One function, two uses" ask why they are put in, a reason for each and the sentence the reasons have in common. They
+start from one thing held and not shown, which is that sentence (R1918). The first page gets back from what it puts in
+that a and b have no size and that no place is preferred, and there they are results. Here they are where the reasons
+begin. So the reasons say why what is put in is worth holding, and are no derivation of it. Taken for one they would
+go round: the one number uses reads at every K, the K places come by a theorem that has one number to a read in it
+already, and so each would rest on the other. Of all six: each is a reason and no proof, no premise is saved, and each
+is argued, with its exact parts in the script named, and was not searched for.
+
+*One sentence for most of it* (R1916, R1918). *How a, b and c stand is how much there is of each to the others, with
+nothing added, and any way they can stand can be home.* "With nothing added" means here that nothing else is needed to
+say how they stand. (In §1 it means that no stuff is put in where there is more of a and less of b; R1681.) To be home
+is to be taken there by a move that keeps how much there is of every place at every other, all of it at the place
+itself and none at what lies across. So a, b and c have no size, being told by each other alone, and no place is
+preferred.
+
+Five things stand beside it. To hold b : c and let a run is a read. Places alike weigh alike. There is no gap. A third
+is possible and no fourth. And a read has a finite number K of places, 2 or more.
+
+The sentence has two halves, and neither gives the other. Amounts a : b, neither of them negative, have nothing added,
+but all a and all b are ends. An end has places to one side of it only, so no move without a jump takes it to a place
+between, and no such place can be home (exact). Amplitudes can have any way to stand as home, but something is added,
+their phase (next passage). With the two halves together no place is an end, so home has two sides, and a place is
+told by how much and by which side. The side is no more than that: it does not change a little at a time while how
+much stays as it is, as a phase does.
+
+For a pair, the first half gives one number and the second closes it into a ring. What lies across is the place with
+none of home there, and a move that keeps how much there is of each place at each takes it along, which was put in as
+a clause (R1850). A move that keeps home and its sides moves nothing, so the moves that do not swap the sides are the
+turns (classical), and for every K from 2 up one of them has its K-th step at what lies across. The weight they keep
+is the even one, and since places alike weigh alike it is the read's. With the places named by crossing, which takes a
+third (R1906), it is the Cauchy. Without that it need not be. The cubic swing has places alike, any of them home, a
+quarter round to what lies across and the even weight, and the first three edges of its K = 8 places are at 0.168,
+0.365 and 0.624, where the Cauchy's are at 0.199, 0.414 and 0.668 (computed, `runs/reasons-cold/check.py`).
+
+For three, with a read between any two places (R1907), the places are those of directions, each with the one opposite,
+and the moves are the turns of space (classical in kind: Helmholtz 1868; Lie 1890). The reads then come out with no
+need of Salzmann's theorem. Call the ring of all the mixtures of two places the straight read through them. Half a
+turn about what lies across from both keeps every place of it and moves every other but its own axis (exact), and it
+takes the one read through the two to itself. If that read left the straight one, two such half turns, one after the
+other, would be a turn about a place on it, by any amount in some range and so, done again and again, by any amount at
+all. The read would hold a whole ring round that place and the place besides, which no one read does. So reads join
+and cross without a jump, any two cross in one place, and crossing names the ratio.
+
+The five beside it do not come out. The sentence says nothing of what a read is, nor that its places weigh anything.
+Four members have the sentence too, and so does a pair alone (exact). The ring has places at every K and picks none,
+so that a read has some one K is its own. And numbers with every root of a sum of squares, and no more, have the
+sentence and a gap: K places at 2, 4 and 8, and none at 7 (classical). It is a swap for the first page's two things.
+Most of what is put in is said at once by it, and of a, b and c, and it asks for more, since it says that *any* place
+can be home, where they say it of the K places of a read. So the first page keeps its words. The half turns are in
+short form, that how the members stand is how much is held, and most of what is said of three is likely to be known
+(`plans/one-sentence.md`, `runs/one-sentence/check.py`).
+
+*Why one number should tell it* (R1915). Because how a and b stand is how much there is of the one to the other, and
+nothing else is needed to say it. How much is told by more, less or level, as a balance tells it, and that needs no
+size. So of two ways to stand, on one side of home, one has more of b to a, or the two are the same way, and the ways
+on a side are in a row, from all a to all b. From a place part of the way along there are two ways to go. Where no
+place is preferred there are two from home as well, so the whole is two such rows, both from all a to all b, and
+closes into a ring.
+
+What stands in a row and is told by reads is told by one number. Reads at K of 2, 4, 8 and on leave a row of bits, and
+two ways that no read tells apart, however large K is, are not two (R1684). So each way has bits of its own, and they
+keep the order (classical: Cantor 1895). One read has one K, so it takes the reads of many; that there is one at every
+K is R1904's, below. That the number is b/a comes from crossing (R1829, above).
+
+The amplitudes of quantum mechanics fail it at the first step. Turn the phase of b and leave a as it was: how much
+there is of either has not changed, and how they stand has (exact). So the phase is something added. Nor is there some
+other more and less there. A quarter turn of the phase keeps home and what lies across, and done four times it moves
+nothing. It might turn a row round, so do it twice: done twice, a move keeps the order of any row it takes to itself.
+Two quarter turns move some place, to more say, and two more would then take it to more again, where they bring it
+back. In standard words, take out home and what lies across, and a ring falls into two pieces, each with an order. The
+amplitudes' places stay in one piece, and a space in one piece has such an order only if two of its points cannot
+change places without meeting (classical: Eilenberg 1941). There they can. Two buckets pass, since how much is in the
+one to how much is in the other is one number too. What tells a relation from them is that the K steps end at what
+lies across and come home (§3).
+
+*Without a gap* has no reason here. The fractions alone have a home, a nexus and more and less, but no place half way
+from home to the nexus, which takes the root of 2. So the K places fill some gaps. They never fill all, since the
+places of every K can be counted off in a row and the whole cannot (classical: Cantor). It stays put in, and in the
+read's words it says that every endless row of kept places, each within the last, closes on a place
+(`plans/why-one-number.md`, `runs/why-one-number/check.py`).
+
+*Why any two places should have a read between them* (R1907). Because how b and c stand does not hang on how much of a
+there is. Take home at a. A place is one way a, b and c stand, so every other place has one b : c. That is only which
+way b and c stand; crossing names it as a ratio afterwards (R1829). Hold it as it is and let a run through every
+value: that is a read out of a, which is held and is what this rests on, and it goes through the place. There is one
+such read for each b : c, so a has one read with every other place and never two (exact). Both halves of the clause
+come at once. The ring of rings ("One read between any two", above) fails here: from a home most of its places have no
+b : c, and are not ways that a, b and c stand. And two opposite places of a ball have the same a : b : c, so they are
+one place.
+
+That is said from a, b and c. But any place can be home, by moves that take reads to reads, and what a has every place
+has. So it is enough to ask the clause of one home. Without that it is not enough: let the only reads be those out of
+a, b and c, and each of the three has a read with every place, while most other places have none between them. The K
+places by themselves bring more such homes, since a step takes a to the next place along, reads and all. In the
+ordinary relation space at K = 2, after 0, 1, 2 and 3 steps there are 3, 9, 21 and 45 of them, and they come in the
+end as near as one likes to any place. That they reach every home with nothing else said is not shown.
+
+It gives a part of how reads cross as well. A place off the read through a and b is told by b : c and c : a together,
+so a read out of a and a read out of b, other than the one that joins the two, cross in one place, near ones near by.
+The next passage says it of any two homes. It is R1741's two conditions met from another side, with nothing said of
+shares (`plans/why-one-read.md`, `runs/why-one-read/check.py`).
+
+*Why reads should cross without a jump* (R1911). Because how a, b and c stand is all there is to a place. A place is
+told by two of b : c, c : a and a : b, the first two unless it is on the read through a and b, and that is two
+numbers. Take two homes p and q, and a read out of each, two different reads, that cross at a place x, neither p nor
+q. Where no place is preferred, joining makes no jump from any home, since it makes none from a. So each place near x
+is told by its two reads, the one out of p and the one out of q, and no two places have the same two. Two numbers told
+by two numbers, without a jump and never twice the same, fill some room round where they start (classical: Brouwer
+1912). So every read out of p near the first crosses every read out of q near the second, and near x. Reads near those
+two that miss p and q cross too, since near x each goes from one side of the other to the other side.
+
+And any two reads do cross. Reads close, so no row of places runs off to one that is not there. Then the pairs of
+reads out of p and q that cross have room round them and leave no edge out, and they are in one piece, so they are all
+the pairs, but for the read that joins p and q.
+
+It takes a, b and c to be all the members. With a fourth, a read out of p and one out of q that cross can be moved a
+little and pass each other by. So this is "One number" the other way round. There how reads cross gave two numbers to
+a place; here two numbers to a place give how reads cross. With the rest given, *reads cross, near ones near by* and
+*a, b and c are all the members* are one statement said two ways, and either can be put in. It is a swap. Why there is
+no fourth has no reason here. No read is changed by one, so no read could give it. The reads that miss p and q, and
+the crossing of all pairs, are in short form; that crossing comes by itself on a surface is classical in kind
+(Salzmann 1969; Löwen 1983) (`plans/crossing-homes.md`, `runs/crossing-homes/check.py`).
+
+*Why every read has its K places* (R1904). Because no place is preferred and reads close. That they close is had where
+a read is two rows, both from all a to all b (R1915, above), or is put in. It is needed: on a flat stage slides keep a
+weight and take any place to any other, and no read closes or has K places. K places on every read give that no place
+is preferred ("The K places in place of the clause", above), and with the rest given it holds the other way round too.
+Where a third is possible and reads close, put in only this: moves that keep a weight take any place to any other.
+Nothing is said of K, nor of what lies across. Both come out, and so does the Cauchy. So the K places with their two
+clauses and this are, the rest being given, one premise said two ways, though on their face the first asks for less,
+one K on each read. It is a swap.
+
+The argument, in short. Reads close, so any two cross, and moves take any place to any other: by Salzmann's theorem
+(1962, 4.3) this is the ordinary relation space. A run of moves that stretched without end would draw nearly every
+place toward one read or one place, and a weight they kept would lie wholly on one read and one place (Furstenberg
+1976): a : b : c to 4a : b : c/4, done again and again, draws nearly all to all a and keeps a weight half at all a and
+half at all b. But this weight lies everywhere, since any place can be taken to any other. So no such runs are among
+the moves, and they are turns (classical). Take all the moves that keep the weight. They leave out none that they come
+near, and they take any place to any other, so they are all the turns, and the weight is the even one. The turns that
+keep a home and a read through it keep one other place on that read and no more (exact). That is what lies across, and
+every turn takes it along. Then for every K from 2 up some turn has its K-th step there and its 2K-th home.
+
+So the stage gives every K and picks none: a uniform ring can be cut in any count of like places, and the count comes
+in with the read. Without the weight home marks nothing on its read, since some move keeps both and takes any other
+place there to any other (exact). The first page keeps the K places, which are said of a read. What this adds is a
+reason for them: nothing marks a place, and that every place is like every other is, said of a read that closes, that
+its K places are alike. A pair by itself needs more, as before (`plans/why-k-places.md`,
+`runs/why-k-places/check.py`).
+
 *Why a third should be possible* (R1906). Because a and b have no size. What is read is the ratio b/a. With sizes it
 would be one amount over another. Without them it has to be told by how places stand to each other. Reads that cross
 tell it, and a pair alone has nothing to cross.
@@ -1292,55 +1352,22 @@ tell it, and a pair alone has nothing to cross.
 Take a pair whose places are alike at every K and weigh alike. By itself it has its ring, its steps, home, what lies
 across and the nexus. What it does not have is the names, which place is b/a = ½ for one: any increasing rule that the
 exchange keeps would do. So every such pair has the same ring, and pairs differ in the names alone. A third can always
-join the places, since the ring is that of any read. Crossing then names them, home 0 and the nexus 1, and in one way
-whichever third it is (300 rings in fractions, the third put anywhere; the naming is von Staudt's). So nothing of the
-third gets into the pair, which is the same pair with or without one, as R1742 has it. For a pair, then, the Cauchy is
-two things said together: its places are alike, and they are named by crossing.
+join the places, since the ring is that of any read. Crossing then names them, home 0 and the nexus 1. The names are
+told by where the places stand on the pair's own ring, and are the same whichever third it is (300 rings in fractions,
+the third put anywhere; the naming is von Staudt's). So the pair is the same pair, in its places, with or without a
+third, as R1742 has it, and what any third brings is the one set of names its own ring has. For a pair, then, the
+Cauchy is two things said together: its places are alike, and they are named by crossing.
 
-The cubic swing's *places*, just above, are on that ring too, and a third could join them. What no third could do is
-give them the names its heights have, which are one amount over another, B over A, and not b/a.
+The cubic swing's *places* ("Which pairs a third could join", above) are on that ring too, and a third could join
+them. What no third could do is give them the names its heights have, which are one amount over another, B over A, and
+not b/a.
 
-It is a reason and no proof. A pair alone can also name its places by counting steps, j to K − j. That needs no size
-and no third, but it makes a and b two lots of one stuff, which they are not (§1), and carried on right round it does
-not come home. So crossing is not the one way with no size: of the ways looked at it alone keeps a and b different and
-comes home. And it is a reason for a pair's ratio only. That any two places have a read between them, and that reads
-join and cross without a jump, stay put in, each with a reason of its own ("Why any two places should have a read
-between them", "Why reads should cross without a jump", above). It is the reason the K places have as well: with no
-size nothing marks a place, so places are alike, and there is no size to divide by, so ratios are told by crossing. No
-premise is saved. Argued; not searched for (`plans/why-a-third.md`, `runs/why-a-third/check.py`).
-
-*One sentence for most of it* (R1916). The reasons above are of one kind: a, b and c have no size, and how they stand
-is all there is. So what is put in for the read can be said in one sentence and three things beside it. *How a, b and
-c stand is how much there is of each to the others, with nothing added, and any way they can stand can be home.*
-Beside it: there is no gap, a third is possible and no fourth, and a read has a finite number K of places, 2 or more.
-
-The sentence has two halves, and neither gives the other. Amounts a : b, neither of them negative, have nothing added,
-but all a and all b are ends, and scaling the one or the other leaves both where they are, so no other place can be
-home there. Amplitudes can have any way to stand as home, but a phase is added (both exact). With the two together no
-place is an end, so home has two sides, and a place is told by how much and by which side. The side is no more than
-that: it does not change a little at a time while how much stays as it is, as a phase does.
-
-For a pair, the first half gives one number and the second closes it into a ring. What lies across is the place with
-none of home there, and a move that keeps how much there is of each place at each takes it along, which was put in as
-a clause (R1850). A move that keeps home and its sides moves nothing, so the moves that do not swap the sides are the
-turns (classical), and for every K from 2 up one of them has its K-th step at what lies across. The weight they keep
-is the even one, the Cauchy.
-
-For three, with a read between any two places (R1907), the places are those of directions, each with the one opposite,
-and the moves are the turns of space (classical in kind: Helmholtz 1868; Lie 1890). The reads then come out with no
-need of Salzmann's theorem. Half a turn about what lies across from two places keeps every place of the straight read
-through them and moves every other but its own axis (exact), and it takes the one read through the two to itself. If
-that read left the straight one, two such half turns, one after the other, would turn it about a place on it by any
-amount, and it would hold a whole ring round that place and the place besides, which no one read does. So reads join
-and cross without a jump, any two cross in one place, and crossing names the ratio.
-
-The three beside it do not come out. Four members have the sentence too, and so does a pair alone (exact). The ring
-has places at every K and picks none, so that a read has some one K is its own. And numbers with every root of a sum
-of squares, and no more, have the sentence and a gap: K places at 2, 4 and 8, and none at 7 (classical). It is a swap,
-and no premise is saved. The sentence is shorter to say than the first page's two things and asks for more, since it
-says that *any* place can be home, where they say it of the K places of a read. So the first page keeps its words.
-Argued: the half turns are in short form, and that how the members stand is how much is held. Not searched for, and
-most of what is said of three is likely to be known (`plans/one-sentence.md`, `runs/one-sentence/check.py`).
+A pair alone can also name its places by counting steps, j to K − j. That needs no size and no third, but it makes a
+and b two lots of one stuff, which they are not (§1), and carried on right round it does not come home. So crossing is
+not the one way with no size: of the ways looked at it alone keeps a and b different and comes home. And this is a
+reason for a pair's ratio only, not for how the places of three are joined, which has the reasons above. It is of one
+kind with the reason for the K places. With no size nothing marks a place, so places are alike, and there is nothing
+to divide by, so ratios are told by crossing (`plans/why-a-third.md`, `runs/why-a-third/check.py`).
 
 **One function, two uses.** The classical Cauchy is the baseline: every fact and number here agrees with it, and a
 statement that did not would be a fault (R1699). Classical statistics takes the Cauchy as a write, the law of a record:
@@ -7242,10 +7269,10 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
 - *Whether a third has to be possible* (§2; R1742, R1906). A pair is the same pair with or without a third, since
   every pair with its places alike has the same ring, and crossing names the places alike whichever third it is (§2,
   "Why a third should be possible"). With a third possible and K places on every read, linear recombination, and so
-  the Cauchy, comes out (R1819, R1829, R1830), and every read has its K places because no place is preferred (§2, "Why
-  every read has its K places"; R1904), which is held and not shown. That a third is possible has a reason too, that a
-  and b have no size, and no proof: a pair alone could count its steps, and does not force the rule. No read holds a
-  third (R1817).
+  the Cauchy, comes out (R1819, R1829, R1830), and every read has its K places because no place is preferred and reads
+  close (§2, "Why every read has its K places"; R1904), where that no place is preferred is held and not shown (§2,
+  "Why these things are worth putting in"; R1918). That a third is possible has a reason too, that a and b have no
+  size, and no proof: a pair alone could count its steps, and does not force the rule. No read holds a third (R1817).
 - *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
   discrete and the continuous (§5; R1704, R1714). The first holds for slots, counts and contacts and not for a size
   left uncounted or a part kept (R1746, R1748, R1750); half of the second is shown.

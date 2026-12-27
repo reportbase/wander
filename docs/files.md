@@ -2,8 +2,8 @@
 cold and list what to fix: "yes, read section 2 cold"):* the passages of R1904, R1906, R1907, R1911, R1915 and R1916, read
 by two Claudes apart. No result falls. Two points are for Tom: that the one sentence uses five things beside it and not
 three, and that the reasons go round in a ring until it is said where they start, with the six put together, the sentence
-first. Eighteen repairs, three of them steps to mend (amplitudes and order, twice; where a kept weight can lie). Nothing in
-the paper is changed yet.
+first. Eighteen repairs, three of them steps to mend (amplitudes and order, twice; where a kept weight can lie). All made
+the same day (Tom: "yes, settle both and make the 18 repairs"; R1918): in §2, "Why these things are worth putting in".
 
 *`plans/one-sentence.md`, `runs/one-sentence/check.py` (27 Dec 2026, Tom, asked whether to work out whether one sentence can
 stand for all that is put in for the read: "yes, work out the one sentence"):* for most of it. "How a, b and c stand is how
@@ -12,7 +12,7 @@ neither gives the other: amounts alone have ends no other place can be carried t
 Together they give one number to a pair, places alike at every K, what lies across, which weight, and how reads cross, the
 reads by a short argument with half turns in place of Salzmann's theorem. Outside it stay that there is no gap, how many
 members there can be, and that a read has a finite K. A swap, shorter to say than the first page and asking for more; no
-premise saved. R1916 (27 Dec 2026), in §2, "One sentence for most of it", C2.50.
+premise saved. R1916 (27 Dec 2026), in §2, "One sentence for most of it", C2.50; five things beside it since R1918.
 
 *`plans/lean-loss.md`, `runs/lean-loss/check.py` (27 Dec 2026, Tom, asked whether to work out how much a leaning read
 misses in all: "yes, work out how much a leaning read misses"):* two parts, the quantization loss and the lean's own,

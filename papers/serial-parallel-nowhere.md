@@ -10645,6 +10645,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1918** (27 Dec 2026; Tom: "yes, read section 2 cold"; asked whether to settle both points of the cold reading as
+  worded, put the six passages together and make the 18 repairs: "yes, settle both and make the 18 repairs"). **What
+  is put in for the read can be said in one sentence and five things beside it. How a, b and c stand is how much there
+  is of each to the others, with nothing added, and any way they can stand can be home. To be home is to be taken
+  there by a move that keeps how much there is of every place at every other. Beside it: to hold b : c and let a run
+  is a read, places alike weigh alike, there is no gap, a third is possible and no fourth, and a read has a finite
+  number K of places. The reasons for what is put in start from this sentence, which is held and not shown. The first
+  page gets back from what it puts in that a and b have no size and that no place is preferred, and there they are
+  results; in the reasons they are where the reasons begin. So the reasons say why what is put in is worth holding,
+  and are no derivation of it.** Changes R1916, which named three; refines R1904, R1906, R1907, R1911 and R1915 in how
+  they are said, with no result changed. No premise moves on the first page. Argued. No new number (R1698).
+  `plans/reasons-cold.md`, `runs/reasons-cold/check.py`.
 - **R1917** (27 Dec 2026; Tom, asked whether to make the fifty repairs to §6.4.3 of the physics paper and record the
   wording on the two sums: "yes, make the 50 repairs and record the ruling"). **Two sums are told apart. The pull at a
   place is over the directions there. It has no one vantage, being the reads of two, back to back. Gauss's total is
@@ -14715,6 +14727,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
   the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
   premise moves; no new number.
+- **R1918 recorded, and the 18 repairs made** (27 Dec 2026; Tom, asked whether to settle both points of the cold
+  reading as worded, put the six passages together and make the 18 repairs: "yes, settle both and make the 18
+  repairs"): *Reads and Writes* §2 has the six passages of R1904, R1906, R1907, R1911, R1915 and R1916 in one place,
+  under "Why these things are worth putting in", the sentence first; C2.44, C2.45 and C2.48 to C2.50 changed; both
+  rules files; the state page; `plans/reasons-cold.md`.
 - **R1916 recorded** (27 Dec 2026; Tom, asked whether to record the one sentence as a ruling and add it to section 2:
   "yes, record the ruling and add it to section 2"): *Reads and Writes* §2 has "One sentence for most of it"; C2.50 is
   new; both rules files; the state page; `plans/one-sentence.md`.

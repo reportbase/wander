@@ -2208,6 +2208,16 @@ marks falls just as one does; on a line that is cut there is an average, and of 
 cut; cut nearer than about 3.4 thumbs the average is the better of the two. All classical, with a check,
 `runs/no-mean/check.py`. No premise is moved.*
 
+*27 December 2026, and after that: the six passages on why the things put in are worth holding stand together (Tom,
+asked whether to settle both points of the cold reading as worded, put the six passages together and make the 18
+repairs: "yes, settle both and make the 18 repairs"; R1918; `plans/reasons-cold.md`). They were read cold and came to
+20 points. They were spread over §2 and are now before "One function, two uses", under "Why these things are worth
+putting in", the one sentence first. The sentence has five things beside it and not three, and says what it is to be
+home. Where the reasons start is said once. Three steps are mended: that amplitudes have no more and less (twice) and
+where a weight kept by moves that stretch can lie. A pair's even weight is the Cauchy only with its places named by
+crossing. That the K places come from no place being preferred now says that reads close too. No result falls, and the
+first page is as it was.*
+
 *27 December 2026, the same day: the first page's list of what follows for the read is shorter, about 640 words for
 850 (Tom: "yes, put the shorter list on the first page"). Every result stays, and so does what is argued and what is
 exact. Left to §2 are that what lies across changes without a jump from read to read, that the triangle with none
