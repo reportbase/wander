@@ -103,10 +103,12 @@ way for four, an edge at K = 3, and an edge of no read for any other count (Nive
 
 1. **Whether one read can tell what the plate tells.** The plate gives a place on the triangle, two numbers. A read is
    one relation, home and what lies across (R1764), so it takes two reads to say the same. What a K for the whole
-   triangle would be, places on the plate and not on a line, has not been looked at.
+   triangle would be, places on the plate and not on a line, was looked at the same day (`plans/k-for-three.md`): there
+   is none, places alike for all three at once stopping at sixty, and a K that can be any whole number is a pair's.
 2. **What it is to take home there in the cycle.** §5 has the old nexus become an end of the next read, by the handover.
    A read whose home is the nexus has a and b one thumb off on either side, so half way from it, either way round,
-   stands a member. What such a read keeps has not been looked at.
+   stands a member. What such a read keeps has not been looked at. With three, one number tells which way they lean from
+   a = b = c, at any K, and not how far (`plans/k-for-three.md`, "About a = b = c").
 3. **Whether the two facts can be found apart in the world**, a pair whose level is not its half way. One name preferred
    does it, and amounts move a thumb (§5a); which measured thing shows it is not known.
 

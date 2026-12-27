@@ -1,0 +1,69 @@
+1. Places alike on the whole of three members
+   a, b and c only, each nought   3 reads cut 4 places; crossings by reads through them {2: 3} ; turns that keep the set 4 ; every place met from one: True
+   and each two of them equal     9 reads cut 24 places; crossings by reads through them {4: 3, 3: 4, 2: 6} ; turns that keep the set 24 ; every place met from one: True
+   the golden set                 15 reads cut 60 places; crossings by reads through them {5: 6, 3: 10, 2: 15} ; turns that keep the set 60 ; every place met from one: True
+   With whole places held by turns of their own, the counts are the turns over those that keep one place:
+     a, b, c and their swaps [3, 4, 6, 12, 24] ; golden [6, 10, 15, 30, 60] ; the renaming and the signs alone [3, 4, 6, 12]
+     together [3, 4, 6, 10, 12, 15, 24, 30, 60] .  All else that is alike goes round one place (the finite turns: Klein 1884).
+   In the golden set 5 sets of three members each across from the others, each of the 15 in one of them: True
+   Of its 15 reads, those that have nothing to do with one of a, b, c (and so are a pair's): 3 and those are a = 0, b = 0, c = 0
+   Swapping a and b keeps the golden set: False ; renaming a to b to c keeps it: True
+
+2. Reads at K, one to each pair, kept together: places in the triangle with none negative (the other three are the same)
+   K   reads' answers  places  3K²-3K+1  met in threes  largest over smallest  bits left   3 log2 K
+   1          1           1         1           0              1.000         -0.000      0.000 
+   2          8           6         7           1              1.000          2.585      3.000 
+   3         27          19        19           0              7.782          3.939      4.755 
+   4         64          30        37           7              2.788          4.807      6.000 
+   5        125          61        61           0             16.096          5.520      6.966 
+   6        216          78        91          13             18.297          6.049      7.755 
+   8        512         150       169          19             64.162          6.910      9.000 
+  12       1728         366       397          31            352.570          8.114     10.755 
+  16       4096         678       721          43           1151.916          8.959     12.000 
+   Three edges meet in one place where their three slopes multiply to 1 (Ceva).  In the whole there are four times as many places:
+   4, 24, 76, 144, ...  Past K = 2 that is more than sixty, and at least 4(2K² - K), more than the 4K that can touch one place, so they are never alike.
+   Met in threes: 3K - 5 for an even K and none for an odd one, tried at every K from 2 to 60; exceptions: none
+
+3. One number about one place, at any K
+   about c the number is b/a, and c is not told.  About a = b = c it is √3(b - c)/(2a - b - c), and how far the three are from equal is not told:
+     square and sign at a, b, c: [('0', '0'), ('3', '-1'), ('3', '1')] : 0, -√3 and √3, a third of the ring apart
+     the same for (1 + t, 1 + 2t, 1 + 4t) at t = 1/10, 1, 100: True
+
+4. What a set of places misses of the whole, the quantization loss carried to three (1 less the kept share of a², b², c², ab, bc, ca)
+   alike: 3, which is greatest         3 places miss 0.6960 , more than a pair's at K = 1
+   alike: 4, on which side of nought   4 places miss 0.5947 , a pair's at K = 1.00
+   alike: 24, their order and sides    24 places miss 0.1547 , a pair's at K = 2.23
+   alike: 60, the golden set           60 places miss 0.0709 , a pair's at K = 3.36
+   one read to each pair, K =  1: 0.5947 ; a pair's own at that K 0.5947 ; times K² 0.595 and 0.595
+   one read to each pair, K =  2: 0.1547 ; a pair's own at that K 0.1894 ; times K² 0.619 and 0.758
+   one read to each pair, K =  3: 0.0691 ; a pair's own at that K 0.0881 ; times K² 0.622 and 0.793
+   one read to each pair, K =  4: 0.0397 ; a pair's own at that K 0.0504 ; times K² 0.636 and 0.806
+   one read to each pair, K =  5: 0.0253 ; a pair's own at that K 0.0325 ; times K² 0.632 and 0.812
+   one read to each pair, K =  6: 0.0177 ; a pair's own at that K 0.0226 ; times K² 0.636 and 0.815
+   one read to each pair, K =  8: 0.0100 ; a pair's own at that K 0.0128 ; times K² 0.639 and 0.818
+   one read to each pair, K = 16: 0.0025 ; a pair's own at that K 0.0032 ; times K² 0.639 and 0.821
+   one read alone, about c: K = 1 0.8649, K = 2 0.7298, K = 4 0.6834, K = 16 0.6677 : it stops short, since c is not told
+   a round place one part in 30 of the whole misses 0.0964 , so thirty or fewer miss more than the sixty do
+   a round place one part in 60 of the whole misses 0.0491 
+
+5. A place is no small copy of the whole
+   one of the 4   corners 90.0 90.0 90.0 ; their sum less 180 is 90.0, its share of the whole one part in 4.000
+   one of the 24  corners 45.0 60.0 90.0 ; their sum less 180 is 15.0, its share of the whole one part in 24.000
+   one of the 60  corners 36.0 60.0 90.0 ; their sum less 180 is 6.0, its share of the whole one part in 60.000
+   so a place with the same corners has the same weight (Girard 1629), and none is another made smaller.  On a pair's read every place is every other, made longer or shorter.
+   the triangle cut at its three nexuses: the middle piece against a corner one 1.622; laid flat, by shares, they are equal
+   the 24 cut the read from c through a = b = c at 54.74 and 90 degrees: no set of places on the whole gives every read its own K places
+
+6. Any count of members, a read at K to each pair
+   n = 2 : K = 1 2 = 2^(n-1) True ; K = 2 4 = 2^(n-1) n! True ; all met from one place by its renamings and sides, so alike
+   n = 3 : K = 1 4 = 2^(n-1) True ; K = 2 24 = 2^(n-1) n! True ; all met from one place by its renamings and sides, so alike
+   n = 4 : K = 1 8 = 2^(n-1) True ; K = 2 192 = 2^(n-1) n! True ; all met from one place by its renamings and sides, so alike
+   n = 5 : K = 1 16 = 2^(n-1) True ; K = 2 1920 = 2^(n-1) n! True ; all met from one place by its renamings and sides, so alike
+   n = 6 : K = 1 32 = 2^(n-1) True ; K = 2 23040 = 2^(n-1) n! True ; all met from one place by its renamings and sides, so alike
+
+7. The handover, ½(s - 1/s) at K = 2, on each of the three relations of a, b and c
+   (1, 2, 3) : b/a, c/b, a/c 2 3/2 1/3 multiply to 1 ; handed over 3/4 5/12 -4/3 multiply to -5/12
+   (2, 6, 4) : b/a, c/b, a/c 3 2/3 1/2 multiply to 1 ; handed over 4/3 -5/12 -3/4 multiply to 5/12
+   (1, 1, 5) : b/a, c/b, a/c 1 5 1/5 multiply to 1 ; handed over 0 12/5 -12/5 multiply to 0
+   (3, 5, 7) : b/a, c/b, a/c 5/3 7/5 3/7 multiply to 1 ; handed over 8/15 12/35 -20/21 multiply to -128/735
+   three relations of three members multiply to 1; handed over they do not, so they are no longer three members standing together
