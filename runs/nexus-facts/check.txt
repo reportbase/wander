@@ -26,6 +26,7 @@
 7. A plate with a weight at each corner, held at one point; and three pulls on one knot
    the plate tips no way at one point only, the shares laid on it: True ; the same at ten times the size: True ; all equal, the middle: [1/2, sqrt(3)/6]
    on a ball it rests there by itself: rolled e off, any way, its loads rise by e**2*cos(T)/(2*R) , more than nothing for any tilt under a right angle
+   with a weight W of its own it rests so much of the way back to its middle: W/(A + B + C + W) , the same up as along: True ; all three ten times as large: W/(10*A + 10*B + 10*C + W)
    pulls (1, 1, 1) : the angles between the other two strings, in degrees [120.0, 120.0, 120.0]
    pulls (5, 5, 5) : the angles between the other two strings, in degrees [120.0, 120.0, 120.0]
    pulls (3, 4, 5) : the angles between the other two strings, in degrees [143.13, 126.87, 90.0]

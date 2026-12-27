@@ -1905,3 +1905,7 @@ chord's density the one law seen so. "The nexus with three" says which of the tw
 the plank's match for three members, and a line in "Where relation space and the world meet". New claims C2.38 to C2.40
 and C5a.11, one more row of terms, new check `runs/nexus-facts/check.py`. No ruling is recorded and no premise is
 moved.*
+
+*27 December 2026, and after that: `plate.html` shows §5a's "A plate for three" (Tom: "Build plate demo"). The passage
+names it, and says what a plate with a weight of its own would do: rest nearer its middle, less so the larger the three
+are. No ruling is recorded and no premise is moved.*

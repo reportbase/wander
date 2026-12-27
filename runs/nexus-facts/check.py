@@ -107,6 +107,13 @@ n1, d1 = n * sp.cos(e / R_) + d * sp.sin(e / R_), d * sp.cos(e / R_) - n * sp.si
 high = sp.series((R_ * n1 - e * d1)[2], e, 0, 3).removeO()
 print('   on a ball it rests there by itself: rolled e off, any way, its loads rise by',
       sp.simplify(high - R_ * sp.cos(T_)), ', more than nothing for any tilt under a right angle')
+# With a weight W of its own, on its middle, it rests on the line from there to the shares, W/(W + the three) of the way back.
+W_ = sp.symbols('W', positive=True); mid = sum(corners, sp.zeros(2, 1)) / 3; three = A3 + B3 + C3
+own = (three * want + W_ * mid) / (three + W_)
+print('   with a weight W of its own it rests so much of the way back to its middle:',
+      sp.factor(sp.simplify((own - want)[0] / (mid - want)[0])), ', the same up as along:',
+      sp.simplify((own - want)[0] / (mid - want)[0] - (own - want)[1] / (mid - want)[1]) == 0,
+      '; all three ten times as large:', sp.factor(W_ / (10 * three + W_)))
 def told(p_, q_, r_):                       # the knot at rest: the pulls close into a triangle, its corners tell them
     ang = lambda o, u, v: acos((u * u + v * v - o * o) / (2 * u * v))
     return [pi - ang(p_, q_, r_), pi - ang(q_, p_, r_), pi - ang(r_, p_, q_)]
