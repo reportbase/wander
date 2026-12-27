@@ -113,9 +113,9 @@ it is exact or classical.
 
 1. *A thing.* Something in the world stands at a place on the read, and at each read one place of the K is kept, the
    one it is in, for certain or only more often than another.
-2. *A next read.* For the next read home goes to the middle of that place. So there is a cycle. The step it takes is
-   home's, and not one of the K. Home stays there until the next read. That is put in too, and it favours a thing that
-   holds still.
+2. *A next read.* For the next read home goes to the middle of that place, the one point that stands to its two ends
+   alike (§5, "What the next read is"). So there is a cycle. The step it takes is home's, and not one of the K. Home
+   stays there until the next read. That is put in too, and it favours a thing that holds still.
 3. *Its places.* The next read's places are no wider than the step home has just taken. So K may change from one read
    to the next. It is a whole number, 2 at least and large enough for that, and all its places are there to be kept.
 
@@ -2106,6 +2106,15 @@ and every mixture of them has the weight 1/(1 + αs + s²), with α √2 at K = 
 as K grows (α is 2 cos ℓ, as in §2, their reach ℓ one step). It is the second kind of R1670, a stretch between two
 picked points, which has no horizon. What makes a cycle is that what is kept *sets* the next read, and it can do so in
 two ways.
+
+*The middle of a place.* After the first page's write, and by a move below, home goes to a middle, and it is this: the
+one point that stands to a place's two ends alike, so that relating it to the near end gives what relating the far end
+to it gives. The same holds of any stretch that kept places leave. It is the middle of the place's weight and half its
+turn, and the exchange takes it to the middle of the place's mirror. It is not the middle of the two ratios, which
+always lies farther out and which the place that ends at the horizon does not have: at K = 2 the middles are √2 − 1 and
+√2 + 1, where the inner place's two ratios have ½ between them (exact; `runs/place-middle/check.py`). Classically it is
+the angle's bisector, the dual vantage's name for it, and the scripts behind this section that lay places by the turn
+take it so; those that lay them evenly on a line are the fine read's picture, where the two middles come together.
 
 *By a move.* The next home stands at the middle of what all the kept places leave together, with the same K. This is
 the pivot moved (§4). One edge falls in what is left, at home, and the thing is on one side of it or the other: one
