@@ -1848,6 +1848,12 @@ is the paint's, and is put in, not shown. That the relation space has no gap is 
 And being continuous takes away the count, not the amount: a stream with no N in it can still be so many litres. That
 neither a nor b has a size comes from elsewhere, neither being preferred (§2; R1843).
 
+  *City blocks* shows it (`city-blocks.html`, `runs/city-blocks/blocks.py`). A walk of n whole blocks, some east and the
+  rest north, ends at one of n + 1 corners, and a place of the K with no corner in it is one no walk ends in. The
+  narrowest places are the two beside the nexus, each t/2 of the whole wide, t = tan(π/2K), so 2/t parts, about 4K/π,
+  are always enough; the counts say as much, or one fewer (every even K to 128). Below that one part more can lose a
+  place: at K = 8, nine parts land in all 8 and ten in 7. Over an open field every place can be ended in.
+
 **The river and the reservoir.** A picture for the throttle (R1678): N is a river, flowing continuously, the play's; K
 is a reservoir, the relation space laid in K slots of equal weight, the whole river held at every K. The reservoir is
 not a volume (K is a count of slots, with no unit) and does not fill over time (the read is one act; what builds up is
@@ -7591,9 +7597,10 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` for §5;
-`any-centre.html` and `lamp-post.html` for §3; `plank.html` and `plate.html` for §5a; `tree-sights.html`,
-`round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html` and
-`find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html` for §15a; `two-dials.html` for §15b.
+`any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
+`tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
+`globe-dots.html` and `find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html` for §15a;
+`two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

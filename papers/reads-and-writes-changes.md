@@ -2417,6 +2417,10 @@ The first page is as it was.*
 *28 December 2026, and after that: the first page's "Put in for the write" points to the reasons in §5, "Why the parts
 of the write" (Tom, asked whether to add the pointer: "yes, add the pointer"; R1929). Nothing else is changed.*
 
+*28 December 2026, the same day: `city-blocks.html` for §3's "Where a stream comes in parts", C3.17 (Tom, after the lamp
+page: "build the next demo"). §3 gains a paragraph on a walk of whole blocks, and C3.17 says how many parts are always
+enough and has one more check, `runs/city-blocks/blocks.py`. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

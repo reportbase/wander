@@ -65,6 +65,7 @@ concepts of the papers."):
 | A record tells the order of its acts and nothing of their spacing (§11, C11.4, C11.14, R1788) | `tune-by-order.html` | yes: the wheel taken away; its rounds not counted; the wheel slowing |
 | Packaging adds and the cycle multiplies; two reads go in no order only where their counts share no factor (§15b, C6a.3, R1795) | `two-dials.html` | yes: two counts that share a factor, read in no order; one of the two not looked at |
 | Two turns of space, in the two orders, end apart, and a loop of them comes back turned (§10, C10.10, R1486) | `book-turns.html` | yes: both turns about one line. Two half turns about square lines agree as well |
+| A stream in n whole parts can land in only some of the K places where n is small (§3, C3.17) | `city-blocks.html` | yes: an open field in place of the blocks, and every place can be landed in |
 | To place a thing d thumbs out to within a thumb takes K = (π/2)(1 + d²) slots (§3, C3.32; C3.28, C9.3) | `lamp-post.html` | yes: even patches of road in place of even clicks, and the road then has to end |
 | A loop on a globe comes back turned by the area it goes round, and on a flat field not at all (§10, C10.12, C10.13, R1690) | `arrow-round.html` | yes: the arrow set by a compass; one slip on the way |
 | Two even turns, one after the other, do not spread directions evenly; a turn and a height do, or three amounts together (§10, C10.3, C10.1) | `globe-dots.html` | yes: two turns; three amounts each even |
@@ -985,3 +986,21 @@ page is unchanged; its descriptions say so.
 **What is put in.** The post, whose height is an amount beside the road and the only measure there; a sharp answer; where the cut road ends.
 
 **Checked.** `runs/lamp-post/lamp.py`: the width of a patch, exact in fractions 1,000 times of 1,000; the clicks needed at distances from ½ to 32 posts, 3.99 times as many from 16 to 32; half the clicks fall within one post; (h + 1/h)/2 for a post off its best height. The page's own patches agree with the exact width to 10⁻¹³ at 5,310 places, with none left out between them. The probe found one fault, the parcel stopping short of the road's end when sent out, and it was put right. Every button, drags by mouse and touch, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 44. City blocks (`city-blocks.html`)
+
+28 December. Tom, after the lamp page: "build the next demo". The passage is §3's "Where a stream comes in parts" (C3.17; R1843).
+
+**What it shows.** Walk so many whole blocks from one corner of a town, some east and the rest north. The read's places are laid from all east to all north, the same places whatever the town. A walk of five blocks can end at six corners and nowhere else, and at eight places two of them, the two either side of as much east as north, have no corner in them. With many blocks every place has one, and the town is as good as an open field to a read of so few places.
+
+**What goes in.** How many blocks, how many of them go north, and how many places the read has.
+
+**What is taken away.** The blocks. Over an open field a walk can stop anywhere on the last line, and every place can be ended in, however many places there are.
+
+**Every case at once.** Every number of blocks, a row each, with the places some walk ends in filled. The rows are full from some way down, and not quite in order: at eight places nine blocks fill every one and ten miss one.
+
+**What it does not show.** A read finding out that there are blocks, or how many: the green is worked out from outside. That anything in the world comes in parts or does not: that is the paint's, and is put in.
+
+**What is put in.** The town or the field; the walk's length, held while it is shared.
+
+**Checked.** `runs/city-blocks/blocks.py`: the corners' places at K = 8 as `runs/no-count/check.py` has them; the narrowest places the two beside the nexus, at every even K from 4 to 128; 2/tan(π/2K) blocks, rounded up, always enough, and the counted number that or one fewer at all 64 even K to 128. The page's own counts are the same at 4, 8, 16 and 32 places. Every button, drags by mouse and touch, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
