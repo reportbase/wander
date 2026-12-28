@@ -1,8 +1,9 @@
 *`plans/nine-things.md`, `runs/nine-things/check.py` (28 Dec 2026, Tom, asked whether to test whether any of the nine
 follows from the others: "yes, test whether any of the nine follows from the others"):* three of R1930's nine are not
-separate. Nothing needs that there be no fourth member, the relation space spoken of being that of a, b and c; holding b : c is what
-*read* means; something kept is inside the next read being of what was kept. For each of the six left there is a case that has
-the other five and not it. A wording is offered and not ruled.
+separate. Nothing needs that there be no fourth member, the relation space spoken of being that of a, b and c; holding
+b : c is what *read* means; something kept is inside the next read being of what was kept. For each of the six left
+there is a case that has the other five and not it. Ruled the same day (R1932), in §2, "What is left at the bottom",
+C2.54.
 
 *`plans/what-is-left.md`, `runs/what-is-left/check.py` (28 Dec 2026, Tom, asked whether to trace the reasons, look for
 circles, and list what is left at the bottom: "yes"):* nine things are held with no reason under them, five for the
@@ -429,6 +430,17 @@ step a share of how far off you are, the same on a rope, or all one length. Pres
 strip, the arrow keys. `?n=` 4 to 768; `?by=` share, rope, same; `?way=` once, half; `?go=0`. `window.__pole` (`state`,
 `walk`, `whole`, `draw`, `play`). Its check is `runs/round-a-pole/pole.py`. No text on it.
 
+*`wedges-round.html`, wedges round a post (28 Dec 2026, Tom, after Breaks in half: "build the next demo").*
+`plans/claim-demos.md`, section 50; §6a's "Why there are four exact points" and §15b's "Which thumbs give exact points"
+(C6a.12, C6a.13). Ruled paper, 12 squares either way, a wedge cut on it from the lower left to a corner, every corner
+marked and the large green ones those whose wedge closes; beside it copies laid round a post, each round outside the
+last, green where they close and violet the gap or lap where not; under them, after each number of wedges to 240, how
+far the last edge is from the first, violet where nearer than ever before and green on the ground where there. The
+paper's squares square, twice, √2 or √3 as tall, which is the thumb. Whether a wedge closes is told in whole numbers;
+how near, by the angle. Press or drag the paper or the bars, or the arrow keys. `?paper=` 1, 4, 2, 3, the thumb squared;
+`?along=`, `?up=` 1 to 12; `?n=` 1 to 240; `?go=0`. `window.__wedge` (`state`, `closes`, `turn`, `off`, `lay`, `draw`).
+Its check is `runs/wedges-round/wedges.py`. No text on it but the buttons'.
+
 *`there-and-back.html`, there and back (28 Dec 2026, Tom, after the two taps page: "build the next demo").*
 `plans/claim-demos.md`, section 48; §11's "Run as code" (C11.2). A toy robot seen from above goes whole steps and turns
 by ratios p to q, and is sent back by the same record: the way out in grey, the way back over it, green where it ends
@@ -604,6 +616,12 @@ then "yes" to the plan and to the run):* `runs/place-across/check.py`'s act at K
 home between acts by a spin times the wait. Even waits give the fixed roll; waits spread over more than a half turn give
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
+
+*`plans/two-things.md`, is one cycle reading two things the place across in other words (28 Dec 2026, Tom: "yes"):* an
+argument, no run. Turning between the two is the place across, but one home cannot follow two things apart: its steps
+stay about the gap, so neither is told closer (from R1862, R1898; argued). So R1925 and R1931 put in two homes kept at
+one vantage, read in turn, and one tie between them: in R1925 when one is read, a leaving of the other; in R1931 one
+rule for both. "Two cycles at one vantage, tied" is the wording proposed.
 
 *`plans/across-pair.md`, `runs/across-pair/check.py`, does a still second thing tell a moving thing's rule for the place
 across (28 Dec 2026, Tom, asked whether to write the plan: "yes"):* one vantage reads two things by the first page's

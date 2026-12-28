@@ -10645,6 +10645,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1932** (28 Dec 2026; Tom, asked whether to test whether any of the nine follows from the others: "yes, test
+  whether any of the nine follows from the others"; asked whether to record it as a ruling and put the six in
+  section 2: "yes, record the ruling and put the six in section 2"). **Of the nine things held, three are not
+  separate, and six are left. That there is no fourth member is not held: a, b and c are the members of the
+  relation space spoken of, and with a fourth theirs is as it was. That holding b : c and letting a run is a read
+  is what *read* means. That something is kept is inside the next read being a read of what was kept. For each of
+  the six there is a case that has the other five and not it.** The six: how a, b and c stand is how much there is
+  of each to the others, with nothing added; any way they can stand can be home; a way to stand is what reads could
+  tell of it, no less and no more; a thing stands at a place on the read; the next read is a read of what was kept;
+  the 1 is a length. Say "argued"; never that a premise is saved, nor that the six ask less than the first page.
+  Changes R1930, and a clause each of R1911, R1916, R1918 and R1921. Argued, not searched for; no new number
+  (R1698). `plans/nine-things.md`, `runs/nine-things/check.py`; §2, C2.54, C2.50, C2.48.
 - **R1931** (28 Dec 2026; Tom, asked whether to write the plan for a still second thing telling a moving thing's rule
   for the place across: "yes"; then "Run the check", "Draft the wording" and "Rule and record"). **Where one cycle reads
   two things and one rule rolls the place across for both, the kept places of a second thing that holds still tell most
@@ -14792,6 +14804,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   angle; about 0.15% of the cooling gas's contacts were met late; a blast's yield needs three amounts and not two; the
   flock's density was 4 and not 0.4; the belt's median is its cut's; and the cause of the gas's shortfall was not
   tested here. Most of the runs told there lost a prediction that is not told. Nothing moves a ruling.
+- **R1932 recorded** (28 Dec 2026; Tom: "yes, record the ruling and put the six in section 2"): *Reads and Writes*
+  §2, "What is left at the bottom" with the six, the case for each and where the other three went, and a clause
+  each in the passages of R1907, R1911 and R1916; C2.54, C2.50 and C2.48 changed; the state page; both rules files;
+  `plans/nine-things.md`.
 - **R1930 recorded** (28 Dec 2026; Tom: "yes, record the ruling and make the three changes"): *Reads and Writes*
   §2, "Why these things are worth putting in" with the nine and the order, "Why one number should tell it", "Why
   there should be no gap" and "Why a third should be possible"; C2.54 is new and C2.49 changed; the state page;

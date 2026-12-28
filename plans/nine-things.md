@@ -2,8 +2,8 @@
 
 *28 December 2026 (Claude; Tom, asked whether to test whether any of the nine follows from the others: "yes, test
 whether any of the nine follows from the others"). `runs/nine-things/check.py`, under a second. Exact mathematics and
-argument, so no predictions were written. The nine are R1930's (`plans/what-is-left.md`). Not ruled, and nothing in
-the paper is changed but one unclear word.*
+argument, so no predictions were written. The nine are R1930's (`plans/what-is-left.md`). Ruled the same day, R1932,
+and in §2.*
 
 **The answer.** Three of the nine are not separate things. Six are left, and for each of the six there is a case that
 has the other five and not it. So the six cannot be cut further by this way of looking.
@@ -89,14 +89,12 @@ pass the first, but for their ends, and fail the second.
 - The numbers and moves behind the first half of 4 are classical (Pythagorean fields; Gauss for the seventh), from
   memory. Not searched for. No new number (R1698).
 
-## Offered, not ruled
+## Ruled, 28 December 2026 (R1932; Tom, asked whether to record it as a ruling and put the six in section 2: "yes, record the ruling and put the six in section 2")
 
 > Of the nine things held, three are not separate, and six are left. That there is no fourth member is not held: a, b
 > and c are the members of the relation space spoken of, and with a fourth theirs is as it was. That holding b : c and
-> letting a run is a read is what *read* means. That something is kept is inside the next read being a read of what was
-> kept. For each of the six there is a case that has the other five and not it. Say "argued"; never that a premise is
-> saved, nor that the six ask less than the first page.
+> letting a run is a read is what *read* means. That something is kept is inside the next read being a read of what
+> was kept. For each of the six there is a case that has the other five and not it. Say "argued"; never that a premise
+> is saved, nor that the six ask less than the first page.
 
-If it is ruled, "What is left at the bottom" in §2 would name the six, with the three and where each went. The passages
-of R1911, R1916 and R1921 would no longer say that a missing fourth is a thing held with no reason. The first page
-would keep its words.
+"What is left at the bottom" in §2 names the six and says where the three went. The first page keeps its words.
