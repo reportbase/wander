@@ -6,11 +6,21 @@ the read side, its still 1, from the write side, it's the value assigned."; "so 
 depend on the value assigned to the thumb."; asked whether to write a plan with predictions: "yes, write the plan").
 Written, committed and merged before the run.*
 
+*Amended before the run, the same day (Tom: "I don't think the thumb has any thing to do with k. the relation space is
+connected to physical space when a value from the physical space is assigned to the thumb. k is the resolution, that is
+a different setting, also assigned from physical space. k has different properties at different sizes, these must be
+considered before the resolution is determined. k is never chosen, just more or less resolution is the dial."; "yes,
+amend then run"). The first version tied the count to the thumb's value, as 8 (A/δ)². That was wrong: A entered only as
+δ/A, the box width in thumbs, and that width is the resolution, a setting of its own. With the resolution set, A drops
+out. So there are two settings, both given from physical space and not tied to each other: the thumb's value, 1 to the
+read and a length to the write, and the resolution, w, turned finer or coarser and never chosen. P3 is now said of w,
+its numbers unchanged, and a table across resolutions is added, reported and not predicted.*
+
 **What it checks.** Tom's proposal, not ruled: the read is the Cauchy, and the write lays boxes on it, all as wide as
 the first, which is centred at home, each as tall as the Cauchy at its middle. The first box is where the thumb is given
-a value: to the read it is 1, to the write a length A. The check is how many boxes there should be, and whether that
-count depends on A. Widths here are in thumbs, the read's; δ is the smallest length the write can notice, physics' and
-put in (R1803), so a box can be no narrower than δ/A thumbs.
+a value: to the read it is 1, to the write a length. The width w of the boxes, in thumbs, is the resolution, a second
+setting from physical space that has nothing to do with the thumb's value. The check is how the gaps the boxes leave go
+with the resolution, and how many boxes a resolution needs before more stop helping.
 
 Kind: a measure on made-up boxes, with an identity; never evidence about the world (R1698). The pieces are classical
 (the midpoint rule, and its error as the curve's total variation); what would be the paper's is the reading.
@@ -29,11 +39,10 @@ numbers below):
 With N given, the sum w/(2π) + 4/(πNw) is least at w² = 8/N: w* = 2√2/√N, and there the two gaps are equal and their sum
 E* = w*/π = 2√2/(π√N). So from the read's side, in thumbs, more boxes always leave less, by 1/√N, and no count is best.
 
-From the write's side the width is held at δ/A. Then the gap inside cannot go under δ/(2πA), and what lies past the last
-box falls to that floor at L = 4A/δ, that is at N = 8 (A/δ)², the 8 being (2√2)². Past that count a box more buys less
-than the floor: this is the count meant (a choice of what "enough" means: the tail no more than the floor). The count
-depends on A only as A/δ, two lengths of the write's against each other; that is by construction and is not a
-prediction.
+With the resolution set, w is held. Then the gap inside cannot go under w/(2π), and what lies past the last box falls to
+that floor at L = 4/w, that is at N = 8/w², the 8 being (2√2)². Past that count a box more buys less than the floor:
+this is the count meant (a choice of what "enough" means: the tail no more than the floor). It follows from the
+resolution and is no second setting.
 
 **Set-up** (`runs/box-count/check.py`). Floats; each box's gap exact through the arctangent, the curve crossing the flat
 top once in each box but the first, at its middle. The floor is the gap inside every box out to 10⁴ thumbs. The best
@@ -47,14 +56,19 @@ width by a grid of 2,001 widths from 10⁻³ to 10 and a golden-section search a
 - P2. For N = 41, 81, 161, 321 and 641 boxes, w*√N within 3% of 2√2 = 2.828 and E*√N within 3% of 2√2/π = 0.900 (the
   3% a choice; what is left over falls as 1/L², about 1% at N = 41).
 
-- P3. For A/δ = 2, 4, 8, 16 and 32, with boxes δ/A wide, the first odd N whose tail is no more than the floor is within
-  5% of 8 (A/δ)²: 32, 128, 512, 2,048 and 8,192 (the 5% a choice).
+- P3. At resolutions w = 1/2, 1/4, 1/8, 1/16 and 1/32, the first odd N whose tail is no more than the floor is within 5%
+  of 8/w²: 32, 128, 512, 2,048 and 8,192 (the 5% a choice).
+
+- Reported, not predicted: across w = 2, 1, 1/2, 1/4, 1/10 and 1/20, the floor against w/(2π), the count found against
+  8/w², the reach, and the gap left there, so that how the boxes behave coarse and fine is in view before any resolution
+  is set.
 
 **Kills.** P1 false: the gap inside is not w/(2π), and the 8 goes with it. P2 false: the two gaps do not trade as said,
-and the best width is not 2√2/√N. P3 false: the count is not 8 (A/δ)².
+and the best width is not 2√2/√N. P3 false: the count a resolution needs is not 8/w².
 
-**What it would and would not say.** If all hold: from the read's side no count of equal boxes is best, the gap only
-falling as 1/√N; a count comes with the thumb's value, as 8 (A/δ)², under this counting of gaps and this meaning of
-enough. Never that the count is the thing's, nor relation space's (R1870), nor that a read lays boxes (the proposal is
-the write's, and not ruled), nor that this finds a tick (R1877). Not yet how it stands to the K places of equal weight
-the paper now has, whose count is set by the fisheye next to home (R1870). No R number is taken; a wording goes to Tom.
+**What it would and would not say.** If all hold: no count of equal boxes is best, the gap only falling as 1/√N; a
+resolution w sets the gap that stays, w/(2π), and the count past which more boxes stop helping, 8/w², under this
+counting of gaps and this meaning of enough. The thumb's value enters none of it. Never that the resolution is chosen,
+nor that the count is the thing's or relation space's (R1870), nor that a read lays boxes (the proposal is the write's,
+and not ruled), nor that this finds a tick (R1877). Not yet how it stands to the K places of equal weight the paper now
+has, whose count is set by the fisheye next to home (R1870). No R number is taken; a wording goes to Tom.

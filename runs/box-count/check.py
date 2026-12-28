@@ -1,6 +1,6 @@
 """Equal-width boxes on the Cauchy: the gap inside, the gap past the last box, and the count (plans/box-count.md).
 
-Written before the run. Floats only; every integral is exact through the arctangent."""
+Written before the run; amended before it, P3 said of the resolution w and a table added. Floats only; every integral is exact through the arctangent."""
 import math
 import sys
 
@@ -63,6 +63,26 @@ def best_width(n):
     return w, gap(w, n)
 
 
+def count(w):
+    fl = floor(w)
+    n = 0
+    while tail(w, n) > fl:
+        n += 1
+    return 2 * n + 1
+
+
+def table():
+    out = ["Reported, not predicted: coarse to fine"]
+    out.append("  %-6s %-10s %-10s %-8s %-8s %-8s %-10s" % ("w", "floor", "w/(2 pi)", "N", "8/w^2", "reach", "gap left"))
+    for w in (2, 1, 0.5, 0.25, 0.1, 0.05):
+        fl = floor(w)
+        N = count(w)
+        n = (N - 1) // 2
+        out.append("  %-6g %-10.5f %-10.5f %-8d %-8.0f %-8.2f %-10.5f"
+                   % (w, fl, w / (2 * PI), N, 8 / w ** 2, (n + 0.5) * w, inside(w, n) + tail(w, n)))
+    return out
+
+
 def main():
     out = []
     ok = {}
@@ -86,20 +106,16 @@ def main():
                    % (N, w, a, 100 * da, e, b, 100 * db))
         p2 &= da < 0.03 and db < 0.03
     ok["P2"] = p2
-    out.append("P3. Boxes of width delta/A: the first odd N whose tail is no more than the floor, against 8 (A/delta)^2")
+    out.append("P3. Boxes at resolution w: the first odd N whose tail is no more than the floor, against 8/w^2")
     p3 = True
     for r in (2, 4, 8, 16, 32):
         w = 1 / r
-        fl = floor(w)
-        n = 0
-        while tail(w, n) > fl:
-            n += 1
-        N = 2 * n + 1
+        N = count(w)
         off = abs(N / (8 * r * r) - 1)
-        out.append("  A/delta = %-3d floor = %.5f  N = %-6d 8 (A/delta)^2 = %-6d off by %.2f%%  gap left %.5f, delta/(pi A) = %.5f"
-                   % (r, fl, N, 8 * r * r, 100 * off, inside(w, n) + tail(w, n), 1 / (PI * r)))
+        out.append("  w = 1/%-3d N = %-6d 8/w^2 = %-6d off by %.2f%%" % (r, N, 8 * r * r, 100 * off))
         p3 &= off < 0.05
     ok["P3"] = p3
+    out.extend(table())
     out.append("")
     out.append("  ".join("%s %s" % (k, "held" if v else "FAILED") for k, v in ok.items()))
     print("\n".join(out))
