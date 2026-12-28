@@ -140,6 +140,7 @@
                 <tr><th scope="row"><a href="#how-far-out">Twice as far takes four times the places</a></th><td><a href="lamp-post.html">A lamp and a long road</a></td><td><a href="lamp-post.html?by=patches&amp;d=8">the road cut evenly</a></td></tr>
                 <tr><th scope="row"><a href="#in-levels">How fine the parts have to be</a></th><td><a href="snap-path.html?m=256&amp;K=8">256 turns, by the rule</a></td><td><a href="snap-path.html?m=256&amp;K=8&amp;snap=16">each snapped at 16</a></td></tr>
                 <tr><th scope="row"><a href="#next-read">What sets the next read</a></th><td><a href="handover.html">A place laid over the whole</a></td><td><a href="handover.html?n=4&amp;t=4:37&amp;way=last&amp;go=0">the stretch left out</a></td></tr>
+                <tr><th scope="row"><a href="#bakers-fold">What a fold loses, the layers keep</a></th><td><a href="bakers-fold.html">The baker’s fold</a></td><td><a href="bakers-fold.html?n=4&amp;K=4">four layers told apart</a><a href="bakers-fold.html?n=4&amp;K=1">none</a></td></tr>
                 <tr><th scope="row"><a href="#keep-place">What keeping a place is for</a></th><td><a href="keep-place.html">A place kept</a></td><td><a href="keep-place.html?back=16">settled every 16th knock</a></td></tr>
                 <tr><th scope="row"><a href="#two-trains">A record cannot say which of two moved</a></th><td><a href="two-trains.html?platform=seen">Two trains, with a platform</a></td><td><a href="two-trains.html">the platform hidden</a><a href="two-trains.html?platform=wheels">the platform on wheels</a></td></tr>
                 <tr><th scope="row"><a href="#train-stops">A clock is needed for stops alone</a></th><td><a href="train-stops.html">A train and its stops</a><a href="train-stops.html?clock=uneven">an uneven clock</a></td><td><a href="train-stops.html?clock=none">no clock</a><a href="train-stops.html?clock=wheels">a clock on its wheels</a></td></tr>
@@ -773,6 +774,17 @@
         <p>An hour hand by itself tells the whole time. Say which of the twelve places it is in, lay that place over the whole dial again, and the hand in it is the minute hand. Do it twice more and it tells seconds. Each read needs only the last place kept. Take the stretch away, and only move to the place kept, and the clock loses its minute hand: it can tell half an hour and never less. Let the hand go on and the stretch has a price, since each dial
         goes twelve times as fast as the last, and what was kept is soon out of date, the finest first. The account is <i>Reads and Writes</i>, §5.</p>
         <p class="try">Try: <a href="handover.html">your own time</a><a href="handover.html?n=4&amp;t=4:37&amp;way=last&amp;go=0">without the stretch</a><a href="handover.html?n=6&amp;t=4:37&amp;way=all&amp;go=0">all the places kept</a><a href="handover.html?n=6&amp;t=4:37&amp;going=1&amp;go=0">the hand going</a><a href="handover.html?n=6&amp;t=4:37&amp;K=2&amp;go=0">K = 2</a></p>
+    </section>
+
+    <section class="card" id="bakers-fold">
+        <div class="tag">a demo: what the handover drops</div>
+        <h2><a href="bakers-fold.html">The baker’s fold</a></h2>
+        <p>Put raisins in a slab of dough. Stretch it to twice its length and fold it over, and it is the same slab again. Do that a few times and your raisins are anywhere.
+        Yet none of them is lost. Every fold leaves each raisin in one layer or another, and the layer says which half it came from. Unfold by the layers, and the third slab has every raisin back where you put it, in green.
+        Now press the layers together, so that only four can be told apart. Two folds can still be undone. At the third the oldest answer is pushed out, and each raisin could have come from two places. At the fourth it is four. Those are the violet lines.
+        A baker turns the far half over. Cut it and lay it on instead, and as much is told.
+        The second number, the layer, is put in, and the mathematics is classical (Rokhlin 1961). The account is <i>Reads and Writes</i> §5, “A second ratio, to hold the crossing”.</p>
+        <p class="try">Try: <a href="bakers-fold.html">all the layers</a><a href="bakers-fold.html?n=2&amp;K=4">four layers, two folds</a><a href="bakers-fold.html?n=3&amp;K=4">and a third</a><a href="bakers-fold.html?n=6&amp;K=1">no layers</a><a href="bakers-fold.html?n=4&amp;way=cut">cut and laid on</a></p>
     </section>
 
     <section class="card" id="keep-place">

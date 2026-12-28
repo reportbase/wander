@@ -459,6 +459,16 @@ the 355 entries of `codata2022.txt`, NIST's own file, by a formula with h that h
 carries its units, what it is made of and its π's along; `sort.txt` lists them all. `plans/constants-plan.md` has the
 rule and the predictions, written first, and the results; physics paper §12.2.
 
+*`bakers-fold.html`, the baker's fold (28 Dec 2026, Tom: "do one for bakers fold").* `plans/claim-demos.md`, section 52;
+§5's "A second ratio, to hold the crossing" (C5.73) and "The handover". Three slabs of dough from the side: as it was,
+its near half pale and its far half darker, with raisins to put in, drag and take out; as it is now, stretched and laid
+on itself up to 6 times; and taken back by where each raisin is along it and its layer, green where that leaves one
+place along and violet lines at every place it could have come from. Under them the ringed raisin's halves written down,
+and every count of folds against every count of layers told apart, to press. `?n=` 0 to 6 folds; `?K=` 1, 2, 4, 8, 16,
+32 layers told apart, 0 for all; `?way=cut`; `?at=.2-.5_.7-.3` raisins, along and up; `?go=0`. `window.__fold` (`state`,
+`after`, `before`, `told`, `fold`, `draw`, `halves`). Its check is `runs/bakers-fold/fold.py`. `handover.html` is the
+same stretch with one place kept. No text on it.
+
 *`in-step.html`, in step (28 Dec 2026, Tom, after Wedges round a post: "build the next demo").* `plans/claim-demos.md`,
 section 51; §15a's "What a record is told from" (C5.79, R1869). Beads tied each to its next ones by like springs and
 shaken without end, in a row of 32, a sheet 64 by 64 and a block 64 by 20 by 20, one line of 32 shown of each, how far

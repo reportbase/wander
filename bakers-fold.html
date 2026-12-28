@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The baker's fold</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 5, "A second
+   ratio, to hold the crossing", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --d0: #f3e3c3; --d1: #dcbd86; --dm: #e8d0a5;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --d0: #6a5a3c; --d1: #463a25; --dm: #584a31; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --d0: #6a5a3c; --d1: #463a25; --dm: #584a31; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#first, #all { cursor: pointer; } #first { touch-action: pan-y; } #first, #now, #again, #list, #all { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>The baker's fold</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegN">Folds</span><div class="seg" id="segN" role="group" aria-labelledby="lsegN"><button type="button" data-v="0">0</button><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button></div></div>
+      <div class="ctl"><span id="lf">The dough</span><div class="seg" role="group" aria-labelledby="lf"><button type="button" id="bFold">Fold it</button></div></div>
+      <div class="ctl"><span id="lsegK">Layers told apart</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="4">4</button><button type="button" data-v="8">8</button><button type="button" data-v="16">16</button><button type="button" data-v="32">32</button><button type="button" data-v="0">All</button></div></div>
+      <div class="ctl"><span id="lsegW">The far half</span><div class="seg" id="segW" role="group" aria-labelledby="lsegW"><button type="button" data-v="folded">Folded over</button><button type="button" data-v="cut">Cut and laid on</button></div></div>
+      <div class="ctl"><span id="lr">Raisins</span><div class="seg" role="group" aria-labelledby="lr"><button type="button" id="bClear">None</button><button type="button" id="bFace">A face</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="first" role="group" tabindex="0" aria-label="The dough before any fold, its near half pale and its far half darker. Press to put a raisin in, drag to move one, press the ringed one to take it out; the arrow keys move it."></svg></div>
+  <div class="figure"><svg id="now" role="img" aria-label="The dough now, folded, its layers pale and dark by the half they came from, with the same raisins."></svg></div>
+  <div class="figure"><svg id="again" role="img" aria-label="The dough taken back to before the folds, by where each raisin is along it and the layer it is in: green where that leaves one place along, violet at every place it could have come from."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="list" viewBox="0 0 360 360" role="img" aria-label="The ringed raisin, a line for each fold: which half it was in, and the stretch of the first dough that the halves so far leave. The dotted line is where it was put."></svg></div>
+    <div class="figure"><svg id="all" viewBox="0 0 360 360" role="group" aria-label="Every case: folds across, 0 to 6; layers told apart up, 1 to 32 and all. The strokes are the places a raisin could have come from, green where there is one. Press a square to go to it."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // THE BAKER'S FOLD (28 Dec 2026, Tom: "do one for bakers fold"; plans/claim-demos.md, section 52).
+  // The paper's section 5, "A second ratio, to hold the crossing" (C5.73) and "The handover"; runs/bakers-fold/fold.py.
+  //
+  // Dough, seen from the side. It is stretched to twice its length and its far half laid on the near one, so that it is the same slab again, ready for the next.
+  // Raisins put in it are soon anywhere. Along the dough alone nothing says which half a raisin came from, and every fold makes one more such answer missing. Its layer says it, and taken back by their layers all of them are where they were put.
+  // Taken away: the layers. With so many heights told apart and no more, each fold past that pushes the oldest answer out, and a raisin could have come from twice as many places as before.
+  // Folded over, the far half is turned round; cut and laid on, it is not, and that is the handover as the paper has it. Either way the same is told.
+  // Put in: the second number, up the dough, by asking that nothing be lost. The dough is a picture (R1672): its two ends are lengths of one stuff, and nothing in the relation space is stretched.
+  // Classical (the baker's map; Rokhlin 1961). A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const MOST = 6, KS = [1, 2, 4, 8, 16, 32, 0], FACE = [[0.2588, 0.770], [0.3609, 0.780], [0.3123, 0.520], [0.2031, 0.420], [0.2341, 0.270], [0.2692, 0.170], [0.3120, 0.130], [0.3558, 0.175], [0.3879, 0.280], [0.4218, 0.430]];
+  const own = (q.get('at') || '').split('_').map(s => s.split('-').map(parseFloat)).filter(p => p.length === 2 && p.every(v => v > 0 && v < 1)).slice(0, 60);
+  const state = { n: clamp(Math.round(+q.get('n')) || 0, 0, MOST), K: q.has('K') && KS.includes(+q.get('K')) ? +q.get('K') : 0, way: q.get('way') === 'cut' ? 'cut' : 'folded', put: own.length ? own : FACE.map(p => p.slice()), pick: 0, want: 0, t: 0 };
+  const go1 = ([x, y]) => x < .5 ? [2 * x, y / 2, 0] : state.way === 'folded' ? [2 - 2 * x, 1 - y / 2, 1] : [2 * x - 1, (y + 1) / 2, 1];
+  const back1 = ([x, y]) => y < .5 ? [x / 2, 2 * y] : state.way === 'folded' ? [1 - x / 2, 2 - 2 * y] : [(x + 1) / 2, 2 * y - 1];
+  const after = (p, n) => { let r = p; for (let i = 0; i < n; i++) r = go1(r); return r; }, before = (p, n) => { let r = p; for (let i = 0; i < n; i++) r = back1(r); return r; };
+  // what the place along and the height kept leave open: every layer that height may be in, taken back, as [along, from, to]
+  function told(p, n = state.n, K = state.K) { const [x, y] = after(p, n); if (!K) { const r = before([x, y], n); return [[r[0], r[1], r[1]]]; } const r = Math.min(K - 1, Math.floor(y * K)), L = 2 ** n, out = []; for (let i = Math.floor(r / K * L); i < L && i / L < (r + 1) / K; i++) { const a = Math.max(i / L, r / K), b = Math.min((i + 1) / L, (r + 1) / K), e = (b - a) * 1e-6, u = before([x, a + e], n), v = before([x, b - e], n); out.push([u[0], Math.min(u[1], v[1]), Math.max(u[1], v[1])]); } return out; }
+  // the layers from the bottom up, each by which half of the first dough it is of
+  const halves = n => { const out = []; for (let i = 0; i < 2 ** n; i++) out.push(before([.5, (i + .5) / 2 ** n], n)[0] < .5 ? 0 : 1); return out; };
+  const tone = ['d0', 'd1'], wide = el => Math.max(300, Math.min(832, el.clientWidth || 832)), geo = {};
+  const raisin = (x, y, on) => `<circle cx="${f(x)}" cy="${f(y)}" r="${on ? 7 : 5.5}" fill="${css('fg')}" stroke="${css('panel')}" stroke-width="1.5"/>`;
+  function first() { const el = $('first'), w = wide(el), H = w < 520 ? 110 : 150, m = 14; geo.first = { w, H, m }; el.setAttribute('viewBox', `0 0 ${w} ${H}`); const X = x => m + x * (w - 2 * m), Y = y => H - m - y * (H - 2 * m); let s = ''; for (const h of [0, 1]) s += `<rect x="${f(X(h / 2))}" y="${m}" width="${f((w - 2 * m) / 2)}" height="${H - 2 * m}" fill="${css(tone[h])}"/>`; state.put.forEach((p, i) => { if (i === state.pick) s += `<circle cx="${f(X(p[0]))}" cy="${f(Y(p[1]))}" r="11" fill="none" stroke="${css('fg')}" stroke-width="1.5"/>`; s += raisin(X(p[0]), Y(p[1]), i === state.pick); }); el.innerHTML = s; }
+  // the dough now, or on its way through the next fold: t from 0 to 1 stretches it, 1 to 2 lays the far half on, 2 to 3 looks closer again
+  function now() {
+    const el = $('now'), w = wide(el), H0 = w < 520 ? 110 : 150, m = 14, H = H0 + 26, t = state.t, a = Math.min(1, t), b = clamp(t - 1, 0, 1), c = clamp(t - 2, 0, 1), len = 1 + a, z = (w - 2 * m) / (t <= 1 ? len : 2 - c), zh = (H0 - 2 * m) * (t <= 1 ? 1 : 1), hi = 1 / len; el.setAttribute('viewBox', `0 0 ${w} ${H}`);
+    const e = b * b * (3 - 2 * b), cs = Math.cos(Math.PI * e), lift = Math.sin(Math.PI * e) * .12, base = H - m;
+    const at = (x, y) => { let u = x * len, v = y * hi; if (t > 1 && x >= .5) { if (state.way === 'folded') { u = 1 + (u - 1) * cs; v = .5 + (v - .5) * cs + lift; } else { u -= e; v += Math.min(1, e * 2) * .5 + lift * .4; } } return [m + u * z, base - v * zh]; };
+    const n = state.n, K = state.K, L = halves(n); let s = '';
+    if (t === 0) {
+      // at rest: its layers, as far as heights are told apart; where one height holds layers of both halves, neither tone
+      if (n === 0 && !K) for (const h of [0, 1]) s += `<rect x="${f(m + h * z / 2)}" y="${f(base - zh)}" width="${f(z / 2)}" height="${f(zh)}" fill="${css(tone[h])}"/>`;
+      else { const R = K || L.length; for (let r = 0; r < R; r++) { const got = new Set(); if (n === 0) { got.add(0); got.add(1); } else for (let i = Math.floor(r / R * L.length); i < L.length && i / L.length < (r + 1) / R; i++) got.add(L[i]); if (n === 0) for (const h of [0, 1]) s += `<rect x="${f(m + h * z / 2)}" y="${f(base - (r + 1) / R * zh)}" width="${f(z / 2)}" height="${f(zh / R)}" fill="${css(tone[h])}"/>`; else s += `<rect x="${m}" y="${f(base - (r + 1) / R * zh)}" width="${f(z)}" height="${f(zh / R + .3)}" fill="${css(got.size > 1 ? 'dm' : tone[[...got][0]])}"/>`; } if (R > 1) { let d = ''; for (let r = 1; r < R; r++) d += `M${m},${f(base - r / R * zh)}h${f(z)}`; s += `<path d="${d}" stroke="${css('panel')}" stroke-width="${R > 32 ? .4 : 1}"/>`; } }
+      state.put.forEach((p, i) => { const r = after(p, n), y = K ? (Math.min(K - 1, Math.floor(r[1] * K)) + .5) / K : r[1]; if (i === state.pick) s += `<circle cx="${f(m + r[0] * z)}" cy="${f(base - y * zh)}" r="11" fill="none" stroke="${css('fg')}" stroke-width="1.5"/>`; s += raisin(m + r[0] * z, base - y * zh, i === state.pick); });
+    } else {
+      for (const h of [0, 1]) L.forEach((k, i) => { const A = at(h ? .5 : 0, i / L.length), B = at(h ? 1 : .4999999, (i + 1) / L.length); s += `<rect x="${f(Math.min(A[0], B[0]))}" y="${f(Math.min(A[1], B[1]))}" width="${f(Math.abs(B[0] - A[0]))}" height="${f(Math.abs(B[1] - A[1]) + .3)}" fill="${css(tone[n ? k : h])}"/>`; });
+      state.put.forEach((p, i) => { const r = after(p, n), A = at(r[0], r[1]); s += raisin(A[0], A[1], i === state.pick); });
+    }
+    el.innerHTML = s;
+  }
+  function again() { const el = $('again'), w = wide(el), H = w < 520 ? 110 : 150, m = 14, X = x => m + x * (w - 2 * m), Y = y => H - m - y * (H - 2 * m); el.setAttribute('viewBox', `0 0 ${w} ${H}`); let s = ''; for (const h of [0, 1]) s += `<rect x="${f(X(h / 2))}" y="${m}" width="${f((w - 2 * m) / 2)}" height="${H - 2 * m}" fill="${css(tone[h])}"/>`;
+    const one = !state.K || 2 ** state.n <= state.K, c = css(one ? 'over' : 'off'); let d = '', dots = ''; state.put.forEach(p => { for (const [x, a, b] of told(p)) { if (Y(a) - Y(b) < 1) dots += `<circle cx="${f(X(x))}" cy="${f(Y(a))}" r="5.5" fill="${c}" stroke="${css('panel')}" stroke-width="1.5"/>`; else d += `M${f(X(x))},${f(Y(a) - 2)}V${f(Y(b) + 2)}`; } });
+    const many = state.put.length * (state.K ? Math.max(1, 2 ** state.n / state.K) : 1); el.innerHTML = s + (d ? `<path d="${d}" stroke="${c}" stroke-width="${many > 300 ? 1.5 : many > 80 ? 2.5 : 5}" stroke-linecap="round" opacity="${many > 300 ? .6 : .9}"/>` : '') + dots; }
+  // the picked raisin's halves, written down fold by fold, and the stretch of the first dough they alone leave
+  function list() { let s = ''; const p = state.put[state.pick], m = 14, rh = 48; if (p) { const X = x => 70 + x * 276; s += `<path d="M${f(X(p[0]))},10V350" stroke="${css('fg')}" stroke-width="1" stroke-dasharray="2 5"/>`; let r = p, lo = 0, hi = 1; for (let i = 0; i <= MOST; i++) { const y = 12 + i * rh; if (i > state.n) { s += `<rect x="70" y="${y + 8}" width="276" height="20" fill="none" stroke="${css('hair')}"/>`; continue; } if (i) { const l = 2 ** -i, k = Math.min(2 ** i - 1, Math.floor(p[0] / l)); lo = k * l; hi = lo + l; r = go1(r); for (const h of [0, 1]) s += `<rect x="${m + h * 20}" y="${y + 8}" width="20" height="20" fill="${h === r[2] ? css('fg') : 'none'}" stroke="${css('muted')}"/>`; } s += `<rect x="70" y="${y + 8}" width="276" height="20" fill="${css('faint')}"/><rect x="${f(X(lo))}" y="${y + 8}" width="${f(Math.max(3, (hi - lo) * 276))}" height="20" fill="${css('over')}"/>`; } } $('list').innerHTML = s; }
+  // every count of folds, across, against every count of heights told apart, up: how many places a raisin could have come from
+  const CX = 14, CW = 47.4, CH = 47.4; function all() { let s = ''; KS.forEach((K, j) => { for (let n = 0; n <= MOST; n++) { const x = CX + n * CW, y = 14 + (KS.length - 1 - j) * CH, c = K ? Math.max(1, 2 ** n / K) : 1; s += `<rect x="${f(x + 1.5)}" y="${f(y + 1.5)}" width="${CW - 3}" height="${CH - 3}" rx="4" fill="${css('faint')}"/>`; let d = ''; for (let i = 0; i < c; i++) { const u = x + CW / 2 + (i - (c - 1) / 2) * Math.min(7, 38 / c); d += `M${f(u)},${f(y + 12)}V${f(y + CH - 12)}`; } s += `<path d="${d}" stroke="${css(c > 1 ? 'off' : 'over')}" stroke-width="${c > 32 ? .5 : c > 8 ? 1 : 3}"/>`; if (n === state.n && K === state.K) s += `<rect x="${f(x)}" y="${f(y)}" width="${CW}" height="${CH}" rx="5" fill="none" stroke="${css('fg')}" stroke-width="3"/>`; } }); $('all').innerHTML = s; }
+  function draw() { first(); now(); again(); list(); all(); for (const [id, v] of [['segN', state.t || state.want > state.n ? state.want : state.n], ['segK', state.K], ['segW', state.way]]) for (const b of $(id).children) if (b.dataset.v) b.setAttribute('aria-pressed', b.dataset.v === String(v)); }
+  let raf = 0, was = 0; const go = () => { if (!raf) { was = performance.now(); raf = requestAnimationFrame(tick); } };
+  function tick(t) { raf = 0; const dt = clamp(t - was, 0, 60) / 1000; was = Math.max(was, t); if (state.want <= state.n) { state.t = 0; draw(); return; } state.t += dt * 2.1; if (state.t >= 3) { state.t = 0; state.n++; draw(); } else now(); if (state.want > state.n) raf = requestAnimationFrame(tick); }
+  function fold(n) { n = clamp(n, 0, MOST); state.want = n; if (n <= state.n || calm) { state.n = n; state.t = 0; draw(); } else { draw(); go(); } }
+  const still = () => { if (state.t) { state.t = 0; state.n = state.want; } };
+  $('segN').addEventListener('click', e => { const b = e.target.closest('button'); if (b) fold(+b.dataset.v); }); $('segK').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.K = +b.dataset.v; draw(); } }); $('segW').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { still(); state.way = b.dataset.v; draw(); } });
+  $('bFold').addEventListener('click', () => { if (state.n >= MOST) state.n = state.want = 0; fold(Math.max(state.n, state.want) + 1); }); $('bClear').addEventListener('click', () => { state.put = []; state.pick = 0; draw(); }); $('bFace').addEventListener('click', () => { state.put = FACE.map(p => p.slice()); state.pick = 0; draw(); });
+  // press the first dough: a raisin is put there, or one that is there is picked; drag moves it; a second press on the picked one takes it out
+  let held = -1, moved = false, had = false; const spot = e => { const el = $('first'), b = el.getBoundingClientRect(), g = geo.first; return [clamp(((e.clientX - b.left) / b.width * g.w - g.m) / (g.w - 2 * g.m), .003, .997), clamp((g.H - g.m - (e.clientY - b.top) / b.height * g.H) / (g.H - 2 * g.m), .03, .97)]; };
+  $('first').addEventListener('pointerdown', e => { try { $('first').setPointerCapture(e.pointerId); } catch (_) { } const p = spot(e), g = geo.first; let best = -1, d = 14; state.put.forEach((r, i) => { const u = Math.hypot((r[0] - p[0]) * (g.w - 2 * g.m), (r[1] - p[1]) * (g.H - 2 * g.m)); if (u < d) { d = u; best = i; } }); moved = false; had = best >= 0 && best === state.pick; if (best < 0) { if (state.put.length >= 60) state.put.shift(); state.put.push(p); best = state.put.length - 1; } held = state.pick = best; draw(); });
+  $('first').addEventListener('pointermove', e => { if (held < 0) return; const p = spot(e), r = state.put[held], g = geo.first; if (!moved && Math.hypot((r[0] - p[0]) * g.w, (r[1] - p[1]) * g.H) < 5) return; moved = true; state.put[held] = p; draw(); });
+  $('first').addEventListener('pointerup', () => { if (held >= 0 && had && !moved) { state.put.splice(held, 1); state.pick = Math.max(0, state.put.length - 1); draw(); } held = -1; }); $('first').addEventListener('pointercancel', () => { held = -1; });
+  $('first').addEventListener('keydown', e => { const p = state.put[state.pick], d = { ArrowLeft: [-.01, 0], ArrowRight: [.01, 0], ArrowUp: [0, .04], ArrowDown: [0, -.04] }[e.key]; if (p && d) { e.preventDefault(); state.put[state.pick] = [clamp(p[0] + d[0], .003, .997), clamp(p[1] + d[1], .03, .97)]; draw(); } });
+  $('all').addEventListener('click', e => { const b = $('all').getBoundingClientRect(), n = Math.floor(((e.clientX - b.left) / b.width * 360 - CX) / CW), j = KS.length - 1 - Math.floor(((e.clientY - b.top) / b.height * 360 - 14) / CH); if (n < 0 || n > MOST || j < 0 || j >= KS.length) return; state.K = KS[j]; state.n = state.want = n; state.t = 0; draw(); });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } }); window.__fold = { state, after, before, told, fold, draw, halves }; state.want = state.n; draw(); if (q.get('go') !== '0' && !calm && !q.has('n')) fold(4); else if (calm && !q.has('n') && q.get('go') !== '0') fold(4);
+})();
+</script>
+</body>
+</html>
