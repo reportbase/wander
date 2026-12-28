@@ -7,7 +7,7 @@ measured data, and the distance ladder. What stands before it was read already (
 §7.1 and §7.3 and one §7.2. My list was made first and was not shown to them. Each point was then checked in the paper,
 in the runs' own plans and outputs, or by calculation (`runs/physics-cold/ninth.py`, its parts named in brackets). Line
 numbers are the paper's as it stood. There are 49 repairs. None of them moves a ruling, so no wording is offered for
-one. Nothing in the paper was changed by the reading.
+one. Nothing in the paper was changed by the reading. The repairs were made the next day, below.
 
 **In short.** The measured figures are nearly all as the runs have them. What is wrong is mostly what is said round
 them. The circle on the step is called the place where a depth is told best, and that is so only for a thing straight
@@ -173,3 +173,21 @@ table; the 6.6% and the f ≥ 5 kills, told rightly; the 58 galaxies and the 0.0
 
 Not checked: the runs' data against their archives, or Legendre's and Girard's pieces in the original; Tully et al.'s
 volume and page; STC's 99% by running it again.
+
+## What was done
+
+28 December 2026 (Tom, asked whether to make the 49 repairs: "yes"). All 49 are made, and §7 is written through again
+besides the drafted passages. Otherwise than listed or drafted:
+
+- Row 15: s₁, s₂ and p, q, r as said, and g for the scale, so that γ is the angle alone.
+
+- Row 38: Hunt and Reffert, Menger and NED-D's own paper are added too, eight references in all, each looked up. Girard
+and Legendre are named with no entry: neither was seen at first hand.
+
+- Row 40: §13.2's rows are in step and not cut.
+
+- Row 43: that a second prediction on Cosmicflows-4, on the size of the errors, was killed is told as well.
+
+- What lies outside the lines is done: the 27 for 26, the "7% to 79%" and "never settles" wherever the papers have them,
+and dated notes in two plans and the second stock-take. HMD's plan has one on Bailey, whose abstract was read and does
+not have what the plan puts in it. SPN's old entries and the archive are left as they were.

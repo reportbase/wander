@@ -14694,6 +14694,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper's §7 repaired** (28 Dec 2026; Tom, asked whether to make the 49 repairs: "yes";
+  `plans/physics-cold-9.md`, "What was done"; no ruling). *Reads and Writes in Physics*, all 49; the section is written
+  through again. The best place for a depth is said for a point straight out from the step's middle and for one to the
+  side. Hubble's slopes are given to NED-D, with their errors. The ten killed predictions are told. The five runs on
+  measured values have a paragraph each, with one table of how often the read's interval and the prior's hold the truth
+  by the size of the error, so that like stands beside like; the values of H₀ move to §7.3. GCP's far clusters are 26.
+  §11, four rows and three passages of §13, the abstract and "Code and data" are in step, and eight references are
+  added. *Reads and Writes* §16 and essay 42 have a figure or a clause put right, and the plans of GCP and HMD and the
+  second stock-take carry dated notes. No run's verdict changes; no premise moves; no new number.
 - **The physics paper read cold, its §7** (27 Dec 2026; Tom, asked whether to read it next: "yes, read section 7 cold";
   `plans/physics-cold-9.md`, `runs/physics-cold/ninth.py`; no ruling). *Reads and Writes in Physics*, lines 1876 to
   2008, checked sentence by sentence by two Claudes that had not seen the work and by me: 49 repairs. The measured
