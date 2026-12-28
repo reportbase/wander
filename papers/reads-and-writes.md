@@ -2517,17 +2517,20 @@ is how unlike the two halves of one place are on a straight line. The array lays
 back by one arctangent; the relation space finds a pixel's slot by division and needs one tangent a layout, and no
 arctangent.
 
-*Alike in purpose* (R1949, rewording R1948; Tom: "they are similar in purpose, not function. both let you browse their
-relation space."; asked whether to rule and record it and split the figure: "rule and record, split the figure. that
-only supports this comparison. arctan has n relation space modifications to the more simple cauchy."). The arctangent
-and the Cauchy are alike in purpose, not in function: each lets a relation space be browsed. The Cauchy is the simpler.
-It browses the K relation space by K places of equal weight, their edges laid by tangent addition and a slot found by
+*Alike in purpose* (R1949, rewording R1948; R1950; Tom: "they are similar in purpose, not function. both let you browse
+their relation space."; asked whether to rule and record it and split the figure: "rule and record, split the figure.
+that only supports this comparison. arctan has n relation space modifications to the more simple cauchy."). The
+arctangent and the Cauchy are alike in purpose, not in function: each is for browsing. The Cauchy is the simpler. It
+browses the K relation space by K places of equal weight, their edges laid by tangent addition and a slot found by
 division, which needs K only, with no arctangent and no π: the single vantage's way, the relation-space toolbar. The
 arctangent browses the N relation space, a turn for each item, and its modifications to the Cauchy are the N relation
 space's: N, the whole round, π, and the turn as the coordinate: the dual vantage's way, the array's toolbar.
 `two-toolbars.html` sets the two side by side, and only for this comparison. That arctan(t)/π + ½ is the Cauchy's weight
-out to t is classical arithmetic, and not their likeness. Never say they are one function, nor that the read takes an
-arctangent.
+out to t is classical arithmetic, and not their likeness. A relation space is browsed with the Cauchy, never with the
+arctangent (R1950; Tom: "what ever classical says is still correct. this was more an insight about purpose. you can
+browse a relation space, but you do it with cauchy not arctan."; asked whether to rule and record it: "rule and
+record"): the arctangent browses an array of N, which is the N relation space with its modifications; what classical
+says of the two stays correct. Never say they are one function, nor that the read takes an arctangent.
 
 *The buttons' heights* (R1941; Tom: "in our toolbars, the button widths are the same, and around 40 buttons, the fish
 eye distortion is to small to notice."; "to be accurate, the toolbar buttons would need to vary in height not width. but
