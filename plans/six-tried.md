@@ -1,10 +1,10 @@
 # The six, tried by a fresh reader
 
-*28 December 2026 (Claude; Tom, asked whether to have a fresh reader try to break the six and the new steps: "yes, have
-a fresh reader try to break the six"). A Claude that had not seen the work read the first page and §2's block on the
-reasons (R1930, R1932), made its own list, and only then opened the notes. I made a list too, before seeing its. The
-chief counterexamples were then worked again by me (`runs/six-tried/check.py`, under a second). Nothing in the paper is
-changed. The wording at the end is offered and not ruled.*
+*28 December 2026 (Claude; Tom, asked whether to have a fresh reader try to break the six and the new steps: "yes,
+have a fresh reader try to break the six"). A Claude that had not seen the work read the first page and §2's block on
+the reasons (R1930, R1932), made its own list, and only then opened the notes. I made a list too, before seeing its.
+The chief counterexamples were then worked again by me (`runs/six-tried/check.py`, under a second). The wording at the
+end was ruled the same day, R1934, and §2 is put right.*
 
 **The answer.** Six lines can stand, but not in the words R1932 has. One half of the third line has no case, because
 it follows from the second. The argument for one number, which I added with R1930, needs two things that are not said.
@@ -107,14 +107,14 @@ went out came back in the meaning of *read*, and "one row" had been used without
 - For the ring of 12 the write runs only until places are one way wide, and then K has a most.
 - No new number (R1698).
 
-## Offered, not ruled
+## Ruled, 28 December 2026 (R1934; Tom, asked whether to record the reworded six as a ruling and put section 2 right: "yes, record the reworded six and put section 2 right")
 
 > The six things held are worded so. Read: how the members stand is how much there is of each to the others, with
-> nothing added but which side of home; any way they can stand can be home, by a move that keeps how much and takes reads
-> to reads; between any two ways there is another, and kept places every few of which share a way all share one. Write:
-> which place is kept hangs on where a thing stands; the next read is a read of the place that was kept. Size: the 1 is a
-> length. A read is one relation in one row, the same row whichever place is home, and that is put in with the word. That
-> two ways no read tells apart are one follows from any way being home, and does not give one number. Say "argued".
+> nothing added but which side of home; any way they can stand can be home, by a move that keeps how much and takes
+> reads to reads; between any two ways there is another, and kept places every few of which share a way all share one.
+> Write: which place is kept hangs on where a thing stands; the next read is a read of the place that was kept. Size:
+> the 1 is a length. A read is one relation in one row, the same row whichever place is home, and that is put in with
+> the word. That two ways no read tells apart are one follows from any way being home, and does not give one number.
+> Say "argued".
 
-If it is ruled, §2's "What is left at the bottom" and "Why one number should tell it" are put right, with a clause each
-in the passages on no gap and on a finite K, and the mends 6 to 13. The first page would keep its words.
+All thirteen mends and the one on amplitudes are in §2, with a sentence in §5. The first page keeps its words.
