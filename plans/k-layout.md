@@ -79,3 +79,8 @@ plan named the standard deviation, so P1 stands as failed.
 1.08 across a hundredfold in n, the shot-noise law (classical, a reproduction). The counts that follow are the layout's:
 equal weight about 0.76 √n (2.4 to 25.7), equal width about 0.46 n (5.6 to 535). The data set the width and choose no
 layout. Never that the photons find a K. No R number is taken.
+
+*Later the same day* (R1945; Tom: "fish eye is the distortion that noise is compared against"). The noise hypothesis
+holds the noise against the fisheye next to home, and not against a place's width, which is what this run measured. So
+the run stands as a run about width, P1 failed on one of six, and is no test of the hypothesis as it is now said. The
+0.8/σ² it set out from is no longer the hypothesis's number.

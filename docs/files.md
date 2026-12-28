@@ -1,3 +1,7 @@
+*`runs/noise-fisheye/check.py` (28 Dec 2026; Tom: "fish eye is the distortion that noise is compared against"; R1945):* the
+first K at which the fisheye next to home is under a noise, the noise told as a share or as an amount. K goes as 1.11/√σ, or
+as the cube root of home's scale over the noise. It changes the noise hypothesis's number in §4, C4.47.
+
 *`plans/three-beside.md`, `runs/three-beside/check.py` (28 Dec 2026, Tom, asked whether to test whether any of the three
 follows from the six: "yes, test whether any of the three follows"):* as the six are worded none of R1936's three follows, a
 case for each. Joining without a jump comes out if "no gap" is said of the places of b : c with a left to run, too. A next
@@ -702,21 +706,21 @@ under; the other five within 4.5%; the script exits 0 on a failure. `runs/k-layo
 the median absolute deviation all six are within 3%, a few far bins inflating the standard deviation. w½ √n is 1.00 to
 1.08 across a hundredfold in n; the data set the width and choose no layout.
 
-*`plans/box-count.md` and `runs/box-count/check.py`, how many boxes, and the thumb's value (28 Dec 2026; Tom: "so how
-many boxes is optimal. it must then depend on the value assigned to the thumb."; "yes, write the plan"):* Tom's
-proposal, not ruled, that the write lays boxes all as wide as the first, centred at home, each as tall as the Cauchy at
-its middle; the first box is where the thumb is given a value, 1 to the read and a length to the write, and the width is
-the resolution, a second setting from physical space with nothing to do with the thumb (amended before the run, Tom: "I
-don't think the thumb has any thing to do with k."; the first version had tied the count to the thumb as 8 (A/δ)²,
-wrongly). Worked out before the run: the gap inside boxes of width w is w/(2π); past N boxes about 4/(πNw); the best
-width 2√2/√N; at resolution w the tail reaches the floor at N = 8/w². Three predictions; the counting of gaps and the
-meaning of enough are choices. Written and merged before the run, and amended before it. Run the same day (Tom: "yes,
-amend then run"), under two seconds: all three held, P1 to 0.04% or better, P2 to 1.24% or better, and P3 counts of 8/w²
-+ 1, the one more the box at home; coarse, at w = 2, the gap inside is 11% under w/(2π); at every resolution the gap
-left at the count is about w/π and the reach about 4/w thumbs. Recorded the same day as R1939 (Tom: "Rule and sweep"),
-in §4 "Relation space is the read, physical space the write", C4.46, with "physics" swept to "physical space" where it
-names where a value comes from. Its figures give the noise hypothesis a number (R1940, the same day): under a noise σ,
-about 0.8/σ² boxes.
+*`plans/box-count.md` and `runs/box-count/check.py`, how many boxes, and the thumb's value (28 Dec 2026; Tom: "so how many
+boxes is optimal. it must then depend on the value assigned to the thumb."; "yes, write the plan"):* Tom's proposal, not
+ruled, that the write lays boxes all as wide as the first, centred at home, each as tall as the Cauchy at its middle; the
+first box is where the thumb is given a value, 1 to the read and a length to the write, and the width is the resolution, a
+second setting from physical space with nothing to do with the thumb (amended before the run, Tom: "I don't think the thumb
+has any thing to do with k."; the first version had tied the count to the thumb as 8 (A/δ)², wrongly). Worked out before the
+run: the gap inside boxes of width w is w/(2π); past N boxes about 4/(πNw); the best width 2√2/√N; at resolution w the tail
+reaches the floor at N = 8/w². Three predictions; the counting of gaps and the meaning of enough are choices. Written and
+merged before the run, and amended before it. Run the same day (Tom: "yes, amend then run"), under two seconds: all three
+held, P1 to 0.04% or better, P2 to 1.24% or better, and P3 counts of 8/w² + 1, the one more the box at home; coarse, at w =
+2, the gap inside is 11% under w/(2π); at every resolution the gap left at the count is about w/π and the reach about 4/w
+thumbs. Recorded the same day as R1939 (Tom: "Rule and sweep"), in §4 "Relation space is the read, physical space the
+write", C4.46, with "physics" swept to "physical space" where it names where a value comes from. Its figures gave the noise
+hypothesis a number, about 0.8/σ² boxes under a noise σ (R1940, the same day), since changed: the noise is held against the
+fisheye (R1945).
 
 *`plans/mutual-curve.md` and `runs/mutual-curve/check.py`, the mutual curve of three, and the fisheye (28 Dec 2026; Tom:
 "three things in a b c in a relation space have a mutual curve. seems like the fisheye is related to that somehow"):*
