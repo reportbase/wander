@@ -10645,6 +10645,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1941** (28 Dec 2026; Tom: "in our toolbars, the button widths are the same, and around 40 buttons, the fish eye
+  distortion is to small to notice."; "to be accurate, the toolbar buttons would need to vary in height not width. but
+  we clip the buttons height to equal it's width, but this is just a physical space concern."; asked whether to rule and
+  record it with the figure: "rule and record, add the figure"). **The read's boxes are all one width and differ in
+  height, each as tall as the span it holds: home's the unit, growing nearly as 1 + t² toward the horizon, the end boxes
+  with no top. Drawn square, as a toolbar's buttons are, they are clipped, and the clipping is physical space's, the
+  write's display. It hides the swelling, too small to notice next to home from a few dozen boxes on and never small
+  toward the horizon.** On a bar of 41 (`runs/button-heights/check.py`): 1.006 next to home, 1.9 half way out, 6.0 three
+  quarters out, 85 the last before the end. The heights first drafted (216 last, at 40) were for a bar with no button
+  centred at home, not the page's; corrected before recording. These boxes are equal in the read; R1939's box figures
+  are for boxes equal in the ratio. `two-toolbars.html` draws the buttons unclipped under its bar. Refines R1939, R1870
+  and R1574. Classical pieces. No new number (R1698). §4 "The buttons' heights"; C4.48.
 - **R1940** (28 Dec 2026; Tom: "hypothesis: physical space finds k indirectly, by aggregating at a resolution less than
   the systems noise, so that distortion of laying discrete blocks onto a continuous cauchy is small enough to not be
   noticed."; "record the first part as a hypothesis"). **The noise hypothesis: physical space finds K indirectly, things
