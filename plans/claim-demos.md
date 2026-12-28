@@ -78,6 +78,7 @@ concepts of the papers."):
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
 | Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
 | Tied and shaken, far things keep step in a block, and not in a row or a sheet, though none is at rest (§15a, C5.79, R1869) | `in-step.html` | yes: the ties to the sides cut, and all are rows; a tenth as strong, a block still does |
+| What the handover drops a second ratio can hold, and a keeper of K places holds the last log₂ K (§5, C5.73) | `bakers-fold.html` | yes: the layers, told apart only so far or not at all |
 | A record can be weighed without being kept: home and its last step do as well for a still thing (§15a, C5.83, R1899) | `running-guess.html` | yes: half the last step; the same step; the stick grows; the guess is jolted |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 | Ratios of one kind related one after another go to the Cauchy, whatever the kind (§5, C5.81) | `push-by-push.html` | yes: a table with catches; a straight track |
@@ -1147,3 +1148,23 @@ page is unchanged; its descriptions say so.
 **What is put in.** The springs, all alike, and the shaking, which are laws of motion. Each bead moves up or down alone. Things without ends in the curves; the beads shaken are in a row with two ends and in a sheet and a block joined end to end, so the dots part a little from the curves far out.
 
 **Checked.** `runs/in-step/step.py`: with no ends, the sheet 0.500 for next ones, 1.176 at 8 and 2.721 at 1,024; the block 0.333, 0.485 and 0.505; a tenth as strong, 0.805, 2.840, 7.747 and 0.713, 1.754, 1.962. The page works out the same to 0.002, and 2,500 turns of its shaking measured 0.336 and 0.492 for the block at 1 and 8, and 0.505 and 1.162 for the sheet. Every button, the three lines pressed, dragged and by keys, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 52. The baker's fold (`bakers-fold.html`)
+
+28 December. Tom: "do one for bakers fold". The passages are §5's "A second ratio, to hold the crossing" (C5.73) and "The handover". `handover.html` (section 11) has the stretch with one place kept; this has what the stretch drops.
+
+**What it shows.** Raisins are put in a slab of dough. It is stretched to twice its length and its far half laid on the near one, and it is the same slab again. After a few folds the raisins are anywhere. Where one is along the dough no longer says which half it came from. Its layer does. Taken back by both, every raisin is where it was put.
+
+**What goes in.** The visitor's own raisins, and how many folds.
+
+**What is taken away.** The layers. With 4 told apart, two folds are taken back and a third is not: the oldest answer is pushed out, and each raisin could have come from two places, then four.
+
+**Every case at once.** No folds to six against 1, 2, 4, 8, 16, 32 and all the layers told apart, with the places left open in each.
+
+**Folded or cut.** The handover lays the far half on as it lies, which is a cut. A baker turns it over, and that is the handover with s and 1/s exchanged on the far half. The bits differ, and as much is told.
+
+**The halves written down.** For the ringed raisin, which half it was in at each fold. The list alone tells its first place, twice as closely each time.
+
+**What it does not show.** Anything in the relation space being stretched or folded. The dough is an aid (R1672), its two ends are lengths of one stuff, and the stretch is put in with the handover (R1831, R1896). Nor that a second ratio has to be there: it is put in by asking that nothing be lost.
+
+**Checked.** `runs/bakers-fold/fold.py`, in fractions: 2,000 of 2,000 raisins come back from 40 folds, folded or cut; the places left open are 2ⁿ/K, and never fewer than one, at every count on the page; the ten halves alone tell the first place to 1 in 1,024, all 2,000; along and up exchanged, the cut undoes itself; the cut is the handover, and the fold the handover with the far half exchanged, to 3 in 10¹⁶. The page's own dough gives the same counts for 400 raisins in all 49 cases, both ways, the true place always among those left. Every button, raisins put in, dragged, taken out and moved by keys, a square pressed, a fold part way, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. The first face was even about the middle, so that raisins folded onto one another and hid the break; it was moved off the middle. `npm test` was not run, nor a real phone.

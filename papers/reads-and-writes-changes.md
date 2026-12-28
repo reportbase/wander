@@ -2534,6 +2534,11 @@ a = b = c is (3/√2)·(share − ⅓); α is 0 because the K steps end at what 
 nexus with the side of home left out. C2.2, C2.4, C2.20, C2.40, C2.42, C2.47 and C2.54 follow. The first page is as it
 was, and no result on it falls.*
 
+*28 December 2026, the same day: `bakers-fold.html` for §5's "A second ratio, to hold the crossing", C5.73 (Tom: "do one
+for bakers fold"). §5 gains a paragraph on dough folded and taken back by its layers, and on how a fold turned over
+stands to the handover, and the claim has one more check, `runs/bakers-fold/fold.py`. No ruling is made and no premise
+is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

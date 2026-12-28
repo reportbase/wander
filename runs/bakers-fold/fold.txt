@@ -1,0 +1,20 @@
+folded: 2000 of 2000 raisins come back to their own places from 40 folds, by where they are and their layer alone
+   first places left open, after 0 to 6 folds, by how many heights are told apart (the true one always among them: True)
+        1:   1   2   4   8  16  32  64
+        2:   1   1   2   4   8  16  32
+        4:   1   1   1   2   4   8  16
+        8:   1   1   1   1   2   4   8
+       16:   1   1   1   1   1   2   4
+       32:   1   1   1   1   1   1   2
+   the ten halves alone tell the first place to 1/1024 of the length: 2000 of 2000
+cut: 2000 of 2000 raisins come back to their own places from 40 folds, by where they are and their layer alone
+   first places left open, after 0 to 6 folds, by how many heights are told apart (the true one always among them: True)
+        1:   1   2   4   8  16  32  64
+        2:   1   1   2   4   8  16  32
+        4:   1   1   1   2   4   8  16
+        8:   1   1   1   1   2   4   8
+       16:   1   1   1   1   1   2   4
+       32:   1   1   1   1   1   1   2
+   the ten halves alone tell the first place to 1/1024 of the length: 2000 of 2000
+cut and laid on: along and up exchanged, the same step undoes it: 2000 of 2000
+cut = the handover, folded = the handover with the far half exchanged, s to 1/s: off by at most 3e-16
