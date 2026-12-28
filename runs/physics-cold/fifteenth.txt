@@ -1,0 +1,39 @@
+[1] K = 2^n places by log2 K reads; bits left by one read of K: {2: 1.0, 4: 2.0, 64: 6.0}
+[2] a slope given: share arctan(1/2)/(pi/2) = 0.2951672353008665
+[3] ln s under the turn: Fisher 0.5000; median eff 0.8106; mean eff 0.8106; 8/pi^2 0.8106; sqrt(8)/pi 0.9003
+    so the rational score's RMS is 0.9003 of the median's or mean's, the mean's and the median's tie
+[4] Pareto split at the geometric middle: share above = 1/(1+q), q=(E2/E1)^((g-1)/2) ; check numerically
+    0.18913982394553897 0.18913982394553902
+[5] dipole share: rate 1+r cos(a-p), share of the half centred on 0 minus the other half = (2r/pi)... amplitude:
+    share-1/2 = 0.02434518295618071  r cos p/pi = 0.024345682958308704  difference of shares = 2r cos p/pi = 0.04869136591661741
+[6] exponential: median's efficiency for the scale = ln2^2/(... ) 0.4804530139182014
+[7] cavity: transmission in u=tan(d/2) against (heat width w)/(heat width 1), w=(1-R)/(1+R)
+    Airy 0.02254818934211804  ratio (1+u^2)/(1+u^2/w^2) 0.022548189342118042  normalised heats' ratio times w 0.022548189342118045
+    contrast 361.0000000000001  1+(2F/pi)^2 361.00000000000017
+[8] totals: 1/(h^2+(1-h)^2) over 0..1 = 1.5707963268115785 pi/2 1.5707963267948966
+    poles (1+-i)/2: rho on [-1,1]: z=+-i, rho=1+sqrt2, error a node rho^-2 = 0.17157287525380993
+[9] third derivative of 1/(h^2+(1-h)^2) at 0 and 1 (Simpson's m^-4 term):
+    [0, 0]
+[10] 1/sqrt(1-x^2): Gauss-Legendre n=40 on [-1,1], half of it, error:
+    0.021497975768633104 relative to pi: 0.04299595153726621
+[11] Eisenstein stage 1/(1+s+s^2) on 0..inf, lower quartile:
+    0.36602540378443843
+[12] 1/(1+5s^2): median on 0..inf 0.4472135954999579
+    x in [1, eps^2): sqrt? median of dx/x on [1,eps^2) = 2.414213562373095  on [1,eps) = 1.5537739740300374
+    cubic unit 1/(theta-1)= 3.8473221018630723  ^(3/4) = 2.747064841321085
+[13] Rudnick-Waxman 2/lnX: at 1e8 0.1086, 1e7 0.1241, against the slope measured, .092
+[14] beam's contrast (n-m)/sqrt(n+m), 10000 Poisson pairs of 50: 1.007031011490735
+[15] lighthouse: integrated over the foot, two flashes D apart give y/(4y^2+D^2) up to a factor; what is left times y^-p:
+    y^-0: 1.900 3.627 5.354 (grows without end)
+    y^-1: 0.784 0.785 0.785 (settles)
+    y^-2: 6.215 13.122 20.030 (grows without end)
+    at large y, N flashes go as y^(1-N-p): three flashes settle for p = 0, 1 and 2 there; near nought as y^(N-1-p)... settles for N = 3
+[16] wrong-way contacts: 75 of 1.29e6 = 5.8139534883720933e-05  95 of 2.04e6 = 4.656862745098039e-05
+[17] sphere: the mean polar angle on a hemisphere is 1 rad, tan 1 = 1.5574, 0.899 of sqrt3
+[18] 14 or more of 20 by chance: 0.057659149169921875
+[19] half-plane Poisson kernel over the subtended angle's density:
+    [3.141593 3.141593 3.141593 3.141593 3.141593 3.141593 3.141593]  pi = 3.141592653589793
+[20] wrapped Cauchy: the mean direction's length is rho, so it settles; rho=.5, N=1e2..1e6:
+     100 0.4764844966728585
+     10000 0.4881137955208702
+     1000000 0.49961293246024796
