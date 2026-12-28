@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two taps</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 11, "What makes
+   acts even", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#rows, #all, #over { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #rows { cursor: pointer; } .drop { touch-action: manipulation; } .da { box-shadow: inset 0 -4px 0 var(--a); } .db { box-shadow: inset 0 -4px 0 var(--b); } .seg button:disabled { opacity: .4; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Two taps</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegB">The taps</span><div class="seg" id="segB" role="group" aria-labelledby="lsegB"><button type="button" data-v="even">Both even</button><button type="button" data-v="slow">Slowing together</button><button type="button" data-v="one">Red by chance</button><button type="button" data-v="both">Both by chance</button></div></div>
+      <div class="ctl"><span id="lm">Others</span><div class="seg" role="group" aria-labelledby="lm"><button type="button" id="bAgain">Again</button></div></div>
+      <div class="ctl"><span id="ly">Drip your own</span><div class="seg" role="group" aria-labelledby="ly"><button type="button" id="bA" class="drop da" aria-label="A blue drip">Blue</button><button type="button" id="bB" class="drop db" aria-label="A red drip">Red</button><button type="button" id="bBack">Take back</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="rows" role="group" aria-label="Two taps, a in blue and b in red. At the top, when each drip fell. In the middle, all that is kept: whose drip came next. At the foot, a spacing with both taps even that leaves the same order, where there is one. Where there is none two stretches as long are marked, one with two or more red drips over the other. Press a drip of the middle row to call it the other tap's."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="all" viewBox="0 0 360 360" role="img" aria-label="Every pair of even taps: across, how many of the drips are red, and up, where red begins. The greener, the more of the record they would leave as it is. The ring is round those that leave all of it."></svg></div>
+    <div class="figure"><svg id="over" viewBox="0 0 360 360" role="img" aria-label="Stretches of every length, short at the left: how many more red drips the fullest has than the emptiest, a block for each. Two even taps never go over the broken line."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // TWO TAPS (28 Dec 2026, Tom, after Round a pole and the open question on constants: "build the next demo"; plans/claim-demos.md, section 47).
+  // The paper's section 11, "What makes acts even" (C11.5; R1788); runs/two-taps/taps.py and runs/even-acts/check.py.
+  //
+  // Two taps drip, and all that is kept is whose drip came next. Nothing kept says how far apart they fell. Can the order alone tell whether both drip evenly?
+  // Against each other, yes. Two even taps can leave an order just when any two stretches of it with as many drips differ by one of red's at most. Then a spacing is found that keeps the order with both even, and it is drawn.
+  // A tap that drips by chance breaks that within about eight drips, half of the time.
+  // Taken away: the evenness of a tap, or one drip of the record, called the other's.
+  // What it never tells: whether both are uneven alike. Two taps slowing together leave the order two even ones would, and the spacing found is not how they fell.
+  // Put in: that both had gone on dripping before the record began and went on after it. No tick is found: the spacing drawn has no pace of its own. The orders are the classical balanced words.
+  // A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), one = (k, d, L) => L.includes(q.get(k)) ? q.get(k) : d, num = (k, d, a, b) => { const v = parseFloat(q.get(k)); return Number.isFinite(v) ? clamp(v, a, b) : d; };
+  const MOST = 32, state = { by: one('by', 'even', ['even', 'slow', 'one', 'both', 'yours']), seed: Math.round(num('seed', 4, 1, 1e6)), w: [], t: [], n: 0, going: false };
+  function rnd(a) { return () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  // the drips: whose each one is, 1 for red, and when it fell
+  function drip() { const r = rnd(state.seed * 7919), s = .28 + .44 * r(), T = [], ev = (p, l) => { let t = r() * p; while (t < 3 * MOST) { T.push([t, l]); t += p; } }, ch = (p, l) => { let t = -Math.log(1 - r()) * p; while (t < 3 * MOST) { T.push([t, l]); t -= Math.log(1 - r()) * p; } }; const by = state.by; (by === 'both' ? ch : ev)(1 / (1 - s), 0); (by === 'one' || by === 'both' ? ch : ev)(1 / s, 1); T.sort((a, b) => a[0] - b[0]); T.length = MOST; if (by === 'slow') for (const e of T) e[0] = (e[0] / MOST) ** 2 * MOST + e[0] * .25; state.w = T.map(e => e[1]); state.t = T.map(e => e[0]); }
+  // the paces and starts that keep the order with both even: red s of the drips, begun at c, the k-th drip red when floor(k s + c) goes up. A polygon, or nothing
+  function cut(P, a, b, c) { const Q = []; for (let i = 0; i < P.length; i++) { const [x, y] = P[i], [u, v] = P[(i + 1) % P.length], s = a * x + b * y + c, t = a * u + b * v + c; if (s >= 0) Q.push([x, y]); if (s * t < 0) { const k = s / (s - t); Q.push([x + k * (u - x), y + k * (v - y)]); } } return Q; }
+  const area = P => Math.abs(P.reduce((A, [x, y], i) => { const [u, v] = P[(i + 1) % P.length]; return A + x * v - u * y; }, 0)) / 2;
+  function fit(w) { let P = [[0, 0], [1, 0], [1, 1], [0, 1]], S = 0, kept = 0; for (let k = 1; k <= w.length; k++) { S += w[k - 1]; const Q = cut(cut(P, k, 1, -S), -k, -1, S + 1); if (Q.length < 3 || area(Q) < 1e-9) return { P, kept, ok: false }; P = Q; kept = k; } return { P, kept, ok: true }; }
+  // for stretches of each length, the fewest and the most of red's, and where they stand
+  function stretches(w) { const S = [0]; for (const l of w) S.push(S[S.length - 1] + l); const R = []; for (let L = 1; L <= w.length; L++) { let lo = 1e9, hi = -1, i = 0, j = 0; for (let k = 0; k + L <= w.length; k++) { const d = S[k + L] - S[k]; if (d < lo) { lo = d; i = k; } if (d > hi) { hi = d; j = k; } } R.push({ L, lo, hi, i, j }); } return R; }
+  const wide = el => Math.max(300, Math.min(832, el.clientWidth || 832)); let bw = 0, now = {};
+  function rows() {
+    const el = $('rows'), w = bw = wide(el), H = 236, m = 16, n = state.n, W = state.w.slice(0, n), N = Math.max(state.by === 'yours' ? 12 : MOST, n), X = k => m + (k + .5) / N * (w - 2 * m), r = clamp((w - 2 * m) / N * .4, 3, 11), t0 = state.t[0] || 0, t1 = state.by === 'yours' ? state.t[n - 1] : state.t[MOST - 1], XT = t => m + r + (t1 > t0 ? (t - t0) / (t1 - t0) : 0) * ((state.by === 'yours' ? X(Math.max(1, n) - 1) - X(0) : w - 2 * m - 2 * r)); el.setAttribute('viewBox', `0 0 ${w} ${H}`); let s = ''; const col = l => css(l ? 'b' : 'a'), d = r * .8;
+    // when they fell, a tap a line
+    for (const y of [20, 42]) s += `<path d="M${m},${y}H${w - m}" stroke="${css('line')}" stroke-width="2"/>`; for (let k = 0; k < n; k++) s += `<path d="M${f(XT(state.t[k]))},${W[k] ? 42 : 20}L${f(X(k))},${104 - r}" stroke="${css('line')}" stroke-width="1"/>`; for (let k = 0; k < n; k++) s += `<circle cx="${f(XT(state.t[k]))}" cy="${W[k] ? 42 : 20}" r="${f(d)}" fill="${col(W[k])}"/>`;
+    // a spacing with both even that keeps the order
+    for (const y of [194, 216]) s += `<path d="M${m},${y}H${w - m}" stroke="${css('line')}" stroke-width="2"${now.fit.ok && n ? '' : ' stroke-dasharray="3 5"'}/>`;
+    if (now.fit.ok && n) { const [p, c] = now.mid; let i = 0, j = 0; const K = W.map(l => l ? (++j - c) / p : (i++ + c) / (1 - p)); for (let k = 0; k < n; k++) s += `<path d="M${f(X(k))},${104 + r}L${f(m + K[k] / N * (w - 2 * m))},${W[k] ? 216 : 194}" stroke="${css('over')}" stroke-width="1" opacity="0.6"/>`; for (let k = 0; k < n; k++) s += `<circle cx="${f(m + K[k] / N * (w - 2 * m))}" cy="${W[k] ? 216 : 194}" r="${f(d)}" fill="${col(W[k])}"/>`; }
+    // two stretches as long, one with two or more of red's over the other
+    const bad = now.str.find(x => x.hi - x.lo > 1); if (bad) for (const [k, y, up] of [[bad.j, 104 - r - 7, 1], [bad.i, 104 + r + 7, -1]]) s += `<path d="M${f(X(k) - r)},${y + 6 * up}V${y}H${f(X(k + bad.L - 1) + r)}V${y + 6 * up}" fill="none" stroke="${css('off')}" stroke-width="4" stroke-linejoin="round"/>`;
+    // the record
+    for (let k = 0; k < n; k++) s += `<circle cx="${f(X(k))}" cy="104" r="${f(r)}" fill="${col(W[k])}"/>`; if (!n) s += `<path d="M${m},104H${w - m}" stroke="${css('line')}" stroke-width="2" stroke-dasharray="3 5"/>`; el.innerHTML = s;
+  }
+  // every pace and every start: across, how many of the drips are red's; up, where red begins. The greener, the more of the record is as two such even taps would leave it; ringed, those that leave all of it
+  const G = 48, Q0 = 14, SZ = 332;
+  function all() {
+    const n = state.n, W = state.w; let s = '', d = Array.from({ length: 9 }, () => ''); const c = SZ / G; for (let i = 0; i < G; i++) for (let j = 0; j < G; j++) { const p = (i + .5) / G, b = (j + .5) / G; let k = 0, S = 0; while (k < n) { const v = Math.floor((k + 1) * p + b); if (v - S !== W[k]) break; S = v; k++; } d[Math.round(8 * k / Math.max(1, n))] += `M${f(Q0 + i * c)},${f(Q0 + SZ - (j + 1) * c)}h${f(c + .3)}v${f(c + .3)}h${f(-c - .3)}z`; }
+    d.forEach((e, k) => { if (e) s += `<path d="${e}" fill="${css('over')}" fill-opacity="${f(.04 + .9 * (k / 8) ** 1.6)}"/>`; }); s += `<rect x="${Q0}" y="${Q0}" width="${SZ}" height="${SZ}" fill="none" stroke="${css('line')}" stroke-width="2"/>`;
+    if (now.fit.ok && n) { const [x, y] = now.mid, P = now.fit.P.map(p => f(Q0 + p[0] * SZ) + ',' + f(Q0 + SZ - p[1] * SZ)).join('L'); s += `<path d="M${P}z" fill="${css('over')}" stroke="${css('fg')}" stroke-width="1.5"/>`; if (n > 3) s += `<circle cx="${f(Q0 + x * SZ)}" cy="${f(Q0 + SZ - y * SZ)}" r="${f(Math.max(12, 9 + Math.sqrt(area(now.fit.P)) * SZ * .7))}" fill="none" stroke="${css('fg')}" stroke-width="3"/>`; } $('all').innerHTML = s;
+  }
+  // every length of stretch, short at the left: how much the most of red's is over the fewest, a block each, six at most. Two even taps never go over the line
+  function over() { const n = state.n, cw = SZ / MOST, bh = 54, base = 346; let s = `<path d="M8,${base}H352" stroke="${css('line')}" stroke-width="2"/>`; now.str.forEach((r, i) => { for (let k = 0; k < Math.min(r.hi - r.lo, 6); k++) s += `<rect x="${f(Q0 + i * cw + .7)}" y="${f(base - (k + 1) * bh + 1)}" width="${f(cw - 1.4)}" height="${bh - 2}" fill="${css(k ? 'off' : 'over')}" fill-opacity="${k ? .9 : .6}"/>`; }); s += `<path d="M8,${base - bh}H352" stroke="${css('fg')}" stroke-width="2.5" stroke-dasharray="7 5"/>`; $('over').innerHTML = s; }
+  function draw() { const W = state.w.slice(0, state.n); now.fit = fit(W); const P = now.fit.P; now.mid = [0, 1].map(i => P.reduce((a, p) => a + p[i], 0) / P.length); now.str = stretches(W); rows(); all(); over(); for (const b of $('segB').children) if (b.dataset.v) b.setAttribute('aria-pressed', b.dataset.v === state.by); $('bBack').disabled = state.by !== 'yours' || !state.n; }
+  let raf = 0, was = 0, run = 0; const go = () => { if (!raf) raf = requestAnimationFrame(tick); }; function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000; was = Math.max(was, t); run += dt / 8 * state.t[MOST - 1]; let n = state.n; while (n < MOST && state.t[n] <= run) n++; if (n >= MOST) state.going = false; if (n !== state.n) { state.n = n; draw(); } go(); }
+  function play(on = true) { state.going = false; if (state.by === 'yours') { state.w = []; state.t = []; state.n = 0; } else { drip(); if (on && !calm) { state.n = 1; run = state.t[0]; state.going = true; was = performance.now(); go(); } else state.n = MOST; } draw(); }
+  function mine(l) { if (state.by !== 'yours') { state.by = 'yours'; play(false); } if (state.n >= MOST) { state.w.shift(); state.t.shift(); state.n--; } state.w.push(l); state.t.push(Math.max((state.t[state.n - 1] || 0) + 1, performance.now())); state.n++; draw(); }
+  $('segB').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.by = b.dataset.v; play(); } }); $('bAgain').addEventListener('click', () => { state.seed++; if (state.by === 'yours') state.by = 'even'; play(); }); $('bA').addEventListener('click', () => mine(0)); $('bB').addEventListener('click', () => mine(1)); $('bBack').addEventListener('click', () => { if (state.by === 'yours' && state.n) { state.n--; state.w.pop(); state.t.pop(); draw(); } });
+  // press a drip of the record and it is called the other's
+  function flip(k) { if (k < 0 || k >= state.n) return; if (state.going) { state.going = false; state.n = MOST; } state.w[k] ^= 1; draw(); } $('rows').addEventListener('click', e => { const b = $('rows').getBoundingClientRect(), x = (e.clientX - b.left) / b.width * bw, N = Math.max(state.by === 'yours' ? 12 : MOST, state.n); flip(Math.floor((x - 16) / (bw - 32) * N)); });
+  addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return; const k = e.key.toLowerCase(); if (k === 'a' || k === 'b') mine(k === 'b' ? 1 : 0); });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  const own = (q.get('w') || '').replace(/[^ab]/g, '').slice(0, MOST); window.__taps = { state, fit, stretches, flip, draw, play, get now() { return now; } }; if (own) { state.by = 'yours'; state.w = [...own].map(c => +(c === 'b')); state.t = state.w.map((_, i) => i); state.n = own.length; draw(); } else play(q.get('go') !== '0');
+})();
+</script>
+</body>
+</html>
