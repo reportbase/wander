@@ -2610,6 +2610,11 @@ said to be in relation space, relation space "meets" physical space at the thumb
 (twice), and a found K is whole because a read's places close into a ring. One claim is added after C5.70. The first
 page is as it was.*
 
+*28 December 2026, after the bent bar: "The toolbar's moves" (§4) gains a sentence on the moves panel's wandering thing
+(Tom: "yes, add a moving thing"; "yes, add the sentence"): the first page's write follows it, the scale held stays at
+its own scale's level, the handover loses it, as R1854, R1857 and R1845 have it; the figures are distances, not the
+quantization loss. C4.50 names the moving case. No ruling. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
