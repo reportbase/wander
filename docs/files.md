@@ -1216,6 +1216,11 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/physics-cold-12.md`, `runs/physics-cold/twelfth.py` (28 Dec 2026, Tom, asked whether to read it next: "yes,
+read section 10 cold"): section 10 of *Reads and Writes in Physics* read cold, 50 repairs numbered through, ten
+passages drafted and nothing changed in the paper; the script works the section's mathematics again in a second or two,
+its output in `twelfth.txt`.*
+
 *That the numbers agree is a result (28 Dec 2026, Tom: "yes, record the ruling and put it in the physics paper";
 R1928).* `papers/reads-and-writes-physics.md` §13.1: a passage after "Why they agree, and why they part", and the kind
 of seam called Number (#) reworded: a mismatch questions the method first.

@@ -14731,6 +14731,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §10** (28 Dec 2026; Tom, asked whether to read it next: "yes, read section 10
+  cold"; `plans/physics-cold-12.md`, `runs/physics-cold/twelfth.py`; no ruling). Lines 2737 to 2881 of *Reads and
+  Writes in Physics*, by two Claudes new to it and by the one that keeps it: 50 repairs listed and none made, ten
+  passages drafted. The physics reproduced stands. Not every simulation has a referee; pooltool skips pairs by an
+  angle; about 0.15% of the cooling gas's contacts were met late; a blast's yield needs three amounts and not two; the
+  flock's density was 4 and not 0.4; the belt's median is its cut's; and the cause of the gas's shortfall was not
+  tested here. Most of the runs told there lost a prediction that is not told. Nothing moves a ruling.
 - **R1928 recorded and put in the physics paper** (28 Dec 2026; Tom: "yes, record the ruling and put it in the physics
   paper"). *Reads and Writes in Physics* §13.1: a passage, "That the numbers agree is a result", and the third kind of
   seam, a different number for the same question, now puts the method in question before it can be called new. No
