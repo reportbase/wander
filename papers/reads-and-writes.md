@@ -5200,9 +5200,9 @@ line's 1/2 and 2. On two LIGO segments, with predictions committed before the fe
 2.41393 and 0.41186, 2.41731: the turn's within 0.6%, 17% to 24% from the others. From the same samples a split of two
 totals, P = (H₁² + H₂²)/(L₁² + L₂²), carries the sum share's instead (0.33370, 3.00487 and 0.33212, 3.05012). Per ln s
 both are flat at the corner, and their curvature there parts them: −0.486 and −0.466 against the turn's −½, −0.243 and
-−0.236 against the sum share's −¼. So one instrument gives both: the ratio of its two channels falls as the turn's
-weight, and a split of two totals as the sum share's. In the geometry the weight stays a premise, and what the data
-decide is how the paint falls, never the stage's weight (R1695).
+−0.236 against the sum share's −¼. So one pair of channels gives both: their ratio falls as the turn's weight, and a
+split of two totals, of two squares each, as the sum share's. In the geometry the weight stays a premise, and what the
+data decide is how the paint falls, never the stage's weight (R1695).
 
 The ratio of two normals predicts the same numbers. LIGO's two detectors are two instruments, each had alone: buckets,
 not a and b (R1692), so this shows the law in a ratio of buckets; the relation space itself is read below, in KiDS's

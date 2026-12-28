@@ -1216,6 +1216,12 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §9 repaired (28 Dec 2026, Tom, asked whether to make the 45 repairs: "yes, make the 45 repairs").*
+`papers/reads-and-writes-physics.md`: all 45, the section under four headings (9.1 two channels, 9.2 pairs that turn and
+skies, 9.3 a read in slots, 9.4 the cycle in a loop). *Reads and Writes* §12 and C12.2 go with it, and the plan of BTL's
+third run has a dated note. §13.3 still tells the reads in slots and in a loop with the same figures: for the reading of
+§13. From §10 the paper is still to be read.
+
 *`papers/matter-fraction.md` (28 Dec 2026, Tom: "give the prediction it's own paper and pull it out of the read write
 paper"; R1927): Ω_m = 1/π, a numerical coincidence being watched, with why it is called one, today's figures, what is
 waited for and the line at which it is dropped. It has nothing to do with the read–write cycle, and neither *Reads and

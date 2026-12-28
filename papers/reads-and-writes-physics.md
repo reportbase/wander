@@ -2352,273 +2352,387 @@ amplitude keeps its sign. [FRD]
 
 ## 9. Two detectors, one ratio [data]
 
-Open data from the two LIGO detectors (Abbott et al. 2023) give, in each detector, about two million whitened samples
-over 512 s. Read with the sort, the predictions were written before the data were fetched.
+Every run here reproduces known mathematics on measured data. Each sorts plays by how their paint falls, and none is
+evidence for the stage, which no data settle (R1695). The predictions were written before the data were fetched, or, for
+the reads in slots, before the script, and what was killed is told with its run.
 
-- **Each channel is an amount.** Its heavy tail at a single sample is a finite-spread law (a Student t with ν = 15.9)
-  with one loud transient, and the interquartile range of block means falls as n^(−½) through the whitened band, which
-  nothing Cauchy can do. The old preference for a Cauchy over a Gaussian at one sample (by more than a million in
-  log-likelihood) reproduces, and is the transient's.
-- **The ratio of the two carries the turn's numbers.** The ratio L1/H1 taken sample by sample, each channel drawn at its own spread,
-  is a Cauchy at its corner: on two segments not seen when the predictions were written, the median |L1/H1| is 1.0010
-  and 0.9996, the quartiles within 0.004 of ∓1. Its spread does not shrink under averaging (slope −0.002 and −0.008
+### 9.1 Two channels
+
+**LIGO (LGO, `plans/lgo-plan.md`).** Open data from the two detectors, H1 and L1 (Abbott et al. 2023), give about two
+million whitened samples each over 512 s.
+
+- **Each channel is an amount.** On the first segment H1's samples follow a finite-spread law (a Student t with ν =
+  15.9) with one loud transient. An old preference for a Cauchy over a Gaussian at one sample, by more than a million in
+  log-likelihood, reproduces there, and the finite-spread law beats both; what the Cauchy was matching is the heavy tail
+  with the transient in it. The interquartile range of block means falls as n^(−½) for blocks of up to 64 samples,
+  inside the band the whitening keeps, on all three segments read. Nothing Cauchy can do that.
+- **The ratio of the two carries the turn's numbers.** L1/H1 is taken sample by sample, each channel first divided by
+  its own spread. On two segments not seen when the predictions were written, the median |L1/H1| is 1.0010 and 0.9996
+  and the quartiles are within 0.004 of ∓1. The ratio's spread does not shrink under averaging (slope −0.002 and −0.008
   against 0).
-- **The prediction that could have failed.** The angle atan2(L1, H1) is not quite uniform (0.0076 and 0.0061 in
-  Kolmogorov distance, against a sampling scale of 0.00094). Pairing each H1 sample with the L1 sample 8 s away keeps
-  each channel's own law and destroys their joint timing; it reproduces that departure to 0.0001. So the direction's law,
-  its corner and its departure from the uniform turn are the two channels' own laws, measured separately. A disturbance
-  shared at one instant would have broken this; none did.
+- **What the two could have shared.** The angle atan2(L1, H1) is not quite uniform: 0.0076 and 0.0061 in Kolmogorov
+  distance, where 0.00094 would be the 5% line for as many independent samples, which whitened strain is not quite.
+  Pairing each H1 sample with the L1 sample 8 s away keeps each channel's own law and destroys their joint timing, and
+  it reproduces that departure to 0.0001. So the ratio's law, its corner and its departure from the even turn come from
+  the two channels' own laws, measured separately. A part shared throughout, of about a hundredth or more in
+  correlation, would have shown. A brief one would not, nor one that reaches the two sites at different instants, as a
+  passing wave does, up to 10 ms apart.
+
+*Killed on the way.* The first run took the means out to blocks of 1,024 samples, past the whitening's own edge, where
+they fall faster (slope −0.611), and that killed the prediction of n^(−½) and the summary that leaned on it. It took the
+two channels to be drawn at one spread already, and the median came out at 0.9315, which killed that prediction and the
+one that scaled it. The second run's test of the transient failed in its letter: with the loudest 0.1% of samples gone,
+H1's excess kurtosis falls from 74,305 to −0.06, a change of sign that a test by ratio could not score. The bounds on
+the blocks and the division by each channel's own spread are what was put right. The third run, whose figures are the
+ratio's above, was to have three segments, and one had no data.
 
 A classical analysis would not predict otherwise. What the sort adds is where the Cauchy is (the ratio, not either
 amount) and why averaging helps one and not the other.
 
-The two channels are two instruments, each had alone: buckets, not h and v (R1681, R1692). Their ratio carries the
-turn's numbers because two independent centred channels of equal spread make a pair even over the facings, and the ratio
-of such a pair is a Cauchy (classical: the ratio of two normals). So LIGO shows the law in a ratio of buckets, not h and
-v. Measured h and v carrying the turn is ISO's (a galaxy's ellipticity, e₁ and e₂, one vector's components), SMN's
-(ground motion north and east) and KDT's (below), below and in §12.
+The two channels are two instruments, each had alone: buckets, not h and v (R1681, R1692). Their ratio has the turn's
+numbers because each channel, whitened, is close to normal: two independent centred normals of equal spread are a pair
+even over all directions, and the ratio of such a pair is a Cauchy (classical). Equal spread alone would not do it. Two
+flat channels would give quartiles 0.50 and 2.00 in place of 0.41 and 2.41. So LIGO shows the law in a ratio of buckets,
+not in h and v. Measured h and v are §9.2's.
 
-**h and v in a tide and in the pole (KDT).** Two plays of h and v, the class read from the equations and the law written
-before the data (`plans/kdt-plan.md`, `plans/kdt2-plan.md`). A tide's M2 part η and its rate η′/ω turn into each other
-under the forcing, keeping η² + (η′/ω)². The stage is the Cauchy density map over their relation space, the share
-s = η′/(ωη) from home (all height) to the horizon (all rate), fixed by the relation with nothing fitted; the paint is the
-tide (its height at each place, semidiurnal or mixed, the weather on it); the hours are a count laid on the map (R1687),
-predicted to fill its equal-heat slots alike because the turn goes evenly in time, so that the count's quartiles land on
-the four slots' edges, −1, 0, +1. NOAA hourly
-heights for 2025 at Boston, Newport, Portland (Maine), Charleston, Los Angeles and Seattle, kept within ±0.012 cycles a
-day of M2 and trimmed 30 days each end, give quartiles −0.9997 to −0.9972, −0.0014 to +0.0008 and +0.9965 to +1.0009,
-Kolmogorov distance of arctan s/π + ½ from uniform 0.0008 to 0.0015, 1,178 or 1,179 zero crossings of η (twice a
-period), and η's excess kurtosis −1.4918 to −1.4941, a sine's: the turn, not normality. Every statistic lies inside bands
-sized beforehand from each station's 2024 (2,000 simulated years each, R1668), on mixed tides (Los Angeles, Seattle,
-where M2 holds 0.44 to 0.46 of the variance) as on semidiurnal ones. The pole's coordinates x and y (IERS EOP 20 C04,
-daily) turn in the Chandler wobble, the same map under another paint (the wobble's size, about 0.1 arcsecond, and its
-wandering pace); kept in 0.803 to 0.883 cycles a year over 1990–2015 (9,496 days, about 20 turns)
-the share y/x has quartiles −0.9560, +0.0167, +0.9996 and Kolmogorov distance 0.0091, inside bands sized from simulated
-spans, and x and y have r.m.s. 96.7 and 95.4 mas: a circle to about 1.4%, the triaxial ellipse named as the alternative
-not shown at that size. Run 1 (2024 at Boston and Newport) passed the same law and was killed only by a crossing count
-rounded at its band's edge. A reproduction: the tangent of an evenly turning phase is a Cauchy, and tide and wobble are
-classical; what it adds is the sort, the map named from the kept form before the data and the count found filling it
-evenly with no parameter, the paint (heights from 0.35 to 0.95 m, mixed or semidiurnal, a pole's 0.1 arcsecond) moving
-nothing on the stage. Both are about the paint (a tide's phase, the wobble's, going evenly in time), not evidence for
-the stage, which no data settle (R1695).
+**Which weight a ratio of two channels carries (FWD, `plans/fwd-plan.md`).** Every weight the exchange leaves alone has
+its median at the corner, and any of them with a density at home has no mean, so the corner and the ±1 quartiles above
+do not say which weight the ratio carries (SPN §14, "Burdens of proof", item 3). The quartiles of |s| do: the turn's are
+tan(π/8) = 0.41421 and tan(3π/8) = 2.41421, the sum share ds/(1 + s)²'s are 1/3 and 3, and the line's, even in s up to
+the corner and in 1/s past it, 1/2 and 2. On two further segments (GPS 1245000000 and 1258000000, predictions committed
+before the fetch) the quartiles of |L1/H1| were 0.41366, 2.41393 and 0.41186, 2.41731: the turn's to within 0.6%, and
+17% to 24% from the other two.
 
-**Buckets, and one turn seen twice (BKT).** The sort put where it should fail (`plans/bkt-plan.md`). On NOAA hourly
-heights for 2023, by the same method, two pairs whose only difference is the anchoring. **Buckets:** K1 (|f −
-1.0027379 cpd| ≤ 0.004) over M2 at one station, two oscillations with nothing turning one into the other. Their phases
-fill the torus independently. Each has its own stage, its height and rate, but between the two heights there is no
-relation space and no map: a count of their ratio shows the paint alone, each sine's own spread divided, 
-so |s|/median|s| should have the law of |cos α/cos β|, α and β independent and even: quartiles 0.5905 and 1.6936, against
-the turn's 0.4142 and 2.4142. Seattle gives 0.5915 and 1.6907, Los Angeles 0.5906 and 1.7130; Kolmogorov distance
-0.0062 and 0.0047 from the buckets' law and 0.0911 at both from the turn's, inside bands sized beforehand (2,000
-simulated years from each station's 2024, R1668). **One turn seen twice:** M2 at Seattle and at Charleston over M2 at
-Boston. If η_A = a cos θ and η_B = b cos(θ − φ), then η_B/η_A = (b/a)(cos φ + sin φ tan θ), a Möbius map of the Cauchy
-at i: the same map under the ratio, its frame moved, the pivot to Re z and the thumb to |Im z|, z = (b/a)e^{iφ}, and
-the count predicted to fill its slots alike about z. With a, b and φ fitted on 2024, z was named −0.1158 − 0.7614i and
-−0.0943 − 0.5496i; 2023's median and half interquartile range miss them by −0.0071, +0.0054 and −0.0013, +0.0032, and
-the Kolmogorov distance from the Cauchy at z is 0.0042 and 0.0024. So two instruments, each had alone, carry the turn
-where one phase drives both, and two oscillations at one instrument do not: the law follows what turns what, not the
-instrument count. LIGO's two detectors are buckets because nothing turns one into the other, not because they are two;
-its ratio showed the map's numbers with no map under it, because its paint, two centred normals of equal spread, falls
-that way. A reproduction in its pieces; the sort is what was tested, with nothing fitted in B1 and z named a year
-ahead in B2. Like KDT, it sorts paints, not the stage (R1695; `plans/stage-audit.md`).
+From the same samples a ratio of two totals, T = (H(2k)² + H(2k + 1)²)/(L(2k)² + L(2k + 1)²) over disjoint pairs of
+neighbouring samples, carries the sum share instead: quartiles 0.33370, 3.00487 and 0.33212, 3.05012. That is because
+each total is of two squares of normals. With four squares a side the quartiles would be 0.48 and 2.06, and nearer 1 the
+more there are. Per ln s (R1597) both laws are flat at the corner (gradient about 0.013 of the height at most), and
+their curvature there tells them apart: −0.486 and −0.466 against the turn's −½, −0.243 and −0.236 against the sum
+share's −¼, with heights 1/π and ¼ to 0.6% and 1.1%. So how a measured ratio falls goes by how it was put together, and
+it says nothing of the stage's weight, which stays a premise. A normal-noise analysis predicts the same numbers. Per ln
+s the bins are chosen here; no open instrument binned natively in ln s on a fair ratio was found.
 
-**Which fair weight (FWD).** Every weight the exchange leaves alone has its median at the corner, and any of them with a
-density at home has no mean, so the corner and the ±1 quartiles above do not say which weight the direction carries (SPN
-§14, "Burdens of proof", item 3). The quartiles of |s| do: the turn's are tan(π/8) = 0.41421 and tan(3π/8) = 2.41421,
-the sum share ds/(1 + s)²'s are 1/3 and 3, the line's 1/2 and 2. On two further segments (GPS 1245000000 and 1258000000,
-predictions committed before the fetch), the quartiles of |L1/H1| were 0.41366, 2.41393 and 0.41186, 2.41731: the turn's
-to within 0.6%, and 17% to 24% from the other two. From the same samples, the ratio of two totals, P = (H₁² + H₂²)/(L₁²
-+ L₂²) over disjoint pairs, a split rather than a direction, carries the sum share instead: quartiles 0.33370, 3.00487
-and 0.33212, 3.05012. Per ln s (R1597) both laws are flat at the corner (gradient under 0.013 of the height), and their
-curvature there tells them apart: −0.486 and −0.466 against the turn's −½, −0.243 and −0.236 against the sum share's −¼,
-with heights 1/π and ¼ to 0.6% and 1.2%. So on one instrument the weight follows what is read: a ratio of two channels
-the turn's, a split of two totals the sum share's. The choice stays a choice in the geometry; on data what the reading
-decides is how the paint falls, never the stage's weight (R1695). A normal-noise analysis predicts the same numbers
-(`plans/fwd-plan.md`, runs 1–2). Per ln s the bins are chosen here; no open instrument binned natively in ln s on a fair
-ratio was found.
+### 9.2 Pairs that turn, and skies
 
-FWD cannot say whether the direction carries the turn because its two parts are normal or because the pair is
-isotropic: a normal pair is both. ISO (`plans/iso-plan.md`) put the question to a pair isotropic in expectation but not
-normal, the ellipticities of 200,000 SDSS DR17 galaxies, with a shuffle control that keeps the marginals and makes the
-parts independent. Its premise failed: the doubled position angle is not uniform (Kolmogorov distance 0.025 against a
-bound of 0.01), an excess near 90–110° east of north that is largest for the roundest galaxies, the mark of an
-instrumental elongation left in uncorrected shapes. So the question is not tested there; the quartiles of |s|
-(0.4128, 2.4185, within 0.33% of the turn's) are not counted, and the curvature per ln s (−0.35 against −½) was killed
-by the same departure. The shuffle left the turn by 15–17%. A pair isotropic by correction (PSF-corrected weak-lensing
-shapes) is the next place to ask.
+**h and v in a tide and in the pole (KDT, `plans/kdt-plan.md`, `plans/kdt2-plan.md`).** Two plays of h and v, the class
+read from the equations and the law written before the data. A tide's M2 part η and its rate η′/ω turn into each other
+under the forcing, keeping η² + (η′/ω)², exactly for a steady line at ω and nearly for a year's, with the weather in the
+band. The stage is the Cauchy density map over their relation space, the ratio s = η′/(ωη) from home (all height) to the
+horizon (all rate), fixed by the relation with nothing fitted. The paint is the tide: its height at each place,
+semidiurnal or mixed, the weather on it. The hours are a count laid on the map (R1687), predicted to fill its equal-heat
+slots alike because the turn goes evenly in time, so that the count's quartiles land on the four slots' edges, −1, 0,
++1.
 
-That second run used KiDS-450's lensfit shapes, corrected for the point-spread function (patch G9, 598,791 galaxies,
-predictions unchanged and committed before the fetch). The doubled angle is uniform to 0.0031, so the premise holds. The
-direction carries the turn's weight: quartiles of |s| 0.4167 and 2.4218 (within 0.6%), curvature per ln s −0.518 ± 0.017
-against −½, height 0.320 against 1/π. Made independent with the same marginals by a shuffle, the quartiles move 4.6% and
-5.8% from the turn's, eight and nineteen times the isotropic arm's departure; for independent normal parts the shuffle
-would change nothing. The prediction that e₁ itself is far from normal was killed (Kolmogorov distance 0.014 against a
-bound of 0.02), so the separation rests on the shuffle: on this pair the turn's weight goes with isotropy, and goes
-away when independence replaces it. (Known beforehand, found by the search R1598 asks for: Arnold and Brockett 1992 show that any scale mixture of elliptically symmetric vectors has Cauchy component ratios, so this is a reproduction of their theorem on measured shapes.)
-The other four KiDS-450 patches (G12, G15, G23, GS; run 3, predictions unchanged and committed before the fetch) give
-the same on each: the angle uniform to 0.0009–0.0030, the quartiles of |s| within 0.6% of the turn's, curvature per
-ln s −0.50 to −0.53, and the shuffle 4.0–5.8% off, always toward the sum share's; e₁'s departure from normal again
-under the bound. Five patches, about three million galaxies, one survey.
+NOAA hourly heights for 2025 at Boston, Newport, Portland (Maine), Charleston, Los Angeles and Seattle, kept within
+±0.012 cycles a day of M2 and trimmed 30 days each end, give quartiles −1.0028 to −0.9972, −0.0014 to +0.0008 and
++0.9965 to +1.0009; a Kolmogorov distance of arctan s/π + ½ from uniform of 0.0008 to 0.0015; 1,178 or 1,179 zero
+crossings of η, twice a period; and an excess kurtosis of η of −1.4918 to −1.4941, a sine's. Every statistic lies inside
+bands sized beforehand from each station's 2024 (2,000 simulated years each, R1668), on mixed tides (Los Angeles,
+Seattle, where M2 holds 0.44 to 0.46 of the variance) as on semidiurnal ones.
 
-A third system, the electromagnetic field's own pair (PQU, `plans/pqu-plan.md`, predictions and a simulation of G5's
-bands committed before the fetch): the polarization of 1,032,689 NVSS radio sources, s = U/Q = tan 2ψ. The doubled angle
-is uniform to 0.0039, within the premise's bound; P is far from Rayleigh (Kolmogorov distance 0.81), and the shuffle
-moves the quartiles of |s| 21–22% off the turn's, toward the sum share's, a sharper separation than KiDS gave. Per ln s
-the curvature is −0.56 against −½ and the height within 3% of 1/π. But the quartiles themselves (0.4040, 2.3789, median
-0.9793) miss the turn by 1.5–2.5%, and by up to 7% among the strong detections, against a bound of 2%: killed. Post hoc,
-the angles lean toward the feeds' axes (the share with |U| < |Q| is 0.5056, eleven sampling deviations over ½), the
-instrument's leakage, a departure G0's bound let through. The read's no-mean was not shown either: the catalogue gives
-ψ to 0.1°, so no |s| exceeds tan 89.8° = 286.5, and a cut tail has a mean; uniform angles rounded the same way give the
-blocks' means the same shrinking (0.144 against 0.136 measured). A measured slope always has a resolution, and past
-1/δ the far field is cut, so where a mean settles on data it is the resolution's (physics), not the direction's. So the
-isotropic pair carries the turn's curvature and the shuffle separates the premises, while the quartiles are held off by
-an instrumental axis: a partial reproduction, kept as killed in G1, G4 at high signal and G5.
+Not all of these could have failed. Keep any noise in so narrow a band and its height and rate go round at nearly one
+pace, so the quartiles fall near −1, 0 and +1 and the crossings near two a period whatever was there. What tells the
+tide from noise is that its size holds: the kurtosis is a sine's, −1.49, where noise in the same band comes no nearer
+than about −1.2, and the count is more even than noise leaves it in all but about one year of a hundred
+(`runs/physics-cold/eleventh.py`).
 
-The bursts' sky gives a test of the paint's evenness of the same kind (EXP, `plans/exp-plan.md`, predictions committed
-first): GBM publishes no exposure map, so its watch was built from the orbit (Earth's limb, the 25.6° inclination,
-GBM's own SAA polygon; BATSE's method, Briggs et al. 1996), the poles 1.33 the equator. The 4,441 bursts' declination
-bands fit it better than an even sky (χ² 12.1 against 13.8 on 7 df), but their quadrupole ⟨sin²δ − 1/3⟩ = +0.0138 lies
-between the two, +3.1σ from even and −3.0σ from the model: the excess toward the poles is the instrument's way and
+The pole's coordinates x and y (IERS EOP 20 C04, daily) turn in the Chandler wobble, the same map under another paint:
+the wobble's size, about 0.1 arcsecond, and its wandering pace. Kept in 0.803 to 0.883 cycles a year over 1990–2015
+(9,496 days, 21.9 turns, of which 20.2 are read once a year is cut from each end), the ratio y/x has quartiles −0.9560,
++0.0167, +0.9996 and Kolmogorov distance 0.0091, inside bands sized from simulated spans. So are the 41 crossings, at
+the very end of their band. x and y have r.m.s. 96.7 and 95.4 mas. By those two sizes alone the path is a circle to
+about 1.4%, and the triaxial ellipse named as the alternative is not shown at that size.
+
+*Killed on the way.* In the first run (2024) each of three parts was killed. The tide, at Boston and Newport, passed the
+same law and failed on one crossing count, rounded at its band's edge. The ratio of caesium-134 to caesium-137 in soil
+fell at −0.301 a year against the half-lives' −0.313 and started at 0.82 where at least 0.85 was predicted, its last
+campaigns lying high for a reason not found. One of four GPS residuals was 3.52 mm against a bound of 3.10. The second
+run left the last two out, since neither pair is a relation space (R1692).
+
+What the runs add to the classical account is the sort: the map named from the kept form before the data, the count
+found filling it evenly with no parameter, and the paint (heights of 0.35 to 0.95 m r.m.s., mixed or semidiurnal, a
+pole's 0.1 arcsecond) moving nothing on the stage.
+
+**Buckets, and one turn seen twice (BKT, `plans/bkt-plan.md`).** The sort put where it should fail. On NOAA hourly
+heights for 2023, by the same method, two pairs whose only difference is the anchoring (§2: neither part had without the
+other).
+
+*Buckets:* K1 (|f − 1.0027379 cpd| ≤ 0.004) over M2 at one station, two oscillations with nothing turning one into the
+other. Their phases fill the torus independently. Each has its own stage, its height and rate, but between the two
+heights there is no relation space and no map: a count of their ratio shows the paint alone, each sine's own spread
+divided. So |s|/median|s| should have the law of |cos α/cos β|, α and β independent and even: quartiles 0.5905 and
+1.6936, against the turn's 0.4142 and 2.4142. Nothing but the median is taken from the data. Seattle gives 0.5915 and
+1.6907, Los Angeles 0.5906 and 1.7130; Kolmogorov distance 0.0062 and 0.0047 from the buckets' law and 0.0911 at both
+from the turn's, inside bands sized beforehand (2,000 simulated years from each station's 2024, R1668).
+
+*One turn seen twice:* M2 at Seattle and at Charleston, each over M2 at Boston. If Boston's is η_A = A₁ cos θ and the
+other's η_B = A₂ cos(θ − φ), then η_B/η_A = (A₂/A₁)(cos φ + sin φ tan θ), a Möbius map of the Cauchy at i: the same map
+under the ratio, its frame moved, the pivot to Re z and the thumb to |Im z|, z = (A₂/A₁)e^{iφ}, and the count predicted
+to fill its slots alike about z. With A₁, A₂ and φ fitted on 2024 and tried on 2023, z was named −0.1158 − 0.7614i and
+−0.0943 − 0.5496i. The year's median and half interquartile range miss them by −0.0071, +0.0054 and −0.0013, +0.0032,
+where the bands allowed 0.05 to 0.07, and the Kolmogorov distance from the Cauchy at z is 0.0042 and 0.0024, where they
+allowed 0.03.
+
+So two instruments, each had alone, carry the turn where one phase drives both, and two oscillations at one instrument
+do not. It does not go the other way: a Cauchy in a ratio does not show that one thing turns the two. LIGO's ratio has
+the same numbers with nothing turning one channel into the other, because its two channels are centred normals of equal
+spread. The pieces are classical; the sort is what was tested.
+
+**Ground motion (SMN, `plans/smn-plan.md`).** North against east at a seismic station, one motion's two components. The
+law was named from one half of a week, by the second moments of the two, and tried on the other half. In the first run
+(three stations, two bands) the ratio was within 0.03 of the Cauchy so named in 4 station-bands of 6. Two predictions
+were killed: that the amounts would be heavy-tailed, and that the ratio would not move with loudness. Both failed in the
+slower band, the microseisms', where the direction moves as the noise gets louder. The second run took the faster band
+alone, 1 to 4 Hz, at six new stations. The ratio was within 0.03 at five of the six, and not at the sixth, KIEV, whose
+direction moves with loudness too. At four of the others loudness moves the law of the amounts 9 to 54 times as far as
+it moves the ratio's.
+
+**Isotropy or normality (ISO, `plans/iso-plan.md`).** FWD cannot say whether a ratio carries the turn because its two
+parts are normal or because the pair is isotropic: a normal pair of equal spread is both. ISO put the question to a pair
+isotropic in expectation but not normal, a galaxy's ellipticity, e₁ and e₂, one vector's components, with a shuffle that
+keeps the marginals and makes the parts independent.
+
+On 200,000 SDSS DR17 galaxies (Abdurro'uf et al. 2022) its premise failed: the doubled position angle is not uniform
+(Kolmogorov distance 0.025 against a bound of 0.01), with an excess near 90–110° east of north that is largest for the
+roundest galaxies. Read afterwards, that looks like an instrumental elongation left in uncorrected shapes. So the
+question is not tested there; the quartiles of |s| (0.4128, 2.4185, within 0.33% of the turn's) are not counted, and the
+curvature per ln s (−0.35 against −½) was killed. The shuffle left the turn by 15–17%.
+
+The second run used KiDS-450's lensfit shapes, corrected for the point-spread function (Hildebrandt et al. 2017; patch
+G9, 598,791 galaxies, predictions unchanged and committed before the fetch). The doubled angle is even to 0.0031, so the
+premise holds, and with it the rest follows: a pair whose angle is even has a Cauchy for its slope, whatever its sizes
+(known beforehand, found by the search R1598 asks for: Arnold and Brockett 1992, for any scale mixture of elliptically
+symmetric vectors). The quartiles of |s|, 0.4167 and 2.4218, within 0.6% of the turn's, the curvature per ln s, −0.518 ±
+0.017 against −½, and the height, 0.320 against 1/π, say no more than that. What the run adds is the shuffle. With the
+same values in each part and the two made independent, the quartiles leave the turn's by 4.6% and 5.8%, eight and
+nineteen times the unshuffled pair's departure; for independent normal parts of equal spread the shuffle would change
+nothing. So here it is the evenness that carries the law and not each part's own shape. The prediction that e₁ itself is
+far from normal was killed (Kolmogorov distance 0.014 against a bound of 0.02), so the separation rests on the shuffle.
+
+The other four patches (G12, G15, G23, GS; run 3, predictions unchanged and committed before the fetch) give the same on
+each: the angle uniform to 0.0009–0.0030, the quartiles of |s| within 0.6% of the turn's, curvature per ln s −0.50 to
+−0.53, and the shuffle 4.0–5.4% off, always toward the sum share's. The prediction on e₁ was killed on all four again.
+Five patches, about three million galaxies, one survey.
+
+**The electromagnetic field's own pair (PQU, `plans/pqu-plan.md`).** The polarization of 1,032,689 radio sources of the
+NVSS (Condon et al. 1998), s = U/Q = tan 2ψ, U and Q the two Stokes parameters. For 918,984 of them, 89%, the polarized
+flux is under three of its own errors, so most of these angles are largely noise, and so may be their evenness. The
+doubled angle is uniform to 0.0039, within the premise's bound; the polarized flux is far from Rayleigh (Kolmogorov
+distance 0.81), and the shuffle moves the quartiles of |s| 21–22% off the turn's, toward the sum share's, a sharper
+separation than KiDS gave. Per ln s the curvature is −0.56 against −½ and the height within 3% of 1/π.
+
+Three predictions were killed. The quartiles themselves (0.4040, 2.3789, median 0.9793) miss the turn by 1.5–2.5%, and
+by up to 7% among the strong detections, against a bound of 2%. The height per ln s fails among the strong ones (8.8%
+under). And the read's no-mean was not shown. The catalogue gives ψ to 0.1°, so no |s| exceeds tan 89.8° = 286.5, and a
+cut tail has a mean; uniform angles rounded the same way give the blocks' means the same shrinking (0.144 against 0.136
+measured). The blocks' medians, though, shrink by 6.47 on the whole sample where rounding gives 6.86 to 11.23, and that
+is not explained. A measured slope always has a resolution, and past the inverse of the angle's step the far field is
+cut, so where a mean settles on data it is the resolution's (physics), not the direction's.
+
+Looked at afterwards, the angles lean: the share with |U| < |Q| is 0.5056, eleven sampling deviations over ½, a
+departure the premise's bound let through, and among the strong sources the excess comes back every 45°. It was read as
+the instrument's leakage, and that is not shown. So the pair has the turn's curvature and the shuffle separates the
+premises, while the quartiles are held off by a lean of unknown source: a partial reproduction.
+
+**The bursts' sky (EXP, `plans/exp-plan.md`; BXP, `plans/bxp-plan.md`).** A test of the paint's evenness of the same
+kind. The team of GBM, the burst monitor on the Fermi satellite, publishes no exposure map, so its watch was built from
+the orbit (Earth's limb, the 25.6° inclination, GBM's own polygon for the South Atlantic Anomaly; the method of BATSE,
+the monitor before it, Briggs et al. 1996), the poles 1.33 the equator. The 4,441 bursts' declination bands (von Kienlin
+et al. 2020) fit it better than an even sky (χ² 12.1 against 13.8 on 7 df), but their quadrupole ⟨sin²δ − 1/3⟩ = +0.0138
+lies between the two, +3.1σ from even and −3.0σ from the model: the excess toward the poles is the instrument's way and
 about half what Earth blocking alone predicts. Killed, not refitted; whether the bursts arrive evenly is neither
-confirmed nor refuted here, at 3σ either way. On BATSE, whose team measured its exposure (BXP), the bursts are even
-under the measured exposure: the 1,637 4B bursts fit the measured T(δ) (χ² 0.71 on 7 df, both moments within 0.4σ),
-where the even sky leaves the quadrupole 3.5σ high; the geometric model at BATSE's orbit undershoots the measured
-curve slightly (1.198 against 1.227), so GBM's shortfall is GBM's, open. [data]
+confirmed nor refuted here, at 3σ either way.
 
-The same question in two dimensions, on the sky itself (GSC, `plans/gsc-plan.md`, predictions committed before any
-count). From a focus, each star ahead is a pair of slopes on the tangent plane; were the stars even on the sphere, the
-pairs would be the 2D Cauchy, the flashlight, its near square holding 1/3, its disc s < 1 holding 1 − 1/√2 and either
-slope the turn's quartiles. Gaia DR3 to G 8.95 (168,766 stars) read from 4,000 foci taken evenly, each frame turned
-evenly: pooled, the shares are the stage's within half a percent (Q 0.3341, D 0.2936, the |ξ| quartiles 0.4130 and
-2.4042), as they must be, since averaging over even foci and turns makes any sky's directions even; an even sky of the
-same count gives them within 0.05%. Any one focus departs by fifty times the sampling, and the departure is the
-Galactic disc: foci within 10° of the plane hold 0.366 of their stars in the near disc, foci beyond 60° hold 0.180, a
-factor 2.0, the stage's share met near 35° of latitude. A reproduction (the even sky's law; the latitude gradient of
-star counts, Bahcall and Soneira 1980): averaged over even foci and turns the paint falls on the stage's shares by
-construction, and at one focus it does not; the departure is the paint's, and neither is evidence for the stage
-(R1695).
+BATSE's team measured its exposure. The 1,637 bursts of its fourth catalogue (Paciesas et al. 1999) fit that measured
+share of time by declination (χ² 0.71 on 7 df, both moments within 0.4σ), where the even sky leaves the quadrupole 3.5σ
+high. So fitted, the bursts are even. The fit is closer than chance gives about 998 times in 1,000, which is noted and
+not explained. The geometric model, built for BATSE's orbit, was predicted to overshoot the measured curve, at 1.28 to
+1.45, and was killed: it gives 1.198 against the measured 1.227. So GBM's shortfall is not the method's; it is GBM's,
+and open.
 
-What the same two data sets give a read in bits (BIT, `plans/bit-plan.md`, predictions committed before the script;
-R1644). Laid in K slots that each hold 1/K of the turn's heat, edges tan(jπ/2K), fixed by K before any value is seen,
-LIGO's strain ratios and KiDS's shapes carry log₂ K bits to within 3·10⁻⁵ and 2.6·10⁻⁴ bits for K = 2 to 64; at
-K = 2, the corner alone, one bit to the fifth place. The same K on the chord's even slots, h = j/K, costs 0.030 and 0.031
-bits at K = 64 (the exact 0.0310, a bound for every K), and on slots doubling in slope 2.80 bits. A reproduction: equal
-slots carry the most bits (the quantile quantizer); what it adds is where a read's K goes on measured directions (R1628),
-§13.3. [data]
+**Gaia's sky (GSC, `plans/gsc-plan.md`).** The same question in two dimensions, the predictions committed before any
+count. From a focus, each star ahead is a pair of slopes on the tangent plane. Were the stars even on the sphere, the
+pairs would be the 2D Cauchy: a third of them in the near square, both slopes under 1, and 1 − 1/√2 in the near disc, s
+< 1, with either slope the turn's quartiles. Gaia DR3 was read from 4,000 foci taken evenly, each frame turned evenly.
+The plan was for stars to magnitude 9, 177,426 of them; a slip of rounding read 168,766, to 8.95.
 
-The same slots read bit by bit, with no table (CBU, `plans/cbu-plan.md`, predictions committed before the script;
-R1646). Each bit is the corner's: below it the slope is carried onto the whole line by tangent addition with itself, s ↦
-2s/(1 − s²); above it by ½(s − 1/s), Boole's map; the bits, in order, are the slot's index. On both data sets every one
-of 2,680,429 slopes lands in the 50-digit arctangent's slot at K = 2 to 64, off KiDS's 553 slopes exactly 1, with no
-transcendental call, no square root and no edge laid, where BIT's half-angle edges took a root apiece. Those ties, which
-the reader sends up and BIT's count sends down, moved KiDS's deficits by up to 2.8·10⁻⁵ bits and killed the prediction
-of a match to 10⁻¹² (KCC): a convention at the corner. Named before run 2 (a value on an edge goes up), the reader matched BIT run 1 exactly on both, every index, count and deficit (KC2C not killed). A float reads 38 to 40 bits deep before one index in 10⁵ goes
-wrong, the error doubling a bit, ln 2 (one in four wrong at 55 bits, nine in ten first at 60, 98% at 62). CBU run 3 read that depth as the first steps' rounding carried exactly by the doubling: the share wrong at m is E[min(1, 2^m·|Δ|)], Δ that rounding summed, within 0.01 at every m from 40 to 70; ten steps fix the first wrong bit for 99.5% of samples, and the share right halves each bit (9 of 10⁵ right at 70). The obvious float64 arctangent reader on the same draws goes wrong 3 to 4 bits sooner (head constants 6.6·10⁻¹⁷ against 6.7·10⁻¹⁸; half wrong at 53 bits against 57), with a transcendental call a sample.
-Exactly, the odd degree-2 rational maps carrying each side of the corner onto the whole are ks/(1 − s²), each keeping
-the Cauchy of scale √(k − 1) and no other; the exchange s ↔ 1/s leaves k = 2 and the standard Cauchy. Bayes–Laplace,
-Jeffreys's arcsine and the posit's Pareto keep the exchange but fail smoothness or the single map, and the posit's Pareto is Bayes–Laplace turned by the corner, (s + 1)/(1 − s), exactly (CBU run 3; the turn keeps only the Cauchy of the four, and m₂ is π − 3 against 3 − π); at k = 1, Boole's own
-x − 1/x, the measure ds/s² is infinite and the scale falls as n^(−1/2) (0.46 to 0.50 from n = 10 to 50, the shape a
-Cauchy's to KS 0.002). Uniqueness over all densities is classical: the doubling squares the Cayley variable w = (1 + is)/(1 − is), so an invariant law's moments satisfy m_n = m_{2n} and all vanish (Chin, Jung and Markowsky 2019, Lemma 6; Umeno 1998); CBU run 2 checked the identity exactly and the moments' fall at the predicted rates (2^(−2j) for Bayes–Laplace and the posit, 2^(−j/2) for Jeffreys), its quadrature cross-checks short of their tolerance on two of five laws (KC2A, killed; run 3 brought the mixtures to 10⁻⁵¹, Jeffreys staying at 10⁻²⁶, cause open, KC3A killed again); the premise
-stays one, its map tangent addition's algebra, π at the total. A reproduction (Boole 1857, Letac; the doubling's ln 2,
-CHS), §13.3. [exact, data, simulation]
+Pooled, the shares are the stage's within half a percent (near square 0.3341, near disc 0.2936, the |ξ| quartiles 0.4130
+and 2.4042), as they must be, since averaging over even foci and turns makes any sky's directions even; an even sky of
+the same count gives them within 0.05%. From focus to focus the spread is about fifty times the sampling's, and that is
+the Galactic disc: foci within 10° of the plane hold 0.366 of their stars in the near disc, foci beyond 60° hold 0.180,
+a factor 2.0, the stage's share met near 35° of latitude. That is the latitude gradient of star counts (Bahcall and
+Soneira 1980). Averaged over even foci and turns the paint falls on the stage's shares by construction, and at one focus
+in general it does not; the departure is the paint's.
 
-*One rational pick's turn leaves one law unchanged, the primes not needed* (searched 17 December; SPN "The strong form
+### 9.3 A read in slots
+
+**What LIGO and KiDS give a read in bits (BIT, `plans/bit-plan.md`; R1644).** Laid in K slots that each hold 1/K of the
+turn's heat, edges tan(jπ/2K), fixed by K before any value is seen, LIGO's strain ratios and KiDS's shapes (patch G9)
+carry log₂ K bits to within 3·10⁻⁵ and 2.6·10⁻⁴ bits for K = 2 to 64; at K = 2, the corner alone, one bit to the fifth
+place. The same K on the chord's even slots, h = j/K, costs 0.030 and 0.031 bits at K = 64 (the exact limit 0.0310, a
+bound for every K), and on slots doubling in slope 2.80 bits. The run's kill fell on KiDS: laid by half-angle steps,
+with square roots and no π, the edges were to give the same counts as edges built from π, and 553 slopes exactly 1 fell
+to the other side of the corner. A reproduction: equal slots carry the most bits (the quantile quantizer); what it adds
+is where a read's K goes on measured directions (R1628), §13.3.
+
+**The same slots read bit by bit, with no table (CBU, `plans/cbu-plan.md` to `cbu3-plan.md`; R1646).** Each bit is the
+corner's: below it the slope is carried onto the whole, home to horizon, by tangent addition with itself, s ↦ 2s/(1 −
+s²); above it by ½(s − 1/s), Boole's map. The bits, in order, are the slot's index. On both data sets every one of
+2,678,429 slopes lands in the 50-digit arctangent's slot at K = 2 to 64, off KiDS's 553 slopes exactly 1, with no
+transcendental call, no square root and no edge laid, where BIT's half-angle edges took roots. Those ties, which the
+reader sends up and BIT's count sends down, moved KiDS's deficits by up to 2.8·10⁻⁵ bits and killed the prediction of a
+match to 10⁻¹²: a convention at the corner. Named before run 2 (a value on an edge goes up), the reader matched BIT run
+1 exactly on both, every index, count and deficit.
+
+*How deep a float reads.* 38 to 40 bits before one index in 10⁵ goes wrong, the error doubling a bit, ln 2. At 55 bits
+one in four is wrong, where the plan had said nine in ten, a kill; nine in ten first at 60, 98% at 62. Run 3 read that
+depth as the first steps' rounding carried exactly by the doubling: the share wrong at depth d is E[min(1, 2^d·|Δ|)], Δ
+that rounding summed, within 0.01 at every d from 40 to 70. Ten steps fix the first wrong bit for 99.5% of samples, and
+the share right halves each bit (9 of 10⁵ right at 70). The obvious float64 arctangent reader on the same draws goes
+wrong 3 to 4 bits sooner (the share wrong is about c·2^d, with c 6.6·10⁻¹⁷ against 6.7·10⁻¹⁸; half wrong at 53 bits
+against 57), with a transcendental call a sample. It failed earlier than its band, and by a wider gap than was written,
+both killed.
+
+*Which maps, and which law.* The odd degree-2 rational maps that carry each side of the corner onto the whole, with
+poles at ±1, are ks/(1 − s²); those with zeros there are (s − 1/s)/k, the same under the exchange. For k over 1 each of
+the first keeps the Cauchy of scale √(k − 1), and no other Cauchy centred at home; that the exchange s ↔ 1/s is kept too
+leaves k = 2 and the standard Cauchy. The simulation agreed, but for one prediction, that k = 2 settles no later than k
+= 5, which was killed. At k = 1 there is no such law. The map s/(1 − s²) keeps ds/s², whose total has no end, as Boole's
+x − 1/x keeps dx, the same map with x = −1/s. A spread started on it narrows toward home as n^(−1/2): from n = 10 to n =
+50 its scale fell to 0.46 to 0.50 of what it was, where the rule gives 0.447, its shape a Cauchy's to 0.002.
+
+Three other weights keep the exchange but fail smoothness or the single map: Bayes and Laplace's (even in the share, the
+sum share above), Jeffreys's arcsine (even in the turn whose square is the share), and the posit's Pareto (even in s up
+to the corner, the line's above). The last is the first turned by the corner, (s + 1)/(1 − s), exactly; of the four the
+turn keeps only the Cauchy. The means of cos 4θ, θ the angle whose tangent is |s|, are π − 3 for the first and 3 − π for
+the last.
+
+Uniqueness over all densities is classical. The doubling squares w = (1 + is)/(1 − is), so an invariant law's moments
+m_n, the means of wⁿ, satisfy m_n = m_{2n} = m_{4n} and so on; a density's moments fall to nothing as n grows, so all
+vanish (Chin, Jung and Markowsky 2019, Lemma 6; Umeno 1998). Run 2 checked the identity exactly and the moments' fall at
+the predicted rates (2^(−2j) for Bayes and Laplace's and the posit's, 2^(−j/2) for Jeffreys's). Its cross-checks by
+quadrature were short of their tolerance on two of five laws, a kill; run 3 brought the mixtures to 10⁻⁵¹, but
+Jeffreys's stayed at 10⁻²⁶, killed again, cause open. The premise stays one, its map tangent addition's algebra, π at
+the total. A reproduction (Boole 1857, Letac; the doubling's ln 2, CHS), §13.3. [exact, data, simulation]
+
+**One rational pick's turn leaves one law unchanged, the primes not needed** (searched 17 December; SPN "The strong form
 searched"). Asked whether the primes force the Cauchy (Tom: "my guess is that there may be a forcing statement in the
-somewhere"), the strong form was split in two. Evenness at every depth under halving forces nothing: equal heat
-already names the weight, and the doubling alone keeps many laws. Invariance under a prime's turn does force it: a
-Gaussian prime's slope b/a is rational and neither 0 nor ±1, so its angle is no rational multiple of π (Niven),
-tangent addition by it is an irrational rotation, irrational rotations are uniquely ergodic with Haar their one
-invariant law (Weyl, Kronecker), and Haar through the Cayley map is the Cauchy on slopes (Knight 1976; Letac 1977). So
-the Cauchy is the only law on slopes left unchanged by tangent addition of one fixed rational slope other than 0 and
-±1; each piece classical, the statement in slopes not found in four searches, the assembly ours as far as searched
-(R1619). Nothing in it needs a prime: any rational pick other than 0 and ±1 does as well, and what it forces is the
-law its turn leaves unchanged; the primes generate every rational turn and fill the law (Hecke; Rudnick and Waxman;
-GPD). The premise moves, not goes (R1646): from uniqueness over smooth densities to invariance under one such pick's
-turn, the invariance itself still assumed. [searched]
+somewhere"), the strong form was split in two. Evenness at every depth under halving forces nothing: equal heat already
+names the weight, and the doubling alone keeps many laws, all but one of them with no density, such as a law on a few
+points that the doubling carries round. Invariance under a prime's turn does force it. The slope b/a of a Gaussian prime
+over an odd prime 4k + 1 is rational and neither 0 nor ±1, so its angle is no rational multiple of π (Niven), tangent
+addition by it is an irrational rotation, irrational rotations are uniquely ergodic with Haar their one invariant law
+(Weyl 1916; Kronecker), and Haar through the Cayley map is the Cauchy on slopes (Knight 1976; Letac 1977). So the Cauchy
+is the only law on slopes left unchanged by tangent addition of one fixed rational slope other than 0 and ±1; each piece
+classical, the statement in slopes not found in four searches, the assembly ours as far as searched (R1619). Nothing in
+it needs a prime: any rational pick other than 0 and ±1 does as well, and what it forces is the law its turn leaves
+unchanged; the primes generate every rational turn and fill the law (Hecke; Rudnick and Waxman 2019; GPD). The premise
+moves and does not go (R1646): from uniqueness over smooth densities to invariance under one such pick's turn, the
+invariance itself still assumed. [searched]
 
-Chained, the cycle is a number system on slopes (CBU runs 5 to 7, CNS runs 1 and 2, R1649): the type, its roots and
-its law are told in *Reads and Writes* §5, "The Cauchy as a number system"; here is what was measured. *Bytes*: on
-LIGO and KiDS every byte read by eight rational cycles matches the 50-digit reference, with no root or call, 1.0·10⁻⁴
-and 6.7·10⁻⁴ bits short of 8; mixed radices are exact at K = 6 to 72. *Backwards*: 4,000 LIGO and KiDS slopes were
-read eight bits and written back exactly, all 32,000 roots rational, the kept bit undoing the read in fractions; of
-10⁶ random rationals the 3,177 with a rational root are exactly the doubling's image. *Sums*: tangent sums of 4,440
-Fermi GBM durations fell to the Cauchy as |c₁|ⁿ (c₁ = E[w²], rational per value), in 4 terms at the median thumb and
-in 24, as predicted from |c₁| = 0.742, at seconds, while the writer's sums of the same durations closed on the normal
-as 1/√n, still 0.06 away at 24 terms. *On a plane*: two slopes read as two bytes lean (the near square 1/3; 0.0817
-bits shared at the first bit, closed form, 0.286 at four each); the plane's own word (face, ring by q = ξ² + η²
-against the rational edges (2K·j − j²)/(K − j)², bearing by η/ξ through the bit cycle) is exactly equal-area, every
-cell 1/(K_r·K_a) of its face (R1564). On 4,441 GBM bursts every such word matched a 50-digit reference (the writer's
-turn to vectors 17,764 calls, the word none), the 64 cells χ² p = 0.19, the rings p = 0.055 with a pole-ward excess of
-a few per cent, which was tested as exposure above (EXP). *Floats*: a chain of n additions in float64 errs by
-0.156·2⁻⁵³·√n in the share (exponent 0.506): 37 bits right in every one of 10⁴ chains after 10⁴ additions, 49 in the
-median. Kills, each recorded: one SymPy step left unsimplified (KC5I; it cancels by hand, at 50 digits and in run 6),
-a float depth beaten by 2 to 5 bits (F3), and an eight-term bar too short for the seconds thumb (KCNA; fixed, KCNA2).
-A reproduction (the circle group, Haar, Rényi 1957, Niven, the degree theorem, the hat-box theorem and HEALPix, Lévy
-1939 and Kawada–Itô 1940, the tangent half-angle formula), the assembly ours; it restates the weight's premise and
-does not remove it. [exact, data, simulation]
+**Chained, the cycle is a number system on slopes** (CBU runs 5 to 7, `plans/cbu5-plan.md` to `cbu7-plan.md`; CNS runs 1
+and 2, `plans/cns-plan.md`; R1649). The type, its roots and its law are told in *Reads and Writes* §5, "The Cauchy as a
+number system"; here is what was measured.
 
-The same slopes, read one bit a cycle and closed into a loop (BTL, `plans/btl-plan.md`, predictions committed before
-the script; R1644, R1645). A reader of capacity two asks of each arriving amount only whether it lies above or below
-its thumb, and writes one step of its pivot, H·α or H/α; its state is a count of steps, moved by one multiplication,
-with no transcendental call and no square root. With the scale injected anywhere across ten decades (x = V\*·s, V\*
-known to the run and never to the loop), it held the scale to the same error as the log-domain Kalman filter at equal
-response time, 1.013 (LIGO) and 0.993 (KiDS) of it, both near the 0.200 matched; the turn's rational score, r = (x² −
-H²)/(x² + H²), held without a logarithm, was 0.909 and 0.901 of it (√8/π = 0.900 predicted); a fixed step's wander was
-√(πδ/4) within 2%; filters on amounts never settled. After a jump the log filter, which reads the error's size,
-recovered about as fast on LIGO and a quarter faster on KiDS at one decade, and nearly four times as fast at ten (133
-cycles against 491): the price of one bit is the slew, at every jump size. The plan's recovery times were killed
-(§11). A reproduction (the up-and-down method, Dixon and Mood 1948; Robbins–Monro's sign rule; the constant-gain
-filter): under the turn's weight the median and the mean of ln s are equally efficient, 8/π² each, and that is why one
-bit ties the float; §13.3. [data]
+- *Bytes.* On LIGO and KiDS every byte read by eight rational cycles matches the 50-digit reference, with no root or
+  call, 1.0·10⁻⁴ and 6.7·10⁻⁴ bits short of 8; mixed radices are exact at K = 6 to 72.
+- *Backwards.* 4,000 LIGO and KiDS slopes were read eight bits and written back exactly, all 32,000 roots rational, the
+  kept bit undoing the read in fractions; of 10⁶ random rationals the 3,177 with a rational root are exactly the
+  doubling's image.
+- *Sums.* Tangent sums of 4,440 Fermi GBM durations, wrapped at the horizon, so that one past it goes on from home, fell
+  to the Cauchy as |c₁|ⁿ (c₁ = E[w²], rational per value): in 4 terms with the durations' median as the thumb, and in
+  24, as predicted from |c₁| = 0.742, with a second as the thumb. The writer's sums of the same durations closed on the
+  normal as 1/√n, still 0.06 away at 24 terms.
+- *On a plane.* Two slopes read as two bytes lean (the near square 1/3; 0.0817 bits shared at the first bit, closed
+  form, 0.286 at four each). The plane's own word (face, ring by q = ξ² + η² against the rational edges (2K·j − j²)/(K −
+  j)², bearing by η/ξ through the bit cycle) is exactly equal-area, every cell 1/(K_r·K_a) of its face (R1564). On 4,441
+  GBM bursts every such word matched a 50-digit reference (the writer's turn to vectors 17,764 calls, the word none),
+  the 64 cells χ² p = 0.19, the rings p = 0.055 with a pole-ward excess of a few per cent, which is §9.2's (EXP).
+- *Floats.* A chain of n additions in float64 errs by 0.156·2⁻⁵³·√n in the share (exponent 0.506): after 10⁴ additions
+  37 bits are right in every one of 10⁴ chains, and 48 in the median.
 
-A read of K slots a cycle (BTL run 2, `plans/btl2-plan.md`, predictions committed before the script) closes the same
-loop with K = 4, 8 and 16 Cauchy slots, its write one of K ratios from a table fixed beforehand, still no
-transcendental call and no square root a cycle (one division, a bisection, one multiplication; the state K/2 counts).
-Every prediction held on both data sets: steady error within 3.5% of the turn's weight, recovery within 20% of the
-integrated mean drift. With each slot's step its mean score, the loop's efficiency is the slots' Fisher share,
-sinc²(π/2K) (KAL), and at K = 16 it holds the scale as tightly as the rational score (0.999, 1.000 of it). With each
-slot's step its mean log-ratio, K is spent on slew instead: ten decades in 310 cycles at K = 8 and 259 at K = 16
-(LIGO; 478 for one bit), while the log filter, reading the error unbounded, took 127 (KiDS: 269 against 151). No
-finite read without a gear recovered as fast. A reproduction (quantized stochastic approximation; the conditional-mean
-quantized score, Kassam 1977). [data]
+Three kills, each recorded: a step of the proof that the arithmetic leaves the Cauchy unchanged, which the algebra
+program left unsimplified (it cancels by hand, at 50 digits and in run 6); the floats' depth, beaten by 2 to 5 bits; and
+a limit of eight terms too short for the thumb of a second (put right in CNS run 2). A reproduction (the circle group,
+Haar, Rényi 1957, Niven, the degree theorem, the hat-box theorem and HEALPix (Górski et al. 2005), Lévy 1939 and Kawada
+and Itô 1940, the tangent half-angle formula), the assembly ours; it restates the weight's premise and does not remove
+it. [exact, data, simulation]
 
-A read of one bit with a gear in its write (BTL run 3, `plans/btl3-plan.md`, its predictions calibrated on synthetic draws
-of the turn's weight before the data) keeps a gear g and a counter: after m like bits, counted without overlap, the step
-doubles; on a flip it halves; steps α₀^(±2^g) on run 1's lattice, no transcendental call and no square root a cycle. At
-m = 3 and 4, matched to the filter's steady error, it held 0.980 to 0.998 of 0.200 and the filter's 99th percentile within
-3.1%, and crossed five and ten decades in 0.20 to 0.26 of the filter's time (LIGO, ten decades: 29 cycles against 142;
-KiDS 28.5 to 32.5 against 127), its recovery nearly flat in the jump's size (ten over five decades 1.04 to 1.21). It
-pays in overshoot: 6.1 to 6.2 in ln at m = 3 and 1.3 to 2.2 at m = 4 after ten decades, against the filter's 0.5. At one
-decade on KiDS it was faster than its band (0.38 and 0.62 of the filter's; killed). The constant-gain filter, not a
-filter given its own memory, was the referee. A reproduction (adaptive delta modulation, Jayant 1970; continuously
-variable slope delta modulation; Kesten 1958). [data]
+### 9.4 The cycle in a loop
 
-The fairer race (BTL run 4, `plans/btl4-plan.md`, calibrated on synthetic draws before the data; *The Unit Rule* §10,
-item 5) gave the log filter the same gear on its gain (γ₀·2^g, capped at 1) and gave memoryless reads the gear's state
-as levels (K = 64 and 128), all at the same steady error. Levels bought little slew: ten decades in 218.5 and 200.5
-cycles on LIGO against the gear's 28 and the plain filter's 139.5. The geared filter crossed five and ten decades in
-0.14 to 0.42 of the plain filter's time, settled faster than the one-bit gearshift in every case (0.50 to 0.94 of its
-time) and overshot 0.57 to 0.91 in ln against the gearshift's 1.09 to 6.16. Its first arrival at five decades on LIGO
-was the one cell slower, 49.5 cycles at m = 4 against 27.5 (1.8 times, outside the band of 1.5: the kill). With half
-the frames dropped, every register held, the gearshift, the plain filter and K = 128 lost only the frames dropped (1.8
-to 2.2 times); the geared filter's five-decade first arrival swung (1.1 to 4.4 times; killed). Recovery after a jump
-goes to the write's gear on either route. At equal memory the geared filter recovers better, but it also reads more, a
-float and its logarithm a cycle against one bit: matched in the write, not in the read (BTL run 5 matches both). A
-reproduction (adaptive gain, Kesten 1958). [data]
+The same LIGO and KiDS slopes, read a few bits a cycle and closed into a loop: five runs (BTL; R1644, R1645). Each asks
+how well a scale is held, and how fast it is found again after a jump. A *gear* is a few bits of memory in the write,
+which double its step after m like answers in a row and halve it when the answer turns. The turn's *score* is the step
+in proportion to how fast the weight's logarithm changes with the scale. Every number measured, held scale, recovery and
+overshoot, is a record's, set against a filter's record; the read's part is its layout, fixed from K (the corner at K =
+2, the Cauchy slots at K > 2), and what that layout misses.
 
-Matched in both halves (BTL run 5, `plans/btl5-plan.md`, calibrated on synthetic draws before the data), a geared slot
+**One bit a cycle (run 1, `plans/btl-plan.md`).** The predictions were committed before the script. A reader of capacity
+two asks of each arriving amount only whether it lies above or below its thumb, and writes one step of its pivot, H·α or
+H/α; its state is a count of steps, moved by one multiplication, with no transcendental call and no square root. With
+the scale injected anywhere across ten decades (x = V\*·s, V\* known to the run and never to the loop), it held the
+scale to the same error as the log-domain Kalman filter at equal response time, 1.013 (LIGO) and 0.993 (KiDS) of it,
+both near the 0.200 matched. The turn's score, rational, r = (x² − H²)/(x² + H²), held without a logarithm, was 0.909
+and 0.901 of it (√8/π = 0.900 predicted); a fixed step's wander was √(πδ/4) within 2%; filters on amounts never settled.
+
+After a jump the log filter, which reads the error's size, recovered about as fast on LIGO (77 cycles against 78) and a
+quarter faster on KiDS at one decade, and nearly four times as fast at ten (133 cycles against 491): the price of one
+bit is the slew, in every case past one decade. The plan had the one-bit loop the faster at one decade, and its recovery
+times were killed (§11). So were the sign rule against the mean of the logarithm on KiDS (0.898 of its error, better
+than its band by 0.002), the rational score with a falling step on both (2.6 and 1.1 of the same error, where 0.85 to
+0.95 was said), and the count's range (466 steps where 464 was the bound). A reproduction (the up-and-down method, Dixon
+and Mood 1948; Robbins and Monro's sign rule, 1951; the constant-gain filter): under the turn's weight the median and
+the mean of ln s are equally efficient, 8/π² each, and that is why one bit ties the float; §13.3.
+
+**K slots a cycle (run 2, `plans/btl2-plan.md`).** The predictions were committed before the script. The same loop with
+K = 4, 8 and 16 Cauchy slots, its write one of K ratios from a table fixed beforehand, still no transcendental call and
+no square root a cycle (one division, a bisection, one multiplication; the state K/2 counts). Every prediction held on
+both data sets: steady error within 3.5% of the turn's weight, recovery within 20% of the integrated mean drift. With
+each slot's step its mean score, the loop's efficiency is the slots' Fisher share, sinc²(π/2K) (KAL), and at K = 16 it
+holds the scale as tightly as the rational score (0.999, 1.000 of it). With each slot's step its mean log-ratio, K is
+spent on slew instead: ten decades in 310 cycles at K = 8 and 259 at K = 16 (LIGO; 478 for one bit), while the log
+filter, reading the error unbounded, took 127 (KiDS: 269 against 151). No finite read without a gear recovered as fast.
+A reproduction (quantized stochastic approximation; the conditional-mean quantized score, Kassam 1977).
+
+**A gear in the write (run 3, `plans/btl3-plan.md`).** Its predictions were calibrated on synthetic draws of the turn's
+weight before the data. One bit a cycle, with a gear g and a counter: after m like bits, counted without overlap, the
+step doubles; on a flip it halves; steps α₀^(±2^g) on run 1's lattice. At m = 3 and 4, matched to the filter's steady
+error, it held 0.980 to 0.998 of 0.200 and the filter's 99th percentile within 3.1%, and crossed five and ten decades in
+0.20 to 0.26 of the filter's time (LIGO, ten decades: 29 cycles against 142; KiDS 28.5 to 32.5 against 127), its
+recovery nearly flat in the jump's size (ten over five decades 1.04 to 1.21). It pays in overshoot: 6.1 to 6.2 in ln at
+m = 3 and 1.3 to 2.2 at m = 4 after ten decades, against the filter's 0.5. Two predictions were killed. At one decade on
+KiDS it was faster than its band, 0.5 to 1.3 of the filter's time, at m = 3 (0.38; at m = 4, 0.62, inside). And the
+script counted one transcendental call in 20,000 cycles where none was predicted; it is made once, before the loop
+starts, and none is made a cycle. The constant-gain filter, not a filter given its own memory, was the referee. A
+reproduction (adaptive delta modulation, Jayant 1970; continuously variable slope delta modulation; Kesten 1958).
+
+**The fairer race (run 4, `plans/btl4-plan.md`;** *The Unit Rule* §10, item 5). Calibrated on synthetic draws before the
+data. The log filter was given the same gear on its gain (γ₀·2^g, capped at 1), and memoryless reads the gear's state as
+levels (K = 64 and 128), all at the same steady error. Levels bought little slew: ten decades in 218.5 and 200.5 cycles
+on LIGO against the gear's 28 and the plain filter's 139.5. The geared filter crossed five and ten decades in 0.14 to
+0.42 of the plain filter's time, settled faster than the one-bit gearshift in every case (0.50 to 0.94 of its time) and
+overshot 0.57 to 0.91 in ln against the gearshift's 1.09 to 6.16. It was slower to its first arrival in some cases, and
+in one by more than the band of 1.5: five decades on LIGO at m = 4, 49.5 cycles against 27.5 (1.8 times, the kill). With
+half the frames dropped, every register held, the gearshift, the plain filter and K = 128 lost only the frames dropped
+(1.8 to 2.2 times); the geared filter's five-decade first arrival swung (1.1 to 4.4 times; killed). Recovery after a
+jump goes to the write's gear on either route. At equal memory the geared filter recovers better, but it also reads
+more, a float and its logarithm a cycle against one bit: matched in the write, not in the read. A reproduction (adaptive
+gain, Kesten 1958).
+
+**Matched in both halves (run 5, `plans/btl5-plan.md`).** Calibrated on synthetic draws before the data. A geared slot
 reader reads one of K Cauchy slots a cycle and moves the pivot by the slot's mean log-ratio times a gain the same gear
 doubles and halves: run 4's geared filter with its read cut to K slots, its steps laid once, no transcendental call a
-cycle. At K = 128 (7 bits) it recovered at the geared filter's pace on both streams (first hit 0.57 to 1.35 of it, settle
-1.03 to 1.28), and overshot as far on LIGO (0.67 against 0.61; in time order 0.65 against 0.64). On KiDS its median
-overshoot at ten decades was 1.27 against 0.67, 0.601 above (the band 0.6), with its five-decade first hit faster than
-its band (21.5 cycles against 38): killed there; the twelve overshoots behind each median spread 0.4 to 2.9 for both.
-One bit with this capped gear overshot 0.88 to 1.29 against the gearshift's 1.21 to 2.97: most of run 3's overshoot was
-its step cap, not its one bit. Recovery after a jump is the write's on either route: its memory, a gear, and the
-slots it keeps among, whose layout is calibrated against the map whatever the paint (R1699, R1700). The read's part in
-BTL is that layout (the corner at K = 2, the Cauchy slots at K > 2) and its cost, fixed from K; every number the five
-runs measured, held scale, recovery and overshoot, is the record's, against the log filter's record. A reproduction
-(adaptive gain on a quantized read). [data]
+cycle. At K = 128 (7 bits) it recovered at the geared filter's pace on both streams (first hit 0.57 to 1.35 of it,
+settle 1.03 to 1.28), and overshot as far on LIGO (0.67 against 0.61; in time order 0.65 against 0.64). On KiDS its
+median overshoot at ten decades was 1.27 against 0.67, 0.601 above (the band 0.6), with its five-decade first hit faster
+than its band (21.5 cycles against 38): killed there; the twelve overshoots behind each median spread 0.4 to 2.9 for
+both.
+
+One bit with this capped gear overshot 1.29 on LIGO, against 1.21 for run 3's gear, and 0.88 on KiDS, against 2.97. So
+on KiDS the cap took most of the overshoot away and on LIGO none of it. Run 3's largest, at m = 3, were not run again.
+And 128 slots, which were to overshoot less than one bit, did so on LIGO and not on KiDS (1.27 against 0.88: killed).
+Recovery after a jump is the write's on either route: its memory, a gear, and the slots it keeps among, whose layout is
+calibrated against the map whatever the paint (R1699, R1700). A reproduction (adaptive gain on a quantized read).
 
 ## 10. Many bodies [simulation]
 
@@ -3744,36 +3858,34 @@ the double pulsar, B1913+16; the assessment R1622's]
 
 *Where the SHV is the preferred path* (R1627; Tom: "seems that the latest results already show that shv is preferred
 derivation path for some things,", then "Yes, record it"). The series' assessment, each part measured. The SHV is the
-preferred path wherever directions are computed, estimated from data, or given their even weight; elsewhere it ties,
-or loses where the errors are honest and the sample clean (§13.5); and of the numbers both compute one favours the
-DHV, paid in calls: the octant's smooth total and payloads reach float64 in 7 nodes a dimension in spherical
-coordinates against 12 and 13 in the root-free charts, paying one to four transcendental calls a node for the fewer
-nodes (OCT). Recovery after a jump in scale, which looked like a second, goes to the write's gear and the K slots it
-keeps among (R1628, R1700), on either route. The DHV's constant-gain log filter recovers faster than any finite read
-whose write keeps no memory, levels included (1.3 to 2 times as fast as the best at K = 16, 1.1 to 1.6 times K = 64
-and 128; BTL runs 1, 2 and 4); a one-bit read whose write keeps a gear of a few bits recovers in a fifth to a quarter
-of its time, overshooting more, most of it the gear's step cap (BTL runs 3 and 5); the filter given that same gear
-settles faster than the one-bit read and overshoots less, reading a float and its logarithm a cycle to the bit (BTL
-run 4); and matched in both, a gear in the write and 128 Cauchy slots in the read, with no transcendental call a
-cycle, the slot reader recovers at the geared filter's pace (settle 1.03 to 1.28 of it) and overshoots as far on LIGO
-(0.67 against 0.61), with KiDS's overshoot unresolved (1.27 against 0.67, the twelve jumps behind each median spread
-0.4 to 2.9; BTL run 5, killed there by its bands).
-- **Computing with directions.** Pairs and tangent addition in place of angles: fewer transcendental calls and better
-  float accuracy, exact on integer turns (SHX, SHS, PSV, VSK, the drone); the pool and swarm engines are built on it
-  (R1604). Preferred in practice. For a smooth total over the octant the angle's chart needs fewer nodes, 7 a dimension
-  against 13 in the half-slope chart, which needs no call (OCT): calls against nodes, a trade. [simulation, exact]
-- **Estimating from heavy-tailed or directional data.** The median at the corner holds where the carried mean fails
-  (SHS, PLX, R1609); where a play paints the stage evenly (KiDS's shapes, ground motion, tides and the pole: ISO, SMN,
-  KDT), the read's median and slots meet it closely (KiDS's quartiles within 0.6%, the tides and the pole inside bands set beforehand); those runs are about the paint, not evidence for the
-  stage (R1695). The right estimator, not only an equivalent one; where it wins on data, and only there, is in §13.5.
-  [exact, data]
-- **Deriving the even weight on directions.** Granted that the two relations recombine linearly (R1686; for three
-  members it comes out of two smaller conditions, and for a pair that is the same pair beside a third, R1741, R1742),
-  tangent addition and its small turn give the heat with no constant; π enters only when a total is declared (RCP,
-  R1601, R1602). A preferred derivation path in the strict sense: it shows where π comes from, which the angle's route
-  hides. [exact]
-- **Naming what is assumed.** Each declaration (V = H, a total, the vertical) is named where the DHV leaves it unsaid
-  (R1577, R1580). Preferred for clarity, not for a number. [reading]
+preferred path wherever directions are computed, estimated from data, or given their even weight; elsewhere it ties, or
+loses where the errors are honest and the sample clean (§13.5); and of the numbers both compute one favours the DHV,
+paid in calls: the octant's smooth total and payloads reach float64 in 7 nodes a dimension in spherical coordinates
+against 12 and 13 in the root-free charts, paying one to four transcendental calls a node for the fewer nodes (OCT).
+Recovery after a jump in scale, which looked like a second, goes to the write's gear and the K slots it keeps among
+(R1628, R1700), on either route. The DHV's constant-gain log filter recovers faster than any finite read whose write
+keeps no memory, levels included (1.3 to 2 times as fast as the best at K = 16, 1.1 to 1.6 times K = 64 and 128; BTL
+runs 1, 2 and 4); a one-bit read whose write keeps a gear of a few bits recovers in a fifth to a quarter of its time,
+overshooting more, on KiDS mostly by the gear's step cap and on LIGO not (BTL runs 3 and 5); the filter given that same
+gear settles faster than the one-bit read and overshoots less, reading a float and its logarithm a cycle to the bit (BTL
+run 4); and matched in both, a gear in the write and 128 Cauchy slots in the read, with no transcendental call a cycle,
+the slot reader recovers at the geared filter's pace (settle 1.03 to 1.28 of it) and overshoots as far on LIGO (0.67
+against 0.61), with KiDS's overshoot unresolved (1.27 against 0.67, the twelve jumps behind each median spread 0.4 to
+2.9; BTL run 5, killed there by its bands). - **Computing with directions.** Pairs and tangent addition in place of
+angles: fewer transcendental calls and better   float accuracy, exact on integer turns (SHX, SHS, PSV, VSK, the drone);
+the pool and swarm engines are built on it   (R1604). Preferred in practice. For a smooth total over the octant the
+angle's chart needs fewer nodes, 7 a dimension   against 13 in the half-slope chart, which needs no call (OCT): calls
+against nodes, a trade. [simulation, exact] - **Estimating from heavy-tailed or directional data.** The median at the
+corner holds where the carried mean fails   (SHS, PLX, R1609); where a play paints the stage evenly (KiDS's shapes,
+ground motion, tides and the pole: ISO, SMN,   KDT), the read's median and slots meet it closely (KiDS's quartiles
+within 0.6%, the tides and the pole inside bands set beforehand); those runs are about the paint, not evidence for the
+stage (R1695). The right estimator, not only an equivalent one; where it wins on data, and only there, is in §13.5.
+[exact, data] - **Deriving the even weight on directions.** Granted that the two relations recombine linearly (R1686;
+for three   members it comes out of two smaller conditions, and for a pair that is the same pair beside a third, R1741,
+R1742),   tangent addition and its small turn give the heat with no constant; π enters only when a total is declared
+(RCP,   R1601, R1602). A preferred derivation path in the strict sense: it shows where π comes from, which the angle's
+route   hides. [exact] - **Naming what is assumed.** Each declaration (V = H, a total, the vertical) is named where the
+DHV leaves it unsaid   (R1577, R1580). Preferred for clarity, not for a number. [reading]
 
 Where it is not yet preferred: in quantum mechanics and linear gravity it reproduces with fewer declarations, not
 measured to be easier to work; in nonlinear gravity its method has reached the static field's first order (PSL: β = 1 and Mercury by two pivots' reads) and the two-body terms (TWP: the EIH equations and the double pulsar). No number differs (kind #
@@ -4120,8 +4232,22 @@ record. By section:
   as the share, `plans/bwl-plan.md`, `runs/bwl/`; Faraday rotation, `plans/frd-plan.md`, `runs/frd/`; the figures worked
   again, `runs/physics-cold/tenth.py`.
 - §12.3 and §13: the chord in space, `plans/oct-plan.md`, `runs/oct/`.
-- §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`; which even weight a measured ratio carries, `plans/fwd-plan.md`, `runs/fwd/`; h and v in a tide and in the pole, `plans/kdt-plan.md`, `plans/kdt2-plan.md`, `runs/kdt/`; buckets and one turn seen twice, `plans/bkt-plan.md`, `runs/bkt/`; a read in bits, `plans/bit-plan.md`, `runs/bit/`; one bit a cycle in a loop,
-  `plans/btl-plan.md`, `runs/btl/`; K slots a cycle, `plans/btl2-plan.md`, `runs/btl2/`; a gear in the write, `plans/btl3-plan.md`, `runs/btl3/`; the fairer race, `plans/btl4-plan.md`, `runs/btl4/`; K and memory matched, `plans/btl5-plan.md`, `runs/btl5/`. The bit's own cycle: `plans/cbu-plan.md`, `runs/cbu/`; uniqueness and the tie, `plans/cbu2-plan.md`, `runs/cbu2/`; the corner's turn and the reader's depth, `plans/cbu3-plan.md`, `runs/cbu3/`; the next read and the last write, `plans/cbu4-plan.md`, `runs/cbu4/`; bytes and the arithmetic of slopes, `plans/cbu5-plan.md`, `runs/cbu5/`; the number system's shape and what needs a root, `plans/cbu6-plan.md`, `runs/cbu6/`; a word on the plane, `plans/cbu7-plan.md`, `runs/cbu7/`; the Cauchy as a number system, `plans/cns-plan.md`, `runs/cns/`.
+- §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`; which even weight a measured ratio carries, `plans/fwd-plan.md`,
+  `runs/fwd/`; h and v in a tide and in the pole, `plans/kdt-plan.md`, `plans/kdt2-plan.md`, `runs/kdt/`; buckets and
+  one turn seen twice, `plans/bkt-plan.md`, `runs/bkt/`; ground motion, `plans/smn-plan.md`, `runs/smn/`; isotropy or
+  normality, `plans/iso-plan.md`, `runs/iso/`; polarized radio sources, `plans/pqu-plan.md`, `runs/pqu/`; the bursts'
+  sky, `plans/exp-plan.md`, `runs/exp/`, and BATSE's, `plans/bxp-plan.md`, `runs/bxp/`; Gaia's sky, `plans/gsc-plan.md`,
+  `runs/gsc/`; a read in bits, `plans/bit-plan.md`, `runs/bit/`; one bit a cycle in a loop, `plans/btl-plan.md`,
+  `runs/btl/`; K slots a cycle, `plans/btl2-plan.md`, `runs/btl2/`; a gear in the write, `plans/btl3-plan.md`,
+  `runs/btl3/`; the fairer race, `plans/btl4-plan.md`, `runs/btl4/`; K and memory matched, `plans/btl5-plan.md`,
+  `runs/btl5/`. The bit's own cycle: `plans/cbu-plan.md`, `runs/cbu/`; uniqueness and the tie, `plans/cbu2-plan.md`,
+  `runs/cbu2/`; the corner's turn and the reader's depth, `plans/cbu3-plan.md`, `runs/cbu3/`; the next read and the last
+  write, `plans/cbu4-plan.md`, `runs/cbu4/`; bytes and the arithmetic of slopes, `plans/cbu5-plan.md`, `runs/cbu5/`; the
+  number system's shape and what needs a root, `plans/cbu6-plan.md`, `runs/cbu6/`; a word on the plane,
+  `plans/cbu7-plan.md`, `runs/cbu7/`; the Cauchy as a number system, `plans/cns-plan.md`, `runs/cns/`. The data are
+  LIGO's open strain (GWOSC), NOAA's hourly tide gauges, the IERS's EOP 20 C04, EarthScope's seismic stations, SDSS
+  DR17, KiDS-450's shear catalogue, the NVSS catalogue, the burst catalogues of GBM and BATSE with BATSE's published
+  exposure, and Gaia DR3.
 - §10: pool from inside, `plans/pol-plan.md`, `plans/por-plan.md`; the engines' tower, `plans/pex-plan.md`, `plans/pta-plan.md`,
   `plans/mja-plan.md`, the engine `pool-engine.js`; cooling, `plans/mrb-plan.md`; the face from home, `plans/cfh-plan.md`.
 - §11: seeds, `plans/tcf-plan.md`, `runs/tcf/`; relief, `plans/ref-plan.md`.
@@ -4138,6 +4264,9 @@ Aaronson, J. (1978). Ergodic theory for inner functions of the upper half plane.
 
 Abbott, R. et al. (LIGO, Virgo and KAGRA Collaborations) (2023). Open data from the third observing run of LIGO, Virgo,
 KAGRA and GEO. *Astrophysical Journal Supplement Series* 267, 29.
+
+Abdurro'uf et al. (2022). The seventeenth data release of the Sloan Digital Sky Surveys: complete release of MaNGA,
+MaStar, and APOGEE-2 data. *Astrophysical Journal Supplement Series* 259, 35. (Not opened.)
 
 Aharonov, Y., Albert, D. Z. and Vaidman, L. (1988). How the result of a measurement of a component of the spin of a
 spin-½ particle can turn out to be 100. *Physical Review Letters* 60, 1351.
@@ -4175,6 +4304,9 @@ Aspnes, D. E. and Studna, A. A. (1983). Dielectric functions and optical paramet
 InAs, and InSb from 1.5 to 6.0 eV. *Physical Review B* 27, 985–1009.
 
 Atherton, H. W. et al. (1985). Direct measurement of the lifetime of the neutral pion. *Physics Letters B* 158, 81–84.
+
+Bahcall, J. N. and Soneira, R. M. (1980). The universe at faint magnitudes. I. Models for the Galaxy and the predicted
+star counts. *Astrophysical Journal Supplement Series* 44, 73–110. (Not opened.)
 
 Bailer-Jones, C. A. L. (2015). Estimating distances from parallaxes. *Publications of the Astronomical Society of the
 Pacific* 127, 994.
@@ -4221,6 +4353,9 @@ Bloch, F. (1946). Nuclear induction. *Physical Review* 70, 460–474.
 
 Bondi, H. (1964). *Relativity and Common Sense*. Doubleday.
 
+Boole, G. (1857). On the comparison of transcendents, with certain applications to the theory of definite integrals.
+*Philosophical Transactions of the Royal Society of London* 147, 745–803. (Not opened.)
+
 Bramon, A., Garbarino, G. and Hiesmayr, B. C. (2004). Quantitative complementarity in two-path interferometry.
 *Physical Review A* 69, 022112.
 
@@ -4230,6 +4365,9 @@ Brewster, D. (1815). On the laws which regulate the polarisation of light by ref
 *Philosophical Transactions of the Royal Society* 105, 125–159.
 
 Bridgman, P. W. (1922). *Dimensional Analysis.* Yale University Press.
+
+Briggs, M. S. et al. (1996). BATSE observations of the large-scale isotropy of gamma-ray bursts. *Astrophysical Journal*
+459, 40. (Not opened.)
 
 Brown, T. M., Casertano, S., Strader, J., Riess, A., VandenBerg, D. A., Soderblom, D. R., Kalirai, J. and Salinas, R.
 (2018). A high-precision trigonometric parallax to an ancient metal-poor globular cluster. *Astrophysical Journal
@@ -4271,6 +4409,9 @@ CMS and TOTEM Collaborations (2014). Measurement of pseudorapidity distributions
 collisions at √s = 8 TeV by the CMS and TOTEM experiments. *European Physical Journal C* 74, 3053. HEPData ins1294140.
 
 Carlip, S. (2000). Aberration and the speed of gravity. *Physics Letters A* 267, 81–87.
+
+Condon, J. J., Cotton, W. D., Greisen, E. W. et al. (1998). The NRAO VLA Sky Survey. *Astronomical Journal* 115,
+1693–1716. (Not opened.)
 
 Cauchy, A.-L. (1853). Sur les résultats moyens d'observations de même nature, et sur les résultats les plus probables.
 *Comptes rendus de l'Académie des sciences* 37, 198–206.
@@ -4314,6 +4455,9 @@ Delsarte, P., Goethals, J. M. and Seidel, J. J. (1977). Spherical codes and desi
 Deser, S. (1970). Self-interaction and gauge invariance. *General Relativity and Gravitation* 1, 9–18.
 
 Dirac, P. A. M. (1949). Forms of relativistic dynamics. *Reviews of Modern Physics* 21, 392–399.
+
+Dixon, W. J. and Mood, A. M. (1948). A method for obtaining and analyzing sensitivity data. *Journal of the American
+Statistical Association* 43, 109–126. (Not opened.)
 
 Drescher, M. et al. (2002). Time-resolved atomic inner-shell spectroscopy. *Nature* 419, 803–807.
 
@@ -4410,6 +4554,9 @@ the London Mathematical Society* s3-64(2), 339–368.
 
 Gisin, N. (1991). Bell's inequality holds for all non-product states. *Physics Letters A* 154, 201–202.
 
+Górski, K. M., Hivon, E., Banday, A. J. et al. (2005). HEALPix: a framework for high-resolution discretization and fast
+analysis of data distributed on the sphere. *Astrophysical Journal* 622, 759–771. (Not opened.)
+
 Gott, J. R., Vogeley, M. S., Podariu, S. and Ratra, B. (2001). Median statistics, H₀, and the accelerating universe.
 *Astrophysical Journal* 549, 1–17.
 
@@ -4452,6 +4599,9 @@ and Mechanics* 17, 59–87.
 Kolafa, J. and Rottner, M. (2006). Simulation-based equation of state of the hard disk fluid and prediction of
 higher-order virial coefficients. *Molecular Physics* (doi:10.1080/00268970600967963).
 
+Kawada, Y. and Itô, K. (1940). On the probability distribution on a compact group. I. *Proceedings of the
+Physico-Mathematical Society of Japan*, 3rd series, 22, 977–998. (Not opened.)
+
 Kawahara, R. and Nakanishi, H. (2004). Effects of velocity correlation on early stage of free cooling process of inelastic hard sphere system. *Journal of the Physical Society of Japan* 73, 68.
 
 Letac, G. (1977). Which functions preserve Cauchy laws? *Proceedings of the American Mathematical Society* 67(2), 277–286.
@@ -4482,6 +4632,9 @@ Henderson, D. (1975). A simple equation of state for hard discs. *Molecular Phys
 
 Henderson, R. G. and Zietz, I. (1949). The upward continuation of anomalies in total magnetic intensity fields.
 *Geophysics* 14(4), 517–534. (The abstract only.)
+
+Hildebrandt, H., Viola, M., Heymans, C. et al. (2017). KiDS-450: cosmological parameter constraints from tomographic
+weak gravitational lensing. *Monthly Notices of the Royal Astronomical Society* 465, 1454–1498. (Not opened.)
 
 Hill, R. J. (1992). Rietveld refinement round robin. I. Analysis of standard X-ray and neutron data for PbSO₄. *Journal
 of Applied Crystallography* 25, 589–610.
@@ -4516,6 +4669,9 @@ Jakob, M. and Bergou, J. A. (2007). Complementarity and entanglement in bipartit
 Jaynes, E. T. (1976). Confidence intervals vs Bayesian intervals. In *Foundations of Probability Theory, Statistical
 Inference, and Statistical Theories of Science*, vol. II, ed. W. L. Harper and C. A. Hooker, Reidel, Dordrecht, 175–257.
 
+Jayant, N. S. (1970). Adaptive delta modulation with a one-bit memory. *Bell System Technical Journal* 49, 321–342. (Not
+opened.)
+
 Jeans, J. H. (1902). The stability of a spherical nebula. *Philosophical Transactions of the Royal Society A* 199, 1–53.
 (Not opened.)
 
@@ -4525,11 +4681,16 @@ Advances* 6, eaaz1310.
 Kakutani, S. (1944). Two-dimensional Brownian motion and harmonic functions. *Proceedings of the Imperial Academy
 (Tokyo)* 20(10), 706–714. (Pp. 706, 710 and 711 read.)
 
+Kassam, S. A. (1977). Optimum quantization for signal detection. *IEEE Transactions on Communications* 25, 479–484. (Not
+opened.)
+
 Kato, S. and McCullagh, P. (2020). Some properties of a Cauchy family on the sphere derived from the Möbius
 transformations. *Bernoulli* 26(4), 3224–3248.
 
 Kelvin: Thomson, W. (1845). Extrait d'une lettre de M. William Thomson à M. Liouville. *Journal de mathématiques pures
 et appliquées* 10, 364–367. (Inversion in a sphere; the method of images.)
+
+Kesten, H. (1958). Accelerated stochastic approximation. *Annals of Mathematical Statistics* 29, 41–59. (Not opened.)
 
 Kidder, L. E. (1995). Coalescing binary systems of compact objects to (post)^{5/2}-Newtonian order. V. Spin effects.
 *Physical Review D* 52, 821–847.
@@ -4565,6 +4726,9 @@ Leek, P. J., Fink, J. M., Blais, A., Bianchetti, R., Göppl, M., Gambetta, J. M.
 Schoelkopf, R. J. and Wallraff, A. (2007). Observation of Berry's phase in a solid-state qubit. *Science* 318, 1889–1892.
 
 Lévy, P. (1925). *Calcul des probabilités.* Paris: Gauthier-Villars.
+
+Lévy, P. (1939). L'addition des variables aléatoires définies sur une circonférence. *Bulletin de la Société
+Mathématique de France* 67, 1–41. (Not opened.)
 
 Lindegren, L. et al. (2021). Gaia Early Data Release 3: parallax bias versus magnitude, colour, and position.
 *Astronomy and Astrophysics* 649, A4.
@@ -4631,6 +4795,9 @@ Oliveira, V. C., Gerhards, C., Barbosa, V. C. F., Reis, A. L. A., Luza, E. F. an
 layers for potential fields: 1. Theoretical insights. *Pure and Applied Geophysics*, doi:10.1007/s00024-026-04151-4.
 (The abstract only.)
 
+Paciesas, W. S. et al. (1999). The fourth BATSE gamma-ray burst catalog (revised). *Astrophysical Journal Supplement
+Series* 122, 465–495. (Not opened.)
+
 Panter, P. F. and Dite, W. (1951). Quantization distortion in pulse-count modulation with nonuniform spacing of levels.
 *Proceedings of the IRE* 39, 44–48.
 
@@ -4666,13 +4833,22 @@ Regge, T. (1961). General relativity without coordinates. *Il Nuovo Cimento* 19,
 Reveliotis, A., Tsakalides, P. and Angelopoulos, A. (2015). Scalar quantization of alpha stable distributed random
 variables. (Read as its abstract gives it.)
 
+Rényi, A. (1957). Representations for real numbers and their ergodic properties. *Acta Mathematica Academiae Scientiarum
+Hungaricae* 8, 477–493. (Not opened.)
+
 Rieger, D., Günzler, S., Spiecker, M., Nambisan, A., Wernsdorfer, W. and Pop, I. M. (2023). Fano interference in
 microwave resonator measurements. arXiv:2209.03036. Data: Zenodo 10.5281/zenodo.7767046.
 
 Robb, A. A. (1911). *Optical Geometry of Motion: A New View of the Theory of Relativity*. Cambridge: W. Heffer.
 
+Robbins, H. and Monro, S. (1951). A stochastic approximation method. *Annals of Mathematical Statistics* 22, 400–407.
+(Not opened.)
+
 Rodrigues, O. (1840). Des lois géométriques qui régissent les déplacements d'un système solide dans l'espace. *Journal de
 Mathématiques Pures et Appliquées* 5, 380–440.
+
+Rudnick, Z. and Waxman, E. (2019). Angles of Gaussian primes. *Israel Journal of Mathematics* 232, 159–199. (Not
+opened.)
 
 Rutherford, E. (1911). The scattering of α and β particles by matter and the structure of the atom. *Philosophical
 Magazine* Series 6, 21, 669–688.
@@ -4780,6 +4956,9 @@ self-driven particles. *Physical Review Letters* 75, 1226.
 Volz, U., Majerus, M., Liebel, H., Schmitt, A. and Schmoranzer, H. (1996). Precision lifetime measurements on NaI
 3p ²P₁/₂ and 3p ²P₃/₂ by beam-gas-laser spectroscopy. *Physical Review Letters* 76, 2862.
 
+von Kienlin, A. et al. (2020). The fourth Fermi-GBM gamma-ray burst catalog: a decade of data. *Astrophysical Journal*
+893, 46. (Not opened.)
+
 Weihs, G., Jennewein, T., Simon, C., Weinfurter, H. and Zeilinger, A. (1998). Violation of Bell's inequality under strict
 Einstein locality conditions. *Physical Review Letters* 81, 5039–5043.
 
@@ -4788,6 +4967,8 @@ Astrophysical Journal* 829, 55. (Its values: `plans/gwr-plan.md`.)
 
 Weisskopf, V. and Wigner, E. (1930). Berechnung der natürlichen Linienbreite auf Grund der Diracschen Lichttheorie.
 *Zeitschrift für Physik* 63, 54–73.
+
+Weyl, H. (1916). Über die Gleichverteilung von Zahlen mod. Eins. *Mathematische Annalen* 77, 313–352. (Not opened.)
 
 Weyl, H. (1918). Gravitation und Elektrizität. *Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften*, 465–480.
 
