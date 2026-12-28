@@ -4907,6 +4907,14 @@ The single vantage finds it without B: each corner's turn kept as a slope, the t
 miss closing by a leftover slope equal, as the triangle shrinks, to its weight times its area; positive for the turn,
 negative for the boost, nothing for flat corners; the parts compose to the whole with no total.
 
+*An arrow carried round* shows it on a globe (`arrow-round.html`, `runs/arrow-round/arrow.py`): an arrow never turned on
+the way round a triangle comes home turned by the area walked round, and round the same three lengths on a flat field it
+comes home as it set out. The turn, had from the arrow alone, and the area, had from the corners alone, have one
+half-slope, a fraction (exact; Girard 1629). It is the same from whichever corner the walk begins. A slip on the way is
+composed with it and has no size to go by: as the walk shrinks the ground's turn goes to a quarter at each halving and
+the slip stays, so small walks part the two. Set by a compass the arrow comes home as it set out on any ground, and
+tells nothing of it: its north is had from outside the walk.
+
 Read in half-slopes, where an edge's direction is the composition carried to two dimensions, (Q − P)(1 + P·Q̄), every
 number is a fraction at every rational point; the root a slope point can cost is the chart's choice of rational
 points, not the route's. A leftover past a quarter turn is kept as the pair, not the slope. **Checked** (CRV runs 1 to
@@ -7547,8 +7555,8 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` for §5;
 `any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `tree-sights.html`, `round-a-shape.html` and
-`coin-photo.html` for §9; `book-turns.html`, `globe-dots.html` and `find-star.html` for §10; `tune-by-order.html` for
-§11; `running-guess.html` for §15a; `two-dials.html` for §15b.
+`coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html` and `find-star.html` for §10;
+`tune-by-order.html` for §11; `running-guess.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

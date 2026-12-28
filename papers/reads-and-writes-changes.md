@@ -2382,6 +2382,11 @@ ruling and add it to section 2: "Record and add it"; R1926; `plans/why-finite-k.
 name after "Why every read has its K places", and the block's opening counts eight. New claim C2.53, new check
 `runs/why-finite-k/check.py`. The first page is as it was.*
 
+*28 December 2026, the same day: `arrow-round.html` for §10's "The relation creates the curve", C10.13 (Tom, asked
+whether to build a walk round a triangle on a globe: "yes"). §10 gains a paragraph on what a carried arrow tells of the
+ground, a slip and a compass beside it, and C10.13 says it and has one more check, `runs/arrow-round/arrow.py`. No
+ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
