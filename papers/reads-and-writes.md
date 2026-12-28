@@ -2524,11 +2524,13 @@ sets the thumb on its own, 1 to 128 items, and lays an even bar with home at the
 item stands at home, and the button just past it holds the focus. On 40 even buttons the heights of "The buttons'
 heights" are 1.013 next to home's two and 81 the last before the end (`runs/button-heights/check.py`). One is the page's
 and stays: its list is counted, from 0, where what the read reads is continuous and has no N (R1843). Six are any
-toolbar's. The bar cuts the ring at the horizon, its two end buttons apart where the read's meet. Its K is handed by the
-screen, never found (R1875). A tap is a choice, where nothing picks the place kept (R1701). The bar moves and its reads
-take time, where a read is one act and nothing in the relation space moves (R1644). It shows one pair, never a third
-member or reads crossing (R1844). Its handover has ends and no horizon. Say which part a figure from the toolbar rests
-on. Never take one of these for the read's.
+toolbar's. The bar cuts the ring at the horizon, its two end buttons apart where the read's meet. `two-toolbars.html`
+bends its bar until the two end buttons meet, across from home (Tom: "yes, show the ends meeting"; "yes, add the
+sentence"); the bending is the drawing's, never the relation space's (R1711, R1731), the list's items are left off it,
+and a straight toolbar still cuts the ring. Its K is handed by the screen, never found (R1875). A tap is a choice, where
+nothing picks the place kept (R1701). The bar moves and its reads take time, where a read is one act and nothing in the
+relation space moves (R1644). It shows one pair, never a third member or reads crossing (R1844). Its handover has ends
+and no horizon. Say which part a figure from the toolbar rests on. Never take one of these for the read's.
 
 *The loss in an aggregate.* Composed, lumped parts carry their errors with them, and the errors add: m lumped parts
 composed carry m times one part's loss (to 1% at K = 16 and 64, m to 64; `runs/which-k/aggregate.py`). So an aggregate
