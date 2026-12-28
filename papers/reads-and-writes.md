@@ -419,15 +419,16 @@ is comes with the orientation (R1744, R1815).
   is the orientation that gives home (R1624, R1744).
 
 **The relation space is what is read.** It is the set of all possible ways relation a and relation b stand relative to
-each other (R1684). A thing with a size is itself a write (§4). A read leaves which of its K places was kept, at K = 2
-one bit. The bit's two values, named, are two ends, and every way they can stand is a relation space (R1645, R1679). For
-the next read home goes to the middle of the place that was kept (§5; R1831, R1882). What the series is about is this,
-in its plainest form: what a read holds is a relation space. The first page puts it in, as a, b and every way they
-stand. It is also what a single vantage has, so it is not put in a second time (§5; R1719). The classical echoes are
-Leibniz's space as relations, Kant's space given before experience and Rovelli's relational quantum mechanics (R1672).
-What the series adds is that one specific structure follows from two members, with what is put in named, that a third is
-possible and that every read has K places of its own, from which it comes that the two recombine linearly and that
-neither is preferred (§2, §3, §5; R1716, R1719, R1761, R1830). It is the same for every pair.
+each other (R1684). A thing with a size is itself a write (§4). A write keeps which of the K places it laid, at K = 2
+one bit (R1955). The bit's two values, named, are two ends, and every way they can stand is a relation space (R1645,
+R1679). For the next read home goes to the middle of the place that was kept (§5; R1831, R1882). What the series is
+about is this, in its plainest form: what a read holds is a relation space. The first page puts it in, as a, b and every
+way they stand. It is also what a single vantage has, so it is not put in a second time (§5; R1719). The classical
+echoes are Leibniz's space as relations, Kant's space given before experience and Rovelli's relational quantum mechanics
+(R1672). What the series adds is that one specific structure follows from two members, with what is put in named, that a
+third is possible and that every read has K places of its own, a write's, laid in physical space (R1955), from which it
+comes that the two recombine linearly and that neither is preferred (§2, §3, §5; R1716, R1719, R1761, R1830). It is the
+same for every pair.
 
 **One relation space, and prior to geometry.** Relation spaces are rare: one has been identified (R1692), and a and b
 are that one (R1724). Whatever two things are anchored to each other, different, and composed by the turn are a and b,
@@ -912,12 +913,15 @@ premise is its sameness. K plays no part. Checked in symbols, in whole numbers a
 sphere and Cauchy's functional equation for the powers; the surface with free mobility; Salzmann 1975).
 
 **What the two things put in do.** The first page puts in two things for the read: a third is possible, and each read
-has K places of its own. The passages from here to "Why these things are worth putting in" ask what is then left to
-choose about the relation space, and what each part of the two does; the ones after that, why they are put in. What is
-left is K (argued). Any place can be carried to any other, crossing names the ratios, the moves are turns and the
-density is the Cauchy: call that the ordinary relation space (in standard words, the real projective plane with its
-rotations). First come the two things that have to be said of a third, then what the K places give, then what comes
-out with it, and last what is left when less is put in.
+has K places of its own. Whose they are is physical space's: a write lays them, and which K, and where, is a decision,
+and every decision is made in physical space (R1955, R1956, R1957; Tom: "let's keep with the theme that any decisions
+are made in physical space."). The arithmetic of this section is the same whoever lays them, and its "a read has its K
+places", here and below, is said as the first page says it, which is left as it was. The passages from here to "Why
+these things are worth putting in" ask what is then left to choose about the relation space, and what each part of the
+two does; the ones after that, why they are put in. What is left is K (argued). Any place can be carried to any other,
+crossing names the ratios, the moves are turns and the density is the Cauchy: call that the ordinary relation space (in
+standard words, the real projective plane with its rotations). First come the two things that have to be said of a
+third, then what the K places give, then what comes out with it, and last what is left when less is put in.
 
 The places of three members are a surface in one piece with no edge, which comes out ("One number"). A *step* is a
 read's own move, and a *move* is of the whole, takes reads to reads and makes no jump. Where the steps are said to take
@@ -7884,7 +7888,7 @@ large body of work (R1650): its failed mean and its median (Poisson 1824; Cauchy
 
 **What is ours** is the framing, and first the assembly: relation space prior to geometry (R1682), a read as one
 relation with its thumb at 1, however many facings there are (§2; R1761, R1764), read and write as the two acts on it,
-the Cauchy as the stage, the weight that comes with the read's K places (§3; R1878), held as a read's where classical
+the Cauchy as the stage, the weight a write's K places are laid on (§3; R1878; R1955), held as a read's where classical
 takes it as the law of a record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The
 stage is configured, by the shape held whole in how many facings there are and by the read in K, and the paint is the
 same under every configuration (§2; R1732, R1769).
@@ -7960,13 +7964,14 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   paint, that is not the same in a mirror, and by nothing in a cycle (§5; R1744, R1770, R1771, R1773). Which laws are so
   is physical space's question, and is not worked.
 - *Why a shape held whole has the members it has.* No read can put the question (§2; R1732, R1764).
-- *Whether a third has to be possible* (§2; R1742, R1906). A pair is the same pair with or without a third, since
-  every pair with its places alike has the same ring, and crossing names the places alike whichever third it is (§2,
-  "Why a third should be possible"). With a third possible and K places on every read, linear recombination, and so
-  the Cauchy, comes out (R1819, R1829, R1830), and every read has its K places because no place is preferred and reads
-  close (§2, "Why every read has its K places"; R1904), where that no place is preferred is held and not shown (§2,
-  "Why these things are worth putting in"; R1918). That a third is possible has a reason too, that a and b have no
-  size, and no proof: a pair alone could count its steps, and does not force the rule. No read holds a third (R1817).
+- *Whether a third has to be possible* (§2; R1742, R1906). A pair is the same pair with or without a third, since every
+  pair with its places alike has the same ring, and crossing names the places alike whichever third it is (§2, "Why a
+  third should be possible"). With a third possible and K places on every read, linear recombination, and so the Cauchy,
+  comes out (R1819, R1829, R1830), and every read has its K places because no place is preferred and reads close (§2,
+  "Why every read has its K places"; R1904), the K places being a write's, laid in physical space (R1955), where that no
+  place is preferred is held and not shown (§2, "Why these things are worth putting in"; R1918). That a third is
+  possible has a reason too, that a and b have no size, and no proof: a pair alone could count its steps, and does not
+  force the rule. No read holds a third (R1817).
 - *How things aggregate*, faces cancelling or giving a collective face: physical space's, no mechanism proposed (R1671).
   With it goes what makes some things count as one (§2; R1763, R1764).
 - *A different number for the same question*, the data choosing: the last kind of seam in §16, and none yet.
