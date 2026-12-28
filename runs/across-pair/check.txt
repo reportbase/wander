@@ -1,0 +1,12 @@
+1. The still second thing: 400 pairs, S about ten thumbs off, its record over 12 acts; one rule for both
+   S drifting 0       caught, by rule (a quarter roll every act, an eighth roll every act, one radian every act, never rolled, rolled from outside, drawn afresh): 0.0000  1.0000  0.9900  1.0000  0.9500
+   S drifting 0.0001  caught, by rule (a quarter roll every act, an eighth roll every act, one radian every act, never rolled, rolled from outside, drawn afresh): 0.0000  1.0000  0.9900  1.0000  0.9550
+   S drifting 0.001   caught, by rule (a quarter roll every act, an eighth roll every act, one radian every act, never rolled, rolled from outside, drawn afresh): 0.0000  1.0000  0.9875  1.0000  0.9575
+   S drifting 0.01    caught, by rule (a quarter roll every act, an eighth roll every act, one radian every act, never rolled, rolled from outside, drawn afresh): 0.0250  1.0000  0.9850  1.0000  0.9525
+
+2. The moving thing alone (control): its own record, each act's place read with the rule, 50 acts to settle and 100 kept
+   a quarter roll every act           acts caught by M's record alone 0.0000
+   an eighth roll every act           acts caught by M's record alone 0.0000
+   one radian every act               acts caught by M's record alone 0.0000
+   never rolled                       acts caught by M's record alone 0.4500
+   rolled from outside, drawn afresh  acts caught by M's record alone 0.0000

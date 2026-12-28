@@ -1,0 +1,9 @@
+1. S's place width at act 12, in thumbs at ten thumbs off, median over pairs (the plan took 0.0038 at every drift)
+   drift 0       median width 0.04593, smallest 0.01534
+   drift 0.0001  median width 0.04593, smallest 0.01534
+   drift 0.001   median width 0.04593, smallest 0.01534
+   drift 0.01    median width 0.04593, smallest 0.01534
+
+2. One radian every act, S still, its record read from each vantage: share of things caught over 12 acts
+   vantage 1 at [0. 0. 0.]: 0.9875
+   vantage 2 at [0.  1.  0.4]: 0.8250

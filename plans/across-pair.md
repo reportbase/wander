@@ -67,3 +67,40 @@ thing, S tells nothing of M's, by construction. Worked with S's record over 12 a
 for the check's arithmetic.
 
 **Run:** `python3 -I runs/across-pair/check.py`, about a minute; output in `runs/across-pair/check.txt`.
+
+## Results (28 December 2026, Tom: "Run the check")
+
+Run as merged, about 35 seconds; output in `runs/across-pair/check.txt`. `runs/across-pair/why.py`, written after the
+run and marked so, finds why two predictions failed (`why.txt`). Share of pairs caught, S's record over 12 acts, one
+rule for both:
+
+| S drifts an act | right rule | an eighth roll | one radian | never rolled | rolled from outside |
+| --- | --- | --- | --- | --- | --- |
+| 0 | 0.0000 | 1.0000 | 0.9900 | 1.0000 | 0.9500 |
+| 10⁻⁴ | 0.0000 | 1.0000 | 0.9900 | 1.0000 | 0.9550 |
+| 10⁻³ | 0.0000 | 1.0000 | 0.9875 | 1.0000 | 0.9575 |
+| 10⁻² | 0.0250 | 1.0000 | 0.9850 | 1.0000 | 0.9525 |
+
+- **Held:** the right rule was never caught with S still, nor at 10⁻⁴ or 10⁻³ an act. An eighth roll and never rolled
+  were caught for every pair; a roll from outside for 0.95 to 0.96, inside 0.85 to 0.97. In the control M's own record
+  caught none of an eighth roll, one radian and a roll from outside at any act, and never rolled at 0.45 of acts
+  (reported; 0.90 in `across-moving`, read from the other vantage).
+
+- **Killed: one radian.** It was caught for 0.99 of pairs, over 0.70 to 0.90. The band was taken from `across-told`'s
+  one-record figure, 0.80, which was read from its second vantage; this run reads from the first. Read from each, on the
+  same things, one radian is caught for 0.99 and 0.83 (`why.py`). It is caught more often, not less, so a still second
+  thing tells the rule better here than foretold.
+
+- **Killed: S drifting 10⁻² an act.** The right rule was caught for 0.025 of pairs, not over half. The plan took S's
+  places to halve at every act, to 0.0038 thumbs across by act 12. They do not: K at the first count whose places are no
+  wider than home's step goes up by less than a doubling an act, and by act 12 the places are about 0.046 thumbs across
+  (median; the least 0.015), twelve times what the plan took, and the same at every drift tried (`why.py`). A drift of
+  10⁻² an act, about 0.03 by act 12, is under that, so S's places still nest and the rule is still told. How far S may
+  drift before a catch says only that it moved was not found in the range tried.
+
+**So.** Within the framing, where one cycle reads two things and turns its next read by one rule for both, a second
+thing that holds still, or drifts by up to a hundredth of a thumb an act at ten thumbs off, told that rule over 12 acts:
+every wrong rule was caught for 0.95 to 1 of pairs and the right one for at most 0.025. The moving thing's own record
+caught none of the three wrong rules that keep home in front. What is put in: that one rule turns the place across for
+both, and that one cycle reads two things (R1925). What in the world the still thing is is not said. Made-up places and
+moves, never evidence about the world. No R number is taken; a wording goes to Tom.

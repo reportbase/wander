@@ -561,7 +561,11 @@ across (28 Dec 2026, Tom, asked whether to write the plan: "yes"):* one vantage 
 write in space, S still or drifting by 10⁻⁴ to 10⁻² thumbs an act and M moving as in `across-moving`, each with its own
 record and one rule rolling the place across for both (put in). The pair is caught where S's record over 12 acts, read
 with a rule, leaves no direction a thumb in front; M's own record is the control. Uses `runs/across-told/check.py`'s
-`step` and `cell`, which runs that check on loading. Plan merged before the run.
+`step` and `cell`, which runs that check on loading. Run the same day ("Run the check"): wrong rules caught for 0.95 to
+1 of pairs and the right one for at most 0.025, at every drift tried; two predictions killed, one radian caught more
+often than foretold (its band read from the other vantage) and the right rule not caught at 10⁻², S's places being
+twelve times as wide by act 12 as the plan took. `why.py`, written after the run; output in `check.txt` and `why.txt`,
+about 35 seconds.
 
 *`plans/beat-other.md`, `runs/beat-other/check.py`, can another thing's leavings be the beat (27 Dec 2026, Tom: "Look at
 the beat", then "yes" to writing the plan for the beat as another thing's leaving):* one cycle reads two things on a
