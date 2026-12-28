@@ -7569,6 +7569,9 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   instrument.
 - *The cycle without a shared tick* (RWC runs 3 and 4): whether a read that carries more closes the momentum's budget,
   as a shared tick does.
+- *Which of physics' constants belong to a vantage* (physics §12.2). Those that join two units look to be the dual
+  vantage's bridges, and the 2π and 4π beside them its declared whole; the pure numbers are the same in both, and
+  neither gives them (§14, "One top"). A reading, with nothing sorted yet.
 - *Small ones in physics* (physics §12.2): why the counts by light give 1.2; a ratio against an angle in looming (θ/θ̇
   overstating by π/2 at the corner); a calibration as one shift (a parallax zero-point); and a scale test generalised
   as a test for convention.
