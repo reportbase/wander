@@ -10645,6 +10645,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1931** (28 Dec 2026; Tom, asked whether to write the plan for a still second thing telling a moving thing's rule
+  for the place across: "yes"; then "Run the check", "Draft the wording" and "Rule and record"). **Where one cycle reads
+  two things and one rule rolls the place across for both, the kept places of a second thing that holds still tell most
+  of that rule, and so tell it for a thing that moves, whose own record does not.** That one rule serves both is put in,
+  as is that one cycle reads two things (R1925). The still thing has to hold still only to within about its last place's
+  width over the acts read; how far was not found. Never say what in the world the still thing is, that anything reads
+  two things, or that a cycle's rule is one for all it reads. With a rule for each thing, the still one tells nothing of
+  the moving one's. Over twelve acts each wrong rule tried was caught for 0.95 to 1 of pairs and the right one for none,
+  also with the still thing drifting up to 10⁻² thumbs an act (the right one then for 0.025); two predictions were
+  killed, one radian caught more often and the drift not breaking the nesting, said in the plan. Refines R1919 and
+  R1922. Not searched for; no new number (R1698). `plans/across-pair.md`, `runs/across-pair/check.py`, `why.py`; §10
+  "What sets the place across", the Closing, C10.18.
 - **R1930** (28 Dec 2026; Tom, asked whether to trace the reasons, look for circles and list what is left at the
   bottom: "yes"; asked whether to record it as a ruling and make the three changes in section 2: "yes, record the
   ruling and make the three changes"). **Nine things are held with no reason under them. For the read: how a, b and
