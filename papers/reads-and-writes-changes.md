@@ -2449,6 +2449,12 @@ premise is moved.*
 "build the next demo"). §11 gains a paragraph on a walk out and back by one record, and C11.2 says what rounding costs
 and has one more check, `runs/there-and-back/walk.py`. No ruling is made and no premise is moved.*
 
+*28 December 2026: what is left at the bottom (Tom, asked whether to record it as a ruling and make the three changes
+in section 2: "yes, record the ruling and make the three changes"; R1930; `plans/what-is-left.md`). §2's passage on
+why these things are worth putting in names the nine things held with no reason under them, and gives an order for the
+rest in which no reason leans on a later one. Three passages are argued another way for it: one number, no gap and a
+possible third. C2.54 is new, C2.49 changed. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -10645,6 +10645,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1930** (28 Dec 2026; Tom, asked whether to trace the reasons, look for circles and list what is left at the
+  bottom: "yes"; asked whether to record it as a ruling and make the three changes in section 2: "yes, record the
+  ruling and make the three changes"). **Nine things are held with no reason under them. For the read: how a, b and
+  c stand is how much there is of each to the others, with nothing added; any way they can stand can be home; to
+  hold b : c and let a run is a read; a way to stand is what reads could tell of it; there is no fourth member. For
+  the write: a thing stands at a place on the read; something is kept at each read; the next read is a read of what
+  was kept. For size: the 1 is a length. The reasons for the rest go back to these and need not go round. That K is
+  finite goes back to the write.** Say "argued"; never that a premise is saved, nor that the nine ask less than the
+  first page. On R1916, R1918 and R1929. Five of the read's reasons stood in one circle as worded; it opens by how
+  R1915, R1921 and R1906 are argued, one number coming of the row, the moves and no gap (Hölder 1901). The first
+  page keeps its words. Argued, not searched for; no new number (R1698). `plans/what-is-left.md`,
+  `runs/what-is-left/check.py`; §2, C2.54, C2.49.
 - **R1929** (28 Dec 2026; Tom: "yes, go through the write"; asked whether to record it as a ruling and add the reasons
   to section 5: "yes, record the ruling and add it to section 5"). **Of what is put in for the write two parts are
   held with no reason: that something is kept at each read, and that the next read is a read of what was kept. The
@@ -14761,6 +14773,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   angle; about 0.15% of the cooling gas's contacts were met late; a blast's yield needs three amounts and not two; the
   flock's density was 4 and not 0.4; the belt's median is its cut's; and the cause of the gas's shortfall was not
   tested here. Most of the runs told there lost a prediction that is not told. Nothing moves a ruling.
+- **R1930 recorded** (28 Dec 2026; Tom: "yes, record the ruling and make the three changes"): *Reads and Writes*
+  §2, "Why these things are worth putting in" with the nine and the order, "Why one number should tell it", "Why
+  there should be no gap" and "Why a third should be possible"; C2.54 is new and C2.49 changed; the state page;
+  both rules files; `plans/what-is-left.md`.
 - **R1929 recorded** (28 Dec 2026; Tom, asked whether to record it as a ruling and add the reasons to section 5: "yes,
   record the ruling and add it to section 5"): *Reads and Writes* §5 has "Why the parts of the write", after "What
   keeping a place is for"; C5.89 is new; both rules files; the state page; `plans/why-the-write.md`.
