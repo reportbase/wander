@@ -10884,6 +10884,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   whose two clauses the weight and the moves replace. Argued, on Salzmann 1962 and two classical facts. No premise
   moves on the first page. Not searched for, and no new number (R1698). `plans/why-k-places.md`,
   `runs/why-k-places/check.py`.
+  (Since R1924 the K places have one clause here and ask for no weight; the two ways are still one premise. 28 Dec
+  2026, Tom: "yes, bring it into line with R1924".)
 - **R1903** (27 Dec 2026; Tom: "Draft the ruling"; asked to help understand it, then "Rule and record"). **A record says
   nothing without its key, which is kept with it: K; which way the next read is taken, with K free its first K and its
   ratio; the rule for the place across; and which thing is which. The way is needed to read a record. Records of things
@@ -14702,6 +14704,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper's §7 repaired** (28 Dec 2026; Tom, asked whether to make the 49 repairs: "yes";
+  `plans/physics-cold-9.md`, "What was done"; no ruling). *Reads and Writes in Physics*, all 49; the section is written
+  through again. The best place for a depth is said for a point straight out from the step's middle and for one to the
+  side. Hubble's slopes are given to NED-D, with their errors. The ten killed predictions are told. The five runs on
+  measured values have a paragraph each, with one table of how often the read's interval and the prior's hold the truth
+  by the size of the error, so that like stands beside like; the values of H₀ move to §7.3. GCP's far clusters are 26.
+  §11, four rows and three passages of §13, the abstract and "Code and data" are in step, and eight references are
+  added. *Reads and Writes* §16 and essay 42 have a figure or a clause put right, and the plans of GCP and HMD and the
+  second stock-take carry dated notes. No run's verdict changes; no premise moves; no new number.
 - **The physics paper read cold, its §7** (27 Dec 2026; Tom, asked whether to read it next: "yes, read section 7 cold";
   `plans/physics-cold-9.md`, `runs/physics-cold/ninth.py`; no ruling). *Reads and Writes in Physics*, lines 1876 to
   2008, checked sentence by sentence by two Claudes that had not seen the work and by me: 49 repairs. The measured

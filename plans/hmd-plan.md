@@ -197,3 +197,8 @@ degrees of freedom (1.7–2.6), as Chen, Gott and Ratra found on its 2003 state,
 That is heavy enough for the mean that declares every σ to fail and the median to hold (R1609, run 1), and lighter than
 the turn's Cauchy, which the framing did not claim here (no isotropic pair). Bailey's trend across fields does not hold
 within this one list: its later values scatter less, relative to their quoted errors, and with lighter tails. Kind Q.
+
+*28 December 2026 (`plans/physics-cold-9.md`): run 2's list of what was known gives "the newest data have the heaviest
+tails" as from Bailey's abstract. The abstract does not say it. By one reader's account of the paper itself it says so
+of some of the data in one figure. And the two halves' ν, 2.13 and 2.83, differ as much or more in about a quarter of
+pairs drawn from one law, so E5's kill is of the prediction and shows no trend the other way.*

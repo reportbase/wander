@@ -1,0 +1,25 @@
+A. One step done again and again. Does it come home, and is any place between home and the next?
+   step b/a = 1: home after 4, nothing between: K places
+   step b/a = 1/2: not home in 401 steps; step 7 lands between home and the next
+   step b/a = 1/3: not home in 401 steps; step 10 lands between home and the next
+   step b/a = 2/3: not home in 401 steps; step 6 lands between home and the next
+   step b/a = 1/5: not home in 401 steps; step 16 lands between home and the next
+   step b/a = 1/9: not home in 401 steps; step 29 lands between home and the next
+   a step that never comes home puts places between home and the next: True
+B. The ring of all ways: slots from home, each with width, that never end, close on a way to stand.
+   Edges at b/a = 0, 1, 2, 4, 8, ... close on the horizon. Give the horizon's slot any width, from E out:
+      E = 2^3: 4 slots from home, then the horizon's
+      E = 2^10: 11 slots from home, then the horizon's
+      E = 2^40: 41 slots from home, then the horizon's
+      E = 2^200: 201 slots from home, then the horizon's
+C. With a gap it fails. Fractions alone, edges closing from both sides on the root of 2 less 1:
+   31 edges below, rising, and 31 above, falling, none the last; every slot has width
+   and one next to it on either side, and no fraction is left in none: True
+D. Bits do not give it. An answer that may fall anywhere, even over a stretch of 1/K of the ring:
+   K = 2: leaves 1.0000 bits, a read of 2 places leaves 1.0000
+   K = 3: leaves 1.5850 bits, a read of 3 places leaves 1.5850
+   K = 8: leaves 3.0000 bits, a read of 8 places leaves 3.0000
+   the same bits, with endless answers and no K places.
+E. Kept against knocks, each put back at every act (one slot of width 1, knocks of 0.4 and less):
+   10,000 knocks: the place left 0 times; the point is off by 5
+ALL True
