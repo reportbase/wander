@@ -2,8 +2,8 @@
 
 *28 December 2026 (Claude; Tom, asked whether to trace the reasons, look for circles, and list what is left at the
 bottom: "yes"). `runs/what-is-left/check.py`, under a second. The leanings were read off §2 and §5 by hand and the
-script only finds the circles, so no predictions were written. Ruled the same day, R1930, and in §2; "as worded" below
-is of the passages before that.*
+script only finds the circles, so no predictions were written. Ruled the same day, R1930, and in §2; three of the nine
+were then found not to be separate (R1932, `plans/nine-things.md`); "as worded" below is of the passages before that.*
 
 **The answer.** Nine things are left with no reason under them: five for the read, three for the write and one for
 size. As the passages are worded, five of the read's reasons stand in one circle. Three steps can be said another way,
