@@ -4,8 +4,8 @@
 cold"). §1 of *Reads and Writes*, lines 325 to 512, and its claims rows C1.1 to C1.12, as they stood at 2c53de1e, read
 by a Claude that had not seen the work and by me. Each point was checked against the section or run it names. 14
 repairs; no result falls and no premise is moved. The numbers were worked out again and come out as written, but for
-those from the Jena record and the simulated streams, which were held against their runs' outputs. Nothing has been
-changed.
+those from the Jena record and the simulated streams, which were held against their runs' outputs. All 14 were made
+the same day (Tom: "yes, make the 14 repairs to section 1").
 
 ## Errors (5)
 

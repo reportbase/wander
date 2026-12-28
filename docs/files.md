@@ -13,9 +13,9 @@ there is a case that has the other five and not it. Ruled the same day (R1932), 
 C2.54.
 
 *`plans/section-1-cold.md` (28 Dec 2026, Tom, asked whether to read section 1 of *Reads and Writes* cold and list what needs
-repair: "yes, read section 1 cold"):* 14 repairs are listed and none is made. The chief: the reason given why there is no
-circle would rule out the read's own ring, and totals and π are denied to the relation space, whose weight has a total by
-completion. No result falls.
+repair: "yes, read section 1 cold"):* 14 repairs are listed, and were made the same day. The chief: the reason given why
+there is no circle would rule out the read's own ring, and totals and π are denied to the relation space, whose weight has a
+total by completion. No result falls.
 
 *`plans/what-is-left.md`, `runs/what-is-left/check.py` (28 Dec 2026, Tom, asked whether to trace the reasons, look for
 circles, and list what is left at the bottom: "yes"):* nine things are held with no reason under them, five for the
@@ -628,6 +628,12 @@ then "yes" to the plan and to the run):* `runs/place-across/check.py`'s act at K
 home between acts by a spin times the wait. Even waits give the fixed roll; waits spread over more than a half turn give
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
+
+*`plans/one-home.md` and `runs/one-home/check.py`, one home between two things (28 Dec 2026, Tom: "Plan the check"):*
+the step of R1933 argued and not run, that one home read in turn between two still things a gap apart keeps places about
+the gap wide and tells neither closer. By the first page's write on a line, 2,000 reads, 200 paths, three gaps; controls
+of two homes read in turn and one home on one thing, in fractions. Predicted: median place 0.5 to 1.5 gaps, median off
+0.1 to 0.4 gaps and not shrinking, the same at every gap, and the controls closed in under R1862's bound. Not yet run.
 
 *`plans/two-things.md`, is one cycle reading two things the place across in other words (28 Dec 2026, Tom: "yes"):* an
 argument, no run. Turning between the two is the place across, but one home cannot follow two things apart: its steps
@@ -1344,6 +1350,11 @@ the density map is centred at home, and a link walked back has its pair turned o
 *The physics paper's §10 repaired (28 Dec 2026, Tom, asked whether to make the 50 repairs: "yes, make the 50 repairs to
 section 10").* `papers/reads-and-writes-physics.md`: all 50, under four headings, 10.1 to 10.4. The plans of VSK and
 HAF have a dated note each. From §11 the paper is still to be read.
+
+*The physics paper's §12 repaired (28 Dec 2026, Tom: "yes, make the 38 repairs to section 12").*
+`papers/reads-and-writes-physics.md`: 37 of the 38, row 37 kept for the reading of §13; §12 is 12.1 to 12.4, RWC's runs
+3 and 4 are in §6.4.1 and TTC in §10.1. *Reads and Writes*' open questions go with it. From §13 the paper is still to
+be read.
 
 *`plans/physics-cold-14.md`, `runs/physics-cold/fourteenth.py` (28 Dec 2026, Tom, asked whether to read it next:
 "yes"): §12 of the physics paper, what the sort changes and what is open, read by a Claude new to it and by the one

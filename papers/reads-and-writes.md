@@ -348,11 +348,11 @@ read as one, "Natural or made", below). What makes it so is that a and b are **a
 other, and **different**, not two lots of the same stuff (R1689), and that they compose by the turn and not by another
 law ("Not relation spaces", below; R1692).
 
-*Two ends and a middle.* All a is **home**, all b is the **horizon**, and a = b is the **nexus**, where the two are
-equal. Between them every split is one way the two can stand, and all of them at once are the relation space. There is
-no index into it: no place in it is looked up, and none is reached before another (R1720). Earlier pages and quoted
-rulings call the relation space the sweep and the nexus the corner, and write a, b, A and B as h, v, H and V; they are
-the same things (R1720, R1722, R1724).
+*Two ends and a middle.* All a is **home** (a names the end a read is taken from; which end that is comes below), all
+b is the **horizon**, and a = b is the **nexus**, where the two are equal. Between them every split is one way the two
+can stand, and all of them at once are the relation space. There is no index into it: no place in it is looked up, and
+none is reached before another (R1720). Earlier pages and quoted rulings call the relation space the sweep and the
+nexus the corner, and write a, b, A and B as h, v, H and V; they are the same things (R1720, R1722, R1724).
 
 *The exchange.* Swapping a and b changes how the two ends are written: what was all a is now all b. It moves no home
 (§5; R1880), and it leaves the nexus where it is. Written as the **ratio** s = b/a, which runs from 0 at home without
@@ -364,16 +364,16 @@ preferred: nothing in the relation space says which end is home. The orientation
 weight. Earlier rulings, the plans and the pages say "share" for the ratio as well; R1820.)
 
 *No circle.* The relation space cannot be put on a circle: a circle requires two apexes, two places that the exchange
-leaves where they are (R1731). The exchange leaves unmoved exactly the ratios with s² = 1, s = 1 and s = −1; with a and
-b never negative only a = b is here, the one nexus. A closed loop of ratios runs past the horizon into the negative ones
-and meets a = −b, a second place the exchange fixes (classically, an involution of the projective line with a fixed
-point has two). A circle drawn on the relation space as a diameter meets a = b again on its way back past all b, and its
-round counts the relation space twice.
+leaves where they are (R1731). The exchange leaves unmoved exactly the ratios with s² = 1, s = 1 and s = −1; with a
+and b never negative only a = b is here, the one nexus. A loop of ratios closed without the join runs past the horizon
+into the negative ones and meets a = −b, a second place the exchange fixes (classically, an involution of the
+projective line with a fixed point has two). A circle drawn on the relation space as a diameter meets a = b again on
+its way back past all b, and its round counts the relation space twice.
 
-*No size.* Nothing in a relation space is a length, a volume or an amount. How much there is of either member never
-enters; only how a stands to b. How much there is of a or b is never negative, and a pair's two parts are its only
-coordinates (R240). With three members a place says one thing more, which side of home each stands on, and a negative
-part says that and never an amount (R1827; §2, "Which side each stands on").
+*No size.* Nothing in a relation space is a length, a volume or an amount. The size of either member never enters;
+only how a stands to b. How much there is of a or b is never negative, and a pair's two parts are its only coordinates
+(R240). With three members a place says one thing more, which side of home each stands on, and a negative part says
+that and never an amount (R1827; §2, "Which side each stands on").
 
 *Laid straight.* Drawn as its own frame, it is the chord a + b = 1, with b's share standing that far from all a. Drawn
 so, neither end is favoured, which is the definition's symmetry and nothing more. Two things are not in the equation.
@@ -413,13 +413,14 @@ neither is preferred (§2, §3, §5; R1716, R1719, R1761, R1830). It is the same
 
 **One relation space, and prior to geometry.** Relation spaces are rare: one has been identified (R1692), and a and b
 are that one (R1724). Whatever two things are anchored to each other, different, and composed by the turn are a and b,
-whatever they are made of; none is an analogy to them or a relation space of its own (R1693). What differs between them
-is the paint, what the direction is a direction of (a galaxy's shape, a quantum state; R1636). Nothing
-above needs a point, a plane or an angle. Geometry is a and b as directions from a point, completed: given a size, the 1
-between them made a length A (B = A; R1766), it has distances, the circle, angles, totals and π, none of which the
-relation space has (R1694). It is where the structure was first seen and is the clearest to draw, and Part II works it
-out; but the structure belongs to the relation space, and geometry is not a relation space of its own (R1682, R1694).
-Pictures of it, circles, a baker's dough, a beam, are aids to conceiving it, never the thing.
+whatever they are made of; none is an analogy to them or a relation space of its own (R1693). What differs between
+them is the paint, what the direction is a direction of (a galaxy's shape, a quantum state; R1636). Nothing above
+needs a point, a plane or an angle. Geometry is a and b as directions from a point, completed: given a size, the 1
+between them made a length A (B = A; R1766), it has distances, the circle, angles and totals of amounts, none of which
+the relation space has (R1694). The relation space's weight has a total, and π with it, only as a completion (§2, "The
+total is a completion"). Geometry is where the structure was first seen and is the clearest to draw, and Part II works
+it out; but the structure belongs to the relation space, and geometry is not a relation space of its own (R1682,
+R1694). Pictures of it, circles, a baker's dough, a beam, are aids to conceiving it, never the thing.
 
 **a and b in different stuff.** Each is anchored, different and turned; each has home, horizon and nexus (R1693).
 
@@ -448,7 +449,7 @@ do not only look alike.
 | --- | --- | --- |
 | Beside the relation space it has | lengths, which make it geometry | time: it goes from one way of standing to another, in order and at a pace |
 | What a and b are | once given sizes, two lengths, told against each other as they are | two kinds of thing, each taken first as a part of its own greatest |
-| What a² + b² is | the length of the slant, squared (Pythagoras) | in proportion to the swing's energy, which a law of motion keeps |
+| What a² + b² is | the length of the slant, squared (Pythagoras) | 1 at every time: a² and b² are the two shares of the swing's energy, which a law of motion keeps |
 | A third | space has one beside run and rise | it has none, though one could join (§2, "Which pairs a third could join") |
 | How far the one rule holds | on a flat page, exactly | only where the pull is in proportion to the height, which a pendulum nears as its swing gets small |
 
@@ -459,13 +460,14 @@ swing, and a swing as geometry, but neither is a kind of the other. Each is a an
 
 **Not relation spaces.** Buckets, by themselves: two separate amounts, each with its own size, that change alone (two
 ingredients, the loads on a balance beam, signal against noise, two detectors, heads against tails as counts), even
-where a conserved total makes more of one less of the other (R1681); the beam's tilt reads a − b on the chord (R1654),
-but its loads are buckets. Anchored pairs under another law, the boost (an event's time and place, energy and momentum)
-and the shear (a free particle's place and momentum) (R1692). One quantity alone (a temperature, a mass, a count), which
-has nothing to stand against. An object's size against its distance, since it has its size whatever its distance: two
-lengths, told against each other (§8). A split of two totals, which arrives as totals and carries a different weight,
-the sum share's, even along the chord, with its quarter marks at 1/3 and 3 where the turn's are at 0.414 and 2.414 (§12,
-"A ratio of two channels carries the turn's weight"). Essay 43 gives examples at length.
+where a conserved total makes more of one less of the other (R1681); the beam's reading is a − b on the chord, and its
+tilt the sign of that (§5a; R1654), but its loads are buckets. Anchored pairs under another law, the boost (an event's
+time and place, energy and momentum) and the shear (a free particle's place and momentum) (R1692). One quantity alone
+(a temperature, a mass, a count), which has nothing to stand against. An object's size against its distance, since it
+has its size whatever its distance: two lengths, told against each other (§8). A split of two totals, of two squares
+each, which arrives as totals and carries a different weight, the sum share's, even along the chord, with its quarter
+marks at 1/3 and 3 where the turn's are at 0.414 and 2.414 (§12, "A ratio of two channels carries the turn's weight").
+Essay 43 gives examples at length.
 
 **Natural or made.** The read works the same on any two continuous things held to a + b = 1 (R1752). That relation space
 may be natural, as it is for a and b above, where more of one already is less of the other; or it may be made, by
@@ -476,21 +478,22 @@ differs is what they tell. In a natural one a = b is a fact about the two by the
 two compare there, under the third thing, and nothing of whether they were related before (§5a; R1756). Natural ones are
 rare.
 
-**A new nexus.** A stream's own median is the nexus of the two parts a cut makes of it: what lies below the cut and what
-lies above are one whole, a made relation space, equal where the cut stands at the median (R1754). Bringing two streams
-together into a relation space creates a new nexus, a = b, which neither had, since one alone has nothing to be equal
-to; and their own medians do not give it, since a median says nothing of how much there is. For the same reason they do
-not give the median of the two laid together. Two streams with medians 1 and 4, each falling as the half-Cauchy, have
-one of 3.57, 2.00 or 1.12 as the first is a tenth, a half or nine tenths of the whole. How the two stand to each other
-is a third fact, in neither. The pieces are classical (`runs/read-alone/two.py`; essay 62). A cycle can read that third
-fact, how the one stands to the other, act after act (§5). Its depth is how many bits of it the cycle holds. On the
-series' model that depth is what the ratio's own movement gives, as on one stream. So the cycle holds the ratio deeper
-than either stream read against a fixed unit, as far as the two move together: by 1.0 to 1.7 bits with a part shared ten
-times their own. At Jena, read every 10 to 80 minutes, the relative humidity, which is the ratio of two vapour
-pressures, is held deeper than the saturation pressure by less than a tenth of a bit, and shallower than the actual
-vapour pressure, which moves less by itself than the temperature the ratio carries. It is also held 0.14 to 0.29 of a
-bit short of what its own movement gives, which the two pressures are not, because its pace differs with where it
-stands, quicker in dry air than in humid (`runs/nts/nts.py`, `nts2.py`; `plans/nts-plan.md`, run 7).
+**A new nexus.** A stream's own median is the nexus of the two parts a cut makes of it: what lies below the cut and
+what lies above are one whole, a made relation space, equal where the cut stands at the median (R1754). Bringing two
+streams together into a relation space creates a new nexus, a = b, which neither had, since one alone has nothing to
+be equal to; and their own medians do not give it, since a median says nothing of how much there is. For the same
+reason they do not give the median of the two laid together. Two streams with medians 1 and 4, each falling as the
+half-Cauchy, have one of 3.57, 2.00 or 1.12 as the first is a tenth, a half or nine tenths of the whole. How the two
+stand to each other is a third fact, in neither. The pieces are classical (`runs/read-alone/two.py`; essay 62). A
+cycle can read that third fact, how the one stands to the other, act after act (§5). Its depth is how many bits of it
+the cycle holds. On the series' model that depth is what the ratio's own movement gives, as on one stream. So the
+cycle holds the ratio deeper than either stream read against a fixed unit, as far as the two move together: by 1.0 to
+1.7 bits with a part shared ten times their own. At Jena, read every 10 to 80 minutes, the relative humidity, which is
+the ratio of two vapour pressures, is held deeper than the saturation pressure by less than a tenth of a bit, and
+shallower than the actual vapour pressure, which moves slowly by itself, while the ratio carries the temperature's
+daily swing. It is also held 0.14 to 0.29 of a bit short of what its own movement gives, which the two pressures are
+not, because its pace differs with where it stands, quicker in dry air than in humid, which the law written so bears
+out at 10 to 40 minutes and not at 80 (`runs/nts/nts.py`, `nts2.py`; `plans/nts-plan.md`, run 7).
 
 **More than two.** Three members make a relation space of three: relation a, relation b and relation c, its **members**
 (R1823), and every way the three can stand, given at once (R1721). In its own frame it is the triangle,
@@ -501,15 +504,16 @@ as two are the chord. A place with more of a is a place with less of b and c tog
 (That is every way the three stand as amounts, none negative. Counting the side of home each stands on there are four
 such triangles, and it takes all four for K places alike; §2, "Which side each stands on", R1827.) A place in it takes
 two ratios to say: of the three pairs' ratios one is the product of the other two, (b/a)(c/b) = c/a. Each two of the
-three are a pair with its own nexus, the lines a = b, b = c and a = c, which meet at a = b = c. The even measure is the
-two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's nexus halves it, and the near field,
-where a is the greatest, is a third (R220, R221). One against the other two is not a pair of that kind: no place is both
+three are a pair with its own nexus, the lines a = b, b = c and a = c, which meet at a = b = c. The even measure is
+the two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's nexus halves it, and the near
+field, where a is the greatest, is a third (R220, R221). With n other members each pair's nexus halves the weight
+still, and the near field is 1/(n + 1) (R225). One against the other two is not a pair of that kind: no place is both
 its nexus and its median (a greater than b + c holds 0.21635 of the weight). Two members alone have both a composition
-of one place with another (§2) and a handover, the step that lays the half a read keeps over the whole again, that
-leaves the stage, the read's weight, as it was (§5). So a cycle by the handover is a pair's. The first page's cycle, by
-a step of home, goes along one read, and a read is a pair whatever the members (§5). With n other members the same, once
-per member, the near field 1/(n + 1) (R225). Drawn as directions they are the same three (§10). How many members a
-relation space has, and so its freedoms, its weight and its total, belongs to the shape held whole (§2; R1732, R1769).
+of one place with another (§2) and a handover, the step that lays the place a read keeps over the whole again, that
+leaves the stage, the read's weight, as it was (§5). So a cycle by the handover is a pair's. Each step of the first
+page's cycle, a step of home, goes along one read, and a read is a pair whatever the members (§5). Drawn as directions
+they are the same three (§10). How many members a relation space has, and so its freedoms, its weight and its total,
+belongs to the shape held whole (§2; R1732, R1769).
 
 ## 2. The weight on a relation space
 
@@ -7688,9 +7692,9 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
 - *Which of physics' constants belong to a vantage* (physics §12.2). Those that join two units look to be the dual
   vantage's bridges, and the 2π and 4π beside them its declared whole; the pure numbers are the same in both, and
   neither gives them (§14, "One top"). A reading, with nothing sorted yet.
-- *Small ones in physics* (physics §12.2): why the counts by light give 1.2; a ratio against an angle in looming (θ/θ̇
-  overstating by π/2 at the corner); a calibration as one shift (a parallax zero-point); and a scale test generalised
-  as a test for convention.
+- *Small ones in physics* (physics §12.2): why the counts by light give 1.2; one factor on every distance, from an error
+  in the length carried in, against a parallax zero-point, which is added to every parallax; the duality relation with
+  photons at unequal shares; and the change of units generalised as a test for convention.
 - *Left by single runs:* posits and Schwartz's map against the slots; the gravitational energy reading; why cluster
   edges are not reproduced (BLC); where the primes' switch to chance lies (GPD); a clean single-mode cavity for FPK; a
   carried interval widened to match the read's (CCV).
