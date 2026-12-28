@@ -196,6 +196,16 @@ Held, not ruled:
 5. What more to cut from §5. On 27 Dec 2026 its cases from the world went to §15a, the browse's runs to §15 and the sky
    word to §10, and one passage, "K from home's last step", took the place of the four on how wide the next places are.
    The rest of the list is `plans/section-5-cuts.md`, B2 to B5, C and D.
+6. That the read does no logic and no computation, held (28 Dec 2026; Tom: "the read must have no logic or
+   computation."; asked whether to rule and record the wording drafted: "save it for later consideration."). No R number
+   taken. Drafted for §4 after "Where physical space steps in" (R1801): home, the horizon, the nexus and the K places
+   are how a read stands, all at once and at any K, a read of 64 places one act and not six halvings (R1780); what is
+   computed belongs elsewhere, the edges' tangents and square roots ours, a root of degree k and a k-way choice the
+   write's (CBU run 6), the arctangent's total and π the dual vantage's; that K = 2, 4, 8 … take only square roots is
+   that arithmetic's and gives no K a place in the read (R1801). Never say a read finds, takes, works out, halves,
+   chooses or computes anything. With it: §15's "a read finds something at every scale" (in "Something to read in every
+   doubling") to "there is something to read at every scale", and rule line 188's "a read … leaves one bit" marked as
+   before rule 76. Not yet searched: wordings that do not begin "a read" or "the read".
 
 ## Open questions
 
