@@ -2702,6 +2702,12 @@ act of K places becomes a read presenting the weight and a write laying K on it;
 write's". Claim rows C3.10, C3.19, C4.4, C5a.8 and C5.82 reworded; 15 rule lines and 11 CLAUDE.md lines marked, wording
 kept. The first page and the K note are as they were.*
 
+*28 December 2026, last: R1958 (Tom: "it's unlikely the physical space sets k. that would require knowing what cauchy
+is."; "rule and record"). §2's "What the two things put in do" no longer has K a decision: a read is done from physical
+space, which does not set K and knows only its situation, the distortion now against what it can absorb, and K comes out
+of that. "The noise hypothesis" gains the same said from physical space's side. C4.55 added. The first page stays as it
+is.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

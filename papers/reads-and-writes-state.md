@@ -196,14 +196,15 @@ Held, not ruled:
 5. What more to cut from §5. On 27 Dec 2026 its cases from the world went to §15a, the browse's runs to §15 and the sky
    word to §10, and one passage, "K from home's last step", took the place of the four on how wide the next places are.
    The rest of the list is `plans/section-5-cuts.md`, B2 to B5, C and D.
-6. The seam R1955 leaves, nearly closed (28 Dec, Tom: "let's keep with the theme that any decisions are made in physical
+6. The seam R1955 leaves, closed (28 Dec, Tom: "let's keep with the theme that any decisions are made in physical
    space."). The paper's lines that gave K to the read are reworded in §1, §3, §4, §5, §5a, §6, §15a and the Closing;
    §2, built on the first page's premise that every read has its K places (R1830, R1904), keeps its wording and says
    once, in "What the two things put in do", that the places are a write's, laid in physical space, and that its
    arithmetic is the same whoever lays them. The physics paper's two lines and six claim rows (C3.10, C3.14, C3.19,
    C4.4, C5a.8, C5.82) are reworded; the §2 rows keep theirs under that passage; 15 rule lines and 11 CLAUDE.md lines
-   are marked, wording kept. Left as they are by Tom's word: the first page and the K note (`papers/k-note.pdf`). Open:
-   whether the first page's premise should one day be said as the write's.
+   are marked, wording kept. Left as they are by Tom's word: the first page and the K note (`papers/k-note.pdf`). The
+   first page stays as it is (R1958): its "every read has its K places" reads as the read done from physical space, K
+   coming out of physical space's situation, the distortion against what it can absorb, and not set.
 
 ## Open questions
 
