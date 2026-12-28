@@ -14713,6 +14713,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §8** (28 Dec 2026; Tom, asked whether to read it next: "yes";
+  `plans/physics-cold-10.md`, `runs/physics-cold/tenth.py`; no ruling). *Reads and Writes in Physics*, lines 2061 to
+  2297, checked sentence by sentence by two Claudes that had not seen the work and by me: 45 repairs. The identities
+  stand and the figures are nearly all as the runs have them. The factor of two between Jeffreys's prior and the even
+  turn of the chances is Born's square and no half angle. The weak value's Cauchy is by settings counted alike; by the
+  runs that succeed it has a mean. Half the solid angle is a spin ½'s. At least twelve killed predictions of DUO, BNT,
+  TSR, TSH and BWL are not told, or told as something else. Nothing in the paper is changed yet. No run's verdict
+  moves; no premise moves; no new number.
 - **The physics paper's §7 repaired** (28 Dec 2026; Tom, asked whether to make the 49 repairs: "yes";
   `plans/physics-cold-9.md`, "What was done"; no ruling). *Reads and Writes in Physics*, all 49; the section is written
   through again. The best place for a depth is said for a point straight out from the step's middle and for one to the
