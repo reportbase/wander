@@ -5,6 +5,11 @@ b : c is what *read* means; something kept is inside the next read being of what
 there is a case that has the other five and not it. Ruled the same day (R1932), in §2, "What is left at the bottom",
 C2.54.
 
+*`plans/section-1-cold.md` (28 Dec 2026, Tom, asked whether to read section 1 of *Reads and Writes* cold and list what needs
+repair: "yes, read section 1 cold"):* 14 repairs are listed and none is made. The chief: the reason given why there is no
+circle would rule out the read's own ring, and totals and π are denied to the relation space, whose weight has a total by
+completion. No result falls.
+
 *`plans/what-is-left.md`, `runs/what-is-left/check.py` (28 Dec 2026, Tom, asked whether to trace the reasons, look for
 circles, and list what is left at the bottom: "yes"):* nine things are held with no reason under them, five for the
 read, three for the write and one for size. As the passages are worded five of the read's reasons stand in one circle
