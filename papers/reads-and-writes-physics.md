@@ -2734,150 +2734,289 @@ And 128 slots, which were to overshoot less than one bit, did so on LIGO and not
 Recovery after a jump is the write's on either route: its memory, a gear, and the slots it keeps among, whose layout is
 calibrated against the map whatever the paint (R1699, R1700). A reproduction (adaptive gain on a quantized read).
 
-## 10. Many bodies [simulation]
+## 10. Many bodies [simulation, exact, data]
 
-Each simulation here is checked against a referee that computes the known physics directly.
+What is shown here is of three kinds, and each passage has its tag: exact arithmetic, measured data, and simulations. A
+simulation is a toy. What it can show is that the read's way of computing gives what a referee gives, or what is known
+already. The predictions were written before each run, and what was killed is told with its run.
 
-- **Contact read from inside.** From ball a, ball b is read as v = r_b/d, and h = r_a/d is told: radii over the
-  distance between centres, one unit, so shares with no bridge. Contact is h + v = 1, the sum cut of two standpoints'
-  reads; equal balls touch at the corner. A cushion is a ball meeting its own mirror image, always at the corner.
-  Played from inside, each ball in its own size, a game of pool equals the referee's to rounding, and scaling the
-  world moves no reading and no contact. Contact's sum and the circle's squares fill one 1 two ways (*Reads and
-  Writes* §14, R1325): h + v = 1 adds two radii end to end along one line, two standpoints' reads; h² + v² = 1 adds
-  one read's two perpendicular shares. They agree at the ends and part at the corner (½ and ½ against 1/√2 and 1/√2),
-  and the sum needs no square root. In three dimensions whether two balls touch is still one sum on the one line of
-  centres, with no third leg (R1326): the distance from Δx² + Δy² + Δz² is the frame's, the DHV's. Where the contact
-  points, and what crosses it (friction, throw, spin), takes a leg a dimension. The pair's product r_a·r_b/d² is
-  shared and its ratio r_b/r_a owned (MRL's two laws); the sum is contact. A contact multiplies an aim error (a slope)
-  by s/(2r·√(1 − f²)), f the line's offset from the object's centre over 2r (the dual hemispherical vantage's
-  s/(2r·cos φ)); for a full hit 1/(h + v) − 1 = 2^L − 1 with L = log₂(1/(h + v)), so each contact spends about the
-  binary digits the pair started from touching: 1.5 to 2 a contact on an open table, one part in 570 past one in 16
-  (half a pocket) by the third; inside a rack contacts gain digits (POL runs 8–9). [simulation]
-- **The engine sorted.** The trick-shot engine's own arithmetic, audited (every call counted by its stack over 60 shots):
-  contact, the push along the line of centres and the mass ratio use no trigonometric function; trigonometry only turns
-  the player's aim into a direction, a fixed 12 or 13 calls a shot; sliding, rolling and bouncing are decided by amounts
-  carried in (grip, restitution, gravity, a stopping speed). The program's stop (no ball moving) and its order of
-  writing pairs come off it: with no look over all balls the game is the same to the bit, and with pairs resolved
-  together from each tick's start it is the same whatever the balls' numbering (60 of 60 within 10⁻⁹), every challenge
-  still solved; it parts only where contacts chain within one tick. The world frame, the shared tick and the integrator
-  stay the DHV's (ENG runs 1–2). [simulation]
-- **A collision, sorted.** Before contact, reads (the two slopes; product shared, ratio owned, sum deciding). At contact,
-  h + v = 1 the last read, each ball then writing its own new state. The push's direction a read; the mass ratio (v/h)³ a
-  read only given one material; restitution, grip, gravity and speeds in a unit amounts. Simultaneity across all balls
-  (the frame, the tick, the integrator) the DHV's. Impulse contact [classical].
-- **A flight, many writes.** A cannonball in a vacuum is all read (shape set by the launch slope alone; g gives only
-  size); with quadratic drag the shape depends only on β = v₀²/(g·L), a ratio of two amounts (to 10⁻¹¹), the best
-  slope below the corner (≈ 1 − 0.2100·β small). A real flight is written by many things at once (air, wind with
-  height, spin); the pull at the ball is reads of one kind, their payload's faces cancelling (R1774: no look, no aim,
-  nothing kept; possibly each source's share of the sky there times its amount, the inverse square's form), the
-  shooter's are of another, and one read of the path cannot separate them; pool is the clean case (CNB runs 1–2).
-  [exact]
-- **Three engines, one tower.** Froude scaling (lengths ×4, times and speeds ×2, gravity kept) asks of an engine where
-  its units enter. Our trick-shot engine, rewritten so every amount is a ratio of one top (the ball's radius R and the
-  table's pull G: the tick a share of √(R/G), the cloth's grip and drag of G, a threshold of what it compares), plays
-  35 shots the same bit for bit at four times the size, and with only the tick left in seconds none of them; it took
-  four pieces of physics with no new top (Han's cushion, in the share s = h/R − 1 and √(1 − s²), no angle; squirt as a
-  slope; a cloth's slope a share of G; pockets with jaws in R), Han's cushion equal to pooltool's to 10⁻¹⁵ (PEX). Two
-  engines written the usual way passed only once their hidden amounts were named and scaled by hand: pooltool 0.6.0
-  three, all the world's measured ones or a spacer (Alciatore's grip constant, the spin's proportionality, a 10⁻⁶ m
-  contact spacer; 20 shots then bitwise the same, PTA), MuJoCo 4.1.0 its own soft contact (the tick, the contact's
-  time constant and width; 20 shots then the same to 10⁻¹³ of the table, PTA's audit as MJA). In all three, contact is
-  the share test multiplied out and the only angle in a step is a turn written as one. The engine's tower is built in:
-  a real table four times larger is not the same game, its materials amounts (the square–cube law). Dimensional
-  analysis is the classical form (Buckingham's π groups the wedge's directions), and it stops at the dimensionless
-  constants, levels no law collapses (*Reads and Writes* §14, R1450–R1451). Nothing here is more correct than the
-  usual engines; what the tower gives is how simply a complicated engine is built and checked. Written with angles the
-  same tower is there as a telescoping sum through transcendental functions, its cancellation unseen (R1453–R1454).
+### 10.1 Contact, and the engines
+
+**Contact read from inside (POL, `plans/pol-plan.md`).** From ball a, ball b is read as v = r_b/d, with h = r_a/d told:
+two radii, each over the distance d between the centres, so ratios with no bridge.
+
+- **Contact is a sum.** It is h + v = 1, the sum cut of two standpoints' reads. Equal balls touch at the corner. A
+  cushion is a ball meeting its own mirror image, always at the corner. The pair's product r_a·r_b/d² is the same from
+  either ball; its ratio r_b/r_a is turned over from one to the other.
+- **Two ways to fill one 1** (*Reads and Writes* §14, R1325). h + v = 1 adds two radii end to end along one line, two
+  standpoints' reads; h² + v² = 1 adds one read's two perpendicular shares. They agree at the ends and part at the
+  corner, ½ and ½ against 1/√2 and 1/√2. Given the two readings, the sum needs no square root; from the balls' places, d
+  takes one. In three dimensions whether two balls touch is still one sum on the one line of centres, with no third leg
+  (R1326), and the distance, from Δx² + Δy² + Δz², is the frame's, the DHV's. Where the contact points, and what crosses
+  it (friction, throw, spin), takes a leg a dimension.
+- **Before and after.** Before contact there are reads, h and v, and at contact h + v = 1 is the last of them; each ball
+  then writes its own new state. The push's direction is a read. The mass ratio is one only given one material: b's mass
+  over a's is then (v/h)³. Restitution, grip, gravity and speeds in a unit are amounts. That every ball is taken at
+  once, by one frame, one tick and one integrator, is the DHV's. That a contact is one impulse is classical.
+- **Against a referee.** Played from inside, each ball in its own size, a rack of 16 balls equals the referee's to
+  rounding over its 8 seconds. A crowded field does so for about two, and then its rounding has grown into another game.
+  Making the world larger moves no reading and no contact: at twice the size, with speeds and the cloth's drag to match,
+  every one is the same to the bit. At 7 times and at a thousandth the crowded field's readings parted by up to
+  4.7·10⁻⁶, past the bound of 10⁻⁹, which killed the prediction as written (POR, `plans/por-plan.md`); it is rounding
+  grown by the crowd, and every count of contacts was the same.
+- **What a contact does to an aim.** To first order, a contact multiplies an aim error by ℓ/(2r·√(1 − f²)), for two
+  balls of radius r: ℓ is the striker's run from rest to contact, f the line's offset from the still ball's centre over
+  2r (the DHV's ℓ/(2r·cos φ)). For a full hit that is 1/(h + v) − 1 = 2^L − 1, read from where the striker started, L =
+  log₂(1/(h + v)) the doublings the pair was from touching: about L binary digits spent once L is 2 or more, none at L =
+  1, and digits gained below. In twelve scattered layouts the medians were about 3 digits at the first contact and 1.5
+  to 2.2 at each of the next three, so that an error of one part in 570 is past one in 16, half a pocket, by the third.
+  Inside a rack contacts gain digits.
+- **The first try was killed.** In run 8 only 92 of 180 contacts and 19 of 60 chains kept to that formula, because the
+  engine found its contacts at a fixed tick, with the balls already overlapping. With contact found at the moment h + v
+  = 1, all 180 and all 60 do (run 9). [simulation]
+
+**The engine sorted (ENG, `plans/eng-plan.md`).** The trick-shot engine's own arithmetic, audited: every call counted by
+where it was made, over 60 shots.
+
+- **What needs no angle.** Contact, the push along the line of centres and the mass ratio use no trigonometric function.
+  As the engine then stood, 12 calls a shot turned the player's aim into a direction and started the ball, and in 45 of
+  the 60 a thirteenth wrote the first cut in degrees for the record. Since then the aim is held as a pair and there are
+  none (PSV, §13). Sliding, rolling and bouncing are decided by amounts carried in: grip, restitution, gravity, a
+  stopping speed.
+- **What comes off.** With no look over all the balls to see that they have stopped, the game is the same to the bit on
+  60 of 60. With pairs resolved together from each tick's start, it is the same whatever the balls' numbering (60 of 60
+  within 10⁻⁹) and all 15 challenges are still solved. Against the old order, 58 shots had no ball in two contacts
+  within a tick: 40 are the same to the bit, 17 differ by no more than 1.2·10⁻¹⁴, and one, whose push runs through a
+  touching pair within a tick, by 0.47. In the two where contacts do chain, a rack shot and the break, balls end 2.3 and
+  13.2 units away. Neither order is the true one there. The world's frame, the shared tick and the integrator stay the
+  DHV's.
+- **Killed.** Five predictions: that no angle would be found in the physics at all, one standing in the preview's code
+  and one in the record's; at most 8 calls a shot; that every test was written undivided; that nothing but the
+  integrator was the frame's, where the stop and the order were too; and that resolving pairs together would change no
+  unchained shot by a bit. [simulation]
+
+**Three engines, one top.** Written as ratios, an engine's amounts stand one above another, each constant a ratio of the
+one above it, a/b · b/c = a/c, up to one amount at the top; call that its tower. Froude scaling (lengths ×4, times and
+speeds ×2, gravity kept) asks where an engine's units enter. Once every amount is scaled as its dimension asks, the game
+has to be the same; what can fail is that all of them have been found. It can be the same to the bit because the scale
+is 4, whose root is a power of two.
+
+- **Ours (PEX, `plans/pex-plan.md`; `pool-engine.js`).** Every amount is a ratio of one top, the ball's radius R and the
+  table's pull G: the tick a share of √(R/G), the cloth's grip and drag of G, a threshold of what it compares. It plays
+  35 shots the same bit for bit at four times the size, and with only the tick left in seconds none of them. It took
+  four pieces of physics with no new top: Han's cushion (2005), in the ratio w = h/R − 1, h the cushion's height, and
+  √(1 − w²), with no angle; squirt as a slope; a cloth's tilt as a share of G; and pockets with jaws in R. Its cushion
+  equals pooltool's to 10⁻¹⁵. Killed: that one threshold left as an amount would show, since it never decided a shot;
+  the speed of a ball rolling downhill, whose prediction left out the cloth's drag; and that a ball 1.2 R off a corner
+  pocket's bisector stays out.
+- **Pooltool 0.6.0 (Kiefl 2024; PTA, `plans/pta-plan.md`)** carries a unit in three places: a measured grip that depends
+  on a speed (Alciatore's), a spin friction set per metre of radius, which is a choice of model, and a spacer of 10⁻⁶ m
+  left after each contact. As it stands 19 of 20 scaled shots came out another game, which killed the prediction; with
+  the three named and scaled by hand all 20 are the same to the bit.
+- **MuJoCo 4.1.0 (Todorov et al. 2012; MJA, `plans/mja-plan.md`)** carries its tick and its soft contact's time constant
+  and width, all three settings the user declares. Left alone, 20 of 20 part; scaled, 20 are the same to 10⁻¹³ of the
+  table.
+- **Contact, and angles.** In all three, contact is the share test, or that test multiplied out. MuJoCo compares
+  squares, which killed that prediction to its letter. The only angle in its step is a turn written as one. Pooltool
+  also skips pairs of balls by comparing an angle with a threshold, which in content is the same test and which killed
+  the prediction that no angle would decide anything. Ours has no angle in a step.
+- **What it does not show.** A real table four times larger is not the same game, since its materials are amounts (the
+  square–cube law); that is argued, and was not run. Dimensional analysis is the classical form of all this (Buckingham
+  1914). With one base unit its groups are a read's directions; with two, as here, they need not be (§1.2). It stops at
+  the dimensionless constants, which no law collapses (*Reads and Writes* §14, R1450–R1451). Nothing here is more
+  correct than the usual engines; what the tower gives is how simply an engine is built and checked. Written with angles
+  the same tower is there as a telescoping sum through transcendental functions, its cancellation unseen (R1453–R1454).
   [simulation]
-- **The Boris step is tangent addition** (BOR, `plans/bor-plan.md`, `runs/bor/`; Tom: "what other physics engi!nes
-  could we rewrite like pool"). Boris's 1970 pusher, the standard integrator for a charged particle in a magnetic field,
-  turns the velocity by the half-slope t = (q/m)BΔt/2 with no trigonometric call. Read as pairs, one step carries the
-  velocity's slope σ to σ ⊕ (−t) ⊕ (−t), the turn by −t taken twice, a ⊕ b = (a + b)/(1 − ab), in 963 of 963 random
-  rational cases, exact (the sign is the Lorentz force's sense, v × B; my prediction wrote +t and was killed as written,
-  the −t form found, not predicted). The speed is kept exactly (1000 of 1000, 3D), the drift E × B/B² is the step's
-  exact fixed point (1000 of 1000), the step's matrix has determinant 1 exactly (200 of 200), and each gyration lags
-  2π(1 − arctan t/t), (2π/3)t² to 0.15% at t = 0.05. So a standard method of plasma physics is the read's turn in
-  code, written in 1970. Found stated: the half angle, the rotation by 2 arctan t with its cosine and sine had from t
-  without trigonometry, and the step as the first term of a tan(θ/2) series (Zenitani and Umeda 2018; Zenitani 2025;
-  arXiv 2108.02426). Not found in two searches: the step as slopes composed by tangent addition; the assembly only is
-  claimed (R1619). A reproduction (R1598), not a claim that the SHV is preferred in plasma physics (R1627). [exact:
-  BOR run 1]
-- **A blast in levels** (TAY, `plans/tay-plan.md`, `runs/tay/`; Tom: "what about explosions"). Taylor's 1950 table of
-  the Trinity fireball (25 frames from Mack's photographs) gives the Sedov–Taylor exponent from ratios alone, the same
-  in metres, pixels or slopes R/d: 0.426 over the frames to 15 ms (my 0.40 ± 0.02 killed by the first frame; 0.396
-  without it, after the run). The yield needs two amounts carried in, the length scale and the air's density, and a
-  wrong length by k costs k⁵ (R1613's one factor, to the fifth). With them, the median per-frame energy is 18.1 kt,
-  Taylor's 16.8 within 8%, the accepted 21 kt within 14%, the 2021 reassessment's 24.8 within 27%. A reproduction of
-  Taylor 1950. [data: TAY run 1]
-- **Rubble's heavy tail** (CAS, `plans/cas-plan.md`, `runs/cas/`; Tom: "how about destruction"). On 127,487 main-belt
-  diameters (JPL SBDB), bodies of 10–100 km fall as N(> D) ∝ D^(−1.58), not Dohnanyi's −2.5 (my range [−3, −2] killed),
-  but the mass law is heavy all the same, b = 0.53 < 1: the mean D³ of the 6,940 bodies above 10 km is 118 times the
-  median, Ceres alone 40% of the sum, and the median's bootstrap spread 1.7% against the mean's 42% (my > 50% for the
-  mean killed). R1605's split on measured rubble: the carried mean is the largest bodies', the median the belt's. The
-  cascade's slope is not reproduced. [data: CAS run 1]
-  The pool engine's split rule (DEM) draws each break at b = 0.53 by hand; splitting alone on it gives Kolmogorov's (1941)
-  log-normal, not a power law, and with physics the tail above breaking is set by the threshold (about −2.9 over 0.44–1 R
-  after one charge, changed by 0.12–0.15 when the draw is made uniform), so the engine's rubble is no evidence about the belt.
-  [exact: RUB runs 1–2, Kolmogorov reproduced; the rest a reading of a toy]
-- **Cooling counted in contacts.** Five hundred smooth inelastic spheres, contact found where h + v = 1. Per contact per
-  sphere the temperature falls by (1 − e²)/3 of itself to 0.8% wherever the gas stays even (Haff 1983). Density,
-  diameter and pair correlation leave the count; the clock needs them all, and near the clustering instability goes
-  wrong about twice as far as the count does. The count is unmoved by scaling (contacts counted, no unit), the clock an amount.
-  The pool engine's own fixed tick (HAF; 443 smooth discs, no cloth, square walls that take nothing) does the same in two
-  dimensions. Elastic, it loses nothing over 18,000 contacts (3.6e−15), each met at its exact moment within the tick.
-  Inelastic, it cools as Haff's law, by the clock within 5% at four times τ (exponent −1.94 and −1.95 against −2), slow by
-  Enskog's contact rate (−2.5%) and the count's shortfall. Per contact per disc it falls by (1 − e²)/2 with a₂'s correction
-  less 0.7% (e = 0.95) and 1.1% (e = 0.9), the shortfall real at sixteen seeds and growing as e falls, its cause not found.
-  a₂ itself came out −0.033 and −0.013 against −0.027 and −0.019. [simulation: HAF runs 1–2; Haff 1983 reproduced in 2D,
-  per contact killed at e = 0.9 by 1.09% against a 1% bound] The shortfall is not the tick's (halving it moved it 0.3
-  points, within noise) and not the box's long shear flows (a box four times wider, with twice the excess flow, no worse
-  than one twice as wide). It is the gas's: its contacts close more gently, by 1.0–1.7% at e = 0.9 and φ = 0.1. Short-range
-  correlations beyond Enskog's g(σ) are the known cause: Nakanishi (2003; 2D discs, area fraction 0.196) found per
-  collision at e = 0.9 a rate of 0.093 against 0.095, about 2% less, and Kawahara and Nakanishi (2004; 3D, a₂ included) a
-  rate "slightly but distinctively smaller" than independent collisions allow, put to velocity correlations. The engine's
-  2.0–2.4% against the plain (1 − e²)/2 agrees in sign, size and cause. [simulation: HAF runs 3–4; H9 killed; the failure
-  of molecular chaos reproduced, its density dependence not checked]
-- **The hard-disc equation of state on the engine's tick.** Elastic discs from area fraction 0.1 to 0.64, pressure read
-  on the walls' middle halves (the contact theorem) and by the virial at the centre, the two agreeing within 0.6%, against
-  Kolafa and Rottner's (2006) molecular dynamics and Henderson (1975): within 0.6% to area fraction 0.3, and low by up to
-  2.5% at the densest at the page's tick. Halving the tick halves the share of contacts met after their moment (9% to 5%
-  at 0.64) and brings the pressure within 0.9%. The fixed tick's limit in a dense fluid is a disc's second contact in a
-  tick, met late and pushed apart in place, momentum and energy kept, a little pressure lost. [simulation: EOS runs 1–2;
-  the equation of state reproduced; E1, E3 and E4 killed in run 1, one an edge in the engine at τ = tick]
-  Met at their moments instead (EVD: the engine's own `meet` and `han` placed by an event scheduler, 21 million contacts),
-  nothing is lost (5e−14) and none is met late. On new seeds, with the reference read by cubic interpolation in Kolafa and
-  Rottner's table, the pressure at η 0.60 is within 0.10% ± 0.43 of the thermodynamic limit (0.29% ± 0.19 settled four times
-  as long): run 1's apparent remainder of 0.8% was the interpolation and the seeds' spread. The equation of state is
-  reproduced on exact events within the noise. A box twice as wide (7,487 discs) settled as briefly is 2–2.6% low, its
-  centre denser and still thinning: the lattice start's 1.1% excess has not spread across 98 diameters. Settled 40 s it is
-  +0.49% ± 0.24 and flat across to 0.1%. [simulation: EVD runs 1–3; V2 killed at two of three fillings in run 1; W1 killed,
-  W2 killed the other way, W3 held in run 2; X1, X2, X4 held, X3 killed by its bound in run 3]
-  The scheduler is now the engine's own (`flyEvents`, FLY), checked bit for bit against the run's and by the scale test.
-- **Holding a world by distance.** A hard-disc gas held as a window of discs round the standpoint and, beyond it, totals in
-  cells growing with distance, against a referee computing every disc (Enskog's contact rate to 0.1%, Henderson's
-  equation of state, Henderson 1975): the view's density, warmth and contacts within 0.3%, for the work of the window,
-  for a world 256 times larger. It needed what open systems need, the outside's pressure, a reservoir at fixed chemical
-  potential and books kept where pushes balance; and it lost a pulse travelling toward the standpoint. Folding the paint
-  into cells by distance is an irreversible mean: what travels toward a standpoint must be held at its own size until it
-  arrives.
-- **A range is an amount carried in.** A lumpy moon crossing the view from one standpoint: with a range on each
-  direction (half the signal's round trip times its speed) the face is recovered to 4%, and distance and speed to
-  0.25%. With directions alone the outline is free, the visual hull (Laurentini 1994), tight where an edge touched the
-  moon, keeping none of the face elsewhere, and unmoved when the world is scaled. One standpoint cannot read its own
-  reach: from one pivot every direction reads alike whatever the distance along it, so the face, a perturbation of the
-  round, is read only from a new standpoint (a look kept, a write) with a new thumb, or by ranging (*Reads and Writes*
-  §9, R1331).
-- **A flock held as pairs.** The Vicsek model (Vicsek et al. 1995): each of N points moves at one speed and takes the
-  average heading of those within r, itself included, plus a uniform turn of at most η/2 either way. The paper averages
-  through angles, atan2 of the summed sines and cosines; that sum is the neighbours' pairs added, so each heading is held
-  as a pair, the sum divided once by its length, and the noise a turn (p, q) composed by tangent addition, (cp − sq,
-  cq + sp), drawn uniform in its sector by rejection against the bound pair (cos η/2, sin η/2), the writer's (η is given
-  as an angle), one cos and one sin a run. Uniform in the angle is the paper's declared law, kept; it is not the stage's.
-  The two routes agree to 3 × 10⁻¹⁶ in one step and in v_a against η (ρ = 0.4, N = 400 and 4000) and against ρ (L = 20,
-  η = 2) within the seeds' scatter, the pairs with no trigonometric call in 3.65 × 10⁹ particle-steps. Neither route,
-  through a straightest-line fit, gives the paper's exponents (β 0.16 to 0.20 against 0.45 ± 0.07; δ 0.07 to 0.09 against
-  0.35 ± 0.06); the published fit's choices are not in its text, and whether the transition is continuous is contested
-  at larger sizes (Grégoire and Chaté 2004). A reproduction of the model, not of its exponents (VSK). [simulation]
+
+**A flight, many writes (CNB, `plans/cnb-plan.md`).** In a vacuum a cannonball's shape is its launch slope's alone, and
+v₀ and g give only its size, v₀²/g. [exact] With a drag that goes as the square of the speed, in even air over flat
+ground, the shape hangs on the launch slope and on β = v₀²/(gλ), λ the drag's own length, as the dimensions require;
+that flights with one β agree to 10⁻¹¹ checks the code. The best slope falls below the corner, as 1 − 0.210·β for a
+small β. A first try at that figure was killed by the precision its own search could reach, and a second, at finer
+steps, held. [simulation] A real flight is written by many things at once (air, wind with height, spin). The pull at the
+ball is reads of one kind, their payload's faces cancelling (R1774), and the shooter's reads are of another. One read of
+the path cannot tell the causes apart, and pool is the clean case. That is a reading, and no run tried it. [reading]
+
+**The Boris step is tangent addition (BOR, `plans/bor-plan.md`).** Boris's pusher (1970), the standard integrator for a
+charged particle in a magnetic field, turns the velocity by the half-slope t = (q/m)BΔt/2 with no trigonometric call.
+
+- **As pairs.** With the field square to the velocity's plane, the magnetic part of a step carries the velocity's slope
+  σ to σ ⊕ (−t) ⊕ (−t), a ⊕ b = (a + b)/(1 − ab): the turn by −t, taken twice. It is an identity, and 963 of 963 random
+  rational cases check the code. The sign is the Lorentz force's sense, v × B; the prediction had +t and was killed as
+  written, and the form with −t was found and not predicted. An electric field gives its two half-kicks before and
+  after.
+- **What else is exact.** The speed is kept, in three dimensions. In even fields at right angles the drift E × B/B² is
+  the step's fixed point. The step keeps volume, its matrix's determinant being 1, which is known (Qin et al. 2013). The
+  first checks of the last two, by floating point, missed their bounds, 6.2·10⁻⁹ against 10⁻⁹ and 2.2·10⁻¹¹ against
+  10⁻¹², and were put aside for exact ones; for the drift that asks something else, a fixed point and not a mean.
+- **The lag.** Each gyration lags by 2π(1 − arctan t/t), (2π/3)t² to 0.15% at t = 0.05.
+- **What is known.** Found stated: the half angle and the rotation by 2 arctan t (Zenitani and Umeda 2018), its cosine
+  and sine had from t without trigonometry (a conference paper, JACoW WEP5134), and the step as the first term of a
+  tan(θ/2) series (Kato and Zenitani 2021; Zenitani and Kato 2025 go on from it). Not found in two searches: the step as
+  slopes composed by tangent addition. Only that assembly is claimed (R1619). A reproduction (R1598), and no claim that
+  the SHV is preferred in plasma physics (R1627). [exact]
+
+### 10.2 Breaking
+
+**A blast in levels (TAY, `plans/tay-plan.md`).** Taylor's (1950b) table of the Trinity fireball has 25 frames, from
+Mack's photographs.
+
+- **The exponent** can be had from ratios alone, so it is the same in any unit of length: 0.426 over the 21 frames to 15
+  ms, against the ⅖ of the strong-shock law (Taylor 1950a; Sedov 1959). The prediction, 0.40 ± 0.02, was killed. The
+  first frame carries it: without that frame, taken out after the run, the slope is 0.396.
+- **The yield** needs three amounts carried in, a length, a clock and the air's density, and a choice of the air's ratio
+  of heats, 1.4 here. A length wrong by k costs k⁵ (R1613's one factor, to the fifth), and a clock wrong by k costs k².
+  With them the median over those frames is 18.1 kt, 6% over Taylor's 16.8 in his own tons. It is 14% under the accepted
+  21 kt and 27% under the 24.8 of Selby et al. (2021). Those are of the whole yield, and the formula gives the blast's
+  part, so to come out under them is what is expected.
+
+A reproduction of Taylor. [data]
+
+**Rubble's heavy tail (CAS, `plans/cas-plan.md`).** Of 127,487 main-belt diameters (JPL's Small-Body Database), the
+6,754 between 10 and 100 km fall as N(> D) ∝ D^(−1.58), and not by one law: the exponent is −1.88 from 10 to 30 km and
+−1.29 from 30 to 100. Dohnanyi's (1969) −2.5 is not reproduced, and the predicted range, −3 to −2, was killed.
+
+- **The tail is heavy all the same.** With one density for every body, a mass law of exponent b = 0.53, under 1. The
+  mean D³ of the 6,940 bodies above 10 km is 118 times the median, and Ceres alone is 40% of the sum.
+- **Median and mean.** For one cut, another sample would give nearly the same median and not the same mean, which the
+  largest bodies carry (R1605, R1609): over resamplings the median spreads by 1.7% and the mean by 42%, where over 50%
+  was foretold and killed. The median itself is the cut's: above 10 km it is a body of 13.6. [data]
+
+**The engine's own rubble (RUB, `plans/rub-plan.md`).** Demolition, a game on the pool engine, draws each break at b =
+0.53 by hand.
+
+- **Splitting alone** tends to a log-normal, as Kolmogorov (1941) showed, and to no power law. After eight generations
+  the skewness is still −0.39, and it falls more slowly than for independent splits.
+- **With the physics on,** the slopes over 0.44 to 1 R (R the ball's radius) after one charge were −3.50 with that draw
+  and −3.65 with an even one, and the prediction that they would differ by 0.3 was killed. Each is known to about 0.2,
+  so no smaller difference could have been told. In the band the game's smallest size makes, 0.22 to 0.44 R, the draw
+  does matter, by 0.40, as foretold. What sets the tail was not tried.
+- **Three of run 1's predictions tested nothing:** one could not have failed, and two were killed for having no pieces
+  to measure.
+
+So the engine's rubble is no evidence about the belt. [simulation]
+
+### 10.3 A gas of discs and spheres
+
+In this part φ is the filling, the share of the room the bodies take up; e is the restitution, the share of the closing
+speed kept at a contact; and a₂ says how far the speeds are from a bell curve.
+
+**Cooling counted in contacts: spheres (MRB, `plans/mrb-plan.md`, run 1).** Five hundred smooth inelastic spheres in a
+room with no walls, contact found where h + v = 1.
+
+- **By the count.** At each contact a sphere has, the temperature falls by (1 − e²)/3 of itself (Haff 1983), with a₂'s
+  correction, to 0.8% wherever the gas stays even. Density, diameter and the pairs' correlation leave the count, and the
+  count is moved by no change of units.
+- **By the clock,** an amount, all of them are needed. Near the shear instability it goes wrong about twice as far as
+  the count. At e = 0.7 it was 5.2% slow, which killed the prediction for the clock there. [simulation]
+
+**Cooling on the engine's tick: discs (HAF, `plans/haf-plan.md`).** 443 smooth discs at φ = 0.1, no cloth, square walls
+that take nothing.
+
+- **Elastic,** the gas loses nothing: 3.6·10⁻¹⁵ at the worst of four runs of about 4,500 contacts. In the cooling runs
+  all but about 0.15% of the contacts were met at their moment within the tick.
+- **By the clock** it cools as Haff's law, within 5% at four times the law's own time, with exponents −1.94 and −1.95
+  against −2 for e = 0.9 and 0.95. It is slow by the contact rate, 2.5% under Enskog's, and by the count's shortfall.
+  Enskog's rate is for a gas with no walls, and in a room 59 diameters wide about 2.2% of the discs' circles of contact
+  lie past a wall; that was worked out afterwards, and is most of it.
+- **By the count,** a contact a disc takes (1 − e²)/2 with a₂'s correction, less 0.73% ± 0.30 at e = 0.95 and 1.09% ±
+  0.29 at e = 0.9 (run 2, sixteen seeds): a real shortfall at each, and not shown to grow as e falls. Run 1's
+  prediction, the plain (1 − e²)/2 to 1%, was killed at both, and run 2's at 0.9; its bound was set after run 1, so its
+  one pass is weak. a₂ itself came out −0.033 ± 0.006 and −0.013 ± 0.005 against −0.027 and −0.019 (van Noije and Ernst
+  1998).
+- **What the shortfall is not.** Not the tick's: halving it moved the shortfall by 0.3 points, within noise (run 4). Not
+  mainly the box's long shear flows: the smallest box fell short by 1.0% and the largest by 1.6%, as foretold though
+  barely; but a box four times the smallest's width, with twice the excess flow of one twice as wide, was no worse than
+  that one, and the flow foretold for it was not reached, which killed that prediction (run 3).
+- **Against what is known.** In every run at e = 0.9 the loss is 1.7 to 2.4% under the plain (1 − e²)/2, which is to say
+  that the square of the closing speed is that much lower than chance meetings would make it. Nakanishi (2003), with 2D
+  discs at φ = 0.196, found about 2%, 0.093 against 0.095, and put it to how colliding discs' velocities go together, by
+  shuffling them. Kawahara and Nakanishi (2004), in 3D and with a₂, found a rate "slightly but distinctively smaller"
+  than independent collisions allow. The sign and the size agree. The cause given there was not tested here, nor how it
+  goes with density. [simulation]
+
+**The hard-disc equation of state on the engine's tick (EOS, `plans/eos-plan.md`).** Elastic discs from φ = 0.1 to 0.64,
+the pressure read on the walls' middle halves (the contact theorem) and by the virial at the centre, against Kolafa and
+Rottner's (2006) molecular dynamics and Henderson (1975).
+
+- **The two ways of reading it** agree within 1.4% at φ = 0.1 and within 0.6% from 0.3 up.
+- **Against the known pressure,** it is 0.6% off at φ = 0.3. At 0.1 it was 1.07% low in run 1, and 0.43% ± 0.76 low on
+  new seeds. At the densest it is low by up to 2.5% at the engine's usual tick, a quarter of a sixtieth of a second.
+- **The shortfall goes with the tick.** Halving it halves the share of contacts met after their moment (9% to 5% at
+  0.64) and brings the pressure within 0.9%. It is read as a disc's second contact in a tick, met late and pushed apart
+  in place, momentum and energy kept and a little pressure lost.
+- **Killed in run 1:** that nothing at all would be lost, by one contact that fell on the tick's very edge, a fault in
+  the engine since mended; the pressure to its bound, at 0.1; and that under 0.1% of contacts would be met late.
+  [simulation]
+
+**The same, met on time (EVD, `plans/evd-plan.md`).** The engine's own contact law, placed by a scheduler of events,
+over 21 million contacts.
+
+- **Nothing is lost** (5·10⁻¹⁴) and none is met late.
+- **The pressure.** In run 1 it was 1.17% ± 0.60 low at φ = 0.5 and 1.60% ± 0.61 at 0.6, which killed the prediction at
+  both, and 0.34% ± 0.35 at the densest. At 0.6, on new seeds and with the table read by a cubic, it is 0.10% ± 0.43
+  low, and 0.29% ± 0.19 settled four times as long. The three together are 0.35% ± 0.17 low. So at 0.6 the equation of
+  state is reproduced to about half a percent; 0.5 was not run again.
+- **A box twice as wide** (7,487 discs), settled as briefly, is 2.0 to 2.6% low, its centre denser and still thinning:
+  the starting lattice is 1.1% too dense, and that has not spread across 99 diameters. Settled 40 s it is 0.49% ± 0.24
+  high. From 10 diameters in it is then flat to 0.1%, and the band from 3 to 10 is still 0.6% denser.
+- **Killed in run 2:** that run 1's shortfall would repeat, and that the wider box would halve it, which went the other
+  way. In run 3, the size of the unsettled box's slope, 0.8% against over 1%. [simulation]
+
+The scheduler is now the engine's own (`flyEvents`; FLY, `runs/fly/`), checked bit for bit against the run's, and at
+four times the size.
+
+### 10.4 From one standpoint
+
+**Holding a world by distance (POL, runs 11 to 18).** A hard-disc gas is held as a window of discs round the standpoint
+and, beyond it, as totals in cells that grow with distance. The referee computes every disc, and itself keeps Enskog's
+contact rate to 0.1% and Henderson's equation of state.
+
+- **At rest with itself,** in a world of 13,581 discs, the window's density, warmth and contacts are within 0.3% of the
+  referee's (run 15). For a world 256 times larger the work is the same within 2%. The window's count swings 12% less
+  than the referee's, its edge makes it cost two and a half times the bare window, and just after the view is moved it
+  is 3.5% thin.
+- **What it took.** What open systems need: the outside's pressure, a reservoir at fixed chemical potential, and books
+  kept where pushes balance. Four versions were killed before this one (runs 11 to 14).
+- **What it lost.** A pulse coming toward the standpoint was lost by both ways of holding what is far, a fluid and plain
+  diffusion, over three runs (16 to 18, killed). Folding what lies far off into cells is a mean, and cannot be undone.
+  The reading drawn, not tested: what travels toward a standpoint has to be held at its own size until it arrives.
+  [simulation]
+
+**A range is an amount carried in (CFH, `plans/cfh-plan.md`).** A lumpy moon crosses the view of one standpoint, going
+straight at a steady speed and not spinning. 58% of its directions are ever seen.
+
+- **With a range** on each direction, half the signal's round trip times its speed, the face it showed is recovered to
+  4% (r.m.s.; 11% at the worst), and distance and speed to 0.25%.
+- **With directions alone** the outline can be had, the visual hull (Laurentini 1994). It is unmoved when the world is
+  scaled and keeps none of the face away from the edges. Where an edge touched the moon it is close, but not as close as
+  foretold: 65% of those directions were within 3%, against 80%, which killed it. That is with the moon's track given.
+  With the track told from the directions too, the outline's match with the truth falls from 0.87 to 0.57.
+- **Killed too:** that ranging would leave no seen direction bare. Seven of 2,359 were, by a threshold as fine as the
+  grid.
+- **Why.** One standpoint cannot read its own reach: from one pivot every direction reads alike whatever the distance
+  along it. So the face, a small departure from the round, is read only from a new standpoint (a look kept, a write)
+  with a new thumb, or by ranging (*Reads and Writes* §9, R1331). [simulation]
+
+**A flock held as pairs (VSK, `plans/vsk-plan.md`).** The Vicsek model (Vicsek et al. 1995): each of N points moves at
+one speed and takes the average heading of those within a set distance, itself included, plus an even turn of at most
+η/2 either way. How far the flock agrees is v_a, the length of the mean heading.
+
+- **As pairs.** The 1995 paper averages through angles, the atan2 of the summed sines and cosines. That sum is the
+  neighbours' pairs added, so each heading is held as a pair, the sum divided once by its length. The noise is a turn
+  (p, q) composed by tangent addition, (cp − sq, cq + sp), drawn even in its sector by rejection against the bound pair
+  (cos η/2, sin η/2). The bound is the writer's, since η is given as an angle: one cosine and one sine a run. Even in
+  the angle is the model's declared law, kept, and it is not the stage's.
+- **The same model.** The two routes agree to 3·10⁻¹⁶ in one step, and the pairs make no trigonometric call in 3.65·10⁹
+  particle-steps, though each sum and each draw takes a square root.
+- **The curves.** v_a was compared against η at a density of 4 (400 points in a room 10 wide, 4,000 in one 31.6 wide;
+  the 1995 caption prints 0.4, which its own sizes do not give) and against density (a room 20 wide, η = 2). It agrees
+  within the seeds' scatter but at 2 points of 24 for the larger flock, which with four seeds parted by over three
+  errors and killed the prediction. With sixteen seeds, on a new prediction, those two agree.
+- **The exponents** were killed on both routes. A straightest-line fit gives β 0.16 to 0.20 against 0.45 ± 0.07 and δ
+  0.07 to 0.09 against 0.35 ± 0.06. The published fit's choices are not in its text, and whether the transition is
+  continuous is contested at larger sizes (Grégoire and Chaté 2004). A reproduction of the model, and not of its
+  exponents. [simulation]
 
 ## 11. Where the sort failed
 
@@ -3627,7 +3766,7 @@ The kinds are §13.1's: N for what each route needs, Q for two questions, # for 
 | The two moving bodies, one hemisphere at a time | TWB's paints read by two pivots in gnomonic slopes, each body a ball: a ray's reads polynomials (no arctangent), the pivot facing it exact (the polar weight −dc), m/D, m, m(D + b²/(5D)); tilted, each hemisphere a share; the delay of arrival a length along each ray, its middle term the mass's rate, nonzero in each hemisphere and cancelling only in the two; the EIH acceleration exactly, 3M/p of a turn, the double pulsar +0.49σ; two routes, one answer (R1651) | the whole-sphere Green's function, the retarded sum expanded in the delay at once; the same EIH and 6πM/p radians | N | TWP |
 | Is the cancellation complete? | the spin face carrying a pull predicts a spin's weight changing with its orientation, by its whole Newtonian energy to each side of the mean | spin-polarized pendulum and Hg spins: excluded by 19–21 orders; a random residue per thing ε < 0.14 at two errors (MICROSCOPE) | data, a bound | FRS |
 | A deflection by an inverse-square pull | the half-slope s = (d/2)/b, or GM/(b v∞²) attracting, from the hodograph (Núñez-Yépez et al. 1998); the supplement is the exchange; the count past s ∝ 1/s², no π | the orbit solved, its asymptotes read; dσ/dΩ = (d/4)²/sin⁴(θ/2) by trig identities | N | RUT |
-| A contact between two balls | each ball's own push, in its own radii, the other's motion by v/h and the mass ratio (h/v)³ from the sizes; the same push as the DHV's to rounding over 1.29 million contacts on the tilt table; a mass not following its size must be carried in | one impulse in the table's frame, masses as amounts; at the tick's edge its one rounding and the SHV's can class a contact differently (75 of 1.29 million; on fresh boards 95 of 2.04 million, every one on the edge, and every other contact within a bound from the rounding) | N | TTC, POL, EOS |
+| A contact between two balls | each ball's own push, in its own radii, the other's motion by v/h and its own mass over the other's, (h/v)³, from the sizes; the same push as the DHV's to rounding over 1.29 million contacts on the tilt table; a mass not following its size must be carried in | one impulse in the table's frame, masses as amounts; at the tick's edge its one rounding and the SHV's can class a contact differently (75 of 1.29 million; on fresh boards 95 of 2.04 million, every one on the edge, and every other contact within a bound from the rounding) | N | TTC, POL, EOS |
 | A shot, strike to rest | a pair throughout; no trigonometric call | angle → vector → angle → vector; 13 calls a shot | N | PSV |
 | A flock's step | the neighbours' pairs summed now; no trigonometric call | atan2 of summed sines and cosines; 3 calls a particle-step | N | VSK |
 | A flock's order | none: the read has the present step, not its history | v_a averaged over thousands of steps, a carried quantity; its exponent needs a fitted far end | Q | VSK, R1605 |
@@ -4258,8 +4397,14 @@ record. By section:
   LIGO's open strain (GWOSC), NOAA's hourly tide gauges, the IERS's EOP 20 C04, EarthScope's seismic stations, SDSS
   DR17, KiDS-450's shear catalogue, the NVSS catalogue, the burst catalogues of GBM and BATSE with BATSE's published
   exposure, and Gaia DR3.
-- §10: pool from inside, `plans/pol-plan.md`, `plans/por-plan.md`; the engines' tower, `plans/pex-plan.md`, `plans/pta-plan.md`,
-  `plans/mja-plan.md`, the engine `pool-engine.js`; cooling, `plans/mrb-plan.md`; the face from home, `plans/cfh-plan.md`.
+- §10: pool from inside, `plans/pol-plan.md`, `plans/pol/`, `plans/por-plan.md`, `runs/por/`; the engine sorted,
+  `plans/eng-plan.md`, `runs/eng/`; the engines' tower, `plans/pex-plan.md`, `runs/pex/`, `plans/pta-plan.md`,
+  `runs/pta/`, `plans/mja-plan.md`, `runs/mja/`, the engine `pool-engine.js`; the flight, `plans/cnb-plan.md`,
+  `runs/cnb/`; the Boris step, `plans/bor-plan.md`, `runs/bor/`; the blast, `plans/tay-plan.md`, `runs/tay/`; the belt,
+  `plans/cas-plan.md`, `runs/cas/`; the engine's rubble, `plans/rub-plan.md`, `runs/rub/`; cooling, `plans/mrb-plan.md`,
+  `plans/mrb/`, `plans/haf-plan.md`, `runs/haf/`; the equation of state, `plans/eos-plan.md`, `runs/eos/`,
+  `plans/evd-plan.md`, `runs/evd/`, `runs/fly/`; the face from home, `plans/cfh-plan.md`, `runs/cfh/`; the flock,
+  `plans/vsk-plan.md`, `runs/vsk/`. The data are Taylor's table and JPL's Small-Body Database.
 - §11: seeds, `plans/tcf-plan.md`, `runs/tcf/`; relief, `plans/ref-plan.md`.
 
 Each dataset's source, licence and checksum are in its plan; large data are not committed. The working record of all of
@@ -4366,6 +4511,9 @@ Bondi, H. (1964). *Relativity and Common Sense*. Doubleday.
 Boole, G. (1857). On the comparison of transcendents, with certain applications to the theory of definite integrals.
 *Philosophical Transactions of the Royal Society of London* 147, 745–803. (Not opened.)
 
+Boris, J. P. (1970). Relativistic plasma simulation: optimization of a hybrid code. *Proceedings of the Fourth
+Conference on Numerical Simulation of Plasmas*, Naval Research Laboratory, Washington, 3–67. (Not opened.)
+
 Bramon, A., Garbarino, G. and Hiesmayr, B. C. (2004). Quantitative complementarity in two-path interferometry.
 *Physical Review A* 69, 022112.
 
@@ -4468,6 +4616,9 @@ Dirac, P. A. M. (1949). Forms of relativistic dynamics. *Reviews of Modern Physi
 
 Dixon, W. J. and Mood, A. M. (1948). A method for obtaining and analyzing sensitivity data. *Journal of the American
 Statistical Association* 43, 109–126. (Not opened.)
+
+Dohnanyi, J. S. (1969). Collisional model of asteroids and their debris. *Journal of Geophysical Research* 74(10),
+2531–2554. (Not opened.)
 
 Drescher, M. et al. (2002). Time-resolved atomic inner-shell spectroscopy. *Nature* 419, 803–807.
 
@@ -4585,6 +4736,9 @@ Gustafson, J. L. and Yonemoto, I. T. (2017). Beating floating point at its own g
 
 Haff, P. K. (1983). Grain flow as a fluid-mechanical phenomenon. *Journal of Fluid Mechanics* 134, 401.
 
+Han, I. (2005). Dynamics in carom and three cushion billiards. *Journal of Mechanical Science and Technology* 19(4),
+976–984. (Not opened.)
+
 Harris, W. E. (1996). A catalog of parameters for globular clusters in the Milky Way. *Astronomical Journal* 112, 1487.
 (The 1999 revision, VizieR VII/202.)
 
@@ -4598,8 +4752,14 @@ Jeffreys, H. (1946). An invariant form for the prior probability in estimation p
 Jellison, G. E. (1992). Optical functions of GaAs, GaP, and Ge determined by two-channel polarization modulation
 ellipsometry. *Optical Materials* 1, 151–160.
 
+Kato, T. N. and Zenitani, S. (2021). Volume-preserving particle integrator based on exact flow of velocity for
+nonrelativistic particle-in-cell simulations. arXiv:2108.02426. (Not opened.)
+
 Kerr, R. P. (1963). Gravitational field of a spinning mass as an example of algebraically special metrics. *Physical
 Review Letters* 11, 237–238.
+
+Kiefl, E. (2024). Pooltool: a Python package for realistic billiards simulation. *Journal of Open Source Software*
+9(101), 7301. (Not opened.)
 
 Klebanov, L. B. (2016). No stable distributions in finance, please! arXiv:1601.00566. (Not opened.)
 
@@ -4613,6 +4773,9 @@ Kawada, Y. and Itô, K. (1940). On the probability distribution on a compact gro
 Physico-Mathematical Society of Japan*, 3rd series, 22, 977–998. (Not opened.)
 
 Kawahara, R. and Nakanishi, H. (2004). Effects of velocity correlation on early stage of free cooling process of inelastic hard sphere system. *Journal of the Physical Society of Japan* 73, 68.
+
+Kolmogorov, A. N. (1941). On the logarithmically normal law of distribution of the size of particles under
+pulverisation. *Doklady Akademii Nauk SSSR* 31, 99. (Not opened.)
 
 Letac, G. (1977). Which functions preserve Cauchy laws? *Proceedings of the American Mathematical Society* 67(2), 277–286.
 
@@ -4836,6 +4999,9 @@ Hamiltonian systems. *The Astronomical Journal* 118, 2532–2541.
 
 Pyne, T. and Birkinshaw, M. (1993). Beyond the thin lens approximation. *Astrophysical Journal* 415, 459–468.
 
+Qin, H., Zhang, S., Xiao, J., Liu, J., Sun, Y. and Tang, W. M. (2013). Why is Boris algorithm so good? *Physics of
+Plasmas* 20, 084503. (Not opened.)
+
 Radcliffe, J. M. (1971). Some properties of coherent spin states. *Journal of Physics A* 4, 313–323.
 
 Regge, T. (1961). General relativity without coordinates. *Il Nuovo Cimento* 19, 558–571.
@@ -4883,7 +5049,12 @@ model. *Astrophysical Journal Letters* 937, L31. (The abstract only.)
 
 Sedgwick, H. A. (1973). *The Visible Horizon: A Potential Source of Visual Information for the Perception of Size and Distance.* Doctoral dissertation, Cornell University.
 
+Sedov, L. I. (1959). *Similarity and Dimensional Methods in Mechanics*. Academic Press. (Not opened.)
+
 Seeliger, H. (1895). Ueber das Newton'sche Gravitationsgesetz. *Astronomische Nachrichten* 137, 129–136. (Not opened.)
+
+Selby, H. D. et al. (2021). A new yield assessment for the Trinity nuclear test, 75 years later. *Nuclear Technology*
+207(sup1), 321–325; arXiv:2103.06258. (Not opened.)
 
 Sivia, D. S. and Skilling, J. (2006). *Data Analysis: A Bayesian Tutorial*, 2nd ed. Oxford University Press.
 
@@ -4913,12 +5084,21 @@ Stray, B., Lamb, A., Kaushik, A., Vovrosh, J., Rodgers, A., Winch, J., Hayati, F
 Summhammer, J., Rauch, H. and Tuppinger, D. (1987). Stochastic and deterministic absorption in neutron-interference
 experiments. *Physical Review A* 36, 4447.
 
+Taylor, G. I. (1950a). The formation of a blast wave by a very intense explosion. I. Theoretical discussion.
+*Proceedings of the Royal Society of London A* 201, 159–174. (Not opened.)
+
+Taylor, G. I. (1950b). The formation of a blast wave by a very intense explosion. II. The atomic explosion of 1945.
+*Proceedings of the Royal Society of London A* 201, 175–186. (Table 1 and the yields read.)
+
 Terrell, J. (1959). Invisibility of the Lorentz contraction. *Physical Review* 116, 1041.
 
 Thomas, L. H. (1926). The motion of the spinning electron. *Nature* 117, 514.
 
 Thompson, I. B. et al. (2020). The Cluster AgeS Experiment (CASE). VIII. Age and distance of the globular cluster 47 Tuc
 from the analysis of two detached eclipsing binaries. *Monthly Notices of the Royal Astronomical Society* 492, 4254.
+
+Todorov, E., Erez, T. and Tassa, Y. (2012). MuJoCo: a physics engine for model-based control. *IEEE/RSJ International
+Conference on Intelligent Robots and Systems*, 5026–5033. (Not opened.)
 
 Tomita, A. and Chiao, R. Y. (1986). Observation of Berry's topological phase by use of an optical fiber. *Physical
 Review Letters* 57, 937–940.
@@ -4948,6 +5128,9 @@ Ungerer, J. H. et al. (2023). Performance of high impedance resonators in dirty 
 
 Van Leeuwen, F. (2007). Validation of the new Hipparcos reduction. *Astronomy and Astrophysics* 474, 653–664.
 arXiv:0708.1752.
+
+van Noije, T. P. C. and Ernst, M. H. (1998). Velocity distributions in homogeneous granular fluids: the free and the
+heated case. *Granular Matter* 1, 57–64. (Not opened.)
 
 Varićak, V. (1910). Anwendung der Lobatschefskijschen Geometrie in der Relativtheorie. *Physikalische Zeitschrift* 11, 93–96.
 
@@ -5007,6 +5190,12 @@ Wootters, W. K. (1981). Statistical distance and Hilbert space. *Physical Review
 
 Wootters, W. K. (1998). Entanglement of formation of an arbitrary state of two qubits. *Physical Review Letters* 80,
 2245–2248.
+
+Zenitani, S. and Kato, T. N. (2025). Hyper Boris integrators for kinetic plasma simulations. *Computer Physics
+Communications* 315, 109695; arXiv:2505.02270. (Not opened.)
+
+Zenitani, S. and Umeda, T. (2018). On the Boris solver in particle-in-cell simulation. *Physics of Plasmas* 25, 112110;
+arXiv:1809.04378. (Not opened.)
 
 Zhang, K., Nusran, N. M., Slezak, B. R. and Dutt, M. V. G. (2014). Measurement of the Berry phase in a single
 solid-state spin qubit. arXiv:1410.2791.

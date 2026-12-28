@@ -202,3 +202,8 @@ Against the plain (1 − e²)/2, the engine's gas at e = 0.9 and area fraction 0
 cause agree. That makes HAF's shortfall a reproduction of the known failure of molecular chaos in the homogeneous cooling
 state, not a fault of the engine and not a new result. What is not checked: the density dependence. Nakanishi's is one
 fit at one density, and the engine's at 0.1 is about as large, where Kawahara and Nakanishi say it grows with density.
+
+*Note, 28 December 2026* (`plans/physics-cold-12.md`): that "the cause" agrees goes past the runs. They have the sign
+and the size; no run shuffled the colliding pairs, which is how Nakanishi showed the cause. The contact rate's 2.5%
+under Enskog is mostly the walls': in a room 59 diameters wide about 2.2% of the discs' circles of contact lie past a
+wall.

@@ -153,3 +153,7 @@ Tom: "Proceed", to moving the flock held as pairs into one file shared by wander
 - V11: v_a 0.7893 (0.0026) against the angle route's 0.7857 (0.0039), z = 0.78.
 
 `swarm-engine.js` is VSK's model, held as pairs, in the language the games page uses.
+
+*Note, 28 December 2026* (`plans/physics-cold-12.md`): the density of the runs against η is 4, and not 0.4 as V3 to V5
+and V4b say: 400 points in a room 10 wide and 4,000 in one 31.6 wide. The 1995 caption prints 0.4, and its own five
+sizes give 4 to 4.2. Both routes and the published figure have the same sizes, so no comparison is moved.
