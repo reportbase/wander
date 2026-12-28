@@ -1,6 +1,13 @@
+The odd bar, a button centred at home (the page before R1944):
 K =   5: off home 1.6180 (1 + x^2 = 1.3948), half way (m = 1) 1.618, three quarters (m = 1) 1.62, last full (m = 1) 1.6; end: no top (page edge inf); page spans agree to 2.7e-16
 K =  15: off home 1.0457 (1 + x^2 = 1.0439), half way (m = 3) 1.537, three quarters (m = 5) 4.14, last full (m = 6) 11.7; end: no top (page edge inf); page spans agree to 1.1e-15
 K =  21: off home 1.0228 (1 + x^2 = 1.0224), half way (m = 5) 1.870, three quarters (m = 7) 4.07, last full (m = 9) 22.6; end: no top (page edge inf); page spans agree to 1.2e-15
 K =  41: off home 1.0059 (1 + x^2 = 1.0059), half way (m = 10) 1.929, three quarters (m = 15) 6.02, last full (m = 19) 85.5; end: no top (page edge inf); page spans agree to 3.0e-15
 K = 101: off home 1.0010 (1 + x^2 = 1.0010), half way (m = 25) 1.970, three quarters (m = 37) 6.02, last full (m = 49) 517.1; end: no top (page edge inf); page spans agree to 7.0e-15
+The even bar, home at the middle edge (the page since R1944):
+n =   4: next off home nan, a quarter out 1.000, half way 1.000, three quarters 1.00, last full 1.0; end: no top (page edge inf); page spans agree to 0.0e+00
+n =  16: next off home 1.0824, a quarter out 1.277, half way 2.497, three quarters 13.14, last full 13.1; end: no top (page edge inf); page spans agree to 1.9e-15
+n =  22: next off home 1.0422, a quarter out 1.134, half way 2.000, three quarters 8.46, last full 24.7; end: no top (page edge inf); page spans agree to 1.7e-15
+n =  40: next off home 1.0125, a quarter out 1.211, half way 2.171, three quarters 8.43, last full 81.2; end: no top (page edge inf); page spans agree to 1.4e-15
+n = 100: next off home 1.0020, a quarter out 1.171, half way 2.065, three quarters 6.84, last full 506.8; end: no top (page edge inf); page spans agree to 6.6e-15
 held

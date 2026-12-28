@@ -10645,6 +10645,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1944** (28 Dec 2026; Tom: "knowing where the tool bar metaphor breaks down will be useful"; asked whether to rule
+  and record it and fix the page: "rule and record, fix the page"). **The toolbar picture holds for one act (R1942) and
+  for the write's three ways on a still thing (R1943). It breaks where its list is counted, from 0, where the read's has
+  no N; where the bar cuts the ring at the horizon, its end buttons apart where the read's meet; where its K is handed
+  by the screen, never found; where a tap is a choice; where it moves and takes time; where it shows one pair and no
+  reads crossing; and where its handover has ends and no horizon. Say which part a figure from it rests on.** Two breaks
+  were the page's and are taken out: `two-toolbars.html` tied its scale to K (H = 1/tan(π/K), the middle slot holding
+  the focus alone), against R1939, and laid an odd bar with a button centred at home. Its relation-space bar is now
+  even, home at the middle edge, its K choices 4, 6, 10, 16 and 22, and the thumb is its own control, 1 to 128 items
+  (`H`, default 8); the moves panel lays the same K, no longer K + 1. On 40 even buttons the heights are 1.013 next to
+  home's two and 81 the last before the end; R1941's figures are for the odd bar of 41 (`runs/button-heights/check.py`,
+  both). Refines R1941, R1942, R1943. No new number (R1698). §4 "Where the toolbar picture breaks"; C4.51.
 - **R1943** (28 Dec 2026; Tom, asked whether to picture the cycle's moves: "yes, picture the moves"; asked whether to
   rule and record it and build the panel: "rule and record, build the panel"). **The toolbar pictures the write's three
   ways, its count clamped at K: a tap that sends the focus to the kept button's middle at the same scale is the move

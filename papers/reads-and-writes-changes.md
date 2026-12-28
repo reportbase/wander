@@ -2587,6 +2587,12 @@ no further after a few reads, buttons next to home as wide as the step one bit a
 K; home at an edge. `runs/toolbar-moves/check.py`; `two-toolbars.html` gains a third panel. C4.50. The first page is as
 it was.*
 
+*28 December 2026, after the moves: §4 gains "Where the toolbar picture breaks" (Tom: "knowing where the tool bar
+metaphor breaks down will be useful"; "rule and record, fix the page"; R1944): it holds for one act and the write's
+three ways, and breaks in seven places a toolbar has; two more were the page's, its scale tied to K and home a button,
+and are taken out. `two-toolbars.html`'s bar is now even, home at the middle edge, with the thumb its own control.
+C4.51. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
