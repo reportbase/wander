@@ -1,0 +1,43 @@
+[1] seeds: the primary set of runs/tcf/run1.txt
+  fitted 35 , on a bound 21 , at the floor p = 0.02: 17 , median p 0.104
+  off the bounds 14 : median p 0.608
+  tail slopes 26 , median -2.02 , range -5.03 19.51 , above -1: 5
+  kernels whose farthest point is under 2 fitted scales: 6 ; under one: 2
+  the 2Dt falls as r^-(2p+2): p 0.10 gives -2.21 , p 0.5 gives -3; median slopes, wind -2.02, animal -2.42; medians of p, wind 0.10, animal 0.16
+[2] a mixture of scales of the turn's own kernel (p = 1/2), scales lognormal in ln with sd S: slope at 2 to 10 median scales
+  S 0 : -2.8
+  S 0.5 : -2.68
+  S 1 : -2.44
+  S 1.5 : -2.26
+[3] relief: the octave with the most, from plans/ref/ref-run2.txt
+   Mercury [416.4, 383.8, 292.4, 324.6, 279.9, 197.2, 107.9] most at k = 3
+   Venus [455.0, 304.4, 208.3, 176.6, 170.8, 129.6] most at k = 3
+   Earth [285.5, 242.4, 180.7, 121.6, 88.5, 64.8, 51.3] most at k = 3
+   Moon [550.4, 510.4, 531.8, 591.8, 489.4, 323.1, 199.7] most at k = 6
+   Mars [701.5, 571.6, 415.3, 286.1, 226.5, 181.0, 119.2] most at k = 3
+   Vesta [2038.2, 1282.6, 769.2, 456.8, 228.9, 93.8, 30.3] most at k = 3
+   Ceres [974.4, 913.7, 677.4, 415.5, 250.3, 134.7, 57.7] most at k = 3
+   Earth bedrock [842.8, 696.4, 510.6, 356.9, 266.8, 192.0, 157.3] most at k = 3
+  degrees 64 to 255 are wavelengths of 0.098 to 0.025 radii
+[4] the weak value: A tan(phi) by band, and the paper's own curve over the bare one (three points of the plan)
+  |phi| 4 to 9: n 4, median 1.155, 1.06 to 1.24
+  |phi| 9 to 46: n 16, median 1.201, 0.71 to 1.45
+  |phi| 46 to 51: n 2, median 0.579, 0.58 to 0.58
+  of the 16 between 10 and 45, inside 1.15 to 1.30: 7 [0.71, 0.83, 1.01, 1.04, 1.1, 1.1, 1.1, 1.2, 1.2, 1.21, 1.22, 1.26, 1.29, 1.3, 1.35, 1.45]
+  curve over bare: [1.2, 1.212, 1.218]
+   data over the paper's curve at 40 : [0.84, 1.0]
+   data over the paper's curve at 20 : [0.86, 1.07]
+   data over the paper's curve at 10 : [1.03, 1.0]
+  the 16 over the paper's curve: median 0.994 , range 0.59 to 1.2
+[5] the loops: p of each chi2 told
+  NV: 16148 on 100, p 0.0e+00
+  light, phases: 194.4 on 113, p 3.0e-06
+  light, visibilities: 167.2 on 112, p 5.7e-04
+  Du 2007: 386.9 on 52, p 1.0e-52
+  Du 2007 exchanged: 105 on 52, p 1.9e-05
+  pure point a: 36 on 35, p 4.2e-01
+  pure point e: 39.5 on 40, p 4.9e-01
+  e as set: 92.6 on 40, p 4.7e-06
+[6] one bit after a jump: measured over the integrated drift
+  all 18 ratios 0.897 to 1.174
+  against the plan's 41 cycles at one decade:  [1.9, 2.24]

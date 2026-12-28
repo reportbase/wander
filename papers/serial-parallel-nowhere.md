@@ -14739,6 +14739,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §11** (28 Dec 2026; Tom, asked whether to read it next: "yes, read section 11
+  cold"; `plans/physics-cold-13.md`, `runs/physics-cold/thirteenth.py`; no ruling). "Where the sort failed", by a
+  Claude new to it and by the one that keeps it: 34 repairs listed and none made, nine passages drafted. No killed run
+  is told as passed. Of the airless bodies only the Moon has its most relief at a tenth to a fortieth of the radius;
+  seven of the sixteen weak values stand 15 to 30% above the bare curve and not all; 21 of the 35 seed fits ended on a
+  bound; and the phase qubit's gap of 12 to 15% is 2 to 7% once decay is kept.
 - **The physics paper's §10 repaired** (28 Dec 2026; Tom, asked whether to make the 50 repairs: "yes, make the 50
   repairs to section 10"; `plans/physics-cold-12.md`, "What was done"; no ruling). All 50, the section written through
   again under four headings: contact and the engines, breaking, a gas of discs and spheres, from one standpoint. The
