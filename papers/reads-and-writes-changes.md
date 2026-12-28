@@ -2633,6 +2633,13 @@ K only; the arctangent the N relation space, with its modifications, N, the whol
 arithmetic kept as a remark, not their likeness. C4.52 reworded; the page's figure split in two. The first page is as it
 was.*
 
+*28 December 2026, K laid on top: §3 has "K is laid on top" (Tom, asked whether a read's places being alike could
+replace each place having a next: "we have k discrete slots thats it.   but a relation space creates the curviture.
+we just overlay k on top." R1950). K is a finite number of discrete slots and brings nothing else; the curve is the
+relation space's. §2's "The two beside the six" and "Why a read has a finite number of places" no longer offer a
+read's places being alike in place of each having a next. C2.55 is changed and C3.33 added. The first page is as it
+was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
