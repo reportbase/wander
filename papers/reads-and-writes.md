@@ -3638,6 +3638,14 @@ With K places in place of two, the crossings in K steps on the one ring are the 
 capacity to keep is the capacity to read. A row of rings, each moved on by one when the one before it crosses, is one
 bigger ring, whose own crossings none in the row holds; so there is no last keeper.
 
+*The baker's fold* shows it with dough (`bakers-fold.html`, `runs/bakers-fold/fold.py`). Raisins are put in a slab, and
+it is stretched to twice its length and its far half laid on the near one, again and again. Where a raisin is along the
+slab is the first ratio, by the share of its weight, and how high it lies is the second. Taken back by both, every
+raisin is where it was put. Tell only K heights apart, and after n folds a raisin could have come from 2ⁿ/K places once
+that is more than one. Cut and laid on, the far half goes as the handover takes it. Folded over, as a baker does it, it
+is turned round, and that is the handover with s and 1/s exchanged on the far half. As much is told either way. The
+dough is an aid, and its two ends are lengths of one stuff.
+
 This is a form for the conjecture and no proof of it. Nothing in the first relation space makes a second exist: the
 second is put in, by asking that nothing be dropped. In the world one act of this form is found, in a kick and in any
 meeting that keeps the speed (§14), given the laws of motion; a row of kicks does not repeat the act on what it
@@ -7772,12 +7780,12 @@ Pages that show what the paper says, with no text of their own: *A relation spac
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
-`reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` for §5;
-`any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
-`wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`,
-`arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`,
-`tune-by-order.html`, `two-taps.html` and `round-a-pole.html` for §11; `running-guess.html`, `breaks-in-half.html` and
-`in-step.html` for §15a; `two-dials.html` for §15b.
+`reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` and
+`bakers-fold.html` for §5; `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and
+`plate.html` for §5a; `wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for
+§9; `book-turns.html`, `arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html` for §10;
+`there-and-back.html`, `tune-by-order.html`, `two-taps.html` and `round-a-pole.html` for §11; `running-guess.html`,
+`breaks-in-half.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
