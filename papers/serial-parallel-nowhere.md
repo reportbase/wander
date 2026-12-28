@@ -10651,6 +10651,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   laid on top.** That K places are alike is said of slots laid on the weight, so it does not replace "each has a
   next", the swap R1947 offered. The first page, which gets the weight from K places and the move between them, is not
   changed by this. On R1690, R1881, R1904, R1926, R1937. *Reads and Writes* §2 and §3; C2.55, C3.33.
+- **R1952** (28 Dec 2026; Tom: "with cautchy, the relation space continuously rebuilds around the  nexus.  there is no
+  rebuilding of relational space with arctan, that space has all ready been built, you just browse a pre built
+  structure."). **With the Cauchy the relation space is rebuilt about each home, its nexus with it; with the
+  arctangent the space has already been built, from N and the whole round, and is only browsed.** Rebuilt is said of
+  how everything stands from home, at each read; the relation space itself is given whole and not changed (R1643), and
+  no number differs. On R1951, R1949, R1894. *Reads and Writes* §4, "Rebuilt, or already built"; C4.53;
+  `runs/rebuilt/check.py`.
 - **R1951** (28 Dec 2026; Tom: "what ever classical says is still correct. this was more an insight about purpose. you
   can browse a relation space, but you do it with cauchy not arctan."; asked whether to rule and record it: "rule and
   record"). **A relation space is browsed with the Cauchy, never with the arctangent. The arctangent browses an array of

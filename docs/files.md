@@ -1,3 +1,9 @@
+*`runs/rebuilt/check.py` (28 Dec 2026; Tom: "with cautchy, the relation space continuously rebuilds around the nexus. there
+is no rebuilding of relational space with arctan, that space has all ready been built, you just browse a pre built
+structure." R1952):* a home moved to 300 places leaves no thing's ratio as it was, keeps how any two stand, and has the same
+K edges each time; a list of N items keeps every number by construction, and one item more changes every turn but the first.
+C4.53.
+
 *`runs/noise-fisheye/check.py` (28 Dec 2026; Tom: "fish eye is the distortion that noise is compared against"; R1945):* the
 first K at which the fisheye next to home is under a noise, the noise told as a share or as an amount. K goes as 1.11/√σ, or
 as the cube root of home's scale over the noise. It changes the noise hypothesis's number in §4, C4.47.

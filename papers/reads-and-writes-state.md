@@ -62,7 +62,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
   recorded, with its search, in the paper's own words for depth.
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can
   evaluate and iterate on it."). The paper's "For the reader" says so at the top, and the claims page serves the
-  evaluator. Every part's claims are on it: the opening's and Part I's 226 rows, by the place each names, and Parts II
+  evaluator. Every part's claims are on it: the opening's and Part I's 227 rows, by the place each names, and Parts II
   and III's and the Closing's 185. Since 27 Dec 2026 what rests on an argument on paper has a kind of its own,
   `argued` (C2.23, C2.25, C2.27, C2.30 to C2.32, C2.44 to C2.46, C2.48 to C2.51, C2.53, C2.54, C5.89): no
   mathematician has read it.

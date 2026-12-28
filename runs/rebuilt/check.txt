@@ -1,0 +1,10 @@
+1. By the relation, home moved to 293 places in turn, 60 things
+   things whose ratio is left as it was by some move: 0
+   the nexus of every home, told from that home, is 1: True
+   how two things stand to each other is the same from every home: True
+2. The K edges, told from home, laid at another home and told from there again (computed)
+   K =  2: the same numbers from every home, to 3e-16
+   K =  5: the same numbers from every home, to 5e-16
+   K = 12: the same numbers from every home, to 8e-16
+3. By a list of N items round
+   an item more in the list: the turn of every item but the first is changed: True
