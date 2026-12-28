@@ -278,8 +278,8 @@ evidence. A prediction that failed is reported as failed, and a fix is a new pre
 cases: motion and time (§4), the moving sky, two boosts joined and a black hole (§5), light and the inverse square, and
 gravity on the same stage (§6), distance and parallax (§7), waves and the qubit (§8), two detectors read together (§9),
 and many bodies (§10). §11 gathers the predictions that failed and taught most. §12 says what the sort changes and what
-is open, and §12.3 reads five reproductions on measured data together. §13, where the vantages part, is the paper's
-finding: the seams between the two vantages, sorted by kind.
+is open, reads five reproductions on measured data together, and says what kind of reformulation this is. §13, where the
+vantages part, is the paper's finding: the seams between the two vantages, sorted by kind.
 
 ## 2. The geometry, in brief
 
@@ -467,8 +467,8 @@ fixed beforehand and its width, where it has one, given by an independent number
 line's width against its lifetime (Γτ = 1 on five transitions, §4.3); a tunnel's depth from its dip's width (at Březno,
 one profile 16% high and one 21% low, §6.4.4); Born's weight's shape on hand-turned polarizers (§8.4); widths adding in
 pressure (VGT: held, the separate Doppler layer killed); and a pull carried up between two heights (GRH: held, its two
-accuracy bounds killed). The last two are stacking itself (§12.2, §12.3). Sources: the Cauchy carried into itself by
-real Möbius maps, Knight (1976) and McCullagh (1996); the stable laws, Lévy (1925) and Feller (1971, ch. VI §1); upward
+accuracy bounds killed). The last two are stacking itself (§12.3). Sources: the Cauchy carried into itself by real
+Möbius maps, Knight (1976) and McCullagh (1996); the stable laws, Lévy (1925) and Feller (1971, ch. VI §1); upward
 continuation, Blakely (1995). Reading the two routes as what makes the Cauchy a stage, the census by route and the sort
 of what is never the stage are **a reading**. [the proof above, not run; data: §4.3, §6.4.4, §8.4, §12.3]
 
@@ -1230,17 +1230,37 @@ beyond general relativity's, at one error, puts h under 3.1·10⁻⁷ of Mercury
 Fienga and others 2011; 4.5 s by INPOP15a, Fienga and others 2016) and under 0.051 s for the double pulsar (Kramer and
 others 2021).
 
-Where the pull is read from is held by data too (RWC run 3, told in full in §12.2; TCK runs 1 and 3; R1503, R1506). Read
-from the place the partner had a light-time ago, it adds 4π(μ/M)(v/c) of itself to the angular momentum every orbit near
-a circle, μ the reduced mass, M the whole mass, v the relative speed and c light's (Laplace 1805), and the planets'
-orbits exclude that. Read from where the partner's velocity would have carried it, it lengthens the period by
-π(4μ/M)(v/c)³ of itself an orbit, 1.2·10⁸ times what the double pulsar leaves beyond general relativity's decay; with
-the partner's acceleration carried too, 6·10⁷ times, the other way. Of the reads tried only the present one adds nothing
-there, and it does not pass by itself: it is Newton's, which has no decay, where the pulsar's is measured to one part in
-16,000. General relativity's late field, with its velocity terms, gives that decay (§13.4). Four predictions of RWC's
-runs 3 and 4 failed (§12.2), and three clauses of TCK's: two at an eccentricity of 0.9, where the steps or the orbits
-followed were too few, and that carrying the acceleration would gain an order. The nearest precedent for the hypothesis
-is Whitehead (1929). [float64: RWC runs 3–4; data: TCK]
+Where the pull is read from is held by data too (RWC run 3; TCK runs 1 and 3; R1464, R1503, R1506). Read from the place
+the partner had a light-time ago, it adds 4π(μ/M)(v/c) of itself to the angular momentum every orbit near a circle, μ
+the reduced mass, M the whole mass, v the relative speed and c light's (Laplace 1805), and the planets' orbits exclude
+that. Read from where the partner's velocity would have carried it, it lengthens the period by π(4μ/M)(v/c)³ of itself
+an orbit, 1.2·10⁸ times what the double pulsar leaves beyond general relativity's decay; with the partner's acceleration
+carried too, 6·10⁷ times, the other way. Of the reads tried only the present one adds nothing there, and it does not
+pass by itself: it is Newton's, which has no decay, where the pulsar's is measured to one part in 16,000. General
+relativity's late field, with its velocity terms, gives that decay (§13.4). Three clauses of TCK's predictions failed:
+two at an eccentricity of 0.9, where the steps or the orbits followed were too few, and that carrying the acceleration
+would gain an order. [float64: RWC run 3; data: TCK]
+
+What the cycle's exact laws ask for was tried a piece at a time (RWC runs 3 and 4, `plans/rwc-plan.md`). Momentum breaks
+at first order when the pull is read late, for unequal masses or a pair that drifts: the net force is
+(Gm₁m₂/(r²c))·[3(r̂·(v₁ + v₂))r̂ − (v₁ + v₂)]. Aimed where the partner's velocity would have carried it, as a moving
+source's field points (MVM; Carlip 2000 for general relativity), the losses fall to third order in the angular momentum
+and to second or third in the momentum, ((m₂ − m₁)/M)(v/c)² for unequal masses. With a clock for each body both laws are
+kept only where the two kicks are paired, and then the pair's ticks are a shared clock again. Three equal masses chasing
+one another round one figure-eight (Chenciner and Montgomery 2000), with a clock for each pair and no two ever ticking
+together, keep both laws exactly; but every kick is still taken with all three carried to one moment, and unequal clocks
+break the orbit at steps that a shared tick survives.
+
+Four predictions of the two runs failed. One was a count of steps in my code. One was that the energy would drift on a
+schedule that never repeats: it kept its band for 100 orbits. Two were of the figure-eight, that its energy would keep a
+band and that the band would halve with the step. At the two coarser steps the orbit broke up. That both hold at finer
+steps was seen after the run.
+
+Every number here is classical. Read plainly, the cycle's exact laws, as run here, belong to the present read and a
+common time, and a cycle of late reads with no common time does not yet keep them. A field is not shown to be needed:
+Darwin's and Einstein, Infeld and Hoffmann's direct interactions keep momentum to first post-Newtonian order at equal
+coordinate times, and Wheeler and Feynman's with advanced reads. The nearest precedent for the hypothesis is Whitehead
+(1929). [float64: RWC runs 3–4]
 
 #### 6.4.2 Read geometry reading gravity, and the two densities
 
@@ -2797,6 +2817,32 @@ where it was made, over 60 shots.
   integrator was the frame's, where the stop and the order were too; and that resolving pairs together would change no
   unchained shot by a bit. [simulation]
 
+**Two engines, one push (TTC, `plans/ttc-plan.md`).** A collision is the textbook's impulse by the read's arithmetic
+too. The pool engine works each ball's push from what reaches it alone: the other's direction and v = r/d, the other's
+motion carried by v/h, the mass ratio taken as (h/v)³, all in the ball's own radii, with no frame for the table. The
+textbook (DHV) referee works one impulse J = (1 + e)·(Δu·n)·m_a m_b/(m_a + m_b) in the table's frame and shares it. Both
+played the games page's tilt table, the engine at its most crowded: up to 48 balls in two sizes, balls fixed in holes, a
+slope. The comparison ran 100 boards at each of five levels, collision by collision and game by game, with predictions
+written first.
+
+- *Run 1* compared 1.29 million collisions and killed its bound of 1e-12 relative. The 1,068 misses were of two kinds,
+  neither in the push. In 993 grazing collisions the moment of contact loses digits, by at most 2.1e-13 in speed. In 75
+  the moment of contact fell on the tick's edge, so one engine met the collision exactly and the other as an overlap.
+  That is EOS's seam, found now between the two engines: the SHV keeps its own pair together, but the referee's one sum
+  can round the other way.
+- *Run 2* wrote a bound from the rounding before the run, (1e-12 + 64ε/g²) relative, where g is the closing share along
+  the line of centres, and allowed the classing to part only within 1e-9 of the tick's edge. On fresh boards it held on
+  all 2.04 million collisions, the largest error a third of its bound; the 95 classed apart were all on the edge.
+- *Game by game,* the two played the same boards until rounding grew: identical outcomes on 48 to 99 of each level's
+  100. They played the same game after, the mean times to clear within 4% (KS p ≥ 0.89), and they cost the same per tick
+  (0.96 to 1.07).
+- *The one need on the read's side.* (h/v)³ is the mass ratio only for balls of one material. A small ball given a big
+  ball's mass parts from the textbook by exactly 2/1.343 until its mass is carried in, an amount the read does not hold
+  and the DHV has by declaration (§13.2).
+
+It is POL's first run again, on the engine as it now is and on the most varied table it plays, and a reproduction.
+Nothing in it says the SHV is the better engine for a game (R1627). [simulation: TTC]
+
 **Three engines, one top.** Written as ratios, an engine's amounts stand one above another, each constant a ratio of the
 one above it, a/b · b/c = a/c, up to one amount at the top; call that its tower. Froude scaling (lengths ×4, times and
 speeds ×2, gravity kept) asks where an engine's units enter. Once every amount is scaled as its dimension asks, the game
@@ -3150,7 +3196,7 @@ that have a pure series to χ² 36.0 on 35 and 39.5 on 40; the second is 92.6 on
   foretold, perhaps because the loop's wander reaches the band before its mean path does. In the same first run the
   turn's score with a falling step failed by its first step, which carries the scale H₀ to x₁²/H₀, x₁ the first amount
   to arrive: a jump that a bounded score cannot undo. Started smaller, in the second run, it held.
-- **The chord's root in space** (OCT; §12.3). Laid on the chord in space, h + v + v₂ = 1, the even weight was predicted
+- **The chord's root in space** (OCT; §12.4). Laid on the chord in space, h + v + v₂ = 1, the even weight was predicted
   to cost a square root at every point where it is worked out, whatever is summed. It costs one for the total and for
   whatever is of even degree in the direction's components. What is of odd degree brings its own power of the distance,
   and the root clears (worked out after the run). The rest held: the half-slope chart is space's root-free one.
@@ -3168,289 +3214,249 @@ with the run that replaced it where there is one.
 
 It changes no physics. It sorts, and the sort gives four working rules.
 
-- **A ratio unmoved by scaling is a read, held by one standpoint or, as an extent, by two together; a count unmoved
-  by scaling is a description laid over things; anything that moves
-  is an amount or a write, and something was carried in.** Name the
-  bridge each time: a speed, a rest frequency, a baseline, a kind, a clock.
-- **Read the median where a turn is named; average only amounts.** A Cauchy-type quantity is a direction where a turn
-  that lays it can be named apart from the law's shape. There the median and quartiles are its statistics, and averaging
-  gains nothing (a galaxy's ellipticity, ground motion; the inverted parallax). A fat tail alone is no evidence of a turn.
+- **What no change of units moves can be a read; what one moves is an amount, and something was carried in.** The change
+  is of each base unit by a factor of its own (R1902). The test is needed and is not enough (§1.2): a count laid over
+  things passes it, and an extent, which two standpoints hold together, and π, which is none of these. Name the bridge
+  each time: a speed, a rest frequency, a baseline, a kind, a clock.
+- **Take the median of a ratio whose tail falls as 1/s², and average only what has a mean.** The ratio of two sizes with
+  nothing to keep the lower one from nought has no mean, whether a turn laid it or not: the ratio of an ellipticity's
+  two components, of two detectors' strains, of a baseline to a noisy parallax once its error is as large as itself.
+  There the median and the quartiles are its statistics, and averaging gains nothing. Call it a direction only where a
+  turn that lays it can be named apart from the curve's shape. A fat tail alone is no evidence of a turn.
 - **Separate what the observer brings from what arrives.** The second test splits a formula into the directions' part
   and the paint's (aberration from Doppler; the dipole's 2 from x(1 + α); Berry's geometric phase from the dynamical).
-  The directions' part must be the same whatever is counted; where it is not, part of the effect belongs to what arrives.
+  The directions' part must be the same whatever is counted; where it is not, part of the effect belongs to what
+  arrives.
 - **Joining gives extents, orders or maps.** What no single read carries and the joining of reads does belongs to the
   join: a depth from two standpoints is an extent (a gap in space); which read came first is an order; a rotation left
-  by two boosts is a map between the looks, with no gap. None of these is moved by scaling. What is written in a
-  joining (the working wording, provisional, R1713) is the thing that kept the earlier look and the step taken, where
-  one standpoint moved, and the amount, once a unit is carried in, is bookkeeping about them. (D7 of the old *Reads
-  and Writes*, `papers/archive/rw/readers-and-writers-record-2.md`; how a duration from two moments is to be classed
-  is left open there.)
+  by two boosts is a map between the looks, with no gap. None of these is moved by a change of units. What is kept in
+  the world of such a joining is a write (R1746): the thing that kept the earlier look and the step taken, where one
+  standpoint moved. The amount, once a unit is carried in, is bookkeeping about it. How a duration from two moments is
+  to be classed is open.
 
 ### 12.2 Open
 
-- **Which of physics' constants belong to a vantage.** Constants look to be of three kinds. Some join two units: c, k_B,
-  h and G have numbers that turn on the units chosen. A read of how a and b stand meets none of them; the dual vantage
-  gives sizes, and needs them as bridges. That is of the number alone: that there is one top speed is a fact of the
-  world, and no vantage accounts for it. Some carry a 2π or a 4π that comes of counting against a declared whole: ħ is
-  h/2π, h going with cycles counted and ħ with the angle; the 4π of Gauss's 4πGM is all the directions against the whole
-  round (R1917), and Newton's law has none; h/e² and 2e/h have none. The rest are pure numbers, as the fine-structure
-  constant and the proton–electron mass ratio are. They are the same in both vantages, and neither gives them (*Reads
-  and Writes* §14, "One top"; R1451). The first kind is dimensional analysis, and classical; what might be ours is
-  putting the first two down to one cause, the declared length and the declared whole. Open: whether every constant is
-  of one of the three. Sort a published list by a rule written before it. The idea fails if a π is found with no
-  declared whole behind it, or a constant that is of none of the three. An earlier blind test nearby, of whether writing
-  Ω for π/2 helps where a quarter turn is taken, was void by its own condition, and what it gave did not support it
-  (OMP, R917). Nothing has been sorted yet.
-- **The contrast against the slits' shares.** A double slit with one slit partly covered, recorded photon by photon with
-  the shares measured, should lose contrast as sech of the logarithm of the amplitudes' ratio, the same at k and 1/k. The
-  duality relation is long tested; what would be the sort's is reading it as a ratio.
-- **Ratio or angle, in a measured observer.** x/ẋ gives time to contact at every distance; θ/θ̇ overstates it by π/2 at
-  the corner. Responses to looming that run on to large visual angles would tell which an animal uses there.
-- **A calibration as one shift.** A published parallax zero-point should appear as one common factor across a
-  catalogue's distances, not shrinking with the number of stars (§7.3).
-- **Why the counts give 1.2** (§6.3): a bright all-sky Gaia sample with extinctions, its slope by height above the plane.
-- **A test for convention.** The scale test is one change applied to the whole world. Generalised, it says: a thing is a
-  convention only if changing it leaves every reading of every arrival unchanged. In a world with a medium at rest the
-  frame and the simultaneity of distant events would fail that test and be measured; in a world without one they pass.
-  Stated before any run, it could be put to real data where a convention is in question (a parallax zero-point; the
-  epoch of a clock).
-- **Stacking on measured data** (§2, R1573). The stage's second route has a case's widths stack as lengths.
-  Independent fadings of one line, its natural width and a collisional one, should add in the Lorentzian's width,
-  while the spreads of the atoms' velocities add as squares in the Gaussian laid over it; and a pull measured at two
-  heights should carry from the lower to the upper by a kernel in the stage's form at the difference of the heights,
-  with nothing fitted. The first has now been put to measured data (VGT, `plans/vgt-plan.md`; predictions committed
-  before the data): on five CO₂ lines near 1.6 µm measured by cavity ring-down at five pressures and three
-  temperatures (Mondelain et al. 2022, Zenodo 7685149), the Lorentzian width is a straight line in pressure through
-  the origin (intercepts within 0.0002 cm⁻¹, every point within 1.2%), as the stacking of independent fadings says.
-  The Gaussian laid over it does not stay apart at its thermal width: a free fit puts it 11–17% below the Doppler
-  width at 50–100 Torr and at zero from 500 Torr, the collisions narrowing it too (Dicke narrowing and speed
-  dependence, which the data's own paper fits), so the prediction of a separate Doppler layer was killed in its
-  letter. Run 2 found the boundary from the other side, on CO Fourier-transform spectra at 0.2 to 1001 mbar (ESA
-  SEOM-IAS, Zenodo 1009122), the instrument's line shape included: at 0.2 mbar of pure CO the free Gaussian is the
-  thermal Doppler width to 0.4% on six lines, a separate layer; in air it is 5% narrower at 30 mbar, 15% at 100, and
-  not separable from a few hundred. With a narrowing term (a Rautian profile) the Lorentzian widths stack linearly in
-  pressure through the origin across the range (within 3.5%); with the Doppler layer held fixed they miss the line by
-  7–9% at 30 mbar, where the narrowing goes into the Lorentzian (that prediction killed). Run 3 took the Doppler layer
-  to two temperatures, on CH₄ spectra from the same instrument at 0.17 mbar, 295.9 K and 198.2 K (lines chosen from
-  the dataset's line list by a rule written first): the Gaussian's width falls between them as √(T₁/T₂) = 0.818 on all
-  eight lines, within 0.8% on seven and 1.5% on the eighth, within 0.53% on the six clean ones: Maxwell's velocity
-  spread seen along the line, reproduced with nothing fitted to the temperature. The prediction that each width is
-  within 3% of its thermal value was killed by two lines, one with an unmodelled neighbour of half its strength inside
-  the fitting window (the isolation rule looked nearer than the window), one saturated at 198 K; the prediction across
-  absorbing paths could not be tested, every line being saturated in the longer paths. Run 4 chose the lines again by
-  a rule matched to the window, their depths predicted from the list so none is saturated (new predictions, run 3's
-  kills standing): on eight new lines every Gaussian is the thermal width within 0.75% at both temperatures, the ratio
-  is 0.818 within 0.7% on all eight, and on the one line the rules left for it the width stays within 0.8% across
-  absorbing paths from 14.6 to 168 m. The pull at two heights has now been put to data too (GRH, `plans/grh-plan.md`;
-  predictions committed before the fetch): NGS's surface gravity over Colorado (59,303 points), carried by the stage's
-  law on a plane, the two-dimensional Cauchy at the scale of the heights' difference, to GRAV-D's flight at 5.2–7.9
-  km, follows the measured field (spread 30 mGal) with correlation 0.967 and 8.1 mGal RMS, nothing fitted. It beats no
-  carrying (12.8), a light-tailed Gaussian of the same half-width (11.1), and the same law at half or twice the
-  heights' difference (9.2, 9.4). The accuracy predicted, 6 mGal, was not reached (that prediction killed): no global
-  model, no terrain correction and a planar kernel were used. Run 2 put the omissions back (remove–compute–restore: a
-  global model to degree 200 and the residual terrain's pull removed at the surface and restored at the flight): RMS
-  4.6 mGal, correlation 0.994, the law at the heights' difference still best against no carrying (6.2), the Gaussian
-  (5.7) and half or twice the difference (5.0, 4.9). The 4 mGal predicted was not reached (killed). The model added
-  little (8.1 to 8.0); the terrain's own pull, which the plane law cannot carry, was run 1's miss.
-- **The cycle without a shared tick, for later consideration** (RWC run 3, R1464; [exact], not counted as support;
-  `plans/rwc-plan.md`, `runs/rwc/rwc3.mjs`). RWC's runs 1–2 keep momentum and angular momentum exactly, but they step
-  every body on one tick and take each pull from the partner's present place, both the DHV's. Run 3 took them away one
-  at a time on two bodies. Taken late (the partner's place a light time back), angular momentum grows by
-  4π(μ/M)(v_rel/c) an orbit, secularly (Laplace's 1805 result), and momentum breaks at first order for unequal masses or
-  a drifting pair, the net force (Gm₁m₂/(r²c))·[3(r̂·(v₁ + v₂))r̂ − (v₁ + v₂)]. Aimed where the partner is carried by
-  its velocity, the losses fall to third order (angular momentum, (π/3)(v_rel/c)³ for equal masses) and second or third
-  (momentum, ((m₂ − m₁)/M)(v_rel/c)² for unequal masses), as a moving source's field carries them (MVM; Carlip 2000 for
-  general relativity). A clock per body keeps both laws only when the kicks are paired, and paired the pair's ticks are
-  a shared clock again; the energy band survived a never-repeating schedule. Every number is classical. What it says
-  about the world-of-cycles hypothesis, read plainly: the cycle's exact laws, as RWC has them, belong to the present
-  read and a common time, so a cycle of late reads with no common time does not yet keep them; whether a read carrying
-  more (the acceleration, or EIH's velocity terms) or something in the space between closes the budget is open. *Reads
-  and Writes* §15 carries the short form. Darwin's and EIH's direct interactions keep momentum to first post-Newtonian
-  order at equal coordinate times, and Wheeler–Feynman's with advanced reads, so a field is not shown to be needed. Run
-  4 (R1466) gave three bodies on the figure-eight, equal masses chasing one another round one path (Chenciner and
-  Montgomery 2000), a clock per pair, never ticking together: momentum and angular momentum stay exact, and the energy
-  keeps a first-order band once the steps are fine, but every impulse is still taken with all bodies drifted to one
-  moment, and unequal clocks broke the orbit at steps a shared tick survives.
+- **Which of physics' constants belong to a vantage.** Two questions can be put to each. Does its number turn on the
+  units? Then it is an amount: a thing's own size, as the electron's mass and the Bohr radius are, or a join between
+  units, as c, k_B, h and G are. The dual vantage, which gives sizes, needs it; a read of how a and b stand meets
+  neither. That is of the number alone: that there is one top speed is a fact of the world, and no vantage accounts for
+  it. Does it carry a 2π or a 4π that comes of counting against a declared whole? ħ does, being h/2π, h going with
+  cycles counted and ħ with the angle; so does the 4π of Gauss's 4πGM, which is all the directions against the whole
+  round (R1917), where Newton's law has none. h/e² and 2e/h turn on the units and carry none. Those with neither, as the
+  fine-structure constant and the proton–electron mass ratio, are the same in both vantages, and neither gives them
+  (*Reads and Writes* §14, "One top"; R1451). The first question is dimensional analysis, and classical; what might be
+  ours is putting both answers down to what the dual vantage declares, the length and the whole. Open: whether every
+  constant sorts so. Sort a published list by a rule written before it. The idea fails if a π is found with no total
+  behind it that can be named. An earlier blind test nearby, of whether writing Ω for π/2 helps where a quarter turn is
+  taken, was void by its own condition, and what it gave did not support it (OMP, R917). Nothing has been sorted yet.
+- **The duality relation with photons, at unequal shares.** The contrast as sech of the logarithm of the amplitudes'
+  ratio, the same at k and 1/k, is in print and holds for neutrons (§8.2). A double slit recorded photon by photon, one
+  slit behind an attenuator and the shares measured with the fringe, would try it on light.
+- **A calibration as one shift.** An error in the one length carried in is one common factor on every distance, and more
+  stars do not average it down (§7.3). A parallax zero-point is another thing: one amount added to every parallax, so
+  that its factor grows with distance. Telling the two apart on one catalogue is not tried here.
+- **Why the counts give 1.2** (§6.3). Hipparcos's stars grow in number as flux to the −1.2, in the plane and toward the
+  poles alike, where an even spread gives −1.5. A bright all-sky Gaia sample with extinctions, its slope taken by height
+  above the plane, could tell the thin layer from the dust.
+- **A test for convention.** The change of units is one change applied to the whole world. Generalised, it says: a thing
+  is a convention only if changing it leaves every reading of every arrival unchanged. In a world with a medium at rest
+  the frame and the simultaneity of distant events would fail that test and be measured; in a world without one they
+  pass. Stated before any run, it could be put to real data where a convention is in question, as the epoch of a clock
+  is.
+- **A cycle with no common time.** The read–write cycle's exact laws belong to the present read and a common time
+  (§6.4.1). Whether a cycle of late reads with no common time can keep them, by carrying more or by something in the
+  space between, is open.
 
 ### 12.3 Five reproductions, read together [data]
 
-R1598 states what a reproduction is (called the thesis then; since R1816 the way the ground is checked): results known
-beforehand from the dual hemispherical vantage (DHV) got again by the single hemispherical vantage's (SHV's) math, from
-one standpoint, slopes and the even turn, with no V; new results are the stretch goal. Five tests run in the first two
-weeks of December do this on measured data, each with its predictions committed before the data were opened and nothing
-fitted. For each: the result the DHV already has, the SHV's route to it, what was checked, and what was killed.
+Five tests on measured data get, by the single vantage's (SHV's) route, from one standpoint, in slopes and by the even
+turn, a result that the dual vantage (DHV) had already. Each had its predictions committed before the data were opened,
+and no constant of a prediction was fitted. A reproduction checks that the premises and the words carry the result
+(R1598, R1816). It is no evidence about the world, and the five are no evidence for the stage, which is a premise
+(R1695; *Reads and Writes* §12): they show how each play paints. Several could hardly have failed. The kernel that
+carries a pull up is Poisson's, on either route; a turn without normality is Arnold and Brockett's theorem; the
+quartiles of two detectors' ratio follow from the ratio of normals; and the shares over even foci come out whatever the
+sky. For each: the result known beforehand, the SHV's route to it, what was checked, and what was killed.
 
 | test | the DHV's result, known beforehand | the SHV's route | checked on data | killed |
 | --- | --- | --- | --- | --- |
-| FWD (§9) | the ratio of two independent normals is Cauchy; of two χ²₂ totals, F(2, 2) | not a direction: two buckets (R1692), whose paint, two centred normals of equal spread, falls as the even turn's numbers do, quartiles tan(π/8), tan(3π/8) and curvature −½ per ln s; a split of two totals gives the sum share's, 1/3, 3 and −¼ | LIGO, two segments: \|L1/H1\| quartiles within 0.6% of the turn's, curvature −0.486 and −0.466; P within 1.7% of the sum share's, −0.243 and −0.236 | none |
-| ISO (§9) | Maxwell's theorem: an isotropic pair with independent parts is normal; and any scale mixture of elliptically symmetric vectors has Cauchy component ratios (Arnold and Brockett 1992) | the turn needs only a pair even over the facings, normal or not | KiDS-450, five patches, about three million galaxies: quartiles within 0.6% of the turn's, curvature −0.50 to −0.53; the shuffle, keeping each part and making them independent, moves 4.0–5.8% toward the sum share | e₁ far from normal (it is within 0.014); SDSS's premise (its angles are not uniform) |
-| GSC (§9) | an even sky's gnomonic slopes are the bivariate Cauchy; star counts rise toward the Galactic plane (Bahcall and Soneira 1980) | the flashlight's share, 1/3 in the near square, is what any sky gives averaged over even foci and turns, by construction; one focus shows the paint | Gaia DR3, 168,766 stars to G 8.95, 4,000 foci: pooled shares within 0.23% of the stage's and the quartiles within 0.42%; per focus 54 times the even sky's spread; near disc 0.366 at \|b\| < 10°, 0.180 beyond 60° | none |
-| VGT (§12.2) | collisional broadening is Lorentzian and linear in pressure; the Voigt lays a Doppler Gaussian over it; Dicke narrowing | the stage is the one fair weight closed under adding scales, so independent fadings stack linearly in width | CO₂ (CRDS, five lines, three temperatures) and CO (FTS, six lines): Lorentzian widths linear through the origin (1.2%; 3.5% with a narrowing term); the Gaussian the thermal Doppler width to 0.4% at 0.2 mbar; CH₄ (FTS, 296 and 198 K): the width within 0.75% of thermal on eight lines and going as √T within 0.7% | the Doppler layer kept apart at 50–100 Torr; at 30 mbar of air with the layer held fixed |
-| GRH (§12.2) | upward continuation by Poisson's integral, a harmonic field's boundary value problem | the kernel Δz dA/(2π r³) is dΩ/2π: the even weight over the hemisphere of directions below the flight point, the stage laid on a plane at the heights' difference | NGS surface gravity to GRAV-D's flight (5.2–7.9 km): 8.1 mGal plain, 4.6 mGal with model and terrain removed and restored, correlation 0.994; Δz beats 0.5 Δz and 2 Δz, the Cauchy beats a Gaussian of the same half-width | the accuracy bounds, 6 and 4 mGal |
+| FWD (§9) | the ratio of two independent normals is Cauchy; of two χ²₂ totals, F(2, 2) | not a direction: two buckets (R1692), whose paint, two centred normals of equal spread, falls as the even turn's numbers do, quartiles tan(π/8), tan(3π/8) and curvature −½ per ln s (the x² term over the height); a split of two totals gives the sum share's, 1/3, 3 and −¼ | LIGO, two segments: \|L1/H1\| quartiles within 0.6% of the turn's, curvature −0.486 and −0.466; P within 1.7% of the sum share's, −0.243 and −0.236 | none |
+| ISO (§9) | Maxwell's theorem: an isotropic pair with independent parts is normal; and any scale mixture of elliptically symmetric vectors has Cauchy component ratios (Arnold and Brockett 1992) | the turn needs only a pair even over the directions, normal or not | KiDS-450, five patches, about three million galaxies: quartiles within 0.6% of the turn's, curvature −0.50 to −0.53; the shuffle, keeping each part and making them independent, moves 4.0–5.8% toward the sum share | e₁ far from normal (it is within 0.014); SDSS's premise (its angles are not uniform), and with it its curvature |
+| GSC (§9) | an even sky's gnomonic slopes are the bivariate Cauchy; star counts rise toward the Galactic plane (Bahcall and Soneira 1980) | the flashlight's share, 1/3 in the near square, is what any sky gives averaged over even foci and turns, by construction; one focus shows the paint | Gaia DR3, 168,766 stars to G 8.95, 4,000 foci: pooled shares within 0.25% of the stage's and the quartiles within 0.42%; per focus 54 times the even sky's spread; near disc 0.366 at \|b\| < 10°, 0.180 beyond 60° | none |
+| VGT | collisional broadening is Lorentzian and linear in pressure; the Voigt lays a Doppler Gaussian over it; Dicke narrowing | the stage's widths add as they are, where the Gaussian's add as squares, so independent fadings stack linearly in width | CO₂ (CRDS, five lines, five temperatures) and CO (FTS, six lines): Lorentzian widths linear through the origin (1.2% at 295 K, the Gaussian held at its thermal width; 3.5% on CO with a narrowing term); the Gaussian the thermal Doppler width to 0.4% at 0.2 mbar; CH₄ (FTS, 296 and 198 K): the width within 0.75% of thermal on eight lines and going as √T within 0.7% | the Doppler layer kept apart at 50 Torr; that the layered fit beats a plain Lorentzian at every pressure; the straight line at 30 mbar of air with the layer held; the third run's 3% on two lines |
+| GRH | upward continuation by Poisson's integral, a harmonic field's boundary value problem | the kernel Δz dA/(2π r³) is dΩ/2π: the even weight over the hemisphere of directions below the flight point, the stage laid on a plane at the heights' difference | NGS surface gravity to GRAV-D's flight (5.2–7.9 km): 8.1 mGal plain, 4.6 mGal with model and terrain removed and restored, correlation 0.994; Δz beats 0.5 Δz and 2 Δz by RMS, the Cauchy beats a Gaussian of the same half-width | the accuracy bounds, 6 and 4 mGal |
 
-Read together. These runs show how each play paints. The stage is a premise, and none of them is evidence for it
-(R1695; *Reads and Writes* §12). Paint in the stage's form turned up in three roles on four unrelated kinds of
-instrument: as the law of a direction taken from two parts (ISO) and of a ratio of two buckets (FWD), as the profile
-whose widths add (VGT), and as the kernel that carries a pull across a height (GRH). The fifth, GSC, meets the stage's
-shares by construction once foci and turns are averaged, and its own finding is the paint at one focus. Two of the
-roles are one property seen twice: a Cauchy carried over a Cauchy is a Cauchy at the summed scale, so widths stack and
-two carries of Δz₁ and Δz₂ are one of Δz₁ + Δz₂. The SHV's route rests on directions counted evenly from one
-standpoint, with no normality for the turn (ISO's shuffle separates the two), no collision model for the linear
-stacking and no Laplace equation for the carrying; the DHV's route rests on those. Both give the same numbers. What
-the SHV adds is the reading that these are one law in three roles, and a check (the heights' own difference is the
-best scale, the heavy tail beats a light one of the same width) that a fit of the kernel's shape would not give.
+**Line widths** (VGT, `plans/vgt-plan.md`). Independent fadings of one line should add in the Lorentzian's width, while
+the spreads of the atoms' velocities add as squares in the Gaussian laid over it (§2, R1573). It was put to four sets of
+spectra.
 
-What was killed was mostly the precision promised (6 and 4 mGal), once a guess about the paint (KiDS's e₁ predicted
-far from normal, found within 0.014 of it), and once the physics: the Doppler Gaussian does not stay a separate layer
-once collisions are many. That is the clearest boundary found. The stage's form covers the collisional part cleanly;
-the thermal spread is a different law and joins it as a separate layer only below a few tens of millibars. None of the
-five is a new result: each number was in the DHV literature before the run. The places R1598 named where one might be
-found were searched and found stated (R1598's notes), and new results are not hunted here (R1599).
+- *Carbon dioxide.* On five CO₂ lines near 1.6 µm, by cavity ring-down at five pressures and five temperatures
+  (Mondelain et al. 2022; Zenodo 7685149), the Lorentzian's width is a straight line in pressure through the origin: at
+  295 K within 1.2% at every point, at the other four within 1.5%, the intercepts within 0.00025 cm⁻¹. That is from a
+  fit with the Gaussian held at its thermal width, and that fit fails as collisions grow: it was to beat a plain
+  Lorentzian at every pressure, and from 250 Torr the plain one does better on 70 of 75 recordings (killed on every
+  line). Set free, the Gaussian is 10 to 20% below its thermal width at 50 and 100 Torr. From 500 Torr it goes to nought
+  on four lines, and on the fifth stays at about half to two thirds of it, for longest where it is warmest. So the
+  separate Doppler layer was killed: the collisions narrow it (Dicke narrowing and the speed dependence, which the
+  data's own paper fits). The natural width is far below what these data tell, so they show one cause growing with
+  pressure, and not two fadings adding.
+- *Carbon monoxide*, by Fourier transform at 0.2 to 1001 mbar (ESA SEOM-IAS, Zenodo 1009122), the instrument's line
+  shape included. At 0.2 mbar of the pure gas the free Gaussian is the thermal one to 0.4% on six lines, a layer of its
+  own. In air it is 5% narrower at 30 mbar, 15% at 100, and not separable from a few hundred. With a narrowing term (a
+  Rautian profile) the Lorentzian's widths go as pressure within 3.5%, though at 303 and 1001 mbar that term ran to the
+  script's bound and is not determined. With the Gaussian held they miss the line by 7 to 9% at 30 mbar, where the
+  narrowing goes into the Lorentzian (killed).
+- *Methane at two temperatures*, 295.9 and 198.2 K, at 0.17 mbar on the same instrument, the lines chosen from the
+  dataset's own list by a rule written first. The Gaussian's width falls between them as √(T₁/T₂) = 0.818, within 0.8%
+  on seven of eight lines and 1.5% on the eighth: Maxwell's spread of velocities along the line, nothing fitted to the
+  temperature. That each width is within 3% of its thermal value was killed by two lines, one with an unmodelled
+  neighbour of half its strength inside the fitting window, one saturated at 198 K. The prediction across absorbing
+  paths could not be tested, every line being saturated in the longer ones.
+- *Methane, the lines chosen again*, by a rule matched to the window and with none saturated, as new predictions. On
+  eight new lines every Gaussian is the thermal width within 0.75% at both temperatures, and the ratio is 0.818 within
+  0.7%. On the one line that the rules left for it, the width stays within 0.8% over absorbing paths from 14.6 to 168 m.
 
-**How much the five persuade (9 December 2026).** Plainly: they show the SHV's math is consistent with known physics
-in five unrelated fields, on published measurements, with every prediction written first and its kills kept. That
-breadth and that record are the strength. They do not yet show the SHV's math doing work the DHV's does not, for three
-reasons.
-- *Several agree by construction.* GRH's kernel is Poisson's kernel for the half-space; the geodesists' upward
-  continuation already is the stage laid on a plane, so the run checks the data against a formula both routes share.
-  ISO's turn without normality is Arnold and Brockett's theorem of 1992. FWD's quartiles follow from the ratio of
-  normals. GSC's pooled shares follow from averaging over even foci and turns. Where the two routes are one formula,
-  agreement shows consistency, not that the reading adds anything.
-- *VGT's later runs rest least on the SHV.* The Doppler width (runs 2–4) is Maxwell's formula and the fit a standard
-  Voigt; what is the SHV's is the reading, the widths stacking and the Gaussian a separate layer where collisions are
-  few, and that reading was tested only in run 1 and run 2, where it held below a few tens of millibars and was killed
-  above. Runs 3 and 4 confirm the instrument and the physics as the literature already has them.
-- *The precision promised mostly failed.* What held was the direction of each effect and the shape of each law; the
-  accuracies (6 and 4 mGal, the 30 mbar line, run 3's 3%) were killed more often than not.
+**A pull at two heights** (GRH, `plans/grh-plan.md`). A pull measured near the ground should carry to a height by a
+kernel in the stage's form, the two-dimensional Cauchy at the difference of the heights, nothing fitted. From the
+National Geodetic Survey's surface gravity over Colorado (59,303 points) it was carried to the GRAV-D survey's flight at
+5.2 to 7.9 km, where the field's spread is 30 mGal. No measurement fell in 78% of the grid's cells, which were filled
+from their neighbours, and a mean difference of about 5 mGal was taken out before comparing. The carried pull follows
+the measured one with correlation 0.967 and 8.1 mGal RMS. It beats no carrying (12.8), a Gaussian of the same half-width
+(11.1), and the same law at half and at twice the difference (9.2 and 9.4), the only other scales tried; by correlation
+twice the difference does a little better (0.973). The accuracy promised, 6 mGal, was missed (killed): there was no
+global model, no terrain correction, and the kernel was planar.
 
-What would make the case to a reader not already inclined to it is one of two kinds of test, neither yet run: a place
-where the SHV's math and an obvious DHV alternative give different numbers and the data choose; or, by R918, a known
-result the SHV's route makes measurably simpler to derive or check (fewer assumptions, fewer parameters, one formula
-where the DHV needs several), which can be shown on paper. The two checks GRH has that a fit of the kernel's shape would
-not (the heights' own difference the best scale, the heavy tail beating a light one of the same width) are the nearest
-thing so far to the first kind, and both are already implied by Poisson's kernel.
+A second run put the omissions back: a global model to degree 200 and the residual terrain's pull, removed at the
+surface and restored at the flight. It gave 4.6 mGal and correlation 0.994, the law at the heights' difference still the
+best, against no carrying (6.2), the Gaussian (5.7), and half and twice the difference (5.0 and 4.9). The 4 mGal
+promised was missed too (killed). The model added little (8.1 to 8.0). What the first run had missed was the terrain's
+own pull, whose field is not harmonic between the points and the flight, and which the plane's law cannot carry.
 
-The second kind was then tried on three of the results above (DRV, `plans/drv-plan.md`; the targets, the counting rule
-and the predictions committed before the derivations were written; every identity checked exactly or to 10⁻¹², all
-ten ok). Counting premises and steps, with lemmas' own steps included: widths add (A), equal, the SHV's relay being the
-characteristic-function route with z = m + iγ; carrying up composes (B), longer, 7 steps against 4, because the even
-count from one standpoint gives the kernel at one height without a transform but composing needs the field above each
-higher plane to be a sheet's on it, which from the physics is Green's equivalent-layer theorem (straight rays scale, they
-do not compose); a ratio of normals is Cauchy (C), equal, the polar proof with the arc charted by slope. On these three
-the SHV's routes are not simpler to derive. That the framing is simpler to read, one law in three roles, is a reading
-and was not what was counted. [exact: DRV]
+**What they show.** Paint in the stage's form turned up in three roles on four unrelated kinds of instrument: as the law
+of a direction taken from two parts (ISO) and of a ratio of two buckets (FWD), as the profile whose widths add (VGT),
+and as the kernel that carries a pull across a height (GRH). The fifth, GSC, meets the stage's shares by construction,
+and its own finding is the paint at one focus. Two of the roles are one property seen twice: a Cauchy carried over a
+Cauchy is a Cauchy at the summed scale, so widths stack, and two carries of Δz₁ and Δz₂ are one of Δz₁ + Δz₂. That they
+are one law in three roles is a reading, and it is what the SHV's route adds.
 
-For the first kind the corpus was then searched (DIF, `plans/dif-plan.md`; the classes and predictions committed first):
-the 49 tagged passages of this paper, classed by two agents who saw only the passages and the classes, every one
-that could differ read again against its plan. None gives a live number the textbook does not: 39 are the textbook's
-formula by construction, 7 a reading of the textbook's or the data's numbers, 2 mathematics only, and one, the
-read–write cycle's late and aimed reads (§6.4.1), gave numbers Newton and general relativity do not and was killed by
-the binary pulsars and Mercury, leaving a tick that only data bound. So on this paper as it stands the first kind of
-test has no candidate: the framing is a reformulation, and its evidence is reproduction. [exact: DRV, DIF]
+What each route rests on is nearly the same. The even count from one standpoint gives the kernel's form with no Laplace
+equation; that the kernel carries the field needs the field harmonic between the two heights, on either route. That
+independent fadings' widths add needs no model of a collision; that a width goes as pressure does, on either. The one
+premise the SHV's route is without is normality for the turn, which ISO's shuffle separates.
 
-What kind of reformulation (R1600): the π-free version of geometry, carried into physics by the Cauchy reimagined. A
-π-free geometry is already in print, Wildberger's rational trigonometry (2005), whose spread and cross are a direction's two
-squared shares (*Reads and Writes* §16); it has no even weight on directions, so it cannot say how an even spread lands.
-The textbook has that weight, the Cauchy, only as a probability law normalized by 1/π and used through its total. The
-SHV holds it as the stage, the heat 1/(1 + s²) with no constant, read whole from one standpoint, and lets π in only
-where a total or a V is declared. Since it changes no number, what can be tested is that claim itself: that each
-result holds without π, or takes π from a declaration that can be named (PIT, `plans/pit-plan.md`). On the 39 results
-that are the textbook's by construction, two agents traced every π: 10 results hold none, 10 only totals, and no π
-comes from the geometry or the heat itself; the rest take π from a declared V, nearly always a period in radians (14),
-or a convention, ħ or a rationalized 4π (7). The prediction that every total is the stage's own was killed: three π
-are totals of laws laid over the stage, the Gaussian's √π in a walker's passage times and the faced law's π
-(Lambert's, Born's). [exact: PIT]
+Most of the accuracies promised held: 19 of 26, counted by hand from the plans. Those that failed are the carried pull's
+two, 6 and 4 mGal; the free Gaussian at 50 Torr; the line at 30 mbar with the Gaussian held; two lines of the first
+methane run; and the curvature on SDSS, whose premise had failed. A guess about the paint failed once: KiDS's e₁ was
+predicted far from normal and is within 0.014 of it. And one failure taught physics: the thermal Gaussian is a layer of
+its own at 0.2 mbar, is 5% narrow by 30, and cannot be told apart from a few hundred.
+
+### 12.4 What kind of reformulation it is [exact, data]
+
+Two things can be asked of a reformulation. *Does its route give a different number anywhere?* A different number for
+the same question, from the same premises, would put the method in question first, and not the physics (R1928, §13.1).
+None was found (DIF, `plans/dif-plan.md`, the classes and predictions committed first). Of the 49 tagged passages that
+this paper had on 9 December 2026, two agents who saw only the passages and the classes put 39 with the textbook's own
+formula, 7 with a reading of the textbook's or the data's numbers and 2 with mathematics. One, the read–write cycle's
+late and aimed reads (§6.4.1), gave numbers that Newton and general relativity do not, and measured orbits killed it;
+what they leave is a limit on any even tick that a law of motion might be given. The paper has 102 such passages now,
+and those added since have not been sorted. None of the five results above is new either: each number was in print
+before its run. [exact: DIF]
+
+*Is its route simpler?* Three of the results above were derived by both routes, the targets, the counting rule and the
+predictions committed before the derivations were written, and every identity checked exactly or to 10⁻¹² (DRV,
+`plans/drv-plan.md`). Counting premises and steps, with lemmas' own steps included: widths add (A), equal, the SHV's
+relay being the characteristic-function route with z = m + iγ; carrying up composes (B), longer, 7 steps against 4,
+because the even count from one standpoint gives the kernel at one height without a transform but composing needs the
+field above each higher plane to be a sheet's on it, which from the physics is Green's equivalent-layer theorem
+(straight rays scale, they do not compose); a ratio of normals is Cauchy (C), equal, the polar proof with the arc
+charted by slope. On these three the SHV's routes are not simpler to derive. That the framing is simpler to read, one
+law in three roles, is a reading and was not what was counted. [exact: DRV]
+
+It is the π-free version of geometry, carried into physics by the Cauchy reimagined. A π-free geometry is already in
+print, Wildberger's rational trigonometry (2005), whose spread and cross are a direction's two squared shares (*Reads
+and Writes* §16; R1600); it has no even weight on directions, so it cannot say how an even spread lands. The textbook
+has that weight, the Cauchy, only as a probability law normalized by 1/π and used through its total. The SHV holds it as
+the stage, the heat 1/(1 + s²) with no constant, read whole from one standpoint, and lets π in only where a total or a V
+is declared. Since it changes no number, what can be tested is that claim itself: that each result holds without π, or
+takes π from a declaration that can be named (PIT, `plans/pit-plan.md`). On the 39 results that are the textbook's by
+construction, two agents traced every π: 10 results hold none, 10 only totals, and no π comes from the geometry or the
+heat itself; the rest take π from a declared V, nearly always a period in radians (14), or a convention, ħ or a
+rationalized 4π (7). The counts overlap, since a result can hold a declared V and a convention both. The prediction that
+every total is the stage's own was killed: three π are totals of laws laid over the stage, the Gaussian's √π in a
+walker's passage times and the faced law's π (Lambert's, Born's). [exact: PIT]
 
 The reimagined Cauchy has a proof of its own with no π (R1601; RCP, `plans/rcp-plan.md`). A turn acts on slopes by
 tangent addition, s ↦ (s + a)/(1 − a·s), a rational map; 1/(1 + s²) is unmoved by every such map, as an identity of
-rational functions, and the small turn's generator 1 + s² leaves unmoved only C/(1 + s²), C free. On the plane, with
-turns written by Cayley's rational parametrization, the same steps give C(1 + s₁² + s₂²)^(−3/2). Every step leaves C
-free; only the total fixes it, 1/π on the line and 1/(2π) on the plane, and that is the one step with π. The textbook's
-proofs go through a uniform angle or Haar measure on the circle and carry π from the first step. So the π-free proof
-gives the Cauchy as the heat with no constant, and π enters when the total is taken. The measure is textbook; that its
-free constant is π's one door was searched for and not found. [exact: RCP]
+rational functions, and of the smooth densities, the small turn's generator 1 + s² leaves unmoved only C/(1 + s²), C
+free. On the plane, with turns written by Cayley's rational parametrization, the same steps give C(1 + s₁² +
+s₂²)^(−3/2). Every step leaves C free; only the total fixes it, 1/π on the line and 1/(2π) on the plane, and that is the
+one step with π. The textbook's proofs usually go through a uniform angle, or Haar measure on the circle, normalized,
+and so carry π from the first step. So the π-free proof gives the Cauchy as the heat with no constant, and π enters when
+the total is taken. The measure is textbook; that its free constant is π's one door was not found stated, in two
+searches read by their summaries. [exact: RCP]
 
 The single vantage exists as a structure of its own (R1602; SHX, `plans/shx-plan.md`). Every operation a read uses
 closes in rational or algebraic numbers with no π: turns compose by tangent addition; the exchange s ↦ 1/s keeps the
 heat, so the corner is the median with no integral; the quarter point is √2 − 1 from g_q(q) = 1; two arcs carry equal
 heat exactly when one turn carries both ends, a rational test; on the plane the share inside slope r is 1 − 1/√(1 + r²)
-and the near field is a third by an order-three rational map that keeps the weight. Only the share as a number on the
-line, arctan(b)/(π/2), needs π. The mean and the median: the DHV's mean angle on the quarter turn is π/4, whose slope is
-1, the SHV's median; the median is had without π and, drawn without π, settles as n^(−1/2), while slopes have no mean
-(∫₀^X s·f = (C/2) ln(1 + X²) for every C) and batch means drift as a logarithm. In floating point a chain of turns run
-on a held pair makes no transcendental call and is exact on integer turns while its products stay below 2⁵³; on random
-float chains it is 2 to 4 times more accurate than the angle route (the prediction of a factor within 3 was killed, the
-pair the better). The measure and the median's behaviour are textbook; that the vantage closes without its total was
-searched for and not found. [exact and float: SHX]
+and the near field is a third by an order-three rational map that keeps the weight. Only the share inside a slope that
+is given first, arctan(b)/(π/2), needs π (below). The mean and the median: the DHV's mean angle on the quarter turn is
+π/4, whose slope is 1, the SHV's median; the median is had without π and, drawn without π, settles as n^(−1/2), while
+slopes have no mean (∫₀^X s·f = (C/2) ln(1 + X²) for every C) and batch means drift as a logarithm. In floating point a
+chain of turns run on a held pair makes no transcendental call. On random float chains it is 2 to 4 times more accurate
+than the angle route, where a factor within 3 was predicted (killed, the pair the better). On chains of integer turns
+the pair was predicted exact and the angle route exact on at most 1% of them, and both were killed: the pair erred on 20
+of 597,866 turns, and the angle route ended exactly on 8.7% of the chains. The pair is exact while its products stay
+below 2⁵³, which was found after the run. The measure and the median's behaviour are textbook; that the vantage closes
+without its total was not found stated on a thin search. [exact and float: SHX]
 
-The shares are had without the total, every one (SHR, `plans/shr-plan.md`). The slopes that cut the heat map, home to
-horizon, into q equal pieces come from the integer polynomial Re (1 + i·t)^q and tangent addition, with no π: checked
-exactly for q up to 64 (cut slopes algebraic of degree up to 32), q turns by the first cut reaching the vertical, and
-each cut t_(q−k) = 1/t_k, so inversion carries the share k/q to 1 − k/q. So the rate (the heat) is rational at every
-slope, the total of a piece transcendental at every algebraic slope but home (Hermite–Lindemann), and the share
-rational exactly at the slopes the turns reach; at every nonzero rational slope but the corner the share is irrational
-(Niven; checked on 2,203 slopes). Home and the corner are the slopes where slope and share are both rational. π
-belongs to the totals and cancels from every share (R1592). The pieces are classical; the assembly is a reading.
+A share is had without π where it is a fraction named beforehand (SHR, `plans/shr-plan.md`). The slopes that cut the
+heat map, home to horizon, into q equal pieces come from the integer polynomial Re (1 + i·t)^q and tangent addition:
+checked exactly for eleven q up to 64, q turns by the first cut reaching the vertical, and each cut t_(q−k) = 1/t_k, so
+inversion carries the share k/q to 1 − k/q. The first cut is algebraic, of degree 32 at q = 64 and 60 at q = 61. Where
+the slope is given first, its share is arctan(b)/(π/2), and at every nonzero rational slope but the corner that is
+irrational (Niven; checked on 2,203 slopes): there π does not cancel. What cancels from every share is the free constant
+C (R1592). So the rate (the heat) is rational at every rational slope, the total of a piece is transcendental at every
+algebraic slope but home (Hermite–Lindemann), and the share is rational exactly at the slopes the turns reach. Home and
+the corner are the slopes where slope and share are both rational. The pieces are classical; the assembly is a reading.
 [exact: SHR]
 
 On the sphere the vantage closes the same way (SHS, `plans/shs-plan.md`). A direction is a held triple read as slopes
 (x/z, y/z); a turn is picked as its Gibbs vector g and held as the quaternion (1, g), acting by a matrix polynomial in
 its entries; turns compose rationally; every turn keeps the heat C(1 + s₁² + s₂²)^(−3/2) with its Jacobian; the share of
-a cap of slope r is 1 − 1/√(1 + r²), median √3, about any direction (Archimedes' hat-box); and two triangles of directions
-carry equal heat exactly when their Van Oosterom–Strackee pairs agree, an algebraic test. Only a share as a number of the
-hemisphere, E/(2π), needs π. Chains of float turns run on the held quaternion are about twice as accurate as angles and
-Rodrigues matrices and make no transcendental call; on integer turns they are exact while their integers fit. The line's
-coincidence of mean and median does not carry over: the hemisphere's mean polar angle is 1 radian, whose slope tan 1 =
-1.557 misses the median √3 by 10%; its mean cosine, ½, meets it. The median's spread on the sphere is algebraic, 4/√3,
-where the line's carried π. [exact and float: SHS]
+a cap of slope r is 1 − 1/√(1 + r²), median √3, about any direction (Archimedes' hat-box); and two triangles of
+directions carry equal heat exactly when their Van Oosterom–Strackee pairs agree, an algebraic test. Only the share of a
+triangle given first, E/(2π), needs π, E its excess. Chains of float turns run on the held quaternion are 1.45 to 2.12
+times as accurate as angles and Rodrigues matrices and make no transcendental call; on integer turns they are exact
+while their integers fit. The line's coincidence of mean and median does not carry over: the hemisphere's mean polar
+angle is 1 radian, whose slope tan 1 = 1.557 misses the median √3 by 10%; its mean cosine, ½, meets it. The spread of a
+sample's median is algebraic on the sphere, 4/√3 over √n, where the line's carries π; that was found after the run.
+[exact and float: SHS]
 
-The line's chord does not carry over to space as it stands (OCT, `plans/oct-plan.md`, `runs/oct/`). Projected along
-its rays, the simplex Σhᵢ = 1 in d dimensions carries the even weight (Σhᵢ²)^(−d/2) (the classical solid angle of a
+The line's chord does not carry over to space as it stands (OCT, `plans/oct-plan.md`, `runs/oct/`). Projected along its
+rays, the simplex Σhᵢ = 1 in d dimensions carries the even weight (Σhᵢ²)^(−d/2) (the classical solid angle of a
 hyperplane element, p·dA/r^d, p = 1/√d and dA = √d·dh, the √d cancelling; det(x, ∂x/∂h) = ±1 checked for d = 2 … 6):
-rational in even dimensions, a square root in odd ones, physical space among them, dh dv/(h² + v² + v₂²)^(3/2) on h +
-v + v₂ = 1. A payload of odd degree in the direction u = h/|h| clears the root: the directional element u·dΩ = h dh
+rational in even dimensions, a square root in odd ones, physical space among them, dh dv/(h² + v² + v₂²)^(3/2) on h + v
++ v₂ = 1. A payload of odd degree in the direction u = h/|h| clears the root: the directional element u·dΩ = h dh
 dv/|h|⁴ and the face flux (n·h) dh dv/|h|⁴ are rational on the simplex, the root falling on totals and even payloads.
-The root-free chart of space is the half-slope's, 4 dt₁ dt₂/(1 + t²)², the hemisphere the unit disk and the equator
-its median (the half-angle sweep); laid by radius and the azimuth's half-slope, the octant's total separates as ∫₀¹ 4r
-dr/(1 + r²)², exactly 1, times the line's total, and Archimedes' axial share, uniform, separates it the same way. So π
-is paid once in space as on the line, at the line's total. To float64 rounding the octant's total took 7 nodes a
-dimension in spherical coordinates (a transcendental call a node), 13 on the half-slope chart and 12 on Archimedes'
-share (none), 23 on the simplex (a root a node; the error falls by 0.178 a node, near the line's chord rate, 0.172).
-On 4,441 Fermi GBM burst directions, equal solid-angle slots laid with no transcendental call (Archimedes' bands and
-BIT's lay) carried log₂ K to 4·10⁻⁴ bits, and the simplex's slots cost their exact 0.036 to 0.064 bits within 0.008,
-against the line's chord 0.031. [exact and data: OCT]
-
-A collision is the textbook's impulse by the read's arithmetic too (TTC, `plans/ttc-plan.md`; 13 December 2026). The pool
-engine works each ball's push from what reaches it alone: the other's direction and v = r/d, the other's motion carried by
-v/h, the mass ratio taken as (h/v)³, all in the ball's own radii, with no frame for the table. The textbook (DHV) referee
-works one impulse J = (1 + e)·(Δu·n)·m_a m_b/(m_a + m_b) in the table's frame and shares it. Both played the games page's
-tilt table, the engine at its most crowded: up to 48 balls in two sizes, balls fixed in holes, a slope. The comparison
-ran 100 boards at each of five levels, collision by collision and game by game, with predictions written first.
-- *Run 1* compared 1.29 million collisions and killed its bound of 1e-12 relative. The 1,068 misses were of two kinds,
-  neither in the push. In 993 grazing collisions the moment of contact loses digits, by at most 2.1e-13 in speed. In
-  75 the moment of contact fell on the tick's edge, so one engine met the collision exactly and the other as an
-  overlap. That is EOS's seam, found now between the two engines: the SHV keeps its own pair together, but the
-  referee's one sum can round the other way.
-- *Run 2* wrote a bound from the rounding before the run, (1e-12 + 64ε/g²) relative, where g is the closing share along
-  the line of centres, and allowed the classing to part only within 1e-9 of the tick's edge. On fresh boards it held on
-  all 2.04 million collisions, the largest error a third of its bound; the 95 classed apart were all on the edge.
-- *Game by game,* the two played the same boards until rounding grew: identical outcomes on 48 to 99 of each level's 100.
-  They played the same game after, the mean times to clear within 4% (KS p ≥ 0.89), and they cost the same per tick
-  (0.96 to 1.07).
-- *The one need on the read's side.* (h/v)³ is the mass ratio only for balls of one material. A small ball given a big
-  ball's mass parts from the textbook by exactly 2/1.343 until its mass is carried in, an amount the read does not hold
-  and the DHV has by declaration (§13.2).
-
-It is POL run 1 again, on the engine as it now is and on the most varied table it plays, and a reproduction. Nothing in it
-says the SHV is the better engine for a game (R1627). [simulation: TTC]
+That was found and not foretold: an odd payload was predicted to keep the root (killed; §11.3). The root-free chart of
+space is the half-slope's, 4 dt₁ dt₂/(1 + t²)², the hemisphere the unit disk and the equator its median (the half-angle
+sweep); laid by radius and the azimuth's half-slope, the octant's total separates as ∫₀¹ 4r dr/(1 + r²)², exactly 1,
+times the line's total, and Archimedes' axial share, uniform, separates it the same way. So π is paid once in space as
+on the line, at the line's total. To float64 rounding the octant's total took 7 nodes a dimension in spherical
+coordinates (a transcendental call a node), 13 on the half-slope chart and 12 on Archimedes' share (none), 23 on the
+simplex (a root a node; the error falls by 0.178 a node, near the line's chord rate, 0.172). On 4,441 Fermi GBM burst
+directions, equal solid-angle slots laid with no transcendental call (Archimedes' bands and BIT's lay) carried log₂ K to
+4·10⁻⁴ bits, inside the scatter of so many directions (0.0012 bits at four slots), and the simplex's slots cost their
+exact 0.036 to 0.064 bits within 0.008, against the line's chord 0.031. [exact and data: OCT]
 
 ## 13. Where the vantages part [exact, data, simulation]
 
 The paper began by asking where the single hemispherical vantage (SHV) and the dual one (DHV) overlap: known results got
-again by the read's math, from one standpoint, slopes and the even turn, with no V (R1598; §12.3). With the numbers
-reproduced, the more telling question is where they part (R1606, R1612). The answer is mapped by what each needs (a total,
-π, a V, a record). The paper takes the SHV's side (R1625): the numbers are expected mostly to agree (R1615), so the
-argument for the SHV is in what it needs less of and where that shows as a measured win, stated at its size.
+again by the read's math, from one standpoint, slopes and the even turn, with no V (R1598; §12.3, §12.4). With the
+numbers reproduced, the more telling question is where they part (R1606, R1612). The answer is mapped by what each needs
+(a total, π, a V, a record). The paper takes the SHV's side (R1625): the numbers are expected mostly to agree (R1615),
+so the argument for the SHV is in what it needs less of and where that shows as a measured win, stated at its size.
 
 ### 13.1 Three kinds of seam
 
@@ -3856,7 +3862,7 @@ The kinds are §13.1's: N for what each route needs, Q for two questions, # for 
 
 ### 13.3 What each seam rests on
 
-*Closing without π* (SHX, SHS; §12.3's last paragraphs). On the line and the sphere every operation of a read closes
+*Closing without π* (SHX, SHS; §12.4). On the line and the sphere every operation of a read closes
 in rational or algebraic numbers; π enters only when a share is stated as an angle over the whole, which needs the
 total declared (R1603); the share itself is had without it (SHR). The DHV's angle and its mean need π from the start.
 Kind N for the operations, Q for the middles. [exact]
@@ -4436,7 +4442,6 @@ record. By section:
   weak values, `plans/wvd-plan.md`, `runs/wvd/`; the plane's two laws, `plans/pfl-plan.md`, `runs/pfl/`; Berry's phase
   as the share, `plans/bwl-plan.md`, `runs/bwl/`; Faraday rotation, `plans/frd-plan.md`, `runs/frd/`; the figures worked
   again, `runs/physics-cold/tenth.py`.
-- §12.3 and §13: the chord in space, `plans/oct-plan.md`, `runs/oct/`.
 - §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`; which even weight a measured ratio carries, `plans/fwd-plan.md`,
   `runs/fwd/`; h and v in a tide and in the pole, `plans/kdt-plan.md`, `plans/kdt2-plan.md`, `runs/kdt/`; buckets and
   one turn seen twice, `plans/bkt-plan.md`, `runs/bkt/`; ground motion, `plans/smn-plan.md`, `runs/smn/`; isotropy or
@@ -4460,9 +4465,18 @@ record. By section:
   `plans/cas-plan.md`, `runs/cas/`; the engine's rubble, `plans/rub-plan.md`, `runs/rub/`; cooling, `plans/mrb-plan.md`,
   `plans/mrb/`, `plans/haf-plan.md`, `runs/haf/`; the equation of state, `plans/eos-plan.md`, `runs/eos/`,
   `plans/evd-plan.md`, `runs/evd/`, `runs/fly/`; the face from home, `plans/cfh-plan.md`, `runs/cfh/`; the flock,
-  `plans/vsk-plan.md`, `runs/vsk/`. The data are Taylor's table and JPL's Small-Body Database.
+  `plans/vsk-plan.md`, `runs/vsk/`; two engines on one table, `plans/ttc-plan.md`, `runs/ttc/`. The data are Taylor's
+  table and JPL's Small-Body Database.
 - §11: seeds, `plans/tcf-plan.md`, `runs/tcf/`; relief, `plans/ref-plan.md`, `plans/ref/`. The others are under the
   sections they point to.
+- §12: the constants, `plans/omp-plan.md`, `runs/omp/`; the five reproductions, `plans/fwd-plan.md`,
+  `plans/iso-plan.md`, `plans/gsc-plan.md`, `plans/vgt-plan.md`, `plans/grh-plan.md`, with their `runs/`; the routes
+  counted, `plans/drv-plan.md`, `runs/drv/`; the passages sorted, `plans/dif-plan.md`, `runs/dif/`; every π traced,
+  `plans/pit-plan.md`, `runs/pit/`; the proof with no π, `plans/rcp-plan.md`, `runs/rcp/`; the line, the shares and the
+  sphere, `plans/shx-plan.md`, `plans/shr-plan.md`, `plans/shs-plan.md`, with their `runs/`; the chord in space,
+  `plans/oct-plan.md`, `runs/oct/`; the figures worked again, `runs/physics-cold/fourteenth.py`. The data are the
+  ring-down spectra of Mondelain et al. (CC BY 4.0), ESA's SEOM-IAS spectra (CC BY-SA 4.0), and the National Geodetic
+  Survey's surface and GRAV-D gravity over Colorado, with NOAA's ETOPO1.
 
 Each dataset's source, licence and checksum are in its plan; large data are not committed. The working record of all of
 it is `papers/physics.md`.
@@ -5007,6 +5021,10 @@ Mittal, V., Oayda, O. T. and Lewis, G. F. (2024). The cosmic dipole in the Quaia
 *Monthly Notices of the Royal Astronomical Society* 527, 8497–8510. (The abstract only.)
 
 Möbius, A. F. (1827). *Der barycentrische Calcul*. Leipzig: J. A. Barth.
+
+Mondelain, D., Campargue, A., Fleurbaey, H., Kassi, S. and Vasilchenko, S. (2022). CRDS measurements of air-broadened
+lines in the 1.6 µm band of ¹²CO₂: line shape parameters with their temperature dependence. *Journal of Quantitative
+Spectroscopy and Radiative Transfer* 288, 108267. (Its data only: Zenodo 7685149.)
 
 Nagel, T. (1986). *The View from Nowhere*. Oxford University Press, New York.
 

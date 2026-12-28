@@ -6,7 +6,8 @@ five reproductions with what was put after them. What stands before it was read 
 `plans/physics-cold-13.md`), and §13 is to follow. A Claude that had not seen the work read these lines too, without my
 list. Each point was then looked up in the paper and in the sixteen runs' own plans, or worked again
 (`runs/physics-cold/fourteenth.py`, its parts named in brackets). Line numbers are the paper's as it stood. There are 38
-repairs. None of them moves a ruling, so no wording is offered for one. Nothing in the paper was changed.
+repairs. None of them moves a ruling, so no wording is offered for one. Nothing in the paper was changed by the reading.
+The repairs were made the same day, below.
 
 **In short.** The runs' figures are nearly all as their plans have them. Two statements are wrong as physics: that a
 parallax zero-point is one common factor on every distance (row 8), and that the single vantage's route to a carried
@@ -155,3 +156,18 @@ and that OMP's test was void.
 **Not checked.** No run was repeated and no dataset opened. No cited paper was opened, so what the authors are said to
 say rests on the plans. The count of 19 and 7 is by hand from the plans' verdicts, and another way of counting bounds
 would give somewhat other numbers.
+
+## What was done
+
+28 December 2026 (Tom, asked whether to make the 38 repairs: "yes, make the 38 repairs to section 12"). All but row 37,
+which is of §13 and waits for its reading. Where the text went another way than the row, or further:
+
+- Row 3: that how a duration is to be classed is open is kept, in a line of 12.1.
+- Row 6: kept as an open question, the duality relation with photons at unequal shares.
+- Row 18: §6.4.1 has what the exact laws ask for, the four failed predictions, and that no field is shown to be needed.
+  That the three bodies' band holds and halves at finer steps was seen after the run, and it is said so.
+- Row 27: the search was over passages with a result tag at their end; the 102 are counted by the same script on the
+  paper as it stood on 28 December, before these repairs.
+- Row 32: the degrees at q = 61 and 64 are from this reading's script, not from SHR's run.
+- Outside the lines: §§1.5, 2, 11.3, 13 and 13.3 point to the new places; the paper behind the CO₂ spectra is in the
+  references; and *Reads and Writes* has row 8's slip and row 7's example taken out of its open questions.
