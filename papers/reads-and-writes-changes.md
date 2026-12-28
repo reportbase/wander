@@ -2499,6 +2499,13 @@ read's ring does not; the relation space's weight has a total, and π with it, b
 is 1 at every time; a beam's reading is a − b and its tilt the sign of it; and what explains the humidity's shortfall
 is said to have missed at 80 minutes. C1.2, C1.3 and C1.11 follow. No result falls and no premise is moved.*
 
+*28 December 2026, the same day: the six reworded (Tom, asked whether to record the reworded six as a ruling and put
+section 2 right: "yes, record the reworded six and put section 2 right"; R1934; `plans/six-tried.md`). A fresh reader
+broke five things in the wording of R1932 and R1930. §2 now says that a read is one row whichever place is home, says
+no gap of every collection of kept places, has the place kept hang on where a thing stands, and has a *place* kept.
+The step on amplitudes in "Why one number should tell it" was wrong with quarter turns of the phase and is made with a
+third of a turn. C2.54, C2.49, C2.51 and C2.53 are changed. The first page is as it was.*
+
 *28 December 2026, the same day: `in-step.html` for §15a's "What a record is told from", C5.79 (Tom, after Wedges round
 a post: "build the next demo"). §15a gains a paragraph on beads tied and shaken, with ties to the sides a tenth as
 strong, and the claim has one more check, `runs/in-step/step.py`. No ruling is made and no premise is moved.*
