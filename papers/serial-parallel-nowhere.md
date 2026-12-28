@@ -10651,6 +10651,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   laid on top.** That K places are alike is said of slots laid on the weight, so it does not replace "each has a
   next", the swap R1947 offered. The first page, which gets the weight from K places and the move between them, is not
   changed by this. On R1690, R1881, R1904, R1926, R1937. *Reads and Writes* §2 and §3; C2.55, C3.33.
+- **R1958** (28 Dec 2026; Tom: "a read is done from physical space. but it's unlikely the physical space sets k. that
+  would require knowing what cauchy is. what physical space can know is there situation, what the current distortion is
+  relative to is ability to absorb it."; "rule and record"). **A read is done from physical space, but physical space
+  does not set K: that would take knowing the Cauchy. What physical space can know is its own situation, the distortion
+  now against what it can absorb, and K comes out of that.** Corrects the passage added to §2's "What the two things put
+  in do" the same night, whose "which K, and where, is a decision" had physical space setting K; and says the noise
+  hypothesis (R1940, R1945) from physical space's side, the distortion being the fisheye next to home and what it can
+  absorb its noise (R1876), the hypothesis staying a hypothesis and no ruling that things find a K (R1809). The first
+  page stays as it is: its "every read has its K places" reads as the read done from physical space, K coming out of the
+  situation. §2 "What the two things put in do"; §4 "The noise hypothesis"; C4.55.
 - **R1957** (28 Dec 2026; Tom: "the read must have no logic or computation."; "any computation or logic is in physical
   space."; held at his word ("save it for later consideration"; "yes, fold it into the held draft"), then "rule and
   record R1957"). **The read does no logic and no computation. It presents the density in thumbs, with no concept of

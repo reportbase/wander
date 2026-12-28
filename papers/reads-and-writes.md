@@ -913,10 +913,12 @@ premise is its sameness. K plays no part. Checked in symbols, in whole numbers a
 sphere and Cauchy's functional equation for the powers; the surface with free mobility; Salzmann 1975).
 
 **What the two things put in do.** The first page puts in two things for the read: a third is possible, and each read
-has K places of its own. Whose they are is physical space's: a write lays them, and which K, and where, is a decision,
-and every decision is made in physical space (R1955, R1956, R1957; Tom: "let's keep with the theme that any decisions
-are made in physical space."). The arithmetic of this section is the same whoever lays them, and its "a read has its K
-places", here and below, is said as the first page says it, which is left as it was. The passages from here to "Why
+has K places of its own. Whose they are is physical space's: a read is done from physical space, and a write lays them
+(R1955, R1956, R1957; Tom: "let's keep with the theme that any decisions are made in physical space."). Physical space
+does not set K, which would take knowing the Cauchy. It knows only its own situation, the distortion now against what it
+can absorb, and K comes out of that (R1958, R1876, R1940; Tom: "it's unlikely the physical space sets k. that would
+require knowing what cauchy is."). The arithmetic of this section is the same whoever lays them, and its "a read has its
+K places", here and below, is said as the first page says it, which is left as it was. The passages from here to "Why
 these things are worth putting in" ask what is then left to choose about the relation space, and what each part of the
 two does; the ones after that, why they are put in. What is left is K (argued). Any place can be carried to any other,
 crossing names the ratios, the moves are turns and the density is the Cauchy: call that the ordinary relation space (in
@@ -2489,13 +2491,14 @@ worked.
 
 **The noise hypothesis** (R1940, R1945; Tom: "hypothesis: physical space finds k indirectly, by aggregating at a
 resolution less than the systems noise, so that distortion of laying discrete blocks onto a continuous cauchy is small
-enough to not be noticed."; "record the first part as a hypothesis"; "fish eye is the distortion that noise is
-compared against"). Physical space finds K indirectly: things aggregate finely enough that the distortion of laying
-discrete places on the continuous Cauchy is under their own noise and goes unnoticed. That distortion is the fisheye
-in the place next to home (§3, "K is when the fisheye stops mattering"). So the noise is the paint's threshold, and K
-is the first count at which the fisheye there is no more than it (R1876). It is a hypothesis, kept apart from what the
-paper claims, as the world-of-cycles hypothesis is (R1745): nothing rests on it, and it is no ruling that things find
-a K (R1809, R1854).
+enough to not be noticed."; "record the first part as a hypothesis"; "fish eye is the distortion that noise is compared
+against"). Physical space finds K indirectly: things aggregate finely enough that the distortion of laying discrete
+places on the continuous Cauchy is under their own noise and goes unnoticed. That distortion is the fisheye in the place
+next to home (§3, "K is when the fisheye stops mattering"). So the noise is the paint's threshold, and K is the first
+count at which the fisheye there is no more than it (R1876). Said from physical space's side, it compares only its own
+situation, the distortion now against what it can absorb, and knows nothing of the Cauchy: K is not set but comes out of
+the comparison (R1958). It is a hypothesis, kept apart from what the paper claims, as the world-of-cycles hypothesis is
+(R1745): nothing rests on it, and it is no ruling that things find a K (R1809, R1854).
 
 *Its number* is §3's. Let the noise be a share σ, as the fisheye is. Then K is about π/√(8σ), or 1.11/√σ: 4 at a
 tenth, 12 at a hundredth and 36 at a thousandth. Half the noise takes K up by √2, and where the noise is that of m
