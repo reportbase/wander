@@ -10645,6 +10645,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1942** (28 Dec 2026; Tom: "the hypothesis is that our tool bar is a metaphor for the read write cycle. notice that
+  the height is allowed to grow to match the relation space curve, but the width is fixed. the distortion is because
+  discreteness is fixed at K and N grows the width, but our width is clamped at discrete k."; asked whether to rule and
+  record: "rule and record"). **The toolbar is a picture of the read–write cycle, of one act of it. The two bars carry
+  one curve, 1 + t². The array's buttons keep one height and their spacing follows the curve, cut where N puts the bar's
+  ends (t = πK/2N). The relation space's are clamped at one width, 1/K of the bar, so the curve goes into their heights.
+  The height is the read, the clamped width the write's discreteness, physical space's setting; the distortion is the
+  clamp's, K boxes of one width on a curve that has none, and no K takes the curve out of the heights.** Tom's "N grows
+  the width" is said of the array: the relation-space bar never asks N (R1729, R1730). A picture, an aid and never the
+  thing (R1672); it shows nothing of the cycle's moves, where home goes and what the next read's places are. The array's
+  figures are the page's (3.2 times at N = 22 and 21 buttons, 1.001 at 1,000). Refines R1941, R1939 and R1574. No new
+  number (R1698). §4 "The toolbar as a picture of the cycle"; C4.49.
 - **R1941** (28 Dec 2026; Tom: "in our toolbars, the button widths are the same, and around 40 buttons, the fish eye
   distortion is to small to notice."; "to be accurate, the toolbar buttons would need to vary in height not width. but
   we clip the buttons height to equal it's width, but this is just a physical space concern."; asked whether to rule and

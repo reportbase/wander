@@ -2575,6 +2575,12 @@ toolbar's square buttons are clipped, physical space's display. On a bar of 41, 
 before the end (`runs/button-heights/check.py`). `two-toolbars.html` draws them unclipped. C4.48. The first page is as
 it was.*
 
+*28 December 2026, after that: §4 gains "The toolbar as a picture of the cycle" (Tom: "the hypothesis is that our tool
+bar is a metaphor for the read write cycle."; R1942): the array's spacing carries the curve, cut where N puts the bar's
+ends; the relation space's widths are clamped at 1/K, so the curve goes into the heights, the read, the clamped width
+the write's discreteness; the distortion is the clamp's. A picture of one act, silent on the cycle's moves. C4.49. The
+first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
