@@ -1226,6 +1226,10 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §10 repaired (28 Dec 2026, Tom, asked whether to make the 50 repairs: "yes, make the 50 repairs to
+section 10").* `papers/reads-and-writes-physics.md`: all 50, under four headings, 10.1 to 10.4. The plans of VSK and
+HAF have a dated note each. From §11 the paper is still to be read.
+
 *`plans/physics-cold-12.md`, `runs/physics-cold/twelfth.py` (28 Dec 2026, Tom, asked whether to read it next: "yes,
 read section 10 cold"): section 10 of *Reads and Writes in Physics* read cold, 50 repairs numbered through, ten
 passages drafted and nothing changed in the paper; the script works the section's mathematics again in a second or two,

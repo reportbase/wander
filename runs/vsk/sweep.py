@@ -1,4 +1,5 @@
-"""VSK V4-V7: v_a against eta (Fig. 2a, rho = 0.4) and against rho (Fig. 2b, L = 20, eta = 2), both routes.
+"""VSK V4-V7: v_a against eta (Fig. 2a, rho = 4; its caption prints 0.4)
+and against rho (Fig. 2b, L = 20, eta = 2), both routes.
 Usage: python3 sweep.py OUT.jsonl  (appends one line a run; a run already in OUT is skipped)."""
 import json, sys, os
 import numpy as np

@@ -7,7 +7,7 @@ read already (`plans/physics-cold-1.md` to `plans/physics-cold-11.md`), and §11
 not seen the work read these lines too, one to 2804 and one from there, neither with my list. Each point was then looked
 up in the paper and in the runs' own plans, or worked again (`runs/physics-cold/twelfth.py`, its parts named in
 brackets). Line numbers are the paper's as it stood. There are 50 repairs. None of them moves a ruling, so no wording is
-offered for one. Nothing in the paper was changed by the reading.
+offered for one. Nothing in the paper was changed by the reading. The repairs were made the same day, below.
 
 **In short.** The physics reproduced here stands: the aim's formula, the scaling, the Boris step, Haff's law, the
 equation of state and the flock's step all check. Five statements are wrong in themselves: that each simulation has a
@@ -161,3 +161,22 @@ wording is kept.
 Not checked: the works cited, which were not opened for this reading; pooltool's and MuJoCo's own source, taken from the
 plans; the belt's data file, which is not kept here; whether the Boris step as slopes composed is in print; and no
 simulation was run again.
+
+## What was done
+
+28 December 2026 (Tom, asked whether to make the 50 repairs: "yes, make the 50 repairs to section 10"). All 50, the
+section written through again under four headings. It is longer by more than half, nearly all of it conditions and
+killed predictions that were not told. Where the text went another way than the row, or further:
+
+- Row 9: ENG's five are told each by what it said, and the fifth is that resolving pairs together would change no
+  unchained shot by a bit.
+- Row 15: the clause is cut, and R1774 keeps the rest.
+- Row 28: the median is 13.6 km from the run's own 2,505.8 km³.
+- Row 49: φ is every filling, η the flock's noise alone, w the cushion's ratio, λ the drag's length, ℓ the striker's
+  run.
+- Row 50: 15 references are added. Each was looked up, 11 in a catalogue of publications; Boris 1970, Kolmogorov 1941,
+  Sedov 1959 and the first page of Selby et al. are partly from the plans or a review. None was opened for this but
+  Taylor's second paper, whose table the run had checked against a scan. Mack, Enskog and Alciatore are named without a
+  reference.
+- Outside the lines: §13's row on a contact says whose mass ratio (h/v)³ is. VSK's and HAF's plans have a dated note
+  each, and the heading of `runs/vsk/sweep.py` is put right. "The scale test" is gone from this section.

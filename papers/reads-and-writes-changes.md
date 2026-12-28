@@ -2709,3 +2709,14 @@ verdict is changed.*
 *28 December 2026: that the two vantages' numbers agree is a result, and a different number for the same question puts
 the method in question first (Tom: "yes, record the ruling and put it in the physics paper"; R1928). §13.1 has a passage
 on it, and its third kind of seam is reworded. No figure is changed.*
+
+*28 December 2026: §10 read cold and its 50 repairs made (Tom, asked whether to make them: "yes, make the 50 repairs to
+section 10"; `plans/physics-cold-12.md`). It has four headings now. Put right: only some of what is there has a referee;
+pooltool skips pairs of balls by an angle; about 0.15% of the cooling discs' contacts were met late; a blast's yield
+takes a length, a clock and the air's density; the flock's density is 4 and not 0.4; the best slope with drag leaves the
+corner as 0.210·β; the two pressures agree within 1.4% at a filling of 0.1 and 0.6% from 0.3 up; the wide box is flat
+only from 10 diameters in. Four conclusions are drawn in: the belt's median is its cut's; what sets the rubble's tail
+was not tried; the cooling gas's shortfall agrees with the published one in sign and size, its cause not tested; and the
+equation of state is reproduced on exact contacts at one filling. Told now: the killed predictions of POL, POR, ENG,
+PEX, PTA, MJA, CNB, RUB, MRB, HAF's first run, CFH and VSK. One row of §13 and "Code and data" are in step, and 15
+references are added. No run's verdict is changed.*

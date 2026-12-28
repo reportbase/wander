@@ -14739,6 +14739,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper's §10 repaired** (28 Dec 2026; Tom, asked whether to make the 50 repairs: "yes, make the 50
+  repairs to section 10"; `plans/physics-cold-12.md`, "What was done"; no ruling). All 50, the section written through
+  again under four headings: contact and the engines, breaking, a gas of discs and spheres, from one standpoint. The
+  killed predictions of twelve runs are told; 15 references added; VSK's and HAF's plans have a dated note each. No
+  run's verdict and no ruling is moved.
 - **The physics paper read cold, its §10** (28 Dec 2026; Tom, asked whether to read it next: "yes, read section 10
   cold"; `plans/physics-cold-12.md`, `runs/physics-cold/twelfth.py`; no ruling). Lines 2737 to 2881 of *Reads and
   Writes in Physics*, by two Claudes new to it and by the one that keeps it: 50 repairs listed and none made, ten
