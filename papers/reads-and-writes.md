@@ -1771,13 +1771,29 @@ capacity and a map together, and what one read leaves; N, which is never read; w
 four of their edges, kept, tell, which K a read has, and what the squeeze on that line is; and what K slots hold, and
 what they are calibrated against. It ends with a drawing of a look.
 
-**What a read is.** A read lays K places from home to the horizon, all at once, and by them it holds the whole: every
-way a and b stand (R1881, R1584). The density map is the weight they share. A read is laid on the map, and is not the
-map. Nor is it a value or a point in the relation space, which is what the arctangent, turning a ratio into an angle,
-makes of it (R1540). It is one act, discrete, with no duration; what is continuous is the map it is laid on, never the
-act (R1620). It is synchronous: whatever arrives lands in every slot of the layout in one frame, not in a sequence or a
-lookup (R1541). The relation space is not walked, run, covered or indexed; nothing in a read goes some way toward the
-horizon (R1584, R1546).
+**What a read is.** A read presents the whole, every way a and b stand, as the Cauchy density, dt/(1 + t²), in thumbs,
+and has no concept of anything, K or N (R1955, rewording R1881; R1584). A write lays its K places on it, from home to
+the horizon, all at once, in the value physical space gives the thumb; the density map is the weight the K places share.
+Neither the read nor the write is a value or a point in the relation space, which is what the arctangent, turning a
+ratio into an angle, makes of it (R1540). The laying is one act, discrete, with no duration; what is continuous is the
+density it is laid on, never the act (R1620). It is synchronous: whatever arrives lands in every slot of the layout in
+one frame, not in a sequence or a lookup (R1541). The relation space is not walked, run, covered or indexed; nothing
+goes some way toward the horizon (R1584, R1546).
+
+*The read in the thumb, the write in its value* (R1955, rewording R1881; Tom: "the one idea that seems impactful is the
+idea of the thumb and the Nexus. the read presents the cautchy density, the write lays it's k on top. in relational
+space, the k is in terms of the thumb. in physical space, the k is in terms of value physical space assignment to the
+thumb."; "the read is in terms of the thumb, the write is in terms of the assigned value to the thumb. the read has no
+concept of N, so it would not care about were the Nexus is. that just separates K."; "the read has no concept of
+anything, k or N."; asked whether to record it with the first page left as it is: "rule and record, leave the first
+page"; as R1950's "we just overlay k on top"). The read presents the Cauchy density in thumbs: home, the horizon and the
+weight between, with no K, and no concept of anything. The write lays its K slots on top, in the value physical space
+gives the thumb. The nexus is where the write's K is separated, half before and half after; it is nothing to the read.
+The count and each slot's weight are the same in thumbs and in the thumb's value, so the value sets no K (R1939). What
+is kept, one of K slots, and its log₂ K bits, are the write's. Much of the paper still gives K to the read, the first
+page among it; that is to be reworded passage by passage, and the first page is left as it is
+(`papers/reads-and-writes-state.md`, "Left for Tom"). Never say a read lays, has, holds, leaves, marks or knows
+anything; say what the density is, and what the write lays on it.
 
 **K is laid on top** (R1950; Tom: "we have k discrete slots thats it.   but a relation space creates the curviture.
 we just overlay k on top."). Two things meet in a read, and each brings its own. K brings slots, a finite number of

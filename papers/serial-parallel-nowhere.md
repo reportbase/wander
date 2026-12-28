@@ -10651,6 +10651,21 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   laid on top.** That K places are alike is said of slots laid on the weight, so it does not replace "each has a
   next", the swap R1947 offered. The first page, which gets the weight from K places and the move between them, is not
   changed by this. On R1690, R1881, R1904, R1926, R1937. *Reads and Writes* §2 and §3; C2.55, C3.33.
+- **R1955** (28 Dec 2026; Tom: "the one idea that seems impactful is the idea of the thumb and the Nexus. the read
+  presents the cautchy density, the write lays it's k on top. in relational space, the k is in terms of the thumb. in
+  physical space, the k is in terms of value physical space assignment to the thumb."; "the read is in terms of the
+  thumb, the write is in terms of the assigned value to the thumb. the read has no concept of N, so it would not care
+  about were the Nexus is. that just separates K."; "the read has no concept of anything, k or N."; asked whether to
+  record it with the first page left as it is: "rule and record, leave the first page"). **The read presents the Cauchy
+  density in thumbs, with no concept of anything, K or N. The write lays its K slots on top, in the value physical space
+  gives the thumb. The nexus is where the write's K is separated, half and half; it is nothing to the read. What is
+  kept, one of K, and its log₂ K bits, are the write's.** Rewords R1881 ("A read lays K places from home to the horizon,
+  all at once, and by them it holds the whole"), and is what R1950's "we just overlay k on top" says when K is the
+  write's. Tom took "no concept of N" as of anything, K or N. The count and each slot's weight are the same in thumbs
+  and in the value, so the value sets no K (R1939). Left as they are, by Tom's word: the first page, whose premise is
+  that every read has its K places, and the K note (`papers/k-note.pdf`). Not yet reworded: some 19 rule lines, 49 lines
+  of the paper and 12 claim rows that give K, a bit or a slot to the read, listed on the state page. No new number
+  (R1698). §3 "What a read is" and "The read in the thumb, the write in its value"; C3.26.
 - **R1954** (28 Dec 2026; Tom: "a and b are a relation pair, not points. they are a mathematiacal space. physical space
   gives them a facing, a size and a resolution."; asked whether to rule and record it: "rule and record"). **a and b are
   a relation pair, not points: together they are a mathematical space. The relation space has no facing, no size and no
