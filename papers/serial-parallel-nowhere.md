@@ -10645,6 +10645,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1945** (28 Dec 2026; Tom: "fish eye is the distortion that noise is compared against", told that §3 and §4 gave
+  two counts for K). **In the noise hypothesis a system's noise is held against the fisheye next to home. The noise is
+  the paint's threshold, and K the first count at which that fisheye is no more than it.** For a noise σ told as a
+  share, K is about π/√(8σ); where it is an amount, the cube root of home's scale over it. Changes R1940's 0.8/σ²,
+  which was for boxes of equal width and the weight they leave. Refines R1876 and R1870. Still a hypothesis; no new
+  number (R1698). `runs/noise-fisheye/check.py`; §4 "The noise hypothesis"; C4.47.
 - **R1944** (28 Dec 2026; Tom: "knowing where the tool bar metaphor breaks down will be useful"; asked whether to rule
   and record it and fix the page: "rule and record, fix the page"). **The toolbar picture holds for one act (R1942) and
   for the write's three ways on a still thing (R1943). It breaks where its list is counted, from 0, where the read's has

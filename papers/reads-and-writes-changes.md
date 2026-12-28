@@ -2598,6 +2598,12 @@ bent bar, whose two end buttons meet across from home (Tom: "yes, show the ends 
 bending is the drawing's, and a straight toolbar still cuts the ring. No ruling, no claim changed. The first page is as
 it was.*
 
+*28 December 2026, after the toolbar: §4's "The noise hypothesis" holds the noise against the fisheye next to home
+(Tom: "fish eye is the distortion that noise is compared against"; R1945), so §3 and §4 give one count for K, about
+1.11/√σ for a noise told as a share, and not 0.8/σ², which was for boxes of equal width. C4.47 and the state page
+follow. Two leftovers are put right: §5's "A second ratio" no longer speaks of a conjecture R1938 withdrew, and §15b
+says "no physics" again. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -2400,17 +2400,26 @@ its middle, they leave w/(2π) of the weight inside them at any count; for N box
 (`plans/box-count.md`, three predictions written first, all held). The thumb's value enters none of it. The boxes are
 the write's, a proposal of Tom's; how they stand to the K places of equal weight is not worked.
 
-**The noise hypothesis** (R1940; Tom: "hypothesis: physical space finds k indirectly, by aggregating at a resolution
-less than the systems noise, so that distortion of laying discrete blocks onto a continuous cauchy is small enough to
-not be noticed."; "record the first part as a hypothesis"). Physical space finds K indirectly: things aggregate at a
-resolution finer than their own noise, so that the gap left by laying discrete boxes on the continuous Cauchy is under
-the noise and goes unnoticed. It is a hypothesis, kept apart from what the paper claims, as the world-of-cycles
-hypothesis is (R1745): nothing rests on it, and it is no ruling that things find a K (R1809, R1854). With the box
-figures above it has a number. The gap left at resolution w is about w/π of the weight, so under a noise σ, counted as a
-share of the weight (a choice), w is under πσ and the count at least 8/w², about 0.8/σ². A system twice as noisy needs a
-quarter of the boxes, and where the noise is that of m independent parts, σ going as 1/√m, the count grows as m. So it
-is a claim a measurement could fail: a system whose count is far from 0.8/σ² would count against it. No data are known
-that give both a system's noise and its count, and no run is planned.
+**The noise hypothesis** (R1940, R1945; Tom: "hypothesis: physical space finds k indirectly, by aggregating at a
+resolution less than the systems noise, so that distortion of laying discrete blocks onto a continuous cauchy is small
+enough to not be noticed."; "record the first part as a hypothesis"; "fish eye is the distortion that noise is
+compared against"). Physical space finds K indirectly: things aggregate finely enough that the distortion of laying
+discrete places on the continuous Cauchy is under their own noise and goes unnoticed. That distortion is the fisheye
+in the place next to home (§3, "K is when the fisheye stops mattering"). So the noise is the paint's threshold, and K
+is the first count at which the fisheye there is no more than it (R1876). It is a hypothesis, kept apart from what the
+paper claims, as the world-of-cycles hypothesis is (R1745): nothing rests on it, and it is no ruling that things find
+a K (R1809, R1854).
+
+*Its number* is §3's. Let the noise be a share σ, as the fisheye is. Then K is about π/√(8σ), or 1.11/√σ: 4 at a
+tenth, 12 at a hundredth and 36 at a thousandth. Half the noise takes K up by √2, and where the noise is that of m
+independent parts, going as 1/√m, K grows as the fourth root of m. Where the noise is an amount, home's scale comes
+in, and K goes as the cube root of how many times the noise that scale is: 10 at a thousand times, growing as the
+sixth root of m (computed, `runs/noise-fisheye/check.py`). Which of the two a system's noise is has to be said first.
+The places themselves can be far wider than the noise; what is under it is the fisheye. And it is so next to home
+only, since toward the horizon no K makes the fisheye small (R1870). The box figures above are of another layout, and
+give no count here. It is a claim a measurement could fail, by a system whose K, found some other way, is far from
+this. The one run made, on photons, held the noise against the width of a place and not against the fisheye, so it
+does not test this (`plans/k-layout.md`).
 
 **K is a setting from physical space.** It is not where relation space is joined to physical space: that is where the
 thumb is given a value, and K, the resolution, is a second setting, not tied to it (R1939). Because K is unitless and
@@ -3744,13 +3753,13 @@ that is more than one. Cut and laid on, the far half goes as the handover takes 
 is turned round, and that is the handover with s and 1/s exchanged on the far half. As much is told either way. The
 dough is an aid, and its two ends are lengths of one stuff.
 
-This is a form for the conjecture and no proof of it. Nothing in the first relation space makes a second exist: the
-second is put in, by asking that nothing be dropped. In the world one act of this form is found, in a kick and in any
-meeting that keeps the speed (§14), given the laws of motion; a row of kicks does not repeat the act on what it
-leaves, which is what the cycle does. The step is the baker's map, spreading one number and drawing in the other, and
-that the two numbers together are the least that make the doubling lossless, and the only such up to renaming, is
-classical (Rokhlin 1961, as Bruin and Kalle 2014 give it); the statement in the join and the nexus was not
-found, on one search.
+This is a form for the record of crossings, and no proof that only a record can hold them. Nothing in the first
+relation space makes a second exist: the second is put in, by asking that nothing be dropped. In the world one act of
+this form is found, in a kick and in any meeting that keeps the speed (§14), given the laws of motion; a row of kicks
+does not repeat the act on what it leaves, which is what the cycle does. The step is the baker's map, spreading one
+number and drawing in the other, and that the two numbers together are the least that make the doubling lossless, and
+the only such up to renaming, is classical (Rokhlin 1961, as Bruin and Kalle 2014 give it); the statement in the join
+and the nexus was not found, on one search.
 
 **What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places hold.
 There are three acts and no other. A ring is begun at a place past the first that nothing is written on, with a place
@@ -7212,12 +7221,12 @@ step are classical (Robbins and Monro 1951; `runs/growing-body/check.py`, `runs/
 
 ## 15b. The primes in the same terms
 
-a and b are whole numbers here, and nothing is measured: it is exact arithmetic, and no physical space. §6a has what is
-needed of it. The K-fold is a relation related with itself K times, its edges are the ratios it sends to the join, and
-laying them exactly costs Euler's φ(K). This section takes that arithmetic to the primes: ten classical results said in
-these terms, the density where size is taken at a prime, why the prime ratios are as they are, and what changes with
-three members and more. The results are classical, but for one constant that was searched for and not found stated (the
-lean of the Farey neighbours), and what the series adds is the reading. The primes changed no premise (§6a, "What the
+a and b are whole numbers here, and nothing is measured: it is exact arithmetic and no physics. §6a has what is needed
+of it. The K-fold is a relation related with itself K times, its edges are the ratios it sends to the join, and laying
+them exactly costs Euler's φ(K). This section takes that arithmetic to the primes: ten classical results said in these
+terms, the density where size is taken at a prime, why the prime ratios are as they are, and what changes with three
+members and more. The results are classical, but for one constant that was searched for and not found stated (the lean
+of the Farey neighbours), and what the series adds is the reading. The primes changed no premise (§6a, "What the
 primes changed"; R1800), and agreement with number theory is about the mathematics and never about the world (R1652).
 
 **Five classical results in these terms.** Each was worked once, and none is a result of the series; what the reading
