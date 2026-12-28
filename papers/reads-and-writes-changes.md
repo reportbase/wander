@@ -2425,6 +2425,11 @@ enough and has one more check, `runs/city-blocks/blocks.py`. No ruling is made a
 the next demo"). §10 gains a paragraph on sparks thrown alike every way over a floor, and C10.4 says what the reads
 averaged give along a line and has one more check, `runs/sparks/sparks.py`. No ruling is made and no premise is moved.*
 
+*28 December 2026, the same day: `round-a-pole.html` for §11's "Euler's formula as a count of reads", C11.9 (Tom, after
+the sparks page: "build the next demo"). §11 gains a paragraph on a walk round a pole in straight steps, and C11.9 says
+how the two misfits fall and has one more check, `runs/round-a-pole/pole.py`. No ruling is made and no premise is
+moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

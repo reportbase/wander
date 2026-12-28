@@ -5161,6 +5161,13 @@ length stretches by (1 + θ²/n²)^(n/2), about θ²/(2n), which no reading sees
 Normalized, each factor read, kept and read again, the limit-free form is i × i = −1; e^(iπ) = −1 is the cycle's limit,
 the dual vantage's (Euler 1748; Trotter 1959). The finite count a read, the limit the dual vantage's: our reading.
 
+*Round a pole* shows it (`round-a-pole.html`, `runs/round-a-pole/pole.py`). Walk round a pole in n straight steps, each
+setting off square to the line to the pole and θ/n as long as you are far off. In 24 steps you come 0.022 of the way
+short, and 2.2 times as far off as you set out. Twice the steps bring you half as much too far off and a quarter as much
+short, in the limit. Every step is the same turn, however far off you have got, so on a rope, put back on the ring after
+each, the turns are the very same. With steps all of one length they are not one turn over and over, and the shortfall
+only halves.
+
 **The Cauchy's constant, from the same turn.** §7's landing map, w = (1 − s² + 2is)/(1 + s²), has |w| = 1 and rational
 parts for rational s; it is the cross-ratio CR(0, s; −i, i), so the angle is Laguerre's (1/2i)·ln CR. (1/2i)·d(ln
 w)/ds = 1/(1 + s²): the kernel is the turning rate per unit of reading. Home to horizon, ln w gathers iπ, so the total
@@ -7605,8 +7612,8 @@ for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` 
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` for §5;
 `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
 `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
-`globe-dots.html`, `sparks.html` and `find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html` for
-§15a; `two-dials.html` for §15b.
+`globe-dots.html`, `sparks.html` and `find-star.html` for §10; `tune-by-order.html` and `round-a-pole.html` for §11;
+`running-guess.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

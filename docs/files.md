@@ -385,6 +385,15 @@ one face, −1 for opposite faces and 0 for nothing told. The letters are the pa
 their own mirror are so exactly. `?on=` a letter, `?n=` 4, 8, 12 or 24, `?two=1` for both on one face, `?go=0`.
 `window.__way`. No text on it.
 
+*`round-a-pole.html`, round a pole (28 Dec 2026, Tom, after the sparks page: "build the next demo").*
+`plans/claim-demos.md`, section 46; §11's "Euler's formula as a count of reads" (C11.9). A pole seen from above and a
+walk round it in n straight steps, each square to the line to the pole; the ring is as far off as the walk set out,
+green how far short it ends and violet how much farther off. Beside it both misfits at every number of steps, a line
+down a halving; under them the walk told from the pole, a mark where each step ends, with how far off it is above. Each
+step a share of how far off you are, the same on a rope, or all one length. Press or drag the counts, drag along the
+strip, the arrow keys. `?n=` 4 to 768; `?by=` share, rope, same; `?way=` once, half; `?go=0`. `window.__pole` (`state`,
+`walk`, `whole`, `draw`, `play`). Its check is `runs/round-a-pole/pole.py`. No text on it.
+
 *`tune-by-order.html`, a tune by its order (27 Dec 2026, the same request).* `plans/claim-demos.md`, section 27; §11's
 "What no record tells about time" and "The spacing given back", C11.4 and C11.14. A tune had back from the order of its
 notes alone, laid evenly at a pace the visitor sets, or with the place of a hand on a wheel of K kept with each note.

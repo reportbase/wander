@@ -62,6 +62,7 @@ concepts of the papers."):
 | The swelling, taken out of every place and added all the way round, falls to nothing as K grows and is never nothing (§6) | `all-round.html` | yes: a small K, where the places lap over at the join; one flat look, where no K helps |
 | Three pairs close where the product of their thumbs is 1, and one thumb for all three is 1 (§2, "Closing agrees", C2.3) | `round-three.html` | yes: one pivot for all three, anywhere but the middle. With a pivot each, two of them tell the third |
 | Which way round a read runs is told only between two, by something that is not its own mirror (§5, C5.10 to C5.12, R1770, R1771, R1773) | `which-way-round.html` | yes: a letter that is its own mirror; four places right round |
+| n kept reads composed give (1 + iθ/n)ⁿ, exact at every n, and e^(iθ) only in the limit (§11, C11.9) | `round-a-pole.html` | yes: steps all of one length, which are not one turn over and over, and the shortfall only halves |
 | A record tells the order of its acts and nothing of their spacing (§11, C11.4, C11.14, R1788) | `tune-by-order.html` | yes: the wheel taken away; its rounds not counted; the wheel slowing |
 | Packaging adds and the cycle multiplies; two reads go in no order only where their counts share no factor (§15b, C6a.3, R1795) | `two-dials.html` | yes: two counts that share a factor, read in no order; one of the two not looked at |
 | Two turns of space, in the two orders, end apart, and a loop of them comes back turned (§10, C10.10, R1486) | `book-turns.html` | yes: both turns about one line. Two half turns about square lines agree as well |
@@ -1023,3 +1024,23 @@ page is unchanged; its descriptions say so.
 **What is put in.** Sparks that fly straight, thrown alike every way.
 
 **Checked.** `runs/sparks/sparks.py`: √3 and 1 alike every way, 1 and 0.5516 averaged, and a million sparks of each kind; of 50 sparks the middle out is the farther in all of 400 throws. On the page 40 throws of 5,000 gave 1.733 and 0.999, and 1.001 and 0.551 averaged. Every button, drags by mouse and touch, the keys, runs to their end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 46. Round a pole (`round-a-pole.html`)
+
+28 December. Tom, after the sparks page: "build the next demo". The passage is §11's "Euler's formula as a count of reads" (C11.9).
+
+**What it shows.** Walk round a pole in straight steps. Each sets off square to the line to the pole, and together they are to take you once round. You do not end where you set out. You end a little short of it, and farther off. Take twice the steps and you are about half as much too far off, but only a quarter as much short. No number of steps brings you home exactly.
+
+**What goes in.** How many steps, and whether they are to take you once round or half.
+
+**What is taken away.** That each step is a share of how far off you are. Make every step one length, and each turns you less than the last. The shortfall is then far larger, and only halves when the steps double.
+
+**The rope.** On a rope, put back on the ring after every step, you stay as far off as you were, and the turns are the very same. So how far off you have got is in no direction told from the pole.
+
+**Every case at once.** Every number of steps from 4 to 768, with both misfits, a line down for each halving.
+
+**What it does not show.** A read stepping: a read is one act, and the walk is a record of many. Where the whole way round comes from: it is put in.
+
+**What is put in.** How far the whole way round is, 2π, which is the dual vantage's and is declared. The ring too is its drawing.
+
+**Checked.** `runs/round-a-pole/pole.py`: in fractions, the place walked to has the slopes composed, and is (1 + t²)^(n/2) off, in 200 walks of 200; from 3,072 steps to 6,144 the shortfall falls by 4.000 and the distance by 2.003, and with one length by 1.994 and 1.997. The page's own walks agree with the formula to 10⁻¹² at every number of steps from 4 to 768, once and half round. Every button in all its combinations, drags by mouse and touch, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
