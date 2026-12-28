@@ -2483,6 +2483,12 @@ thumbs give exact points", C6a.12 and C6a.13 (Tom, after Breaks in half: "build 
 on wedges cut on squared paper, and the two claims have one more check, `runs/wedges-round/wedges.py`. No ruling is made
 and no premise is moved.*
 
+*28 December 2026: R1933, two cycles at one vantage, tied (Tom: "yes" to working it out, then "Draft the wording" and
+"Rule and record"). What R1925 and R1931 put in is reworded: not one cycle reading two things but two cycles at one
+vantage, each with its own home, and a named tie. §5's "Another thing's leavings" says so and adds that one home cannot
+follow two things apart (argued), dropping "Nothing else is put in"; §10's "Another thing beside it", the Closing's two
+items, the state page, C5.88 and C10.18 follow. No figure changes. `plans/two-things.md`.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
