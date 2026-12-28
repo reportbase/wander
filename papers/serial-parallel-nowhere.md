@@ -10645,6 +10645,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1950** (28 Dec 2026; Tom, asked whether a read's places being alike could replace each place having a next: "we
+  have k discrete slots thats it.   but a relation space creates the curviture.   we just overlay k on top."). **K is
+  discrete slots, a finite number, each with a next, and nothing else. The relation space creates the curve, and K is
+  laid on top.** That K places are alike is said of slots laid on the weight, so it does not replace "each has a
+  next", the swap R1947 offered. The first page, which gets the weight from K places and the move between them, is not
+  changed by this. On R1690, R1881, R1904, R1926, R1937. *Reads and Writes* §2 and §3; C2.55, C3.33.
 - **R1949** (28 Dec 2026; Tom: "they are similar in purpose, not function. both let you browse their relation space.";
   asked whether to rule and record it and split the figure: "rule and record, split the figure. that only supports this
   comparison. arctan has n relation space modifications to the more simple cauchy."). **The arctangent and the Cauchy

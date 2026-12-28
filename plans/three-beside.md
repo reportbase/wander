@@ -101,3 +101,8 @@ change section 2: "yes, record the ruling and change section 2"). Line 3 in §2 
 the six, and "Why reads should cross without a jump" points there. C2.54, C2.55 and the state page follow. In the
 paper the first is said as *near places have near b : c*, so that joining is not taken for the join (R1946). The first
 page keeps its words.
+
+*Later the same day (R1950): the first swap is not taken. Tom, asked whether a read's places being alike could replace
+each place having a next: "we have k discrete slots thats it.   but a relation space creates the curviture.   we just
+overlay k on top." That each place has a next is the slots being discrete, and that they are alike comes of their
+being laid on the relation space's weight.*

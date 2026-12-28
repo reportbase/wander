@@ -1321,13 +1321,13 @@ each place kept has a next one to either side (R1926), and that a and b are diff
 
 *The two beside the six* (R1947). Neither follows from the six. Take slots from home each half as wide as the last,
 closing on a way where another slot starts. Every one has a width and can be read again, and the one that starts there
-has none next to it on that side (exact). It could be put in instead that a read's places are alike, one taken to
-another by a move that keeps how much. Then they are all as wide as each other. Endless ones in one ring would be
-narrower than any width, and a place kept is no point, so they are a finite number and each has a next. And a pair by
-itself can name its places by counting steps, which makes a and b two lots of one stuff, and all six still hold. With
-a third it cannot be so: counted by steps, b to a, c to b and a to c do not multiply to 1, as they should round three,
-but for 1 : 2 : 3 to 1.028 (computed). So a third gives that a and b are different, and that they are different is the
-reason for a third. One of the two is held, whichever is chosen. Both are swaps.
+has none next to it on that side (exact). So it is held, and it is all that is held of K by itself: a read has K
+discrete slots, and that is it (R1950). That a read's places are alike could be put in instead and would give the
+same, but it is not K's to give. The curve is the relation space's, and K is laid on top of it (§3, "K is laid on
+top"). And a pair by itself can name its places by counting steps, which makes a and b two lots of one stuff, and all
+six still hold. With a third it cannot be so: counted by steps, b to a, c to b and a to c do not multiply to 1, as
+they should round three, but for 1 : 2 : 3 to 1.028 (computed). So a third gives that a and b are different, and that
+they are different is the reason for a third. One of the two is held, whichever is chosen. That is a swap.
 
 *Near places have near b : c* was a third beside the six, and it comes out of the third line. Count the places of b :
 c among those that leave no gap, from any homes, and the whole is compact (Alexander's theorem again). Any two ways
@@ -1551,17 +1551,17 @@ needs that reads close, which must be had here from the one number (R1915) or pu
 finite capacity with no last place has to close ("The join"). This is the other half: what closes, with no gap and a
 next place to each, is finite.
 
-What is held, and not shown, is that each place has a next, so that a read keeps a place and not a point. The write's
-words, *a read of the place that was kept*, give the half of it that a place is no point: a cycle that kept a point
-and sent home there would have no K (R1934). They do not give the next. Slots each half as wide as the last can close
-on a way where another slot starts, and that one, with a width like the rest, has none next to it on that side
-(exact). So a next to either side is held besides (R1936), or that a read's places are alike in its place ("The two
-beside the six", above; R1947). The reason for a place is the write's, and is one only if what is kept is to last. A
-point is an amount, and any knock makes it another point, while a place kept can be put back to its middle and
-outlasts knocks under half its width (R1867). That a read leaves a finite number of bits is no reason. An answer
-spread evenly over a third of the ring round where the thing is leaves log₂ 3 bits, as three places do, and has no
-places. So it is a swap for the word "finite". It says that K is finite and never which K; that K is 2 or more is only
-that with one place nothing is told (`plans/why-finite-k.md`, `runs/why-finite-k/check.py`).
+What is held, and not shown, is that each place has a next, so that a read keeps a place and not a point. That is what
+it is for the slots to be discrete (R1950). The write's words, *a read of the place that was kept*, give the half of
+it that a place is no point: a cycle that kept a point and sent home there would have no K (R1934). They do not give
+the next. Slots each half as wide as the last can close on a way where another slot starts, and that one, with a width
+like the rest, has none next to it on that side (exact). So a next to either side is held besides ("The two beside the
+six", above; R1936, R1947). The reason for a place is the write's, and is one only if what is kept is to last. A point
+is an amount, and any knock makes it another point, while a place kept can be put back to its middle and outlasts
+knocks under half its width (R1867). That a read leaves a finite number of bits is no reason. An answer spread evenly
+over a third of the ring round where the thing is leaves log₂ 3 bits, as three places do, and has no places. So it is
+a swap for the word "finite". It says that K is finite and never which K; that K is 2 or more is only that with one
+place nothing is told (`plans/why-finite-k.md`, `runs/why-finite-k/check.py`).
 
 *Why a third should be possible* (R1906). Because a and b have no size. What is to be told is a ratio, b/a. With sizes
 it would be one amount over another. Without them it has to be told by how places stand to each other. Reads that
@@ -1778,6 +1778,20 @@ makes of it (R1540). It is one act, discrete, with no duration; what is continuo
 act (R1620). It is synchronous: whatever arrives lands in every slot of the layout in one frame, not in a sequence or a
 lookup (R1541). The relation space is not walked, run, covered or indexed; nothing in a read goes some way toward the
 horizon (R1584, R1546).
+
+**K is laid on top** (R1950; Tom: "we have k discrete slots thats it.   but a relation space creates the curviture.
+we just overlay k on top."). Two things meet in a read, and each brings its own. K brings slots, a finite number of
+them, each with a next, and nothing else: no curve, no weight and no widths. The relation space brings the curve,
+which along a read is its weight, dt/(1 + t²), the same at every K and with no K at all (§10, "The fisheye is the
+curve on one read"; R1690, R1937). Laid on it, the slots come out alike in weight and unlike in width along a straight
+line. So that the K places are alike is said of slots laid on that weight, and is no property of slots by themselves:
+K slots laid on two buckets are as discrete and have no curve.
+
+The curve can be had with no K in the reasons, from there being no place preferred and from reads that close, and
+every K then fits on it (§2, "Why every read has its K places"; R1904; argued). The first page goes the other way
+round. It puts in K places with a move that takes each to the next, and gets the weight from those. With the rest
+given the two are one premise said two ways, and what does the work on the first page is the move, which is of the
+whole relation space, and not the count.
 
 **The relation space is the unit.** It is given whole and is indivisible: no part of it is that relation space, for a
 piece loses home or the horizon, and with them the exchange that fixes the nexus (R1643). The K slots laid on it are
