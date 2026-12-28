@@ -6,6 +6,11 @@ it with nothing more put in: one number is had from the row, the moves and no ga
 That K is finite goes back to the write. Ruled the same day (R1930), in §2, "Why these things are worth putting in",
 C2.54.
 
+*`plans/opening-cold-2.md` (28 Dec 2026, Tom, asked whether to read the Opening of *Reads and Writes* cold and list what
+needs repair: "yes"; then "yes, make the repairs to the Opening"):* 15 repairs, all made, and C0.3 with them. The chief: one
+structure follows for every pair only with the two things put in for the read, and the derivation begins from those and not
+from the vantage. No premise is moved.
+
 *`plans/first-page-cold-2.md`, `runs/first-page-cold-2/check.py` (28 Dec 2026, Tom, asked whether to read the first page of
 *Reads and Writes* cold and list what needs repair: "yes, read the first page cold"):* no result falls. 19 repairs are
 listed, and were made the same day: six errors, the chief being that a still thing is not told without end by every answer

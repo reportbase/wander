@@ -2455,6 +2455,13 @@ why these things are worth putting in names the nine things held with no reason 
 rest in which no reason leans on a later one. Three passages are argued another way for it: one number, no gap and a
 possible third. C2.54 is new, C2.49 changed. The first page is as it was.*
 
+*28 December 2026, and after that: the Opening, read cold, has 15 repairs (Tom: "yes, make the repairs to the
+Opening"; `plans/opening-cold-2.md`). One structure follows for every pair with the two things put in for the read,
+and not from the definition alone; the derivation begins from those two and not from the vantage, one step of it
+unread by any mathematician; the two vantages need not agree only where they ask different things (R1928); the runs of
+Part III are not all in the physics paper; and a pointer to the Closing is put right. C0.3 follows. No premise is
+moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
