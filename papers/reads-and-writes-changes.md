@@ -2694,6 +2694,14 @@ places make; every write keeps log₂ K bits by the handover; "Same or different
 misses, and what a write of K keeps; in §6 a read presents the density and a write's K places are given on it at once;
 §15a's right round is what one write keeps. No ruling is new; the first page is as it was.*
 
+*28 December 2026, late: under R1955 and R1957, and Tom's "let's keep with the theme that any decisions are made in
+physical space.", §1's two premise lines and the Closing give K to the write; §2's "What the two things put in do" says
+once that the K places are a write's, laid in physical space, which K and where being a decision, and that §2's
+arithmetic is the same whoever lays them, so §2 keeps its wording. In the physics paper, the front matter's read is one
+act of K places becomes a read presenting the weight and a write laying K on it; "each read's K places" becomes "each
+write's". Claim rows C3.10, C3.19, C4.4, C5a.8 and C5.82 reworded; 15 rule lines and 11 CLAUDE.md lines marked, wording
+kept. The first page and the K note are as they were.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

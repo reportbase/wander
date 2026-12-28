@@ -196,20 +196,14 @@ Held, not ruled:
 5. What more to cut from §5. On 27 Dec 2026 its cases from the world went to §15a, the browse's runs to §15 and the sky
    word to §10, and one passage, "K from home's last step", took the place of the four on how wide the next places are.
    The rest of the list is `plans/section-5-cuts.md`, B2 to B5, C and D.
-6. The seam R1955 leaves, held (28 Dec 2026; Tom: "rule and record, leave the first page"). R1955 has the read present
-   the density, with no concept of K, and the write lay K. Left as they are by Tom's word: the first page, whose premise
-   is that every read has its K places (R1830), and the K note (`papers/k-note.pdf`), which is out with a specialist and
-   not to be rewritten; whether its theorem is of the write's K, or still needs K on reads, is not yet known. Still
-   giving K, a bit or a slot to the read, to be reworded one by one: `docs/rules.md` lines 39, 56, 58, 61, 62, 65, 68,
-   69, 72, 74, 76, 79 ("a read has home and what lies across"), 81, 84, 150, 188, 192, 334 and 382 as numbered on 28 Dec
-   before R1955's line; about 49 lines of the paper (§3 and §4 done 28 Dec: the section openings of §3 and §4, "One
-   write keeps log₂ K bits", "A look and the turn" and "Whether K is too small"; §5, §5a, §6 and §15a done the same
-   night: the section opening of §5, "By the handover", the sharp-write passage, "Same or different" (now the write's),
-   "Home can be farther off than the loss", §5a's hold and miss, §6's "The nexus, to each vantage", "By its curve, or by
-   its coming home" and the polygons' loss, and §15a's "log₂ 2K bits at most"; §2, §1's two premise lines and the
-   Closing's restatement of the premises held for Tom, being the first page's premise and the K note's); and 12 claim
-   rows (C3.14 done). Found by the pattern "(a|the|each|every|one) read (lays|has|holds|leaves) …", "read's K places",
-   "read of K slots or places", "K places of its own" and "its K places", which misses other wordings.
+6. The seam R1955 leaves, nearly closed (28 Dec, Tom: "let's keep with the theme that any decisions are made in physical
+   space."). The paper's lines that gave K to the read are reworded in §1, §3, §4, §5, §5a, §6, §15a and the Closing;
+   §2, built on the first page's premise that every read has its K places (R1830, R1904), keeps its wording and says
+   once, in "What the two things put in do", that the places are a write's, laid in physical space, and that its
+   arithmetic is the same whoever lays them. The physics paper's two lines and six claim rows (C3.10, C3.14, C3.19,
+   C4.4, C5a.8, C5.82) are reworded; the §2 rows keep theirs under that passage; 15 rule lines and 11 CLAUDE.md lines
+   are marked, wording kept. Left as they are by Tom's word: the first page and the K note (`papers/k-note.pdf`). Open:
+   whether the first page's premise should one day be said as the write's.
 
 ## Open questions
 

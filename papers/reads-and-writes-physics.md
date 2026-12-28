@@ -12,10 +12,11 @@ two vantages part.*
 paper stands. This one keeps the older letters and words (R1720, R1725, R1726). h and v are that paper's a and b, two
 relations with no length. H and V are the same two given lengths, and V\* is the true breadth, which no read holds. The*
 corner *is the nexus, where the two are equal; the* sweep *is the relation space; the* heat *is the density, the weight
-per unit. A* read *is one act of K places on that weight, taken from one standpoint. The* single *hemispherical vantage
-(SHV) is one read's: ratios, and no size. The* dual *one (DHV) holds the whole shape at once. It gives h and v sizes and
-declares that the 1 is a length, which is written V = H (R1766). So an angle, a trigonometric function or a carried mean
-here is the DHV speaking, and a read's own results are rational in the slope s = v/h.*
+per unit. A* read *presents that weight, from one standpoint, and a* write *lays K places on it in one act (R1955). The*
+single *hemispherical vantage (SHV) is one read's: ratios, and no size. The* dual *one (DHV) holds the whole shape at
+once. It gives h and v sizes and declares that the 1 is a length, which is written V = H (R1766). So an angle, a
+trigonometric function or a carried mean here is the DHV speaking, and a read's own results are rational in the slope s
+= v/h.*
 
 *How it is kept. A tag such as R1530 is a ruling, given with Tom's words in `papers/serial-parallel-nowhere.md` (SPN).
 Three capital letters, such as FWD, name a run: its plan is `plans/fwd-plan.md` and its scripts and results are in
@@ -153,7 +154,7 @@ read–write cycle comes to one read, as a relay's heights add (§2); in a play 
 it comes home turned (§6.4.1; R1425). No statement is made about what does the synthesizing; a read takes none of the
 ways. So whether the world physics describes is continuous or discrete depends on the way the whole is held (R1334).
 Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a read–write cycle, it
-is discrete in what is written and in each read's K places, and continuous only in the map the places lie on, read and
+is discrete in what is written and in each write's K places, and continuous only in the map the places lie on, read and
 write taking turns and never whole at once. A read can hardly decide between them: with the thumb H spacings of the
 writes, all that tells the writes from a continuum is a ripple of about 2e^(−2πH) of the mean, under half a percent at
 one spacing and under a thousandth of a percent at two (§6.4.3) [exact: CDW], and any test of the question is itself a
