@@ -3,7 +3,7 @@ the write and list which parts have a reason: "yes, go through the write"):* two
 something is kept at each read and that the next read is a read of what was kept. The rest have one. Home goes to the middle
 because that names no number and is the nearest home can be sure of being, and not because it leaves the most bits, which it
 does not. Home moves because it is an edge of its own read, so its step is never nothing (exact). It stays between reads
-because nothing is kept in between. A wording is offered, not ruled, and the paper is unchanged.
+because nothing is kept in between. R1929 (28 Dec 2026), in §5, "Why the parts of the write", C5.89.
 
 *`plans/why-finite-k.md`, `runs/why-finite-k/check.py` (28 Dec 2026, Tom, asked whether to look for a reason why a read has
 only a finite number of places: "yes, look for a reason why K is finite"):* there is one. Each place of a read has a next

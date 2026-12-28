@@ -10645,6 +10645,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1929** (28 Dec 2026; Tom: "yes, go through the write"; asked whether to record it as a ruling and add the reasons
+  to section 5: "yes, record the ruling and add it to section 5"). **Of what is put in for the write two parts are
+  held with no reason: that something is kept at each read, and that the next read is a read of what was kept. The
+  rest has reasons. Home goes to the middle because that names no number, and it is the nearest home can be sure of
+  being; it is not the home that leaves the most bits. Home moves because it is an edge of its own read, so its step
+  is never nothing and a finite K always serves. It stays until the next read because nothing is kept in between.** On
+  R1900, R1867, R1863 and R1926. No premise moves on the first page. Argued, with its small steps exact; not searched
+  for, and no new number (R1698). `plans/why-the-write.md`, `runs/why-the-write/check.py`.
 - **R1928** (28 Dec 2026; Tom: "not finding a new number in itself is a result, finding a different number from the two
   vantages would itself put in question the methodology."; of the wording offered: "yes, record the ruling and put it
   in the physics paper"). **That the two vantages give the same number is a result: it is the check that the method
@@ -14738,6 +14746,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   angle; about 0.15% of the cooling gas's contacts were met late; a blast's yield needs three amounts and not two; the
   flock's density was 4 and not 0.4; the belt's median is its cut's; and the cause of the gas's shortfall was not
   tested here. Most of the runs told there lost a prediction that is not told. Nothing moves a ruling.
+- **R1929 recorded** (28 Dec 2026; Tom, asked whether to record it as a ruling and add the reasons to section 5: "yes,
+  record the ruling and add it to section 5"): *Reads and Writes* §5 has "Why the parts of the write", after "What
+  keeping a place is for"; C5.89 is new; both rules files; the state page; `plans/why-the-write.md`.
 - **R1928 recorded and put in the physics paper** (28 Dec 2026; Tom: "yes, record the ruling and put it in the physics
   paper"). *Reads and Writes in Physics* §13.1: a passage, "That the numbers agree is a result", and the third kind of
   seam, a different number for the same question, now puts the method in question before it can be called new. No

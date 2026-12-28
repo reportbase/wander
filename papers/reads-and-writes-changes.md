@@ -2409,6 +2409,11 @@ and not one instrument, and a split of two totals falls as the sum share where e
 so too. Found in the reading of the physics paper's §9 (`plans/physics-cold-11.md`). No figure and no premise is
 changed.*
 
+*28 December 2026, and after that: why the parts of the write (Tom, asked whether to record it as a ruling and add the
+reasons to section 5: "yes, record the ruling and add it to section 5"; R1929; `plans/why-the-write.md`). §5 has a new
+passage of that name after "What keeping a place is for". New claim C5.89, new check `runs/why-the-write/check.py`.
+The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
