@@ -1,3 +1,9 @@
+*`plans/six-tried.md`, `runs/six-tried/check.py` (28 Dec 2026, Tom, asked whether to have a fresh reader try to break the
+six: "yes, have a fresh reader try to break the six"):* six lines can stand, but not in R1932's words. That two ways no read
+tells apart are one follows from any way being home, and does not give one number; that step needs one row whichever place is
+home, and no gap said of every collection. A finite K needs a *place* kept, and chance answers do fit some moving thing. No
+fourth member being needed was attacked and stands. The six are reworded; offered and not ruled.
+
 *`plans/nine-things.md`, `runs/nine-things/check.py` (28 Dec 2026, Tom, asked whether to test whether any of the nine
 follows from the others: "yes, test whether any of the nine follows from the others"):* three of R1930's nine are not
 separate. Nothing needs that there be no fourth member, the relation space spoken of being that of a, b and c; holding
