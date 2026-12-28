@@ -49,7 +49,7 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 
 - **What it claims.** Reproduction: known results reached by the read's route, and assemblies of classical pieces read
   in the series' terms. It has no number of its own and predicts nothing the classical account does not (R1698,
-  confirmed by R1802). One physical prediction is registered, Ω_m = 1/π, its derivation not accepted (Closing).
+  confirmed by R1802).
 - **What it is.** Part I (§1 to §6a) is relation space and the core ideas (R1683); Part II is geometry, a and b
   completed; Part III is a and b in other stuff, with the runs on measured data. The world-of-cycles hypothesis is a
   separate one (R1745), stated in §15. What in the world does part or all of the write is §15a,

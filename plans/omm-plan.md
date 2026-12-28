@@ -151,3 +151,8 @@ repo as received (`papers/archive/d6-dark-energy.md`, `d6-upcoming.md`; Tom: "Ad
 §5.1 places them. Since this plan was written the product ψ₁ψ₂ has been read as two dimensions' means multiplied
 (`plans/archive-gems.md`, R470), which bears on stage 1's S1a–S1b. Checked against DESI DR2 BAO alone, 1/π sits 2.4σ
 above 0.2975 ± 0.0086. No stage of this plan has been worked.
+
+*Note (28 December 2026), not a run.* Tom: "the registered prediction is just a numerical coincidence that we wanted to
+watch as better data was coming soon. it has nothing to do with the read write cycle" (R1927). The number has a paper of
+its own, `papers/matter-fraction.md`, with today's figures and the line at which it is dropped. This plan is not carried
+further unless Tom asks.

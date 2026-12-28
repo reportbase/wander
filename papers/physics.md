@@ -935,6 +935,10 @@ the rules of §0; neither is a result of this paper yet.*
 
 ### 5.1 D6: Ω_m = 1/π, a registered prediction
 
+*28 December 2026: this has a paper of its own now, `papers/matter-fraction.md`, which stands where the two differ. It
+is a numerical coincidence being watched, and has nothing to do with the read–write cycle (Tom; R1927). What follows is
+the record as it stood.*
+
 - **What it predicts, with no free parameter:** Ω_m = 1/π = 0.3183, Ω_Λ = 1 − 1/π, w = −1, and through Friedmann's
   equations (the bridge: expansion, matter diluting as (1 + z)³) z_eq = (π − 1)^⅓ − 1 = 0.2890 and
   z_acc = (2(π − 1))^⅓ − 1 = 0.6240 (both rechecked). Ω_total = 1 is built in, since Ω_Λ is defined as 1 − Ω_m.

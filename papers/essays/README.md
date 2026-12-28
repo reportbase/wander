@@ -46,8 +46,7 @@ Where the essays say **the dual hemispherical vantage** (the DHV) they mean clas
 It exists only as drawn; a read is the single hemispherical vantage. It has no standpoint, so it is neither a read nor a write and not what they add up to; it is set beside them for comparison.
 
 **What is new, and what is not** (R1530). The mathematics and physics in these essays are classical unless an essay says
-otherwise; "classical" is not repeated essay by essay, and no essay claims new physics (the one new physical claim in
-the corpus, D6's Ω_m = 1/π, is a registered prediction whose derivation is not accepted). A few small results were
+otherwise; "classical" is not repeated essay by essay, and no essay claims new physics. A few small results were
 searched for and not found in print, each in one snippet-depth search and so unconfirmed: ACT's K, in proportion to N,
 at which a row of N rods, seen end on, parts from its smear (4.807·N for its first layout), PRX's pairing condition (ln
 ρ symmetric about ln c), GRS's linear term ln(1 + 1/√2)·k, and ORB's stage as a wrapped Cauchy times r/a. What is the

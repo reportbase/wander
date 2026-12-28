@@ -333,16 +333,12 @@ over the whole numbers, 1 + 1/4 + 1/9 + …, with no turn in sight. Looking back
 slope, carried past one read, meets a horizon at every odd multiple of the quarter turn, and the sum over the odd
 numbers of 1/n² is exactly ½·(π/2)². That says where their π comes from; it is not a way to have foreseen it.
 
-**In physics.** Every bridge in physics is an amount carried in of this kind: the speed of light, a rest frequency, the astronomical
-unit, a kind of star, a clock. The sort gives a law's form and leaves its values to them, and some things it does not
-give at all: c's value, or why a change of frame is a hyperbolic turn and not a circular one. One open number sits here:
-the proposal that the matter fraction Ω_m is 1/π. Its derivation is not accepted, since it multiplies 2/π and ½, both
-the DHV's, as if they were filters; but it was written down before the next surveys report, so it stands as a
-registered prediction, 0.4σ from Planck, 2.4σ from DESI's second release and 4.3σ from DESI and the CMB together, to be
-dropped if the 2027–2028 surveys put it past 3σ (*Reads and Writes in Physics* (`../reads-and-writes-physics.md`), §4.2, §12.2). A bridge is also where π
-becomes appropriate: a read holds the thumb alone, no V, so no π and no limit, and once a bridge makes V known the
-DHV's mathematics is the right tool, exact only for the exact V and good to the precision the bridge knows it (§1.3;
-R1524, R1525).
+**In physics.** Every bridge in physics is an amount carried in of this kind: the speed of light, a rest frequency, the
+astronomical unit, a kind of star, a clock. The sort gives a law's form and leaves its values to them, and some things
+it does not give at all: c's value, or why a change of frame is a hyperbolic turn and not a circular one. A bridge is
+also where π becomes appropriate: a read holds the thumb alone, no V, so no π and no limit, and once a bridge makes V
+known the DHV's mathematics is the right tool, exact only for the exact V and good to the precision the bridge knows it
+(§1.3; R1524, R1525).
 
 ## 8. What it changes
 

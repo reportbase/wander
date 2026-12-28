@@ -10645,6 +10645,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1927** (28 Dec 2026; Tom: "the registered prediction is just a numerical coincidence that we wanted to watch as
+  better data was coming soon. it has nothing to do with the read write cycle"; then, offered a rewording in both
+  papers: "give the prediction it's own paper and pull it out of the read write paper"). **Ω_m = 1/π is a numerical
+  coincidence, watched because better data are coming. It has nothing to do with the read–write cycle, and nothing in
+  *Reads and Writes* or its physics paper rests on it, whichever way the data fall. It has a paper of its own.**
+  `papers/matter-fraction.md`. It had been given to Tom as a limit on the strength of the physics results, and is none.
+  Changes R1901's clause that the physics paper's opening says how the prediction stands. The number, its figures and
+  the line at which it is dropped are as they were (R474).
 - **R1926** (28 Dec 2026; Tom: "yes, look for a reason why K is finite"; asked whether to record it as a ruling and
   add it to section 2: "Record and add it"). **A read has a finite number of places because each has a next one, to
   either side, with nothing between. On a ring with no gap an endless row of them would pile up on some way to stand,
@@ -14713,6 +14721,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1927 recorded, and Ω_m = 1/π moved to a paper of its own** (28 Dec 2026; Tom: "give the prediction it's own paper
+  and pull it out of the read write paper"). `papers/matter-fraction.md` is new. The number is out of *Reads and
+  Writes* (the Opening, §16, the Closing), its state page and its claims (CL.2 dropped), out of the physics paper (its
+  opening, §12.2, "Code and data", two references), and out of essay 15 and the essays' own list. `papers/physics.md`
+  §5.1 and `plans/omm-plan.md` are kept as the record, each with a dated note. No premise moves; no new number.
 - **The physics paper read cold, its §9** (28 Dec 2026; Tom, asked whether to read it next: "yes";
   `plans/physics-cold-11.md`, `runs/physics-cold/eleventh.py`; no ruling). Lines 2354 to 2623 of *Reads and Writes in
   Physics*, by two Claudes new to it and by the one that keeps it: 45 repairs listed and none made, seven passages

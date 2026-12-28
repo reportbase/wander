@@ -1216,6 +1216,11 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`papers/matter-fraction.md` (28 Dec 2026, Tom: "give the prediction it's own paper and pull it out of the read write
+paper"; R1927): Ω_m = 1/π, a numerical coincidence being watched, with why it is called one, today's figures, what is
+waited for and the line at which it is dropped. It has nothing to do with the read–write cycle, and neither *Reads and
+Writes* nor its physics paper names it. New figures from the surveys go here.*
+
 *`plans/physics-cold-11.md`, `runs/physics-cold/eleventh.py` (28 Dec 2026, Tom, asked whether to read it next: "yes"):
 the physics paper's section 9, LIGO to the reads in a loop, read by two Claudes new to it and by the one that keeps the
 paper. 45 repairs listed, with 7 passages drafted, none made yet. The script works the section's figures and the
