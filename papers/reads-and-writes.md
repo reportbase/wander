@@ -273,46 +273,50 @@ all rise, and every other slope is some of each. How long the slope is does not 
 
 **Two vantages** (§6). The **single vantage** (the SHV, single hemispherical vantage) faces one hemisphere, gives a
 and b no size, and reads how they stand. The **dual vantage** (the DHV, dual hemispherical vantage) holds both
-hemispheres and gives the 1 between a and b a length, a size A, written B = A (R1766). They are fundamentally
-different. They have shared every number that asks no completed whole, though they need not (R1615, R1710), and they
-part where a total, a mean or a record is needed.
+hemispheres, gives a and b sizes, A and B, and declares that the 1 between them is a length, written B = A (R1766).
+They are fundamentally different. They have shared every number that asks no chart and no completed whole, as they
+should, the question and the premises being the same. Where they ask different things they need not agree (R1615,
+R1710, R1928), and they part where a total, a mean or a record is needed.
 
-**A mechanism.** Take any two continuous things that something acts on alike, as gravity does on two weights, each push
-going as its amount and once as its arm or against its room, and tie them so that a + b = 1. Which way they tip drives
-the thumb to where the two are level, with neither size known (§5a; R1755 to R1758). So the nexus is where relation
-space and the physical world meet: the exchange of a and b leaves it in place, and a balance finds it (R1765).
+**A mechanism.** Take any two continuous things that something acts on alike, as gravity does on two weights, each
+push going as its amount and once as its arm or against its room, and tie them so that a + b = 1 and a divider that is
+off is brought back. Lay the thumb, the read's unit, from a's end. Which way the two tip drives its far end to where
+they are level, with neither size known (§5a; R1755 to R1758). So the nexus is where relation space and the physical
+world meet: the exchange of a and b leaves it in place, and a balance finds it (R1765).
 
-**The order.** Relation space comes before geometry (R1682). Part I is relation space: §1 to §5 need no point in space
-and no length, and §5a and §6 bring them in. Part II is geometry, which is a and b completed: directions from a point,
-the 1 between them given a length (R1694, R1766). Part III is physics, a and b met in other stuff, with their runs in
-the physics paper, but for §15b, which is arithmetic. That the world is made of reads and writes in cycles is a separate
-hypothesis, and nothing here rests on it (§15; R1745).
+**The order.** Relation space comes before geometry (R1682). Part I is relation space: §1 to §5 and §6a need no point
+in space and no length, and §5a and §6 bring them in. Part II is geometry, which is a and b completed: directions from
+a point, the 1 between them given a length (R1694, R1766). Part III is physics, a and b met in other stuff, but for
+§15b, which is arithmetic; its runs are kept in the physics paper, the runs file and the plans. That the world is made
+of reads and writes in cycles is a separate hypothesis, and nothing here rests on it (§15; R1745).
 
 **What is claimed.** The work lays the ground for a new theory. Reproducing known results, the dual vantage's, by the
-single vantage's route is how the ground is checked, and is not the aim. A new number is welcome and is not the measure
-(R1816, R1598). Part I commits to no number the classical account lacks (R1698), and that is said here once for every
-passage of it. Every piece used is classical and is named where it comes from, and no known Cauchy fact is presented as
-the series' own (R1650). One small result on the Cauchy was not found in print, and is listed as that (the Closing, "One
-prediction, and small results").
+single vantage's route is how the ground is checked, and is not the aim. A new number is welcome and is not the
+measure (R1816, R1598). Part I commits to no number the classical account lacks (R1698), and that is said here once
+for every passage of it. Every piece used is classical and is named where it comes from, and no known Cauchy fact is
+presented as the series' own (R1650). One small result on the Cauchy was not found in print, and is listed as that
+(the Closing, "Small results").
 
-What the series adds is a reading and a derivation. The reading is the assembly: one definition, relation a and relation
-b, from which one structure follows for every pair, with things kept apart as the writes it leaves. The derivation is
-the first page's: it begins from the single vantage and from no total, by relations composed, where classical takes the
-Cauchy as the law of a record (§2; R1699), and the Cauchy is the weight that composition leaves unchanged (R1686). Its
-premises are named there and argued in §2 and §3. That neither a nor b is preferred comes out of them, and is partly
-true by definition (R1761, R1830).
+What the series adds is a reading and a derivation. The reading is the assembly: one definition, relation a and
+relation b, from which, with the two things put in for the read, one structure follows for every pair, the write and
+things with a size being kept apart from it. The derivation is the first page's: it begins from the two things put in
+for the read and from no total, by relations composed (§5, "From the single vantage", sets it out from the vantage),
+where classical takes the Cauchy as the law of a record (§2; R1699), and the Cauchy is the weight that composition
+leaves unchanged (R1686). Its premises are named on the first page and argued in §2 and §3, and one step of it rests
+on an argument that no mathematician has read. With a third possible, that neither a nor b is preferred comes out of
+them, and it is partly true by definition (R1761, R1830); for a pair alone it is put in, as the change of names.
 
 Neither the assembly nor the derivation was found stated, on a thin search, so both are new as such, on that search.
 Something is called new with its kind and its search named: a framing, an assembly, a derivation or a small result is
 new when it was not found on the search named; a number is new only when its prediction was written first and met, and
 none is claimed. Each "new" is a claim to test and to push further (R1806).
 
-**Where it stands.** Where a claim was checked, the run is named; where it is a reading, it is called one (R1530). Every
-claim of the cycle checked so far is an identity of its construction, a reproduction, or a simple model that a
+**Where it stands.** Where a claim was checked, the run is named; where it is a reading, it is called one (R1530).
+Every claim of the cycle checked so far is an identity of its construction, a reproduction, or a simple model that a
 laboratory's own theory betters. So it stands as a complete π-free reformulation, adequate wherever it has been taken,
-that as stated predicts nothing of its own. It would predict something once a thing's K is named before its data by two
-routes physics does not already tie and whose tie hangs on no criterion (§4, §5, §16; R1698, R1802, R1805). It has no
-tick to tie to anything (§4; R1877).
+that as stated predicts nothing of its own. It would predict something once a thing's K is named before its data by
+two routes physics does not already tie and whose tie hangs on no criterion (§4, §5, §16; R1698, R1802, R1805). Nor
+has it a *tick*, a smallest step of time, to predict with (§4; R1877).
 
 ---
 
