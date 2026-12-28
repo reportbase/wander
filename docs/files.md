@@ -1,7 +1,8 @@
 *`plans/six-again.md`, `runs/six-again/check.py` (28 Dec 2026, Tom, asked whether to give the reworded six to a new reader:
-"yes, give the reworded six to a new reader"):* the count holds. Two things are used and not said: as much of a at b as of
-b at a, and that all a and all b are among a read's values. Two put in by R1934 come out: the one row, once no gap is said of
-places from any homes together, and that between any two ways there is another. Reworded again; offered and not ruled.
+"yes, give the reworded six to a new reader"):* the count holds. Two things are used and not said: as much of a at b as of b
+at a, and that all a and all b are among a read's values. Two put in by R1934 come out: the one row, once no gap is said of
+places from any homes together, and that between any two ways there is another. Reworded again; ruled the same day (R1935),
+in §2, "What is left at the bottom", C2.54.
 
 *`plans/section-2-cold-2.md` (28 Dec 2026, Tom, asked whether to read all of section 2 of *Reads and Writes* cold and list
 what needs repair: "yes"):* 29 repairs are listed and none is made. The chief: what is told of three members from a = b = c

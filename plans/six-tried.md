@@ -118,3 +118,4 @@ went out came back in the meaning of *read*, and "one row" had been used without
 > Say "argued".
 
 All thirteen mends and the one on amplitudes are in §2, with a sentence in §5. The first page keeps its words.
+Reworded once more the same day (R1935, `plans/six-again.md`).

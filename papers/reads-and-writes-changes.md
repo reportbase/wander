@@ -2518,6 +2518,15 @@ record"). That one home read between two things apart tells neither closer than 
 now computed on a line with places even (`runs/one-home/check.py`, all four predictions held): places a median 0.79 of
 the gap, home 0.21 of it off, not shrinking. C5.90 is new. No new R number; no premise moved.*
 
+*28 December 2026, the same day: the six reworded again (Tom, asked whether to record this wording of the six as a
+ruling and bring section 2 into line: "yes, record this wording and bring section 2 into line"; R1935;
+`plans/six-again.md`). §2 now puts in that there is as much of a at b as of b at a, which it had said as if it
+followed, and that all a and all b are among a read's values. That a read is one row, and that between any two ways
+there is another, are no longer put in and are argued. No gap is said of the places that could be kept, from any
+homes. With these, eight of the repairs in `plans/section-2-cold-2.md` that touch the same sentences: S3 to S6, S13,
+S14, S16 and S28. That a place kept has a next to either side is no longer said to be in the write's words. C2.49,
+C2.50, C2.51, C2.53 and C2.54 are changed. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
