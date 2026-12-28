@@ -76,3 +76,6 @@ script; its figures were not read past the last line, "every K: True".
 read laid K places on, home and the horizon each the other's horizon, and the construction closes after 2K steps. The
 pieces are classical (the turn's composition, roots of unity, the Cauchy kept under it); what is the paper's is the
 reading, that no join is needed for home and the horizon to meet. No R number is taken; a wording goes to Tom.
+
+*Later, 28 December 2026* (R1946; Tom: "there is no join. in physical space, only in relational space."): the join
+this proof does without is a place in relation space only. Nothing in physical space is joined there.
