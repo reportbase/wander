@@ -10645,6 +10645,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1949** (28 Dec 2026; Tom: "they are similar in purpose, not function. both let you browse their relation space.";
+  asked whether to rule and record it and split the figure: "rule and record, split the figure. that only supports this
+  comparison. arctan has n relation space modifications to the more simple cauchy."). **The arctangent and the Cauchy
+  are alike in purpose, not in function: each lets a relation space be browsed. The Cauchy is the simpler, browsing the
+  K relation space by K places of equal weight, by tangent addition and division, with K only: the single vantage's way.
+  The arctangent browses the N relation space, and its modifications to the Cauchy are the N relation space's: N, the
+  whole round π, and the turn as the coordinate: the dual vantage's way.** Rewords R1948, which led with their being one
+  function: that arctan(t)/π + ½ is the Cauchy's weight out to t is classical arithmetic, kept as a remark, and not
+  their likeness. `two-toolbars.html`'s figure, one curve gone through both ways, is split into two panels with no curve
+  shared, only for this comparison. No new number (R1698). §4 "Alike in purpose" (was "One function, two directions");
+  C4.52 reworded.
 - **R1948** (28 Dec 2026; Tom: "arctan let's you sweep n relation space anf cautchy let's you sweep k relation space.";
   asked whether to rule and record it: "rule and record."). **The arctangent and the Cauchy are one function:
   arctan(t)/π + ½ is the Cauchy's weight out to t. What parts the N relation space from the K relation space is which

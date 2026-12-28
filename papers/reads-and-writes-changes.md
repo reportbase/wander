@@ -2626,6 +2626,13 @@ cautchy let's you sweep k relation space."; R1948): the arctangent and the Cauch
 goes through it by the arctangent and N, paying π, the K relation space by K equal shares and tangent addition, with no
 arctangent. C4.52. The first page is as it was.*
 
+*28 December 2026, later in the evening: §4's "One function, two directions" becomes "Alike in purpose" (Tom: "they are
+similar in purpose, not function. both let you browse their relation space."; "arctan has n relation space modifications
+to the more simple cauchy."; R1949): the arctangent and the Cauchy each browse a relation space, the Cauchy the simpler,
+K only; the arctangent the N relation space, with its modifications, N, the whole round π and the turn. The shared
+arithmetic kept as a remark, not their likeness. C4.52 reworded; the page's figure split in two. The first page is as it
+was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

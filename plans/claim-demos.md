@@ -1308,3 +1308,11 @@ drawing's, and the blue path's edges are the bar's tangents. Nor that the two ar
 **Checked.** In the page's own code, 769 shares from 0.0005 to 0.9989 at K = 4, 6 and 16, every one in the slot the
 bar's own edges give; N = 22 and 10⁶; the pointer and the arrow keys; light and dark, 1200 and 390 px, with no errors.
 Reduced motion, a real phone and `npm test` were not tried.
+
+**Since R1949.** Tom: "they are similar in purpose, not function. both let you browse their relation space."; "split the
+figure. that only supports this comparison. arctan has n relation space modifications to the more simple cauchy." The
+one curve is gone: two panels side by side, the arctangent browsing the N relation space (a place on the line, its spoke
+from one thumb above, its turn among N equal turns of the half round) and the Cauchy the K relation space (a bar of K
+equal places, each edge laid down onto the line by its tangent). The section's heading and its "What it shows" are of
+the figure before the split. Checked: 769 pixels at K = 4, 6 and 16, every slot's edges the bar's own; 600 places at N =
+8, 22 and 10⁶, every item the arctangent's; clicks and arrow keys; light and dark, 1200 and 390 px, with no errors.
