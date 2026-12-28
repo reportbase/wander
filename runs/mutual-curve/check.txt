@@ -1,0 +1,8 @@
+k = +1: curve 1; P1 straight reads shortest True; P2 move keeps the curve False, on the read (s + e)/(1 - k s e) True; P3 curve is k True; P4 fisheye dt/(1 + k t^2) True, area (1 + k r^2)^(-3/2) True
+k = +0: curve 0; P1 straight reads shortest True; P2 move keeps the curve True, on the read (s + e)/(1 - k s e) True; P3 curve is k True; P4 fisheye dt/(1 + k t^2) True, area (1 + k r^2)^(-3/2) True
+k = -1: curve -1; P1 straight reads shortest True; P2 move keeps the curve False, on the read (s + e)/(1 - k s e) True; P3 curve is k True; P4 fisheye dt/(1 + k t^2) True, area (1 + k r^2)^(-3/2) True
+k = +1: P5 angles - pi - k area, worst over 1000 triangles, relative to the area: 2.61e-13
+k = +0: P5 angles - pi - k area, worst over 1000 triangles, relative to the area: 1.36e-13
+k = -1: P5 angles - pi - k area, worst over 1000 triangles, relative to the area: 1.88e-13
+k = -1: P6 share of pairs of reads that cross inside the edge: 0.6843 of 10000
+held: P1 True, P2 False, P3 True, P4 True, P5 True, P6 True

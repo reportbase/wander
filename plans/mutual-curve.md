@@ -63,3 +63,35 @@ space lies on a circle or a ball (R1731): the curve is the relation's (R1690), t
 the dual vantage's drawing of it. Never that anything in the relation space moves: "the move" is the paper's word for a
 map that takes reads to reads (R1826). Not that a read tells three at once, nor anything of why space has three
 dimensions (R1794), nor of gravity. No R number is taken; a wording goes to Tom.
+
+## Results
+
+*Run 28 December 2026 (Tom: "yes, run it"), `runs/mutual-curve/check.txt`, four seconds.*
+
+| | Found |
+| --- | --- |
+| P1, straight reads are the shortest ways, k = +1, 0, −1 | yes, all three |
+| P2, the move composing a with b by e keeps the curve | **no** at k = +1 and −1; yes at 0. On the read it is (s + e)/(1 − kse) at all three |
+| P3, the curve is k at every place | yes: 1, 0, −1 |
+| P4, the fisheye dt/(1 + kt²) along every read through home; area (1 + kr²)^(−3/2) | yes, all three |
+| P5, angles − π − k × area, as a share of the area, 1,000 triangles a bend | worst 2.6 × 10⁻¹³ (+1), 1.4 × 10⁻¹³ (0), 1.9 × 10⁻¹³ (−1) |
+| P6, at k = −1, pairs of reads crossing inside the edge | 0.6843 of 10,000 |
+
+**Held:** P1, P3, P4, P5, P6. **Failed:** P2 at k = +1 and −1. The plan's statement was wrong. It said the move (a, b,
+c) ↦ (a − keb, b + ea, c) multiplies ⟨u, u⟩ by 1 + ke². It multiplies only the a, b part; kc² is left as it was. So that
+map is no move of the curve. On the read c = 0 the c part is nothing, which is why the read's own composition still came
+out.
+
+**Written after the run:** `runs/mutual-curve/move.py`, output `move.txt`. It takes the pair of length one, (α, β) with
+α² + kβ² = 1, put rationally: α = (1 − ku²)/(1 + ku²), β = 2u/(1 + ku²). The move (a, b, c) ↦ (αa − kβb, βa + αb, c)
+keeps ⟨u, u⟩ exactly and keeps the curve at all three bends, and on the read it is (s + e)/(1 − kse) with e = β/α. So
+the composition is a move of the curve when its pair has length one, as `horizon-home.html` already takes it. The
+failure is in the plan's map, not in the curve, but P2 as written did not hold.
+
+**So.** Within these checks the fisheye on one read and the curve of three members' places are one number, k. Along any
+read through home the length is dt/(1 + kt²), which is the fisheye at k = +1. Over the places the area is the 2D Cauchy,
+and the curve is k at every place. Composition by a pair of length one is a move that keeps it, so the fisheye is the
+same from every home. A triangle of three reads has angles adding to π + k × its area, to 3 × 10⁻¹³. At k = −1, about a
+third of pairs of reads never cross inside the edge, so of the three bends only +1 has every two reads crossing (R1827).
+The pieces are classical (Beltrami, Klein, Gauss, Girard). What is the paper's is the reading: the fisheye is what the
+curve of three members leaves on one read. No R number is taken; a wording goes to Tom.
