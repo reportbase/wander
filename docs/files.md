@@ -628,6 +628,12 @@ home between acts by a spin times the wait. Even waits give the fixed roll; wait
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
 
+*`plans/one-home.md` and `runs/one-home/check.py`, one home between two things (28 Dec 2026, Tom: "Plan the check"):*
+the step of R1933 argued and not run, that one home read in turn between two still things a gap apart keeps places about
+the gap wide and tells neither closer. By the first page's write on a line, 2,000 reads, 200 paths, three gaps; controls
+of two homes read in turn and one home on one thing, in fractions. Predicted: median place 0.5 to 1.5 gaps, median off
+0.1 to 0.4 gaps and not shrinking, the same at every gap, and the controls closed in under R1862's bound. Not yet run.
+
 *`plans/two-things.md`, is one cycle reading two things the place across in other words (28 Dec 2026, Tom: "yes"):* an
 argument, no run. Turning between the two is the place across, but one home cannot follow two things apart: its steps
 stay about the gap, so neither is told closer (from R1862, R1898; argued). So R1925 and R1931 put in two homes kept at
