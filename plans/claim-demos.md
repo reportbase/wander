@@ -1241,3 +1241,24 @@ and 390, with no errors and nothing off the side. Reduced motion, a real phone a
 K, no longer K + 1. Checked again in the page's own code at K = 6 and 16, `?H=1`, a list of 7 at K = 10 and `?K=5`
 (taken to 6): every item in one slot, the edges H tan(jπ/K) to 10⁻¹⁵, the tap, the arrow keys, a drag and the thumb's
 buttons, light and dark, 1200 and 390 px, with no errors.
+
+## 55. The ends meeting (`two-toolbars.html`, the bar bent)
+
+28 December. Tom, asked whether to show the toolbar's two end buttons meeting at the horizon: "yes, show the ends
+meeting". §4 "Where the toolbar picture breaks" (R1944), its first break in kind; no ruling of its own yet.
+
+**What it shows.** The relation-space bar's K buttons, one width each, laid along an arc whose turn is the bend times a
+whole round, home's edge at the top. Straight, it is the bar, its two end buttons at its two ends. Bent all the way,
+those two, which hold everything out to the horizon on either side, meet at the bottom, across from home: the horizon is
+one place.
+
+**What goes in.** K and the bend.
+
+**What is taken away.** The bend: straight, the bar cuts the ring at the horizon, as every toolbar does.
+
+**What it does not show.** That the relation space lies on a circle (R1731): the ring is the drawing's, and "ring" is
+our word (R1711). Nor that anything moves or bends in the relation space: the buttons stay as they were. Nor the list's
+items: a list from 0 has ends that do not meet (R1944), so they are left off.
+
+**Checked.** In the page, bends 0, 0.3, 0.5 and 1, K = 4, 6 and 16, light and dark, 1200 and 390 px, with no errors and
+nothing off the side; the slider sets the bend. Reduced motion, a real phone and `npm test` were not tried.

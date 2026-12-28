@@ -41,6 +41,8 @@ canvas { display: block; width: 100%; height: 64px; touch-action: pan-y; cursor:
 canvas.held { cursor: grabbing; }
 canvas.tall { height: 220px; cursor: default; touch-action: auto; }
 canvas.trace { height: 160px; cursor: default; touch-action: auto; }
+canvas.round { height: 360px; cursor: default; touch-action: auto; }
+.bend { width: min(320px, 70vw); accent-color: var(--a); }
 </style>
 </head>
 <body>
@@ -68,6 +70,10 @@ canvas.trace { height: 160px; cursor: default; touch-action: auto; }
     </div>
     <canvas id="rel" tabindex="0" aria-label="The toolbar over a relation space, with no N"></canvas>
     <canvas id="relh" class="tall" aria-label="The same buttons unclipped, each as tall as the span it holds"></canvas>
+    <div class="controls">
+      <div class="ctl"><span id="lb">The bar bent</span><input class="bend" id="bend" type="range" min="0" max="1" step="0.01" aria-labelledby="lb"></div>
+    </div>
+    <canvas id="ring" class="round" aria-label="The same buttons bent until the two end buttons meet at the horizon, across from home"></canvas>
   </div>
 
   <div class="figure">
@@ -89,7 +95,7 @@ canvas.trace { height: 160px; cursor: default; touch-action: auto; }
   var HS = [1, 2, 8, 32, 128];                         // the thumb's value in items, a setting apart from K (R1939, R1944)
   var NS = [8, 22, 50, 100, 1000, 1e6];
   var ENDS = [7, 1000, 1e6, 1e15, Infinity];
-  var st = { K: 0, N: 22, end: Infinity, f: 0, c: 500, H: 8 };
+  var st = { K: 0, N: 22, end: Infinity, f: 0, c: 500, H: 8, bend: 1 };
   var short = function (i) { return String(i); };
 
   // ── The canvases ───────────────────────────────────────────────────────────────────────────────
@@ -181,6 +187,38 @@ canvas.trace { height: 160px; cursor: default; touch-action: auto; }
     g.beginPath(); g.moveTo(W / 2, 2); g.lineTo(W / 2, F.Hh - 2); g.strokeStyle = css('--fg'); g.lineWidth = 2; g.stroke();   // home
     rel._geo = { ITEM: ITEM, K: K };
     drawTall(K);
+    drawRing(K);
+  }
+
+  // ── The bar bent (Tom: "yes, show the ends meeting"). The same K buttons, one width each, laid along an arc whose
+  // turn is the bend times a whole round, home's edge at the top. Bent all the way, the two end buttons, which hold
+  // everything out to the horizon on either side, meet at the bottom, across from home: the horizon is one place, not
+  // two. The bending is the drawing's (R1711, R1731): the buttons stay as they were and no place moves. The list's
+  // items are not drawn: the list starts at 0, and its two ends do not meet (R1944). ──
+  var ring = document.getElementById('ring');
+  function drawRing(K) {
+    var F = fit(ring), g = F.g, W = F.W, Hh = F.Hh, b = st.bend, L = Math.min(W - 24, Math.PI * (Hh - 16)),
+        d = Math.min(46, Hh / 7, 0.4 * L / (2 * Math.PI)), ITEM = L / K, gap = Math.min(3, ITEM / 8), cx = W / 2,
+        Phi = 2 * Math.PI * b, R = Phi > 1e-6 ? L / Phi : Infinity, e = Math.min(Math.PI, Phi / 2),
+        ext = isFinite(R) ? R * (1 - Math.cos(e)) + d * Math.max(0, Math.cos(e)) : d, y0 = 8 + Math.max(0, (Hh - 16 - ext) / 2);
+    g.clearRect(0, 0, W, Hh);
+    function at(u, o) {                                 // arc length u from home along the bar, o inward from its rim
+      if (!isFinite(R)) return [cx + u, y0 + o];
+      var a = u / R; return [cx + R * Math.sin(a) - o * Math.sin(a), y0 + R - R * Math.cos(a) + o * Math.cos(a)];
+    }
+    var focus = slots(K).map(function (s) { return s.focus; });
+    for (var j = -K / 2; j < K / 2; j++) {
+      var u0 = j * ITEM + gap, u1 = (j + 1) * ITEM - gap, n = 14, k, p;
+      g.beginPath();
+      for (k = 0; k <= n; k++) { p = at(u0 + (u1 - u0) * k / n, 0); k ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1]); }
+      for (k = n; k >= 0; k--) { p = at(u0 + (u1 - u0) * k / n, d); g.lineTo(p[0], p[1]); }
+      g.closePath();
+      var on = focus[j + K / 2];
+      g.fillStyle = on ? css('--a') : css('--chip'); g.fill();
+      g.strokeStyle = on ? css('--a') : css('--hair'); g.lineWidth = 1; g.stroke();
+    }
+    var h0 = at(0, -6), h1 = at(0, d + 6);
+    g.beginPath(); g.moveTo(h0[0], h0[1]); g.lineTo(h1[0], h1[1]); g.strokeStyle = css('--fg'); g.lineWidth = 2; g.stroke();   // home
   }
 
   // ── The same buttons unclipped (R1941). Each holds 1/K of the weight, the slopes from tan(jπ/K) to tan((j + 1)π/K),
@@ -302,6 +340,9 @@ canvas.trace { height: 160px; cursor: default; touch-action: auto; }
   var big = function (v) { return v === Infinity ? 'never' : v >= 1e15 ? '10¹⁵' : v >= 1e6 ? '10⁶' : v.toLocaleString('en-US'); };
   var q = new URLSearchParams(location.search);
   if (q.has('K')) st.K = +q.get('K'); if (q.has('N')) st.N = +q.get('N'); if (q.has('H')) st.H = Math.max(1e-6, +q.get('H'));
+  if (q.has('bend')) st.bend = clamp(+q.get('bend') || 0, 0, 1);
+  var bendEl = document.getElementById('bend'); bendEl.value = String(st.bend);
+  bendEl.addEventListener('input', function () { st.bend = +bendEl.value; drawRel(); });
   if (q.has('end')) st.end = q.get('end') === 'never' ? Infinity : +q.get('end'); if (q.has('c')) st.c = +q.get('c');
   if (has(0) && !has(Math.round(st.c))) st.c = lastFrom(0, Math.round(st.c));
   seg('segK', KS, 'K', function (v) { return v ? String(v) : 'fit'; }, function () {});
