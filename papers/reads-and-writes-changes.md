@@ -2351,6 +2351,13 @@ about how far off a tree is, sighted from two places: "yes"). §9 gains a paragr
 places best twice as far apart as the tree is off, and no distance from one spot, nor with the walk not counted. C9.2
 says the first of these and has one more check, `runs/two-sights/tree.py`. No ruling is made and no premise is moved.*
 
+*28 December 2026: R1925, §5's "What a beat is for" (Tom: "Look at the beat", then "yes" to the plan, "Run the check"
+and "Rule and record"). §5 gains a paragraph, "Another thing's leavings": within the framing a beat can be a second
+thing's leaving, one cycle reading two things, and the run held every prediction; where each beats the other the beats
+come bunched and lose far more than even beats. The Closing's "What gives the beat" says so, the state page's row on the
+write names it, and C5.88 is new, checked by `runs/beat-other/check.py`. What in the world would be the beat stays open.
+No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

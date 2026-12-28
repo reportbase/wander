@@ -3109,6 +3109,18 @@ held to a whole number. Coders whose steps follow their own answers are old, and
 that narrow and widen by events. This rule was not found stated, on two searches, summaries only, which is thin
 (R1806; `runs/one-write/check.py`; `plans/one-write.md`).
 
+*Another thing's leavings* (R1925). In this framing what goes on is a thing read, so a beat can be another thing's
+leaving: one cycle reads two things, and each time the second leaves a place the first has a read at a beat. Nothing
+else is put in. A still thing is then told by a bit at each of the other's leavings, a rest of both leaves nothing, and
+the beats need not be even (exact). What it costs is the other's going on. Read with K held, a thing that moves by
+chance leaves about 0.83 times in a unit of its moves, looked at in steps (computed). Read by this rule with no beat of
+its own, its places double at each leaving, so the first is told only as the log of how far the other has gone (exact).
+Where each is the other's beat the beats come bunched, since a leaving narrows the other's places and narrower places
+are left more often: 8.5 beats a unit, and a loss about twenty times that of even beats at the same rate (computed). In
+every case tried, home stayed within a place, and the places within six times the most covered between beats. What in
+the world would be that second thing is not said. Nor is it said that anything reads two things; that is put in
+(`runs/beat-other/check.py`; `plans/beat-other.md`).
+
 **What keeping a place is for** (R1867). To keep one of the K costs the quantization loss. What does that buy? Set it
 beside keeping an amount, as a comet keeps every push it is given in its speed. Let what is kept be knocked, a little
 at each act. The amount takes in every knock. The place, put back each time to the middle of the place it is in, is
@@ -7407,9 +7419,10 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   and it has to be set there finely (§15a; R1835).
 - *What sets K for a thing* (R1659). Until it is named, by routes physics does not already tie and whose tie hangs on no
   criterion (R1802, R1805), the cycle predicts nothing of its own.
-- *What gives the beat.* The cycle has no tick (§4; R1877) and the write asks for none: a beat is wanted for rests alone,
-  and need not be even (§5, "What a beat is for"; R1866). What in the world would be that beat is not known. What makes
-  acts even, where they are, is a part that comes back or many meetings counted, and nothing in a cycle (§11; R1788).
+- *What gives the beat.* The cycle has no tick (§4; R1877) and the write asks for none: a beat is wanted for rests
+  alone, and need not be even (§5, "What a beat is for"; R1866). What in the world would be that beat is not known. In
+  the framing it can be another thing read by the same cycle, whose leavings are the beats (§5; R1925). What makes acts
+  even, where they are, is a part that comes back or many meetings counted, and nothing in a cycle (§11; R1788).
 - *What sets which place lies across* from one act to the next, for a thing in the world. It is not in the relation
   space, and for a thing that moves not in the record either; for one that holds still, read by the first page's write,
   kept places tell most of it (§10; R1739, R1783, R1919).
