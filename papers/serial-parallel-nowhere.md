@@ -10645,6 +10645,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1925** (28 Dec 2026; Tom, asked whether to look at what gives the beat as another thing's leaving: "yes"; then "Run
+  the check", and of the wording drafted, "Rule and record"). **Within the framing a beat can be another thing's
+  leaving. One cycle reads two things, and each leaving of the second is a read at a beat for the first. A still thing
+  is then told a bit a leaving, a rest of both leaves nothing, and the beats need not be even (exact). It costs the
+  other's going on, and where each beats the other the beats come bunched and lose far more than even beats at the same
+  rate.** That one cycle reads two things is put in. Never say what in the world is the second thing, that anything
+  reads two things, nor that this finds a tick; never call it the better beat. A second thing with no beat of its own
+  leaves k + 1 times by 2ᵏ (exact); with K held, about 0.83 times a unit by chance, looked at in steps; each the other's
+  beat, 8.5 a unit and a loss about twenty times that of even beats (computed). Refines R1866. Not searched for; no new
+  number (R1698). `plans/beat-other.md`, `runs/beat-other/check.py`; §5 "What a beat is for", the Closing, C5.88.
 - **R1924** (27 Dec 2026; Tom, asked whether to record it as a ruling and change the first page's clause: "yes,
   record the ruling and change the first page's clause"). **The weight of a stretch of a read is a count: the share
   of the read's places that lie in it, as K grows. So that places alike weigh alike is not put in; it is what
