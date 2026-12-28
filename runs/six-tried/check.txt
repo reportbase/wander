@@ -1,0 +1,12 @@
+1. A crowd is parted by a read from inside it
+   the same place from the old home: True ; from a home at the second of them: False
+2. A row for each home, and the rows not one row
+   ways that are their own mirror: ['0,0', '1/2,0']
+   K for which some step comes to what lies across at the K-th go and not before: [2, 4, 8, 16]
+3. A ring of 12 ways has any place home, one row, and an end to every collection
+   K for which K steps come to what lies across: [2, 3, 6]
+4. A record of any places at all is some moving thing's
+   all 1,024 records of five reads: True
+5. Two rows: a move done four times that brings all back, and is no contradiction
+   two goes move places: True ; four bring all back: True
+   moves of two rows that bring all back at the third go, other than moving nothing: 0

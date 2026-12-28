@@ -1,3 +1,9 @@
+*`plans/six-tried.md`, `runs/six-tried/check.py` (28 Dec 2026, Tom, asked whether to have a fresh reader try to break the
+six: "yes, have a fresh reader try to break the six"):* six lines can stand, but not in R1932's words. That two ways no read
+tells apart are one follows from any way being home, and does not give one number; that step needs one row whichever place is
+home, and no gap said of every collection. A finite K needs a *place* kept, and chance answers do fit some moving thing. No
+fourth member being needed was attacked and stands. The six are reworded; offered and not ruled.
+
 *`plans/nine-things.md`, `runs/nine-things/check.py` (28 Dec 2026, Tom, asked whether to test whether any of the nine
 follows from the others: "yes, test whether any of the nine follows from the others"):* three of R1930's nine are not
 separate. Nothing needs that there be no fourth member, the relation space spoken of being that of a, b and c; holding
@@ -631,6 +637,12 @@ then "yes" to the plan and to the run):* `runs/place-across/check.py`'s act at K
 home between acts by a spin times the wait. Even waits give the fixed roll; waits spread over more than a half turn give
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
+
+*`plans/one-home.md` and `runs/one-home/check.py`, one home between two things (28 Dec 2026, Tom: "Plan the check"):*
+the step of R1933 argued and not run, that one home read in turn between two still things a gap apart keeps places about
+the gap wide and tells neither closer. By the first page's write on a line, 2,000 reads, 200 paths, three gaps; controls
+of two homes read in turn and one home on one thing, in fractions. Predicted: median place 0.5 to 1.5 gaps, median off
+0.1 to 0.4 gaps and not shrinking, the same at every gap, and the controls closed in under R1862's bound. Not yet run.
 
 *`plans/two-things.md`, is one cycle reading two things the place across in other words (28 Dec 2026, Tom: "yes"):* an
 argument, no run. Turning between the two is the place across, but one home cannot follow two things apart: its steps
