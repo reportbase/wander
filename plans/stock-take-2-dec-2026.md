@@ -92,3 +92,6 @@ Each open question of the core, asked: could any test tell the framing from the 
 - Read the data's paper for its setup before predicting (FPK assumed an air gap; the cavity was a wedge).
 - The band rule (R1668) held: EXM, DSV, CCV and OCB sized their bands from whole simulated samples before the data,
   and no kill in the stretch came from a band set too narrow.
+
+*28 December 2026 (`plans/physics-cold-9.md`): GCP's far clusters are 26, not 27. Its prior's 7% and OCB's 79% are of
+unlike errors; at f from 2 to 5 the two are 29% and 74%.*
