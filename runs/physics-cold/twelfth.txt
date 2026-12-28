@@ -1,0 +1,37 @@
+[1] a contact's factor on an aim error, struck by hand: D the centres apart, th the aim off the line of centres
+  D 3.0 th 0.0: by differences 2.000000; run/(2r cos phi) 2.000000; D/(2r cos phi) 3.000000
+  D 3.0 th 0.1: by differences 2.128628; run/(2r cos phi) 2.128628; D/(2r cos phi) 3.144337
+  D 3.0 th 0.25: by differences 3.337344; run/(2r cos phi) 3.337344; D/(2r cos phi) 4.476508
+  D 1.2 th 0.3: by differences 0.226089; run/(2r cos phi) 0.226089; D/(2r cos phi) 1.283410
+  so s is the striker's run to contact and not the centres' distance; at a full hit D/2r - 1 = 1/(h+v) - 1
+  one part in 570 (0.1 deg) to one in 16 (3.6 deg): factor 36.0 , digits 5.17 ; tan 0.1 deg = 1/ 573 , tan 3.6 deg = 1/ 15.9
+[2] the two ways to fill one 1: h + v = 1 at h = v: 0.5 ; h^2 + v^2 = 1: 0.70711
+[3] the flight: best launch slope with drag ~ 1 - a beta
+  beta 0.001 (1 - s*)/beta 0.2099
+  beta 0.003 (1 - s*)/beta 0.2097
+  to first order in beta, by quadrature: a = 0.21008
+[4] Froude: L x4, g kept: time and speed x 2.0
+[5] Boris: slope after a step, the lag, the speed
+  minus t 463 of 463 ; plus t 69 (t = 0 and coincidences); speed kept 477
+  lag over its first term at t = 0.05: 0.9985
+[6] Taylor's table
+  frames 25 to 15 ms 21 slope 0.426 without the first 0.3956 all 25 0.4058
+  median kt 18.12 ; first frame 4.28 ; range of the early frames 4.3 19.8
+  off 16.8, 21, 24.8 (%): [7.8, -13.7, -26.9]
+[7] rubble: a cumulative slope 1.578 in D is b = 0.526 in mass; Dohnanyi 2.5 is 0.833 ; both under 1, so both have mean mass by the largest
+[8] cooling a contact a sphere: (1 - e^2)/d of the temperature
+  d 2: energy lost a contact 0.9989 (1-e^2)T; a contact a sphere, T falls by 0.4995 (1-e^2)
+  d 3: energy lost a contact 1.0003 (1-e^2)T; a contact a sphere, T falls by 0.3334 (1-e^2)
+  2D plain at e = 0.9 0.095 , 0.95 0.04875 ; Nakanishi 0.093 against 0.095: 2.1 % less
+  measured -0.09343 and -0.04812 against the plain rate (%): 1.65 1.29
+[9] Vicsek: noise even in the angle by rejection; composing pairs
+  even in the angle: chi2 on 19 14.2 ; a square root a draw to bring it to unit length
+[10] where the walls take a share of the contacts: 443 centres in a room 59 diameters wide
+  share of the contact circles past a wall, density even: 4/(59 pi) = 2.16 % ; HAF found -2.54% of Enskog's bulk rate
+[11] the pressure at 0.60, three runs in the 100 R box, the first put right by 0.09 for the interpolation
+  weighted mean -0.35 +- 0.17
+[12] the flock's density: N/L^2 for the 1995 sizes [4.16, 4.0, 4.0, 4.01, 4.0]
+[13] rubble: a slope b from n pieces is known to about b/sqrt(n): [0.22, 0.23] ; of their difference 0.32
+[14] the belt's median above a cut D0 on a power law 1.876: D0 x 1.447 ; so 14.5 km for a cut at 10
+[15] against the plain (1 - e^2)/2 at e = 0.9 (%):  [1.76, 1.67, 2.4, 2.3, 2.36, 2.04]
+[16] 0.60 of the room 198 R wide: 7487 discs, so 99 diameters; lattice 1.1 % over
