@@ -2441,6 +2441,10 @@ step is made to shrink; on a row of the table K steps end at two places, and no 
 out are put back; and the table has a row for a home that does not go to the middle of the kept place (R1929). No
 premise is moved.*
 
+*28 December 2026, the same day: `two-taps.html` for §11's "What makes acts even", C11.5 (Tom: "build the next demo").
+§11 gains a paragraph on two taps kept by the order of their drips, and C11.5 has one more check,
+`runs/two-taps/taps.py`. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

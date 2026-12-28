@@ -400,6 +400,16 @@ step a share of how far off you are, the same on a rope, or all one length. Pres
 strip, the arrow keys. `?n=` 4 to 768; `?by=` share, rope, same; `?way=` once, half; `?go=0`. `window.__pole` (`state`,
 `walk`, `whole`, `draw`, `play`). Its check is `runs/round-a-pole/pole.py`. No text on it.
 
+*`two-taps.html`, two taps (28 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section 47; §11's "What
+makes acts even" (C11.5). Two taps, a in blue and b in red: at the top when each drip fell, in the middle all that is
+kept, whose came next, and at the foot a spacing with both even that leaves the same order, where there is one. Where
+there is none, two stretches as long are marked in violet, one with two or more red drips over the other. Under them
+every pace and start of two even taps, greener the more of the record they would leave, and every length of stretch with
+its most red over its fewest. The taps both even, slowing together, one or both by chance, or your own by the two
+buttons or the keys a and b; press a drip and it is called the other's. `?by=` even, slow, one, both; `?w=` an order in
+a and b; `?seed=`; `?go=0`. `window.__taps` (`state`, `fit`, `stretches`, `flip`, `draw`, `play`). Its check is
+`runs/two-taps/taps.py`. No text on it.
+
 *`tune-by-order.html`, a tune by its order (27 Dec 2026, the same request).* `plans/claim-demos.md`, section 27; §11's
 "What no record tells about time" and "The spacing given back", C11.4 and C11.14. A tune had back from the order of its
 notes alone, laid evenly at a pace the visitor sets, or with the place of a hand on a wheel of K kept with each note.
