@@ -1,0 +1,13 @@
+1. In fractions: the pair product's ratio is the turn's composition, 10,000 pairs: True
+
+2. Exact, K = 2 to 32, 48 and 64 (home 0, horizon at K, steps add, the turn to the horizon, twice, first return)
+   K =  2: True, True, True, True, True, first return after 4 steps
+   K =  3: True, True, True, True, True, first return after 6 steps
+   K =  4: True, True, True, True, True, first return after 8 steps
+   K =  8: True, True, True, True, True, first return after 16 steps
+   K = 16: True, True, True, True, True, first return after 32 steps
+   K = 32: True, True, True, True, True, first return after 64 steps
+   K = 64: True, True, True, True, True, first return after 128 steps
+   every K: True
+
+3. The weight: half the ring is K places, each 1/(2K) of the whole round; home taken out to t, worst share off 2.4e-16
