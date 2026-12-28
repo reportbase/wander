@@ -684,6 +684,15 @@ home between acts by a spin times the wait. Even waits give the fixed roll; wait
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
 
+*`plans/mutual-curve.md` and `runs/mutual-curve/check.py`, the mutual curve of three, and the fisheye (28 Dec 2026; Tom:
+"three things in a b c in a relation space have a mutual curve. seems like the fisheye is related to that somehow"):*
+whether the fisheye on one read, dt/(1 + t²), and the curve of three members' places are one number, the sign in ac −
+bd. The chart x = b/a, y = c/a with the length g_k that comes with the bend k = +1, 0, −1: exact checks that straight
+reads are its shortest ways, that the move composing a with b keeps it and is (s + e)/(1 − kse) on a read, that its
+curve is k everywhere, and that along a read through home it is the fisheye and its area the 2D Cauchy; in floats,
+triangles of three reads adding to π + k × area, and at k = −1 reads that never cross. Classical pieces (Beltrami,
+Klein, Girard); the reading would be the paper's.
+
 *`plans/horizon-home.md` and `runs/horizon-home/check.py`, home taken out to the horizon (28 Dec 2026; Tom: "there is no
 actual join. that is just abstract mathematical space.", then what to prove, and "and that this construction closes into
 a circle."):* a proof by composition alone that the read whose home is taken out to the horizon, s ↦ −1/s, has home's
