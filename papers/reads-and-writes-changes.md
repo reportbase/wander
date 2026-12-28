@@ -2373,6 +2373,10 @@ No premise is moved.*
 1, which a table with catches does not have. C5.81 says so and has one more check, `runs/push-by-push/push.py`. No
 ruling is made and no premise is moved.*
 
+*28 December 2026, the same day: `round-a-shape.html` for §9's "A chain of pivots", C9.4 (Tom, after the push page:
+"build the next demo"). §9 gains a paragraph on which kept pairs are spare and how wide a gap a misread corner leaves,
+and C9.4 says both and has one more check, `runs/round-a-shape/walk.py`. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
