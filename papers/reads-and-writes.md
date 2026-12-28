@@ -1259,10 +1259,11 @@ Three are for the read. How the members stand is how much there is of each to th
 other as of the other at the one, with nothing added but which side of home. Any way they can stand can be home, by a
 move that keeps how much there is of every place at every other and takes reads to reads. And a way that no read rules
 out is a way to stand, so there is no gap: where any finite number of the places that could be kept, from any homes,
-share a way, their ends counted in, some way is in them all. Two are for the write (§5, "Why the parts of the write").
-Which of the K places is kept hangs on which of them a thing stands in: had it stood in another, that one would have
-been kept, or kept more often. And the next read is a read of the place that was kept. One is for size, that the 1 is
-a length. They do not ask less than the first page, since they say that *any* place can be home.
+share a way, their ends counted in, some way is in them all. A read of b : c, with a left to run, keeps such a place
+too: all the ways a, b and c stand that have b : c in it (R1947). Two are for the write (§5, "Why the parts of the
+write"). Which of the K places is kept hangs on which of them a thing stands in: had it stood in another, that one
+would have been kept, or kept more often. And the next read is a read of the place that was kept. One is for size,
+that the 1 is a length. They do not ask less than the first page, since they say that *any* place can be home.
 
 None of the six follows from the other five. For the first there are two cases, one a clause. Take a ring on which how
 much there is of home falls to none over a third of the way round and comes back over the rest: any place can be home,
@@ -1313,11 +1314,30 @@ crossing names the ratios. That K is finite leans on each place's having a next,
 on a place being kept that is to last. That K is 2 or more is only that which is kept hangs on where a thing stands.
 The write still does not follow from the read. The K places of three can be had by Salzmann's theorem too (R1904,
 below). That way has one number and how reads cross in it already, so it is a second way and is not used in the order.
-The reasons use three things more that the six do not say, and these are held too, beside the six (R1936): that each
-place kept has a next one to either side (R1926), that near places have near b : c, for how reads cross (R1911), and
-that a and b are different and no two lots of one stuff (§1), for a third (R1906). Whether any of the three follows
-from the rest was not tried. Which reason leans on which was read by hand (`runs/what-is-left/check.py`;
-`plans/what-is-left.md`).
+The reasons use two things more that the six do not say, and these are held too, beside the six (R1936, R1947): that
+each place kept has a next one to either side (R1926), and that a and b are different and no two lots of one stuff
+(§1), for a third (R1906). What each could be changed for is said next. Which reason leans on which was read by hand
+(`runs/what-is-left/check.py`; `plans/what-is-left.md`).
+
+*The two beside the six* (R1947). Neither follows from the six. Take slots from home each half as wide as the last,
+closing on a way where another slot starts. Every one has a width and can be read again, and the one that starts there
+has none next to it on that side (exact). It could be put in instead that a read's places are alike, one taken to
+another by a move that keeps how much. Then they are all as wide as each other. Endless ones in one ring would be
+narrower than any width, and a place kept is no point, so they are a finite number and each has a next. And a pair by
+itself can name its places by counting steps, which makes a and b two lots of one stuff, and all six still hold. With
+a third it cannot be so: counted by steps, b to a, c to b and a to c do not multiply to 1, as they should round three,
+but for 1 : 2 : 3 to 1.028 (computed). So a third gives that a and b are different, and that they are different is the
+reason for a third. One of the two is held, whichever is chosen. Both are swaps.
+
+*Near places have near b : c* was a third beside the six, and it comes out of the third line. Count the places of b :
+c among those that leave no gap, from any homes, and the whole is compact (Alexander's theorem again). Any two ways
+are told apart, by reads from a home off the one through both, cut between them: every way is in one side or the
+other, and each of the two in one alone. So two near ways have near reads out of any home but one near them, which is
+what was wanted. Said only of places along one read the third line does not give it. The steps along every read can be
+counted anew by a rule that keeps adding and scatters places side by side (classical: Hamel 1905, by choice; from
+memory). The turns, the reads, the K places and the lack of a gap along each read all stay, and near places by the new
+count have far b : c. It is one line made wider, and no premise saved. Argued, and the recount is said and only in
+part computed (`plans/three-beside.md`, `runs/three-beside/check.py`).
 
 *One sentence for most of it* (R1916, R1918). *How a, b and c stand is how much there is of each to the others, with
 nothing added, and any way they can stand can be home.* "With nothing added" means here that nothing else is needed to
@@ -1469,11 +1489,11 @@ shares (`plans/why-one-read.md`, `runs/why-one-read/check.py`).
 told by two of b : c, c : a and a : b, the first two unless it is on the read through a and b, and that is two
 numbers. Take two homes p and q, and a read out of each, two different reads, that cross at a place x, neither p nor
 q. Where no place is preferred, joining makes no jump from any home, since it makes none from a (that near places have
-near b : c is put in). So each place near x is told by its two reads, the one out of p and the one out of q, and no
-two places have the same two. Two numbers told by two numbers, without a jump and never twice the same, fill some room
-round where they start (classical: Brouwer 1912). So every read out of p near the first crosses every read out of q
-near the second, and near x. Reads near those two that miss p and q cross too, since near x each goes from one side of
-the other to the other side.
+near b : c comes of there being no gap, "The two beside the six", above). So each place near x is told by its two
+reads, the one out of p and the one out of q, and no two places have the same two. Two numbers told by two numbers,
+without a jump and never twice the same, fill some room round where they start (classical: Brouwer 1912). So every
+read out of p near the first crosses every read out of q near the second, and near x. Reads near those two that miss p
+and q cross too, since near x each goes from one side of the other to the other side.
 
 And any two reads do cross. Reads close, so no row of places runs off to one that is not there. Then the pairs of
 reads out of p and q that cross have room round them and leave no edge out, and they are in one piece, so they are all
@@ -1535,12 +1555,13 @@ What is held, and not shown, is that each place has a next, so that a read keeps
 words, *a read of the place that was kept*, give the half of it that a place is no point: a cycle that kept a point
 and sent home there would have no K (R1934). They do not give the next. Slots each half as wide as the last can close
 on a way where another slot starts, and that one, with a width like the rest, has none next to it on that side
-(exact). So a next to either side is held besides. The reason for a place is the write's, and is one only if what is
-kept is to last. A point is an amount, and any knock makes it another point, while a place kept can be put back to its
-middle and outlasts knocks under half its width (R1867). That a read leaves a finite number of bits is no reason. An
-answer spread evenly over a third of the ring round where the thing is leaves log₂ 3 bits, as three places do, and has
-no places. So it is a swap for the word "finite". It says that K is finite and never which K; that K is 2 or more is
-only that with one place nothing is told (`plans/why-finite-k.md`, `runs/why-finite-k/check.py`).
+(exact). So a next to either side is held besides (R1936), or that a read's places are alike in its place ("The two
+beside the six", above; R1947). The reason for a place is the write's, and is one only if what is kept is to last. A
+point is an amount, and any knock makes it another point, while a place kept can be put back to its middle and
+outlasts knocks under half its width (R1867). That a read leaves a finite number of bits is no reason. An answer
+spread evenly over a third of the ring round where the thing is leaves log₂ 3 bits, as three places do, and has no
+places. So it is a swap for the word "finite". It says that K is finite and never which K; that K is 2 or more is only
+that with one place nothing is told (`plans/why-finite-k.md`, `runs/why-finite-k/check.py`).
 
 *Why a third should be possible* (R1906). Because a and b have no size. What is to be told is a ratio, b/a. With sizes
 it would be one amount over another. Without them it has to be told by how places stand to each other. Reads that
@@ -7956,6 +7977,8 @@ order, the map from the records and the checklist of what must survive are in `p
   orbits. *PNAS* 107, 17515–17520. (Searched for the lines used.)
 - Goehring, L. and Morris, S. W. (2008). The scaling of columnar joints in basalt. *Journal of Geophysical Research*
   113, B10203. (The abstract.)
+- Hamel, G. (1905). Eine Basis aller Zahlen und die unstetigen Lösungen der Funktionalgleichung: f(x + y) = f(x) +
+  f(y). *Mathematische Annalen* 60, 459–462. (Not opened.)
 - Hamilton, M., Jackson, M., Chadima, M., Egli, R. and Elmore, R. D. (2024). Strongly negative low-field variation of
   magnetic susceptibility: rock magnetic character of the basement-cover interface of northeastern Oklahoma. *Journal
   of Geophysical Research: Solid Earth* 129, e2023JB028606. (Searched for Rayleigh's law.)
