@@ -2457,6 +2457,18 @@ side by side, never a lean toward large ones. Where K falls for a thing is where
 it has, how it aggregates. That most things have a large K, so that what is seen reads as continuous, is the world's if
 it is so, never the stage's; a thing of few parts, two outcomes and no more, has a small one.
 
+*The read does no logic and no computation* (R1957; Tom: "the read must have no logic or computation."; "any computation
+or logic is in physical space."; held at his word ("save it for later consideration"; "yes, fold it into the held
+draft"), then "rule and record R1957"; as R1801 has relation space calculate nothing). The read presents the density in
+thumbs, with no concept of anything (R1955), and a write of 64 slots is one act, not six halvings (R1780). Nothing in a
+read is worked out. Any computation or logic is physical space's (R1956): the edges' tangents and square roots, which we
+work out, we being in physical space; a root of degree k and a k-way choice, which are the write's (CBU run 6), the
+write being in lengths; the arctangent's total and π; and every comparison put in, "no wider than the step" (R1862) and
+"m at least the thing's most move" alike. That the edges at K = 2, 4, 8 … take only square roots, and other K higher
+roots, is a fact of that arithmetic and gives no K a place: every K is free alike (R1801). Never say a read finds,
+takes, works out, halves, chooses or computes anything, nor that anything worked out, compared or chosen is the relation
+space's.
+
 **Relation space is the read, physical space the write** (R1939; Tom: "use the term physical space not physics through
 ouy. what follows - relation space is the read, physical space is the write."; "I don't think the thumb has any thing
 to do with k."). The read holds every way a and b stand, with no size; what is kept, and every value, is physical
@@ -4896,10 +4908,10 @@ best. For distances kept to a band with hard ends it is not quite. On a flat fac
 even slots' error is within 0.05% of the least at K = 512. That face's own rings of equal light, at √(j/(K − j)), hold
 more bits there and err 1.83 times as much.
 
-**Something to read in every doubling.** The density at 2^k thumbs is sech(k ln 2): a read finds something at every
-scale, a decimal digit per 3⅓ doublings. With each doubling given its share, all of them together, without end either
-way, cost about 4.5 times what the middle one does as measured on the walk, against π/ln 2 ≈ 4.53 (TWK runs 4 and 5). As
-a control, the read is a dial: s = sinh ζ, the corner at ζ = 0.881, a turn of the dial a scale (`dial.js`, in the
+**Something to read in every doubling.** The density at 2^k thumbs is sech(k ln 2): there is something to read at every
+scale (R1957), a decimal digit per 3⅓ doublings. With each doubling given its share, all of them together, without end
+either way, cost about 4.5 times what the middle one does as measured on the walk, against π/ln 2 ≈ 4.53 (TWK runs 4 and
+5). As a control, the read is a dial: s = sinh ζ, the corner at ζ = 0.881, a turn of the dial a scale (`dial.js`, in the
 calendar's repository; Shepard 1964 for a scale that never ends). A record at the size of what it records is a map at
 full scale (Carroll 1893, Borges 1946); a circle that cycles is N known (R1289; PYT, BLD).
 

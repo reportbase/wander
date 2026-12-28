@@ -10651,6 +10651,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   laid on top.** That K places are alike is said of slots laid on the weight, so it does not replace "each has a
   next", the swap R1947 offered. The first page, which gets the weight from K places and the move between them, is not
   changed by this. On R1690, R1881, R1904, R1926, R1937. *Reads and Writes* §2 and §3; C2.55, C3.33.
+- **R1957** (28 Dec 2026; Tom: "the read must have no logic or computation."; "any computation or logic is in physical
+  space."; held at his word ("save it for later consideration"; "yes, fold it into the held draft"), then "rule and
+  record R1957"). **The read does no logic and no computation. It presents the density in thumbs, with no concept of
+  anything, and a write of 64 slots is one act, not six halvings. Any computation or logic is physical space's: the
+  edges' tangents and square roots, which we work out; a root of degree k and a k-way choice, the write's; the
+  arctangent's total and π; and every comparison put in, m's included.** Rules the draft held on the state page (item 6
+  there until now). That K = 2, 4, 8 … take only square roots is that arithmetic's and gives no K a place in the read
+  (R1801); the lead that powers of two were the read's own, offered in the chat, is not taken. §15's "a read finds
+  something at every scale" becomes "there is something to read at every scale". Rule 188's "a read is one act and
+  leaves one bit" is marked, after rule 76 and R1955. Not yet searched: wordings that do not begin "a read" or "the
+  read", and whether every "put in" names something physical space can give. No new number (R1698). §4 "The read does no
+  logic and no computation"; C4.54.
 - **R1956** (28 Dec 2026; Tom, 28 December, over a chat held on the state page: "a and b exist, the already have an
   orientation. a and b are anchored together into a relation space. it already exists in physical space."; "physical
   space has already given the relations of a and b a size."; "yes, a + b = 1 is the anchor"; "a read has no idea of a

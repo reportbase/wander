@@ -2677,6 +2677,12 @@ physics, gives the rest; the read is in relations and the write in lengths, with
 can be known without the size, and a size never without a relation; the ring and the circle stay, not needed for K.
 C1.13 added. The first page is as it was.*
 
+*28 December 2026, at midnight: §4 gains "The read does no logic and no computation" after "Where physical space steps
+in" (Tom: "the read must have no logic or computation."; "any computation or logic is in physical space."; "rule and
+record R1957"; R1957): every computation, comparison and choice is physical space's, and no K has a place in the read.
+§15's "a read finds something at every scale" becomes "there is something to read at every scale". C4.54 added. The
+first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
