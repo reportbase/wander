@@ -55,14 +55,14 @@ together. A *step* is one of the K, or it is home's, and then it is called so.
    through every value. All the ways together are the *relation space*. Any two places have one read between them (§2,
    "One read between any two"; R1840), and reads join and cross without a jump: where two cross, any two near them
    cross near by (R1844). No read holds a third; one only has to be possible (§2; R1739, R1742, R1817, R1826).
-2. *K places.* Each read has a finite number K of places of its own, 2 or more, that hold it whole. One move of the
-   whole relation space, which takes reads to reads and makes no jump, takes every place of the read to the next one
-   along. From any home, K steps come to another place, the one that lies *across*, and K more come home. So right
-   round there are 2K, the K and the one across from each. K counts each such two as one. The steps take what lies
-   across on one read to what lies across on the read it goes to. The weight of a stretch of a read is a count: the
-   share of the read's places that lie in it, as K grows. So places alike weigh alike (§2, "The K places in place of
-   the clause", "What carrying the places along is for", "The weight is a count"; §3; R1702, R1826, R1829, R1830,
-   R1850, R1924).
+2. *K places.* Each read has a finite number K of places of its own, 2 or more, that hold it whole (§2, "Why a read
+   has a finite number of places"; R1926). One move of the whole relation space, which takes reads to reads and makes
+   no jump, takes every place of the read to the next one along. From any home, K steps come to another place, the one
+   that lies *across*, and K more come home. So right round there are 2K, the K and the one across from each. K counts
+   each such two as one. The steps take what lies across on one read to what lies across on the read it goes to. The
+   weight of a stretch of a read is a count: the share of the read's places that lie in it, as K grows. So places
+   alike weigh alike (§2, "The K places in place of the clause", "What carrying the places along is for", "The weight
+   is a count"; §3; R1702, R1826, R1829, R1830, R1850, R1924).
 
 And one naming: a, b and c name three places too, all a, all b and all c, each across from the others. Three such
 always exist, and any three such are alike (R1830).
