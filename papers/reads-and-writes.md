@@ -5001,6 +5001,13 @@ units out. Costs: fractions grow digits (so the place is put on a grid at each c
 in steps, it is slow, and classical fixes reach the same. **Checked**: 0 trig calls in 300 steps, 100 of 100 walks
 retraced exactly (`thumbs-walk.html`, `sky-city.html`; TWK, PWL).
 
+*There and back* shows it (`there-and-back.html`, `runs/there-and-back/walk.py`). A toy robot goes 40 legs of whole
+steps, each turn told as a ratio, and is sent back by the same record. With its heading kept as fractions 300 walks of
+300 end exactly home, on every place of the way out again. With the heading put to d decimal places after each turn
+about one in ten does, by luck, and the middle miss is some 17 of the last place whatever d is. The fractions grow to
+about 18 digits going out and shrink to one coming home. Whole degrees added up, and looked up afresh each time, come
+home as well, the classical fix, by places a little off where the turns lead.
+
 Pair-keeping algorithms (Bresenham, atan2, rational turns, the median, inverse depth, CORDIC's direction) were exact
 where their angle forms misrounded, drifted, lost the side or overflowed; CORDIC's gain, the DFT's roots of unity and
 the mean are completions (ALG, 15 of 16, the sixteenth's successor not killed).
@@ -7623,8 +7630,8 @@ for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` 
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` for §5;
 `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
 `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
-`globe-dots.html`, `sparks.html` and `find-star.html` for §10; `tune-by-order.html`, `two-taps.html` and
-`round-a-pole.html` for §11; `running-guess.html` for §15a; `two-dials.html` for §15b.
+`globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`,
+`two-taps.html` and `round-a-pole.html` for §11; `running-guess.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

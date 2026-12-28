@@ -2445,6 +2445,10 @@ premise is moved.*
 §11 gains a paragraph on two taps kept by the order of their drips, and C11.5 has one more check,
 `runs/two-taps/taps.py`. No ruling is made and no premise is moved.*
 
+*28 December 2026, the same day: `there-and-back.html` for §11's "Run as code", C11.2 (Tom, after the two taps page:
+"build the next demo"). §11 gains a paragraph on a walk out and back by one record, and C11.2 says what rounding costs
+and has one more check, `runs/there-and-back/walk.py`. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

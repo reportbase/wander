@@ -1,0 +1,10 @@
+fractions: 300 of 300 walks of 40 legs end exactly home, 300 on every place of the way out again; digits in the farthest place's lower number, middle 18.0, 9 to 30
+ 1 places: home exactly 33 of 300, middle miss 1.78e+00 steps, 17.8 of the last place
+ 2 places: home exactly 31 of 300, middle miss 1.73e-01 steps, 17.3 of the last place
+ 3 places: home exactly 33 of 300, middle miss 1.76e-02 steps, 17.6 of the last place
+ 6 places: home exactly 32 of 300, middle miss 1.60e-05 steps, 16.0 of the last place
+ 9 places: home exactly 21 of 300, middle miss 1.88e-08 steps, 18.8 of the last place
+12 places: home exactly 31 of 300, middle miss 1.72e-11 steps, 17.2 of the last place
+15 places: home exactly 25 of 300, middle miss 1.83e-14 steps, 18.3 of the last place
+a computer's usual numbers: home exactly 0 of 300, middle miss 7.3e-15 steps
+whole degrees added up and looked up to 3 places: home exactly 300 of 300, by places that are not where the turns lead
