@@ -4761,6 +4761,12 @@ direction, the two thumbs crossed, above; it takes them all to give the weight.
 One vantage, then, has many reads at once in space, and in the plane it has two, one to each side of home (R1624).
 **Checked** in symbols and with two million draws (`runs/space-read/check.py`).
 
+*Sparks over a floor* shows it (`sparks.html`, `runs/sparks/sparks.py`). A firework one height above a floor throws
+sparks alike every way. By how far along a line they fall, half are within one height, whichever way the line is laid;
+by how far out from its foot, half are within √3 heights. They are the same marks, and a spark near along one line can
+be far along the other. Turn it evenly and tip it evenly instead, which is the reads averaged, and half are within 1
+out, but along any line half are then within 0.55, and no line has the Cauchy.
+
 *One K, and a ring of reads.* One act is one read, and that read has all of K (R1780). K is not divided among a
 vantage's reads: they are taken in turn, an act each. A vantage has one capacity, and K slots for each of endlessly many
 reads would be no finite capacity. One read uses all of K and has nothing over: its K slots, with the third share left
@@ -7599,8 +7605,8 @@ for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` 
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` for §5;
 `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
 `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
-`globe-dots.html` and `find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html` for §15a;
-`two-dials.html` for §15b.
+`globe-dots.html`, `sparks.html` and `find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html` for
+§15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

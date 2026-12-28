@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sparks over a floor</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 10, "How this
+   stands to §2", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --out: #7a3cff;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --out: #b79aff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --out: #b79aff; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#floor, #shares, #every { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #floor { touch-action: none; cursor: grab; } #every { touch-action: pan-y; cursor: ew-resize; } #floor:focus:not(:focus-visible) { outline: none; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Sparks over a floor</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegN">Sparks</span><div class="seg" id="segN" role="group" aria-labelledby="lsegN"><button type="button" data-v="50">50</button><button type="button" data-v="500">500</button><button type="button" data-v="5000">5000</button></div></div>
+      <div class="ctl"><span id="lsegB">Thrown</span><div class="seg" id="segB" role="group" aria-labelledby="lsegB"><button type="button" data-v="alike">Alike every way</button><button type="button" data-v="round">Turned and tipped evenly</button></div></div>
+      <div class="ctl"><span id="lo">The firework</span><div class="seg" role="group" aria-labelledby="lo"><button type="button" id="bAgain">Again</button></div></div>
+    </div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="floor" viewBox="0 0 360 360" tabindex="0" role="group" aria-label="A floor seen from above, with the marks of sparks thrown from one height over its middle. Green is the band that holds half of the marks by how far they are along the line, and the violet round holds half of them by how far out they are. The gold marks are one height along the line. Drag to turn the line, or the arrow keys."></svg></div>
+    <div class="figure"><svg id="shares" viewBox="0 0 360 360" role="img" aria-label="How many of the marks are within each distance, along the line in green and out from the middle of the floor in violet. The broken line is half of them. Gold is one height."></svg></div>
+  </div>
+  <div class="figure"><svg id="every" role="group" aria-label="The line laid every way round, and how far along it half of the marks are each time, in green. The gold line is one height. The violet line is how far out half of them are. Press or drag to turn the line."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // SPARKS OVER A FLOOR (28 Dec 2026, Tom, after City blocks: "build the next demo"; plans/claim-demos.md, section 45).
+  // The paper's section 10, "How this stands to section 2" (C10.4; R1772), and "More facings" in section 2 (C2.14); runs/sparks/sparks.py and runs/space-read/check.py.
+  //
+  // A firework hung one height above a floor throws sparks alike every way, and each leaves a mark. How far off do half of them land?
+  // Along any one line, whatever way it is laid, and leaving free how far they are off to its side: half are within one height. That is one relation, home and the place across the line points to, and its middle is the nexus.
+  // Straight out from the foot: half are within the root of 3, 1.73 heights. A spark near along one line can be far along the other.
+  // They are the same marks. Every read has its middle at 1, and the 1.73 is in all of them taken together and in no one of them: no one read tells how many ways across there are.
+  // Taken away: that the sparks go alike every way. Have the firework tip evenly and turn evenly instead, each direction round given one read's sparks, and out from the foot half are within 1, the marks crowd at the foot, and no line has its middle at 1.
+  // Put in: sparks that fly straight, thrown alike every way. Where the marks fall is paint, here thrown by the stage's own law. Both middles are the marks' own, counted, and settle as more are thrown.
+  // A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), one = (k, d, L) => L.includes(q.get(k)) ? q.get(k) : d, num = (k, d, a, b) => { const v = parseFloat(q.get(k)); return Number.isFinite(v) ? clamp(v, a, b) : d; };
+  const state = { by: one('by', 'alike', ['alike', 'round']), N: +one('N', '5000', ['50', '500', '5000']), turn: num('turn', 25, 0, 179) * Math.PI / 180, shown: 0, going: false, seed: 1 };
+  let px, py, pr; // the marks, in heights from the foot
+  function rnd(a) { return () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function toss() { const r = rnd(state.seed * 7919), n = state.N; px = new Float64Array(n); py = new Float64Array(n); pr = new Float64Array(n); for (let i = 0; i < n; i++) { const u = 1 - r(), z = state.by === 'alike' ? u : Math.sin(u * Math.PI / 2), t = 2 * Math.PI * r(), d = Math.sqrt(1 - z * z) / z; pr[i] = d; px[i] = d * Math.cos(t); py[i] = d * Math.sin(t); } }
+  const sorted = n => pr.slice(0, n).sort(), along = (t, n) => { const c = Math.cos(t), s = Math.sin(t), v = new Float64Array(n); for (let i = 0; i < n; i++) v[i] = Math.abs(px[i] * c + py[i] * s); return v.sort(); }, mid = v => v.length ? (v[v.length - 1 >> 1] + v[v.length >> 1]) / 2 : 0;
+  const V = 360, R = 5, U = V / 2 / R, S3 = Math.sqrt(3); let now = {};
+  function floor() {
+    const n = state.shown, m = V / 2, a = now.a, o = now.o, deg = f(-state.turn * 180 / Math.PI), w = Math.min(a * U, 400); let d = ''; for (let i = 0; i < n; i++) if (Math.abs(px[i]) < R && Math.abs(py[i]) < R) d += `M${f(m + px[i] * U)},${f(m - py[i] * U)}h0`;
+    let s = `<g transform="rotate(${deg} ${m} ${m})"><rect x="${f(m - w)}" y="-120" width="${f(2 * w)}" height="600" fill="${css('over')}" fill-opacity="0.2"/><path d="M${f(m - w)},-120v600M${f(m + w)},-120v600" stroke="${css('over')}" stroke-width="2.5"/></g>`;
+    s += `<path d="${d}" stroke="${css('fg')}" stroke-width="${state.N > 1000 ? 2 : state.N > 100 ? 3 : 5}" stroke-linecap="round" opacity="${state.N > 1000 ? .45 : .7}"/><circle cx="${m}" cy="${m}" r="${f(o * U)}" fill="none" stroke="${css('out')}" stroke-width="3.5"/>`;
+    s += `<g transform="rotate(${deg} ${m} ${m})"><path d="M${m - 158},${m}h316" stroke="${css('fg')}" stroke-width="2.5"/>`; for (const x of [-1, 1]) s += `<path d="M${f(m + x * U)},${m + 3}l-6,10h12z" fill="#e8a500"/><circle cx="${m + x * 158}" cy="${m}" r="9" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="3.5"/>`; s += `</g><circle cx="${m}" cy="${m}" r="5" fill="${css('fg')}"/>`; $('floor').innerHTML = s;
+  }
+  // how many of the marks are within each distance, along the line and out from the foot, up to all of them; the broken line is half
+  const X = d => 12 + d / R * (V - 24), Y = p => 340 - p * 320;
+  function shares() {
+    let s = `<path d="M8,340H352" stroke="${css('line')}" stroke-width="2"/><path d="M8,${Y(.5)}H352" stroke="${css('fg')}" stroke-width="1.5" stroke-dasharray="6 5"/>`; const n = state.shown; for (const [v, col, m] of [[now.va, 'over', now.a], [now.vo, 'out', now.o]]) { if (!n) break; let d = `M${X(0)},${Y(0)}`, k = 0; for (let i = 1; i <= 160; i++) { const x = R * i / 160; while (k < n && v[k] <= x) k++; d += `L${f(X(x))},${f(Y(k / n))}`; } s += `<path d="${d}" fill="none" stroke="${css(col)}" stroke-width="3.5"/><path d="M${f(X(Math.min(m, R)))},${Y(.5)}V340" stroke="${css(col)}" stroke-width="2" stroke-dasharray="3 4"/><circle cx="${f(X(Math.min(m, R)))}" cy="${Y(.5)}" r="7" fill="${css('panel')}" stroke="${css(col)}" stroke-width="3.5"/>`; }
+    s += `<path d="M${f(X(1))},343l-6,10h12z" fill="#e8a500"/>`; $('shares').innerHTML = s;
+  }
+  // the line laid every way round, and where its middle is each time; out from the foot there is one middle, whatever the line
+  const wide = el => Math.max(300, Math.min(832, el.clientWidth || 832)), ROUND = 60; let ew = 0;
+  function every() {
+    const el = $('every'), w = ew = wide(el), H = 150, m = 14, YY = d => H - 14 - Math.min(d, 2.5) * 50, XX = t => m + t / Math.PI * (w - 2 * m); el.setAttribute('viewBox', `0 0 ${w} ${H}`); let s = `<path d="M${m},${YY(0)}H${w - m}" stroke="${css('line')}" stroke-width="2"/><path d="M${m},${YY(1)}H${w - m}" stroke="#e8a500" stroke-width="2"/>`;
+    for (let i = 0; i <= ROUND; i++) { const x = XX(i / ROUND * Math.PI), y = now.all[i % ROUND]; s += `<path d="M${f(x)},${YY(0)}V${f(YY(y))}" stroke="${css('over')}" stroke-width="2" opacity="0.4"/><circle cx="${f(x)}" cy="${f(YY(y))}" r="${w < 500 ? 2.5 : 3.5}" fill="${css('over')}"/>`; }
+    s += `<path d="M${m},${f(YY(now.o))}H${w - m}" stroke="${css('out')}" stroke-width="3.5"/><path d="M${f(XX(state.turn))},${YY(0) + 6}V8" stroke="${css('fg')}" stroke-width="2.5"/><circle cx="${f(XX(state.turn))}" cy="${f(YY(now.a))}" r="7" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="3"/>`; el.innerHTML = s;
+  }
+  function count() { const n = state.shown; now.vo = sorted(n); now.o = mid(now.vo); now.all = []; for (let i = 0; i < ROUND; i++) now.all.push(mid(along(i / ROUND * Math.PI, n))); }
+  function draw(fresh = true) { if (fresh || !now.all) count(); now.va = along(state.turn, state.shown); now.a = mid(now.va); floor(); shares(); every(); for (const [id, v] of [['segN', String(state.N)], ['segB', state.by]]) for (const b of $(id).children) if (b.dataset.v) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  // ── the sparks land ──
+  let raf = 0, was = 0, run = 0; const go = () => { if (!raf) raf = requestAnimationFrame(tick); };
+  function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000; was = Math.max(was, t); run = Math.min(1, run + dt / 5); const k = Math.max(1, Math.round(state.N * run * run)); if (run >= 1) state.going = false; if (k !== state.shown) { state.shown = k; draw(); } go(); }
+  function play(on = true) { toss(); if (on && !calm) { run = 0; state.shown = 1; state.going = true; was = performance.now(); go(); } else { state.shown = state.N; state.going = false; } draw(); }
+  $('segN').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.N = +b.dataset.v; play(); } }); $('segB').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.by = b.dataset.v; play(); } }); $('bAgain').addEventListener('click', () => { state.seed++; play(); });
+  const at = (el, e, w, h) => { const b = el.getBoundingClientRect(); return [(e.clientX - b.left) / b.width * w, (e.clientY - b.top) / b.height * h]; }, lay = t => { state.turn = (t % Math.PI + Math.PI) % Math.PI; draw(false); };
+  function hold(el, move) { let id = null; el.addEventListener('pointerdown', e => { id = e.pointerId; try { el.setPointerCapture(id); } catch (_) {} move(e); e.preventDefault(); }); el.addEventListener('pointermove', e => { if (e.pointerId === id) move(e); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { id = null; }); }
+  hold($('floor'), e => { const [x, y] = at($('floor'), e, V, V); if (Math.hypot(x - V / 2, y - V / 2) > 6) lay(Math.atan2(V / 2 - y, x - V / 2)); }); hold($('every'), e => lay(clamp((at($('every'), e, ew, 1)[0] - 14) / (ew - 28), 0, .9999) * Math.PI));
+  $('floor').addEventListener('keydown', e => { const k = { ArrowLeft: 1, ArrowUp: 1, ArrowRight: -1, ArrowDown: -1 }[e.key]; if (!k) return; e.preventDefault(); lay(state.turn + k * Math.PI / 60); });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(false); } });
+  window.__sparks = { state, draw, play, S3, get now() { return now; } }; play(q.get('go') !== '0');
+})();
+</script>
+</body>
+</html>

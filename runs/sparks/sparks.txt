@@ -1,0 +1,8 @@
+alike every way: half within 1.732051 out (sqrt 3 = 1.732051), 1.000000 along any line
+   within 1 height out 0.2929 of them, along a line 0.5; within sqrt 3 along a line 0.6667
+averaged round: half within 1.000000 out, 0.551577 along any line
+a million drawn, alike every way: out 1.7315; along 12 lines 0.9985 to 1.0017
+a million drawn, averaged round: out 0.9965; along 12 lines 0.5488 to 0.5517
+   of   50 sparks the middle spreads by 0.355 out and 0.236 along; out is the farther in 1.000 of 400 throws
+   of  500 sparks the middle spreads by 0.104 out and 0.076 along; out is the farther in 1.000 of 400 throws
+   of 5000 sparks the middle spreads by 0.033 out and 0.023 along; out is the farther in 1.000 of 400 throws
