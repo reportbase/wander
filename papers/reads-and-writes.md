@@ -2500,6 +2500,21 @@ no K takes the curve out of the heights. A picture, an aid and never the thing (
 the write's discreteness, and not the cycle's moves: where home goes after the write, and what the next read's places
 are. Never say a read has or needs N, nor that the toolbar is the cycle.
 
+*The toolbar's moves* (R1943; Tom, asked whether to picture the cycle's moves: "yes, picture the moves"; asked whether
+to rule and record it and build the panel: "rule and record, build the panel"). The bar also pictures the write's three
+ways (R1896), with its count clamped at K by the screen, on a bar of even buttons with home at the middle edge, as the
+paper's home is (`two-toolbars.html`, its third panel; `runs/toolbar-moves/check.py`, 2,000 still things drawn from the
+Cauchy). A tap that sends the focus to the kept button's middle, and lays the bar again at the same scale, is the move
+with K held: a still thing stops being told after a few reads, 0.00 bits a read from the tenth on at every count from 4
+to 40 (R1836). The same tap, with the next bar laid so the buttons next to home are as wide as the step just taken, is
+the first page's write. The count stays clamped, and the bar narrows by what each button holds, which stands in for K
+only near home. A still thing is then told one bit a read at every count, 0.98 to 1.02: with the count clamped, more
+buttons buy nothing per read (R1898). Its second read can be coarser than its first, by places as wide as a long first
+step, the more so the more buttons. Opening a stacked button, so its items are laid over the whole bar, is the handover:
+log₂ K bits a read (4.45 at 22), by a stretch that is put in. The moves need home at an edge: on a bar with a button
+centred at home, a thing in that button gives a step of nothing. A picture, never the thing (R1672). Never say a toolbar
+reads, nor that the scale is K.
+
 *The loss in an aggregate.* Composed, lumped parts carry their errors with them, and the errors add: m lumped parts
 composed carry m times one part's loss (to 1% at K = 16 and 64, m to 64; `runs/which-k/aggregate.py`). So an aggregate
 read at the parts' own K falls in another slot a third to a half of the time with two to five parts and 0.83 of it with

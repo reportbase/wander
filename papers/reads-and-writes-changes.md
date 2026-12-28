@@ -2581,6 +2581,12 @@ ends; the relation space's widths are clamped at 1/K, so the curve goes into the
 the write's discreteness; the distortion is the clamp's. A picture of one act, silent on the cycle's moves. C4.49. The
 first page is as it was.*
 
+*28 December 2026, last of the day: §4 gains "The toolbar's moves" (Tom: "yes, picture the moves"; "rule and record,
+build the panel"; R1943): the write's three ways on a bar with its count clamped, the scale held telling a still thing
+no further after a few reads, buttons next to home as wide as the step one bit a read at every count, the handover log₂
+K; home at an edge. `runs/toolbar-moves/check.py`; `two-toolbars.html` gains a third panel. C4.50. The first page is as
+it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

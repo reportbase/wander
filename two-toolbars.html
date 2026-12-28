@@ -40,6 +40,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 canvas { display: block; width: 100%; height: 64px; touch-action: pan-y; cursor: grab; user-select: none; }
 canvas.held { cursor: grabbing; }
 canvas.tall { height: 220px; cursor: default; touch-action: auto; }
+canvas.trace { height: 160px; cursor: default; touch-action: auto; }
 </style>
 </head>
 <body>
@@ -66,6 +67,15 @@ canvas.tall { height: 220px; cursor: default; touch-action: auto; }
     </div>
     <canvas id="rel" tabindex="0" aria-label="The toolbar over a relation space, with no N"></canvas>
     <canvas id="relh" class="tall" aria-label="The same buttons unclipped, each as tall as the span it holds"></canvas>
+  </div>
+
+  <div class="figure">
+    <div class="controls">
+      <div class="ctl"><span id="lm">The write's move</span><div class="seg" id="segM" role="group" aria-labelledby="lm"></div></div>
+      <div class="ctl"><span id="lr">Reads</span><div class="seg" id="segR" role="group" aria-labelledby="lr"></div></div>
+    </div>
+    <canvas id="mv" aria-label="A still thing read by a bar of even buttons, home at the middle edge"></canvas>
+    <canvas id="mvt" class="trace" aria-label="How far home is from the thing, read by read, on a scale of halvings"></canvas>
   </div>
 </main>
 
@@ -195,6 +205,57 @@ canvas.tall { height: 220px; cursor: default; touch-action: auto; }
     }
   }
 
+  // ── The write's moves (R1943). A still thing x on a continuous line, read by a bar of n = K + 1 even buttons, home c
+  // at the middle edge, as the paper's home is: button j, from −n/2 to n/2 − 1, holds c + H·tan over (jπ/n, (j + 1)π/n),
+  // 1/n of the weight, its middle c + H·tan((j + ½)π/n). After a read home goes to the kept button's middle; then the
+  // scale is held (K held, R1836), or set so the buttons next to home are as wide as the step just taken, H·tan(π/n) =
+  // |step| (the first page's write with the count clamped, the scale standing in for K near home, R1898), or the kept
+  // button is laid over the whole bar, its weight shared evenly under the first read's (the handover, a stretch put in).
+  // Below, log₂ |x − c| read by read, a gridline every ten halvings. `runs/toolbar-moves/check.py` runs the same rules. ──
+  var mv = document.getElementById('mv'), mvt = document.getElementById('mvt');
+  var MOVES = ['held', 'step', 'handover'], MV = { move: 'step', x: 0, c: 0, H: 1, lo: -Math.PI / 2, hi: Math.PI / 2, j: null, trace: [], timer: null, seed: 7 };
+  function rnd() { MV.seed = (MV.seed * 16807) % 2147483647; return MV.seed / 2147483647; }
+  function nOf() { return Kof(mv.getBoundingClientRect().width) + 1; }
+  function movesReset(x) { MV.x = x === undefined ? Math.tan(Math.PI * (rnd() - 0.5)) * 3 : x; MV.c = 0; MV.H = 1;
+    MV.lo = -Math.PI / 2; MV.hi = Math.PI / 2; MV.j = null; MV.trace = []; }
+  function movesRead() {
+    var n = nOf(), d0 = Math.abs(MV.x - MV.c);
+    if (MV.trace.length >= 48 || d0 < 1e-13 * (1 + Math.abs(MV.x))) return false;   // as far as a double holds
+    if (MV.move === 'handover') {
+      var th = Math.atan(MV.x), w = (MV.hi - MV.lo) / n, j = clamp(Math.floor((th - MV.lo) / w), 0, n - 1);
+      MV.lo += j * w; MV.hi = MV.lo + w; MV.c = Math.tan((MV.lo + MV.hi) / 2); MV.j = j - n / 2;
+    } else {
+      j = clamp(Math.floor(Math.atan((MV.x - MV.c) / MV.H) / (Math.PI / n)), -n / 2, n / 2 - 1);
+      var c2 = MV.c + MV.H * Math.tan((j + 0.5) * Math.PI / n), s = Math.abs(c2 - MV.c); MV.c = c2; MV.j = j;
+      if (MV.move === 'step' && s > 0) MV.H = s / Math.tan(Math.PI / n);
+    }
+    MV.trace.push(Math.log2(Math.abs(MV.x - MV.c) + 1e-300)); return true;
+  }
+  function frac() {                                     // which button holds the thing now, and where in it, by weight
+    var n = nOf(), u;
+    if (MV.move === 'handover') { var w = (MV.hi - MV.lo) / n; u = (Math.atan(MV.x) - MV.lo) / w - n / 2; }
+    else u = Math.atan((MV.x - MV.c) / MV.H) / (Math.PI / n);
+    return clamp(u, -n / 2, n / 2 - 1e-9);
+  }
+  function drawMoves() {
+    var F = fit(mv), g = F.g, W = F.W, n = nOf(), ITEM = W / n, w = ITEM - 6, h = F.Hh - 14, mid = W / 2;
+    g.clearRect(0, 0, W, F.Hh);
+    var u = frac(), jt = Math.floor(u);
+    for (var j = -n / 2; j < n / 2; j++)
+      chip(g, mid + (j + 0.5) * ITEM, F.Hh / 2 + 3, w - 9, h - 9, '', MV.j !== null && j === MV.j && MV.move !== 'handover', 0, false);
+    g.beginPath(); g.moveTo(mid, 4); g.lineTo(mid, F.Hh - 2); g.strokeStyle = css('--fg'); g.lineWidth = 2; g.stroke();
+    var px = mid + u * ITEM; g.beginPath(); g.arc(clamp(px, 6, W - 6), F.Hh / 2 + 3, 5, 0, 2 * Math.PI);
+    g.fillStyle = css('--b'); g.fill();
+    var T = fit(mvt), q = T.g, TW = T.W, TH = T.Hh, lo = -50, x0 = 8, dx = (TW - 16) / 48;
+    q.clearRect(0, 0, TW, TH);
+    var y = function (v) { return 6 + (TH - 12) * (8 - clamp(v, lo, 8)) / (8 - lo); };
+    q.strokeStyle = css('--hair'); q.lineWidth = 1;
+    for (var k = 0; k >= lo; k -= 10) { q.beginPath(); q.moveTo(x0, y(k)); q.lineTo(TW - 8, y(k)); q.stroke(); }
+    q.fillStyle = css('--a');
+    MV.trace.forEach(function (v, i) { q.beginPath(); q.arc(x0 + (i + 0.5) * dx, y(v), 3, 0, 2 * Math.PI); q.fill(); });
+  }
+  function movesStop() { if (MV.timer) { clearInterval(MV.timer); MV.timer = null; } }
+
   // ── Hands. The array turns by the item under the pointer; the relation space moves its focus by the slot. A tap goes
   // to what was tapped. ──
   function hands(cv, start, move, tap) {
@@ -240,11 +301,29 @@ canvas.tall { height: 220px; cursor: default; touch-action: auto; }
   seg('segK', KS, 'K', function (v) { return v ? String(v) : 'fit'; }, function () {});
   seg('segN', NS, 'N', big, function () { st.f = 0; });
   seg('segE', ENDS, 'end', big, function () { st.c = Math.min(st.c, st.end === Infinity ? st.c : st.end - 1); });
-  function draw() { drawArr(); drawRel(); }
+  MOVES.forEach(function (m) { if (q.get('move') === m) MV.move = m; });
+  movesReset(q.has('x') ? +q.get('x') : undefined);
+  seg('segM', MOVES, 'move', function (v) { return v === 'held' ? 'scale held' : v === 'step' ? 'as wide as the step' : 'handed over'; },
+    function () {});
+  (function () {                                        // the move is MV's, not st's: seg() keeps st; mirror it here
+    var el = document.getElementById('segM');
+    Array.prototype.forEach.call(el.children, function (b, i) {
+      b.setAttribute('aria-pressed', String(MOVES[i] === MV.move));
+      b.onclick = function () { movesStop(); MV.move = MOVES[i]; var x = MV.x; movesReset(x);
+        Array.prototype.forEach.call(el.children, function (y, k) { y.setAttribute('aria-pressed', String(k === i)); }); drawMoves(); };
+    });
+    var er = document.getElementById('segR');
+    [['one', function () { movesStop(); movesRead(); drawMoves(); }],
+     ['run', function () { movesStop(); MV.timer = setInterval(function () { if (!movesRead()) movesStop(); drawMoves(); }, 450); }],
+     ['again', function () { movesStop(); movesReset(MV.x); drawMoves(); }],
+     ['new thing', function () { movesStop(); movesReset(); drawMoves(); }]].forEach(function (p) {
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = p[0]; b.onclick = p[1]; er.appendChild(b); });
+  })();
+  function draw() { drawArr(); drawRel(); drawMoves(); }
   window.addEventListener('resize', draw);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
   draw();
-  window.__toolbars = { st: st, slots: slots, edges: edges, draw: draw };
+  window.__toolbars = { st: st, slots: slots, edges: edges, draw: draw, moves: MV, movesRead: movesRead, movesReset: movesReset };
 })();
 </script>
 </body>

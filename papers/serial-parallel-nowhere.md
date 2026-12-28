@@ -10645,6 +10645,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1943** (28 Dec 2026; Tom, asked whether to picture the cycle's moves: "yes, picture the moves"; asked whether to
+  rule and record it and build the panel: "rule and record, build the panel"). **The toolbar pictures the write's three
+  ways, its count clamped at K: a tap that sends the focus to the kept button's middle at the same scale is the move
+  with K held, and a still thing stops being told after a few reads; the same tap with the next buttons next to home as
+  wide as the step just taken is the first page's write, one bit a read at every count, the scale standing in for K only
+  near home; a stacked button opened over the whole bar is the handover, log₂ K bits a read, a stretch put in. The moves
+  need home at an edge.** `runs/toolbar-moves/check.py`, 2,000 still things from the Cauchy, counts 4 to 40: 0.00, 0.98
+  to 1.02 and log₂ n bits a read. Found in the run, not foreseen: the first page's write can read coarser at its second
+  read than its first, by places as wide as a long first step. The page's relation-space bar has a button centred at
+  home, on which a thing in that button gives a step of nothing, so the moves panel lays K + 1 even buttons. A picture,
+  never the thing (R1672); the one bit a read is R1898's, no new number (R1698). `two-toolbars.html`'s third panel.
+  Refines R1942, R1896. §4 "The toolbar's moves"; C4.50.
 - **R1942** (28 Dec 2026; Tom: "the hypothesis is that our tool bar is a metaphor for the read write cycle. notice that
   the height is allowed to grow to match the relation space curve, but the width is fixed. the distortion is because
   discreteness is fixed at K and N grows the width, but our width is clamped at discrete k."; asked whether to rule and
