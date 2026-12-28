@@ -2517,25 +2517,29 @@ is how unlike the two halves of one place are on a straight line. The array lays
 back by one arctangent; the relation space finds a pixel's slot by division and needs one tangent a layout, and no
 arctangent.
 
-*Alike in purpose* (R1949, rewording R1948; R1953; Tom: "they are similar in purpose, not function. both let you browse
-their relation space."; asked whether to rule and record it and split the figure: "rule and record, split the figure.
-that only supports this comparison. arctan has n relation space modifications to the more simple cauchy."). The
+*Alike in purpose* (R1949, rewording R1948; R1953; R1954; Tom: "they are similar in purpose, not function. both let you
+browse their relation space."; asked whether to rule and record it and split the figure: "rule and record, split the
+figure. that only supports this comparison. arctan has n relation space modifications to the more simple cauchy."). The
 arctangent and the Cauchy are alike in purpose, not in function. The Cauchy is the simpler. It reads by K places of
 equal weight, their edges laid by tangent addition and a slot found by division, which needs K only, with no arctangent
 and no π: the single vantage's way, the relation-space toolbar. The arctangent gives out a turn for each item of an
 array of N, and its modifications to the Cauchy are the N relation space's: N, the whole round, π, and the turn as the
 coordinate: the dual vantage's way, the array's toolbar. `two-toolbars.html` sets the two side by side, and only for
 this comparison. That arctan(t)/π + ½ is the Cauchy's weight out to t is classical arithmetic, and not their likeness.
-The relation space is the mathematical space of two points, a and b: it comes with them, and is not created, built or
-gone through (R1953, retiring R1951 and the browsing in R1949 and R1952; Tom: "if a or b changes than its a new relation
-space. browsing means browsing an already laid relation."; "maybe your right, you can't browse relation space, it is
-recreated whole."; "the k relation space just exists, it does not need to be created"; "it doesn't actually exist, it's
-before existence. it's free, costs nothing, is always there."; "forget the browsing metaphor. the relation space is
+The relation space is the mathematical space of the relation pair a and b: it comes with them, and is not created, built
+or gone through (R1953, retiring R1951 and the browsing in R1949 and R1952; Tom: "if a or b changes than its a new
+relation space. browsing means browsing an already laid relation."; "maybe your right, you can't browse relation space,
+it is recreated whole."; "the k relation space just exists, it does not need to be created"; "it doesn't actually exist,
+it's before existence. it's free, costs nothing, is always there."; "forget the browsing metaphor. the relation space is
 created by two points. but it was not created, it's just the mathmatical space of two points."; "browsing is human
-activity, id say remove it."; as R1684 and R1679). What is built is the arctangent's array of N, from N and the whole
-round. "Browse" is a person's doing and is dropped from our prose, kept only in Tom's words (as "sweep", R1720). Never
-say they are one function, nor that the read takes an arctangent, nor that a relation space is browsed, created, built
-or rebuilt.
+activity, id say remove it."; as R1684 and R1679). a and b are a relation pair, not points: together they are a
+mathematical space (R1954, rewording R1953; Tom: "a and b are a relation pair, not points. they are a mathematiacal
+space. physical space gives them a facing, a size and a resolution."; asked whether to rule and record it: "rule and
+record"). The relation space has no facing, no size and no resolution of its own; physical space gives it all three: a
+facing, which way home looks; a size, the scale the thumb is laid at; and a resolution, K. What is built is the
+arctangent's array of N, from N and the whole round. "Browse" is a person's doing and is dropped from our prose, kept
+only in Tom's words (as "sweep", R1720). Never say they are one function, nor that the read takes an arctangent, nor
+that a relation space is browsed, created, built or rebuilt, nor call a and b points.
 
 *Told afresh, or already built* (R1952, its heading and wording put right by R1953; Tom: "with cautchy, the relation
 space continuously rebuilds around the nexus. there is no rebuilding of relational space with arctan, that space has all
