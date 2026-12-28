@@ -60,6 +60,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 
   <div class="figure"><svg id="line" role="img" aria-label="The straight line of ratios. Home is the blue dot in the middle and its places are the blue marks, widening out to both sides, the horizon off past both ends. Violet is a second read, the same places with its home taken out along the line. When its home is at the horizon, its own horizon is on blue home, in green."></svg></div>
   <div class="figure"><svg id="ring" viewBox="0 0 360 360" tabindex="0" role="group" aria-label="The same places joined, home at the bottom and the horizon at the top. The violet dot is the second read's home, the hollow violet dot its horizon, and the small violet dots where its home has been at each step. Composed, it lands on a blue place at every step, on the horizon after K and on home again after twice K. Added, it never gets there. Drag round it, or the arrow keys, to step."></svg></div>
+  <div class="figure"><svg id="bends" role="img" aria-label="The same steps under three bends, on the same line. At the top the relation's own composition: its home reaches the horizon after K steps and is home again after twice K. In the middle, flat, steps added: it goes out without end. At the bottom, bent the other way: it closes in on its edge, the bars, and never gets there."></svg></div>
 </main>
 
 <script>
@@ -75,6 +76,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // s ↦ −1/s: its home at the horizon and its horizon at home, each edge e_j landing on e_(j+K). Composed 2K times the pair is (−1, 0), whose ratio is home.
   // Added instead, t = n e_1, equal steps on the line, and home never reaches the horizon (R1873).
   // No angle and no arctangent: the ring is drawn by the pair's double, (a² − b², 2ab), which is the drawing's, not the read's.
+  // The last figure has the same step under three bends, (s + e)/(1 − kse): only the relation's own, k = +1, reaches the horizon and closes (R1937).
   // A demonstration, never evidence.
   const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const Ks = [2, 3, 4, 6, 8, 16], qK = parseInt(q.get('K'), 10), state = { K: Ks.includes(qK) ? qK : 4, by: q.get('by') === 'add' ? 'add' : 'compose', n: 0, going: false };
@@ -115,7 +117,25 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     { const [x, y] = at(Hz); s += `<circle cx="${f(x)}" cy="${f(y)}" r="12" fill="${css('panel')}" stroke="${css('out')}" stroke-width="4"/>`; } { const [x, y] = at(P); s += `<circle cx="${f(x)}" cy="${f(y)}" r="11" fill="${css('out')}"/>`; }
     $('ring').innerHTML = s;
   }
-  function draw() { const E = edges(), P = home2(state.n), Hz = mul(E[state.K], P); line(E, P, Hz); ring(E, P, Hz); for (const [id, v] of [['segK', String(state.K)], ['segBy', state.by]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  // the three bends: the same step e_1 composed as (s + e)/(1 − k s e), k = +1 the relation's, 0 adding, −1 bent the other way, each with its own home's
+  // steps so far; −1 has its edge at ±1, never reached; +1 alone reaches the horizon and comes home (plans/mutual-curve.md, R1937)
+  function bends() {
+    const el = $('bends'), w = Math.max(300, Math.min(832, el.clientWidth || 832)), m = 22, row = 54, H = 3 * row + 12, sx = s => m + (s + X) / (2 * X) * (w - 2 * m), e = e1(), i = Math.floor(state.n + 1e-9);
+    el.setAttribute('viewBox', `0 0 ${w} ${H}`); let s = '';
+    [1, 0, -1].forEach((k, r) => {
+      const y = 6 + row * r + row / 2; s += `<path d="M${m},${y}H${w - m}" stroke="${css('line')}" stroke-width="2"/><circle cx="${f(sx(0))}" cy="${y}" r="6" fill="${css('a')}"/>`;
+      if (k < 0) for (const v of [-1, 1]) s += `<path d="M${f(sx(v))},${y - 14}v28" stroke="${css('fg')}" stroke-width="4" stroke-linecap="round"/>`;
+      if (k > 0) for (const x of [8, w - 8]) s += `<path d="M${x},${y}l${x < w / 2 ? 10 : -10},-8v16z" fill="${css('a')}"/>`;
+      let P = [1, 0], back = false;
+      for (let j = 0; j <= i; j++) { if (j) { P = [P[0] - k * e * P[1], P[1] + e * P[0]]; const h = Math.hypot(P[0], P[1]); P = [P[0] / h, P[1] / h]; }
+        const inf = Math.abs(P[0]) < 1e-9; if (j && k > 0 && Math.abs(P[1]) < 1e-9) back = true;
+        if (inf) { for (const x of [30, w - 30]) s += `<circle cx="${x}" cy="${y}" r="9" fill="${css('over')}" fill-opacity="0.35" stroke="${css('over')}" stroke-width="3"/>`; continue; }
+        const v = P[1] / P[0]; if (Math.abs(v) <= X) s += `<circle cx="${f(sx(v))}" cy="${y}" r="${j === i ? 8 : 3.5}" fill="${css('out')}"/>`; else if (j === i) s += `<path d="M${v > 0 ? w - 14 : 14},${y}l${v > 0 ? -10 : 10},-8v16z" fill="${css('out')}"/>`; }
+      if (back) s += `<circle cx="${f(sx(0))}" cy="${y}" r="16" fill="none" stroke="${css('over')}" stroke-width="3"/>`;
+    });
+    el.innerHTML = s;
+  }
+  function draw() { const E = edges(), P = home2(state.n), Hz = mul(E[state.K], P); line(E, P, Hz); ring(E, P, Hz); bends(); for (const [id, v] of [['segK', String(state.K)], ['segBy', state.by]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); }
   // going: a step at a time, or all the way round
   let raf = 0, was = 0, to = 0; const go = () => { if (!raf) raf = requestAnimationFrame(tick); };
   function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000; was = Math.max(was, t); const v = 2 * state.K / clamp(state.K * 1.2, 3, 9); state.n = state.n < to ? Math.min(to, state.n + v * dt) : Math.max(to, state.n - v * dt); if (state.n === to) state.going = false; draw(); go(); }

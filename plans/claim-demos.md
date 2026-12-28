@@ -1198,3 +1198,9 @@ and its horizon's b under 5 × 10⁻¹⁶; every edge composed with it lies on e
 after 2K steps, at (−1, 0). Added at K = 8, 16 steps leave it at 3.18. Every button, the arrow keys, a drag round the
 ring, light and dark, windows of 320, 390 and 892, with no errors and nothing off the side. Reduced motion and a real
 phone were not tried, nor `npm test`.
+
+**The three bends** (added the same day; Tom: "yes, add the figure"). Under the two figures, the same step under three
+bends on one line, (s + e)/(1 − kse): k = +1, the relation's own, reaches the horizon after K steps and is home again
+after 2K; k = 0, adding, goes out without end; k = −1, bent the other way, closes in on its edge at ±1 and never gets
+there. Of §10's "The fisheye is the curve on one read" (R1937, C10.19). Checked: K = 6 at 2, 6 and 12 steps, three
+widths, light and dark, the buttons, no errors and nothing off the side.
