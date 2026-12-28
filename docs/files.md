@@ -5,10 +5,10 @@ places from any homes together, and that between any two ways there is another. 
 in §2, "What is left at the bottom", C2.54.
 
 *`plans/section-2-cold-2.md` (28 Dec 2026, Tom, asked whether to read all of section 2 of *Reads and Writes* cold and list
-what needs repair: "yes"):* 29 repairs are listed and none is made. The chief: what is told of three members from a = b = c
-is not their slopes as written; and "What is left at the bottom" leaves out that each place has a next, that joining makes
-no jump, and that a and b are different, and lists "no gap", which is given a reason below. To be settled with the wording
-offered in `plans/six-again.md`.
+what needs repair: "yes"):* 29 repairs are listed, and were made the same day (R1935, R1936). The chief: what is told of
+three members from a = b = c is not their slopes as written; and "What is left at the bottom" leaves out that each place has
+a next, that joining makes no jump, and that a and b are different, and lists "no gap", which is given a reason below. Those
+three are held beside the six (R1936).
 
 *`plans/six-tried.md`, `runs/six-tried/check.py` (28 Dec 2026, Tom, asked whether to have a fresh reader try to break
 the six: "yes, have a fresh reader try to break the six"):* six lines can stand, but not in R1932's words. That two

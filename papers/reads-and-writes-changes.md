@@ -2527,6 +2527,13 @@ homes. With these, eight of the repairs in `plans/section-2-cold-2.md` that touc
 S14, S16 and S28. That a place kept has a next to either side is no longer said to be in the write's words. C2.49,
 C2.50, C2.51, C2.53 and C2.54 are changed. The first page is as it was.*
 
+*28 December 2026, and after that: §2, read cold a second time, has the other 21 of its 29 repairs, and three things
+are held beside the six (Tom: "yes, make the repairs and record the new wording"; R1936; `plans/section-2-cold-2.md`):
+a next place to either side, joining without a jump, and a and b being different. The slope toward a member told from
+a = b = c is (3/√2)·(share − ⅓); α is 0 because the K steps end at what lies across; and level is an answer from the
+nexus with the side of home left out. C2.2, C2.4, C2.20, C2.40, C2.42, C2.47 and C2.54 follow. The first page is as it
+was, and no result on it falls.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

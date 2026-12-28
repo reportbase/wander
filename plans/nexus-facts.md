@@ -77,10 +77,10 @@ the 2 by which totals and differences, taken twice, give back what they began wi
 
 - **Equal goes on.** a = b = c is the one place that the renaming a to b to c leaves, with none negative. The three
   lines a = b, b = c, a = c meet there.
-- **Comparing goes on.** From there the slopes are √3·(share − 1/3), one for each member. So the triangle is to three
-  what the chord is to two: the relation space told from where all are equal. *Comparing three things is reading their
-  shares.* The three members stand evenly round, each at a slope of √2, and across from each is the nexus of the other
-  two, at 1/√2.
+- **Comparing goes on.** From there the slope toward each member is (3/√2)·(share − 1/3) (put right 28 Dec 2026; it
+  had √3, which is the offset's part along that member). So the triangle is to three what the chord is to two: the
+  relation space told from where all are equal. *Comparing three things is reading their shares.* The three members
+  stand evenly round, each at a slope of √2, and across from each is the nexus of the other two, at 1/√2.
 - **Half way stops.** Nothing single lies across from a member. The read from a that goes through a = b = c has the
   nexus of b and c for its horizon, and a = b = c is 0.608 of the way there by weight, not half. It is an edge of no
   read from a member, at any K, so no one bit is told at it.
