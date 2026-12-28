@@ -1285,3 +1285,26 @@ an eighth to a quarter of the move (log₂ −1.7 to −3.0 after read 10), the 
 twenty-eighth (0.9 to −4.9), the handover 1.9 at read 50 rising to 2.9 at 200. In the page's own code, 300 reads of
 each, and the buttons by click at 1200 px, 250 ms a read, with no errors; 390 px in dark by the hook. Reduced motion, a
 real phone and `npm test` were not tried.
+
+## 57. One function, two directions (`two-toolbars.html`, the curve)
+
+28 December. Tom: "arctan let's you sweep n relation space anf cautchy let's you sweep k relation space."; "rule and
+record."; asked whether to put the figure on the toolbar page: "yes, add the figure". §4 "One function, two directions",
+C4.52, R1948.
+
+**What it shows.** The Cauchy's weight out to t, drawn once. Red, the array's way: a place on the line goes up to the
+curve and across to its share, and the share, cut into N equal parts, names the item. Blue, the relation space's way: a
+share of the bar, cut into K equal parts, goes across to the curve and down to the line, where the K slots' edges widen
+out to the horizon. The two toolbars swap which axis is the screen.
+
+**What goes in.** N, K and the pointer.
+
+**What is taken away.** Nothing can be: the one curve is both. The red path needs N to name an item, and the blue none.
+
+**What it does not show.** That the read takes an arctangent (R1697): the figure draws the curve, which is the
+drawing's, and the blue path's edges are the bar's tangents. Nor that the two are different weights. The line is cut at
+±8 thumbs for the drawing; the end slots go on.
+
+**Checked.** In the page's own code, 769 shares from 0.0005 to 0.9989 at K = 4, 6 and 16, every one in the slot the
+bar's own edges give; N = 22 and 10⁶; the pointer and the arrow keys; light and dark, 1200 and 390 px, with no errors.
+Reduced motion, a real phone and `npm test` were not tried.

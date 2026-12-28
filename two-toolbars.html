@@ -42,6 +42,7 @@ canvas.held { cursor: grabbing; }
 canvas.tall { height: 220px; cursor: default; touch-action: auto; }
 canvas.trace { height: 160px; cursor: default; touch-action: auto; }
 canvas.round { height: 360px; cursor: default; touch-action: auto; }
+canvas.fn { height: 320px; cursor: crosshair; touch-action: none; }
 .bend { width: min(320px, 70vw); accent-color: var(--a); }
 </style>
 </head>
@@ -74,6 +75,10 @@ canvas.round { height: 360px; cursor: default; touch-action: auto; }
       <div class="ctl"><span id="lb">The bar bent</span><input class="bend" id="bend" type="range" min="0" max="1" step="0.01" aria-labelledby="lb"></div>
     </div>
     <canvas id="ring" class="round" aria-label="The same buttons bent until the two end buttons meet at the horizon, across from home"></canvas>
+  </div>
+
+  <div class="figure">
+    <canvas id="fn" class="fn" tabindex="0" aria-label="One function, two directions: the Cauchy's weight, gone through from the line to N equal shares by the arctangent, and from K equal shares to the line by tangents"></canvas>
   </div>
 
   <div class="figure">
@@ -247,6 +252,63 @@ canvas.round { height: 360px; cursor: default; touch-action: auto; }
     g.beginPath(); g.moveTo(W / 2, 0); g.lineTo(W / 2, F.Hh); g.strokeStyle = css('--fg'); g.lineWidth = 2; g.stroke();
   }
 
+  // ── One function, two directions (R1948; Tom: "yes, add the figure"). The Cauchy's weight from the far end out to t,
+  // F(t) = ½ + arctan(t)/π, drawn once: the line t across, the share up. The array's way (red): a pixel is a place on
+  // the line, taken up to the curve and across to its share by the arctangent, and to an item by N, the share cut into
+  // N equal parts. The relation space's way (blue): a pixel is a share, the bar cut into K equal parts by division, taken
+  // across to the curve and down to the line by tangents, the K slots' edges tan(π(j/K − ½)) widening out to the
+  // horizon; no arctangent. The line is drawn out to ±8 thumbs; past it the end slots go on. The pointer sets both:
+  // its x the array's pixel, its y the relation space's. ──
+  var fnc = document.getElementById('fn'), FN = { t: -1.8, q: 0.86 };
+  var FT = 8;                                          // the line drawn from −FT to FT thumbs
+  function fnGeo(W, Hh) { var L = 34, R = 10, T = 10, B = 30; return { L: L, R: R, T: T, B: B, w: W - L - R, h: Hh - T - B }; }
+  function drawFn() {
+    var F = fit(fnc), g = F.g, W = F.W, Hh = F.Hh, G = fnGeo(W, Hh), K = Kof(rel.getBoundingClientRect().width), N = st.N;
+    var X = function (t) { return G.L + G.w * (clamp(t, -FT, FT) + FT) / (2 * FT); },
+        Y = function (q) { return G.T + G.h * (1 - q); }, Fq = function (t) { return 0.5 + Math.atan(t) / Math.PI; };
+    g.clearRect(0, 0, W, Hh);
+    var j, q0, q1, t0, t1, jq = clamp(Math.floor(FN.q * K), 0, K - 1);
+    for (j = 0; j < K; j++) {                          // the K equal shares on the bar, and their slots on the line
+      q0 = j / K; q1 = (j + 1) / K; t0 = Math.tan(Math.PI * (q0 - 0.5)); t1 = Math.tan(Math.PI * (q1 - 0.5));
+      g.fillStyle = j === jq ? css('--a') : j % 2 ? css('--chip') : 'transparent';
+      if (j === jq) g.globalAlpha = 0.18;
+      g.fillRect(G.L - 12, Y(q1), 10, Y(q0) - Y(q1));
+      g.fillRect(X(t0), G.T + G.h + 8, Math.max(1, X(t1) - X(t0)), 10);
+      g.globalAlpha = 1;
+      if (j) { g.beginPath(); g.moveTo(X(t0), G.T + G.h + 6); g.lineTo(X(t0), G.T + G.h + 20);
+        g.strokeStyle = css('--a'); g.globalAlpha = 0.5; g.lineWidth = 1; g.stroke(); g.globalAlpha = 1; }
+    }
+    if (N <= 400) for (j = 1; j < N; j++) {           // the N equal shares the array names its items by
+      g.beginPath(); g.moveTo(G.L - 2, Y(j / N)); g.lineTo(G.L + 4, Y(j / N)); g.strokeStyle = css('--b'); g.globalAlpha = 0.55; g.stroke(); g.globalAlpha = 1; }
+    else { g.fillStyle = css('--b'); g.globalAlpha = 0.25; g.fillRect(G.L - 2, G.T, 6, G.h); g.globalAlpha = 1; }
+    g.strokeStyle = css('--hair'); g.lineWidth = 1; g.strokeRect(G.L, G.T, G.w, G.h);
+    g.beginPath(); g.moveTo(X(0), G.T); g.lineTo(X(0), G.T + G.h); g.setLineDash([3, 4]); g.stroke(); g.setLineDash([]);   // home
+    g.beginPath();                                    // the one function
+    for (var i = 0; i <= 400; i++) { var tt = -FT + 2 * FT * i / 400, px = X(tt), py = Y(Fq(tt)); i ? g.lineTo(px, py) : g.moveTo(px, py); }
+    g.strokeStyle = css('--fg'); g.lineWidth = 2; g.stroke();
+    var qa = Fq(FN.t), item = clamp(Math.floor(qa * N), 0, N - 1);   // the array's way: up, across, to an item
+    g.strokeStyle = css('--b'); g.lineWidth = 2; g.beginPath(); g.moveTo(X(FN.t), G.T + G.h); g.lineTo(X(FN.t), Y(qa)); g.lineTo(G.L, Y(qa)); g.stroke();
+    if (N <= 400) { g.fillStyle = css('--b'); g.globalAlpha = 0.35; g.fillRect(G.L - 2, Y((item + 1) / N), 6, Math.max(2, Y(item / N) - Y((item + 1) / N))); g.globalAlpha = 1; }
+    var tb = Math.tan(Math.PI * (FN.q - 0.5));        // the relation space's way: across, down, to a slot on the line
+    g.strokeStyle = css('--a'); g.beginPath(); g.moveTo(G.L, Y(FN.q)); g.lineTo(X(tb), Y(FN.q));
+    if (Math.abs(tb) <= FT) g.lineTo(X(tb), G.T + G.h); g.stroke();
+    fnc._geo = { G: G, K: K, N: N, item: item, slot: jq - K / 2 };
+  }
+  (function () {
+    var on = false;
+    function set(e) { var r = fnc.getBoundingClientRect(), G = fnGeo(r.width, r.height);
+      FN.t = clamp(-FT + 2 * FT * (e.clientX - r.left - G.L) / G.w, -FT, FT);
+      FN.q = clamp(1 - (e.clientY - r.top - G.T) / G.h, 1e-6, 1 - 1e-6); drawFn(); }
+    fnc.addEventListener('pointerdown', function (e) { on = true; fnc.setPointerCapture(e.pointerId); set(e); });
+    fnc.addEventListener('pointermove', function (e) { if (on) set(e); });
+    fnc.addEventListener('pointerup', function () { on = false; });
+    fnc.addEventListener('keydown', function (e) {
+      var k = e.key; if (!/^Arrow/.test(k)) return; e.preventDefault();
+      if (k === 'ArrowLeft') FN.t = clamp(FN.t - 0.25, -FT, FT); if (k === 'ArrowRight') FN.t = clamp(FN.t + 0.25, -FT, FT);
+      if (k === 'ArrowUp') FN.q = clamp(FN.q + 0.01, 1e-6, 1 - 1e-6); if (k === 'ArrowDown') FN.q = clamp(FN.q - 0.01, 1e-6, 1 - 1e-6);
+      drawFn(); });
+  })();
+
   // ── The write's moves (R1943). A still thing x on a continuous line, read by a bar of n = K even buttons, home c
   // at the middle edge, as the paper's home is: button j, from −n/2 to n/2 − 1, holds c + H·tan over (jπ/n, (j + 1)π/n),
   // 1/n of the weight, its middle c + H·tan((j + ½)π/n). After a read home goes to the kept button's middle; then the
@@ -384,11 +446,11 @@ canvas.round { height: 360px; cursor: default; touch-action: auto; }
      ['new thing', function () { movesStop(); movesReset(); drawMoves(); }]].forEach(function (p) {
       var b = document.createElement('button'); b.type = 'button'; b.textContent = p[0]; b.onclick = p[1]; er.appendChild(b); });
   })();
-  function draw() { drawArr(); drawRel(); drawMoves(); }
+  function draw() { drawArr(); drawRel(); drawFn(); drawMoves(); }
   window.addEventListener('resize', draw);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
   draw();
-  window.__toolbars = { st: st, slots: slots, edges: edges, draw: draw, moves: MV, movesRead: movesRead, movesReset: movesReset };
+  window.__toolbars = { st: st, slots: slots, edges: edges, draw: draw, moves: MV, movesRead: movesRead, movesReset: movesReset, fn: FN, drawFn: drawFn };
 })();
 </script>
 </body>
