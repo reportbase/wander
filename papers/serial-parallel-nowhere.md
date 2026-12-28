@@ -14763,6 +14763,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §12** (28 Dec 2026; Tom, asked whether to read it next: "yes";
+  `plans/physics-cold-14.md`, `runs/physics-cold/fourteenth.py`; no ruling). The working rules, the open questions and
+  the five reproductions, by a Claude new to it and by the one that keeps it: 38 repairs listed and none made, the main
+  passages drafted. A parallax zero-point is one amount added to every parallax and no common factor on distances;
+  carrying a pull up needs the field harmonic on either route; a share needs π unless it is a fraction named
+  beforehand; 19 of 26 accuracy bounds of the five runs held, where the text says most failed; and VGT's third
+  prediction, killed on all five lines, is told nowhere there.
 - **The physics paper's §11 repaired** (28 Dec 2026; Tom, asked whether to make the 34 repairs: "yes, make the 34
   repairs to section 11"; `plans/physics-cold-13.md`, "What was done"; no ruling). All 34. The section is "Where the
   predictions failed" now, in three parts: where the world did otherwise, a loop's leftover, and where the fault was
