@@ -1360,6 +1360,11 @@ the density map is centred at home, and a link walked back has its pair turned o
 section 10").* `papers/reads-and-writes-physics.md`: all 50, under four headings, 10.1 to 10.4. The plans of VSK and
 HAF have a dated note each. From §11 the paper is still to be read.
 
+*The physics paper's §12 repaired (28 Dec 2026, Tom: "yes, make the 38 repairs to section 12").*
+`papers/reads-and-writes-physics.md`: 37 of the 38, row 37 kept for the reading of §13; §12 is 12.1 to 12.4, RWC's runs
+3 and 4 are in §6.4.1 and TTC in §10.1. *Reads and Writes*' open questions go with it. From §13 the paper is still to
+be read.
+
 *`plans/physics-cold-14.md`, `runs/physics-cold/fourteenth.py` (28 Dec 2026, Tom, asked whether to read it next:
 "yes"): §12 of the physics paper, what the sort changes and what is open, read by a Claude new to it and by the one
 that keeps the paper. 38 repairs listed, none made, with a new layout and the main passages drafted; no ruling is

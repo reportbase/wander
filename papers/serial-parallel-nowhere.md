@@ -14785,6 +14785,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper's §12 repaired** (28 Dec 2026; Tom, asked whether to make the 38 repairs: "yes, make the 38
+  repairs to section 12"; `plans/physics-cold-14.md`, "What was done"; no ruling). All but one, which waits for §13.
+  Four parts now, 12.4 the π-free mathematics; RWC's runs 3 and 4 are told in §6.4.1 and TTC in §10.1. *Reads and
+  Writes* had the same slip on the parallax zero-point, and it is put right. No run's verdict and no ruling is moved.
 - **The physics paper read cold, its §12** (28 Dec 2026; Tom, asked whether to read it next: "yes";
   `plans/physics-cold-14.md`, `runs/physics-cold/fourteenth.py`; no ruling). The working rules, the open questions and
   the five reproductions, by a Claude new to it and by the one that keeps it: 38 repairs listed and none made, the main

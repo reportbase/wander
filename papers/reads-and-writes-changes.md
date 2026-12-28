@@ -2483,11 +2483,17 @@ thumbs give exact points", C6a.12 and C6a.13 (Tom, after Breaks in half: "build 
 on wedges cut on squared paper, and the two claims have one more check, `runs/wedges-round/wedges.py`. No ruling is made
 and no premise is moved.*
 
+<<<<<<< HEAD
+*28 December 2026: the open questions, "Small ones in physics": a parallax zero-point is one amount added to every
+parallax and no common factor on distances, which is what an error in a carried length gives; an example of what an
+animal sees is taken out (R1747); in step with physics §12.2 (Tom: "yes, make the 38 repairs to section 12").*
+=======
 *28 December 2026: R1933, two cycles at one vantage, tied (Tom: "yes" to working it out, then "Draft the wording" and
 "Rule and record"). What R1925 and R1931 put in is reworded: not one cycle reading two things but two cycles at one
 vantage, each with its own home, and a named tie. §5's "Another thing's leavings" says so and adds that one home cannot
 follow two things apart (argued), dropping "Nothing else is put in"; §10's "Another thing beside it", the Closing's two
 items, the state page, C5.88 and C10.18 follow. No figure changes. `plans/two-things.md`.*
+>>>>>>> origin/main
 
 *28 December 2026, and after that: §1, read cold, has 14 repairs (Tom: "yes, make the 14 repairs to section 1";
 `plans/section-1-cold.md`). There is no circle because a loop closed without the join runs past the horizon, which the
@@ -2812,3 +2818,15 @@ references are added. No run's verdict is changed.*
 *28 December 2026: §12.2, "Open", gains which of physics' constants belong to a vantage: three kinds, and what would
 show the sort wrong (Tom: "physics has many constants, perhaps some of them can be attributed to dhv vs shv framing",
 then "add it as a open question"). A reading; nothing has been sorted, and no ruling is made.*
+
+*28 December 2026: §12 read cold and its 38 repairs made (Tom, asked whether to make them: "yes, make the 38 repairs to
+section 12"; `plans/physics-cold-14.md`). It has four parts: what the sort changes, what is open, the five
+reproductions, and what kind of reformulation this is. The cycle with no shared tick is told in §6.4.1 and the two
+engines on one table in §10.1. Put right: the first test is a change of units, needed and not enough; averaging fails by
+the tail, whether a turn is named or not; a parallax zero-point is no common factor on distances; carrying a pull up
+needs the field harmonic on either route; most of the accuracies promised held, 19 of 26; a share needs π unless it is a
+fraction named beforehand; and a different number would question the method first and not make a case (R1928). Told now:
+that the straight line widths of CO₂ come from a fit which a plain Lorentzian beats from 250 Torr; that 78% of the grid
+under the carried pull was filled in; the four failed predictions of RWC's runs 3 and 4; and SHX's and OCT's. The search
+for a differing number is dated, 49 passages then and 102 now. An example of what an animal sees is taken out (R1747).
+"Code and data" has §12's runs, and one reference is added. No run's verdict is changed.*

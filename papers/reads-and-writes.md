@@ -7674,9 +7674,9 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
 - *Which of physics' constants belong to a vantage* (physics §12.2). Those that join two units look to be the dual
   vantage's bridges, and the 2π and 4π beside them its declared whole; the pure numbers are the same in both, and
   neither gives them (§14, "One top"). A reading, with nothing sorted yet.
-- *Small ones in physics* (physics §12.2): why the counts by light give 1.2; a ratio against an angle in looming (θ/θ̇
-  overstating by π/2 at the corner); a calibration as one shift (a parallax zero-point); and a scale test generalised
-  as a test for convention.
+- *Small ones in physics* (physics §12.2): why the counts by light give 1.2; one factor on every distance, from an error
+  in the length carried in, against a parallax zero-point, which is added to every parallax; the duality relation with
+  photons at unequal shares; and the change of units generalised as a test for convention.
 - *Left by single runs:* posits and Schwartz's map against the slots; the gravitational energy reading; why cluster
   edges are not reproduced (BLC); where the primes' switch to chance lies (GPD); a clean single-mode cavity for FPK; a
   carried interval widened to match the read's (CCV).
