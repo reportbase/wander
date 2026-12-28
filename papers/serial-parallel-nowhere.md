@@ -10645,6 +10645,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1933** (28 Dec 2026; Tom, asked whether to work out whether one cycle reading two things is the place across in
+  other words: "yes"; then "Draft the wording" and "Rule and record"). **What R1925 and R1931 put in is two cycles at
+  one vantage, each with its own home, last step and K, read in turn (R1780), and a tie between them.** One home cannot
+  follow two things that are apart: its steps stay about the gap between them, so neither is told closer (argued from
+  R1862 and R1898, not run). Going between the two is the place across (R1783), but the place across says which place
+  lies across at an act, not when the act comes, so the tie is put in and named: in R1925 a leaving of one brings a read
+  of the other; in R1931 one rule rolls the place across for both. Say "two cycles at one vantage, tied by …"; never
+  "one cycle reads two things"; never what in the world keeps two homes or ties them. Changes the wording of R1925 and
+  R1931; no figure changes. `plans/two-things.md`; §5 "Another thing's leavings", §10 "Another thing beside it", the
+  Closing, C5.88, C10.18.
 - **R1932** (28 Dec 2026; Tom, asked whether to test whether any of the nine follows from the others: "yes, test
   whether any of the nine follows from the others"; asked whether to record it as a ruling and put the six in
   section 2: "yes, record the ruling and put the six in section 2"). **Of the nine things held, three are not
@@ -14775,6 +14785,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §12** (28 Dec 2026; Tom, asked whether to read it next: "yes";
+  `plans/physics-cold-14.md`, `runs/physics-cold/fourteenth.py`; no ruling). The working rules, the open questions and
+  the five reproductions, by a Claude new to it and by the one that keeps it: 38 repairs listed and none made, the main
+  passages drafted. A parallax zero-point is one amount added to every parallax and no common factor on distances;
+  carrying a pull up needs the field harmonic on either route; a share needs π unless it is a fraction named
+  beforehand; 19 of 26 accuracy bounds of the five runs held, where the text says most failed; and VGT's third
+  prediction, killed on all five lines, is told nowhere there.
 - **The physics paper's §11 repaired** (28 Dec 2026; Tom, asked whether to make the 34 repairs: "yes, make the 34
   repairs to section 11"; `plans/physics-cold-13.md`, "What was done"; no ruling). All 34. The section is "Where the
   predictions failed" now, in three parts: where the world did otherwise, a loop's leftover, and where the fault was

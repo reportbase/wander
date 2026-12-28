@@ -2478,6 +2478,17 @@ bottom" in §2 names six things held with no reason, a case for each that has th
 other three went. The paper no longer says that a missing fourth member is held with no reason. C2.54, C2.50 and C2.48
 are changed. The first page is as it was.*
 
+*28 December 2026, the same day: `wedges-round.html` for §6a's "Why there are four exact points" and §15b's "Which
+thumbs give exact points", C6a.12 and C6a.13 (Tom, after Breaks in half: "build the next demo"). §6a gains a paragraph
+on wedges cut on squared paper, and the two claims have one more check, `runs/wedges-round/wedges.py`. No ruling is made
+and no premise is moved.*
+
+*28 December 2026: R1933, two cycles at one vantage, tied (Tom: "yes" to working it out, then "Draft the wording" and
+"Rule and record"). What R1925 and R1931 put in is reworded: not one cycle reading two things but two cycles at one
+vantage, each with its own home, and a named tie. §5's "Another thing's leavings" says so and adds that one home cannot
+follow two things apart (argued), dropping "Nothing else is put in"; §10's "Another thing beside it", the Closing's two
+items, the state page, C5.88 and C10.18 follow. No figure changes. `plans/two-things.md`.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

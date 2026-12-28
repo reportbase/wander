@@ -3203,15 +3203,17 @@ that narrow and widen by events. This rule was not found stated, on two searches
 (R1806; `runs/one-write/check.py`; `plans/one-write.md`).
 
 *Another thing's leavings* (R1925). In this framing what goes on is a thing read, so a beat can be another thing's
-leaving: one cycle reads two things, and each time the second leaves a place the first has a read at a beat. Nothing
-else is put in. A still thing is then told by a bit at each of the other's leavings, a rest of both leaves nothing, and
-the beats need not be even (exact). What it costs is the other's going on. Read with K held, a thing that moves by
-chance leaves about 0.83 times in a unit of its moves, looked at in steps (computed). Read by this rule with no beat of
-its own, its places double at each leaving, so the first is told only as the log of how far the other has gone (exact).
-Where each is the other's beat the beats come bunched, since a leaving narrows the other's places and narrower places
-are left more often: 8.5 beats a unit, and a loss about twenty times that of even beats at the same rate (computed). In
-every case tried, home stayed within a place, and the places within six times the most covered between beats. What in
-the world would be that second thing is not said. Nor is it said that anything reads two things; that is put in
+leaving. Two cycles at one vantage, each with its own home, are tied so that each time the second leaves a place the
+first has a read at a beat (R1933). One home cannot do it alone: read between two things that are apart, its steps stay
+about the gap between them, so neither is told closer than that (argued, from R1862 and R1898). A still thing is then
+told by a bit at each of the other's leavings, a rest of both leaves nothing, and the beats need not be even (exact).
+What it costs is the other's going on. Read with K held, a thing that moves by chance leaves about 0.83 times in a unit
+of its moves, looked at in steps (computed). Read by this rule with no beat of its own, its places double at each
+leaving, so the first is told only as the log of how far the other has gone (exact). Where each is the other's beat the
+beats come bunched, since a leaving narrows the other's places and narrower places are left more often: 8.5 beats a
+unit, and a loss about twenty times that of even beats at the same rate (computed). In every case tried, home stayed
+within a place, and the places within six times the most covered between beats. What in the world would be that second
+thing is not said. Nor is it said that anything keeps two homes at one vantage, or ties them so; both are put in
 (`runs/beat-other/check.py`; `plans/beat-other.md`).
 
 **What keeping a place is for** (R1867). To keep one of the K costs the quantization loss. What does that buy? Set it
@@ -4294,6 +4296,13 @@ after 3 steps. The thumb is 1 (§2, "Its thumb is 1"), and with it the count is 
 §15b's (R1787). Classical: the only rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by
 Gaussian factoring (`runs/prime-share/exact-points.py`).
 
+*Wedges round a post* shows it (`wedges-round.html`, `runs/wedges-round/wedges.py`). Cut a wedge on squared paper, its
+corner a whole number of squares along and a whole number up, and lay copies of it side by side round a post. Laying one
+more is relating by the same ratio once more, and the post's round is two of the ring's. Of the 359 wedges to 24 squares
+either way one closes, 1 along and 1 up, eight to a round. The nearest of the others comes within 2 parts in 100,000 of
+a round and is not there. With the squares √3 as tall as wide two close, six and twelve to a round; √2 as tall, none;
+twice as tall, one, 2 along and 1 up.
+
 **The sign no read sees** (R1798). It is the record's. On the line a read holds a place on the ring, and the ring is the
 circle folded by the quarter turn (§5, R1735), so a relation shares its place with itself turned by any whole number of
 quarter turns: (a, b) and (−a, −b), two quarter turns apart, are one place. No read tells them apart, nor does relating,
@@ -4869,15 +4878,15 @@ vantages caught the others on under half to about two thirds of paths in a hundr
 So the rule is kept with the record where the thing may move. Where it holds still, which is put in and which no record
 tells, kept places tell most of it (`runs/across-told/check.py`; `runs/across-moving/check.py`).
 
-*Another thing beside it* (R1931). Where one cycle reads two things and one rule rolls the place across for both, the
-kept places of a second thing that holds still tell most of that rule, and so tell it for a thing that moves, whose own
-record does not. One vantage read the two in space, each with its own record, home and K. Over twelve acts the still
-thing's record caught each wrong rule tried for 0.95 to 1 of pairs and the right one for none. It did so still with the
-still thing drifting a hundredth of a thumb an act at ten thumbs off, its places by then some five hundredths of a thumb
-wide; at that drift the right rule was caught for 0.025 of pairs. How far it may drift before a catch says only that it
-moved was not found. The moving thing's own record caught none of the wrong rules that keep home in front. That one rule
-serves both is put in, and so is that one cycle reads two things (R1925). What in the world the still thing is, is not
-said (`runs/across-pair/check.py`; `plans/across-pair.md`).
+*Another thing beside it* (R1931). Where two cycles at one vantage, each with its own home, are tied by one rule that
+rolls the place across for both (R1933), the kept places of a second thing that holds still tell most of that rule, and
+so tell it for a thing that moves, whose own record does not. One vantage read the two in space, each with its own
+record, home and K. Over twelve acts the still thing's record caught each wrong rule tried for 0.95 to 1 of pairs and
+the right one for none. It did so still with the still thing drifting a hundredth of a thumb an act at ten thumbs off,
+its places by then some five hundredths of a thumb wide; at that drift the right rule was caught for 0.025 of pairs. How
+far it may drift before a catch says only that it moved was not found. The moving thing's own record caught none of the
+wrong rules that keep home in front. That two homes are kept at one vantage is put in, and so is the tie, one rule for
+both. What in the world the still thing is, is not said (`runs/across-pair/check.py`; `plans/across-pair.md`).
 
 Where it is not told, what set the place across has to be kept with the record if the record is to place a direction:
 the same record under two rules is two places. In this it is like the orientation (§5; R1771). What a rule does change
@@ -7607,13 +7616,14 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   criterion (R1802, R1805), the cycle predicts nothing of its own.
 - *What gives the beat.* The cycle has no tick (§4; R1877) and the write asks for none: a beat is wanted for rests
   alone, and need not be even (§5, "What a beat is for"; R1866). What in the world would be that beat is not known. In
-  the framing it can be another thing read by the same cycle, whose leavings are the beats (§5; R1925). What makes acts
-  even, where they are, is a part that comes back or many meetings counted, and nothing in a cycle (§11; R1788).
+  the framing it can be another cycle at the same vantage, whose leavings bring the first's reads (§5; R1925, R1933).
+  What makes acts even, where they are, is a part that comes back or many meetings counted, and nothing in a cycle (§11;
+  R1788).
 - *What sets which place lies across* from one act to the next, for a thing in the world. It is not in the relation
   space, and for a thing that moves not in the record either; for one that holds still, read by the first page's write,
-  kept places tell most of it (§10; R1739, R1783, R1919). Within the framing, where one cycle reads a moving thing and a
-  still one and one rule rolls the place across for both, the still one's kept places tell most of it for both (§10;
-  R1931).
+  kept places tell most of it (§10; R1739, R1783, R1919). Within the framing, where two cycles at one vantage, one
+  reading a moving thing and one a still one, are tied by one rule that rolls the place across for both, the still one's
+  kept places tell most of it for both (§10; R1931, R1933).
 - *Which laws of the world are not the same in a mirror.* Two reads are told how they face by a paint, or a law of
   paint, that is not the same in a mirror, and by nothing in a cycle (§5; R1744, R1770, R1771, R1773). Which laws are
   so is physics' question, and is not worked.
@@ -7697,10 +7707,10 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` for §5;
 `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
-`tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
-`globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`,
-`two-taps.html` and `round-a-pole.html` for §11; `running-guess.html` and `breaks-in-half.html` for §15a;
-`two-dials.html` for §15b.
+`wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`,
+`arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`,
+`tune-by-order.html`, `two-taps.html` and `round-a-pole.html` for §11; `running-guess.html` and `breaks-in-half.html`
+for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
