@@ -7977,6 +7977,8 @@ order, the map from the records and the checklist of what must survive are in `p
   orbits. *PNAS* 107, 17515–17520. (Searched for the lines used.)
 - Goehring, L. and Morris, S. W. (2008). The scaling of columnar joints in basalt. *Journal of Geophysical Research*
   113, B10203. (The abstract.)
+- Hamel, G. (1905). Eine Basis aller Zahlen und die unstetigen Lösungen der Funktionalgleichung: f(x + y) = f(x) +
+  f(y). *Mathematische Annalen* 60, 459–462. (Not opened.)
 - Hamilton, M., Jackson, M., Chadima, M., Egli, R. and Elmore, R. D. (2024). Strongly negative low-field variation of
   magnetic susceptibility: rock magnetic character of the basement-cover interface of northeastern Oklahoma. *Journal
   of Geophysical Research: Solid Earth* 129, e2023JB028606. (Searched for Rayleigh's law.)
@@ -8207,8 +8209,6 @@ order, the map from the records and the checklist of what must survive are in `p
 - Hermite, C. (1848). Note de M. Hermite. *Journal de Mathématiques Pures et Appliquées* 13, 15.
 - Hooley, C. (1967). On Artin's conjecture. *Journal für die reine und angewandte Mathematik* 225, 209–220.
 - Hopf, H. (1935). Über die Drehung der Tangenten und Sehnen ebener Kurven. *Compositio Mathematica* 2, 50–62.
-- Hamel, G. (1905). Eine Basis aller Zahlen und die unstetigen Lösungen der Funktionalgleichung: f(x + y) = f(x) +
-  f(y). *Mathematische Annalen* 60, 459–462. (Not opened.)
 - Hilbert, D. (1900). Über den Zahlbegriff. *Jahresbericht der Deutschen Mathematiker-Vereinigung* 8, 180–184. (Not
   opened.)
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
