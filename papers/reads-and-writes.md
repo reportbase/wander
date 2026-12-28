@@ -111,8 +111,9 @@ below are that step, and are argued. The rest is exact or classical once that st
 - *The rest is paint.* Whatever shows up in the K places, the *paint*, says nothing of any line above (§2; R1695,
   R1705).
 
-**Put in for the write.** One thing, in three clauses, and it stands beside the read and does not follow from it (R1847;
-§4, §5, "K from home's last step"; R1746, R1831, R1836, R1854, R1857, R1862, R1863).
+**Put in for the write.** One thing, in three clauses, and it stands beside the read and does not follow from it
+(R1847; §4, §5, "K from home's last step"; R1746, R1831, R1836, R1854, R1857, R1862, R1863). Which of its parts have a
+reason, and which two have none, is in §5, "Why the parts of the write" (R1929).
 
 1. *A thing.* Something in the world stands at a place on the read, and at each read one place of the K is kept, the one
    it is in, for certain or only more often than any other.
