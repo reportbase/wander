@@ -2640,6 +2640,11 @@ relation space's. §2's "The two beside the six" and "Why a read has a finite nu
 read's places being alike in place of each having a next. C2.55 is changed and C3.33 added. The first page is as it
 was.*
 
+*28 December 2026, late: "Alike in purpose" (§4) gains that a relation space is browsed with the Cauchy, never with the
+arctangent, which browses an array of N (Tom: "you can browse a relation space, but you do it with cauchy not arctan.";
+R1950); "each lets a relation space be browsed" becomes "each is for browsing"; what classical says stays correct. C4.52
+reworded. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -10651,6 +10651,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   laid on top.** That K places are alike is said of slots laid on the weight, so it does not replace "each has a
   next", the swap R1947 offered. The first page, which gets the weight from K places and the move between them, is not
   changed by this. On R1690, R1881, R1904, R1926, R1937. *Reads and Writes* §2 and §3; C2.55, C3.33.
+- **R1950** (28 Dec 2026; Tom: "what ever classical says is still correct. this was more an insight about purpose. you
+  can browse a relation space, but you do it with cauchy not arctan."; asked whether to rule and record it: "rule and
+  record"). **A relation space is browsed with the Cauchy, never with the arctangent. The arctangent browses an array of
+  N, which is the N relation space with its modifications; what classical says of the two stays correct.** Refines
+  R1949, whose "each lets a relation space be browsed" becomes "each is for browsing"; the remark that arctan(t)/π + ½
+  is the Cauchy's weight stays. No new number (R1698). §4 "Alike in purpose"; C4.52.
 - **R1949** (28 Dec 2026; Tom: "they are similar in purpose, not function. both let you browse their relation space.";
   asked whether to rule and record it and split the figure: "rule and record, split the figure. that only supports this
   comparison. arctan has n relation space modifications to the more simple cauchy."). **The arctangent and the Cauchy
