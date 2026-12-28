@@ -53,3 +53,7 @@ excess, and my predictions were set against the wrong curve (my reading of the p
 its model). The data's form, odd, diverging toward φ = 0 and capped there, holds; the bare reading 1/s is the
 infinitesimal-strength limit, which this experiment does not reach. A fair test would set the predictions against the
 paper's own back-action formula, or use data taken nearer the weak limit. Not in any paper.
+
+*Note, 28 December 2026* (`plans/physics-cold-13.md`): "the measured points run 15–30% above 1/tan φ for |φ| between 10°
+and 45°" is true of seven of those sixteen. They run from 0.71 to 1.45 of it, with a middle of 1.20, and over the
+paper's own curve from 0.59 to 1.20, with a middle of 0.99. The verdicts stand.

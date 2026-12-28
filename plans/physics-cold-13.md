@@ -6,7 +6,7 @@ before it was read already (`plans/physics-cold-1.md` to `plans/physics-cold-12.
 that had not seen the work read these lines too, without my list. Each point was then looked up in the paper and in the
 runs' own plans, or worked again (`runs/physics-cold/thirteenth.py`, its parts named in brackets). Line numbers are the
 paper's as it stood. There are 34 repairs. None of them moves a ruling, so no wording is offered for one. Nothing in the
-paper was changed by the reading.
+paper was changed by the reading. The repairs were made the same day, below.
 
 **In short.** No killed run is told as passed, and nearly every figure is its run's. Six statements are wrong as
 written: which octave holds the airless bodies' most relief (row 5), how far the weak values stand from the bare curve
@@ -112,3 +112,18 @@ its tie and its first step, x₁²/H₀; the chord's parity. Every work the sect
 
 **Not checked.** No run was repeated and no dataset or figure opened: the runs' figures are as their plans and outputs
 have them. No cited paper was opened, so what the authors are said to say rests on the plans.
+
+## What was done
+
+28 December 2026 (Tom, asked whether to make the 34 repairs: "yes, make the 34 repairs to section 11"). All 34. Where
+the text went another way than the row, or further:
+
+- Row 1: three parts and not two, the loop's leftover having one of its own (§11.2). The quasar dipole stands in two,
+  for the sky's part and for our estimator's.
+- Row 8: four entries are added to the references, for the seven models. Their titles, authors and licences are from the
+  archives' own records and a catalogue of publications; no paper was opened.
+- Row 14: the slopes and the want of symmetry; what else that run foretold is in §6.2.
+- Row 28: three things that §9.4 does not have are kept, said in words: why the full step fails near the target, the
+  early recoveries, and the first step's jump.
+- Outside the lines: §5.2 has the direction on the wider errors, §8.5 that the third experiment ran no loop, §1.5 the
+  section's new name, and WVD's plan a dated note.
