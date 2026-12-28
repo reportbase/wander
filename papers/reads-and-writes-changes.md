@@ -2404,6 +2404,11 @@ write paper"; R1927). It is a numerical coincidence being watched and no part of
 of its own, `papers/matter-fraction.md`. The Opening, §16 and the Closing no longer name it, nor does the state page;
 claims row CL.2 is dropped and its number is not used again. No premise is moved.*
 
+*28 December 2026: §12, "A ratio of two channels carries the turn's weight": the two detectors are a pair of channels
+and not one instrument, and a split of two totals falls as the sum share where each total is of two squares. C12.2 says
+so too. Found in the reading of the physics paper's §9 (`plans/physics-cold-11.md`). No figure and no premise is
+changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -2674,3 +2679,17 @@ reference is added. No run's verdict is changed.*
 write paper"; R1927). Its entry in §12.2, its line in the opening, its line in "Code and data" and the two references
 only it used, DESI's and Planck's, are in `papers/matter-fraction.md`, a paper of its own. It is a numerical coincidence
 being watched, and nothing here rests on it.*
+
+*28 December 2026: §9 read cold and its 45 repairs made (Tom, asked whether to make the 45 repairs: "yes, make the 45
+repairs"; `plans/physics-cold-11.md`). It has four headings now. Put right: two independent channels of equal spread
+give the turn's numbers where each is close to normal, and not by equal spread alone; Boole's map keeps dx, and it is
+s/(1 − s²) that keeps ds/s²; the prime whose turn leaves one law is one over an odd prime 4k + 1; the slopes read bit by
+bit are 2,678,429; the tides' first quartiles reach −1.0028; a float's chain has 48 bits right in the median. Three
+conclusions are drawn in: a Cauchy in a ratio does not show that one thing turns the two; a split of totals has the sum
+share's law because each total is of two squares; and a gear's overshoot is its cap's on KiDS and not on LIGO. Said now:
+that the tide's narrow band alone puts its quartiles and crossings where they fell; that a brief part shared by the two
+detectors would not have shown; that 89% of the radio sources are polarized under three of their errors, and that their
+lean is not shown to be the instrument's; that the slopes' law follows once a pair's angle is even, so that KiDS's
+shuffle is what the run adds. Told now: the killed predictions of LGO, KDT's first run, SMN, ISO, PQU, BXP, BIT, CBU and
+BTL's runs 1, 3 and 5. §13.3's line on the cap and "Code and data" are in step, and 19 references are added. No run's
+verdict is changed.*

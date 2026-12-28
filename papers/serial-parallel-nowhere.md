@@ -14721,6 +14721,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper's §9 repaired** (28 Dec 2026; Tom, asked whether to make the 45 repairs: "yes, make the 45
+  repairs"; `plans/physics-cold-11.md`, "What was done"; no ruling). *Reads and Writes in Physics*, all 45, the section
+  written through again under four headings. Two channels of equal spread give the turn's numbers where each is close
+  to normal. A Cauchy in a ratio does not show that one thing turns the two. The tide's narrow band puts its quartiles
+  where they fell, and its kurtosis is what could have failed. The killed predictions of LGO, KDT, SMN, ISO, PQU, BXP,
+  BIT, CBU and BTL are told in words. §13.3's line on the gear's cap and "Code and data" are in step, with 19
+  references added. *Reads and Writes* §12 and C12.2 have a phrase each put right, and BTL's third plan a dated note.
+  No run's verdict changes; no premise moves; no new number.
 - **R1927 recorded, and Ω_m = 1/π moved to a paper of its own** (28 Dec 2026; Tom: "give the prediction it's own paper
   and pull it out of the read write paper"). `papers/matter-fraction.md` is new. The number is out of *Reads and
   Writes* (the Opening, §16, the Closing), its state page and its claims (CL.2 dropped), out of the physics paper (its

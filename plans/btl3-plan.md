@@ -121,6 +121,7 @@ stands as runs 1 and 2 left it.
   - N5: one decade 0.79 and 0.97 of the filter's (LIGO), holds; 0.38 and 0.62 (KiDS: 23 and 37 cycles against 60),
     killed, the gearshift faster at one decade than the band allowed. The calibration's spread at one decade was the
     widest (m = 3: 50 ± 15); the cause was not examined further.
+    *Note, 28 December 2026:* the band is 0.5 to 1.3, so 0.62 is inside it. N5 was killed on KiDS by m = 3 alone.
   - N6: overshoot at ten decades 6.23 and 1.33 in ln (LIGO), 6.06 and 2.23 (KiDS), the filter 0.51, 0.52; gear 0 at rest
     0.862 and 0.940 (LIGO), 0.865 and 0.942 (KiDS). Top gear reached 8 (m = 3) and 7 (m = 4).
   - N7: the script counted 1 transcendental call and no square root in each 20,000-cycle run and marked it killed. The one

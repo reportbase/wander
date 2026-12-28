@@ -497,7 +497,7 @@ C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b, where th
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
 | C12.1 | No measured stream can confirm the stage; the runs of Part III are reproductions about their plays. | limit | `plans/stage-audit.md` | | R1695 | §12 "What these runs test" |
-| C12.2 | LIGO's \|L1/H1\| has the turn's quartiles, tan(π/8) and tan(3π/8), within 0.6%, predicted first; a split of totals carries the sum share's. The two detectors are buckets. | measured | FWD | | R1692, R1695 | §12 "A ratio of two channels carries the turn's weight" |
+| C12.2 | LIGO's \|L1/H1\| has the turn's quartiles, tan(π/8) and tan(3π/8), within 0.6%, predicted first; a split of two totals, of two squares each, carries the sum share's. The two detectors are buckets. | measured | FWD | | R1692, R1695 | §12 "A ratio of two channels carries the turn's weight" |
 | C12.3 | On KiDS shapes the doubled angle is uniform to 0.0031 and the direction carries the turn; on SDSS the premise failed and nothing was counted. | measured | ISO | | | §12 "The turn goes with isotropy, not normality" |
 | C12.4 | A tide's height and rate, and the pole's x and y, fill the stage's slots evenly: quartiles within 0.0035 of the edges on six coasts. | measured | KDT | | R1687, R1693 | §12 "a and b in an oscillation and in the pole" |
 | C12.5 | Two constituents at one station are buckets and show the paint's law, not the map; one constituent at two stations sits in the map, its centre at Re z and its scale \|Im z\|, z being the one height over the other turned by the lag between the two. | measured | BKT | | R1692, R1693 | §12 "Buckets, and one turn seen twice" |

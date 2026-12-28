@@ -8,7 +8,7 @@ to 2425 and one from there. The first one's report was in before I had a list of
 check of theirs and not a third reading. Each point was then looked up in the paper and in the runs' own plans, or
 worked again (`runs/physics-cold/eleventh.py`, its parts named in brackets). Line numbers are the paper's as it stood.
 There are 45 repairs. None of them moves a ruling, so no wording is offered for one. Nothing in the paper was changed by
-the reading.
+the reading. The repairs were made the same day, below.
 
 **In short.** The measured figures are nearly all as the runs have them. Four statements are wrong in themselves: that
 two independent channels of equal spread are enough for the turn's numbers, where they have to be normal (row 1); that
@@ -148,3 +148,23 @@ unchanged stands, on Niven and on Weyl.
 
 Not checked: the papers cited, which were not opened for this reading; whether the survey behind PQU has feeds with
 axes; what §9 says was searched for; and no run was run again.
+
+## What was done
+
+28 December 2026 (Tom, asked whether to make the 45 repairs: "yes, make the 45 repairs"). All 45, the section written
+through again under four headings. Where the text went another way than the row, or further:
+
+- Row 6: of ground motion the paper now gives both runs, the two predictions killed in the first, and the one station of
+  six where the second's ratio was past its bound.
+- Row 17: the heights are within 0.6% and 1.1% (0.24718 against ¼), where the text had 1.2%, and the slope at the corner
+  is "about 0.013" of the height.
+- Row 40: §13.3's line has the cap on KiDS mostly, and on LIGO not. Its other figures wait for the reading of §13, with
+  row 43.
+- Row 42: a ratio of totals is T, a depth in bits d, a tide's sizes A₁ and A₂. The letter m is left for the moments and
+  for a count of like answers, which stand far apart and are each said.
+- Row 44: the six runs and the sources of the data are listed, and 19 references are added. Each was looked up in a
+  catalogue of publications; none was opened, and each says so. Lévy's volume, 67, and Boole's entry are as they were
+  known or listed here already. Kronecker and Hecke are named without a reference.
+- Outside the lines: *Reads and Writes* §12 had "one instrument" for the two detectors, and "a split of two totals"
+  without the two squares; both are put right, with C12.2. The plan of BTL's third run has a dated note: 0.62 is inside
+  its band.
