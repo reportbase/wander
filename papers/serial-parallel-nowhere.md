@@ -10645,6 +10645,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1940** (28 Dec 2026; Tom: "hypothesis: physical space finds k indirectly, by aggregating at a resolution less than
+  the systems noise, so that distortion of laying discrete blocks onto a continuous cauchy is small enough to not be
+  noticed."; "record the first part as a hypothesis"). **The noise hypothesis: physical space finds K indirectly, things
+  aggregating at a resolution finer than their own noise, so that the gap of discrete boxes laid on the continuous
+  Cauchy goes unnoticed. A hypothesis, kept apart from what the paper claims, as R1745's is; nothing rests on it.** With
+  R1939's box figures, under a noise σ as a share of the weight (a choice) the count is at least 8/w² with w under πσ,
+  about 0.8/σ², growing as m for the noise of m independent parts: a claim a measurement could fail, with no data yet.
+  Tom's second part, that conscious systems can optimize K for different situations, is left out under R1747. Not a
+  ruling that things find a K (R1809, R1854). §4 "The noise hypothesis"; C4.47; the state page.
 - **R1939** (28 Dec 2026; Tom: "use the term physical space not physics through ouy. what follows - relation space is
   the read, physical space is the write."; "I don't think the thumb has any thing to do with k."; asked whether to rule
   and sweep: "Rule and sweep"). **Relation space is the read, physical space the write. The read holds every way a and b
