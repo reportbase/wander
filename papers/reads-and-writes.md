@@ -2257,9 +2257,9 @@ choice of representative; the unit as such a choice); the one wording for both w
 something else in the world holds. The case worked is a kick, one ball striking another head on (§14). Equal balls
 swap: each leaves with the motion the other brought, so one ball alone no longer shows how it came in, and the other
 holds that. If they stick, the two together no longer show how fast they closed, and their warmth holds it. In a
-contact the write also turns closing into leaving, which is one crossing of the join; head on there is nothing between
-none and one, and a graze has the one with as little motion in it as you like. That the total is kept is a law of
-motion put in, and relation space does not give it.
+contact the write also turns closing into leaving, which in relation space is one crossing of the join (R1946); head
+on there is nothing between none and one, and a graze has the one with as little motion in it as you like. That the
+total is kept is a law of motion put in, and relation space does not give it.
 
 A pull passes motion on and makes nothing new, as a kick does, but a little at a time (R1749; §13). Along its own push
 it turns the motion over, by as little as you like. Only head on does anything jump: the thing comes back, or it does
@@ -2389,16 +2389,17 @@ it has, how it aggregates. That most things have a large K, so that what is seen
 it is so, never the stage's; a thing of few parts, two outcomes and no more, has a small one.
 
 **Relation space is the read, physical space the write** (R1939; Tom: "use the term physical space not physics through
-ouy. what follows - relation space is the read, physical space is the write."; "I don't think the thumb has any thing to
-do with k."). The read holds every way a and b stand, with no size; what is kept, and every value, is physical space's.
-Two settings come from physical space, neither tied to the other. One is the thumb's value: there relation space is
-joined to physical space, the thumb 1 to the read and a length to the write (§9; R1766). The other is the resolution, K,
-turned finer or coarser and never chosen. How a read behaves at each resolution is relation space's, and is worked out
-before any resolution is set. Laid as boxes all one width w, the first centred at home and each as tall as the Cauchy at
-its middle, they leave w/(2π) of the weight inside them at any count; for N boxes the best width is 2√2/√N, leaving
-2√2/(π√N); and at resolution w the count past which more boxes stop helping is 8/w² and one more, the gap left about w/π
-(`plans/box-count.md`, three predictions written first, all held). The thumb's value enters none of it. The boxes are
-the write's, a proposal of Tom's; how they stand to the K places of equal weight is not worked.
+ouy. what follows - relation space is the read, physical space is the write."; "I don't think the thumb has any thing
+to do with k."). The read holds every way a and b stand, with no size; what is kept, and every value, is physical
+space's. Two settings come from physical space, neither tied to the other. One is the thumb's value: there relation
+space meets physical space, the thumb 1 to the read and a length to the write (§9; R1766). The other is the
+resolution, K, turned finer or coarser and never chosen. How a read behaves at each resolution is relation space's,
+and is worked out before any resolution is set. Laid as boxes all one width w, the first centred at home and each as
+tall as the Cauchy at its middle, they leave w/(2π) of the weight inside them at any count; for N boxes the best width
+is 2√2/√N, leaving 2√2/(π√N); and at resolution w the count past which more boxes stop helping is 8/w² and one more,
+the gap left about w/π (`plans/box-count.md`, three predictions written first, all held). The thumb's value enters
+none of it. The boxes are the write's, a proposal of Tom's; how they stand to the K places of equal weight is not
+worked.
 
 **The noise hypothesis** (R1940, R1945; Tom: "hypothesis: physical space finds k indirectly, by aggregating at a
 resolution less than the systems noise, so that distortion of laying discrete blocks onto a continuous cauchy is small
@@ -2421,12 +2422,12 @@ give no count here. It is a claim a measurement could fail, by a system whose K,
 this. The one run made, on photons, held the noise against the width of a place and not against the fisheye, so it
 does not test this (`plans/k-layout.md`).
 
-**K is a setting from physical space.** It is not where relation space is joined to physical space: that is where the
-thumb is given a value, and K, the resolution, is a second setting, not tied to it (R1939). Because K is unitless and
-named by both sides, it is what can be measured across them: only when routes sharing no premise agree on one thing's K,
-from its parts (about √(πen/2) for n independent ones), its nexus step (π/K) or its reach ((2K/π)²), step and reach tied
-(range about 4/w²). One route is a reading; disagreement shows where the stage stops. What they measure is the K set for
-that thing, not a fixed property, and what sets it, parts or mass, stays open (R1659).
+**K is a setting from physical space.** It is not where relation space meets physical space: that is where the thumb
+is given a value, and K, the resolution, is a second setting, not tied to it (R1939). Because K is unitless and named
+by both sides, it is what can be measured across them: only when routes sharing no premise agree on one thing's K,
+from its parts (about √(πen/2) for n independent ones), its nexus step (π/K) or its reach ((2K/π)²), step and reach
+tied (range about 4/w²). One route is a reading; disagreement shows where the stage stops. What they measure is the K
+set for that thing, not a fixed property, and what sets it, parts or mass, stays open (R1659).
 
 **What K's routes give** (R1802). No number of the series' own. Relation space names no K (above, R1801), so each route
 takes it from physical space, and where two routes agree on a thing the law tying them is physics' own. K from a bin's
@@ -2613,12 +2614,12 @@ read in these terms.
 
 *What makes a K found and not handed* (R1811). The two differ in what K is. A handed K is a whole number already in
 the law, as a crystal favours six directions: change the heat or the size and it stays six, held or washed out. A
-found K is not in the law. It is what one amount is to another, made whole because the places are joined in a ring and
-must close, so it moves when the amounts do. And finding takes something against K on both sides. A jitter alone sets
-how fine K may be and leaves every coarser K as it was: a limit, which is all the sheet of magnets has. The other side
-is a push toward finer that never stops, as in the closed mechanism (§5a) and in a cooling crystal, which shows every
-face heat allows, or it is a failure at the coarse end, as in the ring of fluid, where waves too long give way as
-waves too short do. Two more rings were sorted by this before their counts were looked up, both as found
+found K is not in the law. It is what one amount is to another, made whole because a read's places close into a ring,
+so it moves when the amounts do. And finding takes something against K on both sides. A jitter alone sets how fine K
+may be and leaves every coarser K as it was: a limit, which is all the sheet of magnets has. The other side is a push
+toward finer that never stops, as in the closed mechanism (§5a) and in a cooling crystal, which shows every face heat
+allows, or it is a failure at the coarse end, as in the ring of fluid, where waves too long give way as waves too
+short do. Two more rings were sorted by this before their counts were looked up, both as found
 (`plans/sixth-system.md`). A flame round a burner's rim breaks into one, two or several waves (Nie and Wang 2026): one
 wave can use only so much gas, so when more comes it splits, and each wave needs a least flow to live, so K is what
 the supply is to one wave's use. The round jump of water falling on a plate becomes a polygon of 1 to 13 corners
@@ -3730,6 +3731,15 @@ bit, the slot and a count are crossings of where home and the horizon meet (§4)
 cannot hold, are had as a record ("A second ratio, to hold the crossing", "From the single vantage"); that only a record
 can is not shown (C5.8). A stone's size, not counted, is a write with no crossing (R1746), and a crossing is no write
 until something in the world keeps it.
+
+*The join is in relation space only* (R1946; Tom: "there is no join. in physical space, only in relational space.").
+It names where home and the horizon meet, and those are places on a read. Nothing in physical space is joined there.
+What physical space has is things, and which places were kept. A row laid out in it has two ends, and nothing holds
+them together. A wheel goes round with no first or last place on it, and where its rounds are counted from is a mark
+put there. So to say that a thing crosses the join is to say how two amounts of its stand to each other, a passing
+from one side of the horizon to the other. In a contact closing turns to leaving, and that is the crossing; the two
+balls meet no join. (The word has another use in §2, where a read *joins* two places. That is only that a read goes
+through both.)
 
 **A second ratio, to hold the crossing** (`plans/keeper.md`). The record of crossings has a plain form in ratios. What
 one relation space drops by crossing its join, a second can hold as a side of its nexus. The handover adds a ratio s to

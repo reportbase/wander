@@ -10645,6 +10645,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1946** (28 Dec 2026; Tom: "there is no join. in physical space, only in relational space."). **The join is in
+  relation space only. It names where home and the horizon meet, and nothing in physical space is joined there.** What
+  physical space has is things, and which places were kept; a thing's crossing of the join, as in a contact, is said
+  of how two of its amounts stand. Refines R1938; rewords R1939's "joined", relation space and physical space
+  *meeting* at the thumb's value. No new number (R1698). §5 "No join is put in", §4 in four places; a new claim after
+  C5.70.
 - **R1945** (28 Dec 2026; Tom: "fish eye is the distortion that noise is compared against", told that §3 and §4 gave
   two counts for K). **In the noise hypothesis a system's noise is held against the fisheye next to home. The noise is
   the paint's threshold, and K the first count at which that fisheye is no more than it.** For a noise σ told as a

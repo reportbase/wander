@@ -2604,6 +2604,12 @@ it was.*
 follow. Two leftovers are put right: §5's "A second ratio" no longer speaks of a conjecture R1938 withdrew, and §15b
 says "no physics" again. The first page is as it was.*
 
+*28 December 2026, after the noise: §5's "No join is put in" says that the join is in relation space only (Tom: "there
+is no join. in physical space, only in relational space."; R1946). §4 follows in four places: a contact's crossing is
+said to be in relation space, relation space "meets" physical space at the thumb's value where it was "joined" to it
+(twice), and a found K is whole because a read's places close into a ring. One claim is added after C5.70. The first
+page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
