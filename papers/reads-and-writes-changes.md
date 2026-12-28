@@ -2465,6 +2465,12 @@ too. The Closing's item on the place across and the state page say so, C10.18 is
 back: "build the next demo"). §15a gains a paragraph on a made layer, short and long, and C5.40 has one more check,
 `runs/breaks-in-half/layer.py`. No ruling is made and no premise is moved.*
 
+*28 December 2026, the same day: the nine are six (Tom, asked whether to record it as a ruling and put the six in
+section 2: "yes, record the ruling and put the six in section 2"; R1932; `plans/nine-things.md`). "What is left at the
+bottom" in §2 names six things held with no reason, a case for each that has the other five and not it, and where the
+other three went. The paper no longer says that a missing fourth member is held with no reason. C2.54, C2.50 and C2.48
+are changed. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
