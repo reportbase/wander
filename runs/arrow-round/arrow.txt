@@ -1,0 +1,10 @@
+1,000 triangles on a globe, their corners at random fractions; every comparison exact, in half-slopes
+the arrow comes home turned by just the area walked round: 1000
+the same from whichever corner the walk begins: 1000
+walked the other way, turned the other way by as much: 1000
+cut into three by any fourth point, the parts' turns compose to the whole's: 1000
+a slip of half-slope 1/6 (about 19 degrees) at the second corner is added to it, whatever the walk: 1000
+an eighth of the globe, three corners a quarter of the way round from each other: half-slope 1 which is a quarter turn
+every corner half as far from the middle, again and again, in degrees: 90.0000, 18.1710, 4.3169, 1.0658, 0.2656, 0.0664, 0.0166
+each against the one before: 0.2019, 0.2376, 0.2469, 0.2492, 0.2498, 0.2500
+a slip of 19 degrees beside them stays 19 degrees at every size

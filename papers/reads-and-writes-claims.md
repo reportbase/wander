@@ -471,7 +471,7 @@ C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b, where th
 | C10.10 | Turns of space compose by their half-slopes, exactly in fractions; the two orders differ by 2(g₂ × g₁)/(1 − g₁·g₂). Beside turns about one axis, only two half turns about axes square to each other come to the same in either order. | classical | RGC; EUL; `runs/rgc/two-orders.py` | | R1486 | §10 "Turns of space by their half-slopes" |
 | C10.11 | A turn and a scaling close; two turns about two axes leave a turn, bounded; a turn and an unequal stretch close only at c = 1 or a half turn; Thomas's step is exact in slopes. | exact | BRL; TWG; THP; `runs/opening-claims-cold/check.py` | | | §10 "Three loops" |
 | C10.12 | In the plane three standpoints' turns multiply to exactly 1; on the sphere they split into own turns and loop leftovers. | exact | TLP; MNY | | | §10 "Gauss–Bonnet, from no standpoint and from one" |
-| C10.13 | The turn's compositions keep curvature +1, the boost's −1, adding and scaling none; a small triangle's excess equals its weighted area. That the curve is the relation's is a reading. | exact | CRV runs 1 to 4 | | R1690, R1692 | §10 "The relation creates the curve" |
+| C10.13 | The turn's compositions keep curvature +1, the boost's −1, adding and scaling none; a small triangle's excess equals its weighted area. An arrow carried round a triangle on a globe comes home turned by the area; a slip on the way stays as the walk shrinks, and the ground's turn does not. That the curve is the relation's is a reading. | exact | CRV runs 1 to 4; `runs/arrow-round/arrow.py` | | R1690, R1692 | §10 "The relation creates the curve" |
 
 ### §11. Which numbers belong to whom
 

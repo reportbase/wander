@@ -166,6 +166,17 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`arrow-round.html`, an arrow carried round (28 Dec 2026, Tom, asked whether to build a walk round a triangle on a
+globe: "yes").* `plans/claim-demos.md`, section 42; §10's "Gauss–Bonnet, from no standpoint and from one" and "The
+relation creates the curve" (C10.12, C10.13; R1690, R1692). An arrow carried along three straight ways on a globe and
+home, never turned on the way, with the turn it comes home with in green; beside it the same three lengths walked on a
+flat field. Under them the walk with its corners half as far from its middle, again and again, and 260 walks at once,
+the area across and the turn up. Drag a corner; drag beside them, or the arrow keys, to look from another side. No side
+goes past about 155 degrees and no walk goes round more than a quarter of the globe. The arrow: never turned, set by a compass, one
+slip of 19 degrees. `?walk=` eighth, land, small; `?how=` kept, compass, slip; `?go=0`. `window.__arrow` (`state`,
+`carry`, `turnOf`, `area`, `shrink`, `draw`, `play`, `MANY`, `P`). Its check is `runs/arrow-round/arrow.py`. No text on
+it.
+
 *`round-a-shape.html`, round a shape (28 Dec 2026, Tom, after the push page: "build the next demo").*
 `plans/claim-demos.md`, section 41; §9's "A chain of pivots" (C9.4; R1387, R1390, R1703, R1890). An outline of 4 to 16
 corners walked round from its dark corner; beside it the same made again from what was kept, its first side laid by hand

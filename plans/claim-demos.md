@@ -65,6 +65,7 @@ concepts of the papers."):
 | A record tells the order of its acts and nothing of their spacing (§11, C11.4, C11.14, R1788) | `tune-by-order.html` | yes: the wheel taken away; its rounds not counted; the wheel slowing |
 | Packaging adds and the cycle multiplies; two reads go in no order only where their counts share no factor (§15b, C6a.3, R1795) | `two-dials.html` | yes: two counts that share a factor, read in no order; one of the two not looked at |
 | Two turns of space, in the two orders, end apart, and a loop of them comes back turned (§10, C10.10, R1486) | `book-turns.html` | yes: both turns about one line. Two half turns about square lines agree as well |
+| A loop on a globe comes back turned by the area it goes round, and on a flat field not at all (§10, C10.12, C10.13, R1690) | `arrow-round.html` | yes: the arrow set by a compass; one slip on the way |
 | Two even turns, one after the other, do not spread directions evenly; a turn and a height do, or three amounts together (§10, C10.3, C10.1) | `globe-dots.html` | yes: two turns; three amounts each even |
 | Read always toward one place across, the acts never place a direction; toward two in turn they do, each act with all of K (§10, C10.5, R1780, R1783) | `find-star.html` | yes: along only; up only; which was asked when lost |
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
@@ -947,3 +948,21 @@ page is unchanged; its descriptions say so.
 **What is put in.** The first side, by hand; straight sides; the size of the slip.
 
 **Checked.** `runs/round-a-shape/walk.py`, in fractions, on 500 outlines of 4 to 14 corners: had back and home again; the same pairs kept when moved, turned and resized; the last two spare and the third not; the gap of a misread corner just as said; walked back, the pairs turned over. All 500 of each. The page's own walks agree with its shapes to 10⁻¹³, before and after corners were dragged, added and taken away. Every button, drags by mouse and touch, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 42. An arrow carried round (`arrow-round.html`)
+
+28 December. Tom, asked whether to build a walk round a triangle on a globe: "yes". The passages are §10's "Gauss–Bonnet, from no standpoint and from one" and "The relation creates the curve" (C10.12, C10.13; R1690, R1692).
+
+**What it shows.** Set out on the equator with an arrow pointing north. Walk a quarter of the way round, then up to the pole, then straight home, and never turn the arrow. It comes home pointing west. Round the same three lengths on a flat field it comes home as it set out. How far it is turned is the area walked round.
+
+**What goes in.** The three corners, dragged anywhere on the globe.
+
+**What is taken away.** The carrying: set by a compass at every step the arrow always comes home pointing north, on any ground, and tells nothing of it. Or the arrow slips once, by 19 degrees. Then it is off on the field too.
+
+**Every case at once.** 260 walks: the area across, the turn up. They lie on one straight line for the globe and on the level for the field. With a slip both lines are lifted by as much. And one walk made smaller and smaller: its turn goes to about a quarter at each halving, and a slip's stays.
+
+**What it does not show.** The boost's curve, −1, or a ground that is curved more in one place than another. A small country's turn: 3.9 degrees for the one here, hardly to be seen. That anything in the relation space turns: the globe and the arrow are a play. Gravity, of which nothing is said.
+
+**What is put in.** The globe; a stiff arrow; straight ways for the sides. The result is classical (Girard 1629, Gauss 1828).
+
+**Checked.** `runs/arrow-round/arrow.py`, in fractions, on 1,000 triangles: the turn, had from the arrow alone, and the area, had from the corners alone, have the same half-slope; the same from any corner; the other way round, the other way turned; cut in three, the parts compose to the whole; a slip is composed with it. All 1,000 of each. Halved again and again, 90, 18.17, 4.32, 1.07 degrees. The page's own arrow agrees with the area to 10⁻¹⁵ on its 260 walks, and after corners were dragged. Every button, drags by mouse and touch, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
