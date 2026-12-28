@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>In step</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 15a, "What a
+   record is told from", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#row, #sheet, #block { cursor: pointer; touch-action: pan-y; } #row, #sheet, #block, #far { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>In step</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegT">Ties to the sides</span><div class="seg" id="segT" role="group" aria-labelledby="lsegT"><button type="button" data-v="strong">As strong</button><button type="button" data-v="weak">A tenth</button><button type="button" data-v="cut">Cut</button></div></div>
+      <div class="ctl"><span id="lm">All the beads</span><div class="seg" role="group" aria-labelledby="lm"><button type="button" id="bHold" aria-pressed="false">Hold still</button><button type="button" id="bMove" aria-pressed="false">Move them all</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="row" role="slider" tabindex="0" aria-label="One line of 32 beads out of a row, each tied to the next, how far each has been moved up or down. The first and a second are dark, and the coloured bar is how far the two are out of step. Press, drag or use the arrow keys to pick the second." aria-valuemin="1" aria-valuemax="31" aria-valuenow="24"></svg></div>
+  <div class="figure"><svg id="sheet" role="slider" tabindex="0" aria-label="One line of 32 beads out of a sheet, each tied to four, how far each has been moved up or down. The first and a second are dark, and the coloured bar is how far the two are out of step. Press, drag or use the arrow keys to pick the second." aria-valuemin="1" aria-valuemax="31" aria-valuenow="24"></svg></div>
+  <div class="figure"><svg id="block" role="slider" tabindex="0" aria-label="One line of 32 beads out of a block, each tied to six, how far each has been moved up or down. The first and a second are dark, and the coloured bar is how far the two are out of step. Press, drag or use the arrow keys to pick the second." aria-valuemin="1" aria-valuemax="31" aria-valuenow="24"></svg></div>
+  <div class="figure"><svg id="far" role="img" aria-label="How far out of step two beads are, by mean square, against how far apart they stand, from 1 to 1,024, each line across twice as far as the last. The row leaves at the top, the sheet goes on up slowly, and the block comes level. The dots are measured on the beads above."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // IN STEP (28 Dec 2026, Tom, after Wedges round a post: "build the next demo"; plans/claim-demos.md, section 51).
+  // The paper's section 15a, "What a record is told from" (C5.79; R1869); runs/in-step/step.py.
+  //
+  // Beads tied each to its next ones by like springs, and all of them shaken without end: in a row, in a sheet, in a block. One line of beads is shown of each, how far each has been moved, up or down.
+  // Pick two that stand apart. In a row they are the more out of step the farther apart, without end. In a sheet too, but slowly. In a block it comes to a fixed amount, however far apart, though no bead is ever at rest and none is preferred.
+  // Taken away: the ties to the sides. Weak, and the block still keeps step, more loosely. Cut, and sheet and block are only rows. And move it all: every bead of a thing goes, and nothing in it tells.
+  // Put in: the springs, all alike, and the shaking, laws of motion and no part of relation space. How far a bead has gone is an amount, and nothing here is a read.
+  // The curves are for things with no ends (exact); the dots are measured on the beads being shaken, in a sheet 64 by 64 and a block 64 by 20 by 20, joined end to end, and a row of 32 with two ends.
+  // Classical (Mermin 1968). A demonstration, never evidence, and no reason for space having three dimensions.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), num = (k, d, a, b) => { const v = parseFloat(q.get(k)); return Number.isFinite(v) ? clamp(v, a, b) : d; };
+  const TIES = { strong: 1, weak: .1, cut: 0 }, N = 32, DS = [1, 2, 3, 4, 6, 8, 12, 16, 23, 31], TOP = 3, UNIT = 9, KINDS = ['row', 'sheet', 'block'], state = { ties: TIES[q.get('ties')] !== undefined ? q.get('ties') : 'strong', d: Math.round(num('d', 24, 1, N - 1)), moved: q.get('moved') === '1' ? 1 : 0, going: q.get('go') !== '0' && !calm, turns: 0 };
+  // chance: a table of knocks that follow a bell, drawn from in a new place each time
+  let sd = (Math.random() * 4294967296) >>> 0 || 1; const rnd = () => { sd ^= sd << 13; sd >>>= 0; sd ^= sd >>> 17; sd ^= sd << 5; sd >>>= 0; return sd / 4294967296; }, G = new Float32Array(65536); for (let i = 0; i < G.length; i++) G[i] = Math.sqrt(-2 * Math.log(1 - rnd())) * Math.cos(2 * Math.PI * rnd());
+  // the three things. Each bead in its turn goes level with the ones it is tied to, a stiffer tie counting more, and is knocked
+  const L = 64, M = 20, X = { row: new Float32Array(N), sheet: new Float32Array(L * L), block: new Float32Array(L * M * M) }; let g = TIES[state.ties];
+  const shake = {
+    row() { const x = X.row; for (let i = 0; i < N; i++) { const e = i === 0 || i === N - 1, h = i === 0 ? x[1] : i === N - 1 ? x[N - 2] : (x[i - 1] + x[i + 1]) / 2; x[i] = h + G[(rnd() * 65536) | 0] * (e ? 1 : Math.SQRT1_2); } },
+    sheet() { const x = X.sheet, S = 2 + 2 * g, r = 1 / Math.sqrt(S); for (let a = 0; a < L; a++) { const u = a * L, p = ((a + L - 1) % L) * L, n = ((a + 1) % L) * L; let k = (rnd() * 65536) | 0; for (let i = 0; i < L; i++) { k = (k + 7919) & 65535; x[u + i] = (x[u + (i + 63) % L] + x[u + (i + 1) % L] + g * (x[p + i] + x[n + i])) / S + r * G[k]; } } },
+    block() { const x = X.block, S = 2 + 4 * g, r = 1 / Math.sqrt(S); for (let b = 0; b < M; b++) for (let a = 0; a < M; a++) { const u = (b * M + a) * L, p = (b * M + (a + M - 1) % M) * L, n = (b * M + (a + 1) % M) * L, s = (((b + M - 1) % M) * M + a) * L, t = (((b + 1) % M) * M + a) * L; let k = (rnd() * 65536) | 0; for (let i = 0; i < L; i++) { k = (k + 7919) & 65535; x[u + i] = (x[u + (i + 63) % L] + x[u + (i + 1) % L] + g * (x[p + i] + x[n + i] + x[s + i] + x[t + i])) / S + r * G[k]; } } }
+  };
+  // measured so far: how far out of step, by mean square, for two d apart along the line
+  let got, seen, wait; const clear = w => { got = KINDS.map(() => new Float64Array(DS.length)); seen = 0; wait = w; };
+  function measure() { const r = X.row; DS.forEach((d, j) => { let s = 0; for (let i = 0; i + d < N; i++) s += (r[i] - r[i + d]) ** 2; got[0][j] += s / (N - d); }); [X.sheet, X.block].forEach((x, k) => { const R = x.length / L, o = (rnd() * 4) | 0; DS.forEach((d, j) => { let s = 0, n = 0; for (let a = o; a < R; a += 4) for (let i = 0; i < L; i++) { s += (x[a * L + i] - x[a * L + (i + d) % L]) ** 2; n++; } got[k + 1][j] += s / n; }); }); seen++; }
+  function step(n) { for (let k = 0; k < n; k++) { for (let j = 0; j < 4; j++) shake.row(); shake.sheet(); shake.block(); state.turns++; if (wait > 0) wait--; else if (state.turns % 4 === 0) measure(); } }
+  // with no ends, worked out: the sum along the line done exactly, the ways across by an even grid
+  const memo = {}; function apart(d, w, t = g) { if (w === 1 || t === 0) return d; const key = [d, w, t].join(); if (memo[key]) return memo[key]; const n = w === 2 ? 6000 : 160, E = new Float64Array(n); for (let i = 0; i < n; i++) E[i] = t * (2 - 2 * Math.cos(Math.PI * (i + .5) / n)); const one = e => { const c = Math.acosh(1 + e / 2); return -Math.expm1(-c * d) / Math.sinh(c); }; let s = 0; if (w === 2) for (let i = 0; i < n; i++) s += one(E[i]) / n; else for (let i = 0; i < n; i++) for (let j = 0; j <= i; j++) s += one(E[i] + E[j]) * (i === j ? 1 : 2) / n / n; return memo[key] = s; }
+  const hue = k => k === 2 && g > 0 ? 'over' : 'off';
+  // a small picture of the thing, the line shown drawn dark
+  function icon(k, x, y) { let s = ''; const p = (i, a, b) => f(x + i * 9 + a * 5) + ',' + f(y - b * 9 - a * 5); if (k === 0) return `<path d="M${p(0, 0, 0)}L${p(4, 0, 0)}" stroke="${css('fg')}" stroke-width="3"/>`; const B = k === 2 ? 3 : 0; if (g > 0) { let d = ''; for (let i = 0; i <= 4; i++) { d += `M${p(i, 0, B)}L${p(i, 3, B)}`; if (B) d += `M${p(i, 0, 0)}L${p(i, 0, B)}`; } if (B) for (let a = 1; a <= 3; a++) d += `M${p(4, a, 0)}L${p(4, a, B)}`; if (B) for (let b = 0; b < 3; b++) d += `M${p(4, 0, b)}L${p(4, 3, b)}`; s += `<path d="${d}" stroke="${css('muted')}" stroke-width="${g < 1 ? .5 : 1.2}"/>`; } let d = ''; for (let a = 0; a <= 3; a++) d += `M${p(0, a, B)}L${p(4, a, B)}`; for (let b = 0; b < B; b++) d += `M${p(0, 0, b)}L${p(4, 0, b)}`; return s + `<path d="${d}" stroke="${css('muted')}" stroke-width="1.2"/><path d="M${p(0, 0, 0)}L${p(4, 0, 0)}" stroke="${css('fg')}" stroke-width="3"/>`; }
+  const wide = el => Math.max(300, Math.min(832, el.clientWidth || 832)), HS = 150; let lift = state.moved, geo = {};
+  function line(k) {
+    const el = $(KINDS[k]), w = wide(el), narrow = w < 520, x0 = narrow ? 14 : 84, dx = (w - x0 - 24) / (N - 1), H = narrow ? HS + 44 : HS, mid = narrow ? 44 + HS / 2 : HS / 2, x = X[KINDS[k]]; geo[KINDS[k]] = { w, x0, dx }; el.setAttribute('viewBox', `0 0 ${w} ${H}`);
+    let m = 0; for (let i = 0; i < x.length; i++) m += x[i]; m /= x.length; const Y = i => clamp(mid - (x[i] - m) * UNIT - lift * 22, 3, H - 3), PX = i => x0 + i * dx, d = state.d; let s = `<path d="M${x0},${f(mid)}H${w - 14}" stroke="${css('line')}" stroke-width="1"/>`, t = '';
+    for (let i = 0; i < N; i++) t += (i ? 'L' : 'M') + f(PX(i)) + ',' + f(Y(i)); s += icon(k, narrow ? 14 : 12, narrow ? 40 : mid + 18) + `<path d="${t}" fill="none" stroke="${css('muted')}" stroke-width="1.5"/>`; for (let i = 0; i < N; i++) if (i && i !== d) s += `<circle cx="${f(PX(i))}" cy="${f(Y(i))}" r="${dx < 12 ? 2.4 : 3.6}" fill="${css('muted')}"/>`;
+    s += `<path d="M${f(PX(0))},${f(Y(0))}H${f(PX(d) + 12)}" stroke="${css('fg')}" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M${f(PX(d) + 12)},${f(Y(0))}V${f(Y(d))}" stroke="${css(hue(k))}" stroke-width="7"/>`; for (const i of [0, d]) s += `<circle cx="${f(PX(i))}" cy="${f(Y(i))}" r="6.5" fill="${css('fg')}"/>`; el.innerHTML = s; el.setAttribute('aria-valuenow', d);
+  }
+  // how far out of step against how far apart, 1 to 1,024, each line across twice as far as the last
+  function far() { const el = $('far'), w = wide(el), H = 270, m = 16, y0 = H - 16, px = d => m + Math.log2(d) / 10 * (w - 2 * m - 26), py = v => y0 - v / TOP * (H - 34); el.setAttribute('viewBox', `0 0 ${w} ${H}`); let s = '<path d="'; for (let k = 0; k <= 10; k++) s += `M${f(px(2 ** k))},18V${y0}`; s += `" stroke="${css('line')}" stroke-width="1"/><path d="M${m},${y0}H${w - m}" stroke="${css('fg')}" stroke-width="2"/><path d="M${f(px(state.d))},14V${y0}" stroke="${css('fg')}" stroke-width="1.5" stroke-dasharray="4 4"/>`;
+    for (let k = 0; k < 3; k++) { let t = '', last = null; for (let e = 0; e <= 40; e++) { const d = 2 ** (e / 4), v = apart(d, k + 1); if (v > TOP) { const [d0, v0] = last, h = d0 * (d / d0) ** (Math.log(TOP / v0) / Math.log(v / v0)); t += `L${f(px(h))},${f(py(TOP))}`; last = [h, TOP]; break; } t += (t ? 'L' : 'M') + f(px(d)) + ',' + f(py(v)); last = [d, v]; } if (k && g === 0) continue; s += `<path d="${t}" fill="none" stroke="${css(hue(k))}" stroke-width="${k === 1 ? 2.5 : 3.5}"/>`; const e = last[1] >= TOP ? [px(last[0]) + 7, 26] : [px(1024) + 7, py(last[1])]; s += k === 0 ? `<path d="M${f(e[0])},${f(e[1])}h18" stroke="${css('fg')}" stroke-width="3"/>` : k === 1 ? `<path d="M${f(e[0])},${f(e[1] + 6)}h14l6,-11h-14z" fill="none" stroke="${css('fg')}" stroke-width="1.5"/>` : `<path d="M${f(e[0])},${f(e[1] + 9)}h12v-12h-12zM${f(e[0])},${f(e[1] - 3)}l5,-5h12l-5,5M${f(e[0] + 17)},${f(e[1] - 8)}v12l-5,5" fill="none" stroke="${css('fg')}" stroke-width="1.5"/>`; }
+    if (seen > 5) for (let k = 0; k < 3; k++) DS.forEach((d, j) => { const v = got[k][j] / seen; if (v < TOP) s += `<circle cx="${f(px(d))}" cy="${f(py(v))}" r="4.5" fill="${css('panel')}" stroke="${css(hue(k))}" stroke-width="2"/>`; }); el.innerHTML = s; }
+  function draw() { for (let k = 0; k < 3; k++) line(k); far(); for (const b of $('segT').children) b.setAttribute('aria-pressed', b.dataset.v === state.ties); $('bHold').setAttribute('aria-pressed', !state.going); $('bMove').setAttribute('aria-pressed', !!state.moved); }
+ 
+  let raf = 0, n = 0; const go = () => { if (!raf) raf = requestAnimationFrame(tick); }; function tick() { raf = 0; const d = state.moved - lift, slide = Math.abs(d) > .002; lift = slide && !calm ? lift + d * .12 : state.moved; if (state.going && n++ % 3 === 0) { step(1); if (n % 30 < 3) far(); } for (let k = 0; k < 3; k++) line(k); if (state.going || (slide && !calm)) go(); }
+  $('segT').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; state.ties = b.dataset.v; g = TIES[state.ties]; clear(0); step(calm || !state.going ? 200 : 60); clear(g === 1 ? 60 : 150); if (!state.going) { step(wait + 60); } draw(); go(); });
+  $('bHold').addEventListener('click', () => { state.going = !state.going; draw(); go(); }); $('bMove').addEventListener('click', () => { state.moved = 1 - state.moved; draw(); go(); });
+  // press or drag along a line to pick the second bead
+  function pick(d) { state.d = clamp(d, 1, N - 1); draw(); } for (const k of KINDS) { const el = $(k); let down = false; const at = e => { const b = el.getBoundingClientRect(), v = geo[k]; pick(Math.round(((e.clientX - b.left) / b.width * v.w - v.x0) / v.dx)); }; el.addEventListener('pointerdown', e => { down = true; try { el.setPointerCapture(e.pointerId); } catch (_) { } at(e); }); el.addEventListener('pointermove', e => { if (down) at(e); }); for (const t of ['pointerup', 'pointercancel']) el.addEventListener(t, () => { down = false; }); el.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (d) { e.preventDefault(); pick(state.d + d); } }); }
+  // begun as if shaken for long: the row laid by its steps, the sheet and the block shaken first
+  for (let i = 1; i < N; i++) X.row[i] = X.row[i - 1] + G[(rnd() * 65536) | 0]; clear(1e9); step(180); clear(0); step(24);
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } }); window.__step = { state, X, apart, step, draw, pick, get got() { return got.map(r => Array.from(r, v => v / seen)); }, get seen() { return seen; }, DS }; draw(); if (state.going) go();
+})();
+</script>
+</body>
+</html>

@@ -77,6 +77,7 @@ concepts of the papers."):
 | Read always toward one place across, the acts never place a direction; toward two in turn they do, each act with all of K (§10, C10.5, R1780, R1783) | `find-star.html` | yes: along only; up only; which was asked when lost |
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
 | Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
+| Tied and shaken, far things keep step in a block, and not in a row or a sheet, though none is at rest (§15a, C5.79, R1869) | `in-step.html` | yes: the ties to the sides cut, and all are rows; a tenth as strong, a block still does |
 | A record can be weighed without being kept: home and its last step do as well for a still thing (§15a, C5.83, R1899) | `running-guess.html` | yes: half the last step; the same step; the stick grows; the guess is jolted |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 | Ratios of one kind related one after another go to the Cauchy, whatever the kind (§5, C5.81) | `push-by-push.html` | yes: a table with catches; a straight track |
@@ -1128,3 +1129,21 @@ page is unchanged; its descriptions say so.
 **What is put in.** Corners at whole squares, which are ratios of whole numbers. How near a miss is is drawn by the angle, the writer's.
 
 **Checked.** `runs/wedges-round/wedges.py`: of the 359 wedges to 24 squares, laid up to 400 times in whole numbers, 1, 1, 0 and 2 close on the four papers, at 8, 8, and 6 and 12; the nearest other on square paper is 3 along and 13 up, 187 of them, 1.8 in 100,000 of a round off. The page's own test gives the same on all four papers. Every button, the paper and the bars pressed and dragged, the keys, a run to its end, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 51. In step (`in-step.html`)
+
+28 December. Tom, after Wedges round a post: "build the next demo". The passage is §15a's "What a record is told from" (C5.79; R1869).
+
+**What it shows.** Beads tied each to its next ones by like springs, and all of them shaken without end. Pick two far apart. In a row they are the more out of step the farther apart. In a sheet too, but slowly. In a block it comes to a fixed amount, however far apart, though no bead is at rest and none is preferred.
+
+**What goes in.** Which second bead, and how strong the ties to the sides are.
+
+**What is taken away.** The ties to the sides. A tenth as strong, a block still comes to a fixed amount, about four times as much. Cut, sheet and block are rows. And every bead is moved alike: the lines go up and no gap changes, so nothing in the block tells it.
+
+**Every case at once.** Two beads from 1 to 1,024 apart, in all three.
+
+**What it does not show.** A read, or a record being told from anything: only the start such a record would need. Why space has three dimensions: never offered (R1794, R1869).
+
+**What is put in.** The springs, all alike, and the shaking, which are laws of motion. Each bead moves up or down alone. Things without ends in the curves; the beads shaken are in a row with two ends and in a sheet and a block joined end to end, so the dots part a little from the curves far out.
+
+**Checked.** `runs/in-step/step.py`: with no ends, the sheet 0.500 for next ones, 1.176 at 8 and 2.721 at 1,024; the block 0.333, 0.485 and 0.505; a tenth as strong, 0.805, 2.840, 7.747 and 0.713, 1.754, 1.962. The page works out the same to 0.002, and 2,500 turns of its shaking measured 0.336 and 0.492 for the block at 1 and 8, and 0.505 and 1.162 for the sheet. Every button, the three lines pressed, dragged and by keys, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

@@ -7014,6 +7014,11 @@ Mermin 1968, and for the sheet see Illing and others 2017). No part of a block i
 still far parts tell the same place. Where the block itself stands nothing in it tells. The springs are put in, and
 relation space gives none of this.
 
+*In step* shows it (`in-step.html`, `runs/in-step/step.py`): beads tied in a row, a sheet and a block, all of them
+shaken, and two of a line picked. A thousand and more apart, those of a sheet are out by 2.72 and those of a block by
+0.505. The ties to the sides need not be as strong. At a tenth as strong a block still comes to a fixed amount, 1.96,
+and a sheet still has none. Cut, both are rows. Move every bead of the block alike and no two are further out of step.
+
 *A case and a warning.* A pile of lava flows is a case of a record and its start together. Each flow's grains are caught
 along the earth's field as it was, and the rock is what every direction is told from. It is a record and no cycle, since
 no flow sets the next. The warning is the hot place under Hawaii. It was taken to stay, so that the sea floor's going
@@ -7736,8 +7741,8 @@ for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` 
 `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
 `wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`,
 `arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`,
-`tune-by-order.html`, `two-taps.html` and `round-a-pole.html` for §11; `running-guess.html` and `breaks-in-half.html`
-for §15a; `two-dials.html` for §15b.
+`tune-by-order.html`, `two-taps.html` and `round-a-pole.html` for §11; `running-guess.html`, `breaks-in-half.html` and
+`in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
