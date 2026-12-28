@@ -2,7 +2,7 @@
 
 *28 December 2026 (Claude; Tom, asked whether to go through what is put in for the write and list which parts have a
 reason: "yes, go through the write"). Exact mathematics and things made for it, so no predictions were written.
-`runs/why-the-write/check.py`, four seconds. The paper is unchanged.*
+`runs/why-the-write/check.py`, four seconds. Ruled the same day, R1929, and in §5, "Why the parts of the write".*
 
 **The answer.** Given a thing to be told, two parts are held with no reason for them: that something is kept at each
 read, and that the next read is a read of what was kept. Together they are what a cycle is. Every other part has a
@@ -95,7 +95,7 @@ run away still holds.
 - That the middle is the nearest one can be sure of being is classical. No source was looked up. No new number
   (R1698).
 
-## A wording offered
+## Ruled, 28 December 2026 (R1929; Tom, asked whether to record it as a ruling and add the reasons to section 5: "yes, record the ruling and add it to section 5")
 
 > Of what is put in for the write two things are held with no reason: that something is kept at each read, and that
 > the next read is a read of what was kept. The rest has reasons. Home goes to the middle because that names no

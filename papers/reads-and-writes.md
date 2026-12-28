@@ -3182,6 +3182,39 @@ a write must. How knocks come is paint. The gain is well known in passing signal
 made fresh at each station, and gathers no noise (Goodall 1948). Only the reading of which half does which is ours,
 not searched for (`runs/place-or-sum/check.py`; `plans/place-or-sum.md`).
 
+**Why the parts of the write** (R1929). Given a thing to be told, two parts of the first page's write are held with no
+reason for them: that something is kept at each read, and that the next read is a read of what was kept (R1900).
+Together they are what a cycle is. The others have reasons. That what is kept is a place, and no amount, has the one
+just given. That the next places are no wider than home's last step has the one in "K from home's last step". The
+three that are left are home's.
+
+*Why home goes to the middle.* It names no number. Change the ends of the kept place over, and only two points stay
+where they were, its middle and the point across from that, and only the middle is in the place (exact). The two ends
+can be told apart, one being nearer the old home, so home could go some part of the way along instead; which part
+would then have to be put in. The middle is also the nearest home can be sure of being to a thing that holds still,
+half a place at most (exact; classical). And with home short of the middle, in a place beside the old home, such a
+thing can be farther off than the step, while past the middle the two sides of home no longer hold as much of the
+place each. It is not the home that leaves the most bits. In made things, home a third of the way along made K grow
+faster and ended nearer a moving thing too, by a larger K (computed).
+
+*Why home moves at all.* A thing that holds still does not need it. Leave home where it was and double K, and each
+kept place is half the last and inside it, a bit a read (exact). What moving gives is the step. Home is an edge of its
+own read and never inside a place, so the middle of any place is half a place from it or more, and the step is never
+nothing. So a finite K always serves (exact; §2, "Why a read has a finite number of places"). With home left where it
+was, the gap between the middles of the last two kept places could stand in for the step, but that gap can be nothing,
+as when one place is kept twice, and then no finite K is large enough. This does not show that no other rule would do.
+
+*Why home stays until the next read.* What moves home is a write, and between two reads nothing is kept. If home went
+on by itself, how far would have to be said: by its last step, or by that and the change in it, and so on. Each is one
+more count put in, and staying puts in none. It favours a thing that holds still all the same, and which way suits a
+thing is the thing's (R1863).
+
+*What is not put in.* Nothing is said of whether a read leaves the thing where it was, and nothing need be. Only how
+home and the thing stand counts, so a thing knocked one way and home knocked as much the other leave one record
+(exact). A knock by the read is then a move of the thing's. If it goes with the place kept, the figures for moves not
+told by the ones before are not for it. All this is argued, and no proof that a write must be so
+(`runs/why-the-write/check.py`; `plans/why-the-write.md`).
+
 **Two writes, two questions** (R1868). A write can go on from home and its last step, as the first page's does, or
 from every place kept, the record. When home is knocked a little at each act, they turn out to answer different
 questions. Lengths here are in knocks, a knock's spread being 1.
