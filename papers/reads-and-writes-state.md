@@ -202,10 +202,11 @@ Held, not ruled:
    not to be rewritten; whether its theorem is of the write's K, or still needs K on reads, is not yet known. Still
    giving K, a bit or a slot to the read, to be reworded one by one: `docs/rules.md` lines 39, 56, 58, 61, 62, 65, 68,
    69, 72, 74, 76, 79 ("a read has home and what lies across"), 81, 84, 150, 188, 192, 334 and 382 as numbered on 28 Dec
-   before R1955's line; about 49 lines of the paper, among them the section opening of §3 ("what a read is, held in K
-   slots that close into a ring") and §3's "One read leaves log₂ K bits"; and 12 claim rows. Found by the pattern
-   "(a|the|each|every|one) read (lays|has|holds|leaves) …", "read's K places", "read of K slots or places", "K places of
-   its own" and "its K places", which misses other wordings.
+   before R1955's line; about 49 lines of the paper (§3 and §4 done 28 Dec: the section openings of §3 and §4, "One
+   write keeps log₂ K bits", "A look and the turn" and "Whether K is too small"; §2, §1's two premise lines and the
+   Closing's restatement of the premises held for Tom, being the first page's premise and the K note's); and 12 claim
+   rows (C3.14 done). Found by the pattern "(a|the|each|every|one) read (lays|has|holds|leaves) …", "read's K places",
+   "read of K slots or places", "K places of its own" and "its K places", which misses other wordings.
 
 ## Open questions
 
