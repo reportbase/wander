@@ -666,6 +666,13 @@ home between acts by a spin times the wait. Even waits give the fixed roll; wait
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
 
+*`plans/horizon-home.md` and `runs/horizon-home/check.py`, home taken out to the horizon (28 Dec 2026; Tom: "there is no
+actual join. that is just abstract mathematical space.", then what to prove, and "and that this construction closes into
+a circle."):* a proof by composition alone that the read whose home is taken out to the horizon, s ↦ −1/s, has home's
+home as its horizon and home's places as its own, K along, and that taken on it comes home, closing after 2K steps. An
+exact check in Z[ζ] at K = 2 to 32, 48 and 64, and the weight's shares in floats. Whether the paper says "circle" (Tom's
+word) or "ring" (R1711, R1731) is for Tom.
+
 *`plans/one-home.md` and `runs/one-home/check.py`, one home between two things (28 Dec 2026, Tom: "Plan the check"):*
 the step of R1933 argued and not run, that one home read in turn between two still things a gap apart keeps places about
 the gap wide and tells neither closer. By the first page's write on a line, 2,000 reads, 200 paths, three gaps; controls
