@@ -41,6 +41,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
 .figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
 .figure svg { display: block; width: 100%; height: auto; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
 .figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.cross { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 #ring { max-width: 420px; margin: 0 auto; touch-action: none; cursor: grab; } #ring:focus:not(:focus-visible) { outline: none; }
 @media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } }
 </style>
@@ -61,6 +62,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   <div class="figure"><svg id="line" role="img" aria-label="The straight line of ratios. Home is the blue dot in the middle and its places are the blue marks, widening out to both sides, the horizon off past both ends. Violet is a second read, the same places with its home taken out along the line. When its home is at the horizon, its own horizon is on blue home, in green."></svg></div>
   <div class="figure"><svg id="ring" viewBox="0 0 360 360" tabindex="0" role="group" aria-label="The same places joined, home at the bottom and the horizon at the top. The violet dot is the second read's home, the hollow violet dot its horizon, and the small violet dots where its home has been at each step. Composed, it lands on a blue place at every step, on the horizon after K and on home again after twice K. Added, it never gets there. Drag round it, or the arrow keys, to step."></svg></div>
   <div class="figure"><svg id="bends" role="img" aria-label="The same steps under three bends, on the same line. At the top the relation's own composition: its home reaches the horizon after K steps and is home again after twice K. In the middle, flat, steps added: it goes out without end. At the bottom, bent the other way: it closes in on its edge, the bars, and never gets there."></svg></div>
+  <div class="figure cross"><svg id="x1" viewBox="0 0 200 200" role="img" aria-label="Three members' places under the relation's own bend, home in the middle. Two reads: one level, one through a place above it, tipped by the steps. They always cross, in green; level with each other they cross at the horizon, at both ends."></svg><svg id="x0" viewBox="0 0 200 200" role="img" aria-label="The same two reads with the places flat. Level with each other they never cross."></svg><svg id="xm" viewBox="0 0 200 200" role="img" aria-label="The same two reads bent the other way, the places inside the ring. Over a band of tips they never cross inside it."></svg></div>
 </main>
 
 <script>
@@ -76,6 +78,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   // s ↦ −1/s: its home at the horizon and its horizon at home, each edge e_j landing on e_(j+K). Composed 2K times the pair is (−1, 0), whose ratio is home.
   // Added instead, t = n e_1, equal steps on the line, and home never reaches the horizon (R1873).
   // No angle and no arctangent: the ring is drawn by the pair's double, (a² − b², 2ab), which is the drawing's, not the read's.
+  // The crossing figure puts the steps on a read of three members' places: only under +1 do every two reads cross (R1827, R1937).
   // The last figure has the same step under three bends, (s + e)/(1 − kse): only the relation's own, k = +1, reaches the horizon and closes (R1937).
   // A demonstration, never evidence.
   const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -135,7 +138,27 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
     });
     el.innerHTML = s;
   }
-  function draw() { const E = edges(), P = home2(state.n), Hz = mul(E[state.K], P); line(E, P, Hz); ring(E, P, Hz); bends(); for (const [id, v] of [['segK', String(state.K)], ['segBy', state.by]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  // reads crossing: three members' places in the chart x = b/a, y = c/a, home at the middle. Read one is level through (0, −0.3); read two goes
+  // through (0, 0.3), its direction the pair the steps have composed (level at 0 steps, upright at K, level again at 2K). Under +1 every two reads
+  // cross, parallel ones at the horizon; flat, parallel ones never do; bent the other way the places are r < 1, and over a band of tips the two miss there.
+  function crossing() {
+    const d = home2(state.n), Y0 = 0.3;
+    for (const [id, k] of [['x1', 1], ['x0', 0], ['xm', -1]]) {
+      const R = k < 0 ? 1.1 : 2.2, S = 92 / R, X = x => 100 + x * S, Yp = y => 100 - y * S; let s = '';
+      if (k < 0) s += `<circle cx="100" cy="100" r="${f(S)}" fill="none" stroke="${css('fg')}" stroke-width="3"/>`; else s += `<rect x="6" y="6" width="188" height="188" rx="6" fill="none" stroke="${css('hair')}" stroke-width="2"/>`;
+      // the part of a line p + t v inside the places: for −1 the disc, else the window
+      const seg = (p, v) => { let a, b; if (k < 0) { const A = v[0] * v[0] + v[1] * v[1], B = 2 * (p[0] * v[0] + p[1] * v[1]), C = p[0] * p[0] + p[1] * p[1] - 1, D = B * B - 4 * A * C; if (D <= 0) return null; a = (-B - Math.sqrt(D)) / (2 * A); b = (-B + Math.sqrt(D)) / (2 * A); } else { a = -Infinity; b = Infinity; for (const i of [0, 1]) if (Math.abs(v[i]) > 1e-12) { const u = (-R - p[i]) / v[i], w = (R - p[i]) / v[i]; a = Math.max(a, Math.min(u, w)); b = Math.min(b, Math.max(u, w)); } else if (Math.abs(p[i]) > R) return null; } return [[p[0] + a * v[0], p[1] + a * v[1]], [p[0] + b * v[0], p[1] + b * v[1]]]; };
+      const A = seg([0, -Y0], [1, 0]), B = seg([0, Y0], d);
+      for (const [g, col] of [[A, 'a'], [B, 'out']]) if (g) s += `<path d="M${f(X(g[0][0]))},${f(Yp(g[0][1]))}L${f(X(g[1][0]))},${f(Yp(g[1][1]))}" stroke="${css(col)}" stroke-width="4" stroke-linecap="round"/>`;
+      s += `<circle cx="${f(X(0))}" cy="${f(Yp(0))}" r="4" fill="${css('fg')}"/><circle cx="${f(X(0))}" cy="${f(Yp(Y0))}" r="5" fill="${css('out')}"/>`;
+      if (Math.abs(d[1]) < 1e-9 * Math.abs(d[0])) { if (k > 0) for (const x of [-R, R]) s += `<circle cx="${f(X(x * 0.97))}" cy="100" r="13" fill="${css('over')}" fill-opacity="0.3" stroke="${css('over')}" stroke-width="3"/>`; }
+      else { const tt = -2 * Y0 / d[1], cx = tt * d[0], cy = -Y0, inside = k < 0 ? cx * cx + cy * cy < 1 : Math.abs(cx) <= R;
+        if (inside) s += `<circle cx="${f(X(cx))}" cy="${f(Yp(cy))}" r="9" fill="${css('over')}" stroke="${css('panel')}" stroke-width="2"/>`;
+        else if (k >= 0) { const x = cx > 0 ? 194 : 6, dx = cx > 0 ? -12 : 12; s += `<path d="M${x},${f(Yp(cy))}l${dx},-8v16z" fill="${css('over')}"/>`; } }
+      $(id).innerHTML = s;
+    }
+  }
+  function draw() { const E = edges(), P = home2(state.n), Hz = mul(E[state.K], P); line(E, P, Hz); ring(E, P, Hz); bends(); crossing(); for (const [id, v] of [['segK', String(state.K)], ['segBy', state.by]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); }
   // going: a step at a time, or all the way round
   let raf = 0, was = 0, to = 0; const go = () => { if (!raf) raf = requestAnimationFrame(tick); };
   function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000; was = Math.max(was, t); const v = 2 * state.K / clamp(state.K * 1.2, 3, 9); state.n = state.n < to ? Math.min(to, state.n + v * dt) : Math.max(to, state.n - v * dt); if (state.n === to) state.going = false; draw(); go(); }
