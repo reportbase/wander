@@ -1216,6 +1216,11 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/physics-cold-11.md`, `runs/physics-cold/eleventh.py` (28 Dec 2026, Tom, asked whether to read it next: "yes"):
+the physics paper's section 9, LIGO to the reads in a loop, read by two Claudes new to it and by the one that keeps the
+paper. 45 repairs listed, with 7 passages drafted, none made yet. The script works the section's figures and the
+readers' points again (numpy and scipy, a few seconds), output in `eleventh.txt`.*
+
 *The physics paper's §8 repaired (28 Dec 2026, Tom, asked whether to make the 45 repairs: "yes, make the 45 repairs").*
 `papers/reads-and-writes-physics.md`: all 45. *Reads and Writes* §13 and its claims row go with it, and the plans of DUO
 and FRD have a dated note each. From §9 the paper is still to be read.
