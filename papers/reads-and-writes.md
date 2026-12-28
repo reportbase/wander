@@ -2522,8 +2522,11 @@ only near home. A still thing is then told one bit a read at every count, 0.98 t
 buttons buy nothing per read (R1898). Its second read can be coarser than its first, by places as wide as a long first
 step, the more so the more buttons. Opening a stacked button, so its items are laid over the whole bar, is the handover:
 log₂ K bits a read (4.45 at 22), by a stretch that is put in. The moves need home at an edge: on a bar with a button
-centred at home, a thing in that button gives a step of nothing. A picture, never the thing (R1672). Never say a toolbar
-reads, nor that the scale is K.
+centred at home, a thing in that button gives a step of nothing. On the same panel a thing can wander instead (Tom:
+"yes, add a moving thing"; "yes, add the sentence"): the first page's write follows it, the scale held stays at a level
+its own scale sets, and the handover loses it, as R1854, R1857 and R1845 have it; the figures
+(`runs/toolbar-moves/check.py`) are distances, not the quantization loss. A picture, never the thing (R1672). Never say
+a toolbar reads, nor that the scale is K.
 
 *Where the toolbar picture breaks* (R1944; Tom: "knowing where the tool bar metaphor breaks down will be useful"; asked
 whether to rule and record it and fix the page: "rule and record, fix the page"). It holds for one act, the read in the
