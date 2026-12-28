@@ -550,6 +550,13 @@ home between acts by a spin times the wait. Even waits give the fixed roll; wait
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
 
+*`plans/across-pair.md`, `runs/across-pair/check.py`, does a still second thing tell a moving thing's rule for the place
+across (28 Dec 2026, Tom, asked whether to write the plan: "yes"):* one vantage reads two things by the first page's
+write in space, S still or drifting by 10⁻⁴ to 10⁻² thumbs an act and M moving as in `across-moving`, each with its own
+record and one rule rolling the place across for both (put in). The pair is caught where S's record over 12 acts, read
+with a rule, leaves no direction a thumb in front; M's own record is the control. Uses `runs/across-told/check.py`'s
+`step` and `cell`, which runs that check on loading. Plan merged before the run.
+
 *`plans/beat-other.md`, `runs/beat-other/check.py`, can another thing's leavings be the beat (27 Dec 2026, Tom: "Look at
 the beat", then "yes" to writing the plan for the beat as another thing's leaving):* one cycle reads two things on a
 line; A by R1866's rule (`runs/one-write/check.py`'s `Home`, used as it is), its beats B's leavings; B with K held, or
