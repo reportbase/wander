@@ -166,6 +166,19 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`tree-sights.html`, how far off a tree is (28 Dec 2026, Tom, asked whether to build the page about how far off a tree
+is, sighted from two places: "yes").* `plans/claim-demos.md`, section 39; §9's "Parallax: the pivot moved" (C9.2) and
+"The room, without a ruler". `parallax.html` has the same law with stars and standpoints; this one is a path, a tree and
+a walk, and can be broken. From straight above: a tree, two places on a path, the two lines sighted with their slip (a
+bell of 2 degrees each), the paces walked, and a dot where the lines of each of 200 tries cross. Under it all that is
+kept, the two ways it lay and the paces, and the distance they make in the same paces, the miss green; every place for
+the tree in bands of the miss, with the half ring where the lines cross square; and the miss as a share of the distance
+against how far apart the places are, both by doublings. The second look from along the path, from the same spot, or
+with the paces not counted. `?apart=` close, best, far; `?second=` along, same, uncounted; `?x=`, `?d=` the tree,
+`?from=`, `?to=` the two places, in paces along a path of 48; `?slip=` degrees; `?seed=`; `?go=0`. `window.__sights`
+(`state`, `run`, `law`, `middling`, `draw`, `play`, `set`, `R`, `been`). Its check is `runs/two-sights/tree.py`. No text
+on it.
+
 *`running-guess.html`, a running guess (27 Dec 2026, Tom, asked whether to build a page about keeping one running guess
 in place of the whole list: "yes, build the guess page").* `plans/claim-demos.md`, section 38; §15a's "A body that
 grows" (C5.83, R1899). A stick along a rule; each look at its end is jolted by a bell of one unit and tells only whether
@@ -1152,6 +1165,12 @@ paper, and the two lists put together. Forty-four repairs, made the same day, mo
 thing or without the condition it holds under (KAL's slots, Mercator's formula, the least error along a link, what a
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
+
+*The physics paper's §7 repaired (28 Dec 2026, Tom, asked whether to make the 49 repairs: "yes").*
+`papers/reads-and-writes-physics.md`: all 49, the section written through again, with one table of the read's interval
+against the prior's in SPX, GCP and OCB. *Reads and Writes* §16 and essay 42 go with it, and the plans of GCP and HMD
+and the second stock-take have a dated note each. The rows of §13.2 still tell the same runs nearly in full: whether
+they are cut is for the reading of §13. From §8 the paper is still to be read.
 
 *`plans/physics-cold-9.md`, `runs/physics-cold/ninth.py` (27 Dec 2026, Tom, asked whether to read section 7 of the
 physics paper next: "yes, read section 7 cold"): parallax, its error, the five runs on measured distances and the

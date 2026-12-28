@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How far off a tree is</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 9, "Parallax: the
+   pivot moved", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#field, #map, #miss { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #field { touch-action: none; cursor: grab; } #map { cursor: crosshair; } #miss { touch-action: pan-y; cursor: ew-resize; }
+#field:focus:not(:focus-visible), #miss:focus:not(:focus-visible) { outline: none; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>How far off a tree is</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegA">The two places</span><div class="seg" id="segA" role="group" aria-labelledby="lsegA"><button type="button" data-v="close">Close</button><button type="button" data-v="best">Best</button><button type="button" data-v="far">Far apart</button><button type="button" id="bAgain">Again</button></div></div>
+      <div class="ctl"><span id="lsegS">The second look</span><div class="seg" id="segS" role="group" aria-labelledby="lsegS"><button type="button" data-v="along">From along the path</button><button type="button" data-v="same">From the same spot</button><button type="button" data-v="uncounted">Paces not counted</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="field" tabindex="0" role="group" aria-label="A path and a tree across from it, from straight above. From each of two places on the path a line goes out the way the tree was sighted, with the slip about it, pale. A dot is where the two lines of one try cross. Between the places are the paces walked. Drag the tree or either place; or the arrow keys for the tree, and with shift the second place."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="kept" viewBox="0 0 360 212" role="img" aria-label="All that is kept: which way the tree lay from each place, and the paces between. Under them how far off that makes it, in the same paces, with the tree where it is and the miss green."></svg></div>
+    <div class="figure"><svg id="map" viewBox="0 0 360 212" role="img" aria-label="Every place the tree could stand. The fainter the shade, the less the miss, as a share of how far off it is. On the half ring the two lines cross square. Press to put the tree there."></svg></div>
+  </div>
+  <div class="figure"><svg id="miss" tabindex="0" role="group" aria-label="The miss, as a share of the distance, against how far apart the two places are, both by doublings. It is least where they are twice as far apart as the tree is off. The dot is the tries, the open ring what is expected, pale dots the settings tried before. Drag along it, or use the arrow keys."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // HOW FAR OFF A TREE IS (28 Dec 2026, Tom, asked whether to build the page about how far off a tree is, sighted from two places: "yes"; plans/claim-demos.md, section 39).
+  // The paper's section 9, "Parallax: the pivot moved" (C9.2; R1426, R1595), and "The room, without a ruler"; runs/two-sights/tree.py. parallax.html has the same law, in stars.
+  //
+  // A path, a tree across from it, seen from straight above. From one place on the path the tree has a way it lies, and no distance. Walk along, counting paces,
+  // sight it again, and the two lines cross: the tree's distance, in the paces walked. Each sighting slips by a bell of two degrees, so each try lands a little off.
+  // The miss, as a share of the distance, is least with the two places twice as far apart as the tree is off, where the lines cross square; k times nearer or farther it is (k + 1/k)/2 as much.
+  // In the code A and B are the two places on the path, not the paper's sizes.
+  // Broken by the second look taken from the same spot (a turn moves no pivot), and by the paces not counted (every size of field gives the same two looks).
+  // Put in: that a sighting goes straight, the slip, the path straight, the paces alike, and that the tree stays put. A distance in paces is an extent, not an amount: the pace has no length here.
+  // A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const W = 48, D = 16, NEAR = .5, N = 200, MID = .67449, BEST = Math.SQRT2 * MID, num = (k, d, a, b) => q.has(k) && isFinite(+q.get(k)) && q.get(k) !== '' ? clamp(+q.get(k), a, b) : d, one = (k, d, L) => L.includes(q.get(k)) ? q.get(k) : d;
+  const APART = { close: 1.5, best: 12, far: 44 }, l0 = APART[one('apart', 'best', ['close', 'best', 'far'])];
+  const state = { x: num('x', 24, 1, W - 1), d: num('d', 6, NEAR, D), A: num('from', 24 - l0 / 2, 0, W - 1), B: num('to', 24 + l0 / 2, 1, W), second: one('second', 'along', ['along', 'same', 'uncounted']), slip: num('slip', 2, .25, 6) * Math.PI / 180, seed: Math.round(num('seed', 5, 1, 1e6)), n: 0, going: false };
+  if (state.B < state.A + 1) state.B = Math.min(W, state.A + 1);
+  const apart = () => state.B - state.A;
+  // the middling miss as a share of the distance: the law, for a walk l and a tree x to one side of its middle
+  const law = (x, d, l, e = state.slip) => MID * e * d / l * Math.hypot(1 + ((l / 2 + x) / d) ** 2, 1 + ((l / 2 - x) / d) ** 2);
+  function bell(seed) { let s = seed * 7919 % 2147483647 || 1; const u = () => (s = s * 48271 % 2147483647) / 2147483647; for (let i = 0; i < 8; i++) u(); return () => Math.sqrt(-2 * Math.log(u())) * Math.cos(2 * Math.PI * u()); }
+  // one try is two sightings: the way each points, and where the two cross
+  function run(o = state) {
+    const r = bell(o.seed), T = []; for (let i = 0; i < N; i++) { const p = Math.atan2(o.d, o.x - o.A) + o.slip * r(), s = Math.atan2(o.d, o.x - o.B) + o.slip * r(), g = 1 / Math.tan(p) - 1 / Math.tan(s), d = (o.B - o.A) / g, on = g > 1e-9; T.push({ p, s, d: on ? d : Infinity, x: on ? o.A + d / Math.tan(p) : NaN }); }
+    return T;
+  }
+  const middling = (T, n, d) => { const m = T.slice(0, n).map(t => Math.abs(t.d / d - 1)).sort((a, b) => a - b); return m.length ? (m[(n - 1) >> 1] + m[n >> 1]) / 2 : NaN; };
+  let R = run(), been = [];
+  // ── drawn ──
+  const wide = el => Math.max(300, Math.min(832, el.clientWidth || 832)); let seen = null;
+  const tree = (x, y, r, o = 1) => { let p = ''; for (let i = 0; i < 9; i++) { const a = i / 9 * 6.28318, b = (i + 1) / 9 * 6.28318; p += (i ? '' : `M${f(x + r * Math.cos(a))},${f(y + r * Math.sin(a))}`) + `A${f(r * .42)},${f(r * .42)} 0 0 1 ${f(x + r * Math.cos(b))},${f(y + r * Math.sin(b))}`; } return `<g opacity="${o}"><path d="${p}z" fill="${css('line')}" fill-opacity="0.5" stroke="${css('fg')}" stroke-opacity="0.55" stroke-width="1.4"/><circle cx="${f(x)}" cy="${f(y)}" r="${f(Math.max(1.6, r * .16))}" fill="${css('fg')}"/></g>`; };
+  const feet = (x0, n, step, y, r, fade) => { let s = ''; for (let i = 0; i < n; i++) s += `<ellipse cx="${f(x0 + (i + .5) * step)}" cy="${f(y + (i % 2 ? r * 1.1 : -r * 1.1))}" rx="${f(Math.min(r * 1.5, step * .42))}" ry="${f(r * .75)}" fill="${css('fg')}"${fade ? ` opacity="${f(Math.max(.05, .75 * (1 - i / n)))}"` : ''}/>`; return s; };
+  function field() {
+    const el = $('field'), w = wide(el), m = 14, sc = (w - 2 * m) / W, py = 14 + D * sc + 6, H = py + 34, X = v => m + v * sc, Y = v => py - 14 - v * sc + 14, o = state, n = o.n, t = R[Math.max(0, n - 1)], small = w < 560, two = o.second; seen = { w, m, sc, py, H };
+    el.setAttribute('viewBox', `0 0 ${w} ${f(H)}`); let s = `<rect x="0" y="${f(py + 2)}" width="${w}" height="24" fill="${css('line')}" opacity="0.35"/>`, g = '';
+    const far = 90, ray = (x, a, wd, op, dash) => `<line x1="${f(X(x))}" y1="${f(py)}" x2="${f(X(x + far * Math.cos(a)))}" y2="${f(Y(far * Math.sin(a)))}" stroke="${css('fg')}" stroke-width="${wd}" opacity="${op}"${dash ? ' stroke-dasharray="4 5"' : ''}/>`;
+    const fan = (x, a) => { const e = 2 * o.slip, c = v => `${f(X(x + far * Math.cos(v)))},${f(Y(far * Math.sin(v)))}`; return `<path d="M${f(X(x))},${f(py)}L${c(a - e)}L${c(a + e)}z" fill="${css('fg')}" opacity="0.07"/>`; };
+    const p = Math.atan2(o.d, o.x - o.A), r = Math.atan2(o.d, o.x - o.B);
+    if (two === 'along') { g += fan(o.A, p) + fan(o.B, r) + tree(X(o.x), Y(o.d), small ? 9 : 15) + ray(o.A, t.p, 1.8, .85) + ray(o.B, t.s, 1.8, .85); for (let i = 0; i < n; i++) { const c = R[i]; if (c.d < 60) g += `<circle cx="${f(X(c.x))}" cy="${f(Y(c.d))}" r="${i === n - 1 ? 4.2 : small ? 1.3 : 1.9}" fill="${css('fg')}" opacity="${i === n - 1 ? 1 : .55}"/>`; } }
+    else { // from the same spot, or with no count of the walk, the tree could be anywhere along the first line
+      const L = Math.hypot(o.d, o.x - o.A), ux = (o.x - o.A) / L, uy = o.d / L, K = [.35, .6, 1.45, 2, 2.7, 3.6]; g += fan(o.A, p) + ray(o.A, p, 1.8, .85);
+      if (two === 'uncounted') for (const k of K.concat(1)) g += ray(o.A + apart() * k, r, 1.2, k === 1 ? .5 : .3, true);
+      for (const k of K) g += tree(X(o.A + ux * L * k), Y(uy * L * k), small ? 9 : 15, .5); g += tree(X(o.x), Y(o.d), small ? 9 : 15, .5);
+    }
+    s += `<g clip-path="url(#air)">${g}</g>`; const fr = Math.min(3, sc * .22);
+    if (two === 'along') s += feet(X(o.A), Math.floor(apart() + 1e-6), sc, py + 14, fr); if (two === 'uncounted') s += feet(X(o.A), Math.floor(W - o.A), sc, py + 14, fr, true);
+    const stand = (x, k) => `<circle cx="${f(X(x))}" cy="${f(py)}" r="8" fill="${k ? css('fg') : css('panel')}" stroke="${css('fg')}" stroke-width="2.4"/>`;
+    if (two === 'along') s += stand(o.B, 1); else if (two === 'uncounted') for (const k of [.35, .6, 1.45, 2, 2.7, 3.6, 1]) if (o.A + apart() * k < W) s += `<g opacity="0.45">${stand(o.A + apart() * k, 0)}</g>`; s += stand(o.A, 1); if (two === 'same') s += `<circle cx="${f(X(o.A))}" cy="${f(py)}" r="13" fill="none" stroke="${css('fg')}" stroke-width="2"/>`;
+    el.innerHTML = `<defs><clipPath id="air"><rect x="0" y="0" width="${w}" height="${f(py)}"/></clipPath></defs>${s}`;
+  }
+  // all that is kept: the two ways it lay and the paces between; and under them how far off that makes it, in the same paces
+  function kept() {
+    const o = state, n = o.n, t = R[Math.max(0, n - 1)], M = o.second === 'along' ? Math.max(apart(), 2.4 * o.d) : W, u = 320 / M, fr = clamp(u * .3, 1.6, 3); let s = '';
+    const dial = (cx, a) => { let g = `<path d="M${cx - 60},82a60,60 0 0 1 120,0z" fill="${css('line')}" fill-opacity="0.25" stroke="${css('line')}" stroke-width="1.5"/>`; for (let i = 0; i <= 12; i++) { const v = i * Math.PI / 12, l = i % 3 ? 5 : 10; g += `<line x1="${f(cx + 60 * Math.cos(v))}" y1="${f(82 - 60 * Math.sin(v))}" x2="${f(cx + (60 - l) * Math.cos(v))}" y2="${f(82 - (60 - l) * Math.sin(v))}" stroke="${css('line')}" stroke-width="1.5"/>`; } return g + `<line x1="${cx}" y1="82" x2="${f(cx + 56 * Math.cos(a))}" y2="${f(82 - 56 * Math.sin(a))}" stroke="${css('fg')}" stroke-width="3" stroke-linecap="round"/><circle cx="${cx}" cy="82" r="4.5" fill="${css('fg')}"/>`; };
+    s += dial(90, t.p) + dial(270, o.second === 'same' ? t.p : t.s);
+    const free = o.second === 'uncounted'; s += free ? feet(20, W, u, 116, fr, true) : o.second === 'same' ? '' : feet(20, Math.floor(apart() + 1e-6), u, 116, fr); s += `<line x1="20" x2="20" y1="104" y2="128" stroke="${css('line')}" stroke-width="2"/>`;
+    s += `<line x1="20" x2="20" y1="148" y2="204" stroke="${css('line')}" stroke-width="2"/>`;
+    if (o.second === 'along') { const e = clamp(t.d, 0, 999), X = v => 20 + v * u, a = Math.min(e, o.d), b = Math.max(e, o.d); for (let i = 0; i < n - 1; i++) if (R[i].d < M) s += `<line x1="${f(X(R[i].d))}" x2="${f(X(R[i].d))}" y1="190" y2="202" stroke="${css('fg')}" stroke-width="1" opacity="0.22"/>`;
+      s += feet(20, Math.floor(Math.min(e, M) + 1e-6), u, 164, fr) + `<rect x="${f(X(a))}" y="177" width="${f(Math.max(0, X(Math.min(b, M)) - X(a)))}" height="9" fill="${css('over')}"/><line x1="${f(X(Math.min(e, M)))}" x2="${f(X(Math.min(e, M)))}" y1="152" y2="202" stroke="${css('fg')}" stroke-width="2.4"/>` + `<line x1="${f(X(o.d))}" x2="${f(X(o.d))}" y1="152" y2="202" stroke="${css('fg')}" stroke-width="1" stroke-dasharray="3 3"/>` + tree(X(o.d), 146, 8); }
+    else s += feet(20, W, u, 176, fr, true);
+    $('kept').innerHTML = s;
+  }
+  // every place the tree could stand, for the walk as it is: the fainter the shade, the less the miss, each band twice the last
+  let mapKey = '', mapBody = '';
+  function map() {
+    const o = state, u = 7, x0 = 12, y0 = 194, MD = 26, l = apart(), mid = (o.A + o.B) / 2, X = v => x0 + v * u, Y = v => y0 - v * u, key = o.second + l.toFixed(3) + mid.toFixed(3); let s = '';
+    if (key !== mapKey) { mapKey = key; mapBody = ''; if (o.second !== 'along') mapBody = `<rect x="${x0}" y="${Y(MD)}" width="${W * u}" height="${MD * u}" fill="${css('fg')}" opacity="0.5"/>`; else { const P = ['', '', '', ''], T = [1.25, 2, 4, 8]; for (let i = 0; i < W * u / 2; i++) { const x = (i + .5) * 2 / u; for (let b = 0; b < 4; b++) { let a = -1; for (let j = 0; j <= MD * u; j++) { const d = (j + .5) / u, on = j < MD * u && law(x - mid, d, l, 1) > T[b] * BEST; if (on && a < 0) a = j; if (!on && a >= 0) { P[b] += `M${x0 + i * 2},${y0 - j}h2.05v${j - a}h-2.05z`; a = -1; } } } } mapBody = P.map(p => `<path d="${p}" fill="${css('fg')}" opacity="0.16"/>`).join(''); } }
+    s += mapBody; if (o.second === 'along') { const r = l / 2 * u; s += `<path d="M${f(X(o.A))},${y0}a${f(r)},${f(r)} 0 0 1 ${f(2 * r)},0" fill="none" stroke="${css('fg')}" stroke-width="1.6"/>`; }
+    s = `<defs><clipPath id="land"><rect x="${x0}" y="${Y(MD)}" width="${W * u}" height="${MD * u}"/></clipPath></defs><g clip-path="url(#land)">${s}</g><line x1="${x0}" x2="${x0 + W * u}" y1="${y0}" y2="${y0}" stroke="${css('line')}" stroke-width="2"/>`;
+    for (const v of o.second === 'along' ? [o.A, o.B] : [o.A]) s += `<circle cx="${f(X(v))}" cy="${y0}" r="5" fill="${css('fg')}"/>`; s += tree(X(o.x), Y(o.d), 8); $('map').innerHTML = s;
+  }
+  // every distance apart: the miss as a share of the tree's distance, both ways by doublings; the line is the tree straight across from the middle, and nothing lies under it
+  const P0 = Math.log2(.11), P1 = Math.log2(36); let plot = null;
+  function miss() {
+    const el = $('miss'), w = wide(el), H = 220, X = r => 14 + clamp((Math.log2(r) - P0) / (P1 - P0), 0, 1) * (w - 28), Y = m => 204 - clamp((Math.log2(m) + .15) / 3.65, 0, 1) * 190, o = state; plot = { X, w }; let s = ''; el.setAttribute('viewBox', `0 0 ${w} ${H}`);
+    for (let i = 0; i <= 3; i++) s += `<line x1="14" x2="${w - 14}" y1="${f(Y(2 ** i))}" y2="${f(Y(2 ** i))}" stroke="${css('hair')}"/>`; for (let i = -3; i <= 5; i++) s += `<line x1="${f(X(2 ** i))}" x2="${f(X(2 ** i))}" y1="14" y2="204" stroke="${css('hair')}"${i === 1 ? ' stroke-width="3"' : ''}/>`;
+    let p = ''; for (let i = 0; i <= 200; i++) { const r = 2 ** (P0 + (P1 - P0) * i / 200); p += (i ? 'L' : 'M') + f(X(r)) + ',' + f(Y((r / 2 + 2 / r) / 2)); } s += `<path d="${p}" fill="none" stroke="${css('fg')}" stroke-width="2.4"/>`;
+    const rel = m => m / (BEST * o.slip); for (const b of been) s += `<circle cx="${f(X(b[0]))}" cy="${f(Y(b[1]))}" r="4" fill="${css('line')}"/>`;
+    if (o.second === 'along') { const r = apart() / o.d, L = rel(law(o.x - (o.A + o.B) / 2, o.d, apart())); s += `<circle cx="${f(X(r))}" cy="${f(Y(L))}" r="8" fill="none" stroke="${css('fg')}" stroke-width="1.8"/>`; if (o.n > 5) s += `<circle cx="${f(X(r))}" cy="${f(Y(rel(middling(R, o.n, o.d))))}" r="4.6" fill="${css('fg')}"/>`; }
+    el.innerHTML = s;
+  }
+  const near = () => { for (const k in APART) if (Math.abs(apart() - APART[k]) < .02 && Math.abs(state.x - (state.A + state.B) / 2) < .02 && Math.abs(state.d - 6) < .02) return k; };
+  function draw() { field(); kept(); map(); miss(); const a = state.second === 'along' ? near() : ''; for (const [id, v] of [['segA', a], ['segS', state.second]]) for (const b of $(id).children) if (b.dataset.v) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  // ── tries, slowly at first ──
+  let raf = 0, was = 0, part = 0;
+  function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000; was = Math.max(was, t); part += dt * (2.5 + state.n * 1.1); const k = Math.floor(part); part -= k; if (k) { state.n = Math.min(N, state.n + k); if (state.n >= N) { state.going = false; keep(); } draw(); } if (state.going) go(); }
+  const go = () => { if (!raf) raf = requestAnimationFrame(tick); };
+  function keep() { if (state.second !== 'along') return; been.push([apart() / state.d, middling(R, N, state.d) / (BEST * state.slip)]); if (been.length > 60) been.shift(); }
+  function play(on = true) { R = run(); part = 0; if (state.second !== 'along') { state.n = 1; state.going = false; } else if (on && !calm) { state.n = 1; state.going = true; was = performance.now(); go(); } else { state.n = N; state.going = false; keep(); } draw(); }
+  $('segA').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (!b.dataset.v) { state.seed++; play(); return; } const l = APART[b.dataset.v]; Object.assign(state, { x: 24, d: 6, A: 24 - l / 2, B: 24 + l / 2, second: 'along' }); play(); });
+  $('segS').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.second = b.dataset.v; play(); } });
+  // the tree, or either place to stand, by hand; the tries begin when it is let go
+  function put(k, x, d) { const o = state; if (k === 'tree') { o.x = clamp(x, 1, W - 1); o.d = clamp(d, NEAR, D); } if (k === 'A') o.A = clamp(x, 0, o.B - 1); if (k === 'B') o.B = clamp(x, o.A + 1, W); }
+  const still = () => { state.going = false; state.n = 1; R = run(); draw(); };
+  let grab = null; const F = $('field'), at = e => { const b = F.getBoundingClientRect(), z = seen.w / b.width, y = (e.clientY - b.top) * z; return { x: ((e.clientX - b.left) * z - seen.m) / seen.sc, d: (seen.py - y) / seen.sc }; };
+  F.addEventListener('pointerdown', e => { const p = at(e), o = state; let k = 'tree'; if (p.d * seen.sc < Math.min(22, o.d * seen.sc * .6)) k = o.second === 'along' && Math.abs(p.x - o.B) < Math.abs(p.x - o.A) ? 'B' : 'A'; const own = k === 'tree' ? { x: o.x, d: o.d } : { x: o[k], d: 0 }, hit = Math.hypot(own.x - p.x, own.d - p.d) * seen.sc < 32; grab = { id: e.pointerId, k, x: hit ? own.x - p.x : 0, d: hit ? own.d - p.d : 0 }; put(k, p.x + grab.x, p.d + grab.d); try { F.setPointerCapture(e.pointerId); } catch (_) {} still(); e.preventDefault(); });
+  F.addEventListener('pointermove', e => { if (grab && e.pointerId === grab.id) { const p = at(e); put(grab.k, p.x + grab.x, p.d + grab.d); still(); } }); for (const n of ['pointerup', 'pointercancel']) F.addEventListener(n, () => { if (grab) { grab = null; play(); } });
+  F.addEventListener('keydown', e => { const o = state, d = { ArrowRight: [1, 0], ArrowLeft: [-1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key]; if (d) { if (e.shiftKey) put('B', o.B + d[0] + d[1], 0); else put('tree', o.x + d[0], o.d + d[1]); e.preventDefault(); play(false); } });
+  $('map').addEventListener('click', e => { const b = $('map').getBoundingClientRect(), z = 360 / b.width; put('tree', ((e.clientX - b.left) * z - 12) / 7, (194 - (e.clientY - b.top) * z) / 7); play(false); });
+  // so far apart, as a share of the distance: the tree straight across from the middle
+  function set(r) { const o = state; r = clamp(r, 1 / D, W / NEAR); o.second = 'along'; o.d = clamp(clamp(o.d, 1 / r, (W - 2) / r), NEAR, D); const l = clamp(o.d * r, 1, W); o.x = 24; o.A = 24 - l / 2; o.B = 24 + l / 2; play(false); }
+  const M = $('miss'); let hold = false; const pick = e => { const b = M.getBoundingClientRect(); set(2 ** (P0 + clamp(((e.clientX - b.left) / b.width * plot.w - 14) / (plot.w - 28), 0, 1) * (P1 - P0))); };
+  M.addEventListener('pointerdown', e => { hold = true; try { M.setPointerCapture(e.pointerId); } catch (_) {} pick(e); }); M.addEventListener('pointermove', e => { if (hold) pick(e); }); for (const n of ['pointerup', 'pointercancel']) M.addEventListener(n, () => { hold = false; });
+  M.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (d) { e.preventDefault(); set(clamp(apart() / state.d * 2 ** (d / 4), .11, 36)); } });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__sights = { state, run, law, middling, draw, play, set, get R() { return R; }, get been() { return been; } }; play(q.get('go') !== '0');
+})();
+</script>
+</body>
+</html>

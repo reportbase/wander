@@ -70,6 +70,7 @@ concepts of the papers."):
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
 | A record can be weighed without being kept: home and its last step do as well for a still thing (§15a, C5.83, R1899) | `running-guess.html` | yes: half the last step; the same step; the stick grows; the guess is jolted |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
+| Parallax: two reads from the ends of a walk give a distance, best with the walk twice as long as it (§9, C9.2, R1426, R1595) | `tree-sights.html` | yes: the second look from the same spot; the paces not counted; the places close or far apart |
 | An amount needs a unit carried in, and one bridge puts every length right (§9, "The zero: a unit carried in", C9.6; §6, R1613, R1766, R1768) | `coin-photo.html` | yes: no coin, and a size declared; the coin held nearer the camera |
 | Point and band are one thing, told by the wait against how many failures must come together (§4, C4.21, C4.24, R1812) | `two-heaters.html` | yes: a longer wait; fewer looks to fail together; bars so large that no whole count is right |
 | A knock to home and a move of the thing leave one record; a start knocked less than home tells them apart, and none tells whether it has moved itself (§5, C5.62, C5.65, R1868, R1869) | `two-trains.html` | yes: the platform hidden; on wheels; rolling as much as the train is jolted |
@@ -880,3 +881,27 @@ page is unchanged; its descriptions say so.
 **What is put in.** The first push, 1.25 of a jolt; that jolts fall by a bell; the next step; how much moves; for the list, a bell eight jolts wide about the first guess.
 
 **Checked.** `runs/growing-body/guess.py`: over 1,500 sticks, after 1,000 looks, the guess 0.0394 of a jolt off and the list 0.0394, by hand 0.0396; half the last 0.590 and 0.042; the same 0.705 and 0.042; from eight jolts off 0.51 and 0.05. It agrees with `after.py`'s 0.0395. The page's own runs, 300 sticks each of the nine cases, are within a tenth of those lines. Every button, a drag of the stick and of the first guess, touch, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 39. How far off a tree is (`tree-sights.html`)
+
+28 December. Tom, asked whether to build the page about how far off a tree is, sighted from two places: "yes". The passages are §9's "Parallax: the pivot moved" (C9.2; R1426, R1595) and "The room, without a ruler".
+
+**What it shows.** A path and a tree across from it, from straight above. From one place the tree has a way it lies and no distance. Walk along, counting paces, and sight it again: the two lines cross at the tree, and its distance comes out in the paces walked. Each sighting slips by about two degrees, so each try is a little off. Two hundred tries are put down as dots.
+
+**All that is kept.** The two ways it lay and the paces between. Under them is the distance those make, in the same paces, beside where the tree is.
+
+**What is taken away.** The walk, with the second look from the same spot: a turn moves no pivot, and the tree could be anywhere along the one line. Or the count of the walk: every length of walk goes with a tree along the first line, and nothing kept says which.
+
+**How far apart.** Close together, the lines nearly run along each other, and the dots string out away from the path. Very far apart, they nearly run along each other the other way. Best is twice as far apart as the tree is off, where they cross square. It is a broad best: half or twice that costs a quarter more.
+
+**What goes in.** The tree and both places can be dragged, and the page puts their miss on the curve.
+
+**Every case at once.** The miss against how far apart, by doublings; and every place the tree could stand for the walk as it is.
+
+**What it does not show.** A size: the pace has no length here, so the distance is an extent. How far the tree is by one read, which none gives.
+
+**What is put in.** That a sighting goes straight, the slip and its bell, a straight path, even paces, and a tree that stays where it is.
+
+**Beside `parallax.html`.** That page, of November, has the same law with two standpoints and the stars. This one is of a thing everyone knows, and each part the claim rests on can be taken away.
+
+**Checked.** `runs/two-sights/tree.py`: least at 2.0000 times the distance, 1 part in 30.0 of it for the middling try; 1.25, 2.13, 4.06 and 8.03 times that a factor 2, 4, 8 and 16 away, and (k + 1/k)/2 to the last digit printed. Over 400,000 tries each it is within 1 in 100 with the places from a quarter to four times the distance apart, and up to a fifth off at the ends drawn (7.67 and 9.59 for 8.03), where the slips are no longer small beside the crossing. Never less with the tree to one side. The page's own tries, 39,800 at each of five settings, are within 3 in 100 of the law. Every button, a drag of the tree and of each place, touch, the keys, the map and the curve pressed, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

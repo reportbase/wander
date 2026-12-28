@@ -79,8 +79,8 @@ with a scale, with observation, on a continuous map and without one, in one figu
 baseline; reads synthesized (parallax) give scale in thumbs and no mass; a thing's size, measured directly, is no
 read's, and the thing has mass and two hemispheres; and the DHV, by holding both, gives mass a geometry: the SHV is the
 read's vantage, the DHV mass's (R1640–R1642); a shot and a flock run with no trigonometric call; a cluster's distance
-from noisy parallaxes is found by the median with no declaration, and the standard route, the parallaxes averaged, meets
-it, where a per-star distance with a mean needs a declared prior and, where the parallax is weak, follows it. §13
+from noisy parallaxes is found by the median with no prior declared, and the standard route, the parallaxes averaged,
+meets it, where a per-star distance with a mean needs a declared prior and, where the parallax is weak, follows it. §13
 collects the seams, and sorts them so: where two numbers differ, it says which question each answers (a median against a
 mean, a present step against a carried average), and it has met no case where that could not be done. The paper is on
 the SHV's side (R1625): agreement in number is the expected baseline, and the case for the SHV is made by what it needs
@@ -1875,136 +1875,188 @@ weight has no total, and nothing here asks for one; and how many particles there
 
 ## 7. Distance
 
-### 7.1 Parallax is a sum of reads [exact]
+### 7.1 Parallax is a sum of reads [exact, simulation]
 
 Parallax is the smallest chain of pivots: two standpoints and the one link between them (R1392; `papers/parallax.md`
-§5¾). It is the change of the pivot (R1414): turning at one standpoint is a new trace from the same pivot, a sweep that
-places nothing; a new pivot, with the step to it, is parallax. In the order it happens: a read from the first standpoint, which gives the point a direction and no distance; the
-link, the step B, the one thing here with a size and so the one thing scaling moves, the write; a read from the second
-standpoint, the same law set down again. With each read taken as a slope off the link, s₁ and s₂, the two held together
-give B/d = 1/s₁ + 1/s₂, the distance in links, with no angle and no π. Metres come last, when the link is given a
-length (§1.3's bridge). The circle on the link, s₁·s₂ = 1, is the link's own corner: inside it the link is a ruler,
-outside it a fraction of the distance (the annual parallax). Parallax is the second of three levels (R1640): the read the baseline, reads synthesized, writes measured directly; it brings scale in links, in thumbs, with no mass, where a write measured directly (a contact, a collision) has mass and two hemispheres. The rest of this section is the same fact in the DHV's
-cotangents, with the reads' errors.
+§5¾). A read from the same place in a new direction places nothing. A new pivot, with the step to it, does (R1414). In
+the plane through the step and the point, a read from the first standpoint gives the point a direction and no distance,
+and a read from the second, the same law set down again, gives another. Between them is the step B, the one thing here
+with a size and so the one that scaling moves. Two standpoints held at once need nothing kept (§2). Where one standpoint
+is moved, the step it takes is the write.
 
-Two standpoints a step B apart each read a point: cot a from one end and cot b from the other. Then cot a + cot b is B
-over the point's distance from the step's line, and the depth is the reciprocal of a sum of two reads. Those are the two
-operations the Cauchy family is closed under (§2), so parallax never takes a read out of the family. If each read is
-uncertain as a read from a height γ is, and the two are independent, each is a Cauchy point w = (c + iγ)/(1 − iγc), c
-its true value, and the depth is exactly a Cauchy whose point is the triangulation done on the reads' points:
-D = B/conj(w_a + w_b). That holds at every γ, not only for small errors: rays that do not meet ahead are part of the same
-law, as negative depths. At the pair's corner, the circle on the step, the depth's point stays at the true distance,
-turned by twice the read's error angle. Checked at three γ and seven targets to the sampling error; to first order the
-depth's relative error is the Cauchy of scale 2γ·cosh(ln k), k = d/(B/2), least at the corner.
+Take each read as a slope off the step toward the other standpoint, s₁ and s₂, one of them negative where the point's
+foot is past an end. Then 1/s₁ + 1/s₂ = B/d, d the point's distance from the step's line, and d/B is the distance in
+steps, with no angle and no π. Metres come last, when the step is given a length (§1.3's bridge). Nearer than half a
+step the distance is told as a part of the half step, and farther out the half step as a part of the distance, as the
+yearly parallax tells it. The slopes' own corner is the circle on the step, s₁·s₂ = 1. This is the second of the three
+levels (R1640), reads synthesized: it brings scale, in steps, and no mass.
 
-Two things leave the family, each visibly. The extent across the line of sight is a ratio of two sums, and its density
-over each standpoint is infinite; two standpoints each holding only one facing's heat map (slopes 0 to ∞) give a depth whose tail falls as
-1/d³, with a mean. And two standpoints' scales add, so a second standpoint never averages a read's spread down: more
-standpoints improve the figure, never the scale.
+The distance is the reciprocal of a sum of two reads, and those are the two operations that the Cauchy family is closed
+under (§2; Lévy 1925 for the sum), so parallax takes no read out of the family. Let each direction be off by an angle
+whose slope is a Cauchy of scale g, the two apart from each other. This is put in, and is not what an instrument's
+errors are: §7.2 finds Gaia's to be Gaussian. Then the depth worked out is exactly a Cauchy, at every g and not only at
+small ones, and its point is the same sum done on the reads' points: D = B/conj(w₁ + w₂), with w = (c + ig)/(1 − igc)
+and c = 1/s, s the true slope. Rays that do not meet ahead are part of the law, as negative depths. Seeded draws at
+three g and seven places agree to the sampling error (PXS; two bounds of its first run were tighter than the sampling
+allows, were killed, and were set again and met).
 
-One read, two, three (R1514). One read gives a direction; two, a step apart, give a distance (parallax, a first
-difference); three give a curvature (a second difference). On a curve three points fix the circle through them, its
-curvature² = 16·Area²/(a²b²c²) in rationals (Menger), zero when they lie on a line. On a surface three reads in a loop,
-each carried to the next, come back turned by the triangle's excess, area/R² (Girard), its half-slope a fraction
-(Van Oosterom–Strackee). Geodesy has used this since Legendre: a large survey triangle's angles sum past π by its
-spherical excess, a third of it taken from each angle (Legendre's theorem, 1787), and the excess is how a triangle of
-sightings shows the Earth's curvature without leaving the surface. The curvature comes in steps or thumbs; in metres it
-needs a measured base, as parallax does. It is local and needs no π; added up over the whole it is 4π, the sphere. SCI
-run 3, `runs/sci/sci3.py`, exact. [exact; classical: Menger, Girard, Legendre]
+For a point straight out from the step's middle, at half a step, D keeps the true distance as its size and is turned by
+2·arctan g, so the middle depth, d·cos(2·arctan g), is a little short. For small g the depth's relative error there is a
+Cauchy of scale g(k + 1/k), k = d/(B/2), least at half a step. For a point off to the side it is g(k + (1 + x²)/k), x
+how far its foot is from the middle in half steps, and least farther out, at k = √(1 + x²), which lies outside the
+circle on the step. "Small g" is small beside both k and 1/k.
 
-### 7.2 The error's shape, and what parallax already knows [exact]
+Two things leave the family. How far across the line of sight a point lies is a ratio of two sums, with a density that
+grows without end over each standpoint. And two standpoints each turned evenly over a quarter turn only give a depth
+whose density falls as 1/d³, and which has a mean. Repeating the reads does not narrow the law by the mean: the mean of
+a hundred depths' inverses is as wide as one. Their median narrows, 9.4 times over a hundred (PXS run 2).
 
-The pair is (B/2, d); its corner is the Thales circle on the baseline, where the parallax angle γ is 90°. The relative
-distance error per unit angle is cosh(ln k), least at the corner and the same at k and 1/k, and sin γ = sech(ln k), the
-height 2hv of the point at twice the angle (the dual hemispherical vantage's). With angles read to a step ε, the relative error stays under one over a band
-reaching a factor of about 1/ε to either side of the corner; its far edge is about B/ε. Past it a point is a ray: parallax
-needs a standpoint's read and returns to one.
+One standpoint, two, three (R1514). In the plane one gives a direction; two, a step apart, a distance, a first
+difference; three places on a curve, a curvature, a second difference. Three points fix the circle through them, its
+curvature² = 16·Area²/(p²q²r²), p, q and r the lengths between them (Menger 1930). It is a fraction where the points'
+coordinates are, and nought when they lie on a line. On a sphere of radius R a direction carried round a triangle comes
+back turned by the triangle's excess, its area over R² (Girard's theorem), and where the corners' coordinates are
+fractions so is the slope of half that turn (Van Oosterom and Strackee 1983). The turn over the area is the curvature,
+so much for each square step; in metres it needs a measured base, as parallax does. Surveyors have long used the excess:
+a third of it is taken from each angle and the triangle worked out as a flat one (Legendre's rule, 1787). The curvature
+is local and needs no π. Added up over the whole sphere it is 4π. [exact: SCI run 3, `runs/sci/sci3.py`; classical:
+Menger, Girard, Legendre]
 
-Working back from practice: d = a/tan p, with the astronomical unit a measured outside the parallaxes and now fixed by
-agreement: the parallax p is a read, d in astronomical units an extent, d in metres an amount. σ_d/d = σ_p/p is the
-far limit of the exact ratio γ/sin γ. Not inverting noisy parallaxes (Bailer-Jones 2015) is the reciprocal's missing
-mean with the median kept: a parallax with a Gaussian error has an inverse with no mean, and at the band's edge 16% of
-the readings are at or below zero. Inverting them as if they were distances gives the transformation bias (Smith and
-Eichhorn 1996; Luri et al. 2018): a read taken for an extent. Lutz and Kelker's bias (1973) is another thing: it comes
-from how the stars are spread in depth, more of them lying beyond a measured parallax than within it. Of the misplaced
-boundaries in this paper, it is the one shown to cause a known difficulty.
+### 7.2 The error's shape, and parallaxes as measured [exact, data]
 
-Measured (PLX, `plans/plx-plan.md`): on Gaia DR3's parallaxes of 21,009 members of the globular cluster NGC 6397,
-binned by f = σ_ϖ/ϖ from 0.05 to past 2, the errors are Gaussian (scale 1.06–1.13 times the catalogue's), the share at
-or below zero the Gaussian's (10% at f 0.5–1, 24% at 1–2, 34% past 2), the reciprocal's tail of index 1 (0.96, 1.01),
-and the mean of 1/ϖ in groups of 64 no steadier than in groups of 4 while the median's spread falls as finite variance
-says. The median of every parallax, negatives kept, is 0.4232 mas, 0.005 from Brown et al.'s HST parallax (2018, 0.418
-± 0.022), and every bin's median stays at the cluster's; dropping the non-positive parallaxes and inverting overshoots
-by 55–270%. Per-star distances with a Galactic prior (Bailer-Jones et al. 2021) sit at the prior's 4.6 kpc where f ≥
-1, and are already 6.6% off at f 0.1–0.2 (a kill of the 5% predicted). A reproduction of Bailer-Jones (2015) and Luri
-et al. (2018), and not of Lutz and Kelker, whose bias needs stars spread in depth where these share one distance; the
-seam is in §13. [data] Run 2 repeats it on 58,529 members of 47 Tucanae, twice as far, against a distance from two
-eclipsing binaries that uses no Gaia (Thompson et al. 2020, 4.55 kpc, ϖ = 0.2198 mas). Every finding holds again: the
-median of all is 0.2189 mas; the share ≤ 0 is the Gaussian's (28% at f 1–2, 39% past 2); the tail index is 1.00 and
-0.98. The prior-based distances fall toward the prior's shorter length here (−39% at f 1–2, −55% past 2), its
-threshold read from run 1 and met. Run 1's faint offset reversed sign (−0.030 mas against +0.038). It is a
-field-dependent faint-star systematic of Gaia's, a few hundredths of a mas, not a fixed term, and it bounds "the
-median at every f" to about 0.04 mas at f ≥ 2. [data] Star by star (SPX, `plans/spx-plan.md`, predictions committed
-before the intervals were computed), the same members ask what one parallax supports. The read's interval, ϖ ± 1.1σ_ϖ
-carried through the exchange onto the line closed through ∞, holds the cluster's independent distance for 65.6–69.3%
-of members in every bin from f = 0.2 to past 2, in both clusters (nominal 68.3%), and reaches ∞, "no upper bound", for
-exactly the share the error model says (6–8% at f 0.2–0.5, 60–64% at 1–2, 73–76% past 2). At the brightest it can fall
-short: 55.9% at f < 0.1 in 47 Tuc (67.3% in NGC 6397), where Gaia's small-scale systematics are the size of the
-errors; the prior's is short there too, 49.8%. Bailer-Jones et al.'s 16–84% interval, finite by its declared prior,
-holds the truth for 46.6% and 52.4% of members at f ≥ 1 in NGC 6397, and 46.5% and 25.2% in 47 Tuc; 94–99% of its
-misses fall on the prior's side (too far in one cluster, too near in the other). Where the read's interval is finite
-it is the wider in all but one bin (NGC 6397 at f 0.2–0.5, 0.701 against 0.735 in ln d); the prior's narrowness is
-what its coverage pays for. Their own caveat (not for cluster members), measured as coverage: a reproduction. [data]
-Every globular cluster at |b| ≥ 15° that passes the selection (GCP, `plans/gcp-plan.md`, 32 clusters, 175,368 members,
-scored against Harris's distances made before Gaia) gives the same split. The read's interval holds the truth for
-66.6–69.3% in every bin from f = 0.5 to past 5, reaches ∞ as the error model says, and misses on both sides alike
-(49.6% too near); below f = 0.2 it is short, 53.5%, as the prior's is, 52.3%; one prediction was killed, at f ≥ 5,
-where it covered 69.3% against a band up to 68.4%, the band too narrow about a mean error scale of 1.15 where the
-faintest stars' is nearer 1.08. Bailer-Jones et al.'s interval holds it for 51.6%, 28.6% and 6.7% at f 1–2, 2–5 and
-past 5, missing short in all 27 clusters at 6 kpc or more. A reproduction. [data] Blind in the disc (OCB,
-`plans/ocb-plan.md`, six open clusters at 3–4 kpc chosen by a rule fixed first, 7,304 faint members against each
-cluster's bright-member median), the read held again, 67.7–71.3% at f 0.5–5, its misses even. The carried interval
-covered 78.8%, 74.2% and 73.9%, better than the read: there its prior's length lies near the clusters, and a prior
-that is right helps a weak parallax. Its coverage, 7% in the far halo to 79% here, is set by where its prior lies
-against the truth; the read's is the same in both. A reproduction. [data] Many published values of one quantity are
-the opposite case (HMD, `plans/hmd-plan.md`): the late J. Huchra's final list of H₀ estimates, each with its authors'
-quoted error. The median, which declares nothing of those errors (Gott et al. 2001's median statistics), is 68 km s⁻¹
-Mpc⁻¹ with a binomial 95% range of 66–69, Chen and Ratra's (2011) h = 0.68 (0.67–0.69), and moves by at most 1 when
-any large method group is dropped. The quoted errors do not describe the scatter: 25% of entries lie beyond 2σ of the
-median and 14% beyond 3σ. The inverse-variance mean, which declares each σ, is 66.4, eight of its own formal errors
-below the median, and one stray entry in the list (a distance modulus, 18.49 ± 0.03) takes it to 20 while the median
-does not move. The rule fixed beforehand counted 583 values, not their 553, which kills the run's first prediction by
-its letter. A partial reproduction. Run 2 fits the shape: the error-scaled deviations follow Student's t with ν = 2.1
-(95%: 1.7–2.6), Chen, Gott and Ratra's (2003) n = 2 on the final list, the Gaussian worse by 131 in ln L and the
-Cauchy by 27: heavy enough for the median to hold and the mean to fail (R1609), lighter than the turn's own weight,
-which a deviation over its quoted σ (no isotropic pair) gives no reason to expect. Bailey's (2017) "newest heaviest"
-fails within this list: its later half scatters less, with lighter tails. [data]
+For a point on the baseline's bisector, at d = k half baselines, sin γ = 2/(k + 1/k), γ the angle that the baseline
+fills; this is 2hv, with h² + v² = 1 and v/h = k. The relative error of the depth, for each unit of error in γ, is 1/sin
+γ, least at k = 1, where γ is a right angle, and the same at k and 1/k. This is the depth's alone. Across the line of
+sight the error over the distance goes on falling with distance, and the two together are least at √2 half baselines
+(PXC; its first run took the distance from the baseline's middle, which mixes them, and a prediction was killed). With
+angles told to a step ε the relative error is under one over a factor of about 2/ε to either side of k = 1, out to about
+B/ε. Past it a point has a direction and no distance: parallax needs a standpoint's read and returns to one.
 
-A standard candle gives distance as a bounce gives size (§4.1): an amount carried in (the luminosity L, as the pull g)
-lets a count (of light, as of ticks) give a length, d = √(L/4πF). The 4π is the source's whole sphere, the dual
-hemispherical vantage's; the receiver's own form, paint unchanged and the share (Δ/d)², needs no π (`inverse-square.md`,
-"From one vantage"). [reading]
+In practice d = a/tan p, with a the astronomical unit, half the baseline, measured outside the parallaxes and now fixed
+by agreement, and p = γ/2. The parallax is a ratio, had of two reads and moved by no change of unit; d in astronomical
+units is an extent, and in metres an amount. The rule σ_d/d = σ_p/p is the far limit of an exact one, whose factor is
+γ/sin γ, to first order in the errors. An inverse of a parallax with a Gaussian error has no mean. Its median is kept,
+if the inverses stand in order on the line closed through ∞ with the negative ones past the vertical; on the plain line
+it is not. Where the error is as large as the parallax, 16% of the readings are at or below zero.
+
+Averaging the inverses as if they were distances gives the transformation bias (Smith and Eichhorn 1996; Luri et al.
+2018): a ratio with an error is taken for an extent without one. Of the misplaced boundaries in this paper, this is the
+one shown to cause a known difficulty, and not to invert noisy parallaxes one by one is Bailer-Jones's (2015) advice.
+Lutz and Kelker's bias (1973) is another thing: it comes from how the stars are spread in depth, more of them lying
+beyond a measured parallax than within it.
+
+Five runs put this to measured parallaxes and to published values, the last of them in §7.3. All are reproductions.
+Below, ϖ is a star's parallax in Gaia's third release, after Lindegren et al.'s (2021) correction of the zero point,
+about 0.02 mas, which every figure leans on, and σ_ϖ its error. The stars are sorted by f, that error over the cluster's
+own parallax and never over the star's.
+
+**One cluster's distance** (PLX, `plans/plx-plan.md`). On 21,009 members of the globular cluster NGC 6397 the errors are
+Gaussian, 1.06 to 1.13 times the catalogue's, and the share at or below zero is the Gaussian's: 10% at f 0.5–1, 24% at
+1–2, 34% past 2. From f = 1 up the inverse's tail has index 1 (0.96, 1.01), and the mean of 1/ϖ is no steadier in groups
+of 64 than in groups of 4, while the median's spread falls as a finite variance would have it. Below f = 0.1 that mean
+settles too, the tail being too far out to be met. The median of every parallax, negatives kept, is 0.4232 mas, 0.005
+from Brown et al.'s HST parallax (2018, 0.418 ± 0.022). Dropping the parallaxes at or below zero and averaging the
+inverses overshoots, by 55% to 270% from f = 0.5 up. Per-star distances with a Galactic prior (Bailer-Jones et al. 2021)
+sit near 4.6 kpc where f ≥ 1, against the cluster's 2.4, drawn toward the prior; at f 0.1–0.2 they are 6.6% off, where
+under 5% was foretold (killed).
+
+On 58,529 members of 47 Tucanae, nearly twice as far, the distance to meet is by two eclipsing binaries and uses no Gaia
+(Thompson et al. 2020, 4.55 kpc, 0.2198 mas). The median of all is 0.2189 mas, the shares at or below zero are the
+Gaussian's (28% at f 1–2, 39% past 2), and the tail's index is 1.00 and 0.98. The per-star distances fall short here, by
+39% at f 1–2 and 55% past 2, over a threshold set from the first run. One prediction was killed: that the first
+cluster's faint stars' offset, +0.038 mas, would come back. It was −0.030. So it is a fault of Gaia's for faint stars
+that differs from field to field, a few hundredths of a mas, and each bin's median keeps to its cluster's to about 0.04
+mas from f = 1 up: a tenth of the one parallax and a sixth of the other. [data]
+
+**One star's distance** (SPX, GCP and OCB, `plans/spx-plan.md`, `plans/gcp-plan.md`, `plans/ocb-plan.md`). The read's
+interval is ϖ ± 1.1σ_ϖ, the factor fixed beforehand from known scales of Gaia's errors, carried through the exchange
+onto the line closed through ∞. The prior's is Bailer-Jones et al.'s from 16% to 84%, which its declared prior makes
+finite. How often each holds the cluster's distance, in per cent, the read's first and then the prior's; the nominal
+rate is 68.3:
+
+| f | NGC 6397 | 47 Tucanae | 32 globular clusters | six open clusters |
+| --- | --- | --- | --- | --- |
+| under 0.1 | 67.3, 62.6 | 55.9, 49.8 | under 0.2: 53.5, 52.3 | |
+| 0.1–0.2 | 69.1, 59.2 | 66.2, 60.4 | | |
+| 0.2–0.5 | 67.4, 50.6 | 66.9, 64.9 | 65.3, 63.8 | 69.5, 69.7 |
+| 0.5–1 | 67.0, 45.3 | 65.6, 61.6 | 66.6, 63.5 | 69.5, 78.8 |
+| 1–2 | 67.5, 46.6 | 66.5, 46.5 | 67.3, 51.6 | 67.7, 74.2 |
+| 2–5 | past 2: 69.3, 52.4 | past 2: 67.7, 25.2 | 67.9, 28.6 | 71.3, 73.9 |
+| past 5 | | | 69.3, 6.7 | |
+
+On the two clusters the read's interval reaches ∞, "no upper bound", within 3 points of the share that the error model
+gives: 6–8% at f 0.2–0.5, 60–64% at 1–2, 73–76% past 2. At the brightest both fall short, where the survey's small
+faults and the error of the cluster's own distance are as large as the stars' errors. From f = 1 up 94% to 99% of the
+prior's misses are to the prior's side, too far in the one cluster and too near in the other. Where the read's interval
+is finite it is the wider in all but one bin (NGC 6397 at f 0.2–0.5, 0.701 against 0.735 in ln d), and there the prior
+covers less all the same: its coverage falls by where its prior puts it, and not only by its narrowness. That it is not
+for members of clusters is its authors' own caveat. [data]
+
+The 32 globular clusters are all at |b| ≥ 15° that pass the selection, 175,368 members in all, 28.5% of them 47
+Tucanae's over again, scored against Harris's (1996) distances, made before Gaia. The read's interval reaches ∞ as the
+error model has it, and past f = 1 misses to both sides alike, 49.6% too near. One prediction was killed: past f = 5 it
+covered 69.3% against a band up to 68.4%, the band set too narrowly about a mean error scale of 1.15 where the faintest
+stars' is nearer 1.08. The prior's interval falls to 6.7%, and in each of the 26 clusters at 6 kpc or more at least
+99.5% of its misses from f = 1 up are short. [data]
+
+In the disc there are six open clusters at 3 to 4 kpc, chosen by a rule fixed first (Hunt and Reffert 2023), with 7,304
+faint members. Each cluster's place is from its own bright members, so a fault of Gaia's that they share would not show.
+The read's interval keeps its rate, inside bands so wide that this is a weak test, and its misses are even. The prior's
+was foretold to cover badly at f from 2 to 5, and to miss to one side in every cluster. Both were killed: it covers
+better than the read, for the clusters lie near the prior's length, and a prior that is right helps a weak parallax. At
+f from 2 to 5 it holds 74% here and 29% over the globular clusters, by where its prior lies against the truth, which one
+star does not tell. The read's is the same in both. [data]
+
+A standard candle gives distance as a bounce gives size (§4.1), by an amount carried in: the luminosity L, as the pull g
+there. The light that comes through a collector of known area in a counted time is a flux F, and d = √(L/4πF), for a
+source that sends alike every way, with no light lost on the way and no redshift. The 4π is the source's whole sphere,
+the dual hemispherical vantage's. The share of the light at a place that a source of half-breadth Δ fills goes, far off,
+as (Δ/d)², and gives d in the source's own breadths and no length (`inverse-square.md`, "From one vantage"). [reading]
 
 The disc whose share pairs near and far, with the sources that pair so, is §6.1's (ISX, PRX), and the same share in
 circuits, collisions, lenses and glass, with the pendulum's and Kepler's counted periods, is §6.5's (RWX).
 
-### 7.3 The distance ladder as a tower [data, simulation]
+### 7.3 The distance ladder [data, simulation]
 
-A ladder's rungs are reads joined into extents, with amounts at the anchors: the angles and the flux ratios of one kind are
-reads; the ratios between rungs, extents; the astronomical unit, the anchors, every megaparsec and H₀, amounts. A rung's error is one factor only if it is
-flat against an independent distance. On Cosmicflows-4 (Tully et al. 2023), Hubble's rungs (Hubble 1929) are not
-(slopes 0.79 and 0.16 against 1): his brightest-star rung was a stretch, a ruler of another kind, not a factor. An
-apparent drift between the fundamental plane and type Ia supernovae belongs to the 58 galaxies the two share, not to the
-rungs; away from that overlap neither drifts by more than 0.016 mag per mag. A network of loops whose routes cross
-different objects locates a misread link; a single comparison cannot. Read as a chain of pivots (§1.1), each rung is a
-link: one measured link gives the scale, a second adds a check and no scale, and a misread link shows as a gap where a
-loop closes, without saying which link (CHN).
+A ladder's rungs are reads joined into extents, with amounts at the anchors: the angles and the flux ratios of one kind
+are reads; the ratios between rungs, extents; the astronomical unit, the anchors, every megaparsec and H₀, amounts. It
+can be told as a chain of links, each a factor from one kind of thing to a farther one, where the first length measured
+gives the scale and a second a check. [reading]
 
-In a simulation of our own, a figure of 20 landmarks read by 16 to 4,096 standpoints with one outside length carried in
-at 1% error: the shape improved as N^(−0.49), the scale never moved from the outside length's 1%, and by 4,096
-standpoints the landmarks' errors were 99% correlated, one shift shared by all. Statistical error, which more reads
-average down, against a calibration's error, which they do not: in the sort's terms, the reads and extents against the
-one amount carried in.
+A rung's error is one factor only if its distances rise one for one with distances had otherwise. Against the middle
+values of NED-D 17.1 (Steer et al. 2017), Hubble's (1929) do not: in logarithms the slopes are 0.79 ± 0.05 for the five
+nearer galaxies and 0.16 ± 0.23 for the fourteen placed by their brightest stars. Those fourteen are hardly ranked at
+all, and the five join two calibrations (LTH, LTR). On Cosmicflows-4 (Tully et al. 2023) the Fundamental Plane and the
+type Ia supernovae drift apart with distance on the 58 galaxies that have both, which killed a prediction that no two
+methods would; one more, on the size of the errors, was killed with it. Each method was then set against the Hubble
+flow. A loop that should have closed did not, a third kill, and it was seen afterward that away from those 58 neither
+drifts by more than 0.016 mag a magnitude. Why the 58 do was not tested. [data]
+
+A loop that does not close says that a link is wrong and not which (CHN). If one alone is wrong, loops that share links
+can name it: in exact arithmetic four methods did so every time, and three never (LTR). [exact]
+
+In a simulation of our own (STC) 20 landmarks were read by 16 to 4,096 standpoints, each direction off by a Gaussian
+error, with one length carried in at 1%. A first fit, least squares on the lines, improved the shape only as N^(−0.39)
+and was killed: it has a fault that more standpoints do not take away. By maximum likelihood it was N^(−0.49). The size
+kept the carried length's 1% all through, and by 4,096 standpoints the landmarks' errors were 99% correlated, one shift
+shared by all. So more reads average down an error of finite spread, in the reads and extents, by a fit with no fault of
+its own, and never the error of the one amount carried in. [simulation]
+
+**Many published values of one quantity** (HMD, `plans/hmd-plan.md`) are another case, where the errors' law is not
+known: J. Huchra's final list of estimates of H₀, 583 values, 557 with their authors' quoted errors. The median declares
+nothing of those errors (median statistics, Gott et al. 2001). It is 68 km s⁻¹ Mpc⁻¹ with a binomial 95% range of 66 to
+69, within one unit of Chen and Ratra's (2011) 67 to 69, and it moves by at most 1 when any large group of methods is
+dropped. Their count was 553, which kills the run's first prediction by its letter. The quoted errors do not describe
+the scatter: 25% of the values lie beyond 2σ of the median and 14% beyond 3σ. The inverse-variance mean declares every
+σ. By the rule fixed beforehand it is 19.7, for one stray entry, a distance modulus of 18.49 ± 0.03, carries nearly all
+the weight, and the median does not move. With that entry struck out after the run it is 66.4, eight of its own formal
+errors below the median; the run's prediction about this mean held only by that entry. A second run fits the shape, with
+the entry left out. The deviations over their errors follow Student's t with ν = 2.1 (95%: 1.7 to 2.6), as Chen, Gott
+and Ratra (2003) found on an earlier list, the Gaussian worse by 131 in ln L and the Cauchy by 27. That law has a mean,
+and it settles; but it scatters 1.8 times as widely as the median at such numbers, and its quoted error is far too small
+(R1609). It is lighter than the turn's own weight, which a deviation over its quoted σ gives no reason to expect. Bailey
+(2017) finds the heaviest tails in some of the newest data. A prediction that the list's later half would have them too
+was killed: that half scatters less against its errors, and the two halves' tails cannot be told apart. [data]
 
 ## 8. Waves and the qubit
 
@@ -2678,7 +2730,9 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   pc: the label is not one kind, and the catalogue is not complete that far. On Gaia within 100 pc all four predictions
   failed: a quality cut on the astrometry removes more near stars than far ones and steepened the counts, and a fifth of
   the G and K colours within 50 pc are white dwarfs. Colour alone is not a kind, and a kind is the bridge.
-- **The ladder** (§7.3). Hubble's rungs are not one factor each.
+- **The ladder** (§7.3). Hubble's rungs are not one factor each. Nor do two methods keep one factor between them on
+  Cosmicflows-4: supernovae and the Fundamental Plane drift apart on the galaxies that have both, and a loop through
+  them did not close.
 - **Relief on real worlds.** On seven published shape models, relief per octave of spherical-harmonic degree was
   predicted to follow one power law, falling by half each octave, on every body. Earth, Mars and Venus hold near power
   laws (slopes −0.34 to −0.44); the airless bodies bend, their relief highest at a tenth to a fortieth of the radius. How
@@ -3420,11 +3474,11 @@ The kinds are §13.1's: N for what each route needs, Q for two questions, # for 
 | A rate against a total | a gradient, exactly | a potential, from the far end, needing the vertical | Q | R1597 |
 | How much of a size V is counted | addresses about 1 + ln(V/H): every unit to the corner, then levels in ratios; per unit falling as 1/s | a counted total of writes (R1607); the holographic bound's count goes as area, ordinary matter's as volume; which law, open | Q, open | R1608 |
 | An estimate when most of V lies far out | the median, at the corner whatever V (the exchange); the far field held at once in ratios | the mean, governed by the tails; with no finite first moment it never settles | Q | R1609, R1461 |
-| One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f, no declaration | the standard route (average the parallaxes, invert once) meets it; a per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets it, in the prior's direction (4.6 kpc against 2.4; 2.0 against 4.55); dropping ϖ ≤ 0 and averaging overshoots | N for the cluster, Q per star | PLX |
+| One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f to about 0.04 mas from f = 1 up, no prior declared (it leans on Gaia's zero-point correction, as both routes do) | the standard route (average the parallaxes, invert once) meets it; a per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets it, in the prior's direction (4.6 kpc against 2.4; 2.0 against 4.55); dropping ϖ ≤ 0 and averaging the inverses overshoots | N for the cluster, Q per star | PLX |
 | One star's distance from its own parallax | the interval ϖ ± kσ through the exchange, reaching ∞ where the parallax gives no upper bound; it holds the truth at its nominal rate at every f from 0.2 up (65.6–69.3% against 68.3%), short at the brightest in one cluster (55.9% at f < 0.1 in 47 Tuc), declaring no prior (it takes the quoted σ, times 1.1) | a finite interval from a declared prior; at its nominal rate only where the parallax dominates, 25–52% at f ≥ 1, missing toward the prior | Q | SPX |
-| The same in every globular cluster (32, 175,368 members, Harris's distances) | the read's interval; 66.6–69.3% at every f from 0.5 to past 5, its misses even (49.6% too near); 53.5% below f = 0.2, the prior's 52.3% there | the prior's finite interval; 51.6%, 28.6%, 6.7% at f 1–2, 2–5, past 5, short in all 27 far clusters | Q | GCP |
-| The same in open clusters in the disc, blind (6, 7,304 faint members) | the read's interval; 67.7–71.3% at f 0.5–5, its misses even | the prior's finite interval; 73.9–78.8%, better than the read where its prior lies near the truth; with GCP, 7% to 79% by where the prior lies | Q | OCB |
-| One quantity from many published values (H₀) | the median, 68 (95% range 66–69) on Huchra's 583 values, declaring nothing of the quoted errors; within 1 when any large method group is dropped | the inverse-variance mean, declaring every σ: 66.4, eight formal errors below the median, with a quarter of entries beyond 2σ; one stray entry quoted at σ 0.03 takes it to 20 | Q | HMD |
+| The same in every globular cluster (32, 175,368 members, Harris's distances) | the read's interval; 66.6–69.3% at every f from 0.5 to past 5, its misses even (49.6% too near); 53.5% below f = 0.2, the prior's 52.3% there | the prior's finite interval; 51.6%, 28.6%, 6.7% at f 1–2, 2–5, past 5, short in all 26 far clusters | Q | GCP |
+| The same in open clusters in the disc, blind (6, 7,304 faint members) | the read's interval; 67.7–71.3% at f 0.5–5, its misses even | the prior's finite interval; 73.9–78.8%, better than the read where its prior lies near the truth; at f 2–5, 74% here and 29% in GCP, by where the prior lies | Q | OCB |
+| One quantity from many published values (H₀) | the median, 68 (95% range 66–69) on Huchra's 583 values, declaring nothing of the quoted errors; within 1 when any large method group is dropped | the inverse-variance mean, declaring every σ: 66.4 with one stray entry struck out afterward, eight formal errors below the median, with a quarter of entries beyond 2σ; that entry, quoted at σ 0.03, takes it to 20 | Q | HMD |
 | The same, scored against values known later (172 PDG quantities) | the median nearer in 0.372; where the weighted mean misses by 3σ, the median misses by as much; its order interval holds in 0.599 against 0.821 | the weighted mean nearer in 0.628; its 1σ interval holds in 0.471 against 0.683, 14% beyond 3σ | Q, measured | KNV |
 | The same on exoplanet masses, against the latest solution (252 planets) | the median nearer in 0.456; beyond 3σ (20 planets) nearer in 14; its order interval holds in 0.591, inside its simulated band | the weighted mean nearer in 0.544; its 1σ interval holds in 0.722, inside the honest band; 0.079 beyond 3σ against 0.003 | Q, measured | EXM |
 | Contested constants, each next measurement from the earlier ones (G, the proton radius, the neutron lifetime; 46 trials) | the order interval of the earlier ranks, no σ, no mean: holds 0.848 against 0.751, inside its band; the proton radius 0.615, a shift no ranking foresees | the weighted mean's prediction interval: 0.370, Birge-scaled 0.478, both below their honest bands; 3.5 to 9.3 times narrower | Q | CCV |
@@ -3504,14 +3558,14 @@ writes; an open sweep has neither. Its relation space, integrated on the chord, 
 declared, but its value is a completion, the one chart-free number, named π/2 in the angle's chart (R1633, R1639). How many addresses a read gives a size V grows as its logarithm; which law a counted
 total follows (the holographic bound's area, ordinary matter's volume) is open and is not claimed to match. [reading]
 
-*Measured: one distance from noisy parallaxes* (PLX, §7.2). On Gaia's parallaxes of NGC 6397 and 47 Tucanae the
-median, negatives kept, finds the cluster at every error level and meets a distance measured without Gaia (HST's
-parallax, two eclipsing binaries); the mean of the reciprocal never settles. A per-star distance with a mean needs a
+*Measured: one distance from noisy parallaxes* (PLX, §7.2). On Gaia's parallaxes of NGC 6397 and 47 Tucanae the median,
+negatives kept, finds the cluster at every error level and meets a distance measured without Gaia (HST's parallax, two
+eclipsing binaries); from f = 1 up the mean of the reciprocal does not settle. A per-star distance with a mean needs a
 declared prior, and where the parallax is weak the prior sets the answer, longer in one cluster and shorter in the
 other. The DHV's standard route for a cluster stays with the parallax and meets the median: kind N for the cluster, Q
 for the per-star distance. Star by star (SPX) the read's interval, reaching ∞ where it must, holds the truth at its
-nominal rate at every f from 0.2 up in both clusters; the prior's finite interval holds it for 25–52% of members at f
-≥ 1, missing toward the prior. [data]
+nominal rate at every f from 0.2 up in both clusters; the prior's finite interval holds it for 25–52% of members at f ≥
+1, missing toward the prior. [data]
 
 *What quantum mechanics calls weird* (Tom: "let's point this mechanism at quantum", "quantum calls the read'sv cauchy
 weird", then "yes, record it"). A reading, not a result. Held against the rulings, much of what quantum mechanics
@@ -3551,9 +3605,9 @@ stated plainly (R1625; Tom: "Withdraw r1616. Dhv has many flaws, let's not prete
 
 - **Its middle misses.** The DHV's default middle is the mean. On the sphere the mean polar angle is 1 radian, slope
   1.557, 10% off the even split at slope √3 (SHS). With no finite first moment the mean never settles; the median stays
-  at the corner whatever V (R1609, R1461). On Gaia's parallaxes of two clusters the mean of the reciprocal never settles,
-  and a per-star distance needs a declared prior that, where the parallax is weak, sets the answer: too long in one
-  cluster and too short in the other (PLX, §7.2). [exact, data]
+  at the corner whatever V (R1609, R1461). On Gaia's parallaxes of two clusters the mean of the reciprocal does not
+  settle where the error is as large as the parallax, and a per-star distance needs a declared prior that, where the
+  parallax is weak, sets the answer: too long in one cluster and too short in the other (PLX, §7.2). [exact, data]
 - **It is less accurate in floats.** Turns by angles are 2 to 4 times less accurate than tangent addition, which is exact
   on integer turns (SHX, SHS). [simulation]
 - **It makes transcendental calls a read does not:** 13 a shot (PSV), 3 a particle-step (VSK), both agreeing to
@@ -3926,11 +3980,11 @@ where the likelihood is efficient by theorem: the bit's price (AUG, CRS, XTL), t
 median's own interval fell as far short of its rate as the weighted mean's, 0.599 against 0.821 and 0.471 against
 0.683), the exoplanets' core (EXM), a dispersion on clean members (DSV), a prior whose length lies near the truth (OCB:
 74–79% against the read's 68–71%). The read pays in width where it holds its rate (CCV, 3.5 to 9.3 times). GCP and OCB
-are the cleanest pair: one design, the read's coverage 67–71% in halo and disc alike, the prior's 7% to 79% by where its
-length lies, which one star cannot tell. Each win is classical in its theory (Neyman's intervals and Huber's robustness,
-named and not cited; Wildberger's π-free arithmetic): the series' part is that all three follow from one thing, the
-read's having no total, mean or declared V (the K relation space, R1658). Kind # is empty so far; the premises are
-shared, though the two need not agree (R1652, R1710).
+are the cleanest pair: one design, the read's coverage 67–71% in halo and disc alike from f = 0.5 to 5, the prior's at f
+from 2 to 5 29% and 74%, by where its length lies, which one star cannot tell. Each win is classical in its theory
+(Neyman's intervals and Huber's robustness, named and not cited; Wildberger's π-free arithmetic): the series' part is
+that all three follow from one thing, the read's having no total, mean or declared V (the K relation space, R1658). Kind
+# is empty so far; the premises are shared, though the two need not agree (R1652, R1710).
 
 A third stock-take (`plans/stock-take-3-dec-2026.md`, after SWN) asked a narrower question of the cycle's own runs:
 which of them could have failed because the hypothesis was wrong. None could. Each was an identity of the
@@ -4006,8 +4060,12 @@ record. By section:
   `plans/drn-plan.md`, `runs/drn/`; the rapidity plateau, `plans/rap-plan.md`, `runs/rap/`; the figures of §6.5 to §6.8
   worked again, `runs/physics-cold/eighth.py`, `runs/physics-cold/eighth-ge.py`.
 - §7: parallax as a sum of reads, `plans/pxs-plan.md`, `runs/pxs/`, after `plans/tri-plan.md`; parallax from the corner,
-  `plans/pxc-plan.md`, `runs/pxc/`; the ladder, `plans/lth-plan.md`, `plans/ltr-plan.md`; many standpoints,
-  `plans/stc-plan.md`, `runs/stc/`.
+  `plans/pxc-plan.md`, `runs/pxc/`; the turn round a triangle, `plans/sci-plan.md`, `runs/sci/`; two clusters'
+  parallaxes, `plans/plx-plan.md`, `runs/plx/`, and star by star, `plans/spx-plan.md`, `runs/spx/`; the globular
+  clusters, `plans/gcp-plan.md`, `runs/gcp/`; the open ones, `plans/ocb-plan.md`, `runs/ocb/`; the ladder,
+  `plans/lth-plan.md`, `runs/lth/`, `plans/ltr-plan.md`, `runs/ltr/`; many standpoints, `plans/stc-plan.md`,
+  `runs/stc/`; the values of H₀, `plans/hmd-plan.md`, `runs/hmd/`; the figures worked again,
+  `runs/physics-cold/ninth.py`.
 - §8: the qubit, `plans/qbt-plan.md`; the duality relation, `plans/wvp-plan.md`, `plans/duo-plan.md`; weak values and
   the twirl, `plans/qso-plan.md`, `plans/wvr-plan.md`; Born's weight and the Bell test, `plans/born-reread.md`,
   `plans/bnt-plan.md`, `runs/bnt/` (run 4, the shape: `runs/bnt/shape.py`, Dehlinger and Mitchell's points read from the
@@ -4078,6 +4136,8 @@ Bailer-Jones, C. A. L., Rybizki, J., Fouesneau, M., Demleitner, M. and Andrae, R
 parallaxes. V. Geometric and photogeometric distances to 1.47 billion stars in Gaia Early Data Release 3. *Astronomical
 Journal* 161, 147.
 
+Bailey, D. C. (2017). Not normal: the uncertainties of scientific measurements. *Royal Society Open Science* 4, 160600.
+
 Barnes, J. and Hut, P. (1986). A hierarchical O(N log N) force-calculation algorithm. *Nature* 324, 446–449.
 
 Bartlett, S. D., Rudolph, T. and Spekkens, R. W. (2007). Reference frames, superselection rules, and quantum information.
@@ -4145,6 +4205,12 @@ Chandrasekhar, S. (1943). Stochastic problems in physics and astronomy. *Reviews
 
 Chapman, S. J., Hewett, D. P. and Trefethen, L. N. (2015). Mathematics of the Faraday cage. *SIAM Review* 57(3),
 398–417.
+
+Chen, G., Gott, J. R. and Ratra, B. (2003). Non-Gaussian error distribution of Hubble constant measurements.
+*Publications of the Astronomical Society of the Pacific* 115, 1269–1279.
+
+Chen, G. and Ratra, B. (2011). Median statistics and the Hubble constant. *Publications of the Astronomical Society of
+the Pacific* 123, 1127–1132.
 
 Chenciner, A. and Montgomery, R. (2000). A remarkable periodic solution of the three-body problem in the case of equal
 masses. *Annals of Mathematics* 152, 881–901.
@@ -4300,6 +4366,9 @@ the London Mathematical Society* s3-64(2), 339–368.
 
 Gisin, N. (1991). Bell's inequality holds for all non-product states. *Physics Letters A* 154, 201–202.
 
+Gott, J. R., Vogeley, M. S., Podariu, S. and Ratra, B. (2001). Median statistics, H₀, and the accelerating universe.
+*Astrophysical Journal* 549, 1–17.
+
 Greenberger, D. M. and Yasin, A. (1988). Simultaneous wave and particle knowledge in a neutron interferometer. *Physics
 Letters A* 128, 391–394.
 
@@ -4315,8 +4384,13 @@ Gustafson, J. L. and Yonemoto, I. T. (2017). Beating floating point at its own g
 
 Haff, P. K. (1983). Grain flow as a fluid-mechanical phenomenon. *Journal of Fluid Mechanics* 134, 401.
 
+Harris, W. E. (1996). A catalog of parameters for globular clusters in the Milky Way. *Astronomical Journal* 112, 1487.
+(The 1999 revision, VizieR VII/202.)
+
 Hora, R. B. and Buehler, R. J. (1966). Fiducial theory and invariant estimation. *The Annals of Mathematical
 Statistics* 37, 643–656. (Not opened.)
+
+Hunt, E. L. and Reffert, S. (2023). Improving the open cluster census. II. *Astronomy and Astrophysics* 673, A114.
 
 Jeffreys, H. (1946). An invariant form for the prior probability in estimation problems. *Proceedings of the Royal Society A* 186, 453–461.
 
@@ -4342,6 +4416,9 @@ Lindstrom, P. (2019). Universal coding of the reals using bisection. *CoNGA '19*
 
 Mandelbrot, B. (1963). The variation of certain speculative prices. *The Journal of Business* 36, 394–419. (Not
 opened.)
+
+Menger, K. (1930). Untersuchungen über allgemeine Metrik. Vierte Untersuchung. Zur Metrik der Kurven. *Mathematische
+Annalen* 103, 466–501.
 
 Nakanishi, H. (2003). Velocity distribution of inelastic granular gas in homogeneous cooling state. *Physical Review E* 67, 010301(R).
 
@@ -4465,8 +4542,8 @@ Lundeen, S. R. and Pipkin, F. M. (1981). Measurement of the Lamb shift in hydrog
 Luri, X. et al. (2018). Gaia Data Release 2: using Gaia parallaxes. *Astronomy and Astrophysics* 616, A9.
 
 
-Lutz, T. E. and Kelker, D. H. (1973). On the use of trigonometric parallaxes for the calibration of luminosity systems.
-*Publications of the Astronomical Society of the Pacific* 85, 573.
+Lutz, T. E. and Kelker, D. H. (1973). On the use of trigonometric parallaxes for the calibration of luminosity systems:
+theory. *Publications of the Astronomical Society of the Pacific* 85, 573.
 
 Majorana, E. (1932). Atomi orientati in campo magnetico variabile. *Il Nuovo Cimento* 9, 43–50.
 
@@ -4593,6 +4670,10 @@ Society* 87, 187–197. (§3 read.)
 
 Standish, E. M. Keplerian elements for approximate positions of the major planets. JPL Solar System Dynamics,
 ssd.jpl.nasa.gov/planets/approx_pos.html (read 10 December 2026).
+
+Steer, I. et al. (2017). Redshift-independent distances in the NASA/IPAC Extragalactic Database: methodology, content,
+and use of NED-D. *Astronomical Journal* 153, 37. (This work has made use of that database, operated by the California
+Institute of Technology under contract with NASA.)
 
 Stigler, S. M. (1974). Cauchy and the witch of Agnesi: an historical note on the Cauchy distribution. *Biometrika* 61,
 375–380.

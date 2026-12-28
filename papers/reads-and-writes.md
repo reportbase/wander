@@ -4488,6 +4488,14 @@ turning a quarter turn, so that they always cross ahead, the tail is 1/d³ and t
 `papers/parallax.md` §5¾; `runs/part-2-cold/check.py`). A turn moves no pivot; a walk does, and that is the write
 (R1595, R1426).
 
+*How far off a tree is* does it on a path (`tree-sights.html`, `runs/two-sights/tree.py`). A tree is sighted from two
+places, each sighting slipping by a bell of two degrees, and the paces between are counted. Least is with the places
+twice as far apart as the tree is off: the middling miss is then one part in 30 of the distance. An eighth of that
+apart, or eight times it, makes the miss about four times as much, and half or twice only a quarter more. The second
+sighting taken from the same spot gives no distance at all. With the paces not counted the two give none either, only
+the shape of the triangle: every tree along the first line fits, each with its own walk (exact). The distance had is in
+paces, an extent.
+
 Moving toward a thing gives its time to contact τ, read with no distance (Lee 1976), τ̇ ≥ −½ for a stop. Holding such a
 ratio constant is enough to arrive (Srinivasan et al. 2000; Baird et al. 2013). Walked at an even stride from x₀ corners
 out to the foot, the landing point (§7) falls about 2/x₀ short of a half circle. The strides from the corner to the foot
@@ -7269,10 +7277,10 @@ B:
   to 52.4% from 1 up (SPX); across 32 globular clusters (175,368 members) the read held 66.6% to 69.3% at every
   fractional error above a half, its misses even (65.3% from 0.2 to 0.5 and 53.5% below 0.2, where the error of the
   cluster's own distance and the survey's small faults count), while the prior held 51.6%, 28.6% and 6.7% at fractional
-  errors of 1 to 2, 2 to 5 and past 5, short in all 27 clusters at 6 kpc or more (GCP). Huchra's 583 values of the
-  Hubble constant: median 68, inverse-variance mean 66.4, eight formal errors below, 25% of entries beyond 2σ (HMD). On
-  46 trials of G, the proton radius and the neutron lifetime the order interval holds 0.848 against a nominal 0.751, the
-  weighted mean 0.370, Birge-scaled 0.478, at 3.5 to 9.3 times the width (CCV).
+  errors of 1 to 2, 2 to 5 and past 5, short in all 26 clusters at 6 kpc or more (GCP). Huchra's 583 values of the
+  Hubble constant: median 68, inverse-variance mean 66.4 with one stray entry left out, eight formal errors below, 25%
+  of entries beyond 2σ (HMD). On 46 trials of G, the proton radius and the neutron lifetime the order interval holds
+  0.848 against a nominal 0.751, the weighted mean 0.370, Birge-scaled 0.478, at 3.5 to 9.3 times the width (CCV).
 - *The sample is contaminated.* A convergent point at 0.74° with a tenth field stars against least squares' 17.65°
   (CPV); on two dwarf spheroidals of four, those with about a tenth foreground, the quartiles 7% to 10% off and the
   likelihood 66% to 73% high, while on the two with 2 and 3 in a hundred the likelihood was nearer, and three
@@ -7286,9 +7294,9 @@ holding 0.722), DSV's clean members, OCB's six open clusters (the prior 73.9% to
 values known later, where the errors are not honest. The weighted mean is the nearer in 0.628. Its 1σ interval holds
 0.471 against a nominal 0.683, and the median's own 0.599 against 0.821, short by as much; that the median would hold
 where the mean fails was predicted, and killed. GCP and OCB are the cleanest pair: the read held 67% to 71% in halo and
-disc alike, while the prior ran from 7% to 79% by where its length lay. Each win is classical in theory (Neyman, Huber,
-Boscovich); the series' part is that the three conditions follow from one thing, the K relation space against the N
-relation space.
+disc alike, while at fractional errors of 2 to 5 the prior held 29% and 74%, by where its length lay. Each win is
+classical in theory (Neyman, Huber, Boscovich); the series' part is that the three conditions follow from one thing, the
+K relation space against the N relation space.
 
 **What stays a reading.** What sets K for a thing (R1659): shot noise was reproduced (KMS, Fermi GBM, entropy within
 0.014 bits of the binomial's, K_eff = √(πen/2) to 0.71%), and a Fabry–Pérot cavity's finesse is K, transmission the
@@ -7484,8 +7492,9 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html` for §5; `any-centre.html` for §3;
-`plank.html` and `plate.html` for §5a; `coin-photo.html` for §9; `book-turns.html`, `globe-dots.html` and
-`find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html` for §15a; `two-dials.html` for §15b.
+`plank.html` and `plate.html` for §5a; `tree-sights.html` and `coin-photo.html` for §9; `book-turns.html`,
+`globe-dots.html` and `find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html` for §15a;
+`two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
