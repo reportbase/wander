@@ -2879,11 +2879,11 @@ open; no mechanism is proposed (R1671).
 ## 5. The cycle
 
 The section goes in six parts: the cycle, a bit and the relation space it implies, and how the next read is taken from
-what is kept; the handover worked out, its arithmetic, and the law that it leaves unchanged; the ring its K places make,
-and what whole numbers take; what closes when there are three members, and which way round a read runs, which is carried
-and never made; how the ring and the map follow from the single vantage and the two things put in with it; and the cycle
-closed, run on a page. What sets the next read is the write, and that is put in. A mechanism that drives the thumb, and
-so does not set the next read, has a section of its own (§5a).
+what is kept; the handover worked out, its arithmetic, and the law that it leaves unchanged; the ring the write's K
+places make, and what whole numbers take; what closes when there are three members, and which way round a read runs,
+which is carried and never made; how the ring and the map follow from the single vantage and the two things put in with
+it; and the cycle closed, run on a page. What sets the next read is the write, and that is put in. A mechanism that
+drives the thumb, and so does not set the next read, has a section of its own (§5a).
 
 The passages on the write give its rule, worked out, in this order. "What the next read is", "How much of the record is
 enough" and "The loss is the steps still to come" say what the next read needs and what further reads bring. "K from
@@ -2940,7 +2940,7 @@ left. So a further read is not held to one bit: with places half as wide as the 
 a thing that holds still ("K from home's last step", below).
 
 *By the handover* (its arithmetic is in "The handover", below). The last kept place is laid over the whole again, as a
-minute hand lays each hour over the whole dial, and every read leaves log₂ K bits. Moves keep how near two places are
+minute hand lays each hour over the whole dial, and every write keeps log₂ K bits. Moves keep how near two places are
 (R1826), and this takes two ends one step apart to two that lie across, so it is no move. It keeps the even weight and
 not mixture, and nothing keeps both. So where a passage uses it as the cycle of a place that is held, it is put in.
 
@@ -3168,12 +3168,12 @@ not, the loss is between M/108 and M/12, and where they have a mean of zero and 
 between M/72 and M/24 (exact, for moves small beside the ring and K not made whole). With K the least whole number
 that is large enough it is never over M/12, for moves of any size (exact).
 
-*Home can be farther off than the loss.* The loss is what a read misses of a thing as likely anywhere in its place.
+*Home can be farther off than the loss.* The loss is what a write misses of a thing as likely anywhere in its place.
 Where a few moves are much larger than the rest home is off, after a read, by more. Let a thing jump by J, once, and
-then rest. The step was J, so by the first count the next places are J wide and home is the edge between two. Home
-goes to the middle of one of them, J/2 off the thing, though it had stood on it, and then is J/4 off, and J/8. So for
-a thing that rests for long home's own misses come to M/3 and the losses to M/9, a third as much. By the half home is
-off by J/4, J/16 and J/64, and the two come to M/15 and 11/480 of M (all exact).
+then rest. The step was J, so by the first count the next places are J wide and home is the edge between two. Home goes
+to the middle of one of them, J/2 off the thing, though it had stood on it, and then is J/4 off, and J/8. So for a thing
+that rests for long home's own misses come to M/3 and the losses to M/9, a third as much. By the half home is off by
+J/4, J/16 and J/64, and the two come to M/15 and 11/480 of M (all exact).
 
 *What the half costs.* Its loss, smaller than the first count's (above), is wholly paid for in bits, and for a thing
 that moves other widths do better for the same bits (the table, below). With only four places on each side of home a
@@ -3307,11 +3307,11 @@ moves, a quarter for a steady one, and twice for a strict to and fro. That was n
 count against it. Other shares were not tried, and nothing in the world was found that does this or looked for
 (`runs/one-write-most/check.py`; `plans/one-write-most.md`).
 
-**An answer that leans** (R1848). A grain of dust (§15a) and a photon (§15) both only lean to an answer. So what in
-this paper needs a *sharp* one, the place the thing is in kept for certain? Not the read. A third possible and K
-places alike speak of places and moves, and not of what is kept. So the density, the nexus and the rest stand, so long
-as the lean is alike at every place. A read still leaves which of its K places was kept, log₂ K bits. Less of that is
-news of the thing: by one photon's law, a² against b², 0.44 of a bit in place of one.
+**An answer that leans** (R1848). A grain of dust (§15a) and a photon (§15) both only lean to an answer. So what in this
+paper needs a *sharp* one, the place the thing is in kept for certain? Not the read. A third possible and K places alike
+speak of places and moves, and not of what is kept. So the density, the nexus and the rest stand, so long as the lean is
+alike at every place. A write still keeps which of its K places, log₂ K bits (R1955). Less of that is news of the thing:
+by one photon's law, a² against b², 0.44 of a bit in place of one.
 
 *Nor a cycle on a thing that moves.* At K = 2, let g(d) be how much more often the answer is toward the thing than away
 from it, d being how far off it is: 1 if sharp, less if it leans. The spread of the thing's moves is σ, no way preferred
@@ -3928,8 +3928,8 @@ None of the three is one more thing put in.
 *The mark is home.* Every read has one, and any place can be home (R1824), which place being only a naming (R1786).
 Counted by the turns, one mark is had with nothing named: the turn that moves nothing.
 
-*Same or different is the read's.* Its K places are different places, K steps come to another and K more come home,
-the same again. The arithmetic asks no more than whether a ring is at its join (R1705).
+*Same or different is the write's* (R1955). Its K places are different places, K steps come to another and K more come
+home, the same again. The arithmetic asks no more than whether a ring is at its join (R1705).
 
 *Divisibility needs no row.* From one home, every place of a ring of k is a place of a ring of n exactly where k divides
 n. So a prime is a ring of two places or more with no shorter ring inside it but home, and the common measure of two is
@@ -4297,7 +4297,7 @@ thumb's own jitter not at all where both readings share it.
 
 *What is left to choose.* How a hold is weighed against a miss, and relation space cannot say. The stage is continuous
 and the K slots are discrete, two different things, and relation space makes no test of one against the other (Tom:
-"geometry can't do any tests or logic itself."). How much a read of K slots misses is fixed by K; whether that is too
+"geometry can't do any tests or logic itself."). How much a write of K slots misses is fixed by K; whether that is too
 much is nothing relation space can tell (§4; R1810). A hold or a miss is a test, so it is physical space's to make, and
 in the run the script makes it in physical space's place. Counted the same, no number is put in, and K rests where half
 the kept slots miss. A miss counted nine times a hold takes K down to a fifth. The thumb's 1 is no support for counting
@@ -4353,8 +4353,8 @@ size: a completed shape held whole, both sizes and N known (R1578), and one coun
 ("One look, and once round" below; R1607).
 
 **The nexus, to each vantage** (R1894). The relation space is uniform: no place in it is preferred, and any place can be
-home with its K places alike (§2; R1824). Uniform is said of that, and not of how its weight lies along the chord or a
-line (§1, "Laid straight").
+home, a write's K places alike from it (§2; R1824; R1955). Uniform is said of that, and not of how its weight lies along
+the chord or a line (§1, "Laid straight").
 
 - The **single vantage** gives it a preferred place, and the first one is home, the way it faces. What lies across comes
   with home, and so does the nexus, half way between them. With home elsewhere the nexus is elsewhere: home at a slope
@@ -4393,12 +4393,12 @@ searched.)
 
 **By its curve, or by its coming home.** In the dual vantage the curve has a size, one over the radius, which no count
 makes smaller, and the circle closes because its bends add up to a whole turn. In the single vantage the curve has no
-size, and a read shows none of it: its K places are given at once, alike from the vantage, their ring closed by the join
-(§3; R1704, R1830). The curve is shown only by places kept, a record of writes. Laid one at a time, four kept edges show
-less of it the larger K is, yet the last place still lands on the first. The dual vantage knows the circle by its curve,
-declared. A record knows the ring by its coming home, and that shows plainly at any K. Four edges held exactly tell a
-record the ring and its K too (§3, "The stretch tells K"), but they have to be held the more finely the larger K is. A
-read has the ring whole and tells neither.
+size, and a read shows none of it: it presents the density, and a write's K places are given on it at once, alike from
+the vantage, their ring closed by the join (R1955) (§3; R1704, R1830). The curve is shown only by places kept, a record
+of writes. Laid one at a time, four kept edges show less of it the larger K is, yet the last place still lands on the
+first. The dual vantage knows the circle by its curve, declared. A record knows the ring by its coming home, and that
+shows plainly at any K. Four edges held exactly tell a record the ring and its K too (§3, "The stretch tells K"), but
+they have to be held the more finely the larger K is. A read has the ring whole and tells neither.
 
 Three marks on the circle, with their lengths, give the dual vantage its one over the radius at any count, and as right
 as the length it declared. The single vantage has no lengths, so a record of its places takes four edges, and what they
@@ -4425,7 +4425,7 @@ relation space's total from home to the horizon (R1603), always from above: by 2
 K = 32, and for a fine read by π²/(12K²), the same as the quantization loss (§3) and as what four edges show (above).
 The three are different things and part where K is small. K t is a quarter of the way round a polygon of 2K sides drawn
 outside the circle (§15b, "Archimedes' polygons are the calibration"). A quarter of the way round the one of 2K sides
-drawn inside is K sin(π/2K), less than π/2, and that over π/2, squared, is what a read of K keeps, one less the
+drawn inside is K sin(π/2K), less than π/2, and that over π/2, squared, is what a write of K keeps, one less the
 quantization loss, at every K. So the swelling taken out counts more than the circle and the polygon inside less, one
 from each side. Adding round is a record's, as coming home is, and π/2 is reached only as a total, at no K (R1607,
 R1814). The polygons are Archimedes', the inside one Viète's (R1853). The inside one's ratio, squared, is what is kept
@@ -7040,9 +7040,9 @@ turned to mud.
 that does not move it. By the push above the places a hold cannot tell apart are alike wherever home stands, 2K of them
 right round, with K about π/2 times the greatest push over the hold. This K is a limit on how fine, and not a K found
 (R1811): only the knocks stop the hold from being as small as you like. So where home stands, taken by itself, tells
-log₂ 2K bits at most, what one read of K places leaves right round (R1821), and waiting tells no more. It is somewhat
-less, since a thing just across gives no push either, and home cannot tell it from a thing at home: from a start
-anywhere, 1.2 bits for 2 at K = 2 and 3.7 for 4 at K = 8 (computed; `runs/section-15a-cold/check.py`).
+log₂ 2K bits at most, what one write of K places keeps right round (R1821; R1955), and waiting tells no more. It is
+somewhat less, since a thing just across gives no push either, and home cannot tell it from a thing at home: from a
+start anywhere, 1.2 bits for 2 at K = 2 and 3.7 for 4 at K = 8 (computed; `runs/section-15a-cold/check.py`).
 
 *What is kept so.* Home gets there without a jump, and where it stands is one of K only when told against another ring.
 So this is not §5's cycle, which keeps one place of the K at each read. Held by friction, home goes again once the thing
