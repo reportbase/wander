@@ -2489,6 +2489,12 @@ vantage, each with its own home, and a named tie. §5's "Another thing's leaving
 follow two things apart (argued), dropping "Nothing else is put in"; §10's "Another thing beside it", the Closing's two
 items, the state page, C5.88 and C10.18 follow. No figure changes. `plans/two-things.md`.*
 
+*28 December 2026, and after that: §1, read cold, has 14 repairs (Tom: "yes, make the 14 repairs to section 1";
+`plans/section-1-cold.md`). There is no circle because a loop closed without the join runs past the horizon, which the
+read's ring does not; the relation space's weight has a total, and π with it, by completion alone; a swing's a² + b²
+is 1 at every time; a beam's reading is a − b and its tilt the sign of it; and what explains the humidity's shortfall
+is said to have missed at 80 minutes. C1.2, C1.3 and C1.11 follow. No result falls and no premise is moved.*
+
 *28 December 2026, the same day: `in-step.html` for §15a's "What a record is told from", C5.79 (Tom, after Wedges round
 a post: "build the next demo"). §15a gains a paragraph on beads tied and shaken, with ties to the sides a tenth as
 strong, and the claim has one more check, `runs/in-step/step.py`. No ruling is made and no premise is moved.*
