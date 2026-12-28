@@ -2539,6 +2539,12 @@ for bakers fold"). §5 gains a paragraph on dough folded and taken back by its l
 stands to the handover, and the claim has one more check, `runs/bakers-fold/fold.py`. No ruling is made and no premise
 is moved.*
 
+*28 December 2026, after that: §10 gains "The fisheye is the curve on one read" (Tom: "yes. the fish eye could care less
+about the boxes that are laid on top of it."; R1937; `plans/mutual-curve.md`): along any read through home the curve of
+three members is the read's weight, so the fisheye is that curve on one read, the same from every home and at every K,
+and of the three bends only the turn's has every two reads crossing. C10.19 is added. No premise is moved and the first
+page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

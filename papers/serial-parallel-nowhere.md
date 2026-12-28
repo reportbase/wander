@@ -10645,6 +10645,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1937** (28 Dec 2026; Tom: "there is something deeper going on, like the relation spaces Inherent curviture"; "three
+  things in a b c in a relation space have a mutual curve. seems like the fisheye is related to that somehow"; asked
+  whether to rule and record the wording: "yes. the fish eye could care less about the boxes that are laid on top of
+  it."). **The fisheye is the curve of three members laid on one read: along any read through home the curve's length is
+  dt/(1 + t²), the read's weight, and it is the same from every home because the curve is the same at every place. It
+  asks nothing of the places laid on it: the curve is the same at every K, and how much one place shows is the place's
+  width. A read alone has no curve.** Of the bends +1, 0 and −1 only +1 has every two reads crossing (R1827). Computed
+  exactly; P2 of the plan failed as written (its move left c unscaled), and `move.py`, written after the run, takes the
+  pair of length one. Most of the run reproduces CRV (R1690 to R1692); new are the curve along a read and the crossing
+  comparison. Classical pieces; the reading is the series'. `plans/mutual-curve.md`, `runs/mutual-curve/`; §10, C10.19.
 - **R1936** (28 Dec 2026; Tom, asked whether to make the 29 repairs to section 2 and record the new wording of the six
   things held, with the missing ones added: "yes, make the repairs and record the new wording"). **Three things more
   are held, beside the six, because the reasons in §2 use them: each place of a read has a next one, to either side;

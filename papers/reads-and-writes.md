@@ -5129,6 +5129,21 @@ points, not the route's. A leftover past a quarter turn is kept as the pair, not
 slope where only the pair keeps it). A reproduction of Helmholtz–Lie, Beltrami and Gauss–Bonnet; the reading, the
 curve the relation's, is the series'.
 
+**The fisheye is the curve on one read** (MCV, R1937). One read alone has no curve: a line has none of its own, and its
+weight, dt/(1 + t²), is by itself only a way to count along it. The curve is three members'. Laid on any read through
+home, the curve above is dt/(1 + t²), the read's own weight, whose K shares are the places widening out to the horizon;
+so the fisheye (§3, "K is when the fisheye stops mattering") is what that curve leaves on one read. It asks nothing of
+the places laid on it: the curve is the same at every K, and how much of it one place shows is that place's width, never
+the curve's (R1870). It is the same from every home because the curve is the same at every place: a composition by a
+pair of length one keeps the curve, and on the read it is s ⊕ e. With the bend the other way the same steps give dt/(1 −
+t²), and flat, dt. Only the turn's has every two reads crossing (R1827): bent the other way, about a third of pairs
+never meet inside its edge, and flat, parallel ones never meet. At the far end the fisheye's last place has no end, and
+the read whose home is the horizon, s ↦ −1/s, keeps the weight: home and the horizon are each the other's horizon, and K
+steps further come home (`plans/horizon-home.md`). **Computed** exactly at the three bends
+(`runs/mutual-curve/check.py`; its move as first written left c unscaled and failed; `move.py`, written after the run,
+takes the pair of length one). The pieces are classical (Beltrami 1865, Klein 1871); the reading, the fisheye the
+curve's trace on one read, is the series'.
+
 ## 11. Which numbers belong to whom
 
 Each number is given to the vantage that can have it: rates and tangent addition to read geometry, angles, π and e to
