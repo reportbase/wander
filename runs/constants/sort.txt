@@ -1,0 +1,407 @@
+355 entries, every one given back by its formula; the farthest off by 1.0 of its printed uncertainty: hertz-inverse meter relationship
+units printed and units worked out differ in: none
+
+1. DOES ITS NUMBER TURN ON THE UNITS
+   a thing's     170
+   pure number    93
+   a join         82
+   agreed          6
+   e alone         4
+   joins with e in them and no thing named: 38
+   pure, with an agreed amount inside: ['Sackur-Tetrode constant (1 K, 100 kPa)', 'Sackur-Tetrode constant (1 K, 101.325 kPa)']
+   one number printed twice, once with a unit and once with none: 7, as [('alpha particle mass in u', 'u'), ('alpha particle relative atomic mass', '')]
+
+2. DOES IT CARRY A PI (with h)
+   none                                                  288
+   round                                                  61
+   directions                                              2
+   bell                                                    2
+   directions and sum over all frequencies                 1
+   directions and round                                    1
+   of pure number: 2 of 93
+   of a thing's: 49 of 170
+   of a join: 16 of 82
+   of e alone: 0 of 4
+   of agreed: 0 of 6
+   with a pi left when the round and the directions are taken out (the strict break):
+      Sackur-Tetrode constant (1 K, 100 kPa) {'bell': '3/2'}
+      Sackur-Tetrode constant (1 K, 101.325 kPa) {'bell': '3/2'}
+      Stefan-Boltzmann constant {'directions': '1', 'sum over all frequencies': '4'}
+
+3. IN ROUNDS OR IN RADIANS: the power of pi with h, and with h-bar, a mass, the Rydberg constant and the fine-structure constant being given
+   none with h, some with h-bar: 55; some with h, none with h-bar: 53; some with both: 14; none with either: 233
+   some with both: Bohr magneton in Hz/T -1, -1; Bohr magneton in inverse meter per tesla -1, -1; electron gyromag. ratio in MHz/T -1, -1; first radiation constant 1, 2; neutron gyromag. ratio in MHz/T -1, -1; nuclear magneton in inverse meter per tesla -1, -1; nuclear magneton in MHz/T -1, -1; proton gyromag. ratio in MHz/T -1, -1; Sackur-Tetrode constant (1 K, 100 kPa) 3/2, -3/2; Sackur-Tetrode constant (1 K, 101.325 kPa) 3/2, -3/2; shielded helion gyromag. ratio in MHz/T -1, -1; shielded proton gyromag. ratio in MHz/T -1, -1; Stefan-Boltzmann constant 5, 2; Thomson cross section -1, 1
+
+4. ONE CONSTANT TWICE: the ratio, over pi
+   Planck constant / reduced Planck constant: 2.0000000012
+   Compton wavelength / reduced Compton wavelength: 2.0000000000
+   muon Compton wavelength / reduced muon Compton wavelength: 1.9999999994
+   neutron Compton wavelength / reduced neutron Compton wavelength: 2.0000000000
+   proton Compton wavelength / reduced proton Compton wavelength: 2.0000000000
+   tau Compton wavelength / reduced tau Compton wavelength: 1.9999982674
+   first radiation constant / first radiation constant for spectral radiance: 1.0000000003
+   electron gyromag. ratio / in cycles: 2.0000000000
+   neutron gyromag. ratio / in cycles: 2.0000000034
+   proton gyromag. ratio / in cycles: 2.0000000000
+   shielded helion gyromag. ratio / in cycles: 2.0000000000
+   shielded proton gyromag. ratio / in cycles: 2.0000000002
+
+5. THE NUMBER THAT IS 4 PI WITH NONE IN ITS FORMULA
+   vacuum mag. permeability / (4 pi 1e-7) - 1 = -1.32e-10, its uncertainty 1.6e-10
+
+EVERY ENTRY
+   alpha particle-electron mass ratio                           pure number  -
+   alpha particle mass                                          a thing's    -
+   alpha particle mass energy equivalent                        a thing's    -
+   alpha particle mass energy equivalent in MeV                 a thing's    -
+   alpha particle mass in u                                     a thing's    -
+   alpha particle molar mass                                    a thing's    -
+   alpha particle-proton mass ratio                             pure number  -
+   alpha particle relative atomic mass                          pure number  -
+   alpha particle rms charge radius                             a thing's    -
+   Angstrom star                                                a thing's    -
+   atomic mass constant                                         a thing's    -
+   atomic mass constant energy equivalent                       a thing's    -
+   atomic mass constant energy equivalent in MeV                a thing's    -
+   atomic mass unit-electron volt relationship                  a thing's    -
+   atomic mass unit-hartree relationship                        a thing's    -
+   atomic mass unit-hertz relationship                          a thing's    -
+   atomic mass unit-inverse meter relationship                  a thing's    -
+   atomic mass unit-joule relationship                          a thing's    -
+   atomic mass unit-kelvin relationship                         a thing's    -
+   atomic mass unit-kilogram relationship                       a thing's    -
+   atomic unit of 1st hyperpolarizability                       a thing's    round -3
+   atomic unit of 2nd hyperpolarizability                       a thing's    round -4
+   atomic unit of action                                        a join       round -1
+   atomic unit of charge                                        e alone      -
+   atomic unit of charge density                                a thing's    round 3
+   atomic unit of current                                       a thing's    round 1
+   atomic unit of electric dipole mom.                          a thing's    round -1
+   atomic unit of electric field                                a thing's    round 1
+   atomic unit of electric field gradient                       a thing's    round 2
+   atomic unit of electric polarizability                       a thing's    round -2
+   atomic unit of electric potential                            a thing's    -
+   atomic unit of electric quadrupole mom.                      a thing's    round -2
+   atomic unit of energy                                        a thing's    -
+   atomic unit of force                                         a thing's    round 1
+   atomic unit of length                                        a thing's    round -1
+   atomic unit of mag. dipole mom.                              a thing's    round -1
+   atomic unit of mag. flux density                             a thing's    round 1
+   atomic unit of magnetizability                               a thing's    round -2
+   atomic unit of mass                                          a thing's    -
+   atomic unit of momentum                                      a thing's    -
+   atomic unit of permittivity                                  a join       directions 1
+   atomic unit of time                                          a thing's    round -1
+   atomic unit of velocity                                      a join       -
+   Avogadro constant                                            a join       -
+   Bohr magneton                                                a thing's    round -1
+   Bohr magneton in eV/T                                        a thing's    round -1
+   Bohr magneton in Hz/T                                        a thing's    round -1
+   Bohr magneton in inverse meter per tesla                     a thing's    round -1
+   Bohr magneton in K/T                                         a thing's    round -1
+   Bohr radius                                                  a thing's    round -1
+   Boltzmann constant                                           a join       -
+   Boltzmann constant in eV/K                                   a join       -
+   Boltzmann constant in Hz/K                                   a join       -
+   Boltzmann constant in inverse meter per kelvin               a join       -
+   characteristic impedance of vacuum                           a join       -
+   classical electron radius                                    a thing's    round -1
+   Compton wavelength                                           a thing's    -
+   conductance quantum                                          a join       -
+   conventional value of ampere-90                              a join       -
+   conventional value of coulomb-90                             a join       -
+   conventional value of farad-90                               a join       -
+   conventional value of henry-90                               a join       -
+   conventional value of Josephson constant                     agreed       -
+   conventional value of ohm-90                                 a join       -
+   conventional value of volt-90                                a join       -
+   conventional value of von Klitzing constant                  agreed       -
+   conventional value of watt-90                                a join       -
+   Copper x unit                                                a thing's    -
+   deuteron-electron mag. mom. ratio                            pure number  -
+   deuteron-electron mass ratio                                 pure number  -
+   deuteron g factor                                            pure number  -
+   deuteron mag. mom.                                           a thing's    round -1
+   deuteron mag. mom. to Bohr magneton ratio                    pure number  -
+   deuteron mag. mom. to nuclear magneton ratio                 pure number  -
+   deuteron mass                                                a thing's    -
+   deuteron mass energy equivalent                              a thing's    -
+   deuteron mass energy equivalent in MeV                       a thing's    -
+   deuteron mass in u                                           a thing's    -
+   deuteron molar mass                                          a thing's    -
+   deuteron-neutron mag. mom. ratio                             pure number  -
+   deuteron-proton mag. mom. ratio                              pure number  -
+   deuteron-proton mass ratio                                   pure number  -
+   deuteron relative atomic mass                                pure number  -
+   deuteron rms charge radius                                   a thing's    -
+   electron charge to mass quotient                             a thing's    -
+   electron-deuteron mag. mom. ratio                            pure number  -
+   electron-deuteron mass ratio                                 pure number  -
+   electron g factor                                            pure number  -
+   electron gyromag. ratio                                      a thing's    -
+   electron gyromag. ratio in MHz/T                             a thing's    round -1
+   electron-helion mass ratio                                   pure number  -
+   electron mag. mom.                                           a thing's    round -1
+   electron mag. mom. anomaly                                   pure number  -
+   electron mag. mom. to Bohr magneton ratio                    pure number  -
+   electron mag. mom. to nuclear magneton ratio                 pure number  -
+   electron mass                                                a thing's    -
+   electron mass energy equivalent                              a thing's    -
+   electron mass energy equivalent in MeV                       a thing's    -
+   electron mass in u                                           a thing's    -
+   electron molar mass                                          a thing's    -
+   electron-muon mag. mom. ratio                                pure number  -
+   electron-muon mass ratio                                     pure number  -
+   electron-neutron mag. mom. ratio                             pure number  -
+   electron-neutron mass ratio                                  pure number  -
+   electron-proton mag. mom. ratio                              pure number  -
+   electron-proton mass ratio                                   pure number  -
+   electron relative atomic mass                                pure number  -
+   electron-tau mass ratio                                      pure number  -
+   electron to alpha particle mass ratio                        pure number  -
+   electron to shielded helion mag. mom. ratio                  pure number  -
+   electron to shielded proton mag. mom. ratio                  pure number  -
+   electron-triton mass ratio                                   pure number  -
+   electron volt                                                a join       -
+   electron volt-atomic mass unit relationship                  a thing's    -
+   electron volt-hartree relationship                           a thing's    -
+   electron volt-hertz relationship                             a join       -
+   electron volt-inverse meter relationship                     a join       -
+   electron volt-joule relationship                             e alone      -
+   electron volt-kelvin relationship                            a join       -
+   electron volt-kilogram relationship                          a join       -
+   elementary charge                                            e alone      -
+   elementary charge over h-bar                                 a join       round 1
+   Faraday constant                                             a join       -
+   Fermi coupling constant                                      a thing's    -
+   fine-structure constant                                      pure number  -
+   first radiation constant                                     a join       directions 1
+   first radiation constant for spectral radiance               a join       -
+   hartree-atomic mass unit relationship                        a thing's    -
+   hartree-electron volt relationship                           a thing's    -
+   Hartree energy                                               a thing's    -
+   Hartree energy in eV                                         a thing's    -
+   hartree-hertz relationship                                   a thing's    -
+   hartree-inverse meter relationship                           a thing's    -
+   hartree-joule relationship                                   a thing's    -
+   hartree-kelvin relationship                                  a thing's    -
+   hartree-kilogram relationship                                a thing's    -
+   helion-electron mass ratio                                   pure number  -
+   helion g factor                                              pure number  -
+   helion mag. mom.                                             a thing's    round -1
+   helion mag. mom. to Bohr magneton ratio                      pure number  -
+   helion mag. mom. to nuclear magneton ratio                   pure number  -
+   helion mass                                                  a thing's    -
+   helion mass energy equivalent                                a thing's    -
+   helion mass energy equivalent in MeV                         a thing's    -
+   helion mass in u                                             a thing's    -
+   helion molar mass                                            a thing's    -
+   helion-proton mass ratio                                     pure number  -
+   helion relative atomic mass                                  pure number  -
+   helion shielding shift                                       pure number  -
+   hertz-atomic mass unit relationship                          a thing's    -
+   hertz-electron volt relationship                             a join       -
+   hertz-hartree relationship                                   a thing's    -
+   hertz-inverse meter relationship                             a join       -
+   hertz-joule relationship                                     a join       -
+   hertz-kelvin relationship                                    a join       -
+   hertz-kilogram relationship                                  a join       -
+   hyperfine transition frequency of Cs-133                     a thing's    -
+   inverse fine-structure constant                              pure number  -
+   inverse meter-atomic mass unit relationship                  a thing's    -
+   inverse meter-electron volt relationship                     a join       -
+   inverse meter-hartree relationship                           a thing's    -
+   inverse meter-hertz relationship                             a join       -
+   inverse meter-joule relationship                             a join       -
+   inverse meter-kelvin relationship                            a join       -
+   inverse meter-kilogram relationship                          a join       -
+   inverse of conductance quantum                               a join       -
+   Josephson constant                                           a join       -
+   joule-atomic mass unit relationship                          a thing's    -
+   joule-electron volt relationship                             e alone      -
+   joule-hartree relationship                                   a thing's    -
+   joule-hertz relationship                                     a join       -
+   joule-inverse meter relationship                             a join       -
+   joule-kelvin relationship                                    a join       -
+   joule-kilogram relationship                                  a join       -
+   kelvin-atomic mass unit relationship                         a thing's    -
+   kelvin-electron volt relationship                            a join       -
+   kelvin-hartree relationship                                  a thing's    -
+   kelvin-hertz relationship                                    a join       -
+   kelvin-inverse meter relationship                            a join       -
+   kelvin-joule relationship                                    a join       -
+   kelvin-kilogram relationship                                 a join       -
+   kilogram-atomic mass unit relationship                       a thing's    -
+   kilogram-electron volt relationship                          a join       -
+   kilogram-hartree relationship                                a thing's    -
+   kilogram-hertz relationship                                  a join       -
+   kilogram-inverse meter relationship                          a join       -
+   kilogram-joule relationship                                  a join       -
+   kilogram-kelvin relationship                                 a join       -
+   lattice parameter of silicon                                 a thing's    -
+   lattice spacing of ideal Si (220)                            a thing's    -
+   Loschmidt constant (273.15 K, 100 kPa)                       a join       -
+   Loschmidt constant (273.15 K, 101.325 kPa)                   a join       -
+   luminous efficacy                                            agreed       -
+   mag. flux quantum                                            a join       -
+   molar gas constant                                           a join       -
+   molar mass constant                                          a thing's    -
+   molar mass of carbon-12                                      a thing's    -
+   molar Planck constant                                        a join       -
+   molar volume of ideal gas (273.15 K, 100 kPa)                a join       -
+   molar volume of ideal gas (273.15 K, 101.325 kPa)            a join       -
+   molar volume of silicon                                      a thing's    -
+   Molybdenum x unit                                            a thing's    -
+   muon Compton wavelength                                      a thing's    -
+   muon-electron mass ratio                                     pure number  -
+   muon g factor                                                pure number  -
+   muon mag. mom.                                               a thing's    round -1
+   muon mag. mom. anomaly                                       pure number  -
+   muon mag. mom. to Bohr magneton ratio                        pure number  -
+   muon mag. mom. to nuclear magneton ratio                     pure number  -
+   muon mass                                                    a thing's    -
+   muon mass energy equivalent                                  a thing's    -
+   muon mass energy equivalent in MeV                           a thing's    -
+   muon mass in u                                               a thing's    -
+   muon molar mass                                              a thing's    -
+   muon-neutron mass ratio                                      pure number  -
+   muon-proton mag. mom. ratio                                  pure number  -
+   muon-proton mass ratio                                       pure number  -
+   muon-tau mass ratio                                          pure number  -
+   natural unit of action                                       a join       round -1
+   natural unit of action in eV s                               a join       round -1
+   natural unit of energy                                       a thing's    -
+   natural unit of energy in MeV                                a thing's    -
+   natural unit of length                                       a thing's    round -1
+   natural unit of mass                                         a thing's    -
+   natural unit of momentum                                     a thing's    -
+   natural unit of momentum in MeV/c                            a thing's    -
+   natural unit of time                                         a thing's    round -1
+   natural unit of velocity                                     a join       -
+   neutron Compton wavelength                                   a thing's    -
+   neutron-electron mag. mom. ratio                             pure number  -
+   neutron-electron mass ratio                                  pure number  -
+   neutron g factor                                             pure number  -
+   neutron gyromag. ratio                                       a thing's    -
+   neutron gyromag. ratio in MHz/T                              a thing's    round -1
+   neutron mag. mom.                                            a thing's    round -1
+   neutron mag. mom. to Bohr magneton ratio                     pure number  -
+   neutron mag. mom. to nuclear magneton ratio                  pure number  -
+   neutron mass                                                 a thing's    -
+   neutron mass energy equivalent                               a thing's    -
+   neutron mass energy equivalent in MeV                        a thing's    -
+   neutron mass in u                                            a thing's    -
+   neutron molar mass                                           a thing's    -
+   neutron-muon mass ratio                                      pure number  -
+   neutron-proton mag. mom. ratio                               pure number  -
+   neutron-proton mass difference                               a thing's    -
+   neutron-proton mass difference energy equivalent             a thing's    -
+   neutron-proton mass difference energy equivalent in MeV      a thing's    -
+   neutron-proton mass difference in u                          a thing's    -
+   neutron-proton mass ratio                                    pure number  -
+   neutron relative atomic mass                                 pure number  -
+   neutron-tau mass ratio                                       pure number  -
+   neutron to shielded proton mag. mom. ratio                   pure number  -
+   Newtonian constant of gravitation                            a join       -
+   Newtonian constant of gravitation over h-bar c               a join       round 1
+   nuclear magneton                                             a thing's    round -1
+   nuclear magneton in eV/T                                     a thing's    round -1
+   nuclear magneton in inverse meter per tesla                  a thing's    round -1
+   nuclear magneton in K/T                                      a thing's    round -1
+   nuclear magneton in MHz/T                                    a thing's    round -1
+   Planck constant                                              a join       -
+   Planck constant in eV/Hz                                     a join       -
+   Planck length                                                a join       round -1/2
+   Planck mass                                                  a join       round -1/2
+   Planck mass energy equivalent in GeV                         a join       round -1/2
+   Planck temperature                                           a join       round -1/2
+   Planck time                                                  a join       round -1/2
+   proton charge to mass quotient                               a thing's    -
+   proton Compton wavelength                                    a thing's    -
+   proton-electron mass ratio                                   pure number  -
+   proton g factor                                              pure number  -
+   proton gyromag. ratio                                        a thing's    -
+   proton gyromag. ratio in MHz/T                               a thing's    round -1
+   proton mag. mom.                                             a thing's    round -1
+   proton mag. mom. to Bohr magneton ratio                      pure number  -
+   proton mag. mom. to nuclear magneton ratio                   pure number  -
+   proton mag. shielding correction                             pure number  -
+   proton mass                                                  a thing's    -
+   proton mass energy equivalent                                a thing's    -
+   proton mass energy equivalent in MeV                         a thing's    -
+   proton mass in u                                             a thing's    -
+   proton molar mass                                            a thing's    -
+   proton-muon mass ratio                                       pure number  -
+   proton-neutron mag. mom. ratio                               pure number  -
+   proton-neutron mass ratio                                    pure number  -
+   proton relative atomic mass                                  pure number  -
+   proton rms charge radius                                     a thing's    -
+   proton-tau mass ratio                                        pure number  -
+   quantum of circulation                                       a thing's    -
+   quantum of circulation times 2                               a thing's    -
+   reduced Compton wavelength                                   a thing's    round -1
+   reduced muon Compton wavelength                              a thing's    round -1
+   reduced neutron Compton wavelength                           a thing's    round -1
+   reduced Planck constant                                      a join       round -1
+   reduced Planck constant in eV s                              a join       round -1
+   reduced Planck constant times c in MeV fm                    a join       round -1
+   reduced proton Compton wavelength                            a thing's    round -1
+   reduced tau Compton wavelength                               a thing's    round -1
+   Rydberg constant                                             a thing's    -
+   Rydberg constant times c in Hz                               a thing's    -
+   Rydberg constant times hc in eV                              a thing's    -
+   Rydberg constant times hc in J                               a thing's    -
+   Sackur-Tetrode constant (1 K, 100 kPa)                       pure number  bell 3/2
+   Sackur-Tetrode constant (1 K, 101.325 kPa)                   pure number  bell 3/2
+   second radiation constant                                    a join       -
+   shielded helion gyromag. ratio                               a thing's    -
+   shielded helion gyromag. ratio in MHz/T                      a thing's    round -1
+   shielded helion mag. mom.                                    a thing's    round -1
+   shielded helion mag. mom. to Bohr magneton ratio             pure number  -
+   shielded helion mag. mom. to nuclear magneton ratio          pure number  -
+   shielded helion to proton mag. mom. ratio                    pure number  -
+   shielded helion to shielded proton mag. mom. ratio           pure number  -
+   shielded proton gyromag. ratio                               a thing's    -
+   shielded proton gyromag. ratio in MHz/T                      a thing's    round -1
+   shielded proton mag. mom.                                    a thing's    round -1
+   shielded proton mag. mom. to Bohr magneton ratio             pure number  -
+   shielded proton mag. mom. to nuclear magneton ratio          pure number  -
+   shielding difference of d and p in HD                        pure number  -
+   shielding difference of t and p in HT                        pure number  -
+   speed of light in vacuum                                     a join       -
+   standard acceleration of gravity                             agreed       -
+   standard atmosphere                                          agreed       -
+   standard-state pressure                                      agreed       -
+   Stefan-Boltzmann constant                                    a join       directions 1, sum over all frequencies 4
+   tau Compton wavelength                                       a thing's    -
+   tau-electron mass ratio                                      pure number  -
+   tau energy equivalent                                        a thing's    -
+   tau mass                                                     a thing's    -
+   tau mass energy equivalent                                   a thing's    -
+   tau mass in u                                                a thing's    -
+   tau molar mass                                               a thing's    -
+   tau-muon mass ratio                                          pure number  -
+   tau-neutron mass ratio                                       pure number  -
+   tau-proton mass ratio                                        pure number  -
+   Thomson cross section                                        a thing's    directions 1, round -2
+   triton-electron mass ratio                                   pure number  -
+   triton g factor                                              pure number  -
+   triton mag. mom.                                             a thing's    round -1
+   triton mag. mom. to Bohr magneton ratio                      pure number  -
+   triton mag. mom. to nuclear magneton ratio                   pure number  -
+   triton mass                                                  a thing's    -
+   triton mass energy equivalent                                a thing's    -
+   triton mass energy equivalent in MeV                         a thing's    -
+   triton mass in u                                             a thing's    -
+   triton molar mass                                            a thing's    -
+   triton-proton mass ratio                                     pure number  -
+   triton relative atomic mass                                  pure number  -
+   triton to proton mag. mom. ratio                             pure number  -
+   unified atomic mass unit                                     a thing's    -
+   vacuum electric permittivity                                 a join       -
+   vacuum mag. permeability                                     a join       -
+   von Klitzing constant                                        a join       -
+   weak mixing angle                                            pure number  -
+   Wien frequency displacement law constant                     a join       -
+   Wien wavelength displacement law constant                    a join       -
+   W to Z mass ratio                                            pure number  -
