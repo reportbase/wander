@@ -40,3 +40,26 @@ or shrinking by more than 0.8 from early to late, says one home does follow two 
 says the script is wrong, not the ruling.
 
 **What it would not say.** What in the world keeps one home or two; nor anything off the line or for things that move.
+
+## Results
+
+*Run 28 December 2026 (Tom: "yes", to running it), `runs/one-home/check.txt`, under a second.*
+
+| | Predicted | Found |
+| --- | --- | --- |
+| P1, median place, reads 1,000–2,000 | 0.5 to 1.5 g | 0.786 g at every g |
+| P2, median off, reads 1,000–2,000 | 0.1 to 0.4 g | 0.205 g |
+| P2, late over early (reads 100–200, 0.202 g) | 0.8 to 1.25 | 1.013 |
+| P3, the same at every g | to 10⁻⁹ | yes, at 1/64, 1 and 64 |
+| P4, two homes read in turn, after 30 reads each | under 3.1 × 10⁻⁴ g | 9.3 × 10⁻⁹ g at worst |
+| P4, one home on one thing, after 30 reads | under 3.1 × 10⁻⁴ g | 9.3 × 10⁻⁹ g at worst |
+| reported: reads telling their thing within 0.01 g | — | 0.020 |
+
+**Held:** all four. Nothing was killed.
+
+**So.** Read in turn between two still things a gap apart, one home by the first page's write keeps places about four
+fifths of the gap wide and leaves its thing about a fifth of the gap off at the median, as much after 2,000 reads as
+after 100. Two homes, one a thing, close in as on one thing, to about 2⁻²⁷ of the gap in 30 reads each. About one read
+in fifty tells its thing within a hundredth of the gap, after a short step, and the next crossing undoes it. This bears
+out R1933's argued step on a line with places even; off the line, and for things that move, it was not run. No R number
+is taken.
