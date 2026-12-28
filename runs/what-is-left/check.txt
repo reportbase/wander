@@ -1,0 +1,43 @@
+A. As the passages stand
+   a circle of 5 : one number, every K, no gap, cross, a third
+   those in it lean on each other:
+      one number <- every K
+      every K <- one number, cross, no gap, a third
+      no gap <- every K
+      cross <- one number
+      a third <- every K
+   outside it: reads close, one read, names, the Cauchy, a place kept, a next place, K finite, K 2 or more, middle, home moves, home stays, width
+B. With three leanings changed
+   circles: 0
+   step 1 : reads close, no gap, one read, a place kept, K 2 or more, home stays
+   step 2 : one number, a next place, middle
+   step 3 : every K, cross, K finite
+   step 4 : a third, home moves, K for three
+   step 5 : names, width
+   step 6 : the Cauchy
+C. What is at the bottom, and what loses its reason if it goes
+   how much : how a, b and c stand is how much there is of each to the others, nothing added (R1916)
+       12 of 18 : reads close, one number, every K, one read, cross, a third, names, the Cauchy, K finite, home moves, width, K for three
+   any home : any way they can stand can be home, by a move that keeps how much (R1916, R1918)
+       12 of 18 : reads close, one number, every K, one read, cross, a third, names, the Cauchy, K finite, home moves, width, K for three
+   b:c held : to hold b : c and let a run is a read (R1907)
+       5 of 18 : one read, cross, names, the Cauchy, K for three
+   can stand : a way to stand is what reads could tell of it, no less and no more (R1921)
+       11 of 18 : one number, every K, no gap, cross, a third, names, the Cauchy, K finite, home moves, width, K for three
+   no fourth : a, b and c are all the members (R1911)
+       4 of 18 : cross, names, the Cauchy, K for three
+   a thing : something stands at a place on the read (first page)
+       3 of 18 : middle, home moves, width
+   kept : at each read something is kept (R1929)
+       8 of 18 : a place kept, a next place, K finite, K 2 or more, middle, home moves, home stays, width
+   next : the next read is a read of what was kept (R1900, R1929)
+       1 of 18 : width
+   length : the 1 is a length (R1766)
+       0 of 18 : nothing here; it gives amounts
+D. Of the reasons for the read, those that go back to the write
+   K finite <- kept
+   K 2 or more <- kept
+E. A ring with steps too small to add up
+   K steps reach what lies across, for K = 2 to 200: True
+   the small step done 1,000 times is still short of a millionth of the round: True
+   the row from n small steps to 1/n of the round closes on none of 2106 places: True
