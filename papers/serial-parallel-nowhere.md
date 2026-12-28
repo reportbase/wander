@@ -10645,6 +10645,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1947** (28 Dec 2026; Tom, asked whether to record the result on the three things beside the six as a ruling and
+  change section 2: "yes, record the ruling and change section 2"). **Two things stand beside the six, and not three.
+  That near places have near b : c comes out once "no gap" is said of every place a read could keep, from any homes,
+  the places of b : c with a left to run among them. That each place has a next does not follow, and could be changed
+  for a read's places being alike. That a and b are different does not follow for a pair; with a third possible it
+  does, and it is the reason for a third, so one of the two is held.** Changes R1936; widens line 3 of R1935. Argued,
+  read by no mathematician; no premise saved; no new number (R1698). `plans/three-beside.md`; §2 "The two beside the
+  six"; C2.54, C2.55.
 - **R1946** (28 Dec 2026; Tom: "there is no join. in physical space, only in relational space."). **The join is in
   relation space only. It names where home and the horizon meet, and nothing in physical space is joined there.** What
   physical space has is things, and which places were kept; a thing's crossing of the join, as in a contact, is said

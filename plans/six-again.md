@@ -101,4 +101,4 @@ The cases stay as they are but for line 3, whose one case is the roots of sums o
 The two things said, the two that come out and the smaller points are in §2, with a sentence in §5. Another session's
 cold read (`plans/section-2-cold-2.md`) found three things that the reasons use and the six do not say: each place
 kept has a next to either side, near places have near b : c, and a and b are different. §2 names them beside the six;
-they are held too, beside the six (R1936). The first page keeps its words.
+they are held too, beside the six (R1936; two of them since R1947). The first page keeps its words.

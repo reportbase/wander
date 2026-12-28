@@ -1,10 +1,10 @@
 # The three beside the six
 
-*28 December 2026 (Claude; Tom, asked whether to test whether any of the three follows from the six: "yes, test whether
-any of the three follows"). R1936 holds three things beside the six: each place of a read has a next one to either side;
-joining makes no jump; and a and b are different, not two lots of one stuff. Whether any follows had not been tried.
-Exact mathematics and an argument, so no predictions were written. `runs/three-beside/check.py`, under a second. The
-paper is not changed. The wording at the end is offered and not ruled.*
+*28 December 2026 (Claude; Tom, asked whether to test whether any of the three follows from the six: "yes, test
+whether any of the three follows"). R1936 holds three things beside the six: each place of a read has a next one to
+either side; joining makes no jump; and a and b are different, not two lots of one stuff. Whether any follows had not
+been tried. Exact mathematics and an argument, so no predictions were written. `runs/three-beside/check.py`, under a
+second. The paper was changed with the ruling. The wording at the end was ruled the same day, as R1947.*
 
 **The answer.** As the six are worded, none of the three follows: each has a case with the six and not it. But one of
 them, that joining makes no jump, comes out once "no gap" is said of what a read of b : c keeps, and not only of places
@@ -88,7 +88,7 @@ is what the first page does.
 - Compactness from a closed subbase and planes with a nearness are classical. This use was not searched for.
 - No premise is saved and no number is new (R1698). The first page derives nothing from these reasons.
 
-## Offered, not ruled
+## Ruled (R1947)
 
 > Of the three things held beside the six (R1936), one comes out and two are swaps. *Joining makes no jump* comes out
 > once line 3 says "no gap" of every place a read could keep, from any homes, the places of b : c with a left to run
@@ -96,5 +96,8 @@ is what the first page does.
 > changed for a read's places being alike. *a and b are different* does not follow for a pair; with a third possible it
 > does, and it is the reason given for a third, so one of the two is held. Say "argued"; never that a premise is saved.
 
-If ruled, line 3 in §2 gets the clause, two things stand beside the six and not three, and "Why reads should cross
-without a jump" points to line 3. R1936, C2.54 and the state page follow. The first page keeps its words.
+Recorded 28 December 2026 (Tom, asked whether to record the result on the three things beside the six as a ruling and
+change section 2: "yes, record the ruling and change section 2"). Line 3 in §2 has the clause, two things stand beside
+the six, and "Why reads should cross without a jump" points there. C2.54, C2.55 and the state page follow. In the
+paper the first is said as *near places have near b : c*, so that joining is not taken for the join (R1946). The first
+page keeps its words.

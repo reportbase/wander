@@ -5,8 +5,8 @@ as the cube root of home's scale over the noise. It changes the noise hypothesis
 *`plans/three-beside.md`, `runs/three-beside/check.py` (28 Dec 2026, Tom, asked whether to test whether any of the three
 follows from the six: "yes, test whether any of the three follows"):* as the six are worded none of R1936's three follows, a
 case for each. Joining without a jump comes out if "no gap" is said of the places of b : c with a left to run, too. A next
-place can be changed for a read's places being alike, and a and b being different for a third being possible. A wording is
-offered and not ruled; the paper is unchanged.
+place can be changed for a read's places being alike, and a and b being different for a third being possible. Ruled the same
+day (R1947), and §2 changed.
 
 *`plans/six-again.md`, `runs/six-again/check.py` (28 Dec 2026, Tom, asked whether to give the reworded six to a new reader:
 "yes, give the reworded six to a new reader"):* the count holds. Two things are used and not said: as much of a at b as of b

@@ -2615,6 +2615,12 @@ page is as it was.*
 its own scale's level, the handover loses it, as R1854, R1857 and R1845 have it; the figures are distances, not the
 quantization loss. C4.50 names the moving case. No ruling. The first page is as it was.*
 
+*28 December 2026, after the join: §2 has "The two beside the six" (Tom: "yes, record the ruling and change section
+2"; R1947; `plans/three-beside.md`). That near places have near b : c is no longer held by itself: it comes of there
+being no gap, line 3 of the six now naming the places of b : c with a left to run. That each place has a next, and
+that a and b are different, are still held, and what each could be changed for is said. C2.54 is changed and C2.55
+added. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
