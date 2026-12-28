@@ -617,6 +617,12 @@ home between acts by a spin times the wait. Even waits give the fixed roll; wait
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
 
+*`plans/two-things.md`, is one cycle reading two things the place across in other words (28 Dec 2026, Tom: "yes"):* an
+argument, no run. Turning between the two is the place across, but one home cannot follow two things apart: its steps
+stay about the gap, so neither is told closer (from R1862, R1898; argued). So R1925 and R1931 put in two homes kept at
+one vantage, read in turn, and one tie between them: in R1925 when one is read, a leaving of the other; in R1931 one
+rule for both. "Two cycles at one vantage, tied" is the wording proposed.
+
 *`plans/across-pair.md`, `runs/across-pair/check.py`, does a still second thing tell a moving thing's rule for the place
 across (28 Dec 2026, Tom, asked whether to write the plan: "yes"):* one vantage reads two things by the first page's
 write in space, S still or drifting by 10⁻⁴ to 10⁻² thumbs an act and M moving as in `across-moving`, each with its own
