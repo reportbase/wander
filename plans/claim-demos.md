@@ -1211,3 +1211,28 @@ steps, upright after K and level again after 2K. Under +1 the two always cross, 
 ones never cross; bent the other way they miss inside the ring over a band of tips. Of R1827 and R1937, C10.19. In the
 chart +1 and flat differ only for level reads; that is the arithmetic. Checked: K = 6 at 0, 1 and 6 steps, three widths,
 light and dark, no errors and nothing off the side. It shows nothing of a read telling three at once.
+
+## 54. The toolbar's moves (`two-toolbars.html`, third panel)
+
+28 December. Tom, asked whether to picture the cycle's moves: "yes, picture the moves"; asked whether to rule and record
+it and build the panel: "rule and record, build the panel". §4 "The toolbar's moves", C4.50, R1943.
+
+**What it shows.** A still thing on a continuous line, read again and again by a bar of K + 1 even buttons, home at the
+middle edge, each button 1/n of the weight. After each read home goes to the kept button's middle, and then the next bar
+is laid at the same scale, or with the buttons next to home as wide as the step just taken, or over the kept button
+alone. Under it, how far home is from the thing, in halvings, read by read: flat after a few reads, falling one halving
+a read, or falling log₂ n a read until a double runs out.
+
+**What goes in.** The count (the screen's), the move, the thing.
+
+**What is taken away.** The scale's following the step: with it held the thing is told no further after a few reads
+(R1836).
+
+**What it does not show.** That a toolbar reads, that the scale is K (it stands in for K only near home), or that the
+handover's stretch is a move. A button centred at home, as the relation-space bar above has, gives a step of nothing, so
+the panel's bar is even.
+
+**Checked.** `runs/toolbar-moves/check.py`, the same rules, 2,000 things at counts 4 to 40: 0.00, 0.98 to 1.02 and log₂
+n bits a read. In the page's own code, a thing at 2.7 at the page's count: held flat at −4.0 halvings after 48 reads, as
+wide as the step at −43 after 41, handed over at −46 after 12. Every button by click, light and dark, windows of 1200
+and 390, with no errors and nothing off the side. Reduced motion, a real phone and `npm test` were not tried.

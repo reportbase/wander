@@ -1,0 +1,19 @@
+n =  4 held    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -1.0, -1.6, -1.9, -2.1, -2.1, -2.2, -2.3; bits a read 0.00
+n =  4 step    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -1.0, -2.1, -5.0, -8.0, -9.9, -19.7, -39.4; bits a read 0.98
+n =  4 handover: mean log2 |thing - home| after reads 1, 2, 5, 8: -1.0, -2.8, -8.8, -14.8; bits a read 1.96 (log2 n = 2.00)
+n =  6 held    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -1.5, -2.4, -2.8, -3.0, -3.1, -3.1, -3.2; bits a read 0.00
+n =  6 step    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -1.5, -2.4, -5.2, -8.3, -10.3, -20.4, -40.5; bits a read 1.01
+n =  6 handover: mean log2 |thing - home| after reads 1, 2, 5, 8: -1.5, -4.0, -11.7, -19.4; bits a read 2.56 (log2 n = 2.58)
+n = 10 held    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -2.2, -3.4, -3.9, -4.0, -4.0, -4.1, -4.1; bits a read 0.00
+n = 10 step    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -2.2, -2.1, -5.2, -8.3, -10.3, -20.3, -40.4; bits a read 1.00
+n = 10 handover: mean log2 |thing - home| after reads 1, 2, 5, 8: -2.2, -5.4, -15.4, -25.3; bits a read 3.30 (log2 n = 3.32)
+n = 16 held    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -2.8, -4.2, -4.6, -4.8, -4.8, -4.8, -4.8; bits a read 0.00
+n = 16 step    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -2.8, -1.8, -5.4, -8.4, -10.3, -20.4, -40.8; bits a read 1.02
+n = 16 handover: mean log2 |thing - home| after reads 1, 2, 5, 8: -2.8, -6.7, -18.8, -30.8; bits a read 4.00 (log2 n = 4.00)
+n = 22 held    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -3.3, -4.7, -5.2, -5.3, -5.3, -5.3, -5.3; bits a read 0.00
+n = 22 step    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -3.3, -1.6, -5.3, -8.4, -10.4, -20.4, -40.3; bits a read 1.00
+n = 22 handover: mean log2 |thing - home| after reads 1, 2, 5, 8: -3.3, -7.7, -21.1, -34.4; bits a read 4.45 (log2 n = 4.46)
+n = 40 held    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -4.1, -5.8, -6.0, -6.2, -6.2, -6.2, -6.3; bits a read 0.00
+n = 40 step    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -4.1, -1.4, -5.6, -8.4, -10.4, -20.4, -40.4; bits a read 1.00
+n = 40 handover: mean log2 |thing - home| after reads 1, 2, 5, 8: -4.1, -9.4, -25.4, -41.3; bits a read 5.32 (log2 n = 5.32)
+held: scale held gains nothing past the first reads; as wide as the step, one bit a read at every n; handed over, log2 n
