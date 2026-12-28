@@ -4551,6 +4551,14 @@ fractions, unmoved by place, turn and size; the outline is rebuilt exactly; walk
 pair; one pivot sees 72% of a letter U and 38% of a spiral, the chain all of both; a misread link shows as a gap at
 closure. Several checks are identities by construction. A square's unit disc lies 75% outside it, a star tip's 92%.
 
+*Round a shape* walks it (`round-a-shape.html`, `runs/round-a-shape/walk.py`). At each corner is kept the next side
+against the last, how far to turn and how many times as long, and no place, way faced or size. Lay the first side
+anywhere and the outline follows, exactly. The pairs of the last two corners tell nothing new: the last corner is had
+without them, and the way home from it is then given. Leave out a third and the last corner may be anywhere, and still
+the walk closes. So the two that are spare are what a slip shows by. One corner misread carries every later side round
+it, and the walk ends off its start by just what the slip carries the start through about that corner: the farther the
+corner from the start, the wider the gap (exact).
+
 **Irregular shapes are the split's worked example** (R1431, R1610). The read gives the stage: the median at each
 pivot's corner whatever the figure, and from one pivot every star-shaped outline reads alike (R1331). The write gives
 the shape: a moved pivot tells outlines apart, and the chain of moves is the outline (R1458). The shape is in how
@@ -7516,9 +7524,9 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` for §5;
-`any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `tree-sights.html` and `coin-photo.html` for §9;
-`book-turns.html`, `globe-dots.html` and `find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html`
-for §15a; `two-dials.html` for §15b.
+`any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `tree-sights.html`, `round-a-shape.html` and
+`coin-photo.html` for §9; `book-turns.html`, `globe-dots.html` and `find-star.html` for §10; `tune-by-order.html` for
+§11; `running-guess.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

@@ -72,6 +72,7 @@ concepts of the papers."):
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 | Ratios of one kind related one after another go to the Cauchy, whatever the kind (§5, C5.81) | `push-by-push.html` | yes: a table with catches; a straight track |
 | Parallax: two reads from the ends of a walk give a distance, best with the walk twice as long as it (§9, C9.2, R1426, R1595) | `tree-sights.html` | yes: the second look from the same spot; the paces not counted; the places close or far apart |
+| A shape is a chain of pivots, kept as each link against the last (§9, C9.4, R1387, R1390) | `round-a-shape.html` | yes: a third corner left out; the turns alone; one corner misread |
 | An amount needs a unit carried in, and one bridge puts every length right (§9, "The zero: a unit carried in", C9.6; §6, R1613, R1766, R1768) | `coin-photo.html` | yes: no coin, and a size declared; the coin held nearer the camera |
 | Point and band are one thing, told by the wait against how many failures must come together (§4, C4.21, C4.24, R1812) | `two-heaters.html` | yes: a longer wait; fewer looks to fail together; bars so large that no whole count is right |
 | A knock to home and a move of the thing leave one record; a start knocked less than home tells them apart, and none tells whether it has moved itself (§5, C5.62, C5.65, R1868, R1869) | `two-trains.html` | yes: the platform hidden; on wheels; rolling as much as the train is jolted |
@@ -926,3 +927,23 @@ page is unchanged; its descriptions say so.
 **What is put in.** That every push is of one kind and none is told by the ones before.
 
 **Checked.** `runs/push-by-push/push.py`, exact on 240 places to a round: one way 0.6528 off even after one push, 0.2100 after eight, 0.0077 after 32 and 0.0001 after 64, falling by 0.871 a push, which is the largest |c_k|; 2,000 kinds drawn at random all within 0.00013 after 64. The slowest that can be drawn, one bar alone, is still 0.58 off after 64 and 0.04 after 1,000. The page's exact lines are the same to the four digits printed, on the table, with catches and on the track, and its 4,000 tables follow them down to about 0.03, as near even as so many come by chance. Every button, a kind drawn by mouse and by touch, all bars but one rubbed out, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 41. Round a shape (`round-a-shape.html`)
+
+28 December. Tom, after the push page: "build the next demo". The passage is §9's "A chain of pivots" (C9.4; R1387, R1390, R1703, R1890).
+
+**What it shows.** Walk round a house by its corners. At each one keep two things: how far you turn, and how many times as long the next side is as the last. Nothing kept says where the house is, which way it faces or how large it is. Lay the first side anywhere, and the rest follows and comes home: the same house, there, turned so and that large.
+
+**What goes in.** The shape. Its corners can be dragged, added and taken away. And the first side of the second one, laid anywhere by its two ends.
+
+**What is spare.** Two corners' pairs can be left out: by the rest the last corner is had, and the way home from it is then given. Leave out a third and the last corner may be anywhere.
+
+**What is taken away.** The lengths: with the turns alone, each side as long as the last, it does not come home. Or one corner is misread by 12 degrees, and every side after it is carried round. The green gap at the end shows that something slipped.
+
+**Every case at once.** Each corner misread in turn by the same amount, and the gap it leaves. The gap goes with how far that corner is from where the walk began.
+
+**What it does not show.** The outline held whole: the walk has one corner at a time. Which corner slipped: the gap says that one did, and not which. That the world is made of such chains, which is another hypothesis (R1745).
+
+**What is put in.** The first side, by hand; straight sides; the size of the slip.
+
+**Checked.** `runs/round-a-shape/walk.py`, in fractions, on 500 outlines of 4 to 14 corners: had back and home again; the same pairs kept when moved, turned and resized; the last two spare and the third not; the gap of a misread corner just as said; walked back, the pairs turned over. All 500 of each. The page's own walks agree with its shapes to 10⁻¹³, before and after corners were dragged, added and taken away. Every button, drags by mouse and touch, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

@@ -166,6 +166,16 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`round-a-shape.html`, round a shape (28 Dec 2026, Tom, after the push page: "build the next demo").*
+`plans/claim-demos.md`, section 41; §9's "A chain of pivots" (C9.4; R1387, R1390, R1703, R1890). An outline of 4 to 16
+corners walked round from its dark corner; beside it the same made again from what was kept, its first side laid by hand
+from a dark mark to an open one, the view drawn back until the whole walk is in it. Under them all that is kept, each
+corner's next side against the last, and how wide a gap each corner leaves if it alone is misread by 12 degrees. Drag a
+corner, press on a side for a new one, let one go on its neighbour to take it away. Kept at the corners: turn and
+length, all but two, all but three, turns alone, one misread. `?shape=` house, star, boat; `?keep=` all, two, three,
+turns, slip; `?corner=` the one misread; `?go=0`. `window.__shape` (`state`, `kept`, `walk`, `bad`, `draw`, `play`, `P`,
+`H`, `cam`). Its check is `runs/round-a-shape/walk.py`. No text on it.
+
 *`push-by-push.html`, push after push (28 Dec 2026, Tom, shown the tree page: "build the next demo").*
 `plans/claim-demos.md`, section 40; §5's "The cycle as a system" (C5.81; Lévy, Kawada and Itô: classical). A round table
 with a mark, pushed n times, every push of one kind, drawn by hand as 24 bars from half a round back to half a round on.
