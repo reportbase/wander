@@ -10795,7 +10795,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   `plans/box-count.md`, all three predictions held: equal boxes of width w leave w/(2π) inside, the count past which
   more stop helping is 8/w² and one more, the gap left about w/π. The boxes are Tom's proposal and not ruled; how they
   stand to the K places of equal weight is not worked. §4 "Relation space is the read, physical space the write"; C4.46;
-  the sweep in the paper, the claims and the state page.
+  the sweep in the paper, the claims and the state page. *Clause added 28 Dec 2026 (Tom: "physics and physical space are
+  the same, but physical space is abstract, meant  a contrast to relation space."; asked whether to add the clause:
+  "yes, add the clause"): physical space is physics, named abstractly to stand against relation space; they are not two
+  things, and the word is chosen for the contrast.*
 - **R1938** (28 Dec 2026; Tom: "there is no actual join. that is just abstract mathematical space."; "the other half
   needs nothing"; asked whether to rule and record the wording that replaces the two conjectures: "Rule and record").
   **There is no join to connect anything. "The join" names where home and the horizon meet, and they meet by composition
