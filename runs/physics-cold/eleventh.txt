@@ -1,0 +1,67 @@
+
+[1] two independent centred channels of one spread: the quartiles of |ratio| (the turn's .4142, 1, 2.4142)
+  normal   [0.4133 0.997  2.4047]
+  uniform  [0.4998 1.0007 2.0062]
+  Laplace  [0.3318 0.9988 2.9936]
+  sines    [0.5907 1.0002 1.6953]
+
+[2] a shared part of correlation rho moves the angle's distance from uniform by
+  rho 0.002: 0.00064
+  rho 0.005: 0.00159
+  rho 0.01: 0.00318
+  rho 0.02: 0.00637
+  1.36/sqrt(N) at N = 2^21: 0.00094, for independent samples
+
+[3] white noise kept in the tide's band, .024 cycles a day wide, a year of hours, 30 days off each end
+  bins kept 9 ; quartiles, middle of 600 years: [-0.999   0.      0.9995] ; 5% to 95% of the first: [-1.01 -0.99]
+  distance from the even turn, middle and 5%: [0.0024 0.0017] ; excess kurtosis, least: -1.176 (a sine's -1.5); share of years at or under the tides' .0015: 0.008 ; crossings, 5% to 95%: [1175. 1182.]
+
+[4] the pole: turns in the days kept
+  9496 days at .843 a year: 21.9 turns
+  8766 days at .843 a year: 20.2 turns
+  days with 433 a turn: 21.9 20.2
+
+[5] the buckets' law |cos a / cos b|, exactly
+  quartiles [0.59045, 1.0, 1.69361]
+
+[6] the chord's even slots on the turn's paint, in bits lost as K grows
+  limit 0.03104
+  K 2: 0.00000
+  K 8: 0.02917
+  K 64: 0.03101
+
+[7] second moments E cos 4t of four weights the exchange keeps, t the angle of |s|
+  turn: +0.00000
+  Bayes-Laplace: +0.14159
+  posit's Pareto: -0.14159
+  pi - 3 = 0.14159
+
+[8] the median and the mean of ln s under the turn's weight, efficiency
+  mean 0.8106, median 0.8106, 8/pi^2 0.8106
+
+[9] the plane's rings: edges of equal area, and the near square
+  K 4, j 3: tan^2 15.00000, rule 15.00000
+  K 8, j 3: tan^2 1.56000, rule 1.56000
+  near square 1/3 : 0.33333 ; near disc 1 - 1/sqrt 2 : 0.29289
+
+[10] a tangent sum of positive slopes, plain, and wrapped at the horizon (s below 0 to -1/s) as CNS has it
+  one slope: |E w| 0.7410, |E w^2| 0.2106
+  a sum of two: plain, |E w| 0.5489 against 0.5490; wrapped, |E w^2| 0.0453 against 0.0443
+
+[11] a ratio of two totals of m squares each, normal: quartiles (the sum share's 1/3 and 3)
+  m 1: 0.1716, 5.8284
+  m 2: 0.3333, 3.0000
+  m 4: 0.4845, 2.0642
+  m 8: 0.6099, 1.6396
+
+[12] Boole's x - 1/x and s/(1 - s^2): the density each keeps, summed over the two places that go to y
+  y 0.3: x - 1/x on dx 1.000000 (1), on dx/x^2 1.000000 (would be 11.111111); s/(1 - s^2) on ds/s^2 11.111111 (11.111111)
+  y 2.0: x - 1/x on dx 1.000000 (1), on dx/x^2 1.000000 (would be 0.250000); s/(1 - s^2) on ds/s^2 0.250000 (0.250000)
+  y -5.0: x - 1/x on dx 1.000000 (1), on dx/x^2 1.000000 (would be 0.040000); s/(1 - s^2) on ds/s^2 0.040000 (0.040000)
+  a scale falling as n^(-1/2) from n = 10 to 50 falls to 0.447 ; the runs' .46 to .50 are that ratio
+
+[13] slopes read by CBU:
+  2,080,768 + 597,661 = 2678429 ; the paper has 2,680,429
+
+[14] PQU: share of sources under three errors
+  0.89

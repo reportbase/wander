@@ -14713,6 +14713,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper read cold, its §9** (28 Dec 2026; Tom, asked whether to read it next: "yes";
+  `plans/physics-cold-11.md`, `runs/physics-cold/eleventh.py`; no ruling). Lines 2354 to 2623 of *Reads and Writes in
+  Physics*, by two Claudes new to it and by the one that keeps it: 45 repairs listed and none made, seven passages
+  drafted. The measured figures nearly all stand. Two channels of equal spread have to be normal to give the turn's
+  numbers; the map that keeps ds/s² is s/(1 − s²) and not Boole's; in the tide's test the narrow band alone puts the
+  quartiles where they fell, and what could fail was the kurtosis and the distance; and more than ten killed
+  predictions are not told. Nothing moves a ruling.
 - **The physics paper's §8 repaired** (28 Dec 2026; Tom, asked whether to make the 45 repairs: "yes, make the 45
   repairs"; `plans/physics-cold-10.md`, "What was done"; no ruling). *Reads and Writes in Physics*, all 45. The two
   weights on a chance have a paragraph of their own. The weak value's law is said for settings counted alike and for
