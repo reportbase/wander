@@ -2545,6 +2545,13 @@ three members is the read's weight, so the fisheye is that curve on one read, th
 and of the three bends only the turn's has every two reads crossing. C10.19 is added. No premise is moved and the first
 page is as it was.*
 
+*28 December 2026, last: §5's "Two conjectures about the join" is "No join is put in" (Tom: "there is no actual join.
+that is just abstract mathematical space."; "the other half needs nothing"; "Rule and record"; R1938). Home and the
+horizon meet by composition alone (`plans/horizon-home.md`), so the conjectures that the join connects reads and writes,
+and the discrete and the continuous, are withdrawn, and K places hold the whole with nothing added. The crossings and
+the record stay, said of kept places. The Closing's item "Whether the join is what connects" goes. C5.69 is argued and
+C5.70 exact; C5.8 stays open. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

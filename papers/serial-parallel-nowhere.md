@@ -10645,6 +10645,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1938** (28 Dec 2026; Tom: "there is no actual join. that is just abstract mathematical space."; "the other half
+  needs nothing"; asked whether to rule and record the wording that replaces the two conjectures: "Rule and record").
+  **There is no join to connect anything. "The join" names where home and the horizon meet, and they meet by composition
+  alone. The two conjectures, that it connects reads and writes and that it connects the discrete and the continuous,
+  are withdrawn, and K places hold the whole with nothing added. The crossings, the record and the times round stay,
+  said of kept places.** Withdraws R1704's and R1714's conjectures; R1704's join of the stage, closing from inside,
+  stays as the name of the place (R1736). The proof is `plans/horizon-home.md`, exact at K = 2 to 64. That nothing else
+  is ever needed is Tom's ruling, not shown. §5 "No join is put in"; C5.8, C5.69, C5.70.
 - **R1937** (28 Dec 2026; Tom: "there is something deeper going on, like the relation spaces Inherent curviture"; "three
   things in a b c in a relation space have a mutual curve. seems like the fisheye is related to that somehow"; asked
   whether to rule and record the wording: "yes. the fish eye could care less about the boxes that are laid on top of

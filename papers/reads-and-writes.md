@@ -1766,10 +1766,10 @@ the read's (§2; R1769). Which slot is kept is the play's (R1669), and so is an 
 **Throttled to K, not truncated.** A read holds the relation space in K slots of equal weight, each 1/K of the whole,
 the first from home and the last reaching the horizon, so that the whole relation space is held at every K and only the
 resolution changes (R1630, R1675). Nothing past an edge is cut away. The last slot's far edge is the horizon, reached in
-K equal steps at 1/K of the weight each. That finitely many slots reach it is the join's doing, and any law cut into K
-equal shares has it; how the weight is shared among them is the Cauchy's (§5, "Two conjectures about the join"). And
-infinity is reached, not resolved: past the last edge, distance is a writer's to count (R1630). The nexus places the
-read, and K sets how finely it is laid.
+K equal steps at 1/K of the weight each. That finitely many slots reach it needs nothing added: the horizon is home's
+own other side (§5, "No join is put in"), and any law cut into K equal shares has it; how the weight is shared among
+them is the Cauchy's. And infinity is reached, not resolved: past the last edge, distance is a writer's to count
+(R1630). The nexus places the read, and K sets how finely it is laid.
 
 **The read is a ring of K pointers.** The capacity is K pointers, each to the next and the last to the first (how the
 ring closes is §5), and it is the single vantage's (R1703); the map has no pointers and makes none. Each pointer
@@ -2828,8 +2828,8 @@ have no end, and what they bring adds up to the loss. For a fine read the loss i
 *The count over the whole.* What is held is also (K sin(π/2K))² over (π/2)², the total squared: 2 over it at K = 2, 9/4
 over it at K = 3, and from either by square roots at each doubling. The top is the count's, and the bottom is the same
 for every K. In a writer's drawing the top is Archimedes' polygon and the bottom the circle (§15b). So the loss is how
-wide the gap is between the discrete and the continuous, and the cycle is what goes across it, a bit at a time and
-never to the end. Whether this is what the join does (R1704, R1714) is not shown.
+wide the gap is between the discrete and the continuous, and the cycle is what goes across it, a bit at a time and never
+to the end.
 
 *Its limits.* All this is of a sharp read, a thing that holds still, and a small shift of the nexus; a finer pattern
 is lost sooner. The steps are halvings, as home takes them by "One rule for the step" and by the first page's write,
@@ -3622,27 +3622,29 @@ over being the ratio handed on. So what is left over is what a read holds, the c
 the two together, had by neither alone (R1675, R1607). The relation's sign, (a, b) against (−a, −b), is two crossings,
 so it too is the record's and never a read's (§6a, R1798).
 
-**Two conjectures about the join.** The first is that the join is how reads and writes are connected (R1704). One part
-of it is used by itself further on: that the times round, which a ring cannot hold, are had only as a record ("A second
-ratio, to hold the crossing", "From the single vantage"). What is shown is the bit and the slot as crossings, and that
-neither can be named without a break at a join, nor can a count (§4). A contact is a third case: it cannot happen
-without one crossing (§14; R1748). Nor can a path bend under a pull, though there what crosses can be as small as you
-like (§13; R1749). It is not so of every write: a stone's size, not counted, is a write with no crossing (R1746). And a
-crossing by itself is no write until something in the world keeps it. The second is that the join, the first pointer and
-the last connected, is how the discrete connects to the continuous (R1714). Half of it is shown. K pieces with ends on
-the line leave some of the weight unheld however far out the ends are put; joined, the last piece's far end and the
-first's are one place, the horizon, and nothing is left out (R1630; classically the line with one point added is covered
-by finitely many pieces, and the open line by none with ends). So the join is why K places can hold the whole; how the
-whole is shared among them is the map's (R1700, R1702), and that the join alone is the connection is not shown.
+**No join is put in** (R1938). The join was two conjectures: that it connects reads and writes, and that it connects the
+discrete and the continuous (R1704, R1714). Neither is kept, for there is nothing for a join to do. "The join" names
+where home and the horizon meet (R1736), and they meet by composition alone. The read whose home is the horizon is s ↦
+−1/s: its horizon is home, its places are home's K along, and K more come home (`plans/horizon-home.md`, exact at K = 2
+to 64). So K places hold the whole with nothing added. Pieces with ends on the line leave some of the weight unheld
+however far out the ends go (R1630; classically the line with one point added is covered by finitely many pieces, and
+the open line by none with ends). The read's last place is no piece with an end: it is home's own other side, as the
+read from the horizon has it, and nothing more is needed for the discrete to meet the continuous. How the whole is
+shared among the places is the map's (R1700, R1702). What the first conjecture rested on stays, said of kept places. The
+bit, the slot and a count are crossings of where home and the horizon meet (§4), and a contact cannot happen without one
+(§14; R1748). A path bends under a pull by crossings as small as you like (§13; R1749). The times round, which a ring
+cannot hold, are had as a record ("A second ratio, to hold the crossing", "From the single vantage"); that only a record
+can is not shown (C5.8). A stone's size, not counted, is a write with no crossing (R1746), and a crossing is no write
+until something in the world keeps it.
 
-**A second ratio, to hold the crossing** (`plans/keeper.md`). The first conjecture has a plain form in ratios. What
-one relation space drops by crossing its join, a second can hold as a side of its nexus. The handover adds a ratio s
-to itself, and s and s ⊕ 1, one on each side of the nexus, land together; which side it was is dropped. Let a second
-ratio t take it. Every ratio has two halves, one on each side of the nexus, and t is halved to the side s stood on.
-Then nothing is dropped from the two together, and the step undoes itself: exchange the two ratios and take the same
-step, and each is back (69,458 pairs in fractions, none wrong). So the bit goes out of the one by the handover and
-into the other by the handover run backward, and one act is a crossing on one ring and a place on another: times
-round, which the first cannot hold, and a side, which is what a read holds.
+**A second ratio, to hold the crossing** (`plans/keeper.md`). The record of crossings has a plain form in ratios. What
+one relation space drops by crossing its join, a second can hold as a side of its nexus. The handover adds a ratio s to
+itself, and s and s ⊕ 1, one on each side of the nexus, land together; which side it was is dropped. Let a second ratio
+t take it. Every ratio has two halves, one on each side of the nexus, and t is halved to the side s stood on. Then
+nothing is dropped from the two together, and the step undoes itself: exchange the two ratios and take the same step,
+and each is back (69,458 pairs in fractions, none wrong). So the bit goes out of the one by the handover and into the
+other by the handover run backward, and one act is a crossing on one ring and a place on another: times round, which the
+first cannot hold, and a side, which is what a read holds.
 
 With K places in place of two, the crossings in K steps on the one ring are the place among K on the other (K = 2 to
 32). A keeper of K places, K a power of two, holds the last log₂ K bits and the next pushes the oldest out, so the
@@ -3723,7 +3725,7 @@ last is not enough to keep: there are only K, so one comes up again within K + 1
 together is enough. Of a thing that holds still it is smaller at every act, by the handover a Kth as wide and by the
 move with K held half as wide after the first, so it is never the same twice. Going back it widens by 2 or more each
 time and nothing is wider than the whole, so such a record has a first act; of a stream that moves, a first can only be
-named. That *only* a record can hold the times round is the first conjecture above, and is not shown.
+named. That *only* a record can hold the times round is not shown (C5.8).
 
 Checked exactly (`runs/row-and-mark/check.py`): rings inside rings in pairs, with no angle and no root, 2,304 pairs to
 48 places; 1/2 for 2,000 steps; √3 home at three; records by the move with K held and by the handover, 400 things each.
@@ -3875,8 +3877,7 @@ marked for what it stands on.
   Classically a cyclic order on a finite set is a permutation with a single cycle. The ring has no N in it.
 - **The wrapping** (shown). Anything longer laid on the ring wraps, n = qK + r, and the ring holds the place r and
   cannot hold the times round, q. Classically this is the ring unrolled along a line, its universal cover, the whole
-  numbers given to unroll with. That q, if it is had at all, is had as a record is the first conjecture above, not
-  shown.
+  numbers given to unroll with. That q, if it is had at all, is had as a record is not shown (C5.8).
 - **The arithmetic** (shown, in whole numbers). A ring rolled along a row lands where it divides, which gives
   divisibility, the primes, the common measure and a number's digits.
 - **The map.** K equal shares need a map, and the Cauchy comes with the ring and its steps, neither made by the other
@@ -7735,9 +7736,6 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   close (§2, "Why every read has its K places"; R1904), where that no place is preferred is held and not shown (§2,
   "Why these things are worth putting in"; R1918). That a third is possible has a reason too, that a and b have no
   size, and no proof: a pair alone could count its steps, and does not force the rule. No read holds a third (R1817).
-- *Whether the join is what connects.* Two conjectures: that it connects reads and writes, and that it connects the
-  discrete and the continuous (§5; R1704, R1714). The first holds for slots, counts and contacts and not for a size
-  left uncounted or a part kept (R1746, R1748, R1750); half of the second is shown.
 - *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671). With it
   goes what makes some things count as one (§2; R1763, R1764).
 - *A different number for the same question*, the data choosing: the last kind of seam in §16, and none yet.
