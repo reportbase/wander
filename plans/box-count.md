@@ -72,3 +72,32 @@ counting of gaps and this meaning of enough. The thumb's value enters none of it
 nor that the count is the thing's or relation space's (R1870), nor that a read lays boxes (the proposal is the write's,
 and not ruled), nor that this finds a tick (R1877). Not yet how it stands to the K places of equal weight the paper now
 has, whose count is set by the fisheye next to home (R1870). No R number is taken; a wording goes to Tom.
+## Results
+
+*Run 28 December 2026 (Tom: "yes, amend then run"), after the amended plan was merged; `runs/box-count/check.txt`, under
+two seconds.*
+
+| | Found |
+| --- | --- |
+| P1, gap inside over w against 1/(2π) | off by 0.042%, 0.010%, 0.002% at w = 0.1, 0.05, 0.02 |
+| P2, w*√N against 2√2; E*√N against 2√2/π, N = 41 to 641 | 0.20% down to 0.00%; 1.24% down to 0.08%, from below |
+| P3, count at resolution w against 8/w², w = 1/2 to 1/32 | 33, 129, 513, 2,049, 8,193: 8/w² and one more at each |
+
+**Held:** P1, P2, P3. The one more in P3 is the box at home: the counts are odd and 8/w² is even, so the first odd count
+past it is 8/w² + 1 at every resolution tried. That it is always so is not shown.
+
+**Coarse to fine** (reported, not predicted):
+
+| w | gap inside, all boxes | w/(2π) | count | 8/w² | reach (thumbs) | gap left |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2 | 0.282 | 0.318 | 3 | 2 | 3.0 | 0.456 |
+| 1 | 0.150 | 0.159 | 9 | 8 | 4.5 | 0.282 |
+| 1/2 | 0.0787 | 0.0796 | 33 | 32 | 8.3 | 0.154 |
+| 1/4 | 0.0397 | 0.0398 | 129 | 128 | 16 | 0.0790 |
+| 1/10 | 0.0159 | 0.0159 | 801 | 800 | 40 | 0.0318 |
+| 1/20 | 0.00796 | 0.00796 | 3,201 | 3,200 | 80 | 0.0159 |
+
+Coarse, the boxes leave less inside than w/(2π) (11% less at w = 2), since the curve is not straight across a wide box;
+from w = 1/2 the rule holds to about a percent. At every resolution the gap left at the count is about twice the gap
+inside, w/π, and the reach about 4/w thumbs. So a resolution twice as fine halves the gap left and takes four times the
+boxes. The thumb's value enters nothing. What it says and does not say is as above; no R number is taken.
