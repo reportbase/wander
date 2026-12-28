@@ -2489,6 +2489,10 @@ vantage, each with its own home, and a named tie. §5's "Another thing's leaving
 follow two things apart (argued), dropping "Nothing else is put in"; §10's "Another thing beside it", the Closing's two
 items, the state page, C5.88 and C10.18 follow. No figure changes. `plans/two-things.md`.*
 
+*28 December 2026, the same day: `in-step.html` for §15a's "What a record is told from", C5.79 (Tom, after Wedges round
+a post: "build the next demo"). §15a gains a paragraph on beads tied and shaken, with ties to the sides a tenth as
+strong, and the claim has one more check, `runs/in-step/step.py`. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

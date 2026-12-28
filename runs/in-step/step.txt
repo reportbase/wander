@@ -1,0 +1,17 @@
+mean square out of step, for two d apart, no ends
+                                1        2        4        8       16       31      128     1024
+sides as strong  row        1.000    2.000    4.000    8.000   16.000   31.000  128.000 1024.000
+sides as strong  sheet      0.500    0.727    0.954    1.176    1.397    1.608    2.059    2.721
+sides as strong  block      0.333    0.420    0.465    0.485    0.496    0.500    0.504    0.505
+sides a tenth    row        1.000    2.000    4.000    8.000   16.000   31.000  128.000 1024.000
+sides a tenth    sheet      0.805    1.368    2.089    2.840    3.555    4.225    5.653    7.747
+sides a tenth    block      0.713    1.121    1.513    1.754    1.863    1.912    1.951    1.962
+sides cut        row        1.000    2.000    4.000    8.000   16.000   31.000  128.000 1024.000
+sides cut        sheet      1.000    2.000    4.000    8.000   16.000   31.000  128.000 1024.000
+sides cut        block      1.000    2.000    4.000    8.000   16.000   31.000  128.000 1024.000
+far apart in a block: sides as strong 0.505, a tenth 1.963
+shaken and measured, in the page's boxes        1        2        4        8       16
+sheet 64 by 64         sides 1              0.499    0.726    0.953    1.183    1.431
+sheet 64 by 64         sides 0.1            0.806    1.369    2.085    2.815    3.486
+block 64 by 20 by 20   sides 1              0.333    0.421    0.467    0.491    0.510
+block 64 by 20 by 20   sides 0.1            0.713    1.120    1.510    1.752    1.857

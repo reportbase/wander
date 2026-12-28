@@ -435,6 +435,16 @@ step a share of how far off you are, the same on a rope, or all one length. Pres
 strip, the arrow keys. `?n=` 4 to 768; `?by=` share, rope, same; `?way=` once, half; `?go=0`. `window.__pole` (`state`,
 `walk`, `whole`, `draw`, `play`). Its check is `runs/round-a-pole/pole.py`. No text on it.
 
+*`in-step.html`, in step (28 Dec 2026, Tom, after Wedges round a post: "build the next demo").* `plans/claim-demos.md`,
+section 51; §15a's "What a record is told from" (C5.79, R1869). Beads tied each to its next ones by like springs and
+shaken without end, in a row of 32, a sheet 64 by 64 and a block 64 by 20 by 20, one line of 32 shown of each, how far
+each has been moved up or down; the first and a second picked, and how far the two are out of step, green in a block
+whose sides are tied and violet elsewhere. Under them the mean square of it against how far apart, 1 to 1,024, each line
+across twice as far: the curves for things with no ends, worked out, the dots measured on the beads. The ties to the
+sides as strong, a tenth or cut; the shaking held; every bead moved alike. Press or drag a line, or the arrow keys.
+`?ties=` strong, weak, cut; `?d=` 1 to 31; `?moved=1`; `?go=0`. `window.__step` (`state`, `X`, `apart`, `step`, `draw`,
+`pick`, `got`, `seen`, `DS`). Its check is `runs/in-step/step.py`. No text on it but the buttons'.
+
 *`wedges-round.html`, wedges round a post (28 Dec 2026, Tom, after Breaks in half: "build the next demo").*
 `plans/claim-demos.md`, section 50; §6a's "Why there are four exact points" and §15b's "Which thumbs give exact points"
 (C6a.12, C6a.13). Ruled paper, 12 squares either way, a wedge cut on it from the lower left to a corner, every corner
