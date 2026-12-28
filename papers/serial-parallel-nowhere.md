@@ -10651,6 +10651,27 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   laid on top.** That K places are alike is said of slots laid on the weight, so it does not replace "each has a
   next", the swap R1947 offered. The first page, which gets the weight from K places and the move between them, is not
   changed by this. On R1690, R1881, R1904, R1926, R1937. *Reads and Writes* §2 and §3; C2.55, C3.33.
+- **R1956** (28 Dec 2026; Tom, 28 December, over a chat held on the state page: "a and b exist, the already have an
+  orientation. a and b are anchored together into a relation space. it already exists in physical space."; "physical
+  space has already given the relations of a and b a size."; "yes, a + b = 1 is the anchor"; "a read has no idea of a
+  backside, there is just home and the horizon, and a thumb of 1, that defines the median"; "the relation space assigns
+  1 to the thumb. the physical space assigns the actual value to the thumb. both work."; "any computation or logic is in
+  physical space."; "the various strategies that physical space could use is the domain of physics"; "these two things
+  are known, but conflated and not clearly separated by classical physics"; "all the pieces are well explored, we are
+  just trying to put them back together again"; "physical space gives the whole, a read can't declare it"; "the relation
+  space may seem not very important relative to the physical space, but it has one critical super power, you can know
+  the relation of two anchored relations without knowing their size."; "no need to remove the ring or circle, they are
+  part of the full picture, but not necessary for understanding K."; asked whether to rule and record it: "rule and
+  record"). **Relation space is how a and b stand, with no size, no whole, no logic and no options; physical space,
+  which is physics, gives the rest: the things and their sizes, the whole a + b = 1, which is a, the thumb's value, K,
+  and the write with its strategies, history and computation. The read is in relations and the write in lengths, and one
+  number stands between them, the thumb's value. So the relation of two anchored relations can be known without their
+  size, and a size never without a relation. The ring and the circle stay in the full picture and are not needed to
+  understand K.** Rules the picture held on the state page (item 7 there until now). The whole comes with the two things
+  and is not fixed from outside in the sense of §1's test (R1689, R1721). Tom's "a and b exist" is said of the two
+  things, never of everything (R1684); his "both work" is R1939's "1 to the read and a length to the write". No new
+  number (R1698). *Reads and Writes* §1 "Relation space and physical space"; *Reads and Writes in Physics* §1.1 "Which
+  side is physics"; C1.13.
 - **R1955** (28 Dec 2026; Tom: "the one idea that seems impactful is the idea of the thumb and the Nexus. the read
   presents the cautchy density, the write lays it's k on top. in relational space, the k is in terms of the thumb. in
   physical space, the k is in terms of value physical space assignment to the thumb."; "the read is in terms of the

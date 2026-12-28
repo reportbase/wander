@@ -2670,6 +2670,13 @@ lays its K slots on top, in the value physical space gives the thumb; the nexus 
 to the read; what is kept and its bits are the write's. C3.26 reworded. The first page is as it was, by Tom's word
 ("leave the first page"), and so are the older passages that give K to the read, listed on the state page.*
 
+*28 December 2026, near midnight: §1 gains "Relation space and physical space", and *Reads and Writes in Physics* §1.1
+gains "Which side is physics" (Tom: "let's sit with these insights, integrate them back into the main papers."; "rule
+and record"; R1956): relation space is how a and b stand, with no size, whole, logic or option; physical space, which is
+physics, gives the rest; the read is in relations and the write in lengths, with the thumb's value between; the relation
+can be known without the size, and a size never without a relation; the ring and the circle stay, not needed for K.
+C1.13 added. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

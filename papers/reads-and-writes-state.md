@@ -210,37 +210,7 @@ Held, not ruled:
    "Something to read in every doubling") to "there is something to read at every scale", and rule line 188's "a read …
    leaves one bit" marked as before rule 76. Not yet searched: wordings that do not begin "a read" or "the read"; and
    whether every "put in" in the paper names something physical space can give.
-7. The picture put back together, held (28 Dec 2026; Tom, after a chat: "all the pieces are well explored, we are just
-   trying to put them back together again"; "hold the picture on the state page"). No R number taken, nothing ruled;
-   every piece is classical or on record, and the arrangement is the series'. *Relation space* is how a and b stand: the
-   thumb 1, one side seen by a read, home to the horizon, with no backside ("a read has no idea of a backside, there is
-   just home and the horizon, and a thumb of 1, that defines the median"), its K places split half and half at the
-   nexus, the median meaningful only to the read; no size, no whole, no logic, no options. *Physical space*, which is
-   physics (R1939's clause), gives the rest: the things and their sizes ("physical space has already given the relations
-   of a and b a size"), the whole, a + b = 1, which is the anchor ("yes, a + b = 1 is the anchor"; "physical space gives
-   the whole, a read can't declare it"), which of the two is a, the thumb's value, K, and the write with its strategies,
-   history and computation ("any computation or logic is in physical space"; "the various strategies that physical space
-   could use is the domain of physics"; item 6). *The read* sees the relation, not the length; *the write* the length,
-   not the relation ("they are different perspectives"; R1939's "relation space is the read, physical space the write").
-   *The thumb's value* is the one number between them, relation times it being length ("the relation space assigns 1 to
-   the thumb. the physical space assigns the actual value to the thumb. both work."; R1939's "1 to the read and a length
-   to the write"); the step rules, the handover and the two shares carry no other length, m alone being a second one,
-   from the thing. Why relation space matters, though it may seem minor beside physical space (Tom: "the relation space
-   may seem not very important relative to the physical space, but it has one critical super power, you can know the
-   relation of two anchored relations without knowing their size."; "yes, add it to the held picture"): the relation of
-   two anchored relations can be known without their size, the read presenting it in thumbs and no thumb's value needed;
-   a size, by contrast, is never known without a relation, a measured length being a relation to a standard. The knowing
-   is physical space's, us included, and never the read's, which has no concept of anything (R1955). It is why the two
-   shares read a thing of any speed (rule 33), why the step rules carry no length but the first thumb, and why the two
-   vantages cannot give different numbers (R1928). *The ring and the circle* are there and needed for the full picture,
-   and set aside: they do not help with K ("the ring and the circle are there, and ultimatey need for the full picture,
-   but they don't help me understand K"). Classical physics knows both sides and conflates them (Tom: "these two things
-   are known, but conflated and not clearly separated by classical physics"), and so do we: the words taken back
-   tonight, browse, points, rebuilt, exists, size, halving, were each the length side's put on the relation side. Seams
-   against what is ruled, not yet settled: the ring passages (R1711, R1736, R1938, R1946, "K more come home") against a
-   read with no backside; the two-sided relation-space bar on `two-toolbars.html`; and R1954's "together they are a
-   mathematical space" against the relation space being there in physical space, a and b already oriented, with size.
-8. The seam R1955 leaves, held (28 Dec 2026; Tom: "rule and record, leave the first page"). R1955 has the read present
+7. The seam R1955 leaves, held (28 Dec 2026; Tom: "rule and record, leave the first page"). R1955 has the read present
    the density, with no concept of K, and the write lay K. Left as they are by Tom's word: the first page, whose premise
    is that every read has its K places (R1830), and the K note (`papers/k-note.pdf`), which is out with a specialist and
    not to be rewritten; whether its theorem is of the write's K, or still needs K on reads, is not yet known. Still

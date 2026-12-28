@@ -173,6 +173,12 @@ no mean, the transformation bias (Smith and Eichhorn 1996; §7.2); averaging a C
 that never settles, where its median does. Whether a misplaced boundary is what causes other known difficulties is a
 question this paper raises and does not settle.
 
+*Which side is physics* (R1956). Physical space is physics, named to stand against relation space (R1939). It gives the
+two things, their sizes and the whole they share, which is a, the thumb's value and K; and which strategy a system
+takes, with its options, history and trade-offs, is physics. Relation space gives one thing, how the two stand, which
+can be known without their size; a measured length is such a relation, to a standard. So this paper's sorting is that
+one: what is the relation, and what physical space puts in.
+
 ### 1.2 Two tests, as physics uses them
 
 **Change the units** (R1902). Give each base unit a factor of its own: the metre, the kilogram, the second. A quantity
