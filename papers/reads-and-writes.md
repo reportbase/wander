@@ -2472,6 +2472,20 @@ is how unlike the two halves of one place are on a straight line. The array lays
 back by one arctangent; the relation space finds a pixel's slot by division and needs one tangent a layout, and no
 arctangent.
 
+*The buttons' heights* (R1941; Tom: "in our toolbars, the button widths are the same, and around 40 buttons, the fish
+eye distortion is to small to notice."; "to be accurate, the toolbar buttons would need to vary in height not width. but
+we clip the buttons height to equal it's width, but this is just a physical space concern."; asked whether to rule and
+record it with the figure: "rule and record, add the figure"). The read's boxes are all one width and differ in height:
+each holds 1/K of the weight, and drawn as tall as the span of slopes it holds, home's the unit, it grows nearly as 1 +
+t², t the slope at its middle (`runs/button-heights/check.py`, checked against the page's own edges). On a bar of 41 the
+button next to home is 1.006 as tall as home's, the one half way out 1.9, the one three quarters out 6.0 and the last
+before the end 85; the end buttons hold everything out to the horizon and have no top. A toolbar that draws them square
+has clipped them. The clipping is physical space's, the write's display, and it hides the swelling: next to home it is
+too small to notice from a few dozen buttons on, and toward the horizon no count makes it small (R1870).
+`two-toolbars.html` draws the same buttons unclipped under the bar. These boxes are equal in the read, each 1/K of the
+weight; the box figures of "Relation space is the read, physical space the write" are for boxes equal in the ratio, a
+different layout. Never say the clipped buttons are the read.
+
 *The loss in an aggregate.* Composed, lumped parts carry their errors with them, and the errors add: m lumped parts
 composed carry m times one part's loss (to 1% at K = 16 and 64, m to 64; `runs/which-k/aggregate.py`). So an aggregate
 read at the parts' own K falls in another slot a third to a half of the time with two to five parts and 0.83 of it with

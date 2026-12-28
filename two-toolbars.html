@@ -39,6 +39,7 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text
   flex-direction: column; gap: 12px; }
 canvas { display: block; width: 100%; height: 64px; touch-action: pan-y; cursor: grab; user-select: none; }
 canvas.held { cursor: grabbing; }
+canvas.tall { height: 220px; cursor: default; touch-action: auto; }
 </style>
 </head>
 <body>
@@ -64,6 +65,7 @@ canvas.held { cursor: grabbing; }
       <div class="ctl"><span id="le">A relation space, N never asked: the list ends at</span><div class="seg" id="segE" role="group" aria-labelledby="le"></div></div>
     </div>
     <canvas id="rel" tabindex="0" aria-label="The toolbar over a relation space, with no N"></canvas>
+    <canvas id="relh" class="tall" aria-label="The same buttons unclipped, each as tall as the span it holds"></canvas>
   </div>
 </main>
 
@@ -165,6 +167,32 @@ canvas.held { cursor: grabbing; }
       chip(g, (j + 0.5) * ITEM, F.Hh / 2 + 3, w - 9, h - 9, s.count ? '#' + short(s.rep) : '', s.m === 0 && s.count > 0, depth, !s.count);
     });
     rel._geo = { ITEM: ITEM, K: K };
+    drawTall(K);
+  }
+
+  // ── The same buttons unclipped (R1941). Each holds 1/K of the weight, the slopes from tan((m − ½)π/K) to
+  // tan((m + ½)π/K), and is drawn as tall as that span, home's the unit and as tall as it is wide: 1 + t² nearly,
+  // t the slope at its middle. The end buttons hold everything out to the horizon and have no top. Drawing them
+  // square, as the bar above does, is the clipping, physical space's display; these are what each holds. ──
+  var relh = document.getElementById('relh');
+  function drawTall(K) {
+    var F = fit(relh), g = F.g, W = F.W, ITEM = W / K, w = ITEM - 15, base = F.Hh - 4, x = Math.PI / K,
+        unit = 2 * Math.tan(x / 2), half = (K - 1) / 2;
+    g.clearRect(0, 0, W, F.Hh);
+    for (var m = -half; m <= half; m++) {
+      var a = Math.abs(m), end = a === half,
+          ht = end ? Infinity : w * (Math.tan((a + 0.5) * x) - Math.tan((a - 0.5) * x)) / unit,
+          cx = (m + half + 0.5) * ITEM, x0 = cx - w / 2, top = Math.max(-2, base - ht), r = Math.min(6, w / 5);
+      g.beginPath();
+      if (top > 0) g.roundRect(x0, top, w, base - top, r);
+      else { g.moveTo(x0, -2); g.lineTo(x0, base - r); g.arcTo(x0, base, x0 + r, base, r);
+        g.lineTo(x0 + w - r, base); g.arcTo(x0 + w, base, x0 + w, base - r, r); g.lineTo(x0 + w, -2); }
+      g.fillStyle = m === 0 ? css('--a') : css('--chip'); g.fill();
+      g.strokeStyle = m === 0 ? css('--a') : css('--hair'); g.lineWidth = 1; g.stroke();
+      if (m === 0) continue;
+      g.beginPath(); g.moveTo(x0, Math.max(top, base - w)); g.lineTo(x0 + w, Math.max(top, base - w));
+      g.strokeStyle = css('--line'); g.setLineDash([3, 3]); g.stroke(); g.setLineDash([]);   // where the bar clips it
+    }
   }
 
   // ── Hands. The array turns by the item under the pointer; the relation space moves its focus by the slot. A tap goes

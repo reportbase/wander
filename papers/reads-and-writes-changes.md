@@ -2568,6 +2568,13 @@ cauchy is small enough to not be noticed."; "record the first part as a hypothes
 aggregating finer than its noise, about 0.8/σ² equal boxes under a noise σ. Kept apart as the world-of-cycles hypothesis
 is; the part on conscious systems left out under R1747. C4.47; the state page names it. The first page is as it was.*
 
+*28 December 2026, later: §4 gains "The buttons' heights" (Tom: "to be accurate, the toolbar buttons would need to vary
+in height not width. but we clip the buttons height to equal it's width, but this is just a physical space concern.";
+R1941): the read's boxes are one width and as tall as the span each holds, nearly 1 + t², the end boxes with no top; a
+toolbar's square buttons are clipped, physical space's display. On a bar of 41, 1.006 next to home and 85 the last
+before the end (`runs/button-heights/check.py`). `two-toolbars.html` draws them unclipped. C4.48. The first page is as
+it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
