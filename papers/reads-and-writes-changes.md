@@ -2421,6 +2421,10 @@ of the write" (Tom, asked whether to add the pointer: "yes, add the pointer"; R1
 page: "build the next demo"). §3 gains a paragraph on a walk of whole blocks, and C3.17 says how many parts are always
 enough and has one more check, `runs/city-blocks/blocks.py`. No ruling is made and no premise is moved.*
 
+*28 December 2026, the same day: `sparks.html` for §10's "How this stands to §2", C10.4 (Tom, after City blocks: "build
+the next demo"). §10 gains a paragraph on sparks thrown alike every way over a floor, and C10.4 says what the reads
+averaged give along a line and has one more check, `runs/sparks/sparks.py`. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

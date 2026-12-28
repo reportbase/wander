@@ -68,6 +68,7 @@ concepts of the papers."):
 | A stream in n whole parts can land in only some of the K places where n is small (§3, C3.17) | `city-blocks.html` | yes: an open field in place of the blocks, and every place can be landed in |
 | To place a thing d thumbs out to within a thumb takes K = (π/2)(1 + d²) slots (§3, C3.32; C3.28, C9.3) | `lamp-post.html` | yes: even patches of road in place of even clicks, and the road then has to end |
 | A loop on a globe comes back turned by the area it goes round, and on a flat field not at all (§10, C10.12, C10.13, R1690) | `arrow-round.html` | yes: the arrow set by a compass; one slip on the way |
+| Along any line across the hemisphere's density is the Cauchy, its middle at 1, and its own middle is at √3 (§10, C10.4) | `sparks.html` | yes: the reads averaged in place of taken together, and no line has its middle at 1 |
 | Two even turns, one after the other, do not spread directions evenly; a turn and a height do, or three amounts together (§10, C10.3, C10.1) | `globe-dots.html` | yes: two turns; three amounts each even |
 | Read always toward one place across, the acts never place a direction; toward two in turn they do, each act with all of K (§10, C10.5, R1780, R1783) | `find-star.html` | yes: along only; up only; which was asked when lost |
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
@@ -1004,3 +1005,21 @@ page is unchanged; its descriptions say so.
 **What is put in.** The town or the field; the walk's length, held while it is shared.
 
 **Checked.** `runs/city-blocks/blocks.py`: the corners' places at K = 8 as `runs/no-count/check.py` has them; the narrowest places the two beside the nexus, at every even K from 4 to 128; 2/tan(π/2K) blocks, rounded up, always enough, and the counted number that or one fewer at all 64 even K to 128. The page's own counts are the same at 4, 8, 16 and 32 places. Every button, drags by mouse and touch, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 45. Sparks over a floor (`sparks.html`)
+
+28 December. Tom, after City blocks: "build the next demo". The passage is §10's "How this stands to §2" (C10.4; R1772), with §2's "More facings: the shape held whole" (C2.14).
+
+**What it shows.** A firework hangs one height above a floor and throws sparks alike every way. Half of the marks are within one height, told along a line, and it does not matter which way the line is laid. Half of the same marks are within 1.73 heights, told by how far out from the foot they are. Every line says 1, and the 1.73 is in no one of them.
+
+**What goes in.** Which way the line is laid, and how many sparks there are.
+
+**What is taken away.** That the sparks go alike every way. Turn the firework evenly and tip it evenly, so that each way round is given one read's sparks. Out from the foot half are then within 1, the marks crowd at the foot, and along every line half are within about 0.55.
+
+**Every case at once.** The line laid sixty ways round, with its middle each time, and the one middle out from the foot across them.
+
+**What it does not show.** That one read can tell how many ways across there are: it cannot. That marks on a floor say anything for the read's weight: here they are thrown by the stage's own law, and where they land is paint.
+
+**What is put in.** Sparks that fly straight, thrown alike every way.
+
+**Checked.** `runs/sparks/sparks.py`: √3 and 1 alike every way, 1 and 0.5516 averaged, and a million sparks of each kind; of 50 sparks the middle out is the farther in all of 400 throws. On the page 40 throws of 5,000 gave 1.733 and 0.999, and 1.001 and 0.551 averaged. Every button, drags by mouse and touch, the keys, runs to their end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

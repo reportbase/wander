@@ -280,6 +280,16 @@ ways of asking, by the mean of the logarithm over 1,500 stars, from the check's 
 a seed, `?order=lost`, `?go=0`. `window.__star` (`state`, `laws`, `ways`, `now`, `record`, `order`, `undo`, `flat`,
 `lift`, `wide`, `edge`, `work`, `draw`, `view`). Its check is `runs/sharing-k/star.py`. No text on it.
 
+*`sparks.html`, sparks over a floor (28 Dec 2026, Tom, after City blocks: "build the next demo").*
+`plans/claim-demos.md`, section 45; §10's "How this stands to §2" (C10.4, R1772) and §2's "More facings" (C2.14). A
+floor seen from above with the marks of sparks thrown from one height over its middle: in green the band that holds half
+of them by how far along a line they are, in violet the round that holds half by how far out, gold one height along the
+line. Beside it how many marks are within each distance, both ways of telling it; under them the line laid sixty ways
+round and its middle each time. Both middles are counted from the marks. Drag the floor or the lowest figure to turn the
+line, or the arrow keys. Thrown alike every way, or turned and tipped evenly, which is the reads averaged. `?N=` 50,
+500, 5000; `?by=` alike, round; `?turn=` 0 to 179; `?go=0`. `window.__sparks` (`state`, `draw`, `play`, `now`). Its
+check is `runs/sparks/sparks.py`. No text on it.
+
 *`globe-dots.html`, a globe and its dots (27 Dec 2026, Tom, asked whether to build a page of dots scattered on a globe,
 where two even turns crowd them at the poles and an even height does not: "yes").* `plans/claim-demos.md`, section 35;
 §10's "Two thumbs crossed" and "Three members" (C10.3, C10.1). Dots by one of four ways: two even turns; a turn and an
