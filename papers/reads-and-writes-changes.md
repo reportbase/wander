@@ -2642,8 +2642,9 @@ was.*
 
 *28 December 2026, late: "Alike in purpose" (§4) gains that a relation space is browsed with the Cauchy, never with the
 arctangent, which browses an array of N (Tom: "you can browse a relation space, but you do it with cauchy not arctan.";
-R1950); "each lets a relation space be browsed" becomes "each is for browsing"; what classical says stays correct. C4.52
-reworded. The first page is as it was.*
+R1951); "each lets a relation space be browsed" becomes "each is for browsing"; what classical says stays correct. C4.52
+reworded. First merged as R1950, a number another session had taken the same hour; renumbered. The first page is as it
+was.*
 
 ## *Reads and Writes in Physics*
 
