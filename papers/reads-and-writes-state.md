@@ -199,13 +199,17 @@ Held, not ruled:
 6. That the read does no logic and no computation, held (28 Dec 2026; Tom: "the read must have no logic or
    computation."; asked whether to rule and record the wording drafted: "save it for later consideration."). No R number
    taken. Drafted for §4 after "Where physical space steps in" (R1801): home, the horizon, the nexus and the K places
-   are how a read stands, all at once and at any K, a read of 64 places one act and not six halvings (R1780); what is
-   computed belongs elsewhere, the edges' tangents and square roots ours, a root of degree k and a k-way choice the
-   write's (CBU run 6), the arctangent's total and π the dual vantage's; that K = 2, 4, 8 … take only square roots is
-   that arithmetic's and gives no K a place in the read (R1801). Never say a read finds, takes, works out, halves,
-   chooses or computes anything. With it: §15's "a read finds something at every scale" (in "Something to read in every
-   doubling") to "there is something to read at every scale", and rule line 188's "a read … leaves one bit" marked as
-   before rule 76. Not yet searched: wordings that do not begin "a read" or "the read".
+   are how a read stands, all at once and at any K, a read of 64 places one act and not six halvings (R1780); any
+   computation or logic is physical space's (Tom, the same evening: "any computation or logic is in physical space.";
+   "yes, fold it into the held draft"): the edges' tangents and square roots, which we work out, we being in physical
+   space; a root of degree k and a k-way choice, the write's (CBU run 6), the write being in lengths; the arctangent's
+   total and π; and every comparison put in, "no wider than the step" (R1862) and "m at least the thing's most move"
+   alike, so that m may stay beside the two shares; that K = 2, 4, 8 … take only square roots is that arithmetic's and
+   gives no K a place in the read (R1801). Never say a read finds, takes, works out, halves, chooses or computes
+   anything, nor that anything worked out, compared or chosen is the relation space's. With it: §15's "a read finds
+   something at every scale" (in "Something to read in every doubling") to "there is something to read at every scale",
+   and rule line 188's "a read … leaves one bit" marked as before rule 76. Not yet searched: wordings that do not begin
+   "a read" or "the read"; and whether every "put in" in the paper names something physical space can give.
 
 ## Open questions
 
