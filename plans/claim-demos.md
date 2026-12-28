@@ -70,6 +70,7 @@ concepts of the papers."):
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
 | A record can be weighed without being kept: home and its last step do as well for a still thing (§15a, C5.83, R1899) | `running-guess.html` | yes: half the last step; the same step; the stick grows; the guess is jolted |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
+| Ratios of one kind related one after another go to the Cauchy, whatever the kind (§5, C5.81) | `push-by-push.html` | yes: a table with catches; a straight track |
 | Parallax: two reads from the ends of a walk give a distance, best with the walk twice as long as it (§9, C9.2, R1426, R1595) | `tree-sights.html` | yes: the second look from the same spot; the paces not counted; the places close or far apart |
 | An amount needs a unit carried in, and one bridge puts every length right (§9, "The zero: a unit carried in", C9.6; §6, R1613, R1766, R1768) | `coin-photo.html` | yes: no coin, and a size declared; the coin held nearer the camera |
 | Point and band are one thing, told by the wait against how many failures must come together (§4, C4.21, C4.24, R1812) | `two-heaters.html` | yes: a longer wait; fewer looks to fail together; bars so large that no whole count is right |
@@ -905,3 +906,23 @@ page is unchanged; its descriptions say so.
 **Beside `parallax.html`.** That page, of November, has the same law with two standpoints and the stars. This one is of a thing everyone knows, and each part the claim rests on can be taken away.
 
 **Checked.** `runs/two-sights/tree.py`: least at 2.0000 times the distance, 1 part in 30.0 of it for the middling try; 1.25, 2.13, 4.06 and 8.03 times that a factor 2, 4, 8 and 16 away, and (k + 1/k)/2 to the last digit printed. Over 400,000 tries each it is within 1 in 100 with the places from a quarter to four times the distance apart, and up to a fifth off at the ends drawn (7.67 and 9.59 for 8.03), where the slips are no longer small beside the crossing. Never less with the tree to one side. The page's own tries, 39,800 at each of five settings, are within 3 in 100 of the law. Every button, a drag of the tree and of each place, touch, the keys, the map and the curve pressed, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 40. Push after push (`push-by-push.html`)
+
+28 December. Tom, shown the tree page: "build the next demo". The passage is §5's "The cycle as a system" (C5.81).
+
+**What it shows.** A round table has a mark on its rim. It is pushed again and again, every push of one crooked kind: always one way, or short or long, or either way. After one push the mark is where that kind of push leaves it. After enough of them it is as likely to be in any slot as in any other. Four thousand tables are pushed at once, and their marks fill the rim evenly.
+
+**The same as ratios.** A line from the top of the rim through the mark meets the wall under the table. The marks lie there as ratios, both sides of home, and come to the Cauchy's curve.
+
+**What goes in.** The kind of push is drawn by hand, bar by bar, as crooked as one likes. It still comes out even.
+
+**What is taken away.** The table's stopping anywhere: with four catches the mark is in four places at most for ever, and with pushes only short or near a half round, in two. Or its being round: a car on a straight track is pushed the same, and there is no even for it to go to. The pushes add, the car goes on, the spread grows, and the shape comes to a bell.
+
+**Every case at once.** How far off even against the pushes, for the kind in hand and for forty others drawn at random.
+
+**What it does not show.** That the read's weight is the Cauchy. That is a premise, and where marks land is paint. Nor anything of ours: the fact is Lévy's, and Kawada and Itô's. That anything in the relation space goes round: the table does.
+
+**What is put in.** That every push is of one kind and none is told by the ones before.
+
+**Checked.** `runs/push-by-push/push.py`, exact on 240 places to a round: one way 0.6528 off even after one push, 0.2100 after eight, 0.0077 after 32 and 0.0001 after 64, falling by 0.871 a push, which is the largest |c_k|; 2,000 kinds drawn at random all within 0.00013 after 64. The slowest that can be drawn, one bar alone, is still 0.58 off after 64 and 0.04 after 1,000. The page's exact lines are the same to the four digits printed, on the table, with catches and on the track, and its 4,000 tables follow them down to about 0.03, as near even as so many come by chance. Every button, a kind drawn by mouse and by touch, all bars but one rubbed out, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

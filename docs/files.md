@@ -166,6 +166,17 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`push-by-push.html`, push after push (28 Dec 2026, Tom, shown the tree page: "build the next demo").*
+`plans/claim-demos.md`, section 40; §5's "The cycle as a system" (C5.81; Lévy, Kawada and Itô: classical). A round table
+with a mark, pushed n times, every push of one kind, drawn by hand as 24 bars from half a round back to half a round on.
+Inside the rim, how many of 4,000 tables have their mark in each of 24 slots, home in the middle of one; a line from the
+rim's top through the mark meets a wall at tan of half the turn, where the same marks lie against the Cauchy. How far
+off even against the pushes: the exact line on 240 places a round, the tables as dots, forty other kinds thin, and the
+band as near even as 4,000 come by chance. A table with four catches (each push goes to the nearest quarter), and a car
+on a straight track, with a bell and how far off it. `?kind=` way, two, both; `?on=` round, catches, track; `?n=` 0 to
+64; `?pushes=` 24 heights of 0 to 8; `?seed=`; `?go=0`. `window.__push` (`state`, `falls`, `bells`, `off`, `count`,
+`play`, `draw`, `X`). Its check is `runs/push-by-push/push.py`. No text on it.
+
 *`tree-sights.html`, how far off a tree is (28 Dec 2026, Tom, asked whether to build the page about how far off a tree
 is, sighted from two places: "yes").* `plans/claim-demos.md`, section 39; §9's "Parallax: the pivot moved" (C9.2) and
 "The room, without a ruler". `parallax.html` has the same law with stars and standpoints; this one is a path, a tree and

@@ -2368,6 +2368,11 @@ come bunched and lose far more than even beats. The Closing's "What gives the be
 write names it, and C5.88 is new, checked by `runs/beat-other/check.py`. What in the world would be the beat stays open.
 No premise is moved.*
 
+*28 December 2026, the same day: `push-by-push.html` for §5's "The cycle as a system", C5.81 (Tom, shown the tree page:
+"build the next demo"). §5 gains a paragraph with the case, and the condition the passage left unsaid: every |c_k| under
+1, which a table with catches does not have. C5.81 says so and has one more check, `runs/push-by-push/push.py`. No
+ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
