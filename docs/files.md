@@ -1,3 +1,10 @@
+*`plans/why-the-write.md`, `runs/why-the-write/check.py` (28 Dec 2026, Tom, asked whether to go through what is put in for
+the write and list which parts have a reason: "yes, go through the write"):* two parts are held with no reason, that
+something is kept at each read and that the next read is a read of what was kept. The rest have one. Home goes to the middle
+because that names no number and is the nearest home can be sure of being, and not because it leaves the most bits, which it
+does not. Home moves because it is an edge of its own read, so its step is never nothing (exact). It stays between reads
+because nothing is kept in between. A wording is offered, not ruled, and the paper is unchanged.
+
 *`plans/why-finite-k.md`, `runs/why-finite-k/check.py` (28 Dec 2026, Tom, asked whether to look for a reason why a read has
 only a finite number of places: "yes, look for a reason why K is finite"):* there is one. Each place of a read has a next
 one, to either side, with nothing between, and on a ring with no gap only a finite number can (exact). What is then held is
