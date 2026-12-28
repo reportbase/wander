@@ -2489,6 +2489,13 @@ vantage, each with its own home, and a named tie. §5's "Another thing's leaving
 follow two things apart (argued), dropping "Nothing else is put in"; §10's "Another thing beside it", the Closing's two
 items, the state page, C5.88 and C10.18 follow. No figure changes. `plans/two-things.md`.*
 
+*28 December 2026, the same day: the six reworded (Tom, asked whether to record the reworded six as a ruling and put
+section 2 right: "yes, record the reworded six and put section 2 right"; R1934; `plans/six-tried.md`). A fresh reader
+broke five things in the wording of R1932 and R1930. §2 now says that a read is one row whichever place is home, says
+no gap of every collection of kept places, has the place kept hang on where a thing stands, and has a *place* kept.
+The step on amplitudes in "Why one number should tell it" was wrong with quarter turns of the phase and is made with a
+third of a turn. C2.54, C2.49, C2.51 and C2.53 are changed. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

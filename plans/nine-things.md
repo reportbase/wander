@@ -3,7 +3,7 @@
 *28 December 2026 (Claude; Tom, asked whether to test whether any of the nine follows from the others: "yes, test
 whether any of the nine follows from the others"). `runs/nine-things/check.py`, under a second. Exact mathematics and
 argument, so no predictions were written. The nine are R1930's (`plans/what-is-left.md`). Ruled the same day, R1932,
-and in §2.*
+and in §2; reworded after a fresh reader tried to break it (R1934, `plans/six-tried.md`).*
 
 **The answer.** Three of the nine are not separate things. Six are left, and for each of the six there is a case that
 has the other five and not it. So the six cannot be cut further by this way of looking.
