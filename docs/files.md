@@ -459,6 +459,18 @@ the 355 entries of `codata2022.txt`, NIST's own file, by a formula with h that h
 carries its units, what it is made of and its π's along; `sort.txt` lists them all. `plans/constants-plan.md` has the
 rule and the predictions, written first, and the results; physics paper §12.2.
 
+*`horizon-home.html`, home out to the horizon (28 Dec 2026, Tom: "you can demonstrate this in a demo, just describe the
+math that makes it work.", of home's read taken out to the horizon meeting home's, and the construction closing).*
+`plans/claim-demos.md`, section 53; `plans/horizon-home.md`, whose check is `runs/horizon-home/check.py`. Two figures.
+The straight line of ratios, home's 2K edges above it in blue and a second read's below in violet, the same places with
+its home at t, every edge composed with t; and the same places joined, a pair drawn at its double (a² − b², 2ab), with
+where the second home has been at each step. Composed by the first edge, the second home lands on a place of home's at
+every step; after K it is at the horizon and its horizon on home, in green; after 2K it is home again. Added instead,
+equal steps on the line, it never reaches the horizon. No angle or arctangent in the code; e_1 = tan(π/2K) is put in and
+the rest composed from it. `?K=` 2, 3, 4, 6, 8, 16; `?by=add`; `?n=` 0 to 2K steps; `?go=0`. `window.__horizon`
+(`state`, `edges`, `home2`, `mul`, `ratio`, `draw`, `goTo`). Never say anything in the relation space moves, nor that
+this is the join. No text on it.
+
 *`bakers-fold.html`, the baker's fold (28 Dec 2026, Tom: "do one for bakers fold").* `plans/claim-demos.md`, section 52;
 §5's "A second ratio, to hold the crossing" (C5.73) and "The handover". Three slabs of dough from the side: as it was,
 its near half pale and its far half darker, with raisins to put in, drag and take out; as it is now, stretched and laid

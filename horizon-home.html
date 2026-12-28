@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Home out to the horizon</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is plans/horizon-home.md, and
+   plans/claim-demos.md has this page (Tom, 28 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --a: #2a5cff; --over: #0b9a5b; --out: #7a3cff;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --a: #6f8fff; --over: #35cf87; --out: #b79aff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --a: #6f8fff; --over: #35cf87; --out: #b79aff; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.figure svg { display: block; width: 100%; height: auto; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+#ring { max-width: 420px; margin: 0 auto; touch-action: none; cursor: grab; } #ring:focus:not(:focus-visible) { outline: none; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Home out to the horizon</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="ctl"><span id="lK">K</span><div class="seg" id="segK" role="group" aria-labelledby="lK"><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="6">6</button><button type="button" data-v="8">8</button><button type="button" data-v="16">16</button></div></div>
+    <div class="ctl"><span id="lby">Each step</span><div class="seg" id="segBy" role="group" aria-labelledby="lby"><button type="button" data-v="compose">Composed</button><button type="button" data-v="add">Added</button></div></div>
+    <div class="ctl"><span id="lgo">Steps</span><div class="seg" role="group" aria-labelledby="lgo"><button type="button" id="bBack">Back</button><button type="button" id="bOn">On</button><button type="button" id="bRound">All the way</button></div></div>
+  </div>
+
+  <div class="figure"><svg id="line" role="img" aria-label="The straight line of ratios. Home is the blue dot in the middle and its places are the blue marks, widening out to both sides, the horizon off past both ends. Violet is a second read, the same places with its home taken out along the line. When its home is at the horizon, its own horizon is on blue home, in green."></svg></div>
+  <div class="figure"><svg id="ring" viewBox="0 0 360 360" tabindex="0" role="group" aria-label="The same places joined, home at the bottom and the horizon at the top. The violet dot is the second read's home, the hollow violet dot its horizon, and the small violet dots where its home has been at each step. Composed, it lands on a blue place at every step, on the horizon after K and on home again after twice K. Added, it never gets there. Drag round it, or the arrow keys, to step."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // HOME OUT TO THE HORIZON (28 Dec 2026, Tom: "here is what you'd shoild prove. at any single vantage, of you were some how able to have the same single
+  // vantage file home to horizon, that the home vantage meets with the vantage at the horizons."; "yes. and that this construction closes into a circle.";
+  // "you can demonstrate this in a demo, just describe the math that makes it work."). plans/horizon-home.md, runs/horizon-home/check.py; plans/claim-demos.md, section 53.
+  //
+  // A relation is a pair (a, b) and its ratio b/a. Two relations compose as (a, b)(c, d) = (ac − bd, ad + bc), whose ratio is s ⊕ t = (s + t)/(1 − st).
+  // Home's read has 2K places all round, its edges e_j = e_1 composed j times, e_1 the first place's far edge (put in), e_0 = 0 home and e_K the horizon.
+  // A second read, the same places with its home at t, is every edge composed with t. Composed K times by e_1, t is the horizon, and the read there is
+  // s ↦ −1/s: its home at the horizon and its horizon at home, each edge e_j landing on e_(j+K). Composed 2K times the pair is (−1, 0), whose ratio is home.
+  // Added instead, t = n e_1, equal steps on the line, and home never reaches the horizon (R1873).
+  // No angle and no arctangent: the ring is drawn by the pair's double, (a² − b², 2ab), which is the drawing's, not the read's.
+  // A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const Ks = [2, 3, 4, 6, 8, 16], qK = parseInt(q.get('K'), 10), state = { K: Ks.includes(qK) ? qK : 4, by: q.get('by') === 'add' ? 'add' : 'compose', n: 0, going: false };
+  { const v = parseFloat(q.get('n')); if (Number.isFinite(v)) state.n = clamp(v, 0, 2 * state.K); }
+  // the relations: compose two pairs, and take a pair to length one (which leaves its ratio as it was)
+  const mul = (p, r) => [p[0] * r[0] - p[1] * r[1], p[0] * r[1] + p[1] * r[0]], unit = p => { const h = Math.hypot(p[0], p[1]); return [p[0] / h, p[1] / h]; }, ratio = p => p[1] / p[0];
+  const e1 = () => Math.tan(Math.PI / (2 * state.K));   // the first place's far edge, put in; everything else is composed from it
+  function edges() { const E = [[1, 0]], s = unit([1, e1()]); for (let j = 1; j < 2 * state.K; j++) E.push(unit(mul(E[j - 1], s))); return E; }
+  // where the second read's home is after n steps: composed, e_1 composed n times (a part step only to draw the going between); added, n e_1 along the line
+  function home2(n) { if (state.by === 'add') return unit([1, n * e1()]); const s = unit([1, e1()]), i = Math.floor(n + 1e-9); let P = [1, 0]; for (let k = 0; k < i; k++) P = unit(mul(P, s)); const g = n - i; return g > 1e-9 ? unit(mul(P, unit([1, g * e1()]))) : P; }
+  const ZERO = 1e-9, atHome = p => Math.abs(p[1]) < ZERO * Math.abs(p[0]) + ZERO, atHorizon = p => Math.abs(p[0]) < ZERO;
+  // the straight line: ratios from −X to X, the horizon past both ends
+  let lw = 0; const X = 4;
+  function line(E, P, Hz) {
+    const el = $('line'), w = lw = Math.max(300, Math.min(832, el.clientWidth || 832)), H = 140, m = 22, mid = 70, sx = s => m + (s + X) / (2 * X) * (w - 2 * m);
+    el.setAttribute('viewBox', `0 0 ${w} ${H}`); let s = `<path d="M${m},${mid}H${w - m}" stroke="${css('line')}" stroke-width="2"/>`;
+    const tick = (r, y0, y1, col, sw) => Math.abs(r) <= X ? `<path d="M${f(sx(r))},${y0}V${y1}" stroke="${css(col)}" stroke-width="${sw}"/>` : '';
+    const end = (side, col) => { const x = side < 0 ? 8 : w - 8, d = side < 0 ? 1 : -1; return `<path d="M${x},${mid}l${10 * d},-9v18z" fill="${css(col)}"/>`; };
+    for (const p of E) if (!atHorizon(p)) s += tick(ratio(p), mid - 26, mid, 'a', 2.5);
+    s += end(-1, 'a') + end(1, 'a');
+    for (const p of E) { const r = mul(p, P); if (!atHorizon(r)) s += tick(ratio(r), mid, mid + 26, 'out', 2.5); }
+    const meet = atHorizon(P) && atHome(Hz), place = (p, y, fill) => { if (atHorizon(p)) return `<circle cx="${w - 30}" cy="${y}" r="7" ${fill}/><circle cx="30" cy="${y}" r="7" ${fill}/>`; const r = ratio(p); if (Math.abs(r) > X) { const side = r < 0 ? -1 : 1, x = side < 0 ? 30 : w - 30; return `<circle cx="${x}" cy="${y}" r="7" ${fill} opacity="0.55"/>`; } return `<circle cx="${f(sx(r))}" cy="${y}" r="8" ${fill}/>`; };
+    if (meet) s += `<circle cx="${f(sx(0))}" cy="${mid}" r="20" fill="${css('over')}" fill-opacity="0.25" stroke="${css('over')}" stroke-width="3"/>` + end(-1, 'over') + end(1, 'over');
+    s += `<circle cx="${f(sx(0))}" cy="${mid - 34}" r="8" fill="${css('a')}"/>`;
+    s += place(P, mid + 36, `fill="${css('out')}"`) + place(Hz, mid + 36, `fill="${css('panel')}" stroke="${css('out')}" stroke-width="4"`);
+    el.innerHTML = s;
+  }
+  // the same places joined: a pair drawn at its double, home at the bottom and the horizon at the top
+  const C = 180, R = 140, at = (p, r = R) => [C + r * 2 * p[0] * p[1], C + r * (p[0] * p[0] - p[1] * p[1])], pt = (p, r) => at(p, r).map(f).join(',');
+  function ring(E, P, Hz) {
+    const K = state.K, i = Math.floor(state.n + 1e-9); let s = `<circle cx="${C}" cy="${C}" r="${R}" fill="none" stroke="${css('line')}" stroke-width="3"/>`;
+    for (const p of E) s += `<path d="M${pt(p, R - 12)}L${pt(p, R + 12)}" stroke="${css('a')}" stroke-width="3"/>`;
+    let d = ''; const N = Math.max(1, Math.round(state.n * 24)); for (let k = 0; k <= N; k++) d += (k ? 'L' : 'M') + pt(home2(state.n * k / N), R + 26); if (state.n > 0) s += `<path d="${d}" fill="none" stroke="${css('out')}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.6"/>`;
+    for (let k = 0; k <= i; k++) s += `<circle cx="${pt(home2(k), R + 26).split(',')[0]}" cy="${pt(home2(k), R + 26).split(',')[1]}" r="4" fill="${css('out')}"/>`;
+    const meetTop = atHorizon(P), back = state.by === 'compose' && i >= 2 * K;
+    if (meetTop || back) { for (const p of [[1, 0], [0, 1]]) { const [x, y] = at(p); s += `<circle cx="${f(x)}" cy="${f(y)}" r="22" fill="${css('over')}" fill-opacity="0.25" stroke="${css('over')}" stroke-width="3"/>`; } }
+    { const [x, y] = at([1, 0]); s += `<circle cx="${f(x)}" cy="${f(y)}" r="9" fill="${css('a')}"/>`; } { const [x, y] = at([0, 1]); s += `<path d="M${f(x - 10)},${f(y)}h20" stroke="${css('a')}" stroke-width="5" stroke-linecap="round"/>`; }
+    { const [x, y] = at(Hz); s += `<circle cx="${f(x)}" cy="${f(y)}" r="12" fill="${css('panel')}" stroke="${css('out')}" stroke-width="4"/>`; } { const [x, y] = at(P); s += `<circle cx="${f(x)}" cy="${f(y)}" r="11" fill="${css('out')}"/>`; }
+    $('ring').innerHTML = s;
+  }
+  function draw() { const E = edges(), P = home2(state.n), Hz = mul(E[state.K], P); line(E, P, Hz); ring(E, P, Hz); for (const [id, v] of [['segK', String(state.K)], ['segBy', state.by]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  // going: a step at a time, or all the way round
+  let raf = 0, was = 0, to = 0; const go = () => { if (!raf) raf = requestAnimationFrame(tick); };
+  function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000; was = Math.max(was, t); const v = 2 * state.K / clamp(state.K * 1.2, 3, 9); state.n = state.n < to ? Math.min(to, state.n + v * dt) : Math.max(to, state.n - v * dt); if (state.n === to) state.going = false; draw(); go(); }
+  function goTo(n, slow = true) { to = clamp(n, 0, 2 * state.K); if (slow && !calm) { state.going = true; was = performance.now(); go(); } else { state.going = false; state.n = to; draw(); } }
+  const whole = () => Math.round(state.n);
+  $('bOn').addEventListener('click', () => goTo(Math.min(2 * state.K, Math.floor(state.n + 1e-9) + 1)));
+  $('bBack').addEventListener('click', () => goTo(Math.max(0, Math.ceil(state.n - 1e-9) - 1)));
+  $('bRound').addEventListener('click', () => { state.going = false; state.n = 0; draw(); goTo(2 * state.K); });
+  for (const [id, k, g] of [['segK', 'K', Number], ['segBy', 'by', String]]) $(id).addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const n = whole(), K0 = state.K; state[k] = g(b.dataset.v); state.going = false; state.n = k === 'K' ? clamp(Math.round(n * state.K / K0), 0, 2 * state.K) : n; draw(); });
+  // on the ring, drag round to the nearest step; a pair's double gives which step, by the places alone
+  function pick(e) { const b = $('ring').getBoundingClientRect(), x = (e.clientX - b.left) / b.width * 360 - C, y = (e.clientY - b.top) / b.height * 360 - C; if (Math.hypot(x, y) < 30) return; const E = edges(); let best = 0, bd = Infinity; for (let k = 0; k <= 2 * state.K; k++) { const [px, py] = at(home2(k)), dd = Math.hypot(px - C - x, py - C - y); if (dd < bd - 1e-6) { bd = dd; best = k; } } if (best === 0 && state.n > state.K) best = 2 * state.K; state.going = false; state.n = best; draw(); }
+  { let id = null; const el = $('ring'); el.addEventListener('pointerdown', e => { id = e.pointerId; try { el.setPointerCapture(id); } catch (_) {} pick(e); e.preventDefault(); }); el.addEventListener('pointermove', e => { if (e.pointerId === id) pick(e); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { id = null; }); }
+  $('ring').addEventListener('keydown', e => { const k = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (!k) return; e.preventDefault(); goTo(clamp(whole() + k, 0, 2 * state.K), false); });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__horizon = { state, edges, home2, mul, ratio, draw, goTo };
+  draw(); if (q.get('go') !== '0' && !q.has('n')) goTo(state.K);
+})();
+</script>
+</body>
+</html>

@@ -1168,3 +1168,33 @@ page is unchanged; its descriptions say so.
 **What it does not show.** Anything in the relation space being stretched or folded. The dough is an aid (R1672), its two ends are lengths of one stuff, and the stretch is put in with the handover (R1831, R1896). Nor that a second ratio has to be there: it is put in by asking that nothing be lost.
 
 **Checked.** `runs/bakers-fold/fold.py`, in fractions: 2,000 of 2,000 raisins come back from 40 folds, folded or cut; the places left open are 2ⁿ/K, and never fewer than one, at every count on the page; the ten halves alone tell the first place to 1 in 1,024, all 2,000; along and up exchanged, the cut undoes itself; the cut is the handover, and the fold the handover with the far half exchanged, to 3 in 10¹⁶. The page's own dough gives the same counts for 400 raisins in all 49 cases, both ways, the true place always among those left. Every button, raisins put in, dragged, taken out and moved by keys, a square pressed, a fold part way, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. The first face was even about the middle, so that raisins folded onto one another and hid the break; it was moved off the middle. `npm test` was not run, nor a real phone.
+
+## 53. Home out to the horizon (`horizon-home.html`)
+
+28 December. Tom: "here is what you'd shoild prove. at any single vantage, of you were some how able to have the same
+single vantage file home to horizon, that the home vantage meets with the vantage at the horizons."; "yes. and that this
+construction closes into a circle."; "you can demonstrate this in a demo, just describe the math that makes it work."
+The proof and its check are `plans/horizon-home.md` and `runs/horizon-home/check.py`; the paper's wording is still to be
+ruled.
+
+**What it shows.** Home's read, its 2K places all round, edges e_j, e_0 home and e_K the horizon. A second read, the
+same places with its home at t: every edge composed with t, s ⊕ t = (s + t)/(1 − st), as pairs (a, b)(c, d) = (ac − bd,
+ad + bc). Step it on by the first edge. At every step its home is on one of home's places and its places on home's.
+After K steps its home is at the horizon and its horizon on home: the read there is s ↦ −1/s, each edge e_j landing on
+e_(j+K). After 2K it is home again, the pair (−1, 0), whose ratio is home.
+
+**What goes in.** K, and how many steps.
+
+**What is taken away.** Composing. Added instead, home at n e_1, equal steps on the line, and it never gets to the
+horizon (R1873): after 2K steps it is at 2K tan(π/2K), a little over π, and its horizon never on home.
+
+**What it does not show.** That anything in the relation space moves: the second read is another home, not home gone
+somewhere. Nor that this is the join (Tom: "there is no actual join"). The ring is drawn by the pair's double, (a² − b²,
+2ab), which is the drawing's; R1711 and R1731 stand, and the word for what it closes into is Tom's. The pieces are
+classical (the turn's composition, roots of unity).
+
+**Checked.** In the page's own code, at every K on it, by floats: after K steps the second home's a is under 3 × 10⁻¹⁶
+and its horizon's b under 5 × 10⁻¹⁶; every edge composed with it lies on e_(j+K) to 5 × 10⁻¹⁶; home first comes back
+after 2K steps, at (−1, 0). Added at K = 8, 16 steps leave it at 3.18. Every button, the arrow keys, a drag round the
+ring, light and dark, windows of 320, 390 and 892, with no errors and nothing off the side. Reduced motion and a real
+phone were not tried, nor `npm test`.
