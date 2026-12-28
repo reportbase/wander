@@ -694,10 +694,12 @@ predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about elev
 *`plans/box-count.md` and `runs/box-count/check.py`, how many boxes, and the thumb's value (28 Dec 2026; Tom: "so how
 many boxes is optimal. it must then depend on the value assigned to the thumb."; "yes, write the plan"):* Tom's
 proposal, not ruled, that the write lays boxes all as wide as the first, centred at home, each as tall as the Cauchy at
-its middle, and the first box is where the thumb is given a value, 1 to the read and a length A to the write. Worked out
-before the run: the gap inside boxes of width w is w/(2π); past N boxes about 4/(πNw); the best width 2√2/√N; with boxes
-no narrower than δ/A thumbs, δ the smallest length noticed, the tail reaches the floor at N = 8 (A/δ)². Three
-predictions; the counting of gaps and the meaning of enough are choices. Written and merged before the run; not yet run.
+its middle; the first box is where the thumb is given a value, 1 to the read and a length to the write, and the width is
+the resolution, a second setting from physical space with nothing to do with the thumb (amended before the run, Tom: "I
+don't think the thumb has any thing to do with k."; the first version had tied the count to the thumb as 8 (A/δ)²,
+wrongly). Worked out before the run: the gap inside boxes of width w is w/(2π); past N boxes about 4/(πNw); the best
+width 2√2/√N; at resolution w the tail reaches the floor at N = 8/w². Three predictions; the counting of gaps and the
+meaning of enough are choices. Written and merged before the run; not yet run.
 
 *`plans/mutual-curve.md` and `runs/mutual-curve/check.py`, the mutual curve of three, and the fisheye (28 Dec 2026; Tom:
 "three things in a b c in a relation space have a mutual curve. seems like the fisheye is related to that somehow"):*
