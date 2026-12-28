@@ -4846,6 +4846,16 @@ vantages caught the others on under half to about two thirds of paths in a hundr
 So the rule is kept with the record where the thing may move. Where it holds still, which is put in and which no record
 tells, kept places tell most of it (`runs/across-told/check.py`; `runs/across-moving/check.py`).
 
+*Another thing beside it* (R1931). Where one cycle reads two things and one rule rolls the place across for both, the
+kept places of a second thing that holds still tell most of that rule, and so tell it for a thing that moves, whose own
+record does not. One vantage read the two in space, each with its own record, home and K. Over twelve acts the still
+thing's record caught each wrong rule tried for 0.95 to 1 of pairs and the right one for none. It did so still with the
+still thing drifting a hundredth of a thumb an act at ten thumbs off, its places by then some five hundredths of a thumb
+wide; at that drift the right rule was caught for 0.025 of pairs. How far it may drift before a catch says only that it
+moved was not found. The moving thing's own record caught none of the wrong rules that keep home in front. That one rule
+serves both is put in, and so is that one cycle reads two things (R1925). What in the world the still thing is, is not
+said (`runs/across-pair/check.py`; `plans/across-pair.md`).
+
 Where it is not told, what set the place across has to be kept with the record if the record is to place a direction:
 the same record under two rules is two places. In this it is like the orientation (§5; R1771). What a rule does change
 is how the narrowing divides between a direction's two ways. Never rolled, one way gets none of it. At K = 2 a quarter
@@ -7573,7 +7583,9 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   even, where they are, is a part that comes back or many meetings counted, and nothing in a cycle (§11; R1788).
 - *What sets which place lies across* from one act to the next, for a thing in the world. It is not in the relation
   space, and for a thing that moves not in the record either; for one that holds still, read by the first page's write,
-  kept places tell most of it (§10; R1739, R1783, R1919).
+  kept places tell most of it (§10; R1739, R1783, R1919). Within the framing, where one cycle reads a moving thing and a
+  still one and one rule rolls the place across for both, the still one's kept places tell most of it for both (§10;
+  R1931).
 - *Which laws of the world are not the same in a mirror.* Two reads are told how they face by a paint, or a law of
   paint, that is not the same in a mirror, and by nothing in a cycle (§5; R1744, R1770, R1771, R1773). Which laws are
   so is physics' question, and is not worked.
