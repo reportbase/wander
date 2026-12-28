@@ -2394,6 +2394,11 @@ finite number of places" (Tom, asked whether to add the pointer: "ok"; R1926). N
 page: "build the next demo"). §3 gains a paragraph on a lamp tipped by even clicks, and C3.32 says what its figure is
 the width of and has one more check, `runs/lamp-post/lamp.py`. No ruling is made and no premise is moved.*
 
+*28 December 2026: two passages of §13's "Spin in data" (Tom, of the physics paper's §8, asked whether to make the 45
+repairs: "yes, make the 45 repairs"; `plans/physics-cold-10.md`). Leek et al.'s qubit was read for the solid angle,
+slope 1.013 ± 0.003 on axes good to about 1%, and not for the share as such; and a killed prediction of the Faraday run
+is told. C13.3's row goes with it. No verdict changes.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -2644,3 +2649,18 @@ and STC; the zero-point correction under every parallax; that the open clusters'
 with a stray entry struck out afterward; that the read's bands in the disc were wide. The values of H₀ are at the end of
 §7.3. §11, §13's rows and passages on these runs, the abstract and "Code and data" are in step, and eight references are
 added. No run's verdict is changed.*
+
+*28 December 2026: §8 read cold and its 45 repairs made (Tom, asked whether to make the 45 repairs: "yes, make the 45
+repairs"; `plans/physics-cold-10.md`). Put right: the factor of two between Jeffreys's prior and the even turn of the
+chances is Born's square and no half angle; a spin's slope is taken over the measurement's two ends and not over the
+state's own; it is the Bloch point's turn by 360° that gives −ψ; h² is the foot's share of the diameter and not the
+foot; Gleason's theorem does not reach a qubit; the exchange is kept by both even spreads; the weak value's Cauchy is by
+settings counted alike, and by the runs that succeed it has a mean; it is the whole frame's loss that leaves two spins
+their overlap alone; half the solid angle is a spin ½'s, and light's is the whole; the foils that failed are the most
+absorbing; the Bell maximum rises with the concurrence and not in proportion; one source's angle slipped by about four
+half turns and not one, and its rotation measure is itself not settled. Told now: twelve killed predictions, of DUO,
+BNT, TSR, TSH and BWL, and what the two of BNT and two of FRD that were only named had said; that the slits' counts are
+from other runs than the fringes; that the neutrons' figure is from slides, the paper not to hand. Letters are said: Θ
+for the Bloch angle, w for a Bell test's visibility. Born's weight as the heat at one slope is told once and pointed to,
+and the lines on general relativity are left to §13. §11's line on Leek et al. and "Code and data" are in step, and one
+reference is added. No run's verdict is changed.*

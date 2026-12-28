@@ -76,3 +76,9 @@ Post hoc, not judged:
 on 14 of 15 sources, and it does so without the amplitude (F5 exactly). The one miss is the angle's own ambiguity: a
 turn read between samples is fixed only to whole half turns, which the amplitude-weighted fit resolves. Classical
 (n·π ambiguity, Brentjens and de Bruyn 2005). Not in any paper.
+
+*28 December 2026, from the cold reading of the physics paper (`plans/physics-cold-10.md`): 1315-46's angle did not slip
+by one half turn. A single kept channel, 1.915 GHz, lies past the gap, which is 0.0214 m² wide; at −711 the angle turns
+4.84 half turns there and the unwrapped angle turns 0.45, so it is short by about four. Nor is the full fit anchored
+there: −711 has the fitted amplitude change sign across the gap, and held to one sign the fit gives −649 at χ² 119.2
+against 115.8. No verdict changes.*
