@@ -2,7 +2,8 @@
 
 *28 December 2026 (Claude; Tom, asked whether to trace the reasons, look for circles, and list what is left at the
 bottom: "yes"). `runs/what-is-left/check.py`, under a second. The leanings were read off §2 and §5 by hand and the
-script only finds the circles, so no predictions were written. Not ruled, and nothing in the paper is changed.*
+script only finds the circles, so no predictions were written. Ruled the same day, R1930, and in §2; "as worded" below
+is of the passages before that.*
 
 **The answer.** Nine things are left with no reason under them: five for the read, three for the write and one for
 size. As the passages are worded, five of the read's reasons stand in one circle. Three steps can be said another way,
@@ -104,7 +105,7 @@ nothing there, so it has a gap, and 4 rules it out.
 - Hölder is from memory, not opened. Whether the nine are found stated together was not searched for. No new number
   (R1698).
 
-## Offered, not ruled
+## Ruled, 28 December 2026 (R1930; Tom, asked whether to record it as a ruling and make the three changes in section 2: "yes, record the ruling and make the three changes")
 
 > Nine things are held with no reason under them. For the read: how a, b and c stand is how much there is of each to
 > the others, with nothing added; any way they can stand can be home; to hold b : c and let a run is a read; a way to
@@ -113,5 +114,5 @@ nothing there, so it has a gap, and 4 rules it out.
 > reasons for the rest go back to these and need not go round. That K is finite goes back to the write. Say "argued";
 > never that a premise is saved, nor that the nine ask less than the first page.
 
-If it is ruled, §2's opening passage on the reasons would say that they need not go round, the passages of R1915, R1921
-and R1906 would each have the step above, and the first page would keep its words.
+§2's opening passage on the reasons names the nine and the order, the passages of R1915, R1921 and R1906 have the steps
+above, and the first page keeps its words.

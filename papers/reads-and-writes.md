@@ -1227,15 +1227,30 @@ pendulum swinging 90 degrees each way. By its rate it goes toward the cube, meet
 equal places over the cubic swing too, in which its time falls unevenly, as paint may. So the swings say nothing for or
 against mixture in the read; they show that the other premises do not bring it with them (`runs/swing-third/check.py`).
 
-**Why these things are worth putting in.** The passages above ask what the things put in give. The eight from here to
-"One function, two uses" ask why they are put in, a reason for each but that there is no fourth member, and the
-sentence the reasons have in common. They start from one thing held and not shown, which is that sentence (R1918). The
-first page gets back from what it puts in that a and b have no size and that no place is preferred, and there they are
-results. Here they are where the reasons begin. So the reasons say why what is put in is worth holding, and are no
-derivation of it. Taken for one they would go round: the one number uses reads at every K, the K places come by a
-theorem that has one number to a read in it already, and so each would rest on the other. Of all eight: each is a
-reason and no proof, no premise is saved, and each is argued, with its exact parts in the script named, and was not
-searched for.
+**Why these things are worth putting in.** The passages above ask what the things put in give. The next says what is
+left with no reason, and the eight after it, up to "One function, two uses", ask why they are put in, a reason for
+each but that there is no fourth member, and the sentence the reasons have in common. They start from that sentence,
+which is held and not shown (R1918), and from the few other things it names (R1930). The first page gets back from
+what it puts in that a and b have no size and that no place is preferred, and there they are results. Here they are
+where the reasons begin. So the reasons say why what is put in is worth holding, and are no derivation of it. Of all
+eight: each is a reason and no proof, no premise is saved, and each is argued, with its exact parts in the script
+named, and was not searched for.
+
+*What is left at the bottom* (R1930). Nine things are held with no reason under them. Five are for the read. How a, b
+and c stand is how much there is of each to the others, with nothing added. Any way they can stand can be home. To
+hold b : c and let a run is a read. A way to stand is what reads could tell of it, no less and no more. There is no
+fourth member. Three are for the write (§5, "Why the parts of the write"): a thing stands at a place on the read,
+something is kept at each read, and the next read is a read of what was kept. One is for size, that the 1 is a length.
+They do not ask less than the first page, since they say that *any* place can be home.
+
+The reasons for the rest go back to these, and need not go round. From the first two, reads close. From the fourth
+there is no gap. Those give one number, and a pair's K places at every K. With the third come one read between any two
+places, and then how reads cross, if there is no fourth. A third is possible by the pair's places and the first. Then
+the K places of three come by the half turns of the next passage, and crossing names the ratios. That K is finite
+leans on the write, on something being kept, and so does its being 2 or more. The write still does not follow from the
+read. The K places of three can be had by Salzmann's theorem too (R1904, below). That way has one number and how reads
+cross in it already, so it is a second way and is not used in the order. Which reason leans on which was read by hand
+(`runs/what-is-left/check.py`; `plans/what-is-left.md`).
 
 *One sentence for most of it* (R1916, R1918). *How a, b and c stand is how much there is of each to the others, with
 nothing added, and any way they can stand can be home.* "With nothing added" means here that nothing else is needed to
@@ -1288,10 +1303,21 @@ on a side are in a row, from all a to all b. From a place part of the way along 
 place is preferred there are two from home as well, so the whole is two such rows, both from all a to all b, and
 closes into a ring.
 
-What stands in a row and is told by reads is told by one number. Reads at K of 2, 4, 8 and on leave a row of bits, and
-two ways that no read tells apart, however large K is, are not two (R1684). So each way has bits of its own, and they
-keep the order (classical: Cantor 1895). One read has one K, so it takes the reads of many; that there is one at every
-K is R1904's, below. That the number is b/a comes from crossing (R1829, above).
+What stands in such a ring is told by one number, if there is no gap ("Why there should be no gap", below; R1930). Any
+place can be home, and of the moves that do not swap the sides just one takes home to each place. So to go to one
+place and on from it as far as another is to add. Then no step is too small to add up. Say one were, so that, done
+again and again, it never got past some place. With no gap the places it does get past have an end. One step back from
+that end is a place it gets past, so with one step more it is past the end, which cannot be. So each way to stand is
+told by counting steps, as small as one likes, and that is one number (classical: Hölder 1901). It takes no reads at
+many K. Reads at K of 2, 4, 8 and on, once they are had, leave the same number as a row of bits (classical: Cantor
+1895). The K-th part of the way to what lies across is one of the places, so a pair has its K places at every K. That
+the number is b/a comes from crossing (R1829, above).
+
+That says "without a gap" of every collection of places, as the first page does. A row of kept places, though endless,
+could still close on a crowd of ways and not on one. But two ways that no read tells apart, however large K is, are
+not two (R1684). A ring with steps too small to add up is easy to make, with any place home and K places at every K.
+The row from n small steps to 1/n of the round closes on nothing there, so it has a gap (exact,
+`runs/what-is-left/check.py`).
 
 The amplitudes of quantum mechanics fail it at the first step. Turn the phase of b and leave a as it was: how much
 there is of either has not changed, and how they stand has (exact). So the phase is something added. Nor is there some
@@ -1312,11 +1338,11 @@ besides them would have to say which ways are left out. Two ways that no read te
 the other half: a way that no read rules out is one. So a way to stand is what reads could tell of it, no less and no
 more.
 
-What is missing can be put in, and nothing is upset. With K places at every K, an endless row of the moves that take
-home to a place has moves in it that close on one, which keeps how much there is of every place at every other as they
-do. So a place put in can be home too. After that nothing more can be put in, since a further way would have to be
-told from those there by some read. In standard words the relation space is then complete, as Hilbert's axiom of
-completeness has it (1900).
+Nothing is upset if every way is there: the ring with no gap has them all, and any of them can be home. That is all
+the reason needs (R1930). A relation space that has gaps can be filled in as well, by its places at every K
+(`plans/why-no-gap.md`). With no gap nothing more can be put in, since a further way would have to be told from those
+there by some read. In standard words the relation space is then complete, as Hilbert's axiom of completeness has it
+(1900).
 
 No read can show whether there is a gap: the fractions leave every record that the whole does, however many reads are
 kept, and the Cauchy's shares come out by them alone (exact). It gives no fourth member. A fourth is something else
@@ -1429,14 +1455,16 @@ only that with one place nothing is told (`plans/why-finite-k.md`, `runs/why-fin
 would be one amount over another. Without them it has to be told by how places stand to each other. Reads that cross
 tell it, and a pair alone has nothing to cross.
 
-Take a pair whose places are alike at every K, and so weigh alike. By itself it has its ring, its steps, home, what
-lies across and the nexus. What it does not have is the names, which place is b/a = ½ for one: any increasing rule
-that the exchange keeps would do. So every such pair has the same ring, and pairs differ in the names alone. A third
-can always join the places, since the ring is that of any read. Crossing then names them, home 0 and the nexus 1. The
-names are told by where the places stand on the pair's own ring, and are the same whichever third it is (300 rings in
-fractions, the third put anywhere; the naming is von Staudt's). So the pair is the same pair, in its places, with or
-without a third, as R1742 has it, and what any third brings is the one set of names its own ring has. For a pair,
-then, the Cauchy is two things said together: its places are alike, and they are named by crossing.
+Take a pair whose places are alike at every K, and so weigh alike. The one sentence and no gap give that of a pair by
+itself ("Why one number should tell it", above; R1930), so nothing of three members is used. By itself it has its
+ring, its steps, home, what lies across and the nexus. What it does not have is the names, which place is b/a = ½ for
+one: any increasing rule that the exchange keeps would do. So every such pair has the same ring, and pairs differ in
+the names alone. A third can always join the places, since the ring is that of any read. Crossing then names them,
+home 0 and the nexus 1. The names are told by where the places stand on the pair's own ring, and are the same
+whichever third it is (300 rings in fractions, the third put anywhere; the naming is von Staudt's). So the pair is the
+same pair, in its places, with or without a third, as R1742 has it, and what any third brings is the one set of names
+its own ring has. For a pair, then, the Cauchy is two things said together: its places are alike, and they are named
+by crossing.
 
 The cubic swing's *places* ("Which pairs a third could join", above) are on that ring too, and a third could join
 them. What no third could do is give them the names its heights have, which are one amount over another, B over A, and
@@ -7904,6 +7932,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Hilbert, D. (1900). Über den Zahlbegriff. *Jahresbericht der Deutschen Mathematiker-Vereinigung* 8, 180–184. (Not
   opened.)
 - Hölder, O. (1889). Ueber einen Mittelwerthssatz. *Göttinger Nachrichten*, 38–47.
+- Hölder, O. (1901). Die Axiome der Quantität und die Lehre vom Mass. *Berichte über die Verhandlungen der Königlich
+  Sächsischen Gesellschaft der Wissenschaften zu Leipzig, Mathematisch-Physische Classe* 53, 1–64. (Not opened.)
 - Huisman, S. G., van der Veen, R. C. A., Sun, C. and Lohse, D. (2014). Multiple states in highly turbulent
   Taylor–Couette flow. *Nature Communications* 5, 3820. (Opened as arXiv 1604.04410.)
 - Hurwitz, A. (1896). Über die Zahlentheorie der Quaternionen. *Nachrichten von der Gesellschaft der Wissenschaften zu

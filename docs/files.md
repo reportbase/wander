@@ -1,9 +1,10 @@
 *`plans/what-is-left.md`, `runs/what-is-left/check.py` (28 Dec 2026, Tom, asked whether to trace the reasons, look for
-circles, and list what is left at the bottom: "yes"):* nine things are held with no reason under them, five for the read,
-three for the write and one for size. As the passages are worded five of the read's reasons stand in one circle (one number,
-K places on every read, no gap, reads crossing, a third possible), and three steps said another way open it with nothing more
-put in: one number is had from the row, the moves and no gap (Hölder), with no reads at many K. That K is finite goes back to
-the write. A wording is offered and not ruled; the paper is not changed.
+circles, and list what is left at the bottom: "yes"):* nine things are held with no reason under them, five for the
+read, three for the write and one for size. As the passages are worded five of the read's reasons stand in one circle
+(one number, K places on every read, no gap, reads crossing, a third possible), and three steps said another way open
+it with nothing more put in: one number is had from the row, the moves and no gap (Hölder), with no reads at many K.
+That K is finite goes back to the write. Ruled the same day (R1930), in §2, "Why these things are worth putting in",
+C2.54.
 
 *`plans/first-page-cold-2.md`, `runs/first-page-cold-2/check.py` (28 Dec 2026, Tom, asked whether to read the first page of
 *Reads and Writes* cold and list what needs repair: "yes, read the first page cold"):* no result falls. 19 repairs are
