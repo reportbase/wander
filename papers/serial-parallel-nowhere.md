@@ -10658,6 +10658,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   how everything stands from home, at each read; the relation space itself is given whole and not changed (R1643), and
   no number differs. On R1951, R1949, R1894. *Reads and Writes* §4, "Rebuilt, or already built"; C4.53;
   `runs/rebuilt/check.py`.
+- **R1952** (28 Dec 2026; Tom: "with catchy, the relation space continuously rebuilds around the nexus. there is no
+  rebuilding of relational space with arctan, that space has all ready been built, you just browse a pre built
+  structure."; "the relation space is a and b. a is home b is the horizon. the Nexus is the thumb of length 1. it
+  represents the median. to me browsing a relation space is moving the movinh the thumb to a new nexus."; asked whether
+  to rule and record it: "rule and record"). **To browse a relation space is to come to a new nexus. With the Cauchy
+  each write sends home to the place that was kept, and the thumb, laid again from there, ends at a new nexus: a new
+  relation space is laid, a at home, b at the horizon, the median one thumb out. With the arctangent nothing is laid
+  again: the array of N is built once, its nexus stays, and a pixel only finds its item in it.** Refines R1951. Tom's
+  "moving the thumb" and "continuously rebuilds" stay in his quotes: in our prose nothing in the relation space moves (a
+  new one is laid), and it is laid with each write, not continuously (R1780, R1877). Keeps R1822 as reworded (home goes
+  to the kept place's middle; the handover alone makes the old nexus an end). No new number (R1698). §4 "Alike in
+  purpose"; C4.52.
 - **R1951** (28 Dec 2026; Tom: "what ever classical says is still correct. this was more an insight about purpose. you
   can browse a relation space, but you do it with cauchy not arctan."; asked whether to rule and record it: "rule and
   record"). **A relation space is browsed with the Cauchy, never with the arctangent. The arctangent browses an array of

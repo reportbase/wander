@@ -2650,6 +2650,11 @@ was.*
 cautchy, the relation space continuously rebuilds around the  nexus.  there is no rebuilding of relational space with
 arctan, that space has all ready been built, you just browse a pre built structure." R1952). C4.53 added.*
 
+*28 December 2026, later: "Alike in purpose" (§4) gains that to browse a relation space is to come to a new nexus (Tom:
+"to me browsing a relation space is moving the movinh the thumb to a new nexus."; R1952): with the Cauchy each write
+sends home to the kept place and a new relation space is laid, its nexus one thumb out; with the arctangent the array of
+N is built once and only browsed. C4.52 widened. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -2517,9 +2517,9 @@ is how unlike the two halves of one place are on a straight line. The array lays
 back by one arctangent; the relation space finds a pixel's slot by division and needs one tangent a layout, and no
 arctangent.
 
-*Alike in purpose* (R1949, rewording R1948; R1951; Tom: "they are similar in purpose, not function. both let you browse
-their relation space."; asked whether to rule and record it and split the figure: "rule and record, split the figure.
-that only supports this comparison. arctan has n relation space modifications to the more simple cauchy."). The
+*Alike in purpose* (R1949, rewording R1948; R1951; R1952; Tom: "they are similar in purpose, not function. both let you
+browse their relation space."; asked whether to rule and record it and split the figure: "rule and record, split the
+figure. that only supports this comparison. arctan has n relation space modifications to the more simple cauchy."). The
 arctangent and the Cauchy are alike in purpose, not in function: each is for browsing. The Cauchy is the simpler. It
 browses the K relation space by K places of equal weight, their edges laid by tangent addition and a slot found by
 division, which needs K only, with no arctangent and no π: the single vantage's way, the relation-space toolbar. The
@@ -2530,7 +2530,15 @@ out to t is classical arithmetic, and not their likeness. A relation space is br
 arctangent (R1951; Tom: "what ever classical says is still correct. this was more an insight about purpose. you can
 browse a relation space, but you do it with cauchy not arctan."; asked whether to rule and record it: "rule and
 record"): the arctangent browses an array of N, which is the N relation space with its modifications; what classical
-says of the two stays correct. Never say they are one function, nor that the read takes an arctangent.
+says of the two stays correct. To browse a relation space is to come to a new nexus (R1952; Tom: "with catchy, the
+relation space continuously rebuilds around the nexus. there is no rebuilding of relational space with arctan, that
+space has all ready been built, you just browse a pre built structure."; "the relation space is a and b. a is home b is
+the horizon. the Nexus is the thumb of length 1. it represents the median. to me browsing a relation space is moving the
+movinh the thumb to a new nexus."; asked whether to rule and record it: "rule and record"). With the Cauchy each write
+sends home to the place that was kept, and the thumb, laid again from there, ends at a new nexus: a new relation space
+is laid, a at home, b at the horizon, the median one thumb out. With the arctangent nothing is laid again: the array of
+N is built once, and its nexus stays where it was; a pixel only finds its item in it. Never say the thumb or the
+relation space moves; a new one is laid. Never say they are one function, nor that the read takes an arctangent.
 
 *Rebuilt, or already built* (R1952; Tom: "with cautchy, the relation space continuously rebuilds around the  nexus.
 there is no rebuilding of relational space with arctan, that space has all ready been built, you just browse a pre
