@@ -2478,6 +2478,11 @@ bottom" in §2 names six things held with no reason, a case for each that has th
 other three went. The paper no longer says that a missing fourth member is held with no reason. C2.54, C2.50 and C2.48
 are changed. The first page is as it was.*
 
+*28 December 2026, the same day: `wedges-round.html` for §6a's "Why there are four exact points" and §15b's "Which
+thumbs give exact points", C6a.12 and C6a.13 (Tom, after Breaks in half: "build the next demo"). §6a gains a paragraph
+on wedges cut on squared paper, and the two claims have one more check, `runs/wedges-round/wedges.py`. No ruling is made
+and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

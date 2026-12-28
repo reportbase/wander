@@ -4294,6 +4294,13 @@ after 3 steps. The thumb is 1 (§2, "Its thumb is 1"), and with it the count is 
 §15b's (R1787). Classical: the only rational tangents of rational parts of a turn are 0 and ±1 (Niven 1956), here by
 Gaussian factoring (`runs/prime-share/exact-points.py`).
 
+*Wedges round a post* shows it (`wedges-round.html`, `runs/wedges-round/wedges.py`). Cut a wedge on squared paper, its
+corner a whole number of squares along and a whole number up, and lay copies of it side by side round a post. Laying one
+more is relating by the same ratio once more, and the post's round is two of the ring's. Of the 359 wedges to 24 squares
+either way one closes, 1 along and 1 up, eight to a round. The nearest of the others comes within 2 parts in 100,000 of
+a round and is not there. With the squares √3 as tall as wide two close, six and twelve to a round; √2 as tall, none;
+twice as tall, one, 2 along and 1 up.
+
 **The sign no read sees** (R1798). It is the record's. On the line a read holds a place on the ring, and the ring is the
 circle folded by the quarter turn (§5, R1735), so a relation shares its place with itself turned by any whole number of
 quarter turns: (a, b) and (−a, −b), two quarter turns apart, are one place. No read tells them apart, nor does relating,
@@ -7697,10 +7704,10 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` for §5;
 `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
-`tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
-`globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`,
-`two-taps.html` and `round-a-pole.html` for §11; `running-guess.html` and `breaks-in-half.html` for §15a;
-`two-dials.html` for §15b.
+`wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`,
+`arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`,
+`tune-by-order.html`, `two-taps.html` and `round-a-pole.html` for §11; `running-guess.html` and `breaks-in-half.html`
+for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

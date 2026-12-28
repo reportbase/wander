@@ -430,6 +430,17 @@ step a share of how far off you are, the same on a rope, or all one length. Pres
 strip, the arrow keys. `?n=` 4 to 768; `?by=` share, rope, same; `?way=` once, half; `?go=0`. `window.__pole` (`state`,
 `walk`, `whole`, `draw`, `play`). Its check is `runs/round-a-pole/pole.py`. No text on it.
 
+*`wedges-round.html`, wedges round a post (28 Dec 2026, Tom, after Breaks in half: "build the next demo").*
+`plans/claim-demos.md`, section 50; §6a's "Why there are four exact points" and §15b's "Which thumbs give exact points"
+(C6a.12, C6a.13). Ruled paper, 12 squares either way, a wedge cut on it from the lower left to a corner, every corner
+marked and the large green ones those whose wedge closes; beside it copies laid round a post, each round outside the
+last, green where they close and violet the gap or lap where not; under them, after each number of wedges to 240, how
+far the last edge is from the first, violet where nearer than ever before and green on the ground where there. The
+paper's squares square, twice, √2 or √3 as tall, which is the thumb. Whether a wedge closes is told in whole numbers;
+how near, by the angle. Press or drag the paper or the bars, or the arrow keys. `?paper=` 1, 4, 2, 3, the thumb squared;
+`?along=`, `?up=` 1 to 12; `?n=` 1 to 240; `?go=0`. `window.__wedge` (`state`, `closes`, `turn`, `off`, `lay`, `draw`).
+Its check is `runs/wedges-round/wedges.py`. No text on it but the buttons'.
+
 *`there-and-back.html`, there and back (28 Dec 2026, Tom, after the two taps page: "build the next demo").*
 `plans/claim-demos.md`, section 48; §11's "Run as code" (C11.2). A toy robot seen from above goes whole steps and turns
 by ratios p to q, and is sent back by the same record: the way out in grey, the way back over it, green where it ends

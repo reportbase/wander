@@ -62,6 +62,7 @@ concepts of the papers."):
 | The swelling, taken out of every place and added all the way round, falls to nothing as K grows and is never nothing (§6) | `all-round.html` | yes: a small K, where the places lap over at the join; one flat look, where no K helps |
 | Three pairs close where the product of their thumbs is 1, and one thumb for all three is 1 (§2, "Closing agrees", C2.3) | `round-three.html` | yes: one pivot for all three, anywhere but the middle. With a pivot each, two of them tell the third |
 | Which way round a read runs is told only between two, by something that is not its own mirror (§5, C5.10 to C5.12, R1770, R1771, R1773) | `which-way-round.html` | yes: a letter that is its own mirror; four places right round |
+| There are four exact points, and which thumbs give any others (§6a, C6a.12; §15b, C6a.13; R1785, R1787) | `wedges-round.html` | yes: the squares √3 as tall, six; √2 as tall, two. Twice as tall is a fraction, and four again |
 | Turns told as ratios take a walk back exactly, with no angle (§11, C11.2) | `there-and-back.html` | yes: the heading kept to so many places. A lucky walk still comes home |
 | Order alone tells whether two things' acts can both be even, and never whether they are uneven alike (§11, C11.5) | `two-taps.html` | yes: a tap that drips by chance, or one drip called the other's |
 | n kept reads composed give (1 + iθ/n)ⁿ, exact at every n, and e^(iθ) only in the limit (§11, C11.9) | `round-a-pole.html` | yes: steps all of one length, which are not one turn over and over, and the shortfall only halves |
@@ -1107,3 +1108,23 @@ page is unchanged; its descriptions say so.
 **What is put in.** The mechanics, simplified: a drag alike all along, a pull that is level past a reach, and flaws by Weibull's law of modulus 10. An even long layer has a tie all along its level part, settled by one part in 10⁹.
 
 **Checked.** `runs/breaks-in-half/layer.py`: short and alike, all 63 breaks are at their pieces' middles, at drags of 2, 4, 8, 16, 32 and 64, and home's step is the next places' width at each, for every grain; with flaws the breaks are 0.037 of the piece off the middle on the mean, 0.992 bits an act; long and alike, 0.125 off in pieces over an eighth of the layer and 0.003 in shorter ones. The page's own layers do the same, at 293 grains and on 40 layers of each kind. Every button, the grain dragged, nicks put to the most there may be and mended, the slider by keys, a run to its end, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 50. Wedges round a post (`wedges-round.html`)
+
+28 December. Tom, after Breaks in half: "build the next demo". The passages are §6a's "Why there are four exact points" (C6a.12; R1785) and §15b's "Which thumbs give exact points" (C6a.13; R1787).
+
+**What it shows.** Cut a wedge on squared paper, its corner a whole number of squares along and a whole number up. Lay copies of it side by side round a post. Only one wedge ever comes round to the first exactly: as far up as along, eight to a round. All others go on round without end, some coming very near.
+
+**What goes in.** The visitor's own wedge, and how many are laid.
+
+**What is taken away.** The squares' being square, which is the thumb's being 1. √3 as tall, two wedges close, six and twelve to a round. √2 as tall, none does. Twice as tall is a fraction, and one closes again, at another corner.
+
+**Every case at once.** Every corner of the paper, those whose wedge closes marked; and every number of wedges from 1 to 240.
+
+**The four, counted.** Home is no wedge and the horizon the square corner, neither with a corner on the paper. The nexus is the wedge, and the nexus mirrored the same laid the other way. The post's round is two of the ring's, so what comes home on the ring in 4 closes the post in 8.
+
+**What it does not show.** That no wedge closes past 240: that is the theorem's, classical (Niven 1956). That √3 is a thumb the series has: the thumb is 1. Whether one closes is never told by measuring, but in whole numbers.
+
+**What is put in.** Corners at whole squares, which are ratios of whole numbers. How near a miss is is drawn by the angle, the writer's.
+
+**Checked.** `runs/wedges-round/wedges.py`: of the 359 wedges to 24 squares, laid up to 400 times in whole numbers, 1, 1, 0 and 2 close on the four papers, at 8, 8, and 6 and 12; the nearest other on square paper is 3 along and 13 up, 187 of them, 1.8 in 100,000 of a round off. The page's own test gives the same on all four papers. Every button, the paper and the bars pressed and dragged, the keys, a run to its end, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
