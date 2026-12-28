@@ -225,14 +225,21 @@ Held, not ruled:
    *The thumb's value* is the one number between them, relation times it being length ("the relation space assigns 1 to
    the thumb. the physical space assigns the actual value to the thumb. both work."; R1939's "1 to the read and a length
    to the write"); the step rules, the handover and the two shares carry no other length, m alone being a second one,
-   from the thing. *The ring and the circle* are there and needed for the full picture, and set aside: they do not help
-   with K ("the ring and the circle are there, and ultimatey need for the full picture, but they don't help me
-   understand K"). Classical physics knows both sides and conflates them (Tom: "these two things are known, but
-   conflated and not clearly separated by classical physics"), and so do we: the words taken back tonight, browse,
-   points, rebuilt, exists, size, halving, were each the length side's put on the relation side. Seams against what is
-   ruled, not yet settled: the ring passages (R1711, R1736, R1938, R1946, "K more come home") against a read with no
-   backside; the two-sided relation-space bar on `two-toolbars.html`; and R1954's "together they are a mathematical
-   space" against the relation space being there in physical space, a and b already oriented, with size.
+   from the thing. Why relation space matters, though it may seem minor beside physical space (Tom: "the relation space
+   may seem not very important relative to the physical space, but it has one critical super power, you can know the
+   relation of two anchored relations without knowing their size."; "yes, add it to the held picture"): the relation of
+   two anchored relations can be known without their size, the read presenting it in thumbs and no thumb's value needed;
+   a size, by contrast, is never known without a relation, a measured length being a relation to a standard. The knowing
+   is physical space's, us included, and never the read's, which has no concept of anything (R1955). It is why the two
+   shares read a thing of any speed (rule 33), why the step rules carry no length but the first thumb, and why the two
+   vantages cannot give different numbers (R1928). *The ring and the circle* are there and needed for the full picture,
+   and set aside: they do not help with K ("the ring and the circle are there, and ultimatey need for the full picture,
+   but they don't help me understand K"). Classical physics knows both sides and conflates them (Tom: "these two things
+   are known, but conflated and not clearly separated by classical physics"), and so do we: the words taken back
+   tonight, browse, points, rebuilt, exists, size, halving, were each the length side's put on the relation side. Seams
+   against what is ruled, not yet settled: the ring passages (R1711, R1736, R1938, R1946, "K more come home") against a
+   read with no backside; the two-sided relation-space bar on `two-toolbars.html`; and R1954's "together they are a
+   mathematical space" against the relation space being there in physical space, a and b already oriented, with size.
 8. The seam R1955 leaves, held (28 Dec 2026; Tom: "rule and record, leave the first page"). R1955 has the read present
    the density, with no concept of K, and the write lay K. Left as they are by Tom's word: the first page, whose premise
    is that every read has its K places (R1830), and the K note (`papers/k-note.pdf`), which is out with a specialist and
