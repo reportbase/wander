@@ -10651,6 +10651,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   laid on top.** That K places are alike is said of slots laid on the weight, so it does not replace "each has a
   next", the swap R1947 offered. The first page, which gets the weight from K places and the move between them, is not
   changed by this. On R1690, R1881, R1904, R1926, R1937. *Reads and Writes* §2 and §3; C2.55, C3.33.
+- **R1954** (28 Dec 2026; Tom: "a and b are a relation pair, not points. they are a mathematiacal space. physical space
+  gives them a facing, a size and a resolution."; asked whether to rule and record it: "rule and record"). **a and b are
+  a relation pair, not points: together they are a mathematical space. The relation space has no facing, no size and no
+  resolution of its own; physical space gives it all three: a facing, which way home looks; a size, the scale the thumb
+  is laid at; and a resolution, K.** Rewords R1953's "the mathematical space of two points" as "of the relation pair a
+  and b". Agrees with a and b having no size (the thumb being 1 because neither has one), with K being put in, and with
+  a facing being bookkeeping; follows R1939 in saying "physical space". The lines of R1684, R1679, R1702 and the
+  three-member rule that say "points" are marked, their wording kept; §7 "Two points", `two-points.html` and the
+  geometry's "take any point" are not yet changed. No new number (R1698). §4 "Alike in purpose"; C4.52.
 - **R1953** (28 Dec 2026; Tom: "if a or b changes than its a new relation space. browsing means browsing an already laid
   relation."; "maybe your right, you can't browse relation space, it is recreated whole."; "the k relation space just
   exists, it does not need to be created"; "it doesn't actually exist, it's before existence. it's free, costs nothing,

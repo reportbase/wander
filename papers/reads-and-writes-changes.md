@@ -2657,6 +2657,12 @@ space is the mathematical space of two points, not created, built or gone throug
 being built. "Rebuilt, or already built" becomes "Told afresh, or already built". C4.52 and C4.53 reworded. The older
 uses in §5, §15 and §15b are not yet changed. The first page is as it was.*
 
+*28 December 2026, at night, later: "Alike in purpose" (§4) has a and b a relation pair, not points (Tom: "a and b are a
+relation pair, not points. they are a mathematiacal space. physical space gives them a facing, a size and a
+resolution."; R1954): the relation space is the mathematical space of the pair, with no facing, size or resolution of
+its own; physical space gives a facing, a size (the thumb's scale) and a resolution (K). C4.52 reworded. §7 "Two points"
+and the other older uses of "points" are not yet changed. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
