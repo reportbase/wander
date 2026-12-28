@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Push after push</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 5, "The cycle as
+   a system", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#kind, #rate { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #kind { touch-action: none; cursor: crosshair; } #rate { cursor: pointer; }
+#kind:focus:not(:focus-visible) { outline: none; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Push after push</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegK">Every push is</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="way">One way</button><button type="button" data-v="two">Short or long</button><button type="button" data-v="both">Either way</button></div></div>
+      <div class="ctl"><span id="lsegO">What is pushed</span><div class="seg" id="segO" role="group" aria-labelledby="lsegO"><button type="button" data-v="round">A round table</button><button type="button" data-v="catches">A table with catches</button><button type="button" data-v="track">A car on a track</button></div></div>
+      <div class="ctl"><span id="lsegN">Pushes</span><div class="seg" id="segN" role="group" aria-labelledby="lsegN"><button type="button" data-v="1">1</button><button type="button" data-v="4">4</button><button type="button" data-v="16">16</button><button type="button" data-v="64">64</button><button type="button" id="bAgain">Again</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="bench" role="img" aria-label="A round table with a mark on its rim, pushed again and again. Inside the rim, how many of four thousand such tables have their mark in each of 24 slots; the thin ring is all slots alike. A line from the top of the rim through the mark meets a wall under the table, where the same marks lie, against the Cauchy, the curve. On a track instead, a car, home at the thick mark, and a bell."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="kind" viewBox="0 0 360 212" tabindex="0" role="group" aria-label="The kind of push: how often each length, back to the left and on to the right, half a round at either end. Draw it by hand; or left and right to turn it, up and down for one bar."></svg></div>
+    <div class="figure"><svg id="rate" viewBox="0 0 360 212" role="img" aria-label="How far from even, each line down a tenth of the last, against the pushes, by doublings. The bold line is this kind of push, the dots the tables, the thin lines forty other kinds, and the band as near to even as four thousand tables come by chance. On the track, dashed, how far from a bell. Press to take a number of pushes."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // PUSH AFTER PUSH (28 Dec 2026, Tom, shown the tree page: "build the next demo"; plans/claim-demos.md, section 40).
+  // The paper's section 5, "The cycle as a system" (C5.81; Lévy 1939, Kawada and Itô 1940: classical); runs/push-by-push/push.py.
+  //
+  // A round table with a mark on its rim is given push after push, all of one crooked kind, and none told by the ones before. The kind can be drawn by hand.
+  // One push leaves the mark where that kind of push would. After enough of them the mark is as likely to be in any slot as in any other, whatever the kind.
+  // On the wall under it the same places stand as ratios, s the tangent of half the turn, with the side of home counted, and the curve is the Cauchy.
+  // How fast: as the largest |c_k| to the n, c_k the mean over the kind of the k-th power of the mark's place on the rim, k from 1 up.
+  // Broken by a table that stops only at four catches, where the mark is in four places at most for ever, and by a straight track, which has no even to go to:
+  // the pushes add, the middle goes on, the spread grows, and the shape goes to a bell.
+  // The table's round is the play's, and where marks land is paint: no support for the read's weight, which is a premise. Put in: that the pushes are alike in kind and not told by one another.
+  // A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const B = 24, Q = 10, M = B * Q, N = 64, T = 4000, TAU = 2 * Math.PI, FLOOR = Math.sqrt((B - 1) / (2 * Math.PI * T)), AT = [1, 2, 3, 4, 6, 8, 11, 16, 23, 32, 45, 64], one = (k, d, L) => L.includes(q.get(k)) ? q.get(k) : d;
+  // a kind of push: how often each of 24 lengths, from half a round back to half a round on
+  const make = o => { const h = new Array(B).fill(0); for (const k in o) h[+k + B / 2] = o[k]; return h; };
+  const KINDS = { way: make({ 1: 8, 2: 7, 3: 6, 4: 5, 5: 4, 6: 3, 7: 2, 8: 1 }), two: make({ 1: 8, 2: 8, 10: 4.8, 11: 4.8 }), both: make({ '-6': 2, '-5': 4, '-4': 2, 1: 6, 2: 8, 3: 6 }) };
+  const state = { on: one('on', 'round', ['round', 'catches', 'track']), kind: one('kind', 'way', ['way', 'two', 'both']), pushes: null, n: 0, to: 64, seed: 5, going: false }; state.pushes = KINDS[state.kind].slice();
+  { const p = Math.round(+q.get('n')); if (q.has('n') && p >= 0 && p <= N) state.to = p; const s = Math.round(+q.get('seed')); if (s > 0 && s < 1e6) state.seed = s; const h = (q.get('pushes') || '').split(',').map(Number); if (h.length === B && h.every(v => v >= 0 && v <= 8) && h.some(v => v)) { state.pushes = h; state.kind = 'yours'; } }
+  // ── the exact sums, on 240 places to a round ──
+  const cells = h => { const t = h.reduce((a, b) => a + b) * Q, p = new Float64Array(M); for (let i = 0; i < M; i++) p[i] = h[Math.floor(i / Q)] / t; return p; }; // p[i]: from half a round back
+  const caught = c => ((Math.floor((c + .5 - M / 2) / 60 + .5) * 60) % M + M) % M;
+  const ring = (h, on) => { const p = cells(h), r = new Float64Array(M); for (let i = 0; i < M; i++) r[on === 'catches' ? caught(i) : (i + M / 2) % M] += p[i]; return r; };
+  const wrap = (a, b) => { const r = new Float64Array(M); for (let i = 0; i < M; i++) if (a[i]) for (let j = 0; j < M; j++) { const k = i + j; r[k < M ? k : k - M] += a[i] * b[j]; } return r; };
+  // where a slot begins is laid so that home, and each catch, is in the middle of one
+  const slots = r => { const s = new Float64Array(B); for (let i = 0; i < M; i++) s[Math.floor(((i + Q / 2) % M) / Q)] += r[i]; return s; }, off = s => { let t = 0; for (const v of s) t += Math.abs(v - 1 / B); return t / 2; };
+  function falls(h, on) { const p = ring(h, on), o = []; let r = p; for (let n = 1; n <= N; n++) { if (n > 1) r = wrap(r, p); o.push(off(slots(r))); } return o; }
+  const moments = h => { const p = cells(h); let m = 0, v = 0; for (let i = 0; i < M; i++) m += p[i] * ((i + .5) / M - .5); for (let i = 0; i < M; i++) v += p[i] * ((i + .5) / M - .5 - m) ** 2; return { m, v: v + 1 / 12 / M / M }; };
+  const phi = z => { const t = 1 / (1 + .2316419 * Math.abs(z)), d = .3989422804 * Math.exp(-z * z / 2) * t * (.31938153 + t * (-.356563782 + t * (1.781477937 + t * (-1.821255978 + t * 1.330274429)))); return z > 0 ? 1 - d : d; };
+  // off a bell with the same middle and spread, on the track
+  function bells(h) {
+    let p = Array.from(cells(h)), a = 0, z = M; while (!p[a]) a++; while (!p[z - 1]) z--; p = p.slice(a, z); const { m, v } = moments(h), o = []; let r = Float64Array.from(p);
+    for (let n = 1; n <= N; n++) { if (n > 1) { const s = new Float64Array(r.length + p.length - 1); for (let i = 0; i < r.length; i++) { const g = r[i]; if (g > 1e-13) for (let j = 0; j < p.length; j++) s[i + j] += g * p[j]; } r = s; } if (!AT.includes(n)) { o.push(null); continue; } const sd = Math.sqrt(n * v), e = i => (n * (a / M - .5) + (i + (n - 1) / 2) / M - n * m) / sd; let F = phi(e(0)), t = F; for (let i = 0; i < r.length; i++) { const G = phi(e(i + 1)); t += Math.abs(r[i] - G + F); F = G; } o.push((t + 1 - F) / 2); }
+    return o;
+  }
+  // ── the tables ──
+  function rnd(seed) { let s = seed * 7919 % 2147483647 || 1; const u = () => (s = s * 48271 % 2147483647) / 2147483647; for (let i = 0; i < 8; i++) u(); return u; }
+  let X = [], falling = null, belled = null; // X[n][i]: where table i's mark is after n pushes, in rounds from home, not wrapped
+  function run() {
+    const u = rnd(state.seed), h = state.pushes, c = []; let t = 0; for (const v of h) c.push(t += v); X = [new Float32Array(T)];
+    for (let n = 1; n <= N; n++) { const a = X[n - 1], b = new Float32Array(T); for (let i = 0; i < T; i++) { const r = u() * t; let k = 0; while (c[k] <= r) k++; let p = (k + u()) / B - .5; if (state.on === 'catches') p = Math.floor(p * 4 + .5) / 4; b[i] = a[i] + p; } X.push(b); }
+    falling = null; belled = null;
+  }
+  const frac = x => x - Math.floor(x), count = n => { const s = new Float64Array(B); for (const x of X[n]) s[Math.floor(frac(x + .5 / B) * B)] += 1 / T; return s; };
+  // forty other kinds, drawn at random, behind the one in hand
+  const others = (() => { const u = rnd(77), L = []; for (let k = 0; k < 40; k++) { const g = .4 + 7 * u(); L.push(falls(Array.from({ length: B }, () => u() ** g), 'round')); } return L; })();
+  // ── drawn ──
+  const wide = el => Math.max(300, Math.min(832, el.clientWidth || 832)); let shown = 0; // the pushes given, and part of the next while it is going
+  function bench() { if (state.on === 'track') track(); else table(); }
+  function table() {
+    const el = $('bench'), w = wide(el), R = w < 560 ? 76 : 104, cx = w / 2, cy = R + 16, wy = cy + R, H = wy + 92, n = Math.floor(shown + 1e-6), S = count(n), m = X[n][0] + (n < N ? (X[n + 1][0] - X[n][0]) * (shown - n) : 0); el.setAttribute('viewBox', `0 0 ${w} ${H}`);
+    const P = (v, r) => f(cx + r * Math.sin(v * TAU)) + ',' + f(cy + r * Math.cos(v * TAU)), W = v => cx + 2 * R * Math.tan(v * Math.PI), even = R * .24; let s = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="${css('line')}" fill-opacity="0.22" stroke="${css('line')}" stroke-width="2"/>`;
+    for (let k = 0; k < B; k++) { const a = (k - .5) / B, b = (k + .5) / B, r = R - Math.min(R * .94, S[k] * B * even); if (S[k]) s += `<path d="M${P(a, R)}A${R},${R} 0 0 0 ${P(b, R)}L${P(b, r)}A${f(r)},${f(r)} 0 0 1 ${P(a, r)}z" fill="${css('fg')}" fill-opacity="0.34" stroke="${css('panel')}" stroke-width="1.5"/>`; }
+    s += `<circle cx="${cx}" cy="${cy}" r="${f(R - even)}" fill="none" stroke="${css('fg')}" stroke-width="1.4"/>`;
+    if (state.on === 'catches') for (let k = 0; k < 4; k++) s += `<path d="M${P(k / 4 - .012, R)}L${P(k / 4, R - 9)}L${P(k / 4 + .012, R)}z" fill="${css('fg')}"/>`;
+    // the wall: each slot as wide as it stands there, so that slots held alike follow the curve; and how thickly the marks lie in it
+    const base = wy + 1, hi = 78, curve = x => 1 / (1 + ((x - cx) / (2 * R)) ** 2), big = 60; let g = '';
+    for (let k = 0; k < B; k++) { const c = k > B / 2 ? k - B : k; if (c === B / 2) continue; // the slot across from home runs off both ends
+      const a = W((c - .5) / B), b = W((c + .5) / B), d = S[k] * Math.PI * 2 * R / (b - a); g += `<rect x="${f(a)}" y="${base}" width="${f(b - a)}" height="${f(Math.min(hi, d * big))}" fill="${css('fg')}" fill-opacity="0.34" stroke="${css('panel')}" stroke-width="1.5"/>`; }
+    let c = ''; for (let i = 0; i <= 120; i++) { const x = i / 120 * w; c += (i ? 'L' : 'M') + f(x) + ',' + f(base + big * curve(x)); } g += `<path d="${c}" fill="none" stroke="${css('fg')}" stroke-width="1.8"/>`; s += g + `<line x1="0" x2="${w}" y1="${wy}" y2="${wy}" stroke="${css('fg')}" stroke-width="2"/>`;
+    const v = frac(m + .5) - .5, hx = W(v), rim = P(v, R).split(','); s += `<path d="M${cx},${cy - R}L${f(clamp(hx, -4 * w, 5 * w))},${Math.abs(hx) > 5 * w ? f(cy - R + 2 * R * (4.5 * w) / Math.abs(hx)) : wy}" stroke="${css('fg')}" stroke-width="1.4" stroke-dasharray="4 4" opacity="0.8"/><line x1="${cx}" y1="${cy}" x2="${rim[0]}" y2="${rim[1]}" stroke="${css('fg')}" stroke-width="3.4" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="5" fill="${css('fg')}"/><circle cx="${rim[0]}" cy="${rim[1]}" r="7" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="3"/>`;
+    if (hx > -8 && hx < w + 8) s += `<circle cx="${f(hx)}" cy="${wy}" r="6" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2.6"/>`; el.innerHTML = s;
+  }
+  function track() {
+    const el = $('bench'), w = wide(el), R = w < 560 ? 76 : 104, H = 2 * R + 108, y = H - 46, { m, v } = moments(state.pushes), n = Math.floor(shown + 1e-6), at = shown * m, sd = Math.sqrt(Math.max(shown, .02) * v); el.setAttribute('viewBox', `0 0 ${w} ${H}`);
+    let lo = Math.min(-.6, at - 4.2 * sd), hi = Math.max(.6, at + 4.2 * sd); const x = z => 14 + (z - lo) / (hi - lo) * (w - 28); let s = '';
+    const e = Math.max(1 / B, sd / 2.5), a0 = Math.floor(lo / e), S = new Map(); for (let i = 0; i < T; i++) { const p = X[n][i] + (n < N ? (X[n + 1][i] - X[n][i]) * (shown - n) : 0), k = Math.floor(p / e); S.set(k, (S.get(k) || 0) + 1); }
+    const unit = (H - 90) * .72 / .4, up = d => Math.min(H - 70, d * sd * unit); for (const [k, c] of S) if (k >= a0) s += `<rect x="${f(x(k * e))}" y="${f(y - up(c / T / e))}" width="${f(x(e) - x(0))}" height="${f(up(c / T / e))}" fill="${css('fg')}" fill-opacity="0.34" stroke="${css('panel')}" stroke-width="1.5"/>`;
+    if (n) { let c = ''; for (let i = 0; i <= 140; i++) { const z = lo + (hi - lo) * i / 140; c += (i ? 'L' : 'M') + f(x(z)) + ',' + f(y - up(Math.exp(-(((z - at) / sd) ** 2) / 2) / sd / 2.5066)); } s += `<path d="${c}" fill="none" stroke="${css('fg')}" stroke-width="1.8"/>`; }
+    s += `<line x1="0" x2="${w}" y1="${y}" y2="${y}" stroke="${css('fg')}" stroke-width="2"/>`; for (let k = Math.ceil(lo); k <= hi; k++) s += `<line x1="${f(x(k))}" x2="${f(x(k))}" y1="${y}" y2="${y + (k ? 11 : 26)}" stroke="${css(k ? 'line' : 'fg')}" stroke-width="${k ? 1.5 : 3}"/>`;
+    const p = X[n][0] + (n < N ? (X[n + 1][0] - X[n][0]) * (shown - n) : 0); el.innerHTML = s + `<circle cx="${f(clamp(x(p), 8, w - 8))}" cy="${y}" r="7" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="3"/>`;
+  }
+  // the kind of push: a bar for each length, back to the left of the mark in the middle and on to the right
+  function kind() {
+    let s = `<line x1="12" x2="348" y1="178" y2="178" stroke="${css('line')}" stroke-width="2"/>`; const h = state.pushes; for (let i = 0; i < B; i++) s += `<rect x="${12 + i * 14}" y="${f(178 - h[i] * 19)}" width="13" height="${f(h[i] * 19)}" rx="2" fill="${css('fg')}" fill-opacity="0.75"/><rect x="${12 + i * 14}" y="172" width="13" height="6" rx="2" fill="${css('line')}" opacity="${h[i] ? 0 : .5}"/>`;
+    for (let i = -2; i <= 2; i++) s += `<line x1="${180 + i * 84}" x2="${180 + i * 84}" y1="178" y2="${i ? 188 : 198}" stroke="${css(i ? 'line' : 'fg')}" stroke-width="${i ? 1.5 : 3}"/>`;
+    if (state.on === 'catches') for (let i = -2; i <= 2; i++) s += `<path d="M${180 + i * 84 - 6},204l6,-9l6,9z" fill="${css('fg')}"/>`; $('kind').innerHTML = s;
+  }
+  // how far off even, push by push, the pushes by doublings: every other kind thin, this one bold, the tables dots, the band as near even as so many tables by chance come; on the track, how far off a bell
+  let plot = null;
+  function rate() {
+    const Xn = n => 16 + Math.log2(n) / 6 * 328, Y = v => 14 + clamp(-Math.log10(Math.max(v, 1e-9)) / 3, 0, 1) * 180, line = L => { let p = ''; for (const n of AT) if (L[n - 1] != null) p += (p ? 'L' : 'M') + f(Xn(n)) + ',' + f(Y(L[n - 1])); return p; }; plot = { Xn }; let s = state.on === 'track' ? '' : `<rect x="16" y="${f(Y(FLOOR))}" width="328" height="${f(194 - Y(FLOOR))}" fill="${css('line')}" opacity="0.25"/>`;
+    for (const v of [1, .1, .01, .001]) s += `<line x1="16" x2="344" y1="${f(Y(v))}" y2="${f(Y(v))}" stroke="${css('hair')}"/>`; for (let n = 1; n <= 64; n *= 2) s += `<line x1="${f(Xn(n))}" x2="${f(Xn(n))}" y1="14" y2="194" stroke="${css('hair')}"/>`;
+    const on = state.on; if (on !== 'track') s += `<path d="${others.map(line).join('')}" fill="none" stroke="${css('line')}" stroke-width="1"/>`; if (!falling) falling = falls(state.pushes, on === 'track' ? 'round' : on); if (on === 'track' && !belled && !drag) belled = bells(state.pushes);
+    const L = on === 'track' ? belled : falling; if (L) s += `<path d="${line(L)}" fill="none" stroke="${css('fg')}" stroke-width="3" stroke-linejoin="round"${on === 'track' ? ' stroke-dasharray="7 5"' : ''}/>`;
+    if (state.n) { if (on === 'track') { if (L) { const n = AT.filter(a => a <= state.n).pop(); s += `<circle cx="${f(Xn(n))}" cy="${f(Y(L[n - 1]))}" r="5" fill="${css('fg')}"/>`; } } else for (const n of AT) if (n <= state.n) s += `<circle cx="${f(Xn(n))}" cy="${f(Y(off(count(n))))}" r="4.4" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2"/>`; s += `<line x1="${f(Xn(state.n))}" x2="${f(Xn(state.n))}" y1="194" y2="204" stroke="${css('fg')}" stroke-width="3"/>`; }
+    $('rate').innerHTML = s;
+  }
+  function draw() { bench(); kind(); rate(); for (const [id, v] of [['segK', state.kind], ['segO', state.on], ['segN', String(state.to)]]) for (const b of $(id).children) if (b.dataset.v) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  // ── push after push: slowly at first, each one seen, then faster ──
+  let raf = 0, was = 0, drag = false;
+  function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000; was = Math.max(was, t); let k = shown + dt * (1.1 + shown * .55); if (k >= state.to) { k = state.to; state.going = false; } const n = Math.floor(k + 1e-6), step = n !== state.n; shown = k; state.n = n; bench(); if (step) rate(); if (state.going) go(); }
+  const go = () => { if (!raf) raf = requestAnimationFrame(tick); };
+  function play(on = true, fresh = true) { if (fresh) { run(); shown = 0; } if (shown > state.to) shown = state.to; if (on && !calm && shown < state.to) { state.going = true; was = performance.now(); go(); } else { state.going = false; shown = state.to; } state.n = Math.floor(shown); draw(); }
+  $('segK').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.kind = b.dataset.v; state.pushes = KINDS[state.kind].slice(); play(); } }); $('segO').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.on = b.dataset.v; play(); } });
+  $('segN').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (!b.dataset.v) { state.seed++; play(); return; } state.to = +b.dataset.v; play(true, false); });
+  // the kind drawn by hand
+  const K = $('kind'); let last = -1; const set = e => { const b = K.getBoundingClientRect(), x = (e.clientX - b.left) / b.width * 360, y = (e.clientY - b.top) / b.height * 212, i = clamp(Math.floor((x - 12) / 14), 0, B - 1), h = y > 172 ? 0 : clamp((178 - y) / 19, 0, 8), a = last < 0 ? i : last; for (let j = Math.min(a, i); j <= Math.max(a, i); j++) put(j, h); last = i; };
+  function put(i, h) { const o = state.pushes[i]; state.pushes[i] = h; if (!state.pushes.some(v => v > 0)) state.pushes[i] = Math.max(o, .4); state.kind = 'yours'; }
+  const still = () => { state.going = false; run(); shown = 0; state.n = 0; draw(); };
+  K.addEventListener('pointerdown', e => { drag = true; last = -1; try { K.setPointerCapture(e.pointerId); } catch (_) {} set(e); still(); e.preventDefault(); }); K.addEventListener('pointermove', e => { if (drag) { set(e); still(); } }); for (const n of ['pointerup', 'pointercancel']) K.addEventListener(n, () => { if (drag) { drag = false; play(); } });
+  let key = B / 2 + 1; K.addEventListener('keydown', e => { const d = { ArrowRight: [1, 0], ArrowLeft: [-1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key]; if (!d) return; e.preventDefault(); if (d[0]) { const v = state.pushes; state.pushes = v.map((_, i) => v[(i - d[0] + B) % B]); state.kind = 'yours'; } else { while (!state.pushes[key]) key = (key + 1) % B; put(key, clamp(state.pushes[key] + d[1], 0, 8)); } play(false); });
+  $('rate').addEventListener('click', e => { const b = $('rate').getBoundingClientRect(), x = (e.clientX - b.left) / b.width * 360; let m = 1; for (const n of AT) if (Math.abs(plot.Xn(n) - x) < Math.abs(plot.Xn(m) - x)) m = n; state.to = m; shown = m; play(false, false); });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__push = { state, falls, bells, off, count, play, draw, get X() { return X; } }; play(q.get('go') !== '0');
+})();
+</script>
+</body>
+</html>

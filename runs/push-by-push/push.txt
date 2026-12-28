@@ -1,0 +1,18 @@
+off even after       1       2       4       8      16      32      64    pushes    the largest |c_k|, its k
+one way         0.6528  0.5216  0.3716  0.2100  0.0698  0.0077  0.0001              0.8711, 1
+               by |c|^n: the last forty pushes' fall a push 0.8710
+short or long   0.7500  0.5755  0.3259  0.1522  0.0352  0.0021  0.0000              0.8364, 3
+               by |c|^n: the last forty pushes' fall a push 0.8358
+both ways       0.6786  0.4945  0.2455  0.0740  0.0078  0.0001  0.0000              0.7608, 3
+               by |c|^n: the last forty pushes' fall a push 0.7600
+one way        four catches: 0.9167 0.8750 0.8333 0.8333 0.8333 0.8333 0.8333  in how many places: 4
+short or long  four catches: 0.9167 0.9167 0.9167 0.9167 0.9167 0.9167 0.9167  in how many places: 2
+both ways      four catches: 0.8750 0.8333 0.8333 0.8333 0.8333 0.8333 0.8333  in how many places: 4
+2,000 kinds drawn at random, after 64 pushes: the farthest off even 0.00013
+the slowest that can be drawn, one bar of the 24: off even after 64 0.581, after 1,000 0.0374, after 5,000 0.000000
+on a straight track, in rounds of the table: how far on, how spread, and the share off a bell of that place and spread
+one way        0.16 0.08 0.196 | 0.32 0.12 0.076 | 0.64 0.17 0.041 | 1.28 0.23 0.027 | 2.56 0.33 0.018 | 5.11 0.47 0.013 | 10.22 0.66 0.009
+short or long  0.22 0.18 0.785 | 0.45 0.26 0.618 | 0.90 0.37 0.489 | 1.79 0.52 0.338 | 3.58 0.73 0.176 | 7.17 1.04 0.049 | 14.33 1.47 0.009
+both ways      0.02 0.14 0.584 | 0.04 0.19 0.405 | 0.08 0.27 0.246 | 0.17 0.38 0.092 | 0.33 0.54 0.030 | 0.67 0.77 0.019 | 1.33 1.09 0.014
+the Cauchy gives each of the 24 slots, as ratios, 1/24: True
+relating two ratios is adding their turns: (s + t)/(1 - st) = 5.797884, tan of half the sum 5.797884

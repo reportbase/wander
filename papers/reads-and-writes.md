@@ -3360,6 +3360,15 @@ gamma-ray bursts, the largest was the first. A writer's sum, of a law with a mea
 1/√n. The thumb sets the pace: four terms with the thumb at that record's median, and twenty-four with it 18.7 times
 off.
 
+*Push after push* shows it on a round table (`push-by-push.html`, `runs/push-by-push/push.py`). The table is pushed
+again and again, every push of one crooked kind and none told by the ones before, and its mark's place, as a ratio, is
+the tangent of half the turn; the side of home is counted, so c_k is the mean of wᵏ. Pushes all one way and never over
+three eighths of a round leave the marks 0.65 off even after one, 0.21 after eight and 0.0001 after 64, off even being
+the share that would have to be moved for 24 slots to hold alike. The fall is |c₁| = 0.871 a push, as the law has it.
+Two things break it. A table that stops only at four catches has |c₄| = 1, and stays 0.83 off for ever: every |c_k| has
+to be under 1. And a straight track has no even to go to: there the pushes only add, the middle goes on, the spread
+grows as √n, and the shape goes to a bell. The round is the play's, and where marks land is paint.
+
 **The join.** K places are a ring when a step on from the last is the first. That one step is all that closes it, the
 same whether the ring has two places or the p + 1 of a prime (§15b), and it is there before anything is in the places
 and before number. A finite capacity with no last place must close: step from any place to its next and go on, and with
@@ -7506,10 +7515,10 @@ Pages that show what the paper says, with no text of their own: *A relation spac
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
-`reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html` for §5; `any-centre.html` for §3;
-`plank.html` and `plate.html` for §5a; `tree-sights.html` and `coin-photo.html` for §9; `book-turns.html`,
-`globe-dots.html` and `find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html` for §15a;
-`two-dials.html` for §15b.
+`reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` for §5;
+`any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `tree-sights.html` and `coin-photo.html` for §9;
+`book-turns.html`, `globe-dots.html` and `find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html`
+for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
