@@ -691,7 +691,9 @@ bd. The chart x = b/a, y = c/a with the length g_k that comes with the bend k = 
 reads are its shortest ways, that the move composing a with b keeps it and is (s + e)/(1 − kse) on a read, that its
 curve is k everywhere, and that along a read through home it is the fisheye and its area the 2D Cauchy; in floats,
 triangles of three reads adding to π + k × area, and at k = −1 reads that never cross. Classical pieces (Beltrami,
-Klein, Girard); the reading would be the paper's.
+Klein, Girard); the reading would be the paper's. Run the same day (Tom: "yes, run it"): all held but P2, whose map left
+c unscaled and so was no move at +1 and −1; `runs/mutual-curve/move.py`, written after the run, takes the pair of length
+one, which keeps the curve at all three. Triangles to 3 × 10⁻¹³; at −1, 0.68 of pairs of reads cross.
 
 *`plans/horizon-home.md` and `runs/horizon-home/check.py`, home taken out to the horizon (28 Dec 2026; Tom: "there is no
 actual join. that is just abstract mathematical space.", then what to prove, and "and that this construction closes into
