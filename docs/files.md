@@ -691,6 +691,13 @@ home between acts by a spin times the wait. Even waits give the fixed roll; wait
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
 
+*`plans/k-layout.md` and `runs/k-layout/check.py`, which count follows from the noise (28 Dec 2026; Tom, of R1940: "look
+for data"; "plan the check"):* on the two Fermi GBM hours KMS read, the share of a bin's photons in its second half, and
+the box width at which consecutive bins keep one box half the time; worked out before the run, w½ = 2.0795 σ for normal
+noise, so the data set the width at the nexus and the count is the layout's, π/(4w) for equal weight and 1/(2w²) + 1 for
+equal width. One prediction, P1, w½ within 5% of 2.0795 σ_q at T = 0.01, 0.1, 1 s. Needs heasarc.gsfc.nasa.gov and
+astropy at the run. Written and merged before the run; not yet run.
+
 *`plans/box-count.md` and `runs/box-count/check.py`, how many boxes, and the thumb's value (28 Dec 2026; Tom: "so how
 many boxes is optimal. it must then depend on the value assigned to the thumb."; "yes, write the plan"):* Tom's
 proposal, not ruled, that the write lays boxes all as wide as the first, centred at home, each as tall as the Cauchy at
