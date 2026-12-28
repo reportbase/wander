@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Breaks in half</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 15a, "A layer
+   that breaks", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#layer, #where, #steps { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #layer { cursor: pointer; touch-action: pan-y; } .pullr { align-items: center; gap: 10px; } #drag { width: 190px; max-width: 46vw; accent-color: var(--fg); touch-action: pan-y; } .seg button:disabled { opacity: .4; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Breaks in half</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegL">The layer</span><div class="seg" id="segL" role="group" aria-labelledby="lsegL"><button type="button" data-v="short">Short</button><button type="button" data-v="long">Long</button></div></div>
+      <div class="ctl"><span id="lsegS">What is in it</span><div class="seg" id="segS" role="group" aria-labelledby="lsegS"><button type="button" data-v="even">Alike all along</button><button type="button" data-v="flaws">Flaws</button><button type="button" id="bAgain">Others</button></div></div>
+      <div class="ctl"><span id="lsegP">Press to put</span><div class="seg" id="segP" role="group" aria-labelledby="lsegP"><button type="button" data-v="grain">The grain</button><button type="button" data-v="nick">A nick</button><button type="button" id="bMend">Mend</button></div></div>
+      <div class="ctl pullc"><label for="drag">How hard it is drawn out</label><div class="seg pullr"><button type="button" id="bDraw">Draw it out</button><input type="range" id="drag" min="0" max="1000" step="1"></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="layer" role="group" aria-label="A stiff layer drawn out lengthwise. Above it, how hard each piece is pulled along its length, against the strength it parts at. Below, a line for each break, the piece the grain is in and its middle, with the step from the last middle. Green where a piece parted at its middle, violet where it did not. Press or drag to put the grain, or a nick."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="where" viewBox="0 0 360 360" role="img" aria-label="Every break: across, how long its piece was, long at the left, each line half the last; up, where in the piece it fell. The broken line is the middle. The grain's own are ringed."></svg></div>
+    <div class="figure"><svg id="steps" viewBox="0 0 360 360" role="img" aria-label="For each break of the grain's piece, the step its middle took, dark, beside how wide the next two places are. Each line up is a doubling."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // BREAKS IN HALF (28 Dec 2026, Tom, after There and back: "build the next demo"; plans/claim-demos.md, section 49).
+  // The paper's section 15a, "A layer that breaks" (C5.40; R1849, R1895); runs/breaks-in-half/layer.py.
+  //
+  // A thin stiff layer lies in something softer that is drawn out lengthwise. The soft stuff drags on it all along, and the drag adds up from each end inward, so a short piece is pulled hardest at its middle and parts there. Each piece then has two ends of its own.
+  // Follow one grain. At every break it is in one piece or the other, for certain. Its piece's middle is the next home, and the next two places are just as wide as the step home took. That is the write's rule, done by a layer.
+  // Taken away: the short piece. In a long one the pull is level over most of the length, and the least flaw chooses where it parts. Or the even strength: flaws all along, or a nick put in by hand.
+  // It runs out: half as long a piece asks for twice the drag.
+  // Put in: the mechanics, a drag alike all along, the level pull past a reach, and how the flaws are spread. The layer is made up, and is no evidence about rock.
+  // Never that a layer is a read: its two parts are lengths of one stuff, its breaks after the first are not a read's edges, and it reads no grain. A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), one = (k, d, L) => L.includes(q.get(k)) ? q.get(k) : d, num = (k, d, a, b) => { const v = parseFloat(q.get(k)); return Number.isFinite(v) ? clamp(v, a, b) : d; };
+  const N = 2048, MOST = 100, state = { size: one('size', 'short', ['short', 'long']), stuff: one('stuff', 'even', ['even', 'flaws']), seed: Math.round(num('seed', 2, 1, 1e6)), grain: Math.round(num('grain', .69, 0, 1) * (N - 2)) + 1, nicks: q.get('nick') === null ? [] : [Math.round(num('nick', .3, .01, .99) * N)], press: 'grain', drag: MOST, going: false };
+  const rnd = a => () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }, reach = () => state.size === 'long' ? N / 16 : N;
+  let S = [], B = [], G = []; const pull = (i, lo, hi) => Math.min(i - lo, hi - i, reach()) / N;
+  function reckon() { const r = rnd(state.seed * 7919); S = Array.from({ length: N + 1 }, () => { const u = 1 - r(); return state.stuff === 'even' ? 1 + 1e-9 * u : Math.pow(-Math.log(u), .1); }); for (const n of state.nicks) S[n] = .3; B = []; const part = (lo, hi, d0) => { if (hi - lo < 2) return; let d = Infinity, x = 0; for (let i = lo + 1; i < hi; i++) { const v = S[i] / pull(i, lo, hi); if (v < d) { d = v; x = i; } } d = Math.max(d, d0); if (d > MOST) return; B.push({ d, lo, x, hi }); part(lo, x, d); part(x, hi, d); }; part(0, N, 0); G = B.filter(b => b.lo < state.grain && b.hi >= state.grain); }
+  // the grain's own breaks: its piece before and after each, the step home takes, and how wide the next two places are
+  const mine = () => G.map(b => { const left = state.grain <= b.x, lo = left ? b.lo : b.x, hi = left ? b.x : b.hi; return { ...b, nlo: lo, nhi: hi, step: Math.abs(lo + hi - b.lo - b.hi) / 2, next: (hi - lo) / 2, even: Math.abs(2 * b.x - b.lo - b.hi) <= .1 * (b.hi - b.lo) }; });
+  const wide = el => Math.max(300, Math.min(832, el.clientWidth || 832)); let bw = 0;
+  function layer() {
+    const el = $('layer'), w = bw = wide(el), m = 16, H = 430, X = i => m + i / N * (w - 2 * m), M = mine(), live = B.filter(b => b.d <= state.drag), cuts = [0, ...live.map(b => b.x).sort((a, b) => a - b), N]; el.setAttribute('viewBox', `0 0 ${w} ${H}`); let s = '';
+    // the pull along every piece, up to the strength it parts at
+    const top = 14, base = 92, y = v => base - Math.min(1.05, v) * 66; let d = `M${X(0)},${base}`; for (let k = 0; k + 1 < cuts.length; k++) { const lo = cuts[k], hi = cuts[k + 1], R = Math.min(reach(), (hi - lo) / 2), p = f(y(state.drag * R / N)); d += `L${f(X(lo))},${base}L${f(X(lo + R))},${p}L${f(X(hi - R))},${p}L${f(X(hi))},${base}`; } s += `<path d="${d}Z" fill="${css('muted')}" fill-opacity="0.22" stroke="${css('muted')}" stroke-width="1.5"/>`; if (state.stuff === 'even') s += `<path d="M${m},${f(y(1))}H${w - m}" stroke="${css('fg')}" stroke-width="1.5" stroke-dasharray="6 5"/>`;
+    // the layer, its pieces drawn a little apart
+    const gap = Math.min(2.2, (w - 2 * m) / N * 10); for (let k = 0; k + 1 < cuts.length; k++) { const a = X(cuts[k]) + (k ? gap : 0), b = X(cuts[k + 1]) - (k + 2 < cuts.length ? gap : 0); s += `<rect x="${f(a)}" y="${base + 6}" width="${f(Math.max(.8, b - a))}" height="34" rx="2" fill="${css('muted')}" fill-opacity="${state.grain > cuts[k] && state.grain <= cuts[k + 1] ? 1 : .5}"/>`; } for (const n of state.nicks) s += `<path d="M${f(X(n) - 6)},${base + 5}h12l-6,12z" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="1.5"/>`;
+    const gx = X(state.grain - .5); s += `<path d="M${f(gx)},${base + 40}V${H - 12}" stroke="${css('fg')}" stroke-width="1" stroke-dasharray="2 5" opacity="0.6"/>`;
+    // the grain's piece after each break, a line for each, its middle the next home, and the step there
+    const rows = Math.max(7, M.length + 1), rh = Math.min(40, (H - 160) / rows), Y = k => 158 + (k + .4) * rh, bar = Math.min(12, rh * .42), piece = (k, lo, hi, c) => `<rect x="${f(X(lo))}" y="${f(Y(k) - bar / 2)}" width="${f(X(hi) - X(lo))}" height="${f(bar)}" rx="2" fill="${css(c)}" fill-opacity="0.45"/>`; s += piece(0, 0, N, 'muted') + `<circle cx="${f(X(N / 2))}" cy="${f(Y(0))}" r="4.5" fill="${css('fg')}"/>`;
+    M.forEach((b, i) => { if (b.d > state.drag) return; const c = b.even ? 'over' : 'off', h0 = X((b.lo + b.hi) / 2), h1 = X((b.nlo + b.nhi) / 2); s += piece(i + 1, b.nlo, b.nhi, c) + `<path d="M${f(h0)},${f(Y(i))}L${f(h1)},${f(Y(i + 1))}" stroke="${css('fg')}" stroke-width="1.5"/><path d="M${f(X(b.x))},${f(Y(i) - bar / 2 - 3)}v${f(bar + 6)}" stroke="${css(c)}" stroke-width="3"/><circle cx="${f(h1)}" cy="${f(Y(i + 1))}" r="4.5" fill="${css('fg')}"/>`; });
+    s += `<circle cx="${f(gx)}" cy="${base + 23}" r="6.5" fill="${css('fg')}" stroke="${css('panel')}" stroke-width="2"/>`; el.innerHTML = s;
+  }
+  // every break there is: across, how long its piece was, long at the left and halving a line; up, where in the piece it fell, the middle line its middle
+  function where() { let s = ''; const x = n => 22 + 316 * Math.log2(N / n) / 6.4; for (let k = 0; k <= 6; k++) s += `<path d="M${f(x(N / 2 ** k))},14V346" stroke="${css('line')}" stroke-width="1"/>`; s += `<path d="M14,180H346" stroke="${css('muted')}" stroke-width="1.5" stroke-dasharray="6 5"/><rect x="14" y="14" width="332" height="332" fill="none" stroke="${css('line')}" stroke-width="2"/>`; const own = new Set(G); for (const b of B) { const n = b.hi - b.lo, u = (b.x - b.lo) / n, on = b.d <= state.drag, c = Math.abs(u - .5) <= .05 ? 'over' : 'off'; s += `<circle cx="${f(x(n))}" cy="${f(346 - 332 * u)}" r="${own.has(b) ? 7 : 5}" fill="${css(c)}" fill-opacity="${on ? .7 : .15}"${own.has(b) ? ` stroke="${css('fg')}" stroke-width="2"` : ''}/>`; } $('where').innerHTML = s; }
+  // the grain's own acts: the step home took, dark, beside how wide the next two places are; each line up a doubling
+  function steps() { const M = mine(), n = Math.max(6, M.length), cw = 332 / n, y = v => clamp(346 - (Math.log2(v / N) + 8.5) * 47, 14, 346); let s = ''; for (let k = -8; k <= -2; k++) s += `<path d="M14,${f(y(N * 2 ** k))}H346" stroke="${css('line')}" stroke-width="1"/>`; M.forEach((b, i) => { const o = b.d <= state.drag ? 1 : .2, a = 14 + i * cw; s += `<rect x="${f(a + cw * .12)}" y="${f(y(b.step))}" width="${f(cw * .34)}" height="${f(346 - y(b.step))}" fill="${css('fg')}" opacity="${o}"/><rect x="${f(a + cw * .54)}" y="${f(y(b.next))}" width="${f(cw * .34)}" height="${f(346 - y(b.next))}" fill="${css(b.even ? 'over' : 'off')}" opacity="${o}"/>`; }); s += `<path d="M14,347H346" stroke="${css('fg')}" stroke-width="2"/>`; $('steps').innerHTML = s; }
+  function draw() { layer(); where(); steps(); for (const [id, v] of [['segL', state.size], ['segS', state.stuff], ['segP', state.press]]) for (const b of $(id).children) if (b.dataset.v) b.setAttribute('aria-pressed', b.dataset.v === v); $('drag').value = Math.log(state.drag) / Math.log(MOST) * 1000; $('bMend').disabled = !state.nicks.length; }
+  let raf = 0, was = 0; const go = () => { if (!raf) raf = requestAnimationFrame(tick); }; function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000; was = Math.max(was, t); state.drag = Math.min(MOST, state.drag * Math.pow(MOST, dt / 8)); if (state.drag >= MOST) state.going = false; draw(); go(); }
+  function play() { state.going = false; if (calm) state.drag = MOST; else { state.drag = 1; state.going = true; was = performance.now(); go(); } draw(); }
+  const again = () => { reckon(); play(); }; $('segL').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.size = b.dataset.v; again(); } }); $('segS').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.id === 'bAgain') { state.seed++; state.stuff = 'flaws'; } else state.stuff = b.dataset.v; again(); }); $('segP').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.id === 'bMend') { state.nicks = []; again(); } else { state.press = b.dataset.v; draw(); } }); $('bDraw').addEventListener('click', play); $('drag').addEventListener('input', () => { state.going = false; state.drag = Math.pow(MOST, $('drag').value / 1000); draw(); });
+  // press the layer: the grain goes there, or a nick is put there
+  let down = false; const place = e => { const b = $('layer').getBoundingClientRect(); return clamp(Math.round(((e.clientX - b.left) / b.width * bw - 16) / (bw - 32) * N), 1, N - 1); }, move = e => { state.grain = place(e); G = B.filter(b => b.lo < state.grain && b.hi >= state.grain); draw(); }; $('layer').addEventListener('pointerdown', e => { if (state.press === 'nick') { if (state.nicks.length < 8) state.nicks.push(place(e)); reckon(); state.going = false; state.drag = MOST; draw(); return; } down = true; try { $('layer').setPointerCapture(e.pointerId); } catch (_) { } move(e); }); $('layer').addEventListener('pointermove', e => { if (down) move(e); }); for (const n of ['pointerup', 'pointercancel']) $('layer').addEventListener(n, () => { down = false; });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } }); window.__layer = { state, reckon, mine, draw, play, get breaks() { return B; }, N }; reckon(); if (q.get('go') === '0') { state.drag = num('drag', MOST, 1, MOST); draw(); } else play();
+})();
+</script>
+</body>
+</html>
