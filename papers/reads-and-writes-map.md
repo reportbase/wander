@@ -233,7 +233,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 2479: Any K, and no size — R1681, R1796, R1801, R1803 — [C4.10]
 - 2488: The quantization loss — R1804, R1807, R1848, R1851, R1853 — [C4.11]
   - 2507: Two distortions — `two-toolbars.html` — [C4.12]
-  - 2520: Alike in purpose — R1948, R1949, R1950 — `two-toolbars.html` — [C4.52]
+  - 2520: Alike in purpose — R1948, R1949, R1951 — `two-toolbars.html` — [C4.52]
   - 2535: The buttons' heights — R1870, R1941 — `runs/button-heights/check.py`; `two-toolbars.html` — [C4.48]
   - 2549: The toolbar as a picture of the cycle — R1672, R1939, R1942 — [C4.49]
   - 2563: The toolbar's moves — R1672, R1836, R1845, R1854, R1857, R1896, R1898, R1943 — `runs/toolbar-moves/check.py`; `two-toolbars.html` — [C4.50]
@@ -1225,7 +1225,8 @@ read again.
 - R1947: 1254 (2, What is left at the bottom); 1283 (2, Two things come out); 1322 (2, The two beside the six); 1539 (2, Why a read has a finite number of places)
 - R1948: 2520 (4, Alike in purpose)
 - R1949: 2520 (4, Alike in purpose)
-- R1950: 1322 (2, The two beside the six); 1539 (2, Why a read has a finite number of places); 1782 (3, K is laid on top); 2520 (4, Alike in purpose)
+- R1950: 1322 (2, The two beside the six); 1539 (2, Why a read has a finite number of places); 1782 (3, K is laid on top)
+- R1951: 2520 (4, Alike in purpose)
 
 ## Runs the paper cites
 

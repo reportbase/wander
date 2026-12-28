@@ -2517,7 +2517,7 @@ is how unlike the two halves of one place are on a straight line. The array lays
 back by one arctangent; the relation space finds a pixel's slot by division and needs one tangent a layout, and no
 arctangent.
 
-*Alike in purpose* (R1949, rewording R1948; R1950; Tom: "they are similar in purpose, not function. both let you browse
+*Alike in purpose* (R1949, rewording R1948; R1951; Tom: "they are similar in purpose, not function. both let you browse
 their relation space."; asked whether to rule and record it and split the figure: "rule and record, split the figure.
 that only supports this comparison. arctan has n relation space modifications to the more simple cauchy."). The
 arctangent and the Cauchy are alike in purpose, not in function: each is for browsing. The Cauchy is the simpler. It
@@ -2527,7 +2527,7 @@ arctangent browses the N relation space, a turn for each item, and its modificat
 space's: N, the whole round, π, and the turn as the coordinate: the dual vantage's way, the array's toolbar.
 `two-toolbars.html` sets the two side by side, and only for this comparison. That arctan(t)/π + ½ is the Cauchy's weight
 out to t is classical arithmetic, and not their likeness. A relation space is browsed with the Cauchy, never with the
-arctangent (R1950; Tom: "what ever classical says is still correct. this was more an insight about purpose. you can
+arctangent (R1951; Tom: "what ever classical says is still correct. this was more an insight about purpose. you can
 browse a relation space, but you do it with cauchy not arctan."; asked whether to rule and record it: "rule and
 record"): the arctangent browses an array of N, which is the N relation space with its modifications; what classical
 says of the two stays correct. Never say they are one function, nor that the read takes an arctangent.
