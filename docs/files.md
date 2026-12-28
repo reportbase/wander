@@ -173,6 +173,16 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`city-blocks.html`, city blocks (28 Dec 2026, Tom, after the lamp page: "build the next demo").*
+`plans/claim-demos.md`, section 44; §3's "Where a stream comes in parts" (C3.17, R1843). A town in square blocks seen
+from above and a walk of n whole blocks, east in blue and north in red, with the read's K places as lines from the first
+corner: green where some walk of that length can end, broken where none can, gold as much east as north. Beside it every
+number of blocks, a row each, and under both the walk as a bar cut into its blocks over the K places. Drag the end or
+the cut, press a square, the arrow keys; every walk of that length in turn. A town, or an open field, where any place
+can be ended in. `?K=` 4, 8, 16, 32; `?n=` 1 to 24, to 48 at K = 32; `?on=` town, field; `?north=` the share that goes
+north; `?go=0`. `window.__blocks` (`state`, `place`, `edge`, `met`, `share`, `most`, `draw`, `play`). Its check is
+`runs/city-blocks/blocks.py`. No text on it.
+
 *`lamp-post.html`, a lamp and a long road (28 Dec 2026, Tom, after the arrow page: "build the next demo").*
 `plans/claim-demos.md`, section 43; §3's "Calibrated against the map" and "Where the slots fall", and §9's "Extents by
 degrees" (C3.32, C3.28, C9.3; R1629, R1659). A lamp on a post beside a road, tipped from straight down to level by K
