@@ -69,8 +69,11 @@ print('6. Three members, from the place where all are equal')
 p = sp.Matrix(sp.symbols('a b c', positive=True)); one3 = sp.Matrix([1, 1, 1]) / sp.sqrt(3)
 off = p / p.dot(one3) - one3
 share = p / sum(p)
-print('   the slopes from the triple nexus are sqrt(3) (share - 1/3):',
+print('   the offset from the triple nexus has the parts sqrt(3) (share - 1/3) along a, b and c:',
       sp.simplify(off - sp.sqrt(3) * (share - sp.ones(3, 1) / 3)) == sp.zeros(3, 1))
+ways = [sp.Matrix([3 * int(i == j) - 1 for i in range(3)]) / sp.sqrt(6) for j in range(3)]   # square to the nexus, toward each member
+print('   so the slope toward each member is (3/sqrt(2)) (share - 1/3):',
+      all(sp.simplify(off.dot(ways[j]) - 3 / sp.sqrt(2) * (share[j] - sp.Rational(1, 3))) == 0 for j in range(3)))
 def slope(u, v):
     u, v = sp.Matrix(u), sp.Matrix(v); d = u.dot(v)
     return sp.sqrt(sp.Rational(u.dot(u) * v.dot(v), d**2) - 1)

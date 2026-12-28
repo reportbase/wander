@@ -10645,6 +10645,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1936** (28 Dec 2026; Tom, asked whether to make the 29 repairs to section 2 and record the new wording of the six
+  things held, with the missing ones added: "yes, make the repairs and record the new wording"). **Three things more
+  are held, beside the six, because the reasons in §2 use them: each place of a read has a next one, to either side;
+  joining makes no jump, near places having near b : c; and a and b are different, not two lots of one stuff. Whether
+  any of the three follows from the rest was not tried.** Settles what R1935 left open. No case is given for any of
+  the three, as there is for each of the six. Argued, read by no mathematician; no new number (R1698).
+  `plans/section-2-cold-2.md`; §2, C2.54.
 - **R1935** (28 Dec 2026; Tom, asked whether to record this wording of the six as a ruling and bring section 2 into
   line: "yes, record this wording and bring section 2 into line"). **The six things held are worded so. Read: how
   the members stand is how much there is of each to the others, as much of the one at the other as of the other at
@@ -14848,6 +14855,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   angle; about 0.15% of the cooling gas's contacts were met late; a blast's yield needs three amounts and not two; the
   flock's density was 4 and not 0.4; the belt's median is its cut's; and the cause of the gas's shortfall was not
   tested here. Most of the runs told there lost a prediction that is not told. Nothing moves a ruling.
+- **R1936 recorded, and section 2 repaired** (28 Dec 2026; Tom: "yes, make the repairs and record the new wording"):
+  *Reads and Writes* §2, "What is left at the bottom", and the 21 repairs of `plans/section-2-cold-2.md` that R1935
+  had not made, among them the slope told from a = b = c, (3/√2)·(share − ⅓), in `runs/nexus-facts/check.py` as well.
+  C2.2, C2.4, C2.20, C2.40, C2.42, C2.47 and C2.54 changed; the state page; both rules files.
 - **R1935 recorded** (28 Dec 2026; Tom: "yes, record this wording and bring section 2 into line"): *Reads and
   Writes* §2, "What is left at the bottom" reworded, with what comes out and what the reasons use besides, and a
   clause each in the passages on the one sentence, one number, no gap, one read between any two, how reads cross, a
