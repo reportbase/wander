@@ -1,0 +1,11 @@
+200 paths, 2000 reads each; A at a random place, the first step 0.1 to 10 gaps
+
+1. One home read between A and B, by gap g (all over g)
+   g = 0.015625: median place 0.786 g, median off 0.205 g (reads 100-200: 0.202 g, late over early 1.013), told within 0.01 g on 0.0203 of reads
+   g =        1: median place 0.786 g, median off 0.205 g (reads 100-200: 0.202 g, late over early 1.013), told within 0.01 g on 0.0203 of reads
+   g =       64: median place 0.786 g, median off 0.205 g (reads 100-200: 0.202 g, late over early 1.013), told within 0.01 g on 0.0203 of reads
+   the same over every g, to 1e-9: True
+
+2. Controls, in fractions, 30 reads of each thing
+   two homes, one a thing, read in turn: worst off after 30 reads each 9.28e-09 g
+   one home on one thing: worst off after 30 reads 9.28e-09 g
