@@ -2462,6 +2462,16 @@ unread by any mathematician; the two vantages need not agree only where they ask
 Part III are not all in the physics paper; and a pointer to the Closing is put right. C0.3 follows. No premise is
 moved.*
 
+*28 December 2026: R1931, §10's "What sets the place across" (Tom: "yes" to the plan, "Run the check", then "Draft the
+wording" and "Rule and record"). §10 gains a paragraph, "Another thing beside it": where one cycle reads two things and
+one rule rolls the place across for both, a still second thing's kept places tell most of the rule for a moving thing
+too. The Closing's item on the place across and the state page say so, C10.18 is new and C10.6 names R1931, checked by
+`runs/across-pair/check.py`. Two of the plan's predictions were killed and are said in the plan. No premise is moved.*
+
+*28 December 2026, the same day: `breaks-in-half.html` for §15a's "A layer that breaks", C5.40 (Tom, after There and
+back: "build the next demo"). §15a gains a paragraph on a made layer, short and long, and C5.40 has one more check,
+`runs/breaks-in-half/layer.py`. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

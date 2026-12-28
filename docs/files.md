@@ -1,3 +1,9 @@
+*`plans/nine-things.md`, `runs/nine-things/check.py` (28 Dec 2026, Tom, asked whether to test whether any of the nine
+follows from the others: "yes, test whether any of the nine follows from the others"):* three of R1930's nine are not
+separate. Nothing needs that there be no fourth member, the relation space spoken of being that of a, b and c; holding b : c is what
+*read* means; something kept is inside the next read being of what was kept. For each of the six left there is a case that has
+the other five and not it. A wording is offered and not ruled.
+
 *`plans/what-is-left.md`, `runs/what-is-left/check.py` (28 Dec 2026, Tom, asked whether to trace the reasons, look for
 circles, and list what is left at the bottom: "yes"):* nine things are held with no reason under them, five for the
 read, three for the write and one for size. As the passages are worded five of the read's reasons stand in one circle
@@ -257,6 +263,16 @@ with the paces not counted. `?apart=` close, best, far; `?second=` along, same, 
 `?from=`, `?to=` the two places, in paces along a path of 48; `?slip=` degrees; `?seed=`; `?go=0`. `window.__sights`
 (`state`, `run`, `law`, `middling`, `draw`, `play`, `set`, `R`, `been`). Its check is `runs/two-sights/tree.py`. No text
 on it.
+
+*`breaks-in-half.html`, breaks in half (28 Dec 2026, Tom, after There and back: "build the next demo").*
+`plans/claim-demos.md`, section 49; §15a's "A layer that breaks" (C5.40). A stiff layer in something softer, drawn out
+harder and harder: over it how hard each piece is pulled along its length, against the strength it parts at; under it a
+line for each break, the piece one grain is in, its middle, and the step from the last middle, green where a piece
+parted within a twentieth of its middle and violet where not. Below, every break by how long its piece was and where in
+it it fell, and for the grain's own breaks the step home took beside how wide the next two places are. The layer short
+or long (its pull level past a sixteenth of it), alike or with flaws, the grain or a nick put by a press. `?size=`
+short, long; `?stuff=` even, flaws; `?grain=`, `?nick=` 0 to 1; `?drag=` 1 to 100; `?seed=`; `?go=0`. `window.__layer`
+(`state`, `reckon`, `mine`, `draw`, `play`, `breaks`, `N`). Its check is `runs/breaks-in-half/layer.py`. No text on it.
 
 *`running-guess.html`, a running guess (27 Dec 2026, Tom, asked whether to build a page about keeping one running guess
 in place of the whole list: "yes, build the guess page").* `plans/claim-demos.md`, section 38; §15a's "A body that

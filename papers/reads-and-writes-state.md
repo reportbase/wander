@@ -124,7 +124,8 @@ Each was looked for and is kept as a limit, not closed.
   opposite against another (R1771).
 - What sets which place lies across is not in the relation space, and for a thing that moves, or under the handover, not
   in the record either; for a thing that holds still, read by the first page's write, kept places tell most of it
-  (R1783, R1919).
+  (R1783, R1919); and where one cycle reads a moving thing and a still one with one rule for both, which is put in, the
+  still one's kept places tell most of it for both (R1931).
 - The primes: 3 on the line, the half points at eight, which K a read uses, a read telling a three-member turn apart,
   the laws that do not commute (R1800).
 - K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes
