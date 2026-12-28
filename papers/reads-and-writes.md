@@ -2503,6 +2503,15 @@ is how unlike the two halves of one place are on a straight line. The array lays
 back by one arctangent; the relation space finds a pixel's slot by division and needs one tangent a layout, and no
 arctangent.
 
+*One function, two directions* (R1948; Tom: "arctan let's you sweep n relation space anf cautchy let's you sweep k
+relation space."; asked whether to rule and record it: "rule and record."). The arctangent and the Cauchy are one
+function: arctan(t)/π + ½ is the Cauchy's weight out to t (classical). What parts the two relation spaces is which way
+it is gone through, and what is given. The N relation space goes from a place to its share by the arctangent, and to an
+item by N; it needs N, and it pays π, the arctangent's total, a whole declared. That is the dual vantage's way, the
+array's toolbar. The K relation space goes from a share to the line: K equal weights, their edges laid by tangent
+addition, a slot found by division, with no arctangent and no π. That is the single vantage's way, the relation-space
+toolbar. Never say the read takes an arctangent, nor that the two are two different weights.
+
 *The buttons' heights* (R1941; Tom: "in our toolbars, the button widths are the same, and around 40 buttons, the fish
 eye distortion is to small to notice."; "to be accurate, the toolbar buttons would need to vary in height not width. but
 we clip the buttons height to equal it's width, but this is just a physical space concern."; asked whether to rule and

@@ -10645,6 +10645,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1948** (28 Dec 2026; Tom: "arctan let's you sweep n relation space anf cautchy let's you sweep k relation space.";
+  asked whether to rule and record it: "rule and record."). **The arctangent and the Cauchy are one function:
+  arctan(t)/π + ½ is the Cauchy's weight out to t. What parts the N relation space from the K relation space is which
+  way it is gone through, and what is given. The N side goes from a place to its share by the arctangent and to an item
+  by N, needing N and paying π, the arctangent's total, a whole declared: the dual vantage's way. The K side goes from K
+  equal shares to the line, edges by tangent addition and a slot by division, needing K only, with no arctangent and no
+  π: the single vantage's way.** Tom's "sweep" kept in his words only (R1720). The two toolbars are the case, and §4's
+  "Two distortions" already had it as a fact about them; this is the principle under it. Refines R1685, R1658; with
+  R1697 and R1577. Classical pieces; no new number (R1698). §4 "One function, two directions"; C4.52.
 - **R1947** (28 Dec 2026; Tom, asked whether to record the result on the three things beside the six as a ruling and
   change section 2: "yes, record the ruling and change section 2"). **Two things stand beside the six, and not three.
   That near places have near b : c comes out once "no gap" is said of every place a read could keep, from any homes,
