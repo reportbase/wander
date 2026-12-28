@@ -1262,3 +1262,26 @@ items: a list from 0 has ends that do not meet (R1944), so they are left off.
 
 **Checked.** In the page, bends 0, 0.3, 0.5 and 1, K = 4, 6 and 16, light and dark, 1200 and 390 px, with no errors and
 nothing off the side; the slider sets the bend. Reduced motion, a real phone and `npm test` were not tried.
+
+## 56. A moving thing on the moves panel (`two-toolbars.html`)
+
+28 December. Tom, asked whether to put a moving thing on the moves panel: "yes, add a moving thing". §4 "The toolbar's
+moves" (R1943) is of a still thing; no ruling or paper sentence for the moving one yet.
+
+**What it shows.** The same three moves on a thing that wanders by a normal step after each read, a little or a lot, the
+trace centred on the move. The first page's write follows it, home a fraction of a move off; with the scale held home
+stays at a level its own scale sets, against the move; handed over, the thing walks out of the kept place and is lost,
+more the longer.
+
+**What goes in.** The count, the move, the thing's wander.
+
+**What is taken away.** The wander: still, it is section 54.
+
+**What it does not show.** That the step rule is the better one for a thing that moves (R1857): where the held scale's
+buttons are fine beside the move, it does better. Nor that anything in the world moves so.
+
+**Checked.** `runs/toolbar-moves/check.py`, 500 things, 200 reads, counts 6, 16 and 40, moves 0.05 and 0.5: the step at
+an eighth to a quarter of the move (log₂ −1.7 to −3.0 after read 10), the held scale from twice the move to a
+twenty-eighth (0.9 to −4.9), the handover 1.9 at read 50 rising to 2.9 at 200. In the page's own code, 300 reads of
+each, and the buttons by click at 1200 px, 250 ms a read, with no errors; 390 px in dark by the hook. Reduced motion, a
+real phone and `npm test` were not tried.
