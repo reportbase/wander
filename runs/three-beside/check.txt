@@ -1,0 +1,15 @@
+1. A read with endless places, each with a width: from home, slots each half as wide as the last, closing on 1/4 of the round
+   every one has a width: True ; each has a next after it: True
+   the slot that starts at 1/4 has none next before it: each of the first 39 stops short of 1/4: True ; the last by 5e-13
+   any of them can be read again, by its own halves: True
+   alike instead, each as wide as the first, how many fit in the round at most: 8 ; as wide as the tenth: 4096
+2. Steps counted anew. True turn t of a place, own count s: n goes of (3 + 4i)/5 are given n goes of another turn
+   places within 1/1000 of home by their own count, of 20,000: 39 ; how far from home by the true turn: from 0.017 to 0.497 (1/2 is what lies across) (computed)
+   their mean, 1/4 if they lie evenly: 0.255
+3. Two reads toward x and y from a home off their line, cut between them: two sectors, ends counted in
+   every way is in one or the other: True ; x and y each in one alone: True
+4. Names by counting steps, home to across, j to K - j
+   a pair: the exchange turns it over: True ; nothing else is asked of a pair
+   three, (1, 2, 3) : b/a, c/b and a/c by count multiply to 1.0281 ; by crossing to 1 (computed)
+   three, (1, 1, 2) : b/a, c/b and a/c by count multiply to 1.0000 ; by crossing to 1 (computed)
+   three, (2, 3, 7) : b/a, c/b and a/c by count multiply to 1.0363 ; by crossing to 1 (computed)
