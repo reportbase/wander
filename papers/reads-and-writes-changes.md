@@ -2689,6 +2689,11 @@ at K = 2 and its byte now writes; "A look and the turn" has one read present the
 opening and "Whether K is too small" have what a write of K slots misses. C3.14 reworded. No ruling is new. §2, §1's
 premise lines and the Closing's restatement are held for Tom; the first page is as it was.*
 
+*28 December 2026, later after midnight: under R1955, §5, §5a, §6 and §15a give K to the write: the ring the write's K
+places make; every write keeps log₂ K bits by the handover; "Same or different is the write's"; the loss is what a write
+misses, and what a write of K keeps; in §6 a read presents the density and a write's K places are given on it at once;
+§15a's right round is what one write keeps. No ruling is new; the first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -17,9 +17,9 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 536–1783 | 2. The weight on a relation space | 67 | 87 |
 | 1784–2286 | 3. The read | 33 | 79 |
 | 2287–2878 | 4. Things are writes | 43 | 99 |
-| 2879–4166 | 5. The cycle | 126 | 134 |
+| 2879–4166 | 5. The cycle | 126 | 135 |
 | 4167–4324 | 5a. A mechanism | 12 | 21 |
-| 4325–4558 | 6. The two vantages | 16 | 60 |
+| 4325–4558 | 6. The two vantages | 16 | 61 |
 | 4559–4655 | 6a. Whole numbers in the same terms | 5 | 28 |
 | 4656–4665 | **Part II. Geometry, a and b completed** | 0 | 5 |
 | 4666–4872 | 7. Two points | 20 | 52 |
@@ -32,7 +32,7 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 5789–5992 | 13. Spin, light and a pull | 9 | 33 |
 | 5993–6154 | 14. The engines | 11 | 11 |
 | 6155–6924 | 15. The cycle, measured | 94 | 44 |
-| 6925–7358 | 15a. The write in the world, in part | 50 | 29 |
+| 6925–7358 | 15a. The write in the world, in part | 50 | 30 |
 | 7359–7737 | 15b. The primes in the same terms | 43 | 30 |
 | 7738–7878 | 16. The ground checked | 11 | 33 |
 | 7879–8015 | Closing | 6 | 82 |
@@ -300,7 +300,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 3287: One write under a most — [C5.87]
   - 3294: What it gives
   - 3303: What it costs — R1913 — `runs/one-write-most/check.py`; `plans/one-write-most.md`
-- 3310: An answer that leans — R1848 — [C5.39]
+- 3310: An answer that leans — R1848, R1955 — [C5.39]
   - 3316: Nor a cycle on a thing that moves — `runs/halvings/check.py`
   - 3327: What does need it — R1893, R1899 — `runs/sharp-reads/check.py`; `plans/sharp-reads.md`
 - 3339: A lean and the next places — [C5.52, C5.85, C5.86]
@@ -366,7 +366,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 3913: The tie — R1646, R1706, R1715 — `plans/stage-at-a-prime.md` — [C5.77]
 - 3925: What a row takes — R1834 — [C5.27, C5.28]
   - 3928: The mark is home — R1786, R1824
-  - 3931: Same or different is the read's — R1705
+  - 3931: Same or different is the write's — R1705, R1955
   - 3934: Divisibility needs no row
   - 3940: A row is a step taken again and again that never comes back — R1785
   - 3949: The four things use
@@ -402,9 +402,9 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 ### 6. The two vantages (line 4325)
 
 - 4333: Sizes or none — R1578, R1600, R1607, R1613, R1633, R1642, R1674, R1681, R1694, R1743, R1761, R1766, R1885 — [C6.1]
-- 4355: The nexus, to each vantage — R1765, R1824, R1894 — [C6.10]
+- 4355: The nexus, to each vantage — R1765, R1824, R1894, R1955 — [C6.10]
 - 4376: A way to meet the paint, built in — R1613, R1705, R1718, R1765, R1766, R1885 — [C6.11]
-- 4394: By its curve, or by its coming home — R1643, R1704, R1804, R1810, R1814, R1830, R1870 — `runs/read-alone/closes.py`; `two-vantages.html` — [C6.7]
+- 4394: By its curve, or by its coming home — R1643, R1704, R1804, R1810, R1814, R1830, R1870, R1955 — `runs/read-alone/closes.py`; `two-vantages.html` — [C6.7]
 - 4420: The swelling added round — R1603, R1607, R1814, R1851, R1853 — `runs/read-alone/round.py`; `plans/swelling-search.md`; `all-round.html` — [C6.8]
 - 4437: K and N relation spaces — R215, R1613, R1614, R1633, R1639, R1658, R1666, R1728, R1764, R1766, R1768, R1769, R1806, R1814 — `plans/kn-search.md` — [C6.2]
 - 4465: Declared and named — R1709, R1773, R1784, R1786 — `runs/eight/check.py`; `plans/eight.md` — [C6.3]
@@ -676,7 +676,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
   - 7010: Where it stops — R1688, R1893 — `runs/halving-world/check.py`; `plans/halving-world.md`
   - 7020: For a thing that moves — R1852
 - 7025: A home that is drawn — R1833 — [C5.25, C5.26]
-  - 7039: What a hold costs — R1811, R1821 — `runs/section-15a-cold/check.py`
+  - 7039: What a hold costs — R1811, R1821, R1955 — `runs/section-15a-cold/check.py`
   - 7047: What is kept so — `runs/next-home/check.py`; `plans/next-home.md`
 - 7054: A ridge — R1798, R1835 — `runs/section-15a-cold/check.py` — [C5.29, C5.30]
   - 7072: A picture of the whole cycle — R1688 — `runs/ridge/check.py`; `plans/ridge.md`
@@ -997,7 +997,7 @@ read again.
 - R1702: 50 (The model on one page, Put in for the read); 1961 (3, The Cauchy is the read's mechanism, said as a we); 1968 (3, Capacity, thumb and map, one package); 2429 (4, K's settings and its trade-off); 3792 (5, The join); 3847 (5, No join is put in); 4103 (5, From the single vantage); 4897 (8, A is a zoom)
 - R1703: 1843 (3, The read is a ring of K pointers); 1936 (3, Nothing picks a point); 1968 (3, Capacity, thumb and map, one package); 3805 (5, Ring and circle); 4103 (5, From the single vantage); 4672 (7, Take any point; from it pick another); 4680 (7, The thumb); 4979 (9, A chain of pivots)
 - R1704: 74 (The model on one page, What follows for the read); 2270 (3, A look and the turn); 3792 (5, The join); 3826 (5, A paint on the stage); 3847 (5, No join is put in); 4394 (6, By its curve, or by its coming home); 4618 (6a, The sign no read sees); 7885 (Closing, What is ours)
-- R1705: 74 (The model on one page, What follows for the read); 1610 (2, One function, two uses); 1738 (2, The stage is what is configured); 3931 (5, Same or different is the read's); 4376 (6, A way to meet the paint, built in); 5412 (11, What no record tells)
+- R1705: 74 (The model on one page, What follows for the read); 1610 (2, One function, two uses); 1738 (2, The stage is what is configured); 3931 (5, Same or different is the write's); 4376 (6, A way to meet the paint, built in); 5412 (11, What no record tells)
 - R1706: 1843 (3, The read is a ring of K pointers); 3913 (5, The tie); 7920 (Closing, Open questions)
 - R1707: 223 (The model on one page, To explore it, drop one thing); 1843 (3, The read is a ring of K pointers); 2413 (4, What K is); 3674 (5, One pair, two uses)
 - R1708: 2363 (4, Parallax compares pointers); 5412 (11, What no record tells)
@@ -1235,7 +1235,7 @@ read again.
 - R1952: 2567 (4, Alike in purpose); 2591 (4, Told afresh, or already built)
 - R1953: 2567 (4, Alike in purpose); 2591 (4, Told afresh, or already built)
 - R1954: 2567 (4, Alike in purpose)
-- R1955: 357 (1, Relation space and physical space); 1792 (3, What a read is); 1801 (3, The read in the thumb, the write in its value); 2015 (3, One write keeps log₂ K bits); 2270 (3, A look and the turn); 2461 (4, The read does no logic and no computation)
+- R1955: 357 (1, Relation space and physical space); 1792 (3, What a read is); 1801 (3, The read in the thumb, the write in its value); 2015 (3, One write keeps log₂ K bits); 2270 (3, A look and the turn); 2461 (4, The read does no logic and no computation); 3310 (5, An answer that leans); 3931 (5, Same or different is the write's); 4355 (6, The nexus, to each vantage); 4394 (6, By its curve, or by its coming home); 7039 (15a, What a hold costs)
 - R1956: 357 (1, Relation space and physical space); 2461 (4, The read does no logic and no computation)
 - R1957: 2461 (4, The read does no logic and no computation); 4912 (8, Something to read in every doubling)
 

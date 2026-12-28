@@ -203,7 +203,10 @@ Held, not ruled:
    giving K, a bit or a slot to the read, to be reworded one by one: `docs/rules.md` lines 39, 56, 58, 61, 62, 65, 68,
    69, 72, 74, 76, 79 ("a read has home and what lies across"), 81, 84, 150, 188, 192, 334 and 382 as numbered on 28 Dec
    before R1955's line; about 49 lines of the paper (§3 and §4 done 28 Dec: the section openings of §3 and §4, "One
-   write keeps log₂ K bits", "A look and the turn" and "Whether K is too small"; §2, §1's two premise lines and the
+   write keeps log₂ K bits", "A look and the turn" and "Whether K is too small"; §5, §5a, §6 and §15a done the same
+   night: the section opening of §5, "By the handover", the sharp-write passage, "Same or different" (now the write's),
+   "Home can be farther off than the loss", §5a's hold and miss, §6's "The nexus, to each vantage", "By its curve, or by
+   its coming home" and the polygons' loss, and §15a's "log₂ 2K bits at most"; §2, §1's two premise lines and the
    Closing's restatement of the premises held for Tom, being the first page's premise and the K note's); and 12 claim
    rows (C3.14 done). Found by the pattern "(a|the|each|every|one) read (lays|has|holds|leaves) …", "read's K places",
    "read of K slots or places", "K places of its own" and "its K places", which misses other wordings.
