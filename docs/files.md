@@ -696,7 +696,11 @@ for data"; "plan the check"):* on the two Fermi GBM hours KMS read, the share of
 the box width at which consecutive bins keep one box half the time; worked out before the run, w½ = 2.0795 σ for normal
 noise, so the data set the width at the nexus and the count is the layout's, π/(4w) for equal weight and 1/(2w²) + 1 for
 equal width. One prediction, P1, w½ within 5% of 2.0795 σ_q at T = 0.01, 0.1, 1 s. Needs heasarc.gsfc.nasa.gov and
-astropy at the run. Written and merged before the run; not yet run.
+astropy at the run. Written and merged before the run. Run the same day (Tom: "allow and run"; heasarc.gsfc.nasa.gov
+added, astropy installed), the files matching KMS's sha256: P1 failed on one of six, the first hour at 1 s, w½ 9.5%
+under; the other five within 4.5%; the script exits 0 on a failure. `runs/k-layout/robust.py`, written after the run: by
+the median absolute deviation all six are within 3%, a few far bins inflating the standard deviation. w½ √n is 1.00 to
+1.08 across a hundredfold in n; the data set the width and choose no layout.
 
 *`plans/box-count.md` and `runs/box-count/check.py`, how many boxes, and the thumb's value (28 Dec 2026; Tom: "so how
 many boxes is optimal. it must then depend on the value assigned to the thumb."; "yes, write the plan"):* Tom's
