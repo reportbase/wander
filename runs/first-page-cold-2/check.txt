@@ -1,0 +1,8 @@
+True  A own-width lean 0.01: off by about 1.1 leans, the same after 60, 600 and 3000 reads 0.0109 0.0107 0.0107
+True  B next door 1 in 10: middling run goes on closing in, 10 reads against 30 2.1e-03 2.0e-08
+True  C after a step near half the round, K = 2 and places come to about half the step 
+True  C from K = 2, third quarter place: two thirds 
+True  C small steps: never under 0.99 of the step for steps under a hundredth 
+True  D s = 1/s at 1 and at -1, and nowhere else 
+True  E one K alone: same edge at K = 2, another at K = 3 
+True  F width before a read settles at 4m: 2 slots, all round at K = 2 being 4, is reached at m = 1/2 
