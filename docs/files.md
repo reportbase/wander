@@ -702,7 +702,9 @@ width 2√2/√N; at resolution w the tail reaches the floor at N = 8/w². Three
 meaning of enough are choices. Written and merged before the run, and amended before it. Run the same day (Tom: "yes,
 amend then run"), under two seconds: all three held, P1 to 0.04% or better, P2 to 1.24% or better, and P3 counts of 8/w²
 + 1, the one more the box at home; coarse, at w = 2, the gap inside is 11% under w/(2π); at every resolution the gap
-left at the count is about w/π and the reach about 4/w thumbs.
+left at the count is about w/π and the reach about 4/w thumbs. Recorded the same day as R1939 (Tom: "Rule and sweep"),
+in §4 "Relation space is the read, physical space the write", C4.46, with "physics" swept to "physical space" where it
+names where a value comes from.
 
 *`plans/mutual-curve.md` and `runs/mutual-curve/check.py`, the mutual curve of three, and the fisheye (28 Dec 2026; Tom:
 "three things in a b c in a relation space have a mutual curve. seems like the fisheye is related to that somehow"):*

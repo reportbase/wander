@@ -2552,6 +2552,16 @@ and the discrete and the continuous, are withdrawn, and K places hold the whole 
 the record stay, said of kept places. The Closing's item "Whether the join is what connects" goes. C5.69 is argued and
 C5.70 exact; C5.8 stays open. The first page is as it was.*
 
+*28 December 2026, later: "physics" is "physical space" where it names where a value, a setting or a write comes from
+(Tom: "use the term physical space not physics through ouy. what follows - relation space is the read, physical space is
+the write."; "I don't think the thumb has any thing to do with k."; "Rule and sweep"; R1939), about thirty places in the
+paper, among them the headings "Left to physical space", "Where physical space steps in" and "Whether K is too small is
+physical space's to say"; fields of study, titles, citations, the companion paper's name, "known physics" and the tie
+between routes ("routes physics does not already tie", the laws known) keep theirs. §4 gains "Relation space is the
+read, physical space the write", with the box figures of `plans/box-count.md`; "K is the connection to physics" becomes
+"K is a setting from physical space", the connection being the thumb's value. C4.46 added; C3.22, C4.8, C4.17, C5a.9 and
+C9.6 reworded; the state page's one use. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

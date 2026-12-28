@@ -1,6 +1,6 @@
 # Reads and Writes
 
-**Relation space, read and written: geometry its completion, physics a and b in other stuff**
+**Relation space, read and written: geometry its completion, physical space a and b in other stuff**
 
 *Tom Brinkman. Written with AI assistance (Claude). How the paper is kept, and the pages that show it, are at its end.*
 
@@ -129,9 +129,9 @@ reason, and which two have none, is in §5, "Why the parts of the write" (R1929)
    to the next. It is a whole number, 2 at least and large enough for that, and all its places are there to be kept.
 
 Say first that the place it is in is kept for certain, a *sharp answer*, and that K is the first count that keeps the
-third clause, as it is where home's last step sets the threshold (below, "Left to physics"; R1898). Its places are as
-wide as the step, or narrower, by little when the step is small, K being whole. The clause leaves a larger K open,
-which loses less and leaves more bits (§5, "Half the last step").
+third clause, as it is where home's last step sets the threshold (below, "Left to physical space"; R1898). Its places
+are as wide as the step, or narrower, by little when the step is small, K being whole. The clause leaves a larger K
+open, which loses less and leaves more bits (§5, "Half the last step").
 
 *A thing that holds still* is closed in on without end (exact). After the first read it is always in one of the two
 places beside home. So each step is half a place, K doubles, and each read tells one bit more, but for a few near the
@@ -150,10 +150,10 @@ times the moves, by the root of the mean of their squares (exact). Any limit on 
 would serve, and at twice there is no bound (§5, "K from home's last step").
 
 *What the third clause puts in* is a comparison. It has no size and no ratio to pick, and nothing of the thing's is in
-it. Home and its last step are all that is kept. The limit stands at one step because a thing that holds still is
-within that step of home, to either side, and the clause says just that the next read has at least two places there,
-the fewest any read has (exact; R1900). So what is put in is that the next read is a read of what was kept. How much
-narrower the places are is left open (R1862), and how small a loss is enough is physics' to say (R1810).
+it. Home and its last step are all that is kept. The limit stands at one step because a thing that holds still is within
+that step of home, to either side, and the clause says just that the next read has at least two places there, the fewest
+any read has (exact; R1900). So what is put in is that the next read is a read of what was kept. How much narrower the
+places are is left open (R1862), and how small a loss is enough is physical space's to say (R1810).
 
 *Where K is not free to grow* the clause cannot always be kept. If K has a most, a thing that holds still is told to
 half a place and never closer, and the loss stops at the quantization loss of that most (exact; §5, "A most to K").
@@ -189,36 +189,36 @@ never the next read, since they do not lie across from each other (§5, "What th
 **Put in for size.** One thing: the 1 is a length (§6; R1766). The 1 is the read's unit, by which one of a counts as
 one of b. Then there are amounts, a total of them, the circle and its π, which are geometry's (Part II).
 
-**Left to physics.** What a and b are, which K a thing has, in a cycle how much larger than the third clause asks,
-where the thing stands and so which place is kept, what keeps it, and when the next read comes (§4; §5, "When the
-thing has gone a place", "What a beat is for"; Part III). K is the first count at which the *fisheye* next to home is
-no more than the *paint's threshold*, or a larger one that a thing keeps, unless it is a whole number already in the
+**Left to physical space.** What a and b are, which K a thing has, in a cycle how much larger than the third clause
+asks, where the thing stands and so which place is kept, what keeps it, and when the next read comes (§4; §5, "When the
+thing has gone a place", "What a beat is for"; Part III). K is the first count at which the *fisheye* next to home is no
+more than the *paint's threshold*, or a larger one that a thing keeps, unless it is a whole number already in the
 thing's own law (§3, §4, "What K is"; R1876, R1883). The fisheye next to home is how much wider the outer half of the
 place there is than its inner half, once places alike are laid on a straight line, and the threshold is what is too
-small there to matter in the paint. In a cycle that threshold is the fisheye of home's last step, so the third clause
-of the write and this are one rule (§5, "The two ways to K are one"; R1871).
+small there to matter in the paint. In a cycle that threshold is the fisheye of home's last step, so the third clause of
+the write and this are one rule (§5, "The two ways to K are one"; R1871).
 
 **Used in saying the four, and not derived from them.** A step taken *again*, as often as you like. "A finite number
 K" says it of places and "the next read" says it of acts. "Without a gap", said in full, speaks of every collection of
 places. With *again* the whole numbers need nothing more put in (§5, "What a row takes"; R1834).
 
-**In the paper's words.** These are the words the table uses, and the rest of the paper, beside those above. a and b
-are the two parts of the one relation a read has: a is home, and b what lies across. a and b are its *members*. How
-many members there are is told by *kept reads*, reads that are kept together, and is not in a read; as those reads
-count it, a member is a *facing* (§2; R1764, R1817). a and b are *anchored*, neither to be had without the other;
-*different*, not two lots of the same stuff (R1689); and *composed by the turn* (§2). These put in nothing more.
-Anchored says that there is only how the two stand, different that each lies across from the other, and composed by
-the turn that the steps are turns. Only one relation space has been identified, and wherever relation a and relation b
-are found so related they are a and b themselves in other stuff: a direction's two components, a spin's two amplitudes
-with the phase held (R1692, R1693, R1839). That one of a counts as one of b is the read's unit, the **thumb** (R1761),
-and swapping a and b is the *exchange*. The *chord* is the relation written so that a + b = 1. The weight on a
-relation space, always the same, on which a read's places are laid, is the **stage**, and no data settle it (R1695,
-R1881). Whatever shows up there is the **paint**: which ratios are found, and how often, is for physics to say (§2). A
-*pair's ring* is the K places of a pair, the last joined to the first. A **write** is what the reads do not hold, kept
-in the world whether or not anyone knows it. A thing with a size is itself a write; a stone is one, and no thing reads
-(§4; R1746, R1884). A *record* is what the world keeps: which places were kept, in their order (§4; R1823). What does
-the keeping in general is not known, and what rests on it is provisional (R1713). A *beat* is something that goes on
-while a thing rests, and so can bring a read.
+**In the paper's words.** These are the words the table uses, and the rest of the paper, beside those above. a and b are
+the two parts of the one relation a read has: a is home, and b what lies across. a and b are its *members*. How many
+members there are is told by *kept reads*, reads that are kept together, and is not in a read; as those reads count it,
+a member is a *facing* (§2; R1764, R1817). a and b are *anchored*, neither to be had without the other; *different*, not
+two lots of the same stuff (R1689); and *composed by the turn* (§2). These put in nothing more. Anchored says that there
+is only how the two stand, different that each lies across from the other, and composed by the turn that the steps are
+turns. Only one relation space has been identified, and wherever relation a and relation b are found so related they are
+a and b themselves in other stuff: a direction's two components, a spin's two amplitudes with the phase held (R1692,
+R1693, R1839). That one of a counts as one of b is the read's unit, the **thumb** (R1761), and swapping a and b is the
+*exchange*. The *chord* is the relation written so that a + b = 1. The weight on a relation space, always the same, on
+which a read's places are laid, is the **stage**, and no data settle it (R1695, R1881). Whatever shows up there is the
+**paint**: which ratios are found, and how often, is for physical space to say (§2). A *pair's ring* is the K places of
+a pair, the last joined to the first. A **write** is what the reads do not hold, kept in the world whether or not anyone
+knows it. A thing with a size is itself a write; a stone is one, and no thing reads (§4; R1746, R1884). A *record* is
+what the world keeps: which places were kept, in their order (§4; R1823). What does the keeping in general is not known,
+and what rests on it is provisional (R1713). A *beat* is something that goes on while a thing rests, and so can bring a
+read.
 
 **To explore it, drop one thing.** Each row drops or changes one of the four things, or something that follows from
 them or is used in saying them, and keeps the others; some are said of a pair alone. A row says what is left, where it
@@ -284,9 +284,9 @@ off is brought back. Lay the thumb, the read's unit, from a's end. Which way the
 they are level, with neither size known (§5a; R1755 to R1758). So the nexus is where relation space and the physical
 world meet: the exchange of a and b leaves it in place, and a balance finds it (R1765).
 
-**The order.** Relation space comes before geometry (R1682). Part I is relation space: §1 to §5 and §6a need no point
-in space and no length, and §5a and §6 bring them in. Part II is geometry, which is a and b completed: directions from
-a point, the 1 between them given a length (R1694, R1766). Part III is physics, a and b met in other stuff, but for
+**The order.** Relation space comes before geometry (R1682). Part I is relation space: §1 to §5 and §6a need no point in
+space and no length, and §5a and §6 bring them in. Part II is geometry, which is a and b completed: directions from a
+point, the 1 between them given a length (R1694, R1766). Part III is physical space, a and b met in other stuff, but for
 §15b, which is arithmetic; its runs are kept in the physics paper, the runs file and the plans. That the world is made
 of reads and writes in cycles is a separate hypothesis, and nothing here rests on it (§15; R1745).
 
@@ -1999,36 +1999,36 @@ factor (2K/π)², and the step at the nexus is about π/K. At K = 256 the edges 
 **The stretch tells K.** Laid on a straight line, the K places swell toward the horizon, and as much at every K: alike
 in weight, wider on the line. Any four edges in a row, held on the line, tell K exactly, with no home, no size and no
 count of the rest. Edges evenly spaced tell none. It is the K a read has. Which K that is comes from the swelling too,
-once physics says how much of it matters (the next passage; R1870). Held edges are kept places and so a record's: a
-read is one act and never names its edges (R1643, R1796), and what four of them tell is the record's too. The swelling
-is 1 + s² at the slope s, §2's density turned over, so half way round to the horizon a place is twice as wide as the
-one straight ahead (2.02 at K = 8). A drawing that keeps the middle place one width at every K moves in as K grows, and
-only leaves the swelling out of the picture (`swing.html` shows both). What tells K is the edges' cross-ratio, (e₃ −
-e₁)(e₄ − e₂)/((e₃ − e₂)(e₄ − e₁)). It is 4/(3 − t²), t the slope of one step, tan(π/2K) as the dual vantage writes it:
-2 at K = 2, 1.351 at K = 8, and 4/3 where the edges are even, which no K gives. It is the same wherever on the ring the
-four are and on whatever straight line, the chord a + b = 1 among them. Three edges tell nothing, and four have no
-other number that a change of line leaves alone; so from a few places on a line and nothing else there is no other way
-to K. With more known there are other records: the places counted right round (R1814), or one step where home and the
-thumb are known; and in the write K comes from home's last step (§5). The swelling is a poor gauge of a large K: to
-tell K from K + 1, four kept edges have to be placed to about one part in 900 of a place's width at K = 8, and one in
-55,000 at K = 32. That a cross-ratio is the same on every line is classical (Möbius 1827); that four kept edges tell a
-read's K was not found in three searches. **Checked** (`runs/read-alone/stretch.py`).
+once physical space says how much of it matters (the next passage; R1870). Held edges are kept places and so a record's:
+a read is one act and never names its edges (R1643, R1796), and what four of them tell is the record's too. The swelling
+is 1 + s² at the slope s, §2's density turned over, so half way round to the horizon a place is twice as wide as the one
+straight ahead (2.02 at K = 8). A drawing that keeps the middle place one width at every K moves in as K grows, and only
+leaves the swelling out of the picture (`swing.html` shows both). What tells K is the edges' cross-ratio, (e₃ − e₁)(e₄ −
+e₂)/((e₃ − e₂)(e₄ − e₁)). It is 4/(3 − t²), t the slope of one step, tan(π/2K) as the dual vantage writes it: 2 at K =
+2, 1.351 at K = 8, and 4/3 where the edges are even, which no K gives. It is the same wherever on the ring the four are
+and on whatever straight line, the chord a + b = 1 among them. Three edges tell nothing, and four have no other number
+that a change of line leaves alone; so from a few places on a line and nothing else there is no other way to K. With
+more known there are other records: the places counted right round (R1814), or one step where home and the thumb are
+known; and in the write K comes from home's last step (§5). The swelling is a poor gauge of a large K: to tell K from K
++ 1, four kept edges have to be placed to about one part in 900 of a place's width at K = 8, and one in 55,000 at K =
+32. That a cross-ratio is the same on every line is classical (Möbius 1827); that four kept edges tell a read's K was
+not found in three searches. **Checked** (`runs/read-alone/stretch.py`).
 
 **K is when the fisheye stops mattering** (R1870). Relation space does not give K. It gives how the places lie at each
-K, and every K holds the whole (§4; R1796, R1803). The *fisheye* is the swelling as one place shows it, the ring seen
-on a straight line, and it is there at every K. K is the first count at which the fisheye in the place next to home is
-no more than the paint's threshold, past which whether the places are discrete or continuous makes no difference in
-the paint (§4, "What K is"; R1876). How the fisheye falls as K grows is relation space's: the outer half of that
-place, alike in weight with the inner half, is wider than it by √(1 + t²) − 1, t the slope of one step. That is 8.2%
-at K = 4, 2.0% at 8 and 0.12% at 32, and for a fine read π²/(8K²), half as much again as the quantization loss. The
-scale and the threshold are physics' (R1810). In a cycle home's last step sets the threshold (§5, "The two ways to K
-are one"; R1871), and that is the paint's side too, as any way of finding K is (§4; R1874). With the threshold at a
-tenth K is 4, at a hundredth 12, and at a thousandth 36. Where it is an amount, the scale K divides comes in, and K
-goes as the cube root of how many times that amount the scale is: 10 at a thousand times and 99 at a million. A larger
-K hides the fisheye there and never takes it out of the ring. Half way round to the horizon a place is about twice as
-wide as the one next to home at every K, and the fisheye in it falls only as 1/K. Of the last two places before the
-endless one the outer is nearly three times as wide as the inner, however large K is. But any place can be home (§2;
-R1824), and the fisheye next to it is then the same.
+K, and every K holds the whole (§4; R1796, R1803). The *fisheye* is the swelling as one place shows it, the ring seen on
+a straight line, and it is there at every K. K is the first count at which the fisheye in the place next to home is no
+more than the paint's threshold, past which whether the places are discrete or continuous makes no difference in the
+paint (§4, "What K is"; R1876). How the fisheye falls as K grows is relation space's: the outer half of that place,
+alike in weight with the inner half, is wider than it by √(1 + t²) − 1, t the slope of one step. That is 8.2% at K = 4,
+2.0% at 8 and 0.12% at 32, and for a fine read π²/(8K²), half as much again as the quantization loss. The scale and the
+threshold are physical space's (R1810). In a cycle home's last step sets the threshold (§5, "The two ways to K are one";
+R1871), and that is the paint's side too, as any way of finding K is (§4; R1874). With the threshold at a tenth K is 4,
+at a hundredth 12, and at a thousandth 36. Where it is an amount, the scale K divides comes in, and K goes as the cube
+root of how many times that amount the scale is: 10 at a thousand times and 99 at a million. A larger K hides the
+fisheye there and never takes it out of the ring. Half way round to the horizon a place is about twice as wide as the
+one next to home at every K, and the fisheye in it falls only as 1/K. Of the last two places before the endless one the
+outer is nearly three times as wide as the inner, however large K is. But any place can be home (§2; R1824), and the
+fisheye next to it is then the same.
 
 Three things go with it. That K is the *first* such count is part of what K is said to be, since every larger K passes
 too; what would stop a thing there is not said (R1811). *Its halves* are a choice of measure: held against the next
@@ -2045,8 +2045,8 @@ is: the step of K = 8 is at the horizon at step 8 for κ = 1, and at it or past 
 hundredth. Whether they land on it, and on home, is for "Joined at any count", below. The going on along the line is a
 record's, and the read has its places at once (R1872). The squeeze is not added. It comes with K places that end at what
 lies across and come home after as many more, since no other step that takes mixtures to mixtures does that (exact). How
-strong it is on a line is only the scale, which is physics': at κ = r² the step is the stage's own, with the line
-counted in lengths of 1/r (exact). By it a play with no end is held whole. Half the stage holds the play out to one
+strong it is on a line is only the scale, which is physical space's: at κ = r² the step is the stage's own, with the
+line counted in lengths of 1/r (exact). By it a play with no end is held whole. Half the stage holds the play out to one
 scale, and the other half holds all the rest, with the nexus between them. The play is not changed (§5, "A paint on the
 stage"), and one that goes round as the places do, as a wheel does, is not squeezed at all. The fisheye is this squeeze
 seen in one place.
@@ -2354,7 +2354,7 @@ that is found; one handed over as a count is not come by so (below; R1811).
 **K, where read and write meet.** K is the slots a write keeps one of (R1679): the count both sides name, how finely a
 read is laid and how many parts a write has. It is unitless, so it crosses from the read to the write with no B = A and
 no B*. Its layouts are free to every thing, as the relation space is (R1669): packing about the nexus, the pivot, the
-zoom; none names a setter, and the count and the push are physics, the thing's and the play's.
+zoom; none names a setter, and the count and the push are physical space's, the thing's and the play's.
 
 **K's settings and its trade-off.** K mirrors an instrument's settings, as analogies only (R1663): the thumb the zoom
 (where the nexus sits), K the resolution, the packing about the nexus the aperture (tighter than equal weight sharpens
@@ -2381,39 +2381,52 @@ loses entropy, Cover and Thomas 2006); the reading is the series' (`runs/which-k
 as it goes, by home's last step (§5, "K from home's last step", "Half the last step"; R1854, R1857), and that K is the
 cycle's on a thing and not the thing's.
 
-**Where physics steps in** (R1801). K is where the relation space, continuous, meets a count, discrete, and it is that
-at every K. Relation space has no size and calculates nothing, so it says nothing of whether K is small or large: the
-same structure is free at every K (R1669), and the stage's quantities running one way as K grows describe the Ks side by
-side, never a lean toward large ones. Where K falls for a thing is where physics steps in: how many parts it has, how it
-aggregates. That most things have a large K, so that what is seen reads as continuous, is the world's if it is so, never
-the stage's; a thing of few parts, two outcomes and no more, has a small one.
+**Where physical space steps in** (R1801). K is where the relation space, continuous, meets a count, discrete, and it is
+that at every K. Relation space has no size and calculates nothing, so it says nothing of whether K is small or large:
+the same structure is free at every K (R1669), and the stage's quantities running one way as K grows describe the Ks
+side by side, never a lean toward large ones. Where K falls for a thing is where physical space steps in: how many parts
+it has, how it aggregates. That most things have a large K, so that what is seen reads as continuous, is the world's if
+it is so, never the stage's; a thing of few parts, two outcomes and no more, has a small one.
 
-**K is the connection to physics.** Because K is unitless and named by both sides, it is what can be measured across
-them: only when routes sharing no premise agree on one thing's K, from its parts (about √(πen/2) for n independent
-ones), its nexus step (π/K) or its reach ((2K/π)²), step and reach tied (range about 4/w²). One route is a reading;
-disagreement shows where the stage stops. What they measure is the K set for that thing, not a fixed property, and
-what sets it, parts or mass, stays open (R1659).
+**Relation space is the read, physical space the write** (R1939; Tom: "use the term physical space not physics through
+ouy. what follows - relation space is the read, physical space is the write."; "I don't think the thumb has any thing to
+do with k."). The read holds every way a and b stand, with no size; what is kept, and every value, is physical space's.
+Two settings come from physical space, neither tied to the other. One is the thumb's value: there relation space is
+joined to physical space, the thumb 1 to the read and a length to the write (§9; R1766). The other is the resolution, K,
+turned finer or coarser and never chosen. How a read behaves at each resolution is relation space's, and is worked out
+before any resolution is set. Laid as boxes all one width w, the first centred at home and each as tall as the Cauchy at
+its middle, they leave w/(2π) of the weight inside them at any count; for N boxes the best width is 2√2/√N, leaving
+2√2/(π√N); and at resolution w the count past which more boxes stop helping is 8/w² and one more, the gap left about w/π
+(`plans/box-count.md`, three predictions written first, all held). The thumb's value enters none of it. The boxes are
+the write's, a proposal of Tom's; how they stand to the K places of equal weight is not worked.
+
+**K is a setting from physical space.** It is not where relation space is joined to physical space: that is where the
+thumb is given a value, and K, the resolution, is a second setting, not tied to it (R1939). Because K is unitless and
+named by both sides, it is what can be measured across them: only when routes sharing no premise agree on one thing's K,
+from its parts (about √(πen/2) for n independent ones), its nexus step (π/K) or its reach ((2K/π)²), step and reach tied
+(range about 4/w²). One route is a reading; disagreement shows where the stage stops. What they measure is the K set for
+that thing, not a fixed property, and what sets it, parts or mass, stays open (R1659).
 
 **What K's routes give** (R1802). No number of the series' own. Relation space names no K (above, R1801), so each route
-takes it from physics, and where two routes agree on a thing the law tying them is physics' own. K from a bin's photons
-was √(πen/2) to under 1%, the counting limit (KMS). A Fabry–Pérot cavity's transmission is exactly the stage's density
-with its finesse as K, the Airy function, and in a wedge cavity the two routes parted on the apparatus (FPK). Where two
-routes' constants differ, the difference is the criterion for telling two counts apart and not the world: for n parts K
-is about 2.07√n by entropy, 3.14√n with neighbours a standard deviation apart, and 3.29√n by a two-way choice right
-three times in four, the same √n each way (`runs/which-k/criteria.py`). So K's two routes check that the stage and a
-thing are consistent, and do not predict. A K named before its data would be a number of the series' own only if two
+takes it from physical space, and where two routes agree on a thing the law tying them is physics' own. K from a bin's
+photons was √(πen/2) to under 1%, the counting limit (KMS). A Fabry–Pérot cavity's transmission is exactly the stage's
+density with its finesse as K, the Airy function, and in a wedge cavity the two routes parted on the apparatus (FPK).
+Where two routes' constants differ, the difference is the criterion for telling two counts apart and not the world: for
+n parts K is about 2.07√n by entropy, 3.14√n with neighbours a standard deviation apart, and 3.29√n by a two-way choice
+right three times in four, the same √n each way (`runs/which-k/criteria.py`). So K's two routes check that the stage and
+a thing are consistent, and do not predict. A K named before its data would be a number of the series' own only if two
 routes met it that physics does not already tie, and whose tie hangs on no criterion (R1805). That is the one way the
 cycle could predict a number the classical account does not. None is known, and a thing's K is inferred by logic for
 now.
 
 **Any K, and no size** (R1803). Any K works: every whole K of 2 or more holds the whole relation space in K even slots,
 and the slot is told by signs at each (above, R1796); nothing breaks at any K and nothing prefers one. And a relation
-has no size: scaling a and b alike leaves it where it was (§1; R1681), so nothing in it is small or large, and a
-minimum size means nothing there. The smallest a relation space has is a slot, 1/K of the weight, a count and never a
-size; the near end is near home, not small, and is held with the same weight as any other slot. A minimum size, where
-the world has one, is an amount physics inserts, as the parts that set K are (above, R1801), never the relation's. So
-the series names no K and no smallest size: what it says, it says at every K and every scale, and where it has content
-of its own it is there.
+has no size: scaling a and b alike leaves it where it was (§1; R1681), so nothing in it is small or large, and a minimum
+size means nothing there. The smallest a relation space has is a slot, 1/K of the weight, a count and never a size; the
+near end is near home, not small, and is held with the same weight as any other slot. A minimum size, where the world
+has one, is an amount physical space inserts, as the parts that set K are (above, R1801), never the relation's. So the
+series names no K and no smallest size: what it says, it says at every K and every scale, and where it has content of
+its own it is there.
 
 **The quantization loss** (R1804, R1851). What a read of K even slots misses of the whole is 1 − sinc²(π/2K) (§3,
 "What K slots hold of the whole"): greatest at K = 2, 1 − 8/π² = 0.189, falling as π²/(12K²), each bit taking three
@@ -2457,9 +2470,9 @@ neighbours a standard deviation apart (the level the criterion's, R1802, the √
 it pile up without bound (13 and 2,154 at m = 2²⁰). So aggregates that hold are those whose K grows at least as √m, the
 root of counting by parts (R1659), and nothing has to decide it: one whose K grows more slowly does not hold. This is
 Schrödinger's √n law (1944), the laws of n cooperating parts true only to about 1/√n, said of a read. It assumes the
-parts are composed as lumped values with their errors independent, which is physics' question; reads taken one inside
-another lose nothing (R1795). That 0.193 lies near the loss at K = 2, 0.189, is not taken as anything. The pieces are
-classical (Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the assembly is new, not found in
+parts are composed as lumped values with their errors independent, which is physical space's question; reads taken one
+inside another lose nothing (R1795). That 0.193 lies near the loss at K = 2, 0.189, is not taken as anything. The pieces
+are classical (Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the assembly is new, not found in
 repeated searches (R1806); the reading is the series'.
 
 *The loss and the count of facings* (R1808). Kept reads from one home are not an aggregate in this sense. A further read
@@ -2474,8 +2487,8 @@ level at about 0.10 (0.29 to 0.39 at a difference of 0.2, 0.034 to 0.043 at 0.4)
 holds and as counting by parts (R1659); the level is the comparer's criterion, the √n is not. The pieces are classical
 (the variance of a mix with unit weights; a 1/n share found against quantization noise); the assembly is not searched.
 
-**Whether K is too small is physics' to say** (R1810). Relation space makes no test (Tom: "geometry can't do any tests
-or logic itself.", geometry there being relation space's own and not Part II's). The stage is continuous and the K
+**Whether K is too small is physical space's to say** (R1810). Relation space makes no test (Tom: "geometry can't do any
+tests or logic itself.", geometry there being relation space's own and not Part II's). The stage is continuous and the K
 slots are discrete, and nothing in relation space holds one against the other. It fixes how much a read of K slots
 misses, the quantization loss, the same for everything read at that K; it cannot say that the loss is too much, or
 enough. Saying so takes a test, whether a write holds or an aggregate does, and a test is something that happens in the
@@ -2485,8 +2498,8 @@ world. So the K at which a thing holds is that thing's.
 noticed by the physics"). What is read is continuous, which is put in (§3; R1843); a read is one act and takes no time
 (§3; R1540); and nothing sets reads an even time apart (§11; R1788). What looks like a smallest step is K's places, with
 the fisheye next to home below the paint's threshold. This says what the framing holds, and not that the world has been
-found to have no tick: steps finer than the threshold would show in nothing. A tick is an amount physics may put in, and
-what is measured is a limit on it (§15, "The tick's bound").
+found to have no tick: steps finer than the threshold would show in nothing. A tick is an amount physical space may put
+in, and what is measured is a limit on it (§15, "The tick's bound").
 
 *How K is found is the paint's too* (R1874; Tom: "how k is found is the paints concern."). The stage says what a read
 of K places holds and what it misses, at every K, and nothing of which K a read has or how it came by it. The fisheye
@@ -2644,15 +2657,15 @@ by the count, the nest rests where its start leaves it (`runs/cfk/cfk5.py`, `cfk
 the level above as its criterion determines the nest with no number chosen, the whole's K the fifth root of the parts'
 over two written levels and the eleventh over three (`runs/cfk/cfk6.py`, `cfk7.py`). The √m needs the writes' errors
 independent, not the parts: parts alike to within a slot write the same error, and K must then grow as m. Whether a
-thing's parts are so is physics'. That a cycle settles at the coarsest K that holds is its rule's, an economy put in.
-Whether things are written in levels at all is not said here; it is held, not ruled (R1809), and how things aggregate
-stays open (R1671). The pieces are classical: the lumping variance (Bennett 1948; Widrow 1956), the up-down staircase
-(Levitt 1971; Robbins and Monro 1951), and an error budget, the levels' lumpings adding in quadrature. The assembly is
-not searched.
+thing's parts are so is physical space's. That a cycle settles at the coarsest K that holds is its rule's, an economy
+put in. Whether things are written in levels at all is not said here; it is held, not ruled (R1809), and how things
+aggregate stays open (R1671). The pieces are classical: the lumping variance (Bennett 1948; Widrow 1956), the up-down
+staircase (Levitt 1971; Robbins and Monro 1951), and an error budget, the levels' lumpings adding in quadrature. The
+assembly is not searched.
 
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
-whose parts sum to no single direction (§13), or give one collective face. How they aggregate is physics and open; no
-mechanism is proposed (R1671).
+whose parts sum to no single direction (§13), or give one collective face. How they aggregate is physical space's and
+open; no mechanism is proposed (R1671).
 
 ## 5. The cycle
 
@@ -3960,8 +3973,8 @@ empty and there is nothing to set against the other; so of the two places the ne
 It carries a ratio and never a length: where the support stands when the two are level is how a stands to b, shown as a
 place along the beam, and a size takes something carried from place to place (§9). Something has to act on both alike,
 which relation space cannot supply; that is the world's half of the meeting, and why there is a pull is not said (§13).
-K is called the connection to physics as well (§4), and the two do different work: the nexus is where the two sides
-meet, and K is how finely. The lever's law and the exchange are classical, and the reading is the series'.
+K is a setting from physical space as well (§4), and the two do different work: the nexus is where the two sides meet,
+and K is how finely. The lever's law and the exchange are classical, and the reading is the series'.
 
 **The balance beam.** A beam is a picture of how a thumb can be driven (R1654, R1655). Its reading, (A − B)/(A + B), is
 a − b on the chord, level at the nexus. Its tilt is the sign of that and no more, the bit of a K = 2 read. The support
@@ -4067,16 +4080,16 @@ thumb's own jitter not at all where both readings share it.
 *What is left to choose.* How a hold is weighed against a miss, and relation space cannot say. The stage is continuous
 and the K slots are discrete, two different things, and relation space makes no test of one against the other (Tom:
 "geometry can't do any tests or logic itself."). How much a read of K slots misses is fixed by K; whether that is too
-much is nothing relation space can tell (§4; R1810). A hold or a miss is a test, so it is physics' to make, and in the
-run the script makes it in physics' place. Counted the same, no number is put in, and K rests where half the kept slots
-miss. A miss counted nine times a hold takes K down to a fifth. The thumb's 1 is no support for counting them the same:
-that is relation space's, which prefers neither a nor b (§2), and this is not. So the mechanism closes only with physics
-in it. K is then found and not made best: a finer one would keep up to 0.22 bits more. And the tools must be kept apart.
-Let K also set the size of the thumb's steps, and in half the sets K ran far past where it should rest, since a thumb
-still far from level puts everything in an end slot, where every kept slot holds. All of it follows from the premises,
-on streams made for it, and is no evidence about the world. The rule for K is classical, a staircase (Dixon and Mood
-1948; Levitt 1971); the closed assembly was not searched (`runs/scm/scm.py`, eight predictions written first, all held;
-`plans/scm-plan.md`).
+much is nothing relation space can tell (§4; R1810). A hold or a miss is a test, so it is physical space's to make, and
+in the run the script makes it in physical space's place. Counted the same, no number is put in, and K rests where half
+the kept slots miss. A miss counted nine times a hold takes K down to a fifth. The thumb's 1 is no support for counting
+them the same: that is relation space's, which prefers neither a nor b (§2), and this is not. So the mechanism closes
+only with physical space in it. K is then found and not made best: a finer one would keep up to 0.22 bits more. And the
+tools must be kept apart. Let K also set the size of the thumb's steps, and in half the sets K ran far past where it
+should rest, since a thumb still far from level puts everything in an end slot, where every kept slot holds. All of it
+follows from the premises, on streams made for it, and is no evidence about the world. The rule for K is classical, a
+staircase (Dixon and Mood 1948; Levitt 1971); the closed assembly was not searched (`runs/scm/scm.py`, eight predictions
+written first, all held; `plans/scm-plan.md`).
 
 **What was found of it.** The parts are old, and a thin search (twenty web searches, few of the papers opened;
 `plans/mechanism-literature.md`) found no one who had put them together so. Balances that give a proportion with
@@ -4180,11 +4193,11 @@ straighter for a larger K: a place half way round to the horizon is still about 
 each taken about its middle (2.41 times at K = 2, 2.02 at K = 8). The curve can go out of sight and the ring still
 close, because what four edges show goes as the square of the step. All the places' showing, added together, falls away
 as K grows, while K of the steps themselves always reach what lies across. How little is too little to matter is
-physics' to say (R1810), and with that said K is told, by the swelling next to home (§3, "K is when the fisheye stops
-mattering"; R1870). A read is one act and steps nothing (R1643); going round and keeping what is found is a record ("One
-look, and once round" below; R1814), and what is left of the curve is told only against a finer read (R1804). The pieces
-are classical (Menger's curvature; the Schwarzian, Ovsienko and Tabachnikov 1995); the contrast was not found in two
-searches. **Checked** (`runs/read-alone/closes.py`; `two-vantages.html` shows it).
+physical space's to say (R1810), and with that said K is told, by the swelling next to home (§3, "K is when the fisheye
+stops mattering"; R1870). A read is one act and steps nothing (R1643); going round and keeping what is found is a record
+("One look, and once round" below; R1814), and what is left of the curve is told only against a finer read (R1804). The
+pieces are classical (Menger's curvature; the Schwarzian, Ovsienko and Tabachnikov 1995); the contrast was not found in
+two searches. **Checked** (`runs/read-alone/closes.py`; `two-vantages.html` shows it).
 
 **The swelling added round.** On the line each place is 1 + s s′ times as wide as the place next to home, s and s′ its
 two edges (exact). That is its swelling, and the places' widths added up from home to what lies across have no total,
@@ -4629,9 +4642,9 @@ and the composition (s + t)/(1 − κst) for κ = 1, 0, −1 (PYK, §11) but not
 named; oriented projective geometry (Stolfi 1991), which keeps front and back. None holds one hemisphere from one
 place with the Cauchy as its stage.
 
-Write geometry is a thing's own, shape with size, moved by scaling: the apple's roundness, a black hole's spacetime
-with its horizon at 2GM/c² (R1636). Physics enters with the write: a unit's bearer is a write carried in. The two are
-orthogonal; physics assigns amounts and moves no read.
+Write geometry is a thing's own, shape with size, moved by scaling: the apple's roundness, a black hole's spacetime with
+its horizon at 2GM/c² (R1636). Physical space enters with the write: a unit's bearer is a write carried in. The two are
+orthogonal; physical space assigns amounts and moves no read.
 
 A measured number can carry three things, the standpoint's geometry, the thing's and what the thing sends. On M87\*
 (EHO, Event Horizon Telescope data) the standpoint's part came off exactly and was negligible (the ring moved at most
@@ -4782,11 +4795,11 @@ chain completed and plotted (R1428), and only it has a mean of the figure. A cir
 (R1427). **Checked** (PTB): two pivots place what one cannot; silhouettes give the convex hull.
 
 **The zero: a unit carried in.** No read or extent gives a size; an amount needs a unit carried in, a write (R230,
-R231). The routes are physics' bridges: a survey from one measured baseline (Snellius 1617; Roy 1784–85); a bounce,
-whose height and period give g = 8y/P²; a candle of known output, d = √(L/4πF); a balance, both amounts on one beam and
-a's known, the thumb resting at b's share of the two (§5a; R1768). The dual vantage gets amounts by declaring B = A,
-every length then off by B\*/A, an area by its square and a volume by its cube, until a bridge corrects it (R1613). Set
-side by side on one scene the two came out the same, "0 missing and 0 extra"; the record keeps up with the read (TWK
+R231). The routes are physical space's bridges: a survey from one measured baseline (Snellius 1617; Roy 1784–85); a
+bounce, whose height and period give g = 8y/P²; a candle of known output, d = √(L/4πF); a balance, both amounts on one
+beam and a's known, the thumb resting at b's share of the two (§5a; R1768). The dual vantage gets amounts by declaring B
+= A, every length then off by B\*/A, an area by its square and a volume by its cube, until a bridge corrects it (R1613).
+Set side by side on one scene the two came out the same, "0 missing and 0 extra"; the record keeps up with the read (TWK
 runs 15 to 17).
 
 A photograph taken from straight above a table is a plain case. It tells how the things on the table stand to each
@@ -5403,16 +5416,16 @@ none (R1105, R1114). tan 1 = 1.5574… is the dual vantage's account of where a 
 
 # Part III. a and b in other stuff
 
-Geometry is a and b as directions. Physics meets a and b in other stuff, read the same way (R1693): the two components
-of a measured direction, an oscillation's height and rate, a spin's two amplitudes with the phase held, the distance
-along an axis and the reach across it. It meets buckets and boosts beside them, which are not relation spaces (R1692),
-and it puts through the read's machinery much that is not claimed to be one: two detectors' ratio, the slots of a
-stream, a cluster's members against its field.
+Geometry is a and b as directions. Physical space meets a and b in other stuff, read the same way (R1693): the two
+components of a measured direction, an oscillation's height and rate, a spin's two amplitudes with the phase held, the
+distance along an axis and the reach across it. It meets buckets and boosts beside them, which are not relation spaces
+(R1692), and it puts through the read's machinery much that is not claimed to be one: two detectors' ratio, the slots of
+a stream, a cluster's members against its field.
 
 The part goes in seven sections: directions in data (§12); spin, light and a pull (§13); the engines (§14); the cycle
-put to work (§15); what in the world does part or all of the write (§15a); the primes, with a and b whole numbers, which is
-arithmetic and no physics (§15b); and what it all comes to (§16). Each section names what plays a and b, what is the
-stage and what the paint, and what was checked, and points to *Reads and Writes in Physics*
+put to work (§15); what in the world does part or all of the write (§15a); the primes, with a and b whole numbers, which
+is arithmetic and no physical space (§15b); and what it all comes to (§16). Each section names what plays a and b, what
+is the stage and what the paint, and what was checked, and points to *Reads and Writes in Physics*
 (`papers/reads-and-writes-physics.md`) and the runs file (`papers/reads-and-writes-runs.md`) for the run-by-run record.
 Every number is a reproduction of a known result (R1598) unless it says otherwise. "Write" is the working wording here
 as in Part II, provisional until what does the keeping is known (§4; R1713, R1746).
@@ -6372,8 +6385,8 @@ above it at a rate of a sixteenth and 47.5% at a quarter (SWN run 1, R1605).
 
 **How deep a cycle settles on a stream** (MBY, MBM, NTS, BYT; R1810). The depth is the stream's and the rate's together:
 how long the stream stays in a slot, against how long the cycle takes to win back a level. It is the cycle's K on the
-stream and not the stream's (§4, "Whether K is too small is physics' to say"). Built bit by bit against a moving stream
-the K the cycle holds goes, in the series' own model, about as one over the root of the stream's drift
+stream and not the stream's (§4, "Whether K is too small is physical space's to say"). Built bit by bit against a moving
+stream the K the cycle holds goes, in the series' own model, about as one over the root of the stream's drift
 (`runs/mby/mby.py`). On a measured one, the wind's direction at Jena, it is set by the stream's own times to leave a
 slot, written over its spells (`runs/mbm/mbm.py`, `mbm3.py`).
 
@@ -7127,13 +7140,13 @@ step are classical (Robbins and Monro 1951; `runs/growing-body/check.py`, `runs/
 
 ## 15b. The primes in the same terms
 
-a and b are whole numbers here, and nothing is measured: it is exact arithmetic, and no physics. §6a has what is needed
-of it. The K-fold is a relation related with itself K times, its edges are the ratios it sends to the join, and laying
-them exactly costs Euler's φ(K). This section takes that arithmetic to the primes: ten classical results said in these
-terms, the density where size is taken at a prime, why the prime ratios are as they are, and what changes with three
-members and more. The results are classical, but for one constant that was searched for and not found stated (the lean
-of the Farey neighbours), and what the series adds is the reading. The primes changed no premise (§6a, "What the primes
-changed"; R1800), and agreement with number theory is about the mathematics and never about the world (R1652).
+a and b are whole numbers here, and nothing is measured: it is exact arithmetic, and no physical space. §6a has what is
+needed of it. The K-fold is a relation related with itself K times, its edges are the ratios it sends to the join, and
+laying them exactly costs Euler's φ(K). This section takes that arithmetic to the primes: ten classical results said in
+these terms, the density where size is taken at a prime, why the prime ratios are as they are, and what changes with
+three members and more. The results are classical, but for one constant that was searched for and not found stated (the
+lean of the Farey neighbours), and what the series adds is the reading. The primes changed no premise (§6a, "What the
+primes changed"; R1800), and agreement with number theory is about the mathematics and never about the world (R1652).
 
 **Five classical results in these terms.** Each was worked once, and none is a result of the series; what the reading
 adds is the roles (`plans/calibrated-capacity.md`).
@@ -7726,8 +7739,8 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   reading a moving thing and one a still one, are tied by one rule that rolls the place across for both, the still one's
   kept places tell most of it for both (§10; R1931, R1933).
 - *Which laws of the world are not the same in a mirror.* Two reads are told how they face by a paint, or a law of
-  paint, that is not the same in a mirror, and by nothing in a cycle (§5; R1744, R1770, R1771, R1773). Which laws are
-  so is physics' question, and is not worked.
+  paint, that is not the same in a mirror, and by nothing in a cycle (§5; R1744, R1770, R1771, R1773). Which laws are so
+  is physical space's question, and is not worked.
 - *Why a shape held whole has the members it has.* No read can put the question (§2; R1732, R1764).
 - *Whether a third has to be possible* (§2; R1742, R1906). A pair is the same pair with or without a third, since
   every pair with its places alike has the same ring, and crossing names the places alike whichever third it is (§2,
@@ -7736,8 +7749,8 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   close (§2, "Why every read has its K places"; R1904), where that no place is preferred is held and not shown (§2,
   "Why these things are worth putting in"; R1918). That a third is possible has a reason too, that a and b have no
   size, and no proof: a pair alone could count its steps, and does not force the rule. No read holds a third (R1817).
-- *How things aggregate*, faces cancelling or giving a collective face: physics, no mechanism proposed (R1671). With it
-  goes what makes some things count as one (§2; R1763, R1764).
+- *How things aggregate*, faces cancelling or giving a collective face: physical space's, no mechanism proposed (R1671).
+  With it goes what makes some things count as one (§2; R1763, R1764).
 - *A different number for the same question*, the data choosing: the last kind of seam in §16, and none yet.
 - *Joinings with no gap.* Orders (R792) and maps between reads (R825, R826) are different structures: an order has no
   cycle, a map has an inverse and can cycle, and two quarter turns of space joined in the two orders land 120° apart.

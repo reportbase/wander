@@ -10645,6 +10645,19 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1939** (28 Dec 2026; Tom: "use the term physical space not physics through ouy. what follows - relation space is
+  the read, physical space is the write."; "I don't think the thumb has any thing to do with k."; asked whether to rule
+  and sweep: "Rule and sweep"). **Relation space is the read, physical space the write. The read holds every way a and b
+  stand, with no size; what is kept, and every value, is physical space's. Two settings come from physical space,
+  neither tied to the other: the thumb's value, where relation space is joined to physical space, 1 to the read and a
+  length to the write; and the resolution, K, turned finer or coarser and never chosen. How a read behaves at each
+  resolution is relation space's, worked out before any resolution is set. Say "physical space", never "physics", for
+  where a value, a setting or a write comes from.** Fields of study, titles, citations and "known physics" keep their
+  word, as do quoted words. Refines R1659 (K is no longer called the connection) and R1684, R1746. The box figures are
+  `plans/box-count.md`, all three predictions held: equal boxes of width w leave w/(2π) inside, the count past which
+  more stop helping is 8/w² and one more, the gap left about w/π. The boxes are Tom's proposal and not ruled; how they
+  stand to the K places of equal weight is not worked. §4 "Relation space is the read, physical space the write"; C4.46;
+  the sweep in the paper, the claims and the state page.
 - **R1938** (28 Dec 2026; Tom: "there is no actual join. that is just abstract mathematical space."; "the other half
   needs nothing"; asked whether to rule and record the wording that replaces the two conjectures: "Rule and record").
   **There is no join to connect anything. "The join" names where home and the horizon meet, and they meet by composition
