@@ -2517,40 +2517,43 @@ is how unlike the two halves of one place are on a straight line. The array lays
 back by one arctangent; the relation space finds a pixel's slot by division and needs one tangent a layout, and no
 arctangent.
 
-*Alike in purpose* (R1949, rewording R1948; R1951; Tom: "they are similar in purpose, not function. both let you browse
+*Alike in purpose* (R1949, rewording R1948; R1953; Tom: "they are similar in purpose, not function. both let you browse
 their relation space."; asked whether to rule and record it and split the figure: "rule and record, split the figure.
 that only supports this comparison. arctan has n relation space modifications to the more simple cauchy."). The
-arctangent and the Cauchy are alike in purpose, not in function: each is for browsing. The Cauchy is the simpler. It
-browses the K relation space by K places of equal weight, their edges laid by tangent addition and a slot found by
-division, which needs K only, with no arctangent and no π: the single vantage's way, the relation-space toolbar. The
-arctangent browses the N relation space, a turn for each item, and its modifications to the Cauchy are the N relation
-space's: N, the whole round, π, and the turn as the coordinate: the dual vantage's way, the array's toolbar.
-`two-toolbars.html` sets the two side by side, and only for this comparison. That arctan(t)/π + ½ is the Cauchy's weight
-out to t is classical arithmetic, and not their likeness. A relation space is browsed with the Cauchy, never with the
-arctangent (R1951; Tom: "what ever classical says is still correct. this was more an insight about purpose. you can
-browse a relation space, but you do it with cauchy not arctan."; asked whether to rule and record it: "rule and
-record"): the arctangent browses an array of N, which is the N relation space with its modifications; what classical
-says of the two stays correct. Never say they are one function, nor that the read takes an arctangent.
+arctangent and the Cauchy are alike in purpose, not in function. The Cauchy is the simpler. It reads by K places of
+equal weight, their edges laid by tangent addition and a slot found by division, which needs K only, with no arctangent
+and no π: the single vantage's way, the relation-space toolbar. The arctangent gives out a turn for each item of an
+array of N, and its modifications to the Cauchy are the N relation space's: N, the whole round, π, and the turn as the
+coordinate: the dual vantage's way, the array's toolbar. `two-toolbars.html` sets the two side by side, and only for
+this comparison. That arctan(t)/π + ½ is the Cauchy's weight out to t is classical arithmetic, and not their likeness.
+The relation space is the mathematical space of two points, a and b: it comes with them, and is not created, built or
+gone through (R1953, retiring R1951 and the browsing in R1949 and R1952; Tom: "if a or b changes than its a new relation
+space. browsing means browsing an already laid relation."; "maybe your right, you can't browse relation space, it is
+recreated whole."; "the k relation space just exists, it does not need to be created"; "it doesn't actually exist, it's
+before existence. it's free, costs nothing, is always there."; "forget the browsing metaphor. the relation space is
+created by two points. but it was not created, it's just the mathmatical space of two points."; "browsing is human
+activity, id say remove it."; as R1684 and R1679). What is built is the arctangent's array of N, from N and the whole
+round. "Browse" is a person's doing and is dropped from our prose, kept only in Tom's words (as "sweep", R1720). Never
+say they are one function, nor that the read takes an arctangent, nor that a relation space is browsed, created, built
+or rebuilt.
 
-*Rebuilt, or already built* (R1952; Tom: "with cautchy, the relation space continuously rebuilds around the  nexus.
-there is no rebuilding of relational space with arctan, that space has all ready been built, you just browse a pre
-built structure."). This is where the two part. With the Cauchy nothing stands ready. A home is all it takes: from it
-the whole is laid out anew, home to the horizon, its nexus one thumb off and coming with it (R1894), the K edges the
-same numbers from every home. Nothing is brought over from the last home. When home moves, every thing's ratio to it
-changes, none is left as it was, and how any two things stand to each other stays (exact). So no thing has an address
-of its own, only how it stands from here.
+*Told afresh, or already built* (R1952, its heading and wording put right by R1953; Tom: "with cautchy, the relation
+space continuously rebuilds around the nexus. there is no rebuilding of relational space with arctan, that space has all
+ready been built, you just browse a pre built structure."). This is where the two part. With the Cauchy nothing stands
+ready. A home is all it takes: from it the whole is laid out anew, home to the horizon, its nexus one thumb off and
+coming with it (R1894), the K edges the same numbers from every home. Nothing is brought over from the last home. When
+home moves, every thing's ratio to it changes, none is left as it was, and how any two things stand to each other stays
+(exact). So no thing has an address of its own, only how it stands from here.
 
 With the arctangent the structure is there before anyone looks. Every item has its turn, given out once from N and the
-whole round, and browsing only brings another part of it under the middle of the bar. No item's number changes, and
-there is no nexus that the rest is laid about. That is why it needs N and π and the Cauchy needs neither: a thing
-built beforehand has to be built whole. One item more in the list, and every turn but the first has to be given out
-again.
+whole round, and a tap only brings another part of it under the middle of the bar. No item's number changes, and there
+is no nexus that the rest is laid about. That is why it needs N and π and the Cauchy needs neither: a thing built
+beforehand has to be built whole. One item more in the list, and every turn but the first has to be given out again.
 
-*Rebuilt* is said of how everything stands from home, at each read, and home can be anywhere, with no steps between
+*Told afresh* is said of how everything stands from home, at each read, and home can be anywhere, with no steps between
 homes. The relation space is not made or changed by it: it is every way a and b stand, given whole (R1643). Between
 reads nothing is laid out (R1620). And classical arithmetic gets the same ratios from a table of turns by taking one
-from another, so this is a difference in what is needed and what is kept, and not in a number
-(`runs/rebuilt/check.py`).
+from another, so this is a difference in what is needed and what is kept, and not in a number (`runs/rebuilt/check.py`).
 
 *The buttons' heights* (R1941; Tom: "in our toolbars, the button widths are the same, and around 40 buttons, the fish
 eye distortion is to small to notice."; "to be accurate, the toolbar buttons would need to vary in height not width. but

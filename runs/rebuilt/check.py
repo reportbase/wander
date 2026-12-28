@@ -1,4 +1,4 @@
-"""Told afresh from each home, or looked up in a list already made (R1952). Reads and Writes section 4, "Rebuilt, or already built".
+"""Told afresh from each home, or looked up in a list already made (R1952). Reads and Writes section 4, "Told afresh, or already built".
 Exact but where it says computed; evidence of nothing about the world. Run: python3 -I runs/rebuilt/check.py"""
 from fractions import Fraction as F
 from math import tan, atan, pi

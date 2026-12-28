@@ -2650,6 +2650,13 @@ was.*
 cautchy, the relation space continuously rebuilds around the  nexus.  there is no rebuilding of relational space with
 arctan, that space has all ready been built, you just browse a pre built structure." R1952). C4.53 added.*
 
+*28 December 2026, at night: "browse" leaves §4 (Tom: "forget the browsing metaphor. the relation space is created by
+two points. but it was not created, it's just the mathmatical space of two points."; "browsing is human activity, id say
+remove it."; R1953). "Alike in purpose" loses "each is for browsing" and R1951's sentence, and gains that the relation
+space is the mathematical space of two points, not created, built or gone through, only the arctangent's array of N
+being built. "Rebuilt, or already built" becomes "Told afresh, or already built". C4.52 and C4.53 reworded. The older
+uses in §5, §15 and §15b are not yet changed. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
