@@ -475,7 +475,10 @@ every step; after K it is at the horizon and its horizon on home, in green; afte
 equal steps on the line, it never reaches the horizon. No angle or arctangent in the code; e_1 = tan(π/2K) is put in and
 the rest composed from it. `?K=` 2, 3, 4, 6, 8, 16; `?by=add`; `?n=` 0 to 2K steps; `?go=0`. `window.__horizon`
 (`state`, `edges`, `home2`, `mul`, `ratio`, `draw`, `goTo`). Never say anything in the relation space moves, nor that
-this is the join. No text on it.
+this is the join. No text on it. (Added the same day, Tom: "yes, add the figure".) A third figure has the same step
+under three bends, (s + e)/(1 − kse): the relation's own, k = +1, reaches the horizon after K and is home again after
+2K; flat, k = 0, goes out without end; bent the other way, k = −1, closes in on its edge at ±1, the bars, and never gets
+there (`plans/mutual-curve.md`, R1937).
 
 *`bakers-fold.html`, the baker's fold (28 Dec 2026, Tom: "do one for bakers fold").* `plans/claim-demos.md`, section 52;
 §5's "A second ratio, to hold the crossing" (C5.73) and "The handover". Three slabs of dough from the side: as it was,
