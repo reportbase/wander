@@ -2593,6 +2593,11 @@ three ways, and breaks in seven places a toolbar has; two more were the page's, 
 and are taken out. `two-toolbars.html`'s bar is now even, home at the middle edge, with the thumb its own control.
 C4.51. The first page is as it was.*
 
+*28 December 2026, after the breaks: "Where the toolbar picture breaks" (§4) gains a sentence on `two-toolbars.html`'s
+bent bar, whose two end buttons meet across from home (Tom: "yes, show the ends meeting"; "yes, add the sentence"): the
+bending is the drawing's, and a straight toolbar still cuts the ring. No ruling, no claim changed. The first page is as
+it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
