@@ -527,11 +527,12 @@ turn's, and neither tells you anything about the other: the series' two laws, wh
 a time, are here the two halves of one word.
 
 And back to the sky, one star at a time (GCP). In every globular cluster far enough from the Milky Way's disc, each
-star's parallax was read as the series reads it, a range that runs out to "no upper bound" when the parallax cannot
-give one, and set beside the published distances that use a guess about where stars usually are to stay finite. Against
-distances measured before Gaia, the plain range held the truth about two times in three at every faintness, missing
-on both sides alike; the faintest stars' range held it a little more often than the run allowed, a band drawn too
-narrow. The published range, for the faintest, held it once in fifteen, and almost always fell short, toward its guess.
+star's parallax was read as the series reads it, a range that runs out to "no upper bound" when the parallax cannot give
+one, and set beside the published distances that use a guess about where stars usually are to stay finite. Against
+distances measured before Gaia, the plain range held the truth about two times in three for all but the brightest stars,
+missing on both sides alike; the faintest stars' range held it a little more often than the run allowed, a band drawn
+too narrow. The published range, for the faintest, held it once in fifteen, and almost always fell short, toward its
+guess.
 
 And then in the disc, blind (OCB): six clusters ten to thirteen thousand light-years away, picked by a
 rule written before a star was fetched. The plain range held the truth about two times in three again. The published

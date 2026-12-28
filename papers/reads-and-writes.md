@@ -7277,10 +7277,10 @@ B:
   to 52.4% from 1 up (SPX); across 32 globular clusters (175,368 members) the read held 66.6% to 69.3% at every
   fractional error above a half, its misses even (65.3% from 0.2 to 0.5 and 53.5% below 0.2, where the error of the
   cluster's own distance and the survey's small faults count), while the prior held 51.6%, 28.6% and 6.7% at fractional
-  errors of 1 to 2, 2 to 5 and past 5, short in all 27 clusters at 6 kpc or more (GCP). Huchra's 583 values of the
-  Hubble constant: median 68, inverse-variance mean 66.4, eight formal errors below, 25% of entries beyond 2σ (HMD). On
-  46 trials of G, the proton radius and the neutron lifetime the order interval holds 0.848 against a nominal 0.751, the
-  weighted mean 0.370, Birge-scaled 0.478, at 3.5 to 9.3 times the width (CCV).
+  errors of 1 to 2, 2 to 5 and past 5, short in all 26 clusters at 6 kpc or more (GCP). Huchra's 583 values of the
+  Hubble constant: median 68, inverse-variance mean 66.4 with one stray entry left out, eight formal errors below, 25%
+  of entries beyond 2σ (HMD). On 46 trials of G, the proton radius and the neutron lifetime the order interval holds
+  0.848 against a nominal 0.751, the weighted mean 0.370, Birge-scaled 0.478, at 3.5 to 9.3 times the width (CCV).
 - *The sample is contaminated.* A convergent point at 0.74° with a tenth field stars against least squares' 17.65°
   (CPV); on two dwarf spheroidals of four, those with about a tenth foreground, the quartiles 7% to 10% off and the
   likelihood 66% to 73% high, while on the two with 2 and 3 in a hundred the likelihood was nearer, and three
@@ -7294,9 +7294,9 @@ holding 0.722), DSV's clean members, OCB's six open clusters (the prior 73.9% to
 values known later, where the errors are not honest. The weighted mean is the nearer in 0.628. Its 1σ interval holds
 0.471 against a nominal 0.683, and the median's own 0.599 against 0.821, short by as much; that the median would hold
 where the mean fails was predicted, and killed. GCP and OCB are the cleanest pair: the read held 67% to 71% in halo and
-disc alike, while the prior ran from 7% to 79% by where its length lay. Each win is classical in theory (Neyman, Huber,
-Boscovich); the series' part is that the three conditions follow from one thing, the K relation space against the N
-relation space.
+disc alike, while at fractional errors of 2 to 5 the prior held 29% and 74%, by where its length lay. Each win is
+classical in theory (Neyman, Huber, Boscovich); the series' part is that the three conditions follow from one thing, the
+K relation space against the N relation space.
 
 **What stays a reading.** What sets K for a thing (R1659): shot noise was reproduced (KMS, Fermi GBM, entropy within
 0.014 bits of the binomial's, K_eff = √(πen/2) to 0.71%), and a Fabry–Pérot cavity's finesse is K, transmission the

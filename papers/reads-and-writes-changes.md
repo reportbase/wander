@@ -2351,6 +2351,11 @@ about how far off a tree is, sighted from two places: "yes"). §9 gains a paragr
 places best twice as far apart as the tree is off, and no distance from one spot, nor with the walk not counted. C9.2
 says the first of these and has one more check, `runs/two-sights/tree.py`. No ruling is made and no premise is moved.*
 
+*28 December 2026: three figures in §16 (Tom, of the physics paper's §7, asked whether to make the 49 repairs: "yes";
+`plans/physics-cold-9.md`). GCP's far clusters are 26 and not 27. The prior's 7% and 79% were of unlike errors; at
+fractional errors of 2 to 5 it holds 29% and 74%. And the inverse-variance mean of the values of H₀, 66.4, is with one
+stray entry left out. No claim changes.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -2588,3 +2593,16 @@ check a published table; the law's own power, −3.86, at the angles where the c
 error fell on a flight not near the corner; the dip in the middle of the plateau; and that the one test tying the
 plateau's end to the beams was killed. §7.2 has a pointer where it told §6.5 again. Two rows of §13.2 are in step, six
 references are added, and "Code and data" has DRN and RAP. No run's verdict is changed.*
+
+*28 December 2026: §7 read cold and its 49 repairs made (Tom, asked whether to make the 49 repairs: "yes";
+`plans/physics-cold-9.md`). Put right: a depth is best told at half a step only for a point straight out from the step's
+middle, and for one to the side it is farther out than the circle on the step; angles told to a step ε reach a factor of
+2/ε and not 1/ε; Hubble's slopes were measured against NED-D and not on Cosmicflows-4, and the second is no slope at
+all; the stars are sorted by the cluster's parallax and not their own; the mean of the inverses fails to settle from f =
+1 up and not at every f; what overshoots is that mean; GCP's far clusters are 26; the prior's coverage is compared at
+like errors, 29% and 74%, and not 7% and 79%; the mean of H₀'s values does settle, and is only the worse; a flux is no
+count; the turn round a triangle is not the curvature. Told now: ten killed predictions, of PXS, PXC, PLX, OCB, LTH, LTR
+and STC; the zero-point correction under every parallax; that the open clusters' distances are Gaia's own; that 66.4 is
+with a stray entry struck out afterward; that the read's bands in the disc were wide. The values of H₀ are at the end of
+§7.3. §11, §13's rows and passages on these runs, the abstract and "Code and data" are in step, and eight references are
+added. No run's verdict is changed.*

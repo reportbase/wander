@@ -1159,6 +1159,12 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §7 repaired (28 Dec 2026, Tom, asked whether to make the 49 repairs: "yes").*
+`papers/reads-and-writes-physics.md`: all 49, the section written through again, with one table of the read's interval
+against the prior's in SPX, GCP and OCB. *Reads and Writes* §16 and essay 42 go with it, and the plans of GCP and HMD
+and the second stock-take have a dated note each. The rows of §13.2 still tell the same runs nearly in full: whether
+they are cut is for the reading of §13. From §8 the paper is still to be read.
+
 *`plans/physics-cold-9.md`, `runs/physics-cold/ninth.py` (27 Dec 2026, Tom, asked whether to read section 7 of the
 physics paper next: "yes, read section 7 cold"): parallax, its error, the five runs on measured distances and the
 ladder, read by two Claudes new to them and by the one that keeps the paper. Forty-nine repairs listed, with six

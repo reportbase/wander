@@ -155,3 +155,7 @@ Gaia. What the run shows for the series: the read's interval, declaring nothing,
 points of 68% at every f to f ≥ 5 (the kill is the band's narrowness, the read covering more, not less), with its
 misses even on both sides; the interval that needs a declared prior to be finite holds the truth for 7% of the stars at
 f ≥ 5, missing short for all but 0.08%. Kind Q (what each needs), physics paper §13.2.
+
+*28 December 2026, from the cold reading of the physics paper (`plans/physics-cold-9.md`): "all 27 clusters" under G5 is
+26. The run's own output judges 26, and 26 of the 32 stand at 6 kpc or more. Of the 175,368 members, 50,013 are 47
+Tucanae's, which SPX had used. No verdict changes.*
