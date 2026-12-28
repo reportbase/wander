@@ -1,3 +1,9 @@
+*`plans/nine-things.md`, `runs/nine-things/check.py` (28 Dec 2026, Tom, asked whether to test whether any of the nine
+follows from the others: "yes, test whether any of the nine follows from the others"):* three of R1930's nine are not
+separate. Nothing needs that there be no fourth member, the relation space spoken of being that of a, b and c; holding b : c is what
+*read* means; something kept is inside the next read being of what was kept. For each of the six left there is a case that has
+the other five and not it. A wording is offered and not ruled.
+
 *`plans/what-is-left.md`, `runs/what-is-left/check.py` (28 Dec 2026, Tom, asked whether to trace the reasons, look for
 circles, and list what is left at the bottom: "yes"):* nine things are held with no reason under them, five for the
 read, three for the write and one for size. As the passages are worded five of the read's reasons stand in one circle

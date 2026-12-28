@@ -1,0 +1,22 @@
+1. How much, nothing added. Amplitudes of three, a phase to each
+   two places with the same amounts of a, b and c: True ; the same place: False
+   a move keeps how much there is of each at each and takes a there: True True
+2. Any way can be home. Amounts a : b : c, none negative
+   least there is of an inner place at any other, over 200 places: 0.56 ; of a at b: 0. So an inner place has nothing across from it
+3. To hold b : c and let a run is a read
+   every place with b : c held is some of a and some of the one place q, with nothing left over: True
+4. A way to stand is what reads could tell, no less and no more
+   no more: roots of sums of squares have the middle of every place, 1 -> [0.414214, 0.198912] , but no seventh of the way (the heptagon; Gauss)
+   no less: with a step too small ever to add up beside each place, amounts, homes and halves stand, and every read from a home leaves x and the place that step from it in one place, but at an edge: a crowd at each
+5. No fourth member. Four members, and inside them the relation space of a, b and c
+   two reads out of different homes that cross, of 2,000: anywhere among four 0 ; among the ways a, b and c stand 2000
+    2 members: b/a under tan of a K-th, K = 4: [0.251, 0.5, 0.75]
+    3 members: b/a under tan of a K-th, K = 4: [0.25, 0.5, 0.751]
+    4 members: b/a under tan of a K-th, K = 4: [0.251, 0.501, 0.751]
+    8 members: b/a under tan of a K-th, K = 4: [0.25, 0.5, 0.75]
+6 to 8. The write
+   all three: home off by 9.9e-09 of the round after 24 reads
+   something kept, and no thing there: off by 0.26
+   a thing, and a place kept at each read, but the next read not of what was kept: 0.063
+9. The 1 is a length
+   a : b : c and every place kept are the same at any size: True
