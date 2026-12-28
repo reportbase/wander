@@ -3263,16 +3263,18 @@ that narrow and widen by events. This rule was not found stated, on two searches
 *Another thing's leavings* (R1925). In this framing what goes on is a thing read, so a beat can be another thing's
 leaving. Two cycles at one vantage, each with its own home, are tied so that each time the second leaves a place the
 first has a read at a beat (R1933). One home cannot do it alone: read between two things that are apart, its steps stay
-about the gap between them, so neither is told closer than that (argued, from R1862 and R1898). A still thing is then
-told by a bit at each of the other's leavings, a rest of both leaves nothing, and the beats need not be even (exact).
-What it costs is the other's going on. Read with K held, a thing that moves by chance leaves about 0.83 times in a unit
-of its moves, looked at in steps (computed). Read by this rule with no beat of its own, its places double at each
-leaving, so the first is told only as the log of how far the other has gone (exact). Where each is the other's beat the
-beats come bunched, since a leaving narrows the other's places and narrower places are left more often: 8.5 beats a
-unit, and a loss about twenty times that of even beats at the same rate (computed). In every case tried, home stayed
-within a place, and the places within six times the most covered between beats. What in the world would be that second
-thing is not said. Nor is it said that anything keeps two homes at one vantage, or ties them so; both are put in
-(`runs/beat-other/check.py`; `plans/beat-other.md`).
+about the gap between them, so neither is told closer than that (argued from R1862 and R1898, and computed on a line
+with places even: read in turn between two still things, its places stay about four fifths of the gap wide and it is
+about a fifth of the gap off at the median, as much after 2,000 reads as after 100, while two homes close in on each as
+on one thing; `runs/one-home/check.py`). A still thing is then told by a bit at each of the other's leavings, a rest of
+both leaves nothing, and the beats need not be even (exact). What it costs is the other's going on. Read with K held, a
+thing that moves by chance leaves about 0.83 times in a unit of its moves, looked at in steps (computed). Read by this
+rule with no beat of its own, its places double at each leaving, so the first is told only as the log of how far the
+other has gone (exact). Where each is the other's beat the beats come bunched, since a leaving narrows the other's
+places and narrower places are left more often: 8.5 beats a unit, and a loss about twenty times that of even beats at
+the same rate (computed). In every case tried, home stayed within a place, and the places within six times the most
+covered between beats. What in the world would be that second thing is not said. Nor is it said that anything keeps two
+homes at one vantage, or ties them so; both are put in (`runs/beat-other/check.py`; `plans/beat-other.md`).
 
 **What keeping a place is for** (R1867). To keep one of the K costs the quantization loss. What does that buy? Set it
 beside keeping an amount, as a comet keeps every push it is given in its speed. Let what is kept be knocked, a little

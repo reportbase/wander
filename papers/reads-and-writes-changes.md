@@ -2513,6 +2513,11 @@ strong, and the claim has one more check, `runs/in-step/step.py`. No ruling is m
 *28 December 2026, the same day: the open question on physics' constants says what the sort found (Tom: "sort the
 constants"; CST). No ruling is made and no premise is moved.*
 
+*28 December 2026: §5's "Another thing's leavings" cites the one-home check (Tom: "Draft the wording", then "Rule and
+record"). That one home read between two things apart tells neither closer than about the gap, argued under R1933, is
+now computed on a line with places even (`runs/one-home/check.py`, all four predictions held): places a median 0.79 of
+the gap, home 0.21 of it off, not shrinking. C5.90 is new. No new R number; no premise moved.*
+
 *28 December 2026, the same day: the six reworded again (Tom, asked whether to record this wording of the six as a
 ruling and bring section 2 into line: "yes, record this wording and bring section 2 into line"; R1935;
 `plans/six-again.md`). §2 now puts in that there is as much of a at b as of b at a, which it had said as if it
