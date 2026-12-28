@@ -3236,19 +3236,25 @@ It changes no physics. It sorts, and the sort gives four working rules.
 
 ### 12.2 Open
 
-- **Which of physics' constants belong to a vantage.** Two questions can be put to each. Does its number turn on the
-  units? Then it is an amount: a thing's own size, as the electron's mass and the Bohr radius are, or a join between
-  units, as c, k_B, h and G are. The dual vantage, which gives sizes, needs it; a read of how a and b stand meets
-  neither. That is of the number alone: that there is one top speed is a fact of the world, and no vantage accounts for
-  it. Does it carry a 2π or a 4π that comes of counting against a declared whole? ħ does, being h/2π, h going with
-  cycles counted and ħ with the angle; so does the 4π of Gauss's 4πGM, which is all the directions against the whole
-  round (R1917), where Newton's law has none. h/e² and 2e/h turn on the units and carry none. Those with neither, as the
-  fine-structure constant and the proton–electron mass ratio, are the same in both vantages, and neither gives them
-  (*Reads and Writes* §14, "One top"; R1451). The first question is dimensional analysis, and classical; what might be
-  ours is putting both answers down to what the dual vantage declares, the length and the whole. Open: whether every
-  constant sorts so. Sort a published list by a rule written before it. The idea fails if a π is found with no total
-  behind it that can be named. An earlier blind test nearby, of whether writing Ω for π/2 helps where a quarter turn is
-  taken, was void by its own condition, and what it gave did not support it (OMP, R917). Nothing has been sorted yet.
+- **Which of physics' constants belong to a vantage.** Two questions were put to each of the 355 entries of the CODATA
+  2022 list, by a rule and predictions written first (CST, `plans/constants-plan.md`). *Does its number turn on the
+  units?* Of a thing's own, as the electron's mass, there are 170; joins between units, as c, h, k_B and G, 82; agreed
+  amounts, 6; pure numbers, 93. The dual vantage, which gives sizes, needs the first two, and a read of how a and b
+  stand meets neither. That is of the number alone: that there is one top speed is a fact of the world, and no vantage
+  accounts for it. The pure numbers are the same in both vantages, and neither gives them (*Reads and Writes* §14, "One
+  top"; R1451). This sort is dimensional analysis, and classical. e would not go in one place, being a join and the
+  electron's own charge (4 entries). And seven numbers are printed twice, once as an amount in u and once as pure: where
+  the unit is a thing in the world, the amount is a ratio already. *Does it carry a π of a declared whole?* The idea was
+  that a 2π or a 4π marks what the dual vantage declares, the whole round or all the directions. That is broken. Written
+  with h, 67 entries have a π. Two constants have one that is of neither a round nor the directions: the
+  Stefan–Boltzmann constant, a π⁴ from a sum over all frequencies, and the Sackur–Tetrode constant, a bell's. And of the
+  rest most come and go with the writing: with ħ for h, 53 entries lose their π and 55 others gain one. So a 2π mostly
+  tells which of h and ħ was used, and no vantage. The directions' π does better, in the few entries that have one: the
+  first radiation constant has a π for the half-sphere, and said for one unit of solid angle it has none, as Newton's
+  law has none and Gauss's 4πGM has (R1917). Some completed total can be named behind every π met, which could hardly
+  have failed. Open: whether anything is left for the framing here past the first sort, which it shares with dimensional
+  analysis. An earlier blind test nearby, of whether writing Ω for π/2 helps where a quarter turn is taken, was void by
+  its own condition, and what it gave did not support it (OMP, R917).
 - **The duality relation with photons, at unequal shares.** The contrast as sech of the logarithm of the amplitudes'
   ratio, the same at k and 1/k, is in print and holds for neutrons (§8.2). A double slit recorded photon by photon, one
   slit behind an attenuator and the shares measured with the fringe, would try it on light.
@@ -4469,14 +4475,15 @@ record. By section:
   table and JPL's Small-Body Database.
 - §11: seeds, `plans/tcf-plan.md`, `runs/tcf/`; relief, `plans/ref-plan.md`, `plans/ref/`. The others are under the
   sections they point to.
-- §12: the constants, `plans/omp-plan.md`, `runs/omp/`; the five reproductions, `plans/fwd-plan.md`,
-  `plans/iso-plan.md`, `plans/gsc-plan.md`, `plans/vgt-plan.md`, `plans/grh-plan.md`, with their `runs/`; the routes
-  counted, `plans/drv-plan.md`, `runs/drv/`; the passages sorted, `plans/dif-plan.md`, `runs/dif/`; every π traced,
-  `plans/pit-plan.md`, `runs/pit/`; the proof with no π, `plans/rcp-plan.md`, `runs/rcp/`; the line, the shares and the
-  sphere, `plans/shx-plan.md`, `plans/shr-plan.md`, `plans/shs-plan.md`, with their `runs/`; the chord in space,
-  `plans/oct-plan.md`, `runs/oct/`; the figures worked again, `runs/physics-cold/fourteenth.py`. The data are the
-  ring-down spectra of Mondelain et al. (CC BY 4.0), ESA's SEOM-IAS spectra (CC BY-SA 4.0), and the National Geodetic
-  Survey's surface and GRAV-D gravity over Colorado, with NOAA's ETOPO1.
+- §12: the constants, `plans/omp-plan.md`, `runs/omp/`, and sorted, `plans/constants-plan.md`, `runs/constants/`; the
+  five reproductions, `plans/fwd-plan.md`, `plans/iso-plan.md`, `plans/gsc-plan.md`, `plans/vgt-plan.md`,
+  `plans/grh-plan.md`, with their `runs/`; the routes counted, `plans/drv-plan.md`, `runs/drv/`; the passages sorted,
+  `plans/dif-plan.md`, `runs/dif/`; every π traced, `plans/pit-plan.md`, `runs/pit/`; the proof with no π,
+  `plans/rcp-plan.md`, `runs/rcp/`; the line, the shares and the sphere, `plans/shx-plan.md`, `plans/shr-plan.md`,
+  `plans/shs-plan.md`, with their `runs/`; the chord in space, `plans/oct-plan.md`, `runs/oct/`; the figures worked
+  again, `runs/physics-cold/fourteenth.py`. The data are the ring-down spectra of Mondelain et al. (CC BY 4.0), ESA's
+  SEOM-IAS spectra (CC BY-SA 4.0), and the National Geodetic Survey's surface and GRAV-D gravity over Colorado, with
+  NOAA's ETOPO1.
 
 Each dataset's source, licence and checksum are in its plan; large data are not committed. The working record of all of
 it is `papers/physics.md`.

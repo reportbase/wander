@@ -442,6 +442,11 @@ step a share of how far off you are, the same on a rope, or all one length. Pres
 strip, the arrow keys. `?n=` 4 to 768; `?by=` share, rope, same; `?way=` once, half; `?go=0`. `window.__pole` (`state`,
 `walk`, `whole`, `draw`, `play`). Its check is `runs/round-a-pole/pole.py`. No text on it.
 
+*`runs/constants/`, physics' constants sorted (28 Dec 2026, Tom: "sort the constants"; CST).* `sort.py` writes each of
+the 355 entries of `codata2022.txt`, NIST's own file, by a formula with h that has to give the published number, and
+carries its units, what it is made of and its π's along; `sort.txt` lists them all. `plans/constants-plan.md` has the
+rule and the predictions, written first, and the results; physics paper §12.2.
+
 *`in-step.html`, in step (28 Dec 2026, Tom, after Wedges round a post: "build the next demo").* `plans/claim-demos.md`,
 section 51; §15a's "What a record is told from" (C5.79, R1869). Beads tied each to its next ones by like springs and
 shaken without end, in a row of 32, a sheet 64 by 64 and a block 64 by 20 by 20, one line of 32 shown of each, how far

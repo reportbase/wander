@@ -2510,6 +2510,9 @@ third of a turn. C2.54, C2.49, C2.51 and C2.53 are changed. The first page is as
 a post: "build the next demo"). §15a gains a paragraph on beads tied and shaken, with ties to the sides a tenth as
 strong, and the claim has one more check, `runs/in-step/step.py`. No ruling is made and no premise is moved.*
 
+*28 December 2026, the same day: the open question on physics' constants says what the sort found (Tom: "sort the
+constants"; CST). No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -2835,3 +2838,8 @@ that the straight line widths of CO₂ come from a fit which a plain Lorentzian 
 under the carried pull was filled in; the four failed predictions of RWC's runs 3 and 4; and SHX's and OCT's. The search
 for a differing number is dated, 49 passages then and 102 now. An example of what an animal sees is taken out (R1747).
 "Code and data" has §12's runs, and one reference is added. No run's verdict is changed.*
+
+*28 December 2026, the same day: §12.2's question of which constants belong to a vantage is sorted (Tom: "sort the
+constants"; CST, `plans/constants-plan.md`, `runs/constants/sort.py`). By units the list sorts, but for e, and that is
+dimensional analysis. That a constant's 2π or 4π marks a declared whole is broken, by the Stefan–Boltzmann and
+Sackur–Tetrode constants, and because most of the 2π's go with the choice of h or ħ. No ruling is made.*
