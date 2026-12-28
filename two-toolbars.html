@@ -79,6 +79,7 @@ canvas.round { height: 360px; cursor: default; touch-action: auto; }
   <div class="figure">
     <div class="controls">
       <div class="ctl"><span id="lm">The write's move</span><div class="seg" id="segM" role="group" aria-labelledby="lm"></div></div>
+      <div class="ctl"><span id="lt">The thing</span><div class="seg" id="segT" role="group" aria-labelledby="lt"></div></div>
       <div class="ctl"><span id="lr">Reads</span><div class="seg" id="segR" role="group" aria-labelledby="lr"></div></div>
     </div>
     <canvas id="mv" aria-label="A still thing read by a bar of even buttons, home at the middle edge"></canvas>
@@ -252,25 +253,30 @@ canvas.round { height: 360px; cursor: default; touch-action: auto; }
   // scale is held (K held, R1836), or set so the buttons next to home are as wide as the step just taken, H·tan(π/n) =
   // |step| (the first page's write with the count clamped, the scale standing in for K near home, R1898), or the kept
   // button is laid over the whole bar, its weight shared evenly under the first read's (the handover, a stretch put in).
-  // Below, log₂ |x − c| read by read, a gridline every ten halvings. `runs/toolbar-moves/check.py` runs the same rules. ──
+  // A thing can wander instead, by a normal step of spread m after each read (0.05 or 0.5), and the reads go on, the
+  // last 48 shown, the spread a dashed line. Below, log₂ |x − c| read by read, a gridline every ten halvings. `runs/toolbar-moves/check.py` runs the same rules. ──
   var mv = document.getElementById('mv'), mvt = document.getElementById('mvt');
-  var MOVES = ['held', 'step', 'handover'], MV = { move: 'step', x: 0, c: 0, H: 1, lo: -Math.PI / 2, hi: Math.PI / 2, j: null, trace: [], timer: null, seed: 7 };
+  var MOVES = ['held', 'step', 'handover'], WANDER = [0, 0.05, 0.5], MV = { m: 0, move: 'step', x: 0, c: 0, H: 1, lo: -Math.PI / 2, hi: Math.PI / 2, j: null, trace: [], timer: null, seed: 7 };
   function rnd() { MV.seed = (MV.seed * 16807) % 2147483647; return MV.seed / 2147483647; }
   function nOf() { return Kof(mv.getBoundingClientRect().width); }   // the bars are even since R1944
   function movesReset(x) { MV.x = x === undefined ? Math.tan(Math.PI * (rnd() - 0.5)) * 3 : x; MV.c = 0; MV.H = 1;
     MV.lo = -Math.PI / 2; MV.hi = Math.PI / 2; MV.j = null; MV.trace = []; }
-  function movesRead() {
+  function gauss() { var u = rnd() || 1e-12, v = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); }
+  function movesRead() {                                // a thing that moves wanders by a normal step of spread m after each read
     var n = nOf(), d0 = Math.abs(MV.x - MV.c);
-    if (MV.trace.length >= 48 || d0 < 1e-13 * (1 + Math.abs(MV.x))) return false;   // as far as a double holds
+    if (!MV.m && (MV.trace.length >= 48 || d0 < 1e-13 * (1 + Math.abs(MV.x)))) return false;   // as far as a double holds
     if (MV.move === 'handover') {
       var th = Math.atan(MV.x), w = (MV.hi - MV.lo) / n, j = clamp(Math.floor((th - MV.lo) / w), 0, n - 1);
-      MV.lo += j * w; MV.hi = MV.lo + w; MV.c = Math.tan((MV.lo + MV.hi) / 2); MV.j = j - n / 2;
+      if (w > 1e-15) { MV.lo += j * w; MV.hi = MV.lo + w; }   // a thing gone out of the kept place stays in its end
+      MV.c = Math.tan((MV.lo + MV.hi) / 2); MV.j = j - n / 2;
     } else {
       j = clamp(Math.floor(Math.atan((MV.x - MV.c) / MV.H) / (Math.PI / n)), -n / 2, n / 2 - 1);
       var c2 = MV.c + MV.H * Math.tan((j + 0.5) * Math.PI / n), s = Math.abs(c2 - MV.c); MV.c = c2; MV.j = j;
       if (MV.move === 'step' && s > 0) MV.H = s / Math.tan(Math.PI / n);
     }
-    MV.trace.push(Math.log2(Math.abs(MV.x - MV.c) + 1e-300)); return true;
+    MV.trace.push(Math.log2(Math.abs(MV.x - MV.c) + 1e-300)); if (MV.trace.length > 48) MV.trace.shift();
+    if (MV.m) MV.x += MV.m * gauss();
+    return true;
   }
   function frac() {                                     // which button holds the thing now, and where in it, by weight
     var n = nOf(), u;
@@ -287,11 +293,14 @@ canvas.round { height: 360px; cursor: default; touch-action: auto; }
     g.beginPath(); g.moveTo(mid, 4); g.lineTo(mid, F.Hh - 2); g.strokeStyle = css('--fg'); g.lineWidth = 2; g.stroke();
     var px = mid + u * ITEM; g.beginPath(); g.arc(clamp(px, 6, W - 6), F.Hh / 2 + 3, 5, 0, 2 * Math.PI);
     g.fillStyle = css('--b'); g.fill();
-    var T = fit(mvt), q = T.g, TW = T.W, TH = T.Hh, lo = -50, x0 = 8, dx = (TW - 16) / 48;
+    var T = fit(mvt), q = T.g, TW = T.W, TH = T.Hh, x0 = 8, dx = (TW - 16) / 48, lm = MV.m ? Math.log2(MV.m) : 0,
+        top = MV.m ? lm + 6 : 8, lo = MV.m ? lm - 6 : -50, every = MV.m ? 2 : 10;   // a moving thing: centred on its move
     q.clearRect(0, 0, TW, TH);
-    var y = function (v) { return 6 + (TH - 12) * (8 - clamp(v, lo, 8)) / (8 - lo); };
+    var y = function (v) { return 6 + (TH - 12) * (top - clamp(v, lo, top)) / (top - lo); };
     q.strokeStyle = css('--hair'); q.lineWidth = 1;
-    for (var k = 0; k >= lo; k -= 10) { q.beginPath(); q.moveTo(x0, y(k)); q.lineTo(TW - 8, y(k)); q.stroke(); }
+    for (var k = Math.floor(top / every) * every; k >= lo; k -= every) { q.beginPath(); q.moveTo(x0, y(k)); q.lineTo(TW - 8, y(k)); q.stroke(); }
+    if (MV.m) { q.beginPath(); q.moveTo(x0, y(Math.log2(MV.m))); q.lineTo(TW - 8, y(Math.log2(MV.m)));   // the move's spread
+      q.strokeStyle = css('--b'); q.setLineDash([4, 4]); q.stroke(); q.setLineDash([]); }
     q.fillStyle = css('--a');
     MV.trace.forEach(function (v, i) { q.beginPath(); q.arc(x0 + (i + 0.5) * dx, y(v), 3, 0, 2 * Math.PI); q.fill(); });
   }
@@ -350,6 +359,7 @@ canvas.round { height: 360px; cursor: default; touch-action: auto; }
   seg('segH', HS, 'H', String, function () {});
   seg('segE', ENDS, 'end', big, function () { st.c = Math.min(st.c, st.end === Infinity ? st.c : st.end - 1); });
   MOVES.forEach(function (m) { if (q.get('move') === m) MV.move = m; });
+  if (q.has('wander')) MV.m = Math.max(0, +q.get('wander') || 0);
   movesReset(q.has('x') ? +q.get('x') : undefined);
   seg('segM', MOVES, 'move', function (v) { return v === 'held' ? 'scale held' : v === 'step' ? 'as wide as the step' : 'handed over'; },
     function () {});
@@ -360,9 +370,16 @@ canvas.round { height: 360px; cursor: default; touch-action: auto; }
       b.onclick = function () { movesStop(); MV.move = MOVES[i]; var x = MV.x; movesReset(x);
         Array.prototype.forEach.call(el.children, function (y, k) { y.setAttribute('aria-pressed', String(k === i)); }); drawMoves(); };
     });
+    var et = document.getElementById('segT');
+    WANDER.forEach(function (m, i) { var b = document.createElement('button'); b.type = 'button';
+      b.textContent = m === 0 ? 'still' : m < 0.1 ? 'moves a little' : 'moves a lot';
+      b.setAttribute('aria-pressed', String(MV.m === m));
+      b.onclick = function () { movesStop(); MV.m = m; movesReset(); Array.prototype.forEach.call(et.children, function (y, k) {
+        y.setAttribute('aria-pressed', String(k === i)); }); drawMoves(); };
+      et.appendChild(b); });
     var er = document.getElementById('segR');
     [['one', function () { movesStop(); movesRead(); drawMoves(); }],
-     ['run', function () { movesStop(); MV.timer = setInterval(function () { if (!movesRead()) movesStop(); drawMoves(); }, 450); }],
+     ['run', function () { movesStop(); MV.timer = setInterval(function () { if (!movesRead()) movesStop(); drawMoves(); }, MV.m ? 250 : 450); }],
      ['again', function () { movesStop(); movesReset(MV.x); drawMoves(); }],
      ['new thing', function () { movesStop(); movesReset(); drawMoves(); }]].forEach(function (p) {
       var b = document.createElement('button'); b.type = 'button'; b.textContent = p[0]; b.onclick = p[1]; er.appendChild(b); });

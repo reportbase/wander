@@ -16,4 +16,23 @@ n = 22 handover: mean log2 |thing - home| after reads 1, 2, 5, 8: -3.3, -7.7, -2
 n = 40 held    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -4.1, -5.8, -6.0, -6.2, -6.2, -6.2, -6.3; bits a read 0.00
 n = 40 step    : mean log2 |thing - home| after reads 1, 2, 5, 8, 10, 20, 40: -4.1, -1.4, -5.6, -8.4, -10.4, -20.4, -40.4; bits a read 1.00
 n = 40 handover: mean log2 |thing - home| after reads 1, 2, 5, 8: -4.1, -9.4, -25.4, -41.3; bits a read 5.32 (log2 n = 5.32)
-held: scale held gains nothing past the first reads; as wide as the step, one bit a read at every n; handed over, log2 n
+A thing that wanders by a normal step of spread m after each read (added after the still runs; the panel's 'moves a little' and 'moves a lot'); mean log2(|thing - home| / m), 500 things, at reads 1, 10, 50, 100, 200:
+  m = 0.05 n =  6 held    : 4.4, 1.7, 1.2, 1.0, 0.9
+  m = 0.05 n =  6 step    : 4.4, -1.7, -2.0, -2.2, -2.2
+  m = 0.05 n =  6 handover: 4.4, 0.2, 1.9, 2.5, 2.9
+  m = 0.05 n = 16 held    : 3.5, -0.2, -0.4, -0.5, -0.5
+  m = 0.05 n = 16 step    : 3.5, -2.3, -2.6, -2.7, -2.8
+  m = 0.05 n = 16 handover: 3.5, 0.5, 1.9, 2.5, 2.9
+  m = 0.05 n = 40 held    : 2.3, -1.6, -1.8, -1.8, -1.9
+  m = 0.05 n = 40 step    : 2.3, -2.4, -2.6, -3.0, -2.9
+  m = 0.05 n = 40 handover: 2.3, 0.6, 1.9, 2.5, 2.9
+  m = 0.5 n =  6 held    : 1.1, -1.5, -1.9, -2.0, -2.0
+  m = 0.5 n =  6 step    : 1.1, -2.1, -2.2, -2.0, -2.1
+  m = 0.5 n =  6 handover: 1.1, 0.4, 1.9, 2.5, 2.9
+  m = 0.5 n = 16 held    : 0.2, -3.2, -3.5, -3.6, -3.4
+  m = 0.5 n = 16 step    : 0.2, -2.5, -2.6, -2.9, -2.7
+  m = 0.5 n = 16 handover: 0.2, 0.6, 1.9, 2.5, 2.9
+  m = 0.5 n = 40 held    : -1.0, -4.6, -4.8, -4.9, -4.8
+  m = 0.5 n = 40 step    : -1.0, -2.8, -2.8, -3.0, -2.9
+  m = 0.5 n = 40 handover: -1.0, 0.6, 1.9, 2.5, 2.9
+held: scale held gains nothing past the first reads; as wide as the step, one bit a read at every n; handed over, log2 n; a wandering thing followed by the step at an eighth to a quarter of its move, at every count and both moves, the scale held at a level its own scale sets, and lost by the handover
