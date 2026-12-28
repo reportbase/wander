@@ -1783,11 +1783,11 @@ Reynolds 1983). The assembly is the series', not searched.
 
 ## 3. The read
 
-The section goes in six parts: what a read is, held in K slots that close into a ring; the read by itself, with nothing
-said of what is read, and what breaks when one thing in it is changed; what the single vantage forces, a point, a
-capacity and a map together, and what one read leaves; N, which is never read; where the slots fall on a line, and what
-four of their edges, kept, tell, which K a read has, and what the squeeze on that line is; and what K slots hold, and
-what they are calibrated against. It ends with a drawing of a look.
+The section goes in six parts: what a read is, the density a write lays K slots on that close into a ring (R1955); the
+read by itself, with nothing said of what is read, and what breaks when one thing in it is changed; what the single
+vantage forces, a point, a capacity and a map together, and what one read leaves; N, which is never read; where the
+slots fall on a line, and what four of their edges, kept, tell, which K a read has, and what the squeeze on that line
+is; and what K slots hold, and what they are calibrated against. It ends with a drawing of a look.
 
 **What a read is.** A read presents the whole, every way a and b stand, as the Cauchy density, dt/(1 + t²), in thumbs,
 and has no concept of anything, K or N (R1955, rewording R1881; R1584). A write lays its K places on it, from home to
@@ -2012,10 +2012,10 @@ whose first slot's edge is elsewhere marks that place instead, at the same depth
 equal amounts are the same nexus once sizes are given, a step toward the dual vantage. Where a passage speaks of where
 the thumb is, or of what lies on each side of it, the place meant is the thumb's end.
 
-**One read leaves log₂ K bits.** A read is one act and has all of K (§10; R1780), so what it leaves is which of its K
-places was kept, log₂ K bits (R1821). At K = 2 that is one bit, which side of the nexus. The same slot can be had by
-log₂ K reads at K = 2, a bit each, where K is a power of two (§4, §5); for another K by reads of its factors, one
-inside the last (§15b). A byte is one read of 256 slots or eight reads of two. The two differ in how many acts they
+**One write keeps log₂ K bits.** A write lays all of K on the read in one act (§10; R1780; R1955), so what it keeps is
+which of its K places, log₂ K bits (R1821). At K = 2 that is one bit, which side of the nexus. The same slot can be had
+by log₂ K writes at K = 2, a bit each, where K is a power of two (§4, §5); for another K by writes of its factors, one
+inside the last (§15b). A byte is one write of 256 slots or eight writes of two. The two differ in how many acts they
 take and in what each act needs held, 256 slots or 2, and not in the slot. The bits are the length of the record. How
 much of them is news about the paint is less wherever the paint leans ("The capacity is spent two ways", below).
 
@@ -2267,26 +2267,27 @@ or a classical theorem, and each has had a first working, in exact fractions or 
   Cut the road into even patches instead and distance costs nothing, but the road has to have an end, and past it no K
   places anything.
 
-**A look and the turn.** One read of K slots holds the whole relation space, home to the horizon, as "Throttled to K",
-above, has it; a look that holds half of it is a drawing's, not the read's (R1813). The page `k-capacity.html` lays the
-relation space as a fixed hemisphere about a pivot and a look as one hemisphere from it. The turn at the pivot, a unit
-pair (p, q), moves only the look's centre, and once round it carries the centre over the whole relation space, equal
-turn equal weight: from the turn, t = q/(1 + p) and u = t/(1 + √(1 + t²)) give b's share (1 − u)/2; back, all in
-fractions, u = 1 − 2x, t = 2u/(1 − u²) and the pair ((1 − t²), 2t)/(1 + t²). Facing behind, (−1, 0), there is no centre:
-halving the turn has two answers, and the centre goes from all a to all b there, the join (R1704). The look holds half
-the relation space about its centre, laid as K equal arcs, so a slot is 1/K of the look and 1/2K of the whole, once
-round the turn is 2K slots, and one slot among K is log₂ K bits. A turn of one slot is the quarter turn (0, 1) halved,
-(1 + p, q) made a unit, once for each doubling of K: a root a halving, no angle. Near an edge the look's slots run
-through the join. Laid flat on the line ahead, slot j meets it at the slope of its turn from straight ahead, which is
-the games toolbar's layout: on a strip 2.4 radii either way 2 of 2, 2 of 4, 6 of 8, 12 of 16, 24 of 32 and 48 of 64
-slots fall. So on the page the whole takes two looks. The factor of two is the drawing's choice, the inner hemisphere
-holding the whole in a half turn and the turn needing a whole one. Two looks back to back lay 2K equal slots over the
-whole, as many as one read of 2K slots, so a look drawn at K is half of a read of 2K and as fine as that read is.
+**A look and the turn.** One read presents the whole relation space, home to the horizon, and one write lays its K slots
+on all of it, as "Throttled to K", above, has it (R1955); a look that holds half of it is a drawing's, not the read's
+(R1813). The page `k-capacity.html` lays the relation space as a fixed hemisphere about a pivot and a look as one
+hemisphere from it. The turn at the pivot, a unit pair (p, q), moves only the look's centre, and once round it carries
+the centre over the whole relation space, equal turn equal weight: from the turn, t = q/(1 + p) and u = t/(1 + √(1 +
+t²)) give b's share (1 − u)/2; back, all in fractions, u = 1 − 2x, t = 2u/(1 − u²) and the pair ((1 − t²), 2t)/(1 + t²).
+Facing behind, (−1, 0), there is no centre: halving the turn has two answers, and the centre goes from all a to all b
+there, the join (R1704). The look holds half the relation space about its centre, laid as K equal arcs, so a slot is 1/K
+of the look and 1/2K of the whole, once round the turn is 2K slots, and one slot among K is log₂ K bits. A turn of one
+slot is the quarter turn (0, 1) halved, (1 + p, q) made a unit, once for each doubling of K: a root a halving, no angle.
+Near an edge the look's slots run through the join. Laid flat on the line ahead, slot j meets it at the slope of its
+turn from straight ahead, which is the games toolbar's layout: on a strip 2.4 radii either way 2 of 2, 2 of 4, 6 of 8,
+12 of 16, 24 of 32 and 48 of 64 slots fall. So on the page the whole takes two looks. The factor of two is the drawing's
+choice, the inner hemisphere holding the whole in a half turn and the turn needing a whole one. Two looks back to back
+lay 2K equal slots over the whole, as many as one read of 2K slots, so a look drawn at K is half of a read of 2K and as
+fine as that read is.
 
 ## 4. Things are writes
 
 The section goes in six parts: what a write is, and what making one does; how reads are put together into a write; the
-record writes build; K, what it is and what read and write share in it; the quantization loss, what a read of K slots
+record writes build; K, what it is and what read and write share in it; the quantization loss, what a write of K slots
 misses, and what it comes to in an aggregate; and where a thing's K comes from. It ends on how things aggregate, which
 is not known.
 
@@ -2697,7 +2698,7 @@ holds and as counting by parts (R1659); the level is the comparer's criterion, t
 
 **Whether K is too small is physical space's to say** (R1810). Relation space makes no test (Tom: "geometry can't do any
 tests or logic itself.", geometry there being relation space's own and not Part II's). The stage is continuous and the K
-slots are discrete, and nothing in relation space holds one against the other. It fixes how much a read of K slots
+slots are discrete, and nothing in relation space holds one against the other. It fixes how much a write of K slots
 misses, the quantization loss, the same for everything read at that K; it cannot say that the loss is too much, or
 enough. Saying so takes a test, whether a write holds or an aggregate does, and a test is something that happens in the
 world. So the K at which a thing holds is that thing's.

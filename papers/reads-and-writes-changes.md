@@ -2683,6 +2683,12 @@ record R1957"; R1957): every computation, comparison and choice is physical spac
 §15's "a read finds something at every scale" becomes "there is something to read at every scale". C4.54 added. The
 first page is as it was.*
 
+*28 December 2026, after midnight: under R1955, §3 and §4 give K to the write (Tom: "start the rewording"). §3's opening
+has the density a write lays K slots on; "One read leaves log₂ K bits" becomes "One write keeps log₂ K bits", its reads
+at K = 2 and its byte now writes; "A look and the turn" has one read present the whole and one write lay K on it; §4's
+opening and "Whether K is too small" have what a write of K slots misses. C3.14 reworded. No ruling is new. §2, §1's
+premise lines and the Closing's restatement are held for Tom; the first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
