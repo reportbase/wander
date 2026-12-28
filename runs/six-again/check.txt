@@ -1,0 +1,15 @@
+1. How much, not the same both ways: all to none over a third of the round, none to all over the rest
+   turns keep it: True
+   the same way of standing only once, told by how much and which side: True
+   none of home is at 1/3 ; how much of that place is at home: 1/2
+   K steps, then K more, for K = 2 to 7: 1/3 2/3 1/3 2/3 1/3 2/3 1/3 2/3 1/3 2/3 1/3 2/3
+2. All ratios with neither all a nor all b among them
+   times anything keeps how much: True ; the same both ways: True
+   some place has none of home: False
+   the ways from n on, for n = 1, 2, 3 and so on: every few share one, and any one named is past by n = 9
+3. A ring of 12: how wide a kept place is, in ways, and whether the next read can have two places in it
+   K = 2  width 3  two places in it: True  a way at its middle: False
+   K = 3  width 2  two places in it: True  a way at its middle: True
+   K = 6  width 1  two places in it: False  a way at its middle: False
+4. Two ways side by side, at K = 2: a place holds the end it starts from
+   from the first of them, one place: True ; from the one farther on: False
