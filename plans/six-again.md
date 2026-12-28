@@ -1,10 +1,10 @@
 # The six, tried a second time
 
-*28 December 2026 (Claude; Tom, asked whether to give the reworded six to a new reader for one last try: "yes, give the
-reworded six to a new reader"). A second Claude, which had seen neither the work nor the first reader's findings, read
-the passages as R1934 has them and made its list before opening `plans/six-tried.md`. I worked its examples again
-(`runs/six-again/check.py`, under a second) and went through its proof by hand. Nothing in the paper is changed. The
-wording at the end is offered and not ruled.*
+*28 December 2026 (Claude; Tom, asked whether to give the reworded six to a new reader for one last try: "yes, give
+the reworded six to a new reader"). A second Claude, which had seen neither the work nor the first reader's findings,
+read the passages as R1934 has them and made its list before opening `plans/six-tried.md`. I worked its examples again
+(`runs/six-again/check.py`, under a second) and went through its proof by hand. The wording at the end was ruled the
+same day, R1935, and §2 is brought into line.*
 
 **The answer.** The count holds: none of the six follows from the other five. Two things are still used and not said.
 And two things that were put in this morning come out, so the list gets shorter as well as tighter.
@@ -88,15 +88,17 @@ The cases stay as they are but for line 3, whose one case is the roots of sums o
 - That K = 3, 5 and 6 are also there among roots of sums of squares is so, and the paper names only 2, 4 and 8.
 - No new number (R1698).
 
-## Offered, not ruled
+## Ruled, 28 December 2026 (R1935; Tom, asked whether to record this wording of the six as a ruling and bring section 2 into line: "yes, record this wording and bring section 2 into line")
 
-> The six things held are worded so. Read: how the members stand is how much there is of each to the others, as much of
-> the one at the other as of the other at the one, with nothing added but which side of home; any way they can stand can
-> be home, by a move that keeps how much and takes reads to reads; where any finite number of the places that could be
-> kept, from any homes, share a way, some way is in them all. Write: which of the K places is kept hangs on which of
-> them a thing stands in; the next read is a read of the place that was kept. Size: the 1 is a length. All a and all b
-> are among a read's values, put in with the word. That a read is one row whichever place is home, and that between any
-> two ways there is another, come out. Say "argued".
+> The six things held are worded so. Read: how the members stand is how much there is of each to the others, as much
+> of the one at the other as of the other at the one, with nothing added but which side of home; any way they can
+> stand can be home, by a move that keeps how much and takes reads to reads; where any finite number of the places
+> that could be kept, from any homes, share a way, some way is in them all. Write: which of the K places is kept hangs
+> on which of them a thing stands in; the next read is a read of the place that was kept. Size: the 1 is a length. All
+> a and all b are among a read's values, put in with the word. That a read is one row whichever place is home, and
+> that between any two ways there is another, come out. Say "argued".
 
-If it is ruled, §2's "What is left at the bottom", "One sentence for most of it", "Why one number should tell it" and
-"Why there should be no gap" are put right, with the smaller mends. The first page would keep its words.
+The two things said, the two that come out and the smaller points are in §2, with a sentence in §5. Another session's
+cold read (`plans/section-2-cold-2.md`) found three things that the reasons use and the six do not say: each place
+kept has a next to either side, near places have near b : c, and a and b are different. §2 names them beside the six;
+whether they belong in the list is not ruled. The first page keeps its words.

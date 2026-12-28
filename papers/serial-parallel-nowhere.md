@@ -10645,6 +10645,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1935** (28 Dec 2026; Tom, asked whether to record this wording of the six as a ruling and bring section 2 into
+  line: "yes, record this wording and bring section 2 into line"). **The six things held are worded so. Read: how
+  the members stand is how much there is of each to the others, as much of the one at the other as of the other at
+  the one, with nothing added but which side of home; any way they can stand can be home, by a move that keeps how
+  much and takes reads to reads; where any finite number of the places that could be kept, from any homes, share a
+  way, some way is in them all. Write: which of the K places is kept hangs on which of them a thing stands in; the
+  next read is a read of the place that was kept. Size: the 1 is a length. All a and all b are among a read's
+  values, put in with the word. That a read is one row whichever place is home, and that between any two ways there
+  is another, come out. Say "argued".** Rewords R1934, and a clause each of R1915, R1916, R1921 and R1926. The
+  reasons use three things the six do not say: a next to either side of each place kept, near places having near b
+  : c, and a and b being different. Argued, read by no mathematician; no new number (R1698). `plans/six-again.md`,
+  `runs/six-again/check.py`; §2, C2.49, C2.50, C2.51, C2.53, C2.54.
 - **R1934** (28 Dec 2026; Tom, asked whether to have a fresh reader try to break the six: "yes, have a fresh reader
   try to break the six"; asked whether to record the reworded six as a ruling and put section 2 right: "yes, record
   the reworded six and put section 2 right"). **The six things held are worded so. Read: how the members stand is
@@ -14836,6 +14848,11 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   angle; about 0.15% of the cooling gas's contacts were met late; a blast's yield needs three amounts and not two; the
   flock's density was 4 and not 0.4; the belt's median is its cut's; and the cause of the gas's shortfall was not
   tested here. Most of the runs told there lost a prediction that is not told. Nothing moves a ruling.
+- **R1935 recorded** (28 Dec 2026; Tom: "yes, record this wording and bring section 2 into line"): *Reads and
+  Writes* §2, "What is left at the bottom" reworded, with what comes out and what the reasons use besides, and a
+  clause each in the passages on the one sentence, one number, no gap, one read between any two, how reads cross, a
+  finite K and a third, and in §5; C2.49, C2.50, C2.51, C2.53 and C2.54; the state page; both rules files;
+  `plans/six-again.md`; S3 to S6, S13, S14, S16 and S28 of `plans/section-2-cold-2.md`.
 - **R1934 recorded** (28 Dec 2026; Tom: "yes, record the reworded six and put section 2 right"): *Reads and Writes*
   §2, "What is left at the bottom" reworded, "Why one number should tell it" with the one row, no gap said of every
   collection and a third of a turn of the phase, and a clause each in the passages on the one sentence, no gap and

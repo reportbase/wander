@@ -1244,59 +1244,80 @@ begin. So the reasons say why what is put in is worth holding, and are no deriva
 reason and no proof, no premise is saved, and each is argued, with its exact parts in the script named, and was not
 searched for.
 
-*What is left at the bottom* (R1930, R1932, R1934). Six things are held with no reason under them, and a word is given
-its meaning. A *read* is one relation running through every value, its places in one row, the same row whichever of
-them is home, and two members held as they stand count as one (R1762, R1763). The one row is put in with the word.
+*What is left at the bottom* (R1930, R1932, R1935). Six things are held with no reason under them, and a word is given
+its meaning. A *read* is one relation running through every value, with all of the one and none of it among them, and
+two members held as they stand count as one (R1762, R1763).
 
-Three are for the read. How the members stand is how much there is of each to the others, with nothing added but which
-side of home. Any way they can stand can be home, by a move that keeps how much there is of every place at every other
-and takes reads to reads. And there is no gap: between any two ways there is another, and where every few of a
-collection of kept places share a way, their ends counted in, some way is in them all. Two are for the write (§5, "Why
-the parts of the write"). Which place is kept hangs on where a thing stands: had it stood elsewhere, another would
-have been kept. And the next read is a read of the place that was kept. One is for size, that the 1 is a length. They
-do not ask less than the first page, since they say that *any* place can be home.
+Three are for the read. How the members stand is how much there is of each to the others, as much of the one at the
+other as of the other at the one, with nothing added but which side of home. Any way they can stand can be home, by a
+move that keeps how much there is of every place at every other and takes reads to reads. And a way that no read rules
+out is a way to stand, so there is no gap: where any finite number of the places that could be kept, from any homes,
+share a way, their ends counted in, some way is in them all. Two are for the write (§5, "Why the parts of the write").
+Which of the K places is kept hangs on which of them a thing stands in: had it stood in another, that one would have
+been kept, or kept more often. And the next read is a read of the place that was kept. One is for size, that the 1 is
+a length. They do not ask less than the first page, since they say that *any* place can be home.
 
-None of the six follows from the other five. Amplitudes have the rest and a phase added, a read there being a ring
-with the phase held (R1839). Amounts, none of them negative, have the rest, with home left where it is and K doubled,
-but nothing lies across from an inner one, so it cannot be home. The third has two halves. A ring of twelve ways has
-nothing between a way and the next, and no K = 5. The ways that roots of sums of squares reach have another between
-any two, and there are gaps, with places at K = 2, 4 and 8 and none at 7. Where each place kept is one of K by chance,
-the place hangs on nothing. No record shows that, since a thing may move by any amount, and any list of kept places is
-the record of some moving thing. Where the next read is taken from the old home at the old K, a thing that holds still
-is told to the first read's place for ever. And without a length every ratio stands, at any size
+None of the six follows from the other five. For the first there are two cases, one a clause. Take a ring on which how
+much there is of home falls to none over a third of the way round and comes back over the rest: any place can be home,
+but there is not as much of a at b as of b at a. K steps come to what lies across, and K more to two thirds of the way
+round and not home (exact, `runs/six-again/check.py`). And amplitudes have the rest and a phase added, a read there
+being a ring with the phase held (R1839). Amounts, none of them negative, have the rest, with home left where it is
+and K doubled, but nothing lies across from an inner one, so it cannot be home. The ways that roots of sums of squares
+reach have gaps, with places at K = 2, 4 and 8 and none at 7. Where each place kept is one of K by chance, which is
+kept hangs on nothing. No record shows that, since a thing may move by any amount, and any list of kept places is the
+record of some moving thing. Where the next read is taken from the old home at the old K, a thing that holds still is
+told to the first read's place for ever. And without a length every ratio stands, at any size
 (`runs/nine-things/check.py`, `runs/six-tried/check.py`).
 
-Two notes on these. The first page's write sends home to the middle of whatever place was kept, so by itself it gives
-most of *can be home* along a read, though not the move that keeps how much. And that two ways no read tells apart are
-one is not on the list, since it follows from the second: a read whose home is at the one puts the other elsewhere.
+What *read* means does its part too. All ratios but the two ends have any place home and nothing added, and no read
+there closes (exact, `runs/six-again/check.py`).
+
+*Two things come out*. That a read is one row, the same whichever of its places is home, comes from saying no gap of
+places from any homes together. More and less give each home two rows. Let the places be as narrow as one likes, and
+that any finite number that share a way leave one in all makes the whole compact, and each row with it (classical:
+Alexander's subbase theorem; from memory). So what is near what is the same from every home, and the whole is two rows
+joined at both ends, a ring. On a ring a more and less that goes with what is near is told but for its direction. And
+that between any two ways there is another comes from the write. If one way had a next, all would, since any can be
+home, and with no gap the ring would have a finite number of ways. The next read is of the place just kept, and in
+such a ring there comes a place too narrow to read, so the write could not go on without end. In a ring of twelve at K
+= 6 the first place kept is that narrow (exact). Both are argued.
+
+Two notes on the six. The first page's write sends home to the middle of whatever place was kept, so by itself it
+gives most of *can be home* along a read, though not the move that keeps how much. And that two ways no read tells
+apart are one is not on the list, since it follows from the second: of two ways, however close, a read whose home is
+at the one farther on puts them in different places.
 
 Three things more may look held, and are not separate. *That something is kept* is inside the next read being a read
 of the place that was kept. It is named by itself below because the finite K leans on that half alone, and on its
-being a place. *That to hold b : c and let a run is a read* is what the word means. With b : c held, only how much
-there is of a to the rest is left to tell, and the rest is so much of one place, the way b and c stand with no a. Two
-members held as they stand count as one. *That there is no fourth member* is not needed. The relation space is every
-way a, b and c can stand, and a fourth, if there is one, is in some other relation space, with this one inside it as
-it was. Of 2,000 pairs of reads from different homes, taken anywhere among four members, none crossed; taken among the
-ways a, b and c stand, all did (computed). How many members there are is the shape's (R1764, R1769). All this is
-argued, and no premise is saved: two went into the meaning of words and one was not used (`runs/nine-things/check.py`;
-`plans/nine-things.md`, `plans/six-tried.md`).
+being a place. *That to hold b : c and let a run is a read* is, given the first, what the word means. With b : c held,
+only how much there is of a to the rest is left to tell, and the rest is so much of one place, the way b and c stand
+with no a. Two members held as they stand count as one. *That there is no fourth member* is not needed. The relation
+space is every way a, b and c can stand, and a fourth, if there is one, is in some other relation space, with this one
+inside it as it was. Of 2,000 pairs of reads from different homes, taken anywhere among four members, none crossed;
+taken among the ways a, b and c stand, all did (computed). How many members there are is the shape's (R1764, R1769).
+All this is argued, and no premise is saved: one went into another, one into the meaning of a word, and one was not
+used (`runs/nine-things/check.py`; `plans/nine-things.md`, `plans/six-tried.md`).
 
-The reasons for the rest go back to these, and need not go round. From the first two, reads close. With no gap that
-gives one number, and a pair's K places at every K. A third is possible by the pair's places and the first. With what
-a read is come one read between any two places, and then how reads cross, a place being told by a, b and c alone. Then
-the K places of three come by the half turns of the next passage, and crossing names the ratios. That K is finite
-leans on the write, on a place being kept that is to last, and so does its being 2 or more. The write still does not
-follow from the read. The K places of three can be had by Salzmann's theorem too (R1904, below). That way has one
-number and how reads cross in it already, so it is a second way and is not used in the order. Which reason leans on
+The reasons for the rest go back to these, and need not go round. With all a and all b among a read's values, the
+first two close it. With no gap that gives one number, and a pair's K places at every K. A third is possible by the
+pair's places and the first. With what a read is come one read between any two places, and then how reads cross, a
+place being told by a, b and c alone. Then the K places of three come by the half turns of the next passage, and
+crossing names the ratios. That K is finite leans on the write, on a place being kept that is to last. That K is 2 or
+more is only that which is kept hangs on where a thing stands. The write still does not follow from the read. The K
+places of three can be had by Salzmann's theorem too (R1904, below). That way has one number and how reads cross in it
+already, so it is a second way and is not used in the order. The reasons use three things more that the six do not
+say: that each place kept has a next one to either side (R1926), that near places have near b : c, for how reads cross
+(R1911), and that a and b are different and no two lots of one stuff (§1), for a third (R1906). Which reason leans on
 which was read by hand (`runs/what-is-left/check.py`; `plans/what-is-left.md`).
 
 *One sentence for most of it* (R1916, R1918). *How a, b and c stand is how much there is of each to the others, with
 nothing added, and any way they can stand can be home.* "With nothing added" means here that nothing else is needed to
 say how they stand but which side of home it is on. (In §1 it means that no stuff is put in where there is more of a
 and less of b; R1681.) To be home is to be taken there by a move that keeps how much there is of every place at every
-other, all of it at the place itself and none at what lies across, and that takes reads to reads. Where there is none
-of a at b there is none of b at a, so what lies across from what lies across is home. So a, b and c have no size,
-being told by each other alone, and no place is preferred.
+other, all of it at the place itself and none at what lies across, and that takes reads to reads. There is as much of
+a at b as of b at a, which is put in (R1935, above), so where there is none of the one there is none of the other, and
+what lies across from what lies across is home. So a, b and c have no size, being told by each other alone, and no
+place is preferred.
 
 Three things stand beside it. There is no gap. A third is possible. And a read has a finite number K of places, 2 or
 more. Two things need not stand there (R1932, above): that to hold b : c and let a run is a read, and that there is no
@@ -1309,80 +1330,88 @@ their phase (next passage). With the two halves together no place is an end, so 
 told by how much and by which side. The side is no more than that: it does not change a little at a time while how
 much stays as it is, as a phase does.
 
-For a pair, the first half gives one number and the second closes it into a ring. What lies across is the place with
-none of home there, and a move that keeps how much there is of each place at each takes it along, which was put in as
-a clause (R1850). A move that keeps home and its sides moves nothing, so the moves that do not swap the sides are the
-turns (classical), and for every K from 2 up one of them has its K-th step at what lies across. The weight they keep
-is the even one, and since a weight is a count of places it is the read's. With the places named by crossing, which
-takes a third (R1906), it is the Cauchy. Without that it need not be. The cubic swing has places alike, any of them
-home, a quarter round to what lies across and the even weight, and the first three edges of its K = 8 places are at
-0.168, 0.365 and 0.624, where the Cauchy's are at 0.199, 0.414 and 0.668 (computed, `runs/reasons-cold/check.py`).
+For a pair, with no gap, the first half gives one number and the second closes it into a ring. What lies across is the
+place with none of home there, and a move that keeps how much there is of each place at each takes it along, which was
+put in as a clause (R1850). A move that keeps home and its sides moves nothing, so the moves that do not swap the
+sides are the turns (classical), and for every K from 2 up one of them has its K-th step at what lies across. The
+weight they keep is the even one, and since a weight is a count of places it is the read's. With the places named by
+crossing, which takes a third (R1906), it is the Cauchy. Without that it need not be. The cubic swing has places
+alike, any of them home, a quarter round to what lies across and the even weight, and the first three edges of its K =
+8 places are at 0.168, 0.365 and 0.624, where the Cauchy's are at 0.199, 0.414 and 0.668 (computed,
+`runs/reasons-cold/check.py`).
 
 For three, with a read between any two places (R1907), the places are those of directions, each with the one opposite,
-and the moves are the turns of space (classical in kind: Helmholtz 1868; Lie 1890). The reads then come out with no
-need of Salzmann's theorem. Call the ring of all the mixtures of two places the straight read through them. Half a
-turn about what lies across from both keeps every place of it and moves every other but its own axis (exact), and it
-takes the one read through the two to itself. If that read left the straight one, two such half turns, one after the
-other, would be a turn about a place on it, by any amount in some range and so, done again and again, by any amount at
-all. The read would hold a whole ring round that place and the place besides, which no one read does. So reads join
-and cross without a jump, any two cross in one place, and crossing names the ratio.
+and the moves are the turns of space (classical in kind: Helmholtz 1868; Lie 1890). They ask that some move turn any
+read out of home into any other, and that is had: with no gap the moves leave none out, and a closed set of turns that
+takes any place to any other is all the turns (classical). The reads then come out with no need of Salzmann's theorem.
+Call the ring of all the mixtures of two places the straight read through them. Half a turn about what lies across
+from both keeps every place of it and moves every other but its own axis (exact), and it takes the one read through
+the two to itself. If that read left the straight one, two such half turns, one after the other, would be a turn about
+a place on it, by any amount in some range and so, done again and again, by any amount at all. The read would hold a
+whole ring round that place and the place besides, which no one read does. So reads join and cross without a jump, any
+two cross in one place, and crossing names the ratio.
 
 The three beside it do not come out. A pair alone has the sentence, so a third is not in it (exact). The ring has
 places at every K and picks none, so that a read has some one K is its own. And numbers with every root of a sum of
 squares, and no more, have the sentence and a gap: K places at 2, 4 and 8, and none at 7 (classical). It is a swap for
 the first page's two things. Most of what is put in is said at once by it, and of a, b and c, and it asks for more,
 since it says that *any* place can be home, where they say it of the K places of a read. So the first page keeps its
-words. The half turns are in short form, that how the members stand is how much is held, and most of what is said of
-three is likely to be known (`plans/one-sentence.md`, `runs/one-sentence/check.py`).
+words. That how the members stand is how much there is of each is held and not shown. The step by half turns is given
+in short form. And most of what is said of three is likely to be known (`plans/one-sentence.md`,
+`runs/one-sentence/check.py`).
 
 *Why one number should tell it* (R1915). Because how a and b stand is how much there is of the one to the other, and
 nothing else is needed to say it. How much is told by more, less or level, as a balance tells it, and that needs no
 size. So of two ways to stand, on one side of home, one has more of b to a, or the two are the same way, and the ways
 on a side are in a row, from all a to all b. From a place part of the way along there are two ways to go. Where no
 place is preferred there are two from home as well, so the whole is two such rows, both from all a to all b, and
-closes into a ring. That gives each home a row of its own. That they are one row, whichever place is home, is in what
-a read is (R1934, above), and it is needed. There is a pair with two full rows from every home, and moves that keep
-how much, whose rows are not one: it has places at K = 2, 4, 8 and on, and none at 3 (the K exact,
-`runs/six-tried/check.py`; that its rows can be full is argued, `plans/six-tried.md`).
+closes into a ring. That gives each home a row of its own. That they are one row, whichever place is home, comes from
+no gap being said of places from any homes together ("What is left at the bottom", above). Said of each home's places
+by themselves it would not. There is a pair with two full rows from every home, and moves that keep how much, whose
+rows are not one: it has places at K = 2, 4, 8 and on, and none at 3 (the K exact, `runs/six-tried/check.py`; that its
+rows can be full is argued, `plans/six-tried.md`).
 
 What stands in such a ring is told by one number, if there is no gap ("Why there should be no gap", below; R1930). Any
-place can be home, and of the moves that do not swap the sides just one takes home to each place. (If the one had
-swaps them, it leaves some place where it was, there being no gap. Seen with that place as home it is a mirror, so
-home has a mirror as well: do that first.) So to go to one place and on from it as far as another is to add. Then no
-step is too small to add up. Say one were, so that, done again and again, it never got past some place. With no gap
-the places it does get past have an end. One step back from that end is a place it gets past, so with one step more it
-is past the end, which cannot be. So each way to stand is told by counting steps, as small as one likes, and that is
-one number (classical: Hölder 1901). It takes no reads at many K. Reads at K of 2, 4, 8 and on, once they are had,
-leave the same number as a row of bits (classical: Cantor 1895). The K-th part of the way to what lies across is one
-of the places, so a pair has its K places at every K. That the number is b/a comes from crossing (R1829, above).
+place can be home, by a move that makes no jump and so takes a side of home, which is in one piece, whole to a side.
+And of the moves that do not swap the sides just one takes home to each place. (If the one had swaps them, it leaves
+some place where it was, there being no gap. Seen with that place as home it is a mirror, so home has a mirror as
+well: do that first.) So to go to one place and on from it as far as another is to add. Then no step is too small to
+add up. Say one were, so that, done again and again, it never got past some place. With no gap the places it does get
+past have an end. One step back from that end is a place it gets past, so with one step more it is past the end, which
+cannot be. So each way to stand is told by counting steps, as small as one likes, and that is one number (classical:
+Hölder 1901). It takes no reads at many K. Reads at K of 2, 4, 8 and on, once they are had, leave the same number as a
+row of bits (classical: Cantor 1895). The K-th part of the way to what lies across is one of the places, so a pair has
+its K places at every K. That the number is b/a comes from crossing (R1829, above).
 
-That says "no gap" of every collection of places, as the first page does, and that between any two ways there is
-another. To say it of endless rows of kept places, each within the last, is not enough. There is a ring in which any
-place can be home, every such row has a way in it, and reads part any two ways, and yet some steps are too small to
-add up, so no one number tells how a and b stand (classical: the hyperreals; from memory). Say it of any collection
-every few of which share a way, ends counted in, and there is none such (R1934). An easier ring with steps too small
-to add up, with any place home and K places at every K, has a gap in a single row: the one from n small steps to 1/n
-of the round closes on nothing (exact, `runs/what-is-left/check.py`).
+That says "no gap" of every collection of the places that could be kept, from any homes. To say it of endless rows of
+kept places, each within the last, is not enough. There is a ring in which any place can be home, every such row has a
+way in it, and reads part any two ways, and yet some steps are too small to add up, so no one number tells how a and b
+stand (classical: the hyperreals; from memory). Say it of any collection of which any finite number share a way, ends
+counted in, and there is none such (R1935). An easier ring with steps too small to add up, with any place home and K
+places at every K, has a gap in a single row: the one from n small steps to 1/n of the round closes on nothing (exact,
+`runs/what-is-left/check.py`).
 
 The amplitudes of quantum mechanics fail it at the first step. Turn the phase of b and leave a as it was: how much
 there is of either has not changed, and how they stand has (exact). So the phase is something added. Nor is there some
-other more and less there. A third of a turn of the phase keeps home and what lies across, and done three times it
-moves nothing. So it can neither change the two rows over nor turn one round, since three goes would do the same. It
-keeps the order of each. But it moves some place, to more say, and each go would then take it to more again, where
-three bring it back. In standard words, take out home and what lies across, and a ring falls into two pieces, each
-with an order. The amplitudes' places stay in one piece, and a space in one piece has such an order only if two of its
-points cannot change places without meeting (classical: Eilenberg 1941). There they can. Two buckets pass, since how
-much is in the one to how much is in the other is one number too. What tells a relation from them is that the K steps
-end at what lies across and come home (§3).
+other more and less there that belongs to how the two stand. A third of a turn of the phase keeps home and what lies
+across, and done three times it moves nothing. So it can neither change the two rows over nor turn one round, since
+three goes would do the same. It keeps the order of each. But it moves some place, to more say, and each go would then
+take it to more again, where three bring it back. In standard words, take out home and what lies across, and a ring
+falls into two pieces, each with an order. The amplitudes' places stay in one piece, and a space in one piece has such
+an order only if two of its points cannot change places without meeting (classical: Eilenberg 1941). There they can.
+So no more and less that goes with what is near will do, whatever it belongs to. Two buckets pass, since how much is
+in the one to how much is in the other is one number too. What tells a relation from them is that the K steps end at
+what lies across and come home (§3).
 
 *Why there should be no gap* (R1921). Because the relation space is every way a, b and c can stand (R1684). The
 fractions alone have a home, a nexus and more and less, but no place half way from home to the nexus, which takes the
 root of 2. That is a gap: reads close on it as on any place, by an endless row of kept places, each within the last,
 and nothing stands there. No read rules that way to stand out, and nothing of a, b or c says it is missing. Something
-besides them would have to say which ways are left out. So a way that no read rules out is a way to stand: where every
-few of a collection of kept places share a way, ends counted in, some way is in them all. That two ways no read tells
-apart are one comes by itself, since either can be home (R1934). So a way to stand is what reads could tell of it, no
-less and no more.
+besides them would have to say which ways are left out. So a way that no read rules out is a way to stand: where any
+finite number of the places that could be kept, from any homes, share a way, ends counted in, some way is in them all.
+A record's own places come one within another, and to say it of those alone is less, and not enough ("Why one number
+should tell it", above). That two ways no read tells apart are one comes by itself, since either can be home (R1935).
+So a way to stand is what reads could tell of it, no less and no more.
 
 Nothing is upset if every way is there: the ring with no gap has them all, and any of them can be home. That is all
 the reason needs (R1930). A relation space that has gaps can be filled in as well, by its places at every K
@@ -1408,11 +1437,11 @@ nobody could finish telling is no way, and no read is against it. So it is a swa
 *Why any two places should have a read between them* (R1907). Because how b and c stand does not hang on how much of a
 there is. Take home at a. A place is one way a, b and c stand, so every other place has one b : c. That is only which
 way b and c stand; crossing names it as a ratio afterwards (R1829). Hold it as it is and let a run through every
-value: that is a read out of a, by what a read is (R1932, above), and it goes through the place. There is one such
-read for each b : c, so a has one read with every other place and never two (exact). Both halves of the clause come at
-once. The ring of rings ("One read between any two", above) fails here: from a home most of its places have no b : c,
-and are not ways that a, b and c stand. And two opposite places of a ball have the same a : b : c, so they are one
-place.
+value: that is a read out of a, by what a read is ("What is left at the bottom", above), and it goes through the
+place. There is one such read for each b : c, so a has one read with every other place and never two (exact). Both
+halves of the clause come at once. The ring of rings ("One read between any two", above) fails here: from a home most
+of its places have no b : c, and are not ways that a, b and c stand. And two opposite places of a ball have the same a
+: b : c, so they are one place.
 
 That is said from a, b and c. But any place can be home, by moves that take reads to reads, and what a has every place
 has. So it is enough to ask the clause of one home. Without that it is not enough: let the only reads be those out of
@@ -1429,11 +1458,12 @@ shares (`plans/why-one-read.md`, `runs/why-one-read/check.py`).
 *Why reads should cross without a jump* (R1911). Because how a, b and c stand is all there is to a place. A place is
 told by two of b : c, c : a and a : b, the first two unless it is on the read through a and b, and that is two
 numbers. Take two homes p and q, and a read out of each, two different reads, that cross at a place x, neither p nor
-q. Where no place is preferred, joining makes no jump from any home, since it makes none from a. So each place near x
-is told by its two reads, the one out of p and the one out of q, and no two places have the same two. Two numbers told
-by two numbers, without a jump and never twice the same, fill some room round where they start (classical: Brouwer
-1912). So every read out of p near the first crosses every read out of q near the second, and near x. Reads near those
-two that miss p and q cross too, since near x each goes from one side of the other to the other side.
+q. Where no place is preferred, joining makes no jump from any home, since it makes none from a (that near places have
+near b : c is put in). So each place near x is told by its two reads, the one out of p and the one out of q, and no
+two places have the same two. Two numbers told by two numbers, without a jump and never twice the same, fill some room
+round where they start (classical: Brouwer 1912). So every read out of p near the first crosses every read out of q
+near the second, and near x. Reads near those two that miss p and q cross too, since near x each goes from one side of
+the other to the other side.
 
 And any two reads do cross. Reads close, so no row of places runs off to one that is not there. Then the pairs of
 reads out of p and q that cross have room round them and leave no edge out, and they are in one piece, so they are all
@@ -1491,18 +1521,20 @@ needs that reads close, which must be had here from the one number (R1915) or pu
 finite capacity with no last place has to close ("The join"). This is the other half: what closes, with no gap and a
 next place to each, is finite.
 
-What is held, and not shown, is that each place has a next, so that a read keeps a place and not a point. It is in the
-write's words, *a read of the place that was kept*, and a cycle that kept a point and sent home there would have no K
-(R1934). The reason is the write's, and is one only if what is kept is to last. A point is an amount, and any knock
-makes it another point, while a place kept can be put back to its middle and outlasts knocks under half its width
-(R1867). That a read leaves a finite number of bits is no reason. An answer spread evenly over a third of the ring
-round where the thing is leaves log₂ 3 bits, as three places do, and has no places. So it is a swap for the word
-"finite". It says that K is finite and never which K; that K is 2 or more is only that with one place nothing is told
-(`plans/why-finite-k.md`, `runs/why-finite-k/check.py`).
+What is held, and not shown, is that each place has a next, so that a read keeps a place and not a point. The write's
+words, *a read of the place that was kept*, give the half of it that a place is no point: a cycle that kept a point
+and sent home there would have no K (R1934). They do not give the next. Slots each half as wide as the last can close
+on a way where another slot starts, and that one, with a width like the rest, has none next to it on that side
+(exact). So a next to either side is held besides. The reason for a place is the write's, and is one only if what is
+kept is to last. A point is an amount, and any knock makes it another point, while a place kept can be put back to its
+middle and outlasts knocks under half its width (R1867). That a read leaves a finite number of bits is no reason. An
+answer spread evenly over a third of the ring round where the thing is leaves log₂ 3 bits, as three places do, and has
+no places. So it is a swap for the word "finite". It says that K is finite and never which K; that K is 2 or more is
+only that with one place nothing is told (`plans/why-finite-k.md`, `runs/why-finite-k/check.py`).
 
-*Why a third should be possible* (R1906). Because a and b have no size. What is read is the ratio b/a. With sizes it
-would be one amount over another. Without them it has to be told by how places stand to each other. Reads that cross
-tell it, and a pair alone has nothing to cross.
+*Why a third should be possible* (R1906). Because a and b have no size. What is to be told is a ratio, b/a. With sizes
+it would be one amount over another. Without them it has to be told by how places stand to each other. Reads that
+cross tell it, and a pair alone has nothing to cross.
 
 Take a pair whose places are alike at every K, and so weigh alike. The one sentence and no gap give that of a pair by
 itself ("Why one number should tell it", above; R1930), so nothing of three members is used. By itself it has its
@@ -3273,10 +3305,10 @@ not searched for (`runs/place-or-sum/check.py`; `plans/place-or-sum.md`).
 
 **Why the parts of the write** (R1929). Given a thing to be told, two parts of the first page's write are held with no
 reason for them: that something is kept at each read, and that the next read is a read of what was kept (R1900). (In
-§2, "What is left at the bottom", these two are one line, and that the place kept hangs on where a thing stands is
-another; R1934.) Together they are what a cycle is. The others have reasons. That what is kept is a place, and no
-amount, has the one just given. That the next places are no wider than home's last step has the one in "K from home's
-last step". The three that are left are home's.
+§2, "What is left at the bottom", these two are one line, and that which place is kept hangs on which of them a thing
+stands in is another; R1935.) Together they are what a cycle is. The others have reasons. That what is kept is a
+place, and no amount, has the one just given. That the next places are no wider than home's last step has the one in
+"K from home's last step". The three that are left are home's.
 
 *Why home goes to the middle.* It names no number. Change the ends of the kept place over, and only two points stay
 where they were, its middle and the point across from that, and only the middle is in the place (exact). The two ends

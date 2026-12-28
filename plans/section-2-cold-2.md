@@ -7,10 +7,11 @@ checked against the text it names. 29 repairs. The weight, the K places and what
 is wrong (S2), and the list of what the reasons rest on is short by three or four things (S3 to S6). The readers
 worked the numbers and small cases again by script or by hand, or reran the scripts cited; the counts of kinds of
 place and the sizes of the slivers were read from a saved output and not worked again. The arguments that rest on
-Salzmann and others were read for consistency and not proved. Nothing has been changed.
+Salzmann and others were read for consistency and not proved. Made since, with R1935: S3 to S6, S13, S14, S16 and S28.
+The rest are not made.
 
-S3 to S6 and S16 touch "What is left at the bottom", for which `plans/six-again.md` offers a new wording, not yet
-ruled. The two are best settled together. What is here and not there: S3, S4's next place, S5 and S6.
+S3 to S6 and S16 touch "What is left at the bottom", for which `plans/six-again.md` has a new wording, ruled the same
+day (R1935). What is here and not there, and now said in §2 beside it: S3, S4's next place, S5 and S6.
 
 ## Errors (13)
 
