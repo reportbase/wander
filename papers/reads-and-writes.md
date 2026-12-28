@@ -1230,11 +1230,11 @@ against mixture in the read; they show that the other premises do not bring it w
 **Why these things are worth putting in.** The passages above ask what the things put in give. The next says what is
 left with no reason, and the eight after it, up to "One function, two uses", ask why they are put in, a reason for
 each but that there is no fourth member, and the sentence the reasons have in common. They start from that sentence,
-which is held and not shown (R1918), and from the few other things it names (R1930). The first page gets back from
-what it puts in that a and b have no size and that no place is preferred, and there they are results. Here they are
-where the reasons begin. So the reasons say why what is put in is worth holding, and are no derivation of it. Of all
-eight: each is a reason and no proof, no premise is saved, and each is argued, with its exact parts in the script
-named, and was not searched for.
+which is held and not shown (R1918), and from the few other things that the next passage names (R1930). The first page
+gets back from what it puts in that a and b have no size and that no place is preferred, and there they are results.
+Here they are where the reasons begin. So the reasons say why what is put in is worth holding, and are no derivation
+of it. Of all eight: each is a reason and no proof, no premise is saved, and each is argued, with its exact parts in
+the script named, and was not searched for.
 
 *What is left at the bottom* (R1930). Nine things are held with no reason under them. Five are for the read. How a, b
 and c stand is how much there is of each to the others, with nothing added. Any way they can stand can be home. To
