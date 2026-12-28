@@ -3265,9 +3265,11 @@ A seam is a question on which the two vantages, set side by side, do not do the 
 - **Questions (Q).** Each vantage answers a question of its own, and the numbers differ because the questions do: a
   median against a mean, a present step against a carried average, a rate against a total. The difference is real and
   instructive, and it is not a disagreement.
-- **Number (#).** The same question, a different number. This would be a new result, and counts as one only under R1598's
-  test: the SHV prediction written first and the DHV literature searched and found not to state it. None has been found;
-  four candidates were searched and found stated (R1598).
+- **Number (#).** The same question, a different number. From the same premises that puts the method in question first,
+  and not the physics (R1928): a slip in the working, a premise used on one route and not the other, or the
+  reformulation itself. Only if it stood after that could it be a new result, and it would count as one only under
+  R1598's test: the SHV prediction written first and the DHV literature searched and found not to state it. None has
+  been found; four candidates were searched and found stated (R1598).
 
 Under the three kinds lies one axis (R1658), and it is what is new in the series (R1666), a framing not found in the
 searches made (§13.4), not a number: the SHV is the K relation space, the DHV the N relation space (here N is a count
@@ -3817,6 +3819,14 @@ is the breadth: on the measured cases above the DHV's V, π, total and mean were
 numbers. The agreement is the expected baseline, and a statement about the mathematics, not the universe: the premises
 are shared and put in, and what the two offer differently is the conception, the sphere held whole against one
 hemisphere at a time in slopes, not the number (R1652). [reading]
+
+*That the numbers agree is a result* (R1928; Tom: "not finding a new number in itself is a result, finding a different
+number from the two vantages would itself put in question the methodology."). The two vantages start from the same
+physics and the same premises, so on the same question they have to give the same number. Each run where they could have
+parted and did not is a check passed, that the method keeps the physics it started from. A different number for the same
+question would put the method in question first, and not the physics. Where they differ because they ask different
+things, as a median and a mean do, nothing is in question, and what each asks is said (kind Q). Agreement is never
+evidence about the world: the physics was put in on both sides.
 
 *Gravity, reproduced* (R1622). Across GEQ, TNS, SHF and QFC every gravitational number came out as the DHV has it:
 Newton's field, Gauss and Poisson, light's full bend and the Shapiro delay, the moving lens, and which sets of faces
