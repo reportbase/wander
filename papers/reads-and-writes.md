@@ -2486,6 +2486,20 @@ too small to notice from a few dozen buttons on, and toward the horizon no count
 weight; the box figures of "Relation space is the read, physical space the write" are for boxes equal in the ratio, a
 different layout. Never say the clipped buttons are the read.
 
+*The toolbar as a picture of the cycle* (R1942; Tom: "the hypothesis is that our tool bar is a metaphor for the read
+write cycle. notice that the height is allowed to grow to match the relation space curve, but the width is fixed. the
+distortion is because discreteness is fixed at K and N grows the width, but our width is clamped at discrete k."; asked
+whether to rule and record: "rule and record"). The two bars carry one curve, 1 + t², in different places. The array's
+buttons keep one height, and their spacing grows as 1 + t² toward the bar's ends. The bar cuts at t = πK/2N, so the
+curve shows in the widths only as far as N puts the ends: 3.2 times the middle at N = 22 and 21 buttons, and past seeing
+by N = 1,000. The relation space's buttons are clamped at one width, 1/K of the bar, so the curve goes into their
+heights. Nothing is cut, and they grow out to the horizon. The height is the read, holding the curve as it is. The
+clamped width is the write's discreteness, physical space's setting, the same at every place (R1939). The distortion is
+the clamp's: K boxes of one width laid on a curve that does not have one width. Turning K finer narrows the clamp, and
+no K takes the curve out of the heights. A picture, an aid and never the thing (R1672). It shows one act, the read and
+the write's discreteness, and not the cycle's moves: where home goes after the write, and what the next read's places
+are. Never say a read has or needs N, nor that the toolbar is the cycle.
+
 *The loss in an aggregate.* Composed, lumped parts carry their errors with them, and the errors add: m lumped parts
 composed carry m times one part's loss (to 1% at K = 16 and 64, m to 64; `runs/which-k/aggregate.py`). So an aggregate
 read at the parts' own K falls in another slot a third to a half of the time with two to five parts and 0.83 of it with
