@@ -3188,6 +3188,19 @@ It changes no physics. It sorts, and the sort gives four working rules.
 
 ### 12.2 Open
 
+- **Which of physics' constants belong to a vantage.** Constants look to be of three kinds. Some join two units: c, k_B,
+  h and G have numbers that turn on the units chosen. A read of how a and b stand meets none of them; the dual vantage
+  gives sizes, and needs them as bridges. That is of the number alone: that there is one top speed is a fact of the
+  world, and no vantage accounts for it. Some carry a 2π or a 4π that comes of counting against a declared whole: ħ is
+  h/2π, h going with cycles counted and ħ with the angle; the 4π of Gauss's 4πGM is all the directions against the whole
+  round (R1917), and Newton's law has none; h/e² and 2e/h have none. The rest are pure numbers, as the fine-structure
+  constant and the proton–electron mass ratio are. They are the same in both vantages, and neither gives them (*Reads
+  and Writes* §14, "One top"; R1451). The first kind is dimensional analysis, and classical; what might be ours is
+  putting the first two down to one cause, the declared length and the declared whole. Open: whether every constant is
+  of one of the three. Sort a published list by a rule written before it. The idea fails if a π is found with no
+  declared whole behind it, or a constant that is of none of the three. An earlier blind test nearby, of whether writing
+  Ω for π/2 helps where a quarter turn is taken, was void by its own condition, and what it gave did not support it
+  (OMP, R917). Nothing has been sorted yet.
 - **The contrast against the slits' shares.** A double slit with one slit partly covered, recorded photon by photon with
   the shares measured, should lose contrast as sech of the logarithm of the amplitudes' ratio, the same at k and 1/k. The
   duality relation is long tested; what would be the sort's is reading it as a ratio.

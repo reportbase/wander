@@ -2430,6 +2430,10 @@ the sparks page: "build the next demo"). §11 gains a paragraph on a walk round 
 how the two misfits fall and has one more check, `runs/round-a-pole/pole.py`. No ruling is made and no premise is
 moved.*
 
+*28 December 2026, the same day: the Closing's "Open questions" gains one, which of physics' constants belong to a
+vantage, pointing to physics §12.2 (Tom: "physics has many constants, perhaps some of them can be attributed to dhv vs
+shv framing", then "add it as a open question"). No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -2739,3 +2743,7 @@ two distance methods drift apart on the 58 galaxies that have both, and not away
 fits ended on a bound and the mixture of winds was not tested; that the phase qubit's gap is 2 to 7% if decay is kept
 and 12 to 15% if not; and what was seen only after its run. §5.2, §8.5 and "Code and data" are in step, and four
 references are added. No run's verdict is changed.*
+
+*28 December 2026: §12.2, "Open", gains which of physics' constants belong to a vantage: three kinds, and what would
+show the sort wrong (Tom: "physics has many constants, perhaps some of them can be attributed to dhv vs shv framing",
+then "add it as a open question"). A reading; nothing has been sorted, and no ruling is made.*
