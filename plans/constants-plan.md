@@ -74,3 +74,5 @@ Nothing above this line is edited after the run.
 **What it comes to.** The sort by units goes through, e aside, and it is dimensional analysis: classical, and nothing of ours. The part that might have been ours, that a constant's 2π or 4π marks what the dual vantage declares, is broken. What is left of it is small: where a constant is said for all directions it has their π, and said for one unit of solid angle it has none.
 
 **What is put in.** The formulas, which are physics' own. Which entries are inputs: h, c, e, k, N_A, G, the fine-structure and Rydberg constants, the relative masses, the moments as ratios, and the sizes. That a thing's unit, u or eV, is taken as printed. Seven of the nine "conventional values" are sorted as joins, being ratios of joins to agreed amounts, though each is printed in a unit.
+
+**Known beforehand, and missed when the plan was written.** PIT (`plans/pit-plan.md`; physics paper §12.4) traced every π in 39 results and had already put ħ and the rationalized 4π down as conventions, and found the bell's √π and the face's π to be no total of the stage's. CST finds the same on a published list.

@@ -3249,12 +3249,13 @@ It changes no physics. It sorts, and the sort gives four working rules.
   with h, 67 entries have a π. Two constants have one that is of neither a round nor the directions: the
   Stefan–Boltzmann constant, a π⁴ from a sum over all frequencies, and the Sackur–Tetrode constant, a bell's. And of the
   rest most come and go with the writing: with ħ for h, 53 entries lose their π and 55 others gain one. So a 2π mostly
-  tells which of h and ħ was used, and no vantage. The directions' π does better, in the few entries that have one: the
-  first radiation constant has a π for the half-sphere, and said for one unit of solid angle it has none, as Newton's
-  law has none and Gauss's 4πGM has (R1917). Some completed total can be named behind every π met, which could hardly
-  have failed. Open: whether anything is left for the framing here past the first sort, which it shares with dimensional
-  analysis. An earlier blind test nearby, of whether writing Ω for π/2 helps where a quarter turn is taken, was void by
-  its own condition, and what it gave did not support it (OMP, R917).
+  tells which of h and ħ was used, and no vantage. PIT had found as much in 39 results: ħ and the 4π's there are
+  conventions, and a bell's √π is no total of the stage's (§12.4). The directions' π does better, in the few entries
+  that have one: the first radiation constant has a π for the half-sphere, and said for one unit of solid angle it has
+  none, as Newton's law has none and Gauss's 4πGM has (R1917). Some completed total can be named behind every π met,
+  which could hardly have failed. Open: whether anything is left for the framing here past the first sort, which it
+  shares with dimensional analysis. An earlier blind test nearby, of whether writing Ω for π/2 helps where a quarter
+  turn is taken, was void by its own condition, and what it gave did not support it (OMP, R917).
 - **The duality relation with photons, at unequal shares.** The contrast as sech of the logarithm of the amplitudes'
   ratio, the same at k and 1/k, is in print and holds for neutrons (§8.2). A double slit recorded photon by photon, one
   slit behind an attenuator and the shares measured with the fringe, would try it on light.
