@@ -1376,9 +1376,11 @@ a read is two rows, both from all a to all b (R1915, above), or is put in. It is
 weight and take any place to any other, and no read closes or has K places. K places on every read give that no place
 is preferred ("The K places in place of the clause", above), and with the rest given it holds the other way round too.
 Where a third is possible and reads close, put in only this: moves that keep a weight take any place to any other.
-Nothing is said of K, nor of what lies across. Both come out, and so does the Cauchy. So the K places with their two
-clauses and this are, the rest being given, one premise said two ways, though on their face the first asks for less,
-one K on each read. It is a swap.
+Nothing is said of K, nor of what lies across. Both come out, and so does the Cauchy. So the K places, whose steps
+take what lies across along, and this are, the rest being given, one premise said two ways. On their face the first
+asks for less: one K on each read, and no weight. The weight here is laid over all the places of three members at
+once. By the K places it comes out, since their steps make all the turns, and along one read it falls as the count
+does (R1924, above). It is a swap.
 
 The argument, in short. Reads close, so any two cross, and moves take any place to any other: by Salzmann's theorem
 (1962, 4.3) this is the ordinary relation space. A run of moves that stretched without end would draw nearly every

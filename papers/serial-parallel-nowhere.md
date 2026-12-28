@@ -10874,6 +10874,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   whose two clauses the weight and the moves replace. Argued, on Salzmann 1962 and two classical facts. No premise
   moves on the first page. Not searched for, and no new number (R1698). `plans/why-k-places.md`,
   `runs/why-k-places/check.py`.
+  (Since R1924 the K places have one clause here and ask for no weight; the two ways are still one premise. 28 Dec
+  2026, Tom: "yes, bring it into line with R1924".)
 - **R1903** (27 Dec 2026; Tom: "Draft the ruling"; asked to help understand it, then "Rule and record"). **A record says
   nothing without its key, which is kept with it: K; which way the next read is taken, with K free its first K and its
   ratio; the rule for the place across; and which thing is which. The way is needed to read a record. Records of things
