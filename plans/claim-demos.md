@@ -1204,3 +1204,10 @@ bends on one line, (s + e)/(1 − kse): k = +1, the relation's own, reaches the 
 after 2K; k = 0, adding, goes out without end; k = −1, bent the other way, closes in on its edge at ±1 and never gets
 there. Of §10's "The fisheye is the curve on one read" (R1937, C10.19). Checked: K = 6 at 2, 6 and 12 steps, three
 widths, light and dark, the buttons, no errors and nothing off the side.
+
+**Reads crossing** (added the same day; Tom: "yes, add the crossing"). Three members' places under each bend, home in
+the middle: a level read, and a read through a place above it tipped by the pair the steps have composed, level at no
+steps, upright after K and level again after 2K. Under +1 the two always cross, level ones at the horizon; flat, level
+ones never cross; bent the other way they miss inside the ring over a band of tips. Of R1827 and R1937, C10.19. In the
+chart +1 and flat differ only for level reads; that is the arithmetic. Checked: K = 6 at 0, 1 and 6 steps, three widths,
+light and dark, no errors and nothing off the side. It shows nothing of a read telling three at once.

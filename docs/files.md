@@ -478,7 +478,11 @@ the rest composed from it. `?K=` 2, 3, 4, 6, 8, 16; `?by=add`; `?n=` 0 to 2K ste
 this is the join. No text on it. (Added the same day, Tom: "yes, add the figure".) A third figure has the same step
 under three bends, (s + e)/(1 − kse): the relation's own, k = +1, reaches the horizon after K and is home again after
 2K; flat, k = 0, goes out without end; bent the other way, k = −1, closes in on its edge at ±1, the bars, and never gets
-there (`plans/mutual-curve.md`, R1937).
+there (`plans/mutual-curve.md`, R1937). (Added the same day, Tom: "yes, add the crossing".) Three small figures of three
+members' places, x = b/a, y = c/a, home in the middle, one a bend: a level read, and a read through a place above it
+tipped by the pair the steps have composed. Under +1 they always cross, level ones at the horizon, at both ends; flat,
+level ones never cross; bent the other way, inside the ring, they miss over a band of tips. A crossing past the window
+is a green arrow at its side. That +1 and flat differ only for level reads is the arithmetic, not the drawing.
 
 *`bakers-fold.html`, the baker's fold (28 Dec 2026, Tom: "do one for bakers fold").* `plans/claim-demos.md`, section 52;
 §5's "A second ratio, to hold the crossing" (C5.73) and "The handover". Three slabs of dough from the side: as it was,
