@@ -1,3 +1,10 @@
+*`plans/why-finite-k.md`, `runs/why-finite-k/check.py` (28 Dec 2026, Tom, asked whether to look for a reason why a read has
+only a finite number of places: "yes, look for a reason why K is finite"):* there is one. Each place of a read has a next
+one, to either side, with nothing between, and on a ring with no gap only a finite number can (exact). What is then held is
+that a write keeps a place and not a point, a point being an amount. The bits do not give it: an answer spread over part of
+the ring leaves the same bits and has no places. It says that K is finite and never which K. A swap, no premise saved. A
+wording is offered and not ruled; the paper is unchanged.
+
 *`plans/why-no-gap.md`, `runs/why-no-gap/check.py` (27 Dec 2026, Tom, asked whether to look for a reason why there is no
 gap: "yes, look for a reason why there is no gap"):* there is one. The relation space is every way a, b and c can stand; a
 gap is a way that every read allows and that is yet left out, and only something besides a, b and c could say which are left
