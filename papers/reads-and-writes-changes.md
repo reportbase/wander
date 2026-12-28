@@ -2414,6 +2414,9 @@ reasons to section 5: "yes, record the ruling and add it to section 5"; R1929; `
 passage of that name after "What keeping a place is for". New claim C5.89, new check `runs/why-the-write/check.py`.
 The first page is as it was.*
 
+*28 December 2026, and after that: the first page's "Put in for the write" points to the reasons in §5, "Why the parts
+of the write" (Tom, asked whether to add the pointer: "yes, add the pointer"; R1929). Nothing else is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
