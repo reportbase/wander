@@ -407,6 +407,16 @@ step a share of how far off you are, the same on a rope, or all one length. Pres
 strip, the arrow keys. `?n=` 4 to 768; `?by=` share, rope, same; `?way=` once, half; `?go=0`. `window.__pole` (`state`,
 `walk`, `whole`, `draw`, `play`). Its check is `runs/round-a-pole/pole.py`. No text on it.
 
+*`there-and-back.html`, there and back (28 Dec 2026, Tom, after the two taps page: "build the next demo").*
+`plans/claim-demos.md`, section 48; §11's "Run as code" (C11.2). A toy robot seen from above goes whole steps and turns
+by ratios p to q, and is sent back by the same record: the way out in grey, the way back over it, green where it ends
+exactly home and violet where it does not. Its heading is kept as fractions or to 1, 2 or 3 decimal places. Below, how
+far off home for every number of places from 1 to 16 and for the fractions, each line up ten times farther; and how many
+digits the fractions need after every leg, out and back. Press the ground to add a leg; press or drag the counts, or the
+arrow keys. `?keep=` 0 for fractions, 1 to 16; `?legs=` 0 to 60; `?seed=`; `?go=0`. Walks are 30 legs because short ones
+come home by luck far more often, two in three at 14. `window.__there` (`state`, `walk`, `TURNS`, `made`, `draw`,
+`play`). Its check is `runs/there-and-back/walk.py`. No text on it.
+
 *`two-taps.html`, two taps (28 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section 47; §11's "What
 makes acts even" (C11.5). Two taps, a in blue and b in red: at the top when each drip fell, in the middle all that is
 kept, whose came next, and at the foot a spacing with both even that leaves the same order, where there is one. Where

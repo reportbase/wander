@@ -62,6 +62,7 @@ concepts of the papers."):
 | The swelling, taken out of every place and added all the way round, falls to nothing as K grows and is never nothing (§6) | `all-round.html` | yes: a small K, where the places lap over at the join; one flat look, where no K helps |
 | Three pairs close where the product of their thumbs is 1, and one thumb for all three is 1 (§2, "Closing agrees", C2.3) | `round-three.html` | yes: one pivot for all three, anywhere but the middle. With a pivot each, two of them tell the third |
 | Which way round a read runs is told only between two, by something that is not its own mirror (§5, C5.10 to C5.12, R1770, R1771, R1773) | `which-way-round.html` | yes: a letter that is its own mirror; four places right round |
+| Turns told as ratios take a walk back exactly, with no angle (§11, C11.2) | `there-and-back.html` | yes: the heading kept to so many places. A lucky walk still comes home |
 | Order alone tells whether two things' acts can both be even, and never whether they are uneven alike (§11, C11.5) | `two-taps.html` | yes: a tap that drips by chance, or one drip called the other's |
 | n kept reads composed give (1 + iθ/n)ⁿ, exact at every n, and e^(iθ) only in the limit (§11, C11.9) | `round-a-pole.html` | yes: steps all of one length, which are not one turn over and over, and the shortfall only halves |
 | A record tells the order of its acts and nothing of their spacing (§11, C11.4, C11.14, R1788) | `tune-by-order.html` | yes: the wheel taken away; its rounds not counted; the wheel slowing |
@@ -1065,3 +1066,23 @@ page is unchanged; its descriptions say so.
 **What is put in.** That both taps had gone on before the record began and go on after it. The orders are the classical balanced words (Morse and Hedlund 1940).
 
 **Checked.** `runs/two-taps/taps.py`: every order of up to 12 drips in fractions, 224 of the 4,096 of twelve can be left by two even taps, and they are the ones the stretches allow; a tap by chance beside an even one is told by drip 8 in half of 1,000 records, by 15 in nine of ten and by 21 in 99 of 100; one drip of 40 called the other's is told in 0.989 of 2,000. The page's own search agrees with the stretches on every order of up to 12 drips and on 4,000 of 32, and each spacing it found keeps its order. Every button, the keys, a drip pressed and pressed back, a run to its end, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 48. There and back (`there-and-back.html`)
+
+28 December. Tom, after the two taps page: "build the next demo". The passage is §11's "Run as code" (C11.2).
+
+**What it shows.** A toy robot goes a whole number of steps, turns, and goes on. Each turn is told as a ratio, 1 to 2 or 2 to 3, and no angle is worked out. Sent back by what was kept, it ends exactly home, on every place of the way out again.
+
+**What goes in.** The visitor's own walk: press the ground and a leg is added, by the turn and the whole steps that end nearest.
+
+**What is taken away.** The fractions. Put the heading to one decimal place after each turn and the way back leaves the way out, and ends beside home. More places make the miss smaller, about ten times for each, and not nothing.
+
+**Every case at once.** Every number of places from 1 to 16, and the fractions.
+
+**The cost, shown.** The fractions need more digits going out, and fewer again coming back.
+
+**What it does not show.** That only ratios come back. Whole degrees added up and looked up afresh do too, the classical fix. That a miss of the sixteenth place matters. That a walk is a read: it is a play's, and a record of many legs. And some walks come home rounded, by luck.
+
+**What is put in.** Turns by ratios of whole numbers, to 5, and whole steps, so it cannot turn by just any amount.
+
+**Checked.** `runs/there-and-back/walk.py`: 300 of 300 walks of 40 legs end exactly home as fractions; at 1 to 15 places 21 to 33 of 300 do, and the middle miss is 16 to 19 of the last place; whole degrees, 300 of 300. On the page 200 of 200 walks of 60 legs come home, on every place of the way out, and agree with the same walk by angles to 10⁻¹². Rounded to one place, two in three of its walks of 14 legs came home by luck, a third of those of 30 and about one in seven of those of 50, so it opens with 30; the walk it opens with was picked as one that misses by enough to be seen. Every button, a walk pressed out by hand, a drag, the keys, a run to its end, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

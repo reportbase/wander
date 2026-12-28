@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>There and back</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 11, "Run as
+   code", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#map, #every, #held { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #map { cursor: crosshair; touch-action: manipulation; } #every { cursor: pointer; touch-action: pan-y; } .seg button:disabled { opacity: .4; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>There and back</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegK">The heading kept</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="0">As fractions</button><button type="button" data-v="1">To 1 place</button><button type="button" data-v="2">To 2</button><button type="button" data-v="3">To 3</button></div></div>
+      <div class="ctl"><span id="lm">The walk</span><div class="seg" role="group" aria-labelledby="lm"><button type="button" id="bWalk">Walk</button><button type="button" id="bAgain">Another</button><button type="button" id="bLong">A long one</button><button type="button" id="bBack">Take back a leg</button><button type="button" id="bClear">Clear</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="map" role="group" aria-label="A walk seen from above. The grey line is the way out from home, the ring, and the thin line over it the way back by the same record. Green where it ends exactly home, violet where it does not. Press the ground to add a leg."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="every" viewBox="0 0 360 360" role="slider" tabindex="0" aria-label="How far from home the walk ends, for a heading kept to 1 place up to 16, and at the right as fractions. Each line up is ten times farther, and the broken line is one step. Green is home exactly." aria-valuemin="1" aria-valuemax="17" aria-valuenow="17"></svg></div>
+    <div class="figure"><svg id="held" viewBox="0 0 360 360" role="img" aria-label="How many digits the fractions need after each leg, out to the middle and back again. The violet line is the number of places kept."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // THERE AND BACK (28 Dec 2026, Tom, after the two taps page: "build the next demo"; plans/claim-demos.md, section 48).
+  // The paper's section 11, "Run as code" (C11.2); runs/there-and-back/walk.py.
+  //
+  // A toy robot goes a whole number of steps, turns, and goes on. Each turn is told as a ratio, 1 to 2 or 2 to 3, and no angle is ever worked out. Then it is sent back by what was kept: the last leg first, each turn undone.
+  // With its heading kept as fractions it is home to the last digit, however long the walk, and every place on the way back is the one it was at going out.
+  // Taken away: the fractions. Put each heading to the nearest tenth, or the nearest hundredth, and it comes home beside home. More places make the miss smaller and never bring it to nothing, a lucky walk aside.
+  // The cost is on the page too: the fractions grow longer with nearly every turn going out, and shorter again coming back.
+  // Put in: that the turns are ratios of whole numbers, so it cannot turn by just any amount, and that the steps are whole. A walk whose headings are whole degrees, looked up afresh each time, comes back as well, by places a little off: the classical way.
+  // The walk is a play's, a record of many legs, and no read. A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), num = (k, d, a, b) => { const v = parseFloat(q.get(k)); return Number.isFinite(v) ? clamp(v, a, b) : d; };
+  const MOST = 60, PL = 16, abs = v => v < 0n ? -v : v, gcd = (a, b) => { a = abs(a); b = abs(b); while (b) [a, b] = [b, a % b]; return a; }, TURNS = []; for (let d = 1; d <= 5; d++) for (let p = 0; p <= 5; p++) if (p ? gcd(BigInt(p), BigInt(d)) === 1n : d === 1) for (const s of p ? [1, -1] : [1]) TURNS.push([s * p, d]);
+  const state = { keep: Math.round(num('keep', 0, 0, PL)), seed: Math.round(num('seed', 21, 1, 1e6)), legs: Math.round(num('legs', 30, 0, MOST)), w: [], shown: 0, going: false };
+  const rnd = a => () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  // a number n over d as an ordinary one, whatever their lengths
+  const val = (n, d) => { const s = n < 0n ? -1 : 1; n = abs(n); const k = Math.max(0, Math.max(n.toString().length, d.toString().length) - 200); return s * Number(n * 10n ** 25n / d) / 1e25; }, digits = v => v.toString().length;
+  // the walk out by w and back. keep 0: a heading [c, s, d] in whole numbers, both over d; else c and s are whole numbers of the last place kept
+  function walk(w, keep) {
+    const U = 10n ** BigInt(keep), near = (v, n) => (2n * v + n - ((2n * v + n) % (2n * n) + 2n * n) % (2n * n)) / (2n * n), low = v => { const g = gcd(gcd(v[0], v[1]), v[2]); return g > 1n ? v.map(x => x / g) : v; };
+    const turn = (h, p, r) => { p = BigInt(p); r = BigInt(r); const n = p * p + r * r, a = r * r - p * p, b = 2n * p * r, c = h[0] * a - h[1] * b, s = h[0] * b + h[1] * a; return keep ? [near(c, n), near(s, n), U] : low([c, s, h[2] * n]); }, go = (P, h, n) => { n = BigInt(n); return keep ? [P[0] + n * h[0], P[1] + n * h[1], U] : low([P[0] * h[2] + n * h[0] * P[2], P[1] * h[2] + n * h[1] * P[2], P[2] * h[2]]); };
+    let h = keep ? [U, 0n, U] : [1n, 0n, 1n], P = [0n, 0n, keep ? U : 1n]; const at = [], add = () => at.push({ x: val(P[0], P[2]), y: val(P[1], P[2]), hx: val(h[0], h[2]), hy: val(h[1], h[2]), dig: keep || Math.max(digits(P[2]), digits(h[2])) }); add();
+    for (const [p, r, n] of w) { h = turn(h, p, r); P = go(P, h, n); add(); } h = [-h[0], -h[1], h[2]]; for (let i = w.length - 1; i >= 0; i--) { const [p, r, n] = w[i]; P = go(P, h, n); h = turn(h, -p, r); add(); }
+    return { at, home: P[0] === 0n && P[1] === 0n, miss: Math.hypot(val(P[0], P[2]), val(P[1], P[2])) };
+  }
+  function made() { const r = rnd(state.seed * 7919), w = []; let h = [1, 0], x = 0, y = 0; while (w.length < state.legs) { let best = null; for (let k = 0; k < 4; k++) { const [p, d] = TURNS[Math.floor(r() * TURNS.length)], n = 1 + Math.floor(r() * 4), c = turned(h, p, d), X = x + n * c[0], Y = y + n * c[1], far = Math.hypot(X / 2, Y) + 3 * r() + (c[0] * h[0] + c[1] * h[1] < -.3 ? 6 : 0); if (!best || far < best.far) best = { far, p, d, n, c, X, Y }; } w.push([best.p, best.d, best.n]); h = best.c; x = best.X; y = best.Y; } state.w = w; }
+  const turned = (h, p, d) => { const n = p * p + d * d, a = (d * d - p * p) / n, b = 2 * p * d / n; return [h[0] * a - h[1] * b, h[0] * b + h[1] * a]; };
+  let now = {}; const wide = el => Math.max(300, Math.min(832, el.clientWidth || 832)); let bw = 0, V = null;
+  function reckon() { now.ex = walk(state.w, 0); now.by = state.keep ? walk(state.w, state.keep) : now.ex; now.all = Array.from({ length: PL }, (_, i) => walk(state.w, i + 1)); }
+  function map() {
+    const el = $('map'), w = bw = wide(el), H = Math.round(clamp(w * .56, 300, 440)), A = now.by.at, E = now.ex.at, n = state.w.length; el.setAttribute('viewBox', `0 0 ${w} ${H}`); let x0 = -5, x1 = 5, y0 = -3.5, y1 = 3.5; for (const P of [A, E]) for (const p of P) { x0 = Math.min(x0, p.x); x1 = Math.max(x1, p.x); y0 = Math.min(y0, p.y); y1 = Math.max(y1, p.y); } const u = Math.min((w - 56) / (x1 - x0), (H - 56) / (y1 - y0)), ox = w / 2 - u * (x0 + x1) / 2, oy = H / 2 + u * (y0 + y1) / 2, X = p => f(ox + u * p.x), Y = p => f(oy - u * p.y); V = { u, ox, oy, w, H }; let s = '', d = '';
+    for (let i = Math.ceil(-ox / u); i <= (w - ox) / u; i++) for (let j = Math.ceil((oy - H) / u); j <= oy / u; j++) d += `M${f(ox + i * u - .8)},${f(oy - j * u)}h1.6`; if (u > 7) s += `<path d="${d}" stroke="${css('line')}" stroke-width="1.6"/>`;
+    const line = (P, a, b) => { const k = Math.floor(b); let t = `M${X(P[a])},${Y(P[a])}`; for (let i = a + 1; i <= k; i++) t += `L${X(P[i])},${Y(P[i])}`; if (b > k && k + 1 < P.length) { const m = mid(P, b); t += `L${X(m)},${Y(m)}`; } return t; }, mid = (P, b) => { const k = Math.min(Math.floor(b), P.length - 1), e = b - k, p = P[k], r = P[k + 1] || p; return { x: p.x + e * (r.x - p.x), y: p.y + e * (r.y - p.y) }; }, t = state.shown, stroke = (D, c, k, o = '') => `<path d="${D}" fill="none" stroke="${css(c)}" stroke-width="${k}" stroke-linejoin="round" stroke-linecap="round"${o}/>`;
+    const out = Math.min(t, n), col = state.keep && !now.by.home ? 'off' : 'over'; if (n) { s += stroke(line(A, 0, out), 'muted', 8, ' opacity="0.35"'); if (t > n) s += stroke(line(A, n, t), col, 3); for (let i = 1; i <= out; i++) s += `<circle cx="${X(A[i])}" cy="${Y(A[i])}" r="3.4" fill="${css('muted')}"/>`; }
+    const done = t >= 2 * n, last = A[A.length - 1], ok = now.by.home; s += `<circle cx="${f(ox)}" cy="${f(oy)}" r="13" fill="${done && ok && n ? css('over') : 'none'}" fill-opacity="0.35" stroke="${css('fg')}" stroke-width="3"/>`; if (done && !ok) s += `<path d="M${f(ox)},${f(oy)}L${X(last)},${Y(last)}" stroke="${css('off')}" stroke-width="4" stroke-dasharray="3 5"/>`;
+    // the robot, facing the way it goes: its nose the heading it holds
+    const p = mid(A, t), k = Math.min(Math.floor(t), A.length - 1), a = A[k], b = A[k + 1]; let g = [a.hx, a.hy]; if (b && t > k) { const l = Math.hypot(b.x - a.x, b.y - a.y); g = [(b.x - a.x) / l, (b.y - a.y) / l]; } const m = Math.hypot(g[0], g[1]) || 1, c = g[0] / m, e = -g[1] / m, R = 11, pt = (i, j) => f(ox + u * p.x + R * (i * c - j * e)) + ',' + f(oy - u * p.y + R * (i * e + j * c)); s += `<path d="M${pt(1.25, 0)}L${pt(-.8, .8)}L${pt(-.45, 0)}L${pt(-.8, -.8)}Z" fill="${css('fg')}" stroke="${css('panel')}" stroke-width="1.5"/>`; el.innerHTML = s;
+  }
+  // every number of places kept, 1 to 16, and at the right the fractions: how far from home, each line up ten times farther; on the ground, home exactly
+  const cw = 332 / (PL + 1), LO = -16, HI = 2, G = 318; function every() {
+    let s = ''; const y = l => 14 + (HI - l) / (HI - LO) * (G - 26); for (let l = LO; l <= HI; l++) s += `<path d="M14,${f(y(l))}H346" stroke="${css('line')}" stroke-width="1" opacity="${l ? .55 : 1}"/>`; s += `<path d="M14,${f(y(0))}H346" stroke="${css('muted')}" stroke-width="1.5" stroke-dasharray="6 5"/>`;
+    for (let i = 0; i <= PL; i++) { const W = i < PL ? now.all[i] : now.ex, x = 14 + i * cw; if (W.home) s += `<rect x="${f(x + 2)}" y="${G}" width="${f(cw - 4)}" height="24" rx="3" fill="${css('over')}"/>`; else { const v = y(clamp(Math.log10(W.miss), LO, HI)); s += `<rect x="${f(x + 2)}" y="${f(v)}" width="${f(cw - 4)}" height="${f(G - v)}" rx="3" fill="${css('off')}" fill-opacity="0.75"/>`; } if ((state.keep || PL + 1) === i + 1) s += `<rect x="${f(x)}" y="8" width="${f(cw)}" height="${G + 22}" rx="4" fill="none" stroke="${css('fg')}" stroke-width="2.5"/>`; }
+    s += `<path d="M14,${G + 28}H346" stroke="${css('fg')}" stroke-width="2"/>`; const el = $('every'); el.innerHTML = s; el.setAttribute('aria-valuenow', state.keep || PL + 1);
+  }
+  // how long a number has to be held at each leg, out to the middle and back: the fractions' lower number in green, the places kept in violet
+  function held() { const A = now.ex.at, n = A.length, m = Math.max(18, ...A.map(a => a.dig)), x = i => 14 + (i + .5) * 332 / n, bw2 = 332 / n, y = d => 346 - d / m * 326; let s = ''; for (let i = 0; i < n; i++) s += `<rect x="${f(x(i) - bw2 / 2 + Math.min(1, bw2 * .1))}" y="${f(y(A[i].dig))}" width="${f(bw2 - Math.min(2, bw2 * .2))}" height="${f(346 - y(A[i].dig))}" fill="${css('over')}" fill-opacity="${i <= state.shown ? .85 : .25}"/>`; if (state.keep) s += `<path d="M14,${f(y(state.keep))}H346" stroke="${css('off')}" stroke-width="4"/>`; s += `<path d="M180,12V346" stroke="${css('muted')}" stroke-width="1.5" stroke-dasharray="4 5"/><path d="M14,347H346" stroke="${css('fg')}" stroke-width="2"/>`; $('held').innerHTML = s; }
+  function draw() { map(); every(); held(); for (const b of $('segK').children) b.setAttribute('aria-pressed', +b.dataset.v === state.keep); $('bBack').disabled = !state.w.length; $('bClear').disabled = !state.w.length; }
+  let raf = 0, was = 0; const go = () => { if (!raf) raf = requestAnimationFrame(tick); }; function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000, all = 2 * state.w.length; was = Math.max(was, t); state.shown = Math.min(all, state.shown + dt * Math.max(3.5, all / 9)); if (state.shown >= all) state.going = false; map(); held(); go(); }
+  function play(from = 0) { reckon(); state.going = false; const all = 2 * state.w.length; if (calm || !all || q.get('go') === '0' && !play.asked) state.shown = all; else { state.shown = clamp(from, 0, all); state.going = true; was = performance.now(); go(); } play.asked = true; draw(); }
+  $('segK').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.keep = +b.dataset.v; play(state.w.length); } }); $('bWalk').addEventListener('click', () => play()); $('bAgain').addEventListener('click', () => { state.seed++; state.legs = state.legs < 5 ? 30 : state.legs; made(); play(); }); $('bLong').addEventListener('click', () => { state.seed++; state.legs = 50; made(); play(); state.legs = 30; }); $('bClear').addEventListener('click', () => { state.w = []; play(); }); $('bBack').addEventListener('click', () => { state.w.pop(); play(state.w.length); });
+  // press the ground and one more leg is added, the turn and the whole steps that end nearest
+  $('map').addEventListener('click', e => { if (!V || state.w.length >= MOST) return; const b = $('map').getBoundingClientRect(), k = V.w / b.width, X = ((e.clientX - b.left) * k - V.ox) / V.u, Y = (V.oy - (e.clientY - b.top) * k) / V.u; let h = [1, 0], x = 0, y = 0; for (const [p, d, n] of state.w) { h = turned(h, p, d); x += n * h[0]; y += n * h[1]; } let best = null; for (const [p, d] of [...TURNS, [1, 0]]) { const c = turned(h, p, d), n = clamp(Math.round((X - x) * c[0] + (Y - y) * c[1]), 1, 40), m = Math.hypot(x + n * c[0] - X, y + n * c[1] - Y); if (!best || m < best[0]) best = [m, [p, d, n]]; } state.w.push(best[1]); play(state.w.length - 1); });
+  function pick(e) { const b = $('every').getBoundingClientRect(), i = clamp(Math.floor(((e.clientX - b.left) / b.width * 360 - 14) / cw), 0, PL), k = i === PL ? 0 : i + 1; if (k !== state.keep) set(k); } function set(k) { state.keep = k; reckon(); state.going = false; state.shown = 2 * state.w.length; draw(); }
+  let down = false; $('every').addEventListener('pointerdown', e => { down = true; try { $('every').setPointerCapture(e.pointerId); } catch (_) { } pick(e); }); $('every').addEventListener('pointermove', e => { if (down) pick(e); }); for (const n of ['pointerup', 'pointercancel']) $('every').addEventListener(n, () => { down = false; }); $('every').addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (d) { e.preventDefault(); set(clamp((state.keep || PL + 1) + d, 1, PL + 1) % (PL + 1)); } });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } }); window.__there = { state, walk, TURNS, made, draw, play, get now() { return now; }, get view() { return V; } }; made(); play();
+})();
+</script>
+</body>
+</html>
