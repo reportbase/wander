@@ -1236,3 +1236,8 @@ the panel's bar is even.
 n bits a read. In the page's own code, a thing at 2.7 at the page's count: held flat at −4.0 halvings after 48 reads, as
 wide as the step at −43 after 41, handed over at −46 after 12. Every button by click, light and dark, windows of 1200
 and 390, with no errors and nothing off the side. Reduced motion, a real phone and `npm test` were not tried.
+
+**Since R1944.** The page's relation-space bar is even too, home at the middle edge, and the moves panel lays the same
+K, no longer K + 1. Checked again in the page's own code at K = 6 and 16, `?H=1`, a list of 7 at K = 10 and `?K=5`
+(taken to 6): every item in one slot, the edges H tan(jπ/K) to 10⁻¹⁵, the tap, the arrow keys, a drag and the thumb's
+buttons, light and dark, 1200 and 390 px, with no errors.

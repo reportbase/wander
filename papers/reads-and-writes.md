@@ -2515,6 +2515,21 @@ log₂ K bits a read (4.45 at 22), by a stretch that is put in. The moves need h
 centred at home, a thing in that button gives a step of nothing. A picture, never the thing (R1672). Never say a toolbar
 reads, nor that the scale is K.
 
+*Where the toolbar picture breaks* (R1944; Tom: "knowing where the tool bar metaphor breaks down will be useful"; asked
+whether to rule and record it and fix the page: "rule and record, fix the page"). It holds for one act, the read in the
+heights and the write's discreteness in the clamped width (R1942), and for the write's three ways on a still thing
+(R1943). It broke in nine places. Two were the page's, and are taken out of it: it tied the scale to K, at 1/tan(π/K)
+items a thumb, where R1939 keeps the thumb's value and K apart, and its home was a button and not an edge. The page now
+sets the thumb on its own, 1 to 128 items, and lays an even bar with home at the middle edge, as the paper's home is; no
+item stands at home, and the button just past it holds the focus. On 40 even buttons the heights of "The buttons'
+heights" are 1.013 next to home's two and 81 the last before the end (`runs/button-heights/check.py`). One is the page's
+and stays: its list is counted, from 0, where what the read reads is continuous and has no N (R1843). Six are any
+toolbar's. The bar cuts the ring at the horizon, its two end buttons apart where the read's meet. Its K is handed by the
+screen, never found (R1875). A tap is a choice, where nothing picks the place kept (R1701). The bar moves and its reads
+take time, where a read is one act and nothing in the relation space moves (R1644). It shows one pair, never a third
+member or reads crossing (R1844). Its handover has ends and no horizon. Say which part a figure from the toolbar rests
+on. Never take one of these for the read's.
+
 *The loss in an aggregate.* Composed, lumped parts carry their errors with them, and the errors add: m lumped parts
 composed carry m times one part's loss (to 1% at K = 16 and 64, m to 64; `runs/which-k/aggregate.py`). So an aggregate
 read at the parts' own K falls in another slot a third to a half of the time with two to five parts and 0.83 of it with

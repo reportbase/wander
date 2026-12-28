@@ -64,6 +64,7 @@ canvas.trace { height: 160px; cursor: default; touch-action: auto; }
   <div class="figure">
     <div class="controls">
       <div class="ctl"><span id="le">A relation space, N never asked: the list ends at</span><div class="seg" id="segE" role="group" aria-labelledby="le"></div></div>
+      <div class="ctl"><span id="lh">The thumb, in items</span><div class="seg" id="segH" role="group" aria-labelledby="lh"></div></div>
     </div>
     <canvas id="rel" tabindex="0" aria-label="The toolbar over a relation space, with no N"></canvas>
     <canvas id="relh" class="tall" aria-label="The same buttons unclipped, each as tall as the span it holds"></canvas>
@@ -84,17 +85,18 @@ canvas.trace { height: 160px; cursor: default; touch-action: auto; }
   'use strict';
   var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
   var css = function (n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); };
-  var KS = [3, 5, 9, 15, 21, 0];                       // 0: as many as fit, a button 64 px
+  var KS = [4, 6, 10, 16, 22, 0];                      // 0: as many as fit, a button 64 px; even, home at an edge (R1944)
+  var HS = [1, 2, 8, 32, 128];                         // the thumb's value in items, a setting apart from K (R1939, R1944)
   var NS = [8, 22, 50, 100, 1000, 1e6];
   var ENDS = [7, 1000, 1e6, 1e15, Infinity];
-  var st = { K: 0, N: 22, end: Infinity, f: 0, c: 500 };
+  var st = { K: 0, N: 22, end: Infinity, f: 0, c: 500, H: 8 };
   var short = function (i) { return String(i); };
 
   // ── The canvases ───────────────────────────────────────────────────────────────────────────────
   function fit(cv) { var r = cv.getBoundingClientRect(), d = window.devicePixelRatio || 1;
     cv.width = Math.round(r.width * d); cv.height = Math.round(r.height * d);
     var g = cv.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); return { g: g, W: r.width, Hh: r.height }; }
-  function Kof(W) { if (st.K) return st.K; var k = Math.max(3, Math.floor(W / 64)); return k % 2 ? k : k - 1; }
+  function Kof(W) { var k = st.K || Math.max(4, Math.floor(W / 64)); return k % 2 ? k + 1 : Math.max(2, k); }
   function chip(g, x, y, w, h, text, focus, depth, empty) {
     var r = Math.min(8, w / 5);
     for (var s = depth; s >= 0; s--) {                 // a chip that holds more than one: stacked, one card per order of ten
@@ -134,18 +136,19 @@ canvas.trace { height: 160px; cursor: default; touch-action: auto; }
   }
   function arrAt(px) { var G = arr._geo; return G.row ? (px - G.x0) / G.ITEM : Math.atan((px - G.mid) / G.P) * G.n / Math.PI; }
 
-  // ── The relation space: no N. The bar is K even slots, each 1/K of the weight, laid evenly across it; a pixel is a
-  // slot by division, no arctangent. Slot m (from −(K−1)/2 to (K−1)/2) holds the items at c + H·s for s over the slopes
-  // from tan((m − ½)π/K) to tan((m + ½)π/K); one tangent a layout, tan(π/2K), and tangent addition out to the horizon,
-  // where the end slots hold everything beyond. H = 1/tan(π/K): the middle slot holds the focus alone. The list is asked
-  // only whether an item is there; how many there are is never asked. ──
+  // ── The relation space: no N. The bar is K even slots (K even), each 1/K of the weight, laid evenly across it, home
+  // at the middle edge, as the paper's home is (R1944); a pixel is a slot by division, no arctangent. Slot j (from −K/2
+  // to K/2 − 1) holds the items at c + H·s for s over the slopes from tan(jπ/K) to tan((j + 1)π/K); one tangent a
+  // layout, tan(π/K), and tangent addition out to the horizon, where the end slots hold everything beyond. H, the thumb's
+  // value in items, is its own setting, never tied to K (R1939). The list is asked only whether an item is there; how
+  // many there are is never asked. ──
   var rel = document.getElementById('rel');
   function has(i) { return i >= 0 && i < st.end && i <= 1e15; }
-  function edges(K) {                                   // the slot edges' slopes from the focus, centre outward, ×H
-    var h = Math.tan(Math.PI / (2 * K)), t1 = 2 * h / (1 - h * h), H = 1 / t1, half = (K - 1) / 2, cen = [0], ed = [];
-    for (var m = 1; m <= half; m++) { var p = cen[m - 1]; cen.push((p + t1) / (1 - p * t1)); }
-    for (m = 0; m <= half; m++) { var q = cen[m], d = 1 - q * h; ed.push(d <= 1e-12 ? Infinity : H * (q + h) / d); }
-    return { H: H, cen: cen.map(function (v) { return H * v; }), ed: ed };
+  function edges(K) {                                   // the slot edges' slopes from home, outward, and their middles
+    var t1 = Math.tan(Math.PI / K), h = Math.tan(Math.PI / (2 * K)), half = K / 2, ed = [0], mid = [];
+    for (var j = 1; j <= half; j++) { var p = ed[j - 1], d = 1 - p * t1; ed.push(d <= 1e-12 ? Infinity : (p + t1) / d); }
+    for (j = 0; j < half; j++) { var q = ed[j], e = 1 - q * h; mid.push(e <= 1e-12 ? Infinity : (q + h) / e); }
+    return { ed: ed, mid: mid };
   }
   function lastFrom(lo, cap) {                          // the last item there from lo, up to cap: by doubling, then halving
     if (!has(lo)) return -1; var step = 1, hi = lo;
@@ -154,18 +157,17 @@ canvas.trace { height: 160px; cursor: default; touch-action: auto; }
     return hi;
   }
   function slots(K) {
-    var E = edges(K), half = (K - 1) / 2, c = st.c, out = [];
-    for (var m = -half; m <= half; m++) {
-      var a = Math.abs(m), inner = a ? E.ed[a - 1] : -E.ed[0], outer = E.ed[a];
-      var lo = m >= 0 ? c + inner : c - outer, hi = m >= 0 ? c + outer : c - inner;
-      var iLo = Math.ceil(lo - 1e-9), iHi = isFinite(hi) ? Math.ceil(hi - 1e-9) - 1 : Infinity;
-      if (m === 0) { iLo = Math.round(c); iHi = iLo; }
+    var E = edges(K), half = K / 2, c = st.c, H = st.H, out = [];
+    for (var j = -half; j < half; j++) {
+      var a = j < 0 ? -j - 1 : j, sgn = j < 0 ? -1 : 1, near = c + sgn * H * E.ed[a], far = c + sgn * H * E.ed[a + 1];
+      var lo = j < 0 ? far : near, hi = j < 0 ? near : far;
+      var iLo = isFinite(lo) ? Math.ceil(lo - 1e-9) : 0, iHi = isFinite(hi) ? Math.ceil(hi - 1e-9) - 1 : Infinity;
       iLo = Math.max(iLo, 0);
-      var top = iHi < iLo ? -1 : lastFrom(iLo, iHi), rep = Math.round(c + (m < 0 ? -1 : 1) * E.cen[a]);
+      var top = iHi < iLo ? -1 : lastFrom(iLo, iHi), m = E.mid[a], rep = isFinite(m) ? Math.round(c + sgn * H * m) : iLo;
       if (top >= 0) rep = clamp(rep, iLo, top === Infinity ? 1e15 : top);
       if (top >= 1e15) top = Infinity;                   // as far as a double holds: the horizon
-      var count = top < 0 ? 0 : top === Infinity ? Infinity : top - iLo + 1;
-      out.push({ m: m, rep: rep, count: count });
+      var count = top < 0 ? 0 : top === Infinity ? Infinity : top - iLo + 1, ci = Math.round(c);
+      out.push({ m: j, rep: rep, count: count, focus: count > 0 && ci >= iLo && ci <= top });
     }
     return out;
   }
@@ -174,38 +176,39 @@ canvas.trace { height: 160px; cursor: default; touch-action: auto; }
     g.clearRect(0, 0, W, F.Hh);
     slots(K).forEach(function (s, j) {
       var depth = s.count <= 1 ? 0 : s.count === Infinity ? 3 : Math.min(3, Math.ceil(Math.log10(s.count)));
-      chip(g, (j + 0.5) * ITEM, F.Hh / 2 + 3, w - 9, h - 9, s.count ? '#' + short(s.rep) : '', s.m === 0 && s.count > 0, depth, !s.count);
+      chip(g, (j + 0.5) * ITEM, F.Hh / 2 + 3, w - 9, h - 9, s.count ? '#' + short(s.rep) : '', s.focus, depth, !s.count);
     });
+    g.beginPath(); g.moveTo(W / 2, 2); g.lineTo(W / 2, F.Hh - 2); g.strokeStyle = css('--fg'); g.lineWidth = 2; g.stroke();   // home
     rel._geo = { ITEM: ITEM, K: K };
     drawTall(K);
   }
 
-  // ── The same buttons unclipped (R1941). Each holds 1/K of the weight, the slopes from tan((m − ½)π/K) to
-  // tan((m + ½)π/K), and is drawn as tall as that span, home's the unit and as tall as it is wide: 1 + t² nearly,
-  // t the slope at its middle. The end buttons hold everything out to the horizon and have no top. Drawing them
+  // ── The same buttons unclipped (R1941). Each holds 1/K of the weight, the slopes from tan(jπ/K) to tan((j + 1)π/K),
+  // and is drawn as tall as that span, home's two the unit and as tall as they are wide: 1 + t² nearly, t the slope
+  // at its middle. The end buttons hold everything out to the horizon and have no top. Drawing them
   // square, as the bar above does, is the clipping, physical space's display; these are what each holds. ──
   var relh = document.getElementById('relh');
   function drawTall(K) {
     var F = fit(relh), g = F.g, W = F.W, ITEM = W / K, w = ITEM - 15, base = F.Hh - 4, x = Math.PI / K,
-        unit = 2 * Math.tan(x / 2), half = (K - 1) / 2;
+        unit = Math.tan(x), half = K / 2;
     g.clearRect(0, 0, W, F.Hh);
-    for (var m = -half; m <= half; m++) {
-      var a = Math.abs(m), end = a === half,
-          ht = end ? Infinity : w * (Math.tan((a + 0.5) * x) - Math.tan((a - 0.5) * x)) / unit,
-          cx = (m + half + 0.5) * ITEM, x0 = cx - w / 2, top = Math.max(-2, base - ht), r = Math.min(6, w / 5);
+    for (var j = -half; j < half; j++) {
+      var a = j < 0 ? -j - 1 : j, end = a === half - 1,
+          ht = end ? Infinity : w * (Math.tan((a + 1) * x) - Math.tan(a * x)) / unit,
+          cx = (j + half + 0.5) * ITEM, x0 = cx - w / 2, top = Math.max(-2, base - ht), r = Math.min(6, w / 5);
       g.beginPath();
       if (top > 0) g.roundRect(x0, top, w, base - top, r);
       else { g.moveTo(x0, -2); g.lineTo(x0, base - r); g.arcTo(x0, base, x0 + r, base, r);
         g.lineTo(x0 + w - r, base); g.arcTo(x0 + w, base, x0 + w, base - r, r); g.lineTo(x0 + w, -2); }
-      g.fillStyle = m === 0 ? css('--a') : css('--chip'); g.fill();
-      g.strokeStyle = m === 0 ? css('--a') : css('--hair'); g.lineWidth = 1; g.stroke();
-      if (m === 0) continue;
+      g.fillStyle = css('--chip'); g.fill(); g.strokeStyle = css('--hair'); g.lineWidth = 1; g.stroke();
+      if (a === 0) continue;                            // home's two: square, the unit
       g.beginPath(); g.moveTo(x0, Math.max(top, base - w)); g.lineTo(x0 + w, Math.max(top, base - w));
       g.strokeStyle = css('--line'); g.setLineDash([3, 3]); g.stroke(); g.setLineDash([]);   // where the bar clips it
     }
+    g.beginPath(); g.moveTo(W / 2, 0); g.lineTo(W / 2, F.Hh); g.strokeStyle = css('--fg'); g.lineWidth = 2; g.stroke();
   }
 
-  // ── The write's moves (R1943). A still thing x on a continuous line, read by a bar of n = K + 1 even buttons, home c
+  // ── The write's moves (R1943). A still thing x on a continuous line, read by a bar of n = K even buttons, home c
   // at the middle edge, as the paper's home is: button j, from −n/2 to n/2 − 1, holds c + H·tan over (jπ/n, (j + 1)π/n),
   // 1/n of the weight, its middle c + H·tan((j + ½)π/n). After a read home goes to the kept button's middle; then the
   // scale is held (K held, R1836), or set so the buttons next to home are as wide as the step just taken, H·tan(π/n) =
@@ -215,7 +218,7 @@ canvas.trace { height: 160px; cursor: default; touch-action: auto; }
   var mv = document.getElementById('mv'), mvt = document.getElementById('mvt');
   var MOVES = ['held', 'step', 'handover'], MV = { move: 'step', x: 0, c: 0, H: 1, lo: -Math.PI / 2, hi: Math.PI / 2, j: null, trace: [], timer: null, seed: 7 };
   function rnd() { MV.seed = (MV.seed * 16807) % 2147483647; return MV.seed / 2147483647; }
-  function nOf() { return Kof(mv.getBoundingClientRect().width) + 1; }
+  function nOf() { return Kof(mv.getBoundingClientRect().width); }   // the bars are even since R1944
   function movesReset(x) { MV.x = x === undefined ? Math.tan(Math.PI * (rnd() - 0.5)) * 3 : x; MV.c = 0; MV.H = 1;
     MV.lo = -Math.PI / 2; MV.hi = Math.PI / 2; MV.j = null; MV.trace = []; }
   function movesRead() {
@@ -276,13 +279,16 @@ canvas.trace { height: 160px; cursor: default; touch-action: auto; }
     drawArr();
   });
   hands(rel, function () { c0 = st.c; }, function (x0, x, end) {
-    var G = rel._geo, E = edges(G.K), half = (G.K - 1) / 2, u = clamp((x0 - x) / G.ITEM, -half, half), a = Math.abs(u),
-        i = Math.floor(a), s = i >= half ? E.cen[half] : E.cen[i] + (E.cen[i + 1] - E.cen[i]) * (a - i);
-    var c = c0 + (u < 0 ? -s : s); c = Math.max(0, c); if (!has(Math.round(c))) c = Math.max(0, lastFrom(0, Math.round(c)));
+    var G = rel._geo, E = edges(G.K), half = G.K / 2, u = clamp((x0 - x) / G.ITEM, -(half - 1), half - 1), a = Math.abs(u),
+        i = Math.floor(a), s = i >= half - 1 ? E.ed[half - 1] : E.ed[i] + (E.ed[i + 1] - E.ed[i]) * (a - i);
+    var c = c0 + (u < 0 ? -1 : 1) * st.H * s; c = Math.max(0, c); if (!has(Math.round(c))) c = Math.max(0, lastFrom(0, Math.round(c)));
     st.c = end ? Math.round(c) : c; drawRel();
   }, function (x, step) {
-    var G = rel._geo, S = slots(G.K), j = step ? (G.K - 1) / 2 + step : clamp(Math.floor(x / G.ITEM), 0, G.K - 1);
-    if (S[j] && S[j].count) st.c = S[j].rep; drawRel();
+    var G = rel._geo, S = slots(G.K), ci = Math.round(st.c), j;
+    if (step) { for (j = step > 0 ? G.K / 2 : G.K / 2 - 1; j >= 0 && j < G.K; j += step)
+      if (S[j].count && S[j].rep !== ci) { st.c = S[j].rep; break; } }
+    else { j = clamp(Math.floor(x / G.ITEM), 0, G.K - 1); if (S[j] && S[j].count) st.c = S[j].rep; }
+    drawRel();
   });
 
   // ── Controls ──
@@ -295,11 +301,12 @@ canvas.trace { height: 160px; cursor: default; touch-action: auto; }
   }
   var big = function (v) { return v === Infinity ? 'never' : v >= 1e15 ? '10¹⁵' : v >= 1e6 ? '10⁶' : v.toLocaleString('en-US'); };
   var q = new URLSearchParams(location.search);
-  if (q.has('K')) st.K = +q.get('K'); if (q.has('N')) st.N = +q.get('N');
+  if (q.has('K')) st.K = +q.get('K'); if (q.has('N')) st.N = +q.get('N'); if (q.has('H')) st.H = Math.max(1e-6, +q.get('H'));
   if (q.has('end')) st.end = q.get('end') === 'never' ? Infinity : +q.get('end'); if (q.has('c')) st.c = +q.get('c');
   if (has(0) && !has(Math.round(st.c))) st.c = lastFrom(0, Math.round(st.c));
   seg('segK', KS, 'K', function (v) { return v ? String(v) : 'fit'; }, function () {});
   seg('segN', NS, 'N', big, function () { st.f = 0; });
+  seg('segH', HS, 'H', String, function () {});
   seg('segE', ENDS, 'end', big, function () { st.c = Math.min(st.c, st.end === Infinity ? st.c : st.end - 1); });
   MOVES.forEach(function (m) { if (q.get('move') === m) MV.move = m; });
   movesReset(q.has('x') ? +q.get('x') : undefined);
