@@ -1216,6 +1216,11 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/physics-cold-10.md`, `runs/physics-cold/tenth.py` (28 Dec 2026, Tom, asked whether to read it next: "yes"): the
+physics paper's section 8, the qubit to Faraday rotation, read by two Claudes new to it and by the one that keeps the
+paper. 45 repairs listed, with 7 passages drafted, none made yet. The script works the section's identities and the
+readers' points again (numpy and sympy, a second or two), output in `tenth.txt`.*
+
 *The physics paper's §7 repaired (28 Dec 2026, Tom, asked whether to make the 49 repairs: "yes").*
 `papers/reads-and-writes-physics.md`: all 49, the section written through again, with one table of the read's interval
 against the prior's in SPX, GCP and OCB. *Reads and Writes* §16 and essay 42 go with it, and the plans of GCP and HMD

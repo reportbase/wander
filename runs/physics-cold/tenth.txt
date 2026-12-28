@@ -1,0 +1,71 @@
+
+[1] a turn by 360 degrees: of the ray's own angle theta, and of the Bloch point
+  theta + 2pi gives [1. 1.] ; Bloch angle + 2pi gives [-1. -1.]
+
+[2] the weak value: the formula, and its law under an even turn, unweighted and weighted by the chance of success
+  formula off by -2.7755575615628914e-17
+  quartiles about <sz> in V: settings evenly [-1.     0.     1.001] ; over the runs that succeed [-0.443 -0.001  0.441]
+  over the successes: total 1  variance in V^2 1 (the Cauchy has none)
+
+[3] two copies twirled together: over every turn, and over the phase alone
+  24 Cliffords; same overlap, two places: differ after every turn 1.7e-16, after the phase alone 0.544
+
+[4] the read's share at the fitted v 'gives 2.729': S and v come from the same four numbers
+  S = 2.727 ; 2 sqrt2 times the plain mean of the four v's = 2.7270000000000003
+
+[5] a loop's phase, spin 1/2 and spin 1 (a photon's helicity), over the solid angle
+  spin 1/2: phase 1.4442, solid angle 2.8884, phase/solid angle 0.5000 or 1.6753
+  spin 1: phase 2.8884, solid angle 2.8884, phase/solid angle 1.0000 or 1.1753
+
+[6] entanglement 2hv and the Bell maximum along the Schmidt slope: one order, two maps
+  s 0: 2hv 0.000, S_max 2.000, (S_max-2)/(2 sqrt2-2) 0.000
+  s 0.1: 2hv 0.198, S_max 2.039, (S_max-2)/(2 sqrt2-2) 0.047
+  s 0.25: 2hv 0.471, S_max 2.210, (S_max-2)/(2 sqrt2-2) 0.254
+  s 0.5: 2hv 0.800, S_max 2.561, (S_max-2)/(2 sqrt2-2) 0.677
+  s 1: 2hv 1.000, S_max 2.828, (S_max-2)/(2 sqrt2-2) 1.000
+
+[7] a mixture's fringe where the loop encloses a quarter of the sphere
+  r 1: size 1.000, phase -90.0
+  r 0.5: size 0.500, phase -90.0
+  r 0.13: size 0.130, phase -89.99999999999997
+  r 0: size 0.000, phase none
+
+[8] Gleason's theorem and a qubit: a weight on directions that adds to 1 over every pair of ends and is not Born's
+  f(u) + f(-u) = [1. 1. 1. 1. 1.] ; f - Born, largest 0.174
+
+[9] log-odds: the sweep's weight on p, Jeffreys's, and the Bloch sphere's area
+   [3.533949646070574e-17, 0.0] both 0 if the two forms stand (each totals 1 over p)
+
+[10] the gold foil in contrast: amplitude 0.447 of the empty at a = 0.226
+  C/C0 = 0.729 against 2hv = 0.776; P = 0.631; V^2+P^2 = 0.930; the chopper's, a = 0.242: 0.526
+
+[11] single photons: the bound from the counts
+   0.9972709193745455
+   0.9999908807692927
+
+[12] CHSH at 0, 1 | 2/5, -2/5 and at sqrt2 - 1
+   82/29
+   2*sqrt(2)
+
+[13] which law on p: the even turn of the amplitudes, and of the parts themselves
+  amplitudes even in their angle: KS to Jeffreys's 0.0009; parts even in theirs: KS to dp/(p^2+(1-p)^2) 0.0016, to Jeffreys's 0.142
+  half the angle or the whole, an even turn is one law; the parts' slope (1-p)/p is the square of the amplitudes' slope
+
+[14] a state written over the measurement's two ends, or over its own
+  over u: 0.684137 = tan(half the angle between) 0.684137 ; over n itself: 0.0
+
+[15] random orientations: the mean polarization against sqrt(8/(3 pi N))
+  N 1: mean 1.0000, spread 0.0000, formula 0.9213
+  N 2: mean 0.6653, spread 0.2361, formula 0.6515
+  N 5: mean 0.4160, spread 0.1640, formula 0.4120
+  N 100: mean 0.0920, spread 0.0386, formula 0.0921
+
+[16] a state moving by itself does not keep the phase held
+  t 0.2: |slope| 0.142, phase -81.8
+  t 0.6: |slope| 0.435, phase -64.2
+  t 1.0: |slope| 0.740, phase -42.2
+  t 1.4: |slope| 0.972, phase -13.7
+
+[17] source 1315-46's slip across the band's gap, by the two values its rotation measure can have
+  gap 0.0214 m^2; at -710.62 the angle turns -4.84 half turns, unwrapped -0.45: short by 4.39
+  gap 0.0214 m^2; at -648.69 the angle turns -4.42 half turns, unwrapped -0.45: short by 3.97
