@@ -159,6 +159,19 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`tree-sights.html`, how far off a tree is (28 Dec 2026, Tom, asked whether to build the page about how far off a tree
+is, sighted from two places: "yes").* `plans/claim-demos.md`, section 39; §9's "Parallax: the pivot moved" (C9.2) and
+"The room, without a ruler". `parallax.html` has the same law with stars and standpoints; this one is a path, a tree and
+a walk, and can be broken. From straight above: a tree, two places on a path, the two lines sighted with their slip (a
+bell of 2 degrees each), the paces walked, and a dot where the lines of each of 200 tries cross. Under it all that is
+kept, the two ways it lay and the paces, and the distance they make in the same paces, the miss green; every place for
+the tree in bands of the miss, with the half ring where the lines cross square; and the miss as a share of the distance
+against how far apart the places are, both by doublings. The second look from along the path, from the same spot, or
+with the paces not counted. `?apart=` close, best, far; `?second=` along, same, uncounted; `?x=`, `?d=` the tree,
+`?from=`, `?to=` the two places, in paces along a path of 48; `?slip=` degrees; `?seed=`; `?go=0`. `window.__sights`
+(`state`, `run`, `law`, `middling`, `draw`, `play`, `set`, `R`, `been`). Its check is `runs/two-sights/tree.py`. No text
+on it.
+
 *`running-guess.html`, a running guess (27 Dec 2026, Tom, asked whether to build a page about keeping one running guess
 in place of the whole list: "yes, build the guess page").* `plans/claim-demos.md`, section 38; §15a's "A body that
 grows" (C5.83, R1899). A stick along a rule; each look at its end is jolted by a bell of one unit and tells only whether

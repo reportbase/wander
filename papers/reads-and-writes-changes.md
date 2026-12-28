@@ -2346,6 +2346,11 @@ from eight knocks off the list is much the closer after a thousand looks. C5.83 
 one-line mend: "yes"). It asked what holds K where it is, and §15a has a case: a home in a row of like hollows. The
 cell now says so, and that for the fitted step nothing is seen. No premise is moved.*
 
+*28 December 2026: `tree-sights.html` for §9's "Parallax: the pivot moved", C9.2 (Tom, asked whether to build the page
+about how far off a tree is, sighted from two places: "yes"). §9 gains a paragraph with the case in paces: the two
+places best twice as far apart as the tree is off, and no distance from one spot, nor with the walk not counted. C9.2
+says the first of these and has one more check, `runs/two-sights/tree.py`. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
