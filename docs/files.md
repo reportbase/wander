@@ -1216,6 +1216,10 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*That the numbers agree is a result (28 Dec 2026, Tom: "yes, record the ruling and put it in the physics paper";
+R1928).* `papers/reads-and-writes-physics.md` §13.1: a passage after "Why they agree, and why they part", and the kind
+of seam called Number (#) reworded: a mismatch questions the method first.
+
 *The physics paper's §9 repaired (28 Dec 2026, Tom, asked whether to make the 45 repairs: "yes, make the 45 repairs").*
 `papers/reads-and-writes-physics.md`: all 45, the section under four headings (9.1 two channels, 9.2 pairs that turn and
 skies, 9.3 a read in slots, 9.4 the cycle in a loop). *Reads and Writes* §12 and C12.2 go with it, and the plan of BTL's

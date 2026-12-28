@@ -2693,3 +2693,7 @@ lean is not shown to be the instrument's; that the slopes' law follows once a pa
 shuffle is what the run adds. Told now: the killed predictions of LGO, KDT's first run, SMN, ISO, PQU, BXP, BIT, CBU and
 BTL's runs 1, 3 and 5. §13.3's line on the cap and "Code and data" are in step, and 19 references are added. No run's
 verdict is changed.*
+
+*28 December 2026: that the two vantages' numbers agree is a result, and a different number for the same question puts
+the method in question first (Tom: "yes, record the ruling and put it in the physics paper"; R1928). §13.1 has a passage
+on it, and its third kind of seam is reworded. No figure is changed.*

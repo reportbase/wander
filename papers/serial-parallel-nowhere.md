@@ -10645,6 +10645,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1928** (28 Dec 2026; Tom: "not finding a new number in itself is a result, finding a different number from the two
+  vantages would itself put in question the methodology."; of the wording offered: "yes, record the ruling and put it
+  in the physics paper"). **That the two vantages give the same number is a result: it is the check that the method
+  keeps the physics it started from. A different number for the same question, from the same premises, would put the
+  method in question first, and not the physics. Where they differ because they ask different things, say what each
+  asks. Agreement is never evidence about the world.** On R1652. Refines R1710, whose "need not agree" is of vantages
+  that ask different things; R1598 and R1606, by which a difference in a number is new only when foretold and searched
+  for: before that the method is checked, for a slip, for a premise used on one route alone, or for a fault in the
+  reformulation. Kind # of the physics paper's seams (R1612) is reworded with it, and is still empty. No premise moves;
+  no new number.
 - **R1927** (28 Dec 2026; Tom: "the registered prediction is just a numerical coincidence that we wanted to watch as
   better data was coming soon. it has nothing to do with the read write cycle"; then, offered a rewording in both
   papers: "give the prediction it's own paper and pull it out of the read write paper"). **Ω_m = 1/π is a numerical
@@ -14721,6 +14731,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **R1928 recorded and put in the physics paper** (28 Dec 2026; Tom: "yes, record the ruling and put it in the physics
+  paper"). *Reads and Writes in Physics* §13.1: a passage, "That the numbers agree is a result", and the third kind of
+  seam, a different number for the same question, now puts the method in question before it can be called new. No
+  figure changes.
 - **The physics paper's §9 repaired** (28 Dec 2026; Tom, asked whether to make the 45 repairs: "yes, make the 45
   repairs"; `plans/physics-cold-11.md`, "What was done"; no ruling). *Reads and Writes in Physics*, all 45, the section
   written through again under four headings. Two channels of equal spread give the turn's numbers where each is close
