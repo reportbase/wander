@@ -4488,6 +4488,14 @@ turning a quarter turn, so that they always cross ahead, the tail is 1/d³ and t
 `papers/parallax.md` §5¾; `runs/part-2-cold/check.py`). A turn moves no pivot; a walk does, and that is the write
 (R1595, R1426).
 
+*How far off a tree is* does it on a path (`tree-sights.html`, `runs/two-sights/tree.py`). A tree is sighted from two
+places, each sighting slipping by a bell of two degrees, and the paces between are counted. Least is with the places
+twice as far apart as the tree is off: the middling miss is then one part in 30 of the distance. An eighth of that
+apart, or eight times it, makes the miss about four times as much, and half or twice only a quarter more. The second
+sighting taken from the same spot gives no distance at all. With the paces not counted the two give none either, only
+the shape of the triangle: every tree along the first line fits, each with its own walk (exact). The distance had is in
+paces, an extent.
+
 Moving toward a thing gives its time to contact τ, read with no distance (Lee 1976), τ̇ ≥ −½ for a stop. Holding such a
 ratio constant is enough to arrive (Srinivasan et al. 2000; Baird et al. 2013). Walked at an even stride from x₀ corners
 out to the foot, the landing point (§7) falls about 2/x₀ short of a half circle. The strides from the corner to the foot
@@ -7484,8 +7492,9 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html` for §5; `any-centre.html` for §3;
-`plank.html` and `plate.html` for §5a; `coin-photo.html` for §9; `book-turns.html`, `globe-dots.html` and
-`find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html` for §15a; `two-dials.html` for §15b.
+`plank.html` and `plate.html` for §5a; `tree-sights.html` and `coin-photo.html` for §9; `book-turns.html`,
+`globe-dots.html` and `find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html` for §15a;
+`two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

@@ -2346,6 +2346,11 @@ from eight knocks off the list is much the closer after a thousand looks. C5.83 
 one-line mend: "yes"). It asked what holds K where it is, and §15a has a case: a home in a row of like hollows. The
 cell now says so, and that for the fitted step nothing is seen. No premise is moved.*
 
+*28 December 2026: `tree-sights.html` for §9's "Parallax: the pivot moved", C9.2 (Tom, asked whether to build the page
+about how far off a tree is, sighted from two places: "yes"). §9 gains a paragraph with the case in paces: the two
+places best twice as far apart as the tree is off, and no distance from one spot, nor with the walk not counted. C9.2
+says the first of these and has one more check, `runs/two-sights/tree.py`. No ruling is made and no premise is moved.*
+
 *28 December 2026: three figures in §16 (Tom, of the physics paper's §7, asked whether to make the 49 repairs: "yes";
 `plans/physics-cold-9.md`). GCP's far clusters are 26 and not 27. The prior's 7% and 79% were of unlike errors; at
 fractional errors of 2 to 5 it holds 29% and 74%. And the inverse-variance mean of the values of H₀, 66.4, is with one

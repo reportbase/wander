@@ -1,0 +1,17 @@
+the two looks as slopes, 3 and 6 give the distance as a share of the walk: 2.0
+straight out from the middle, the least miss is with the places 2.0000 times the distance apart: 0.03330 of it, or 1 part in 30.0
+places apart / distance   the law, best = 1   (k + 1/k)/2   400,000 tries, best = 1
+       0.125              8.0312          8.0312             7.669
+       0.250              4.0625          4.0625             4.029
+       0.500              2.1250          2.1250             2.127
+       1.000              1.2500          1.2500             1.255
+       2.000              1.0000          1.0000             1.005
+       4.000              1.2500          1.2500             1.261
+       8.000              2.1250          2.1250             2.174
+      16.000              4.0625          4.0625             4.352
+      32.000              8.0312          8.0312             9.588
+the page's three, the tree 6 paces off, the miss in paces: 1.5 apart 0.80, 12 apart 0.20, 44 apart 0.40
+every place for the tree, 12 paces walked: the least miss with it 0.000 to the side and 6.000 off, 1.0000 of the best
+off to one side it is never less than straight out with the same walk and distance: True
+round the circle on the walk, where the looks cross square, best = 1: 1.000, 1.291, 2.646, 8.083
+nothing walked: the looks differ by the slips alone, and cross where one stands. The walk not counted: twice the walk, twice the distance, the looks the same: True
