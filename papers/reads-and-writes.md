@@ -2532,6 +2532,26 @@ browse a relation space, but you do it with cauchy not arctan."; asked whether t
 record"): the arctangent browses an array of N, which is the N relation space with its modifications; what classical
 says of the two stays correct. Never say they are one function, nor that the read takes an arctangent.
 
+*Rebuilt, or already built* (R1952; Tom: "with cautchy, the relation space continuously rebuilds around the  nexus.
+there is no rebuilding of relational space with arctan, that space has all ready been built, you just browse a pre
+built structure."). This is where the two part. With the Cauchy nothing stands ready. A home is all it takes: from it
+the whole is laid out anew, home to the horizon, its nexus one thumb off and coming with it (R1894), the K edges the
+same numbers from every home. Nothing is brought over from the last home. When home moves, every thing's ratio to it
+changes, none is left as it was, and how any two things stand to each other stays (exact). So no thing has an address
+of its own, only how it stands from here.
+
+With the arctangent the structure is there before anyone looks. Every item has its turn, given out once from N and the
+whole round, and browsing only brings another part of it under the middle of the bar. No item's number changes, and
+there is no nexus that the rest is laid about. That is why it needs N and π and the Cauchy needs neither: a thing
+built beforehand has to be built whole. One item more in the list, and every turn but the first has to be given out
+again.
+
+*Rebuilt* is said of how everything stands from home, at each read, and home can be anywhere, with no steps between
+homes. The relation space is not made or changed by it: it is every way a and b stand, given whole (R1643). Between
+reads nothing is laid out (R1620). And classical arithmetic gets the same ratios from a table of turns by taking one
+from another, so this is a difference in what is needed and what is kept, and not in a number
+(`runs/rebuilt/check.py`).
+
 *The buttons' heights* (R1941; Tom: "in our toolbars, the button widths are the same, and around 40 buttons, the fish
 eye distortion is to small to notice."; "to be accurate, the toolbar buttons would need to vary in height not width. but
 we clip the buttons height to equal it's width, but this is just a physical space concern."; asked whether to rule and

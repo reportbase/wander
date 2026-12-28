@@ -2646,6 +2646,10 @@ R1951); "each lets a relation space be browsed" becomes "each is for browsing"; 
 reworded. First merged as R1950, a number another session had taken the same hour; renumbered. The first page is as it
 was.*
 
+*28 December 2026, rebuilt or already built: §4 has a passage of that name after "Alike in purpose" (Tom: "with
+cautchy, the relation space continuously rebuilds around the  nexus.  there is no rebuilding of relational space with
+arctan, that space has all ready been built, you just browse a pre built structure." R1952). C4.53 added.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
