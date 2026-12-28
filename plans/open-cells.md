@@ -64,6 +64,8 @@ held in one of a row of like hollows goes on by one place when the thing has gon
 reads* and not by this row's fitted step, so the cell would say "for the fitted step, nothing seen". A mend of one
 line.
 
+(Made 28 December 2026; Tom: "yes".)
+
 ## Not now
 
 *Moves that keep the weight alone* asks whether some other plane of reads would do if nothing were said of what lies
