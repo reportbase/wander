@@ -5085,6 +5085,11 @@ with meetings the difference goes on growing. A third thing says more. From ten 
 two of three things can be even and not all three at once, a a b a b c a a b c for one. But what is told is always
 evenness against another, and never whether all are uneven alike (R1788).
 
+*Two taps* shows it (`two-taps.html`, `runs/two-taps/taps.py`). Two taps drip, and only whose drip came next is kept. Of
+the 4,096 orders of twelve drips, two even taps can leave 224. A tap that drips by chance beside an even one is told by
+the eighth drip half of the time, and by the fifteenth nine times in ten. Two taps that slow down together leave the
+very order two even ones would, and are never told.
+
 So the first of a tick's two declarations holds of a part that comes back, and nearly of a great many meetings, and
 not of a cycle's acts as such. The pieces are classical (the orders are the balanced words, Morse and Hedlund 1940);
 the reading was not searched for. **Checked** (`runs/even-acts/check.py`).
@@ -7618,8 +7623,8 @@ for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` 
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` for §5;
 `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
 `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
-`globe-dots.html`, `sparks.html` and `find-star.html` for §10; `tune-by-order.html` and `round-a-pole.html` for §11;
-`running-guess.html` for §15a; `two-dials.html` for §15b.
+`globe-dots.html`, `sparks.html` and `find-star.html` for §10; `tune-by-order.html`, `two-taps.html` and
+`round-a-pole.html` for §11; `running-guess.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

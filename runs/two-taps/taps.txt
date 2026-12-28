@@ -1,0 +1,9 @@
+ 4 drips:   16 orders,  14 two even taps can leave, the same as by the stretches: True
+ 6 drips:   64 orders,  36 two even taps can leave, the same as by the stretches: True
+ 8 drips:  256 orders,  76 two even taps can leave, the same as by the stretches: True
+10 drips: 1024 orders, 136 two even taps can leave, the same as by the stretches: True
+12 drips: 4096 orders, 224 two even taps can leave, the same as by the stretches: True
+one by chance: told by drip 8 in half of 1,000, by 15 in nine of ten, by 21 in 99 of 100
+both by chance: told by drip 8 in half of 1,000, by 14 in nine of ten, by 19 in 99 of 100
+two even taps: never told in 200 of 200, 120 drips each
+one drip of 40 called the other's: told in 0.989 of 2000
