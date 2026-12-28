@@ -2399,6 +2399,11 @@ repairs: "yes, make the 45 repairs"; `plans/physics-cold-10.md`). Leek et al.'s 
 slope 1.013 ± 0.003 on axes good to about 1%, and not for the share as such; and a killed prediction of the Faraday run
 is told. C13.3's row goes with it. No verdict changes.*
 
+*28 December 2026: Ω_m = 1/π is out of the paper (Tom: "give the prediction it's own paper and pull it out of the read
+write paper"; R1927). It is a numerical coincidence being watched and no part of the read–write cycle, and has a paper
+of its own, `papers/matter-fraction.md`. The Opening, §16 and the Closing no longer name it, nor does the state page;
+claims row CL.2 is dropped and its number is not used again. No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -2664,3 +2669,8 @@ from other runs than the fringes; that the neutrons' figure is from slides, the 
 for the Bloch angle, w for a Bell test's visibility. Born's weight as the heat at one slope is told once and pointed to,
 and the lines on general relativity are left to §13. §11's line on Leek et al. and "Code and data" are in step, and one
 reference is added. No run's verdict is changed.*
+
+*28 December 2026: Ω_m = 1/π is out of the paper (Tom: "give the prediction it's own paper and pull it out of the read
+write paper"; R1927). Its entry in §12.2, its line in the opening, its line in "Code and data" and the two references
+only it used, DESI's and Planck's, are in `papers/matter-fraction.md`, a paper of its own. It is a numerical coincidence
+being watched, and nothing here rests on it.*

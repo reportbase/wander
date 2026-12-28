@@ -308,7 +308,7 @@ claim of the cycle checked so far is an identity of its construction, a reproduc
 laboratory's own theory betters. So it stands as a complete π-free reformulation, adequate wherever it has been taken,
 that as stated predicts nothing of its own. It would predict something once a thing's K is named before its data by two
 routes physics does not already tie and whose tie hangs on no criterion (§4, §5, §16; R1698, R1802, R1805). It has no
-tick to tie to anything (§4; R1877). The one physical prediction registered, in the Closing, is not the cycle's.
+tick to tie to anything (§4; R1877).
 
 ---
 
@@ -7393,9 +7393,8 @@ The one claim the classical account does not make is a physical K, a free number
 none (§4; R1877), and measured orbits bound any that is put in (§15; TCK).
 
 So the read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated
-predicts nothing of its own. Two numbers named elsewhere are not the cycle's: ACT's K, 4.807·N for its first layout
-(§13), was worked out ahead from the classical pull of a row of rods, so the classical account gives it too, and
-Ω_m = 1/π is a registered prediction whose derivation is not accepted (the closing).
+predicts nothing of its own. One number named elsewhere is not the cycle's: ACT's K, 4.807·N for its first layout (§13),
+was worked out ahead from the classical pull of a row of rods, so the classical account gives it too.
 
 It becomes testable when a thing's K is named before its data by two routes physics does not already tie and whose tie
 hangs on no criterion (R1802, R1805); ACT's K, named ahead, shows that naming ahead is not enough.
@@ -7429,13 +7428,8 @@ size known. The level sets the unit, for reading other things against a and b (R
 space and the physical world meet (R1765). Driving to level is not ours, but the assembly was not found, on a thin
 search. Neither the chain nor the mechanism gives a new number (R1698).
 
-**One prediction, and small results.** One physical prediction is registered, Ω_m = 1/π, its derivation not accepted:
-0.3183 against Planck's 0.3153 ± 0.0073 (0.4σ) and DESI DR2's 0.2975 ± 0.0086 (2.4σ below). Against DESI and the CMB
-together, 0.3027 ± 0.0036 in flat ΛCDM, it is 4.3σ off. It is to be killed if more than 3σ off on DESI's five-year data
-with Euclid and Roman, and today's best combination is already past that (physics §12.2).
-
-Small results not found in print, each from one snippet-depth search and so unconfirmed: the K, in proportion to N, at
-which a row of N rods, seen end on, parts from its smear, 4.807·N for the layout tried first (ACT); that a source's
+**Small results,** not found in print, each from one snippet-depth search and so unconfirmed: the K, in proportion to N,
+at which a row of N rods, seen end on, parts from its smear, 4.807·N for the layout tried first (ACT); that a source's
 light pairs at two distances where the law of ln ρ is symmetric about ln c, ρ its outline's distance from the foot (PRX,
 §13); the linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS); the orbit as a wrapped-Cauchy stage
 times the payload r/a (ORB); the Cauchy as the only law on slopes unchanged by tangent addition of one fixed rational

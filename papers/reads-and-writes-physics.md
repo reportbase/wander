@@ -6,8 +6,7 @@
 
 *What is new (R1530, R1612): nothing in physics. The paper takes known results and says of each which parts one
 standpoint can read and which need an amount carried in. What is ours is that sorting, and §13's account of where the
-two vantages part. One prediction is on record, Ω_m = 1/π (§12.2). Its derivation is not accepted, and today's best data
-put it 4.3 of their errors off, past the 3 at which it is given up.*
+two vantages part.*
 
 *Letters and words. The geometry is* Reads and Writes*'s (`papers/reads-and-writes.md`), and where the two differ that
 paper stands. This one keeps the older letters and words (R1720, R1725, R1726). h and v are that paper's a and b, two
@@ -2893,17 +2892,6 @@ It changes no physics. It sorts, and the sort gives four working rules.
 
 ### 12.2 Open
 
-- **A registered prediction: Ω_m = 1/π.** An older draft (23 September 2026) predicted the matter fraction
-  Ω_m = 1/π = 0.3183, with Ω_Λ = 1 − 1/π and w = −1, and through Friedmann's equations z_eq = (π − 1)^(1/3) − 1 = 0.2890
-  and z_acc = (2(π − 1))^(1/3) − 1 = 0.6240. Its derivation is not accepted here: it multiplies 2/π and ½, the mean
-  projection of a uniform direction in two dimensions and in three, as if they were filters in sequence, and the sort
-  above would place both with the dual hemispherical vantage. But the numbers were written down before the next surveys report, so they
-  are a fair test whatever their origin. Planck 2018 gives Ω_m = 0.3153 ± 0.0073 (Planck Collaboration 2020), 0.4σ from
-  1/π; DESI's second data release's BAO alone gives 0.2975 ± 0.0086, 2.4σ below, and with
-  the CMB, in flat ΛCDM as the prediction has it, 0.3027 ± 0.0036, 4.3σ below (DESI Collaboration 2025). DESI's BAO and
-  the CMB are 2.3σ apart in that model. The test set is DESI's five-year BAO with Euclid (2027) and Roman's and Rubin's
-  supernovae and growth (2027–2028): if the best combination sits more than 3σ from 1/π, the number is killed. By
-  today's best combination it is already past that line (`papers/physics.md` §5.1).
 - **The contrast against the slits' shares.** A double slit with one slit partly covered, recorded photon by photon with
   the shares measured, should lose contrast as sech of the logarithm of the amplitudes' ratio, the same at k and 1/k. The
   duality relation is long tested; what would be the sort's is reading it as a ratio.
@@ -4137,7 +4125,6 @@ record. By section:
 - §10: pool from inside, `plans/pol-plan.md`, `plans/por-plan.md`; the engines' tower, `plans/pex-plan.md`, `plans/pta-plan.md`,
   `plans/mja-plan.md`, the engine `pool-engine.js`; cooling, `plans/mrb-plan.md`; the face from home, `plans/cfh-plan.md`.
 - §11: seeds, `plans/tcf-plan.md`, `runs/tcf/`; relief, `plans/ref-plan.md`.
-- §12: D6, `papers/physics.md` §5.1 and `papers/archive/d6-dark-energy.md`.
 
 Each dataset's source, licence and checksum are in its plan; large data are not committed. The working record of all of
 it is `papers/physics.md`.
@@ -4325,9 +4312,6 @@ Delmerico, J., Cieslewski, T., Rebecq, H., Faessler, M. and Scaramuzza, D. (2019
 Delsarte, P., Goethals, J. M. and Seidel, J. J. (1977). Spherical codes and designs. *Geometriae Dedicata* 6, 363–388.
 
 Deser, S. (1970). Self-interaction and gauge invariance. *General Relativity and Gravitation* 1, 9–18.
-
-DESI Collaboration (2025). DESI DR2 results II: measurements of baryon acoustic oscillations and cosmological
-constraints. arXiv:2503.14738. (The table of results and the sections on flat ΛCDM and dark energy opened.)
 
 Dirac, P. A. M. (1949). Forms of relativistic dynamics. *Reviews of Modern Physics* 21, 392–399.
 
@@ -4664,8 +4648,6 @@ Penrose, R. (1959). The apparent shape of a relativistically moving sphere. *Pro
 Society* 55, 137.
 
 Penrose, R. and Rindler, W. (1984). *Spinors and Space-Time*, Volume 1. Cambridge University Press.
-
-Planck Collaboration (2020). Planck 2018 results VI: cosmological parameters. *Astronomy and Astrophysics* 641, A6.
 
 Poisson, S. D. (1824). Sur la probabilité des résultats moyens des observations. *Connaissance des Temps* for 1827,
 273–302. (Cited through Stigler 1974; not opened.)
