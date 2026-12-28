@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A lamp and a long road</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 3, "Calibrated against
+   the map", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#road, #clicks, #heights { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; touch-action: pan-y; cursor: ew-resize; } #road { touch-action: none; cursor: grab; } #road:focus:not(:focus-visible) { outline: none; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A lamp and a long road</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegK">Clicks, down to level</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="4">4</button><button type="button" data-v="8">8</button><button type="button" data-v="16">16</button><button type="button" data-v="32">32</button><button type="button" data-v="64">64</button><button type="button" data-v="128">128</button></div></div>
+      <div class="ctl"><span id="lsegB">Even</span><div class="seg" id="segB" role="group" aria-labelledby="lsegB"><button type="button" data-v="clicks">Clicks</button><button type="button" data-v="patches">Patches of road</button></div></div>
+      <div class="ctl"><span id="lo">The parcel</span><div class="seg" role="group" aria-labelledby="lo"><button type="button" id="bOut">Go out</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="road" tabindex="0" role="group" aria-label="A lamp on a post beside a long road, tipped by clicks from straight down to level, and the patch of road each click lights. Green is the click that lights the parcel, and its patch is all that is told of where the parcel lies. Under it the post is laid down, to set the patch against. Gold is one post out. Drag the parcel, or the lamp up and down; or the arrow keys."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="clicks" viewBox="0 0 360 300" role="group" aria-label="How many clicks it takes to say where a parcel lies to within one post. Across, how many posts out it is, each column twice as far as the last; up, how many times the clicks are doubled, a block each. The broken line is the clicks this lamp has, and green is what it lacks. Press or drag to put the parcel there."></svg></div>
+    <div class="figure"><svg id="heights" viewBox="0 0 360 300" role="group" aria-label="The parcel left where it is, and every height of post, short at the left and tall at the right: how long the patch is that it lies in. It is least with the post as tall as the parcel is far. Press or drag to set the post."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A LAMP AND A LONG ROAD (28 Dec 2026, Tom, after the arrow page: "build the next demo"; plans/claim-demos.md, section 43).
+  // The paper's section 3, "Calibrated against the map" and "Where the slots fall" (C3.32, C3.28; R1629, R1659), and section 9, "Extents by degrees" (C9.3); runs/lamp-post/lamp.py.
+  //
+  // A lamp on a post is tipped from straight down to level by K even clicks. A parcel lies on the road, and all that is kept is the click that lights it. How closely does that say where it is?
+  // Each click lights a patch of road, short at the post and long far out, and the last has no far end: K clicks hold the whole road, however long.
+  // To say where a thing lies to within one post, d posts out, takes (pi/2)(1 + d^2) clicks, so twice as far takes about four times as many, two more doublings.
+  // For a thing that stays put, the patch is shortest from a post as tall as the thing is far, and grows by (h + 1/h)/2 off it, either way.
+  // Taken away: the even clicks. Cut the road into even patches instead and every one is as long, but the road has to have an end, and past it nothing is lit, at any K.
+  // Put in: the post, whose height is an amount beside the road and the only measure here, and a sharp answer. Every place on the road is alike to the road: the swelling is the clicks'.
+  // A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), one = (k, d, L) => L.includes(q.get(k)) ? q.get(k) : d, num = (k, d, a, b) => { const v = parseFloat(q.get(k)); return Number.isFinite(v) ? clamp(v, a, b) : d; };
+  const FAR = 10, END = 6, LOW = .4, TALL = 3; // the road drawn, where the cut road ends, and the post's least and most
+  const state = { K: +one('K', '16', ['4', '8', '16', '32', '64', '128']), by: one('by', 'clicks', ['clicks', 'patches']), h: num('post', 1.25, LOW, TALL), d: num('d', 5, .02, FAR), shown: 1, going: false };
+  const even = () => state.by === 'patches', here = () => state.d * state.shown;
+  // the patch the parcel at d lies in, near end and far, along the road; null past the end of a road cut evenly
+  function patch(d = here(), K = state.K, h = state.h) { if (even()) { if (d >= END) return null; const j = Math.floor(d / END * K); return [j * END / K, (j + 1) * END / K, j]; } const j = Math.min(K - 1, Math.floor(2 * K * Math.atan2(d, h) / Math.PI + 1e-12)), e = i => i >= K ? Infinity : h * Math.tan(i * Math.PI / (2 * K)); return [e(j), e(j + 1), j]; }
+  const need = x => even() ? (x * state.h < END ? END / state.h : Infinity) : Math.PI / 2 * (1 + x * x); // the clicks that place a thing x posts out to within a post
+  const wide = el => Math.max(300, Math.min(832, el.clientWidth || 832)); let view, colAt, dipAt;
+  function road() {
+    const el = $('road'), w = wide(el), m = 22, u = (w - m) / (FAR + .35), gy = Math.round(TALL * u + 34), H = gy + 62; view = { w, m, u, gy, H }; el.setAttribute('viewBox', `0 0 ${w} ${H}`); const X = d => m + d * u, T = [m, gy - state.h * u], P = patch(), d = here(), K = state.K; let s = `<rect x="0" y="${gy}" width="${w}" height="${H - gy}" fill="${css('line')}" opacity="0.28"/>`;
+    // the clicks: a line from the lamp to each patch's end, the patches light and dark in turn along the road
+    const ends = []; for (let j = 0; j <= K; j++) ends.push(even() ? j * END / K : j >= K ? Infinity : state.h * Math.tan(j * Math.PI / (2 * K))); const ray = e => { if (e === Infinity) return [w, T[1]]; const x = X(e); if (x <= w) return [x, gy]; const t = (w - m) / (x - m); return [w, T[1] + (gy - T[1]) * t]; };
+    for (let j = 0; j < K; j++) { const a = ends[j], b = Math.min(ends[j + 1], (w - m) / u); if (a < (w - m) / u && j % 2 === 0) s += `<rect x="${f(X(a))}" y="${gy}" width="${f((b - a) * u)}" height="10" fill="${css('fg')}" opacity="0.5"/>`; } for (let j = 1; j <= (even() ? K : K - 1); j++) { const r = ray(ends[j]); s += `<line x1="${T[0]}" y1="${f(T[1])}" x2="${f(r[0])}" y2="${f(r[1])}" stroke="${css('line')}" stroke-width="${K > 32 ? .8 : 1.3}"/>`; }
+    if (P) { const a = ray(P[0]), b = ray(P[1]), L = [T, a]; if (a[1] >= gy - .01 && b[0] >= w - .01) L.push([w, gy]); L.push(b); s += `<path d="M${L.map(p => f(p[0]) + ',' + f(p[1])).join('L')}z" fill="${css('over')}" fill-opacity="0.26"/><rect x="${f(X(P[0]))}" y="${gy}" width="${f(Math.max(2, Math.min(w, P[1] === Infinity ? w : X(P[1])) - X(P[0])))}" height="10" fill="${css('over')}"/>`; }
+    if (!even()) s += `<path d="M${f(X(state.h))},${gy + 13}l-6,10h12z" fill="#e8a500"/>`; else s += `<path d="M${f(X(END))},${gy - 26}V${gy + 24}" stroke="${css('fg')}" stroke-width="4" stroke-linecap="round"/>`;
+    // the post laid down beside the parcel, to set the patch against
+    const c = P ? (P[1] === Infinity ? P[0] + state.h / 2 : (P[0] + P[1]) / 2) : d, x0 = clamp(X(c) - state.h * u / 2, 6, w - 6 - state.h * u); s += `<path d="M${f(x0)},${gy + 40}h${f(state.h * u)}M${f(x0)},${gy + 34}v12M${f(x0 + state.h * u)},${gy + 34}v12" stroke="${css('fg')}" stroke-width="4" stroke-linecap="round" fill="none"/>`;
+    s += `<path d="M${T[0]},${gy}V${f(T[1])}" stroke="${css('fg')}" stroke-width="5" stroke-linecap="round"/><circle cx="${T[0]}" cy="${f(T[1])}" r="9" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="4"/>`; const x = X(d); s += `<rect x="${f(x - 9)}" y="${gy - 18}" width="18" height="18" rx="2" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2.5"/><path d="M${f(x)},${gy - 18}v18M${f(x - 9)},${gy - 11}h18" stroke="${css('fg')}" stroke-width="1.5"/>`; el.innerHTML = s;
+  }
+  // how many clicks, for every way out: across, the posts out, each mark twice the last; up, the doublings of the clicks, a block each. The line is the clicks this lamp has
+  const COLS = [.5, 1, 2, 4, 8, 16], TOP = 9;
+  function clicks() {
+    const el = $('clicks'), w = 360, H = 300, m = 14, base = 280, cw = (w - 2 * m) / COLS.length, bh = 28.5, X = x => m + (Math.log2(x) + 1.5) * cw, Y = k => base - clamp(Math.log2(Math.max(1, k)), 0, TOP + .3) * bh; colAt = { w, m, cw }; let s = `<path d="M6,${base}H${w - 6}" stroke="${css('line')}" stroke-width="2"/>`; const lim = Math.log2(state.K);
+    for (const x of COLS) { const n = need(x), cx = X(x), b = cw * .62; if (n === Infinity) { s += `<rect x="${f(cx - b / 2)}" y="${f(base - TOP * bh)}" width="${f(b)}" height="${f(TOP * bh)}" rx="3" fill="none" stroke="${css('over')}" stroke-width="2" stroke-dasharray="4 6"/>`; continue; } const t = Math.max(.08, Math.log2(n)); for (let i = 0; i < t; i++) { const a = i, c = Math.min(t, i + 1); for (const [lo, hi, col, op] of [[a, Math.min(c, lim), 'fg', .55], [Math.max(a, lim), c, 'over', .85]]) if (hi - lo > .01) s += `<rect x="${f(cx - b / 2)}" y="${f(base - hi * bh + 1)}" width="${f(b)}" height="${f(Math.max(1, (hi - lo) * bh - 2))}" rx="2" fill="${css(col)}" fill-opacity="${op}"/>`; } }
+    let c = ''; for (let i = 0; i <= 90; i++) { const x = 2 ** (-1.4 + 5.8 * i / 90), n = need(x); if (n === Infinity || Math.log2(n) > TOP + .25) break; c += (c ? 'L' : 'M') + f(X(x)) + ',' + f(Y(n)); } s += `<path d="${c}" fill="none" stroke="${css('fg')}" stroke-width="2"/><path d="M6,${f(Y(state.K))}H${w - 6}" stroke="${css('fg')}" stroke-width="2.5" stroke-dasharray="7 5"/>`;
+    const x = clamp(here() / state.h, .36, 22), n = need(x); s += `<circle cx="${f(clamp(X(x), 10, w - 10))}" cy="${f(n === Infinity ? base - TOP * bh : Y(n))}" r="8" fill="${css('panel')}" fill-opacity="0.6" stroke="${css('fg')}" stroke-width="3"/>`; el.innerHTML = s;
+  }
+  // the same parcel from every height of post: how long a patch it lies in, by the clicks this lamp has
+  function heights() {
+    const el = $('heights'), w = 360, H = 300, base = 280, d = here(), a = Math.log(LOW), b = Math.log(TALL), X = h => 18 + (Math.log(h) - a) / (b - a) * (w - 36); dipAt = { a, b, w }; let c = '', s = `<path d="M6,${base}H${w - 6}" stroke="${css('line')}" stroke-width="2"/>`; const wd = h => even() ? (d < END ? END / state.K : NaN) : Math.PI / (2 * state.K) * (h + d * d / h), top = 1.05 * Math.max(wd(LOW), even() ? 2 * END / state.K : wd(TALL)), V = v => base - 262 * v / top;
+    for (let i = 0; i <= 80; i++) { const h = Math.exp(a + (b - a) * i / 80), v = wd(h); if (Number.isFinite(v)) c += (c ? 'L' : 'M') + f(X(h)) + ',' + f(V(v)); } if (c) s += `<path d="${c}L${f(X(TALL))},${base}L${f(X(LOW))},${base}z" fill="${css('over')}" fill-opacity="0.2"/><path d="${c}" fill="none" stroke="${css('over')}" stroke-width="3"/>`; if (!even() && d >= LOW && d <= TALL) s += `<path d="M${f(X(d))},${base + 3}l-6,10h12z" fill="#e8a500"/>`;
+    const v = wd(state.h), y = Number.isFinite(v) ? V(v) : base - 262; if (!Number.isFinite(v)) s += `<rect x="18" y="${base - 262}" width="${w - 36}" height="262" rx="3" fill="none" stroke="${css('over')}" stroke-width="2" stroke-dasharray="4 6"/>`; s += `<path d="M${f(X(state.h))},${base}V${f(y)}" stroke="${css('fg')}" stroke-width="2" stroke-dasharray="4 5"/><circle cx="${f(X(state.h))}" cy="${f(y)}" r="8" fill="${css('panel')}" fill-opacity="0.6" stroke="${css('fg')}" stroke-width="3"/>`; el.innerHTML = s;
+  }
+  function draw() { road(); clicks(); heights(); for (const [id, v] of [['segK', String(state.K)], ['segB', state.by]]) for (const b of $(id).children) if (b.dataset.v) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  // ── the parcel goes out from the post's foot to where it lies ──
+  let raf = 0, was = 0; const go = () => { if (!raf) raf = requestAnimationFrame(tick); }, stop = () => { state.going = false; state.d = Math.max(.02, here()); state.shown = 1; };
+  function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000; was = Math.max(was, t); state.shown = Math.min(1, state.shown + dt / 4); if (state.shown >= 1) state.going = false; draw(); go(); }
+  function play(on = true) { if (on && !calm) { state.shown = .01; state.going = true; was = performance.now(); go(); } else { state.shown = 1; state.going = false; } draw(); }
+  $('segK').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.K = +b.dataset.v; draw(); } }); $('segB').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.by = b.dataset.v; draw(); } }); $('bOut').addEventListener('click', () => { state.d = FAR * .95; play(); });
+  const at = (el, e, w, h) => { const b = el.getBoundingClientRect(); return [(e.clientX - b.left) / b.width * w, (e.clientY - b.top) / b.height * h]; };
+  function hold(el, down, move) { let id = null; el.addEventListener('pointerdown', e => { if (down(e) === false) return; id = e.pointerId; try { el.setPointerCapture(id); } catch (_) {} move(e); e.preventDefault(); }); el.addEventListener('pointermove', e => { if (e.pointerId === id) move(e); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { id = null; }); }
+  // on the road: the lamp up and down its post, or the parcel along the road
+  let what = 'd'; hold($('road'), e => { const p = at($('road'), e, view.w, view.H); what = Math.abs(p[0] - view.m) < 24 && p[1] < view.gy - 22 ? 'h' : 'd'; stop(); }, e => { const p = at($('road'), e, view.w, view.H); if (what === 'h') state.h = clamp((view.gy - p[1]) / view.u, LOW, TALL); else state.d = clamp((p[0] - view.m) / view.u, .02, FAR); draw(); });
+  const out = x => { if (x * state.h > FAR) state.h = Math.max(LOW, FAR / x); state.d = clamp(x * state.h, .02, FAR); }; hold($('clicks'), () => stop(), e => { out(2 ** (clamp((at($('clicks'), e, 360, 300)[0] - colAt.m) / colAt.cw - 1.5, -1.4, 4.4))); draw(); });
+  hold($('heights'), () => stop(), e => { state.h = clamp(Math.exp(dipAt.a + (at($('heights'), e, 360, 300)[0] - 18) / (dipAt.w - 36) * (dipAt.b - dipAt.a)), LOW, TALL); draw(); });
+  $('road').addEventListener('keydown', e => { const k = { ArrowRight: ['d', 1.06], ArrowLeft: ['d', 1 / 1.06], ArrowUp: ['h', 1.06], ArrowDown: ['h', 1 / 1.06] }[e.key]; if (!k) return; e.preventDefault(); stop(); state[k[0]] = k[0] === 'd' ? clamp(state.d * k[1], .02, FAR) : clamp(state.h * k[1], LOW, TALL); draw(); });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__lamp = { state, patch, need, draw, play, END, FAR, get view() { return view; } }; play(q.get('go') !== '0');
+})();
+</script>
+</body>
+</html>

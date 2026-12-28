@@ -2060,6 +2060,14 @@ or a classical theorem, and each has had a first working, in exact fractions or 
   thumbs out to within a thumb takes K = (π/2)(1 + d²) slots, about 2 log₂ d bits. This lands on the step and the reach
   as they are already tied (R1659) and adds only where the unit comes from.
 
+  *A lamp and a long road* shows it (`lamp-post.html`, `runs/lamp-post/lamp.py`). The post is the thumb, its foot home
+  and the level the horizon; the lamp is tipped by K even clicks, and all that is kept of a parcel on the road is the
+  click that lights it. The patch a click lights from e posts out is t(1 + e²)/(1 − e·t) posts wide, t one click's slope
+  (exact), so twice as far takes about four times the clicks, two doublings. The figure is the slot's width at the
+  thing; for the slot it lies in never to be wider takes a little more, 1.24 times as many at 4 posts and 1.06 at 16.
+  Cut the road into even patches instead and distance costs nothing, but the road has to have an end, and past it no K
+  places anything.
+
 **A look and the turn.** One read of K slots holds the whole relation space, home to the horizon, as "Throttled to K",
 above, has it; a look that holds half of it is a drawing's, not the read's (R1813). The page `k-capacity.html` lays the
 relation space as a fixed hemisphere about a pivot and a look as one hemisphere from it. The turn at the pivot, a unit
@@ -7554,9 +7562,9 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
 for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
 `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` for §5;
-`any-centre.html` for §3; `plank.html` and `plate.html` for §5a; `tree-sights.html`, `round-a-shape.html` and
-`coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html` and `find-star.html` for §10;
-`tune-by-order.html` for §11; `running-guess.html` for §15a; `two-dials.html` for §15b.
+`any-centre.html` and `lamp-post.html` for §3; `plank.html` and `plate.html` for §5a; `tree-sights.html`,
+`round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html` and
+`find-star.html` for §10; `tune-by-order.html` for §11; `running-guess.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

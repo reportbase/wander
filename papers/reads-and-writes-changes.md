@@ -2390,6 +2390,10 @@ ruling is made and no premise is moved.*
 *28 December 2026, and after that: the first page's "a finite number K" points to its reason in §2, "Why a read has a
 finite number of places" (Tom, asked whether to add the pointer: "ok"; R1926). Nothing else is changed.*
 
+*28 December 2026, the same day: `lamp-post.html` for §3's "Calibrated against the map", C3.32 (Tom, after the arrow
+page: "build the next demo"). §3 gains a paragraph on a lamp tipped by even clicks, and C3.32 says what its figure is
+the width of and has one more check, `runs/lamp-post/lamp.py`. No ruling is made and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
