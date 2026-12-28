@@ -90,3 +90,8 @@ on every read, with what lies across carried along and places alike weighing ali
 keep a weight take any place to any other. From that every read has its places at every K, and what lies across comes
 out, as the one other place on a read that home marks. So the stage gives every K and picks none. It is one premise
 said two ways, and none is saved. Argued.*
+
+(28 December 2026, Tom: "yes, bring it into line with R1924". Since R1924 "places alike weigh alike" is what weight
+means, so the K places ask for no weight and keep one clause, that their steps take what lies across along. The
+argument is not changed: that clause gives all the turns, and they keep the even weight over all the places of three
+members.)

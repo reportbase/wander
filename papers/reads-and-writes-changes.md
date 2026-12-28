@@ -2351,6 +2351,11 @@ about how far off a tree is, sighted from two places: "yes"). §9 gains a paragr
 places best twice as far apart as the tree is off, and no distance from one spot, nor with the walk not counted. C9.2
 says the first of these and has one more check, `runs/two-sights/tree.py`. No ruling is made and no premise is moved.*
 
+*28 December 2026, the same day: §2, "Why every read has its K places", brought into line with R1924 (Tom: "yes, bring
+it into line with R1924"). It spoke of two clauses of the K places, and one is left. The two ways of saying the
+premise stay the same premise; the K places now ask for no weight, and the weight over all the places of three members
+comes out of them. C2.31, C2.44, C2.45 and the short and full rules of R1904 follow. No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
