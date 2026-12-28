@@ -2663,6 +2663,13 @@ resolution."; R1954): the relation space is the mathematical space of the pair, 
 its own; physical space gives a facing, a size (the thumb's scale) and a resolution (K). C4.52 reworded. §7 "Two points"
 and the other older uses of "points" are not yet changed. The first page is as it was.*
 
+*28 December 2026, late at night: §3's "What a read is" is reworded and "The read in the thumb, the write in its value"
+follows it (Tom: "the read presents the cautchy density, the write lays it's k on top."; "the read has no concept of
+anything, k or N."; R1955): the read presents the Cauchy density in thumbs and has no concept of anything; the write
+lays its K slots on top, in the value physical space gives the thumb; the nexus separates the write's K and is nothing
+to the read; what is kept and its bits are the write's. C3.26 reworded. The first page is as it was, by Tom's word
+("leave the first page"), and so are the older passages that give K to the read, listed on the state page.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

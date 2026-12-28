@@ -198,18 +198,18 @@ Held, not ruled:
    The rest of the list is `plans/section-5-cuts.md`, B2 to B5, C and D.
 6. That the read does no logic and no computation, held (28 Dec 2026; Tom: "the read must have no logic or
    computation."; asked whether to rule and record the wording drafted: "save it for later consideration."). No R number
-   taken. Drafted for §4 after "Where physical space steps in" (R1801): home, the horizon, the nexus and the K places
-   are how a read stands, all at once and at any K, a read of 64 places one act and not six halvings (R1780); any
-   computation or logic is physical space's (Tom, the same evening: "any computation or logic is in physical space.";
-   "yes, fold it into the held draft"): the edges' tangents and square roots, which we work out, we being in physical
-   space; a root of degree k and a k-way choice, the write's (CBU run 6), the write being in lengths; the arctangent's
-   total and π; and every comparison put in, "no wider than the step" (R1862) and "m at least the thing's most move"
-   alike, so that m may stay beside the two shares; that K = 2, 4, 8 … take only square roots is that arithmetic's and
-   gives no K a place in the read (R1801). Never say a read finds, takes, works out, halves, chooses or computes
-   anything, nor that anything worked out, compared or chosen is the relation space's. With it: §15's "a read finds
-   something at every scale" (in "Something to read in every doubling") to "there is something to read at every scale",
-   and rule line 188's "a read … leaves one bit" marked as before rule 76. Not yet searched: wordings that do not begin
-   "a read" or "the read"; and whether every "put in" in the paper names something physical space can give.
+   taken. Drafted for §4 after "Where physical space steps in" (R1801): the density in thumbs is what a read presents,
+   with no concept of anything (R1955), and a write of 64 slots is one act and not six halvings (R1780); any computation
+   or logic is physical space's (Tom, the same evening: "any computation or logic is in physical space."; "yes, fold it
+   into the held draft"): the edges' tangents and square roots, which we work out, we being in physical space; a root of
+   degree k and a k-way choice, the write's (CBU run 6), the write being in lengths; the arctangent's total and π; and
+   every comparison put in, "no wider than the step" (R1862) and "m at least the thing's most move" alike, so that m may
+   stay beside the two shares; that K = 2, 4, 8 … take only square roots is that arithmetic's and gives no K a place in
+   the read (R1801). Never say a read finds, takes, works out, halves, chooses or computes anything, nor that anything
+   worked out, compared or chosen is the relation space's. With it: §15's "a read finds something at every scale" (in
+   "Something to read in every doubling") to "there is something to read at every scale", and rule line 188's "a read …
+   leaves one bit" marked as before rule 76. Not yet searched: wordings that do not begin "a read" or "the read"; and
+   whether every "put in" in the paper names something physical space can give.
 7. The picture put back together, held (28 Dec 2026; Tom, after a chat: "all the pieces are well explored, we are just
    trying to put them back together again"; "hold the picture on the state page"). No R number taken, nothing ruled;
    every piece is classical or on record, and the arrangement is the series'. *Relation space* is how a and b stand: the
@@ -233,6 +233,16 @@ Held, not ruled:
    ruled, not yet settled: the ring passages (R1711, R1736, R1938, R1946, "K more come home") against a read with no
    backside; the two-sided relation-space bar on `two-toolbars.html`; and R1954's "together they are a mathematical
    space" against the relation space being there in physical space, a and b already oriented, with size.
+8. The seam R1955 leaves, held (28 Dec 2026; Tom: "rule and record, leave the first page"). R1955 has the read present
+   the density, with no concept of K, and the write lay K. Left as they are by Tom's word: the first page, whose premise
+   is that every read has its K places (R1830), and the K note (`papers/k-note.pdf`), which is out with a specialist and
+   not to be rewritten; whether its theorem is of the write's K, or still needs K on reads, is not yet known. Still
+   giving K, a bit or a slot to the read, to be reworded one by one: `docs/rules.md` lines 39, 56, 58, 61, 62, 65, 68,
+   69, 72, 74, 76, 79 ("a read has home and what lies across"), 81, 84, 150, 188, 192, 334 and 382 as numbered on 28 Dec
+   before R1955's line; about 49 lines of the paper, among them the section opening of §3 ("what a read is, held in K
+   slots that close into a ring") and §3's "One read leaves log₂ K bits"; and 12 claim rows. Found by the pattern
+   "(a|the|each|every|one) read (lays|has|holds|leaves) …", "read's K places", "read of K slots or places", "K places of
+   its own" and "its K places", which misses other wordings.
 
 ## Open questions
 
