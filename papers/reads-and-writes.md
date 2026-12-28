@@ -6643,6 +6643,11 @@ is spread less (computed), and 1/(2 ln 2), 0.72, for a break that falls anywhere
 can be level over most of the length, and there flaws choose. So the clean halves are for pieces short enough, or held
 hard enough, that the pull still comes to a peak.
 
+*Breaks in half* shows it (`breaks-in-half.html`, `runs/breaks-in-half/layer.py`), on a made layer drawn out harder and
+harder. Short, and alike all along, it parts six times at the middles into 64 pieces, each time at twice the drag.
+Sixteen times as long as the reach over which its pull builds up from an end, it parts on the mean an eighth of a piece
+off the middle while its pieces are longer than twice that reach, and at the middle once they are shorter.
+
 *Where it stops.* It runs out. Half a piece is dragged half as hard, so each act asks for twice the drag, and below some
 length nothing breaks. So each act leaves its bit, or nearly, and the acts come to an end (R1893). Nor are layers so
 tidy: where the soft rock grips hard for the layer's strength, some new cracks start close to the old ones, and others
@@ -7671,7 +7676,8 @@ for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` 
 `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
 `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
 `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`,
-`two-taps.html` and `round-a-pole.html` for §11; `running-guess.html` for §15a; `two-dials.html` for §15b.
+`two-taps.html` and `round-a-pole.html` for §11; `running-guess.html` and `breaks-in-half.html` for §15a;
+`two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

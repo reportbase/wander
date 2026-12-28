@@ -259,6 +259,16 @@ with the paces not counted. `?apart=` close, best, far; `?second=` along, same, 
 (`state`, `run`, `law`, `middling`, `draw`, `play`, `set`, `R`, `been`). Its check is `runs/two-sights/tree.py`. No text
 on it.
 
+*`breaks-in-half.html`, breaks in half (28 Dec 2026, Tom, after There and back: "build the next demo").*
+`plans/claim-demos.md`, section 49; §15a's "A layer that breaks" (C5.40). A stiff layer in something softer, drawn out
+harder and harder: over it how hard each piece is pulled along its length, against the strength it parts at; under it a
+line for each break, the piece one grain is in, its middle, and the step from the last middle, green where a piece
+parted within a twentieth of its middle and violet where not. Below, every break by how long its piece was and where in
+it it fell, and for the grain's own breaks the step home took beside how wide the next two places are. The layer short
+or long (its pull level past a sixteenth of it), alike or with flaws, the grain or a nick put by a press. `?size=`
+short, long; `?stuff=` even, flaws; `?grain=`, `?nick=` 0 to 1; `?drag=` 1 to 100; `?seed=`; `?go=0`. `window.__layer`
+(`state`, `reckon`, `mine`, `draw`, `play`, `breaks`, `N`). Its check is `runs/breaks-in-half/layer.py`. No text on it.
+
 *`running-guess.html`, a running guess (27 Dec 2026, Tom, asked whether to build a page about keeping one running guess
 in place of the whole list: "yes, build the guess page").* `plans/claim-demos.md`, section 38; §15a's "A body that
 grows" (C5.83, R1899). A stick along a rule; each look at its end is jolted by a bell of one unit and tells only whether

@@ -75,6 +75,7 @@ concepts of the papers."):
 | Two even turns, one after the other, do not spread directions evenly; a turn and a height do, or three amounts together (§10, C10.3, C10.1) | `globe-dots.html` | yes: two turns; three amounts each even |
 | Read always toward one place across, the acts never place a direction; toward two in turn they do, each act with all of K (§10, C10.5, R1780, R1783) | `find-star.html` | yes: along only; up only; which was asked when lost |
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
+| Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
 | A record can be weighed without being kept: home and its last step do as well for a still thing (§15a, C5.83, R1899) | `running-guess.html` | yes: half the last step; the same step; the stick grows; the guess is jolted |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 | Ratios of one kind related one after another go to the Cauchy, whatever the kind (§5, C5.81) | `push-by-push.html` | yes: a table with catches; a straight track |
@@ -1086,3 +1087,23 @@ page is unchanged; its descriptions say so.
 **What is put in.** Turns by ratios of whole numbers, to 5, and whole steps, so it cannot turn by just any amount.
 
 **Checked.** `runs/there-and-back/walk.py`: 300 of 300 walks of 40 legs end exactly home as fractions; at 1 to 15 places 21 to 33 of 300 do, and the middle miss is 16 to 19 of the last place; whole degrees, 300 of 300. On the page 200 of 200 walks of 60 legs come home, on every place of the way out, and agree with the same walk by angles to 10⁻¹². Rounded to one place, two in three of its walks of 14 legs came home by luck, a third of those of 30 and about one in seven of those of 50, so it opens with 30; the walk it opens with was picked as one that misses by enough to be seen. Every button, a walk pressed out by hand, a drag, the keys, a run to its end, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 49. Breaks in half (`breaks-in-half.html`)
+
+28 December. Tom, after There and back: "build the next demo". The passage is §15a's "A layer that breaks" (C5.40; R1849, R1895).
+
+**What it shows.** A thin stiff layer lies in something softer that is drawn out lengthwise. The drag on it adds up from each end inward, so a short piece is pulled hardest at its middle, and parts there. Each piece then has two ends of its own. Follow one grain: at every break it is in one piece or the other, for certain, and that piece's middle is the next home. The next two places are just as wide as the step home took.
+
+**What goes in.** Where the grain is, a nick anywhere, and how hard the layer is drawn out.
+
+**What is taken away.** The short piece: in a long one the pull is level over most of the length, and the least flaw chooses where it parts, until the pieces are short. Or the even strength, by flaws all along or a nick.
+
+**Every case at once.** Every break of the layer, by how long its piece was and where in it it fell.
+
+**Where it stops.** Half a piece asks for twice the drag, so it runs out.
+
+**What it does not show.** A read. A layer's two parts are lengths of one stuff, its breaks after the first are not a read's edges, and it reads no grain. Nor a thing that moves: nothing was found that does it so. Nor how rock breaks: where the soft rock grips hard some new cracks start close to the old ones.
+
+**What is put in.** The mechanics, simplified: a drag alike all along, a pull that is level past a reach, and flaws by Weibull's law of modulus 10. An even long layer has a tie all along its level part, settled by one part in 10⁹.
+
+**Checked.** `runs/breaks-in-half/layer.py`: short and alike, all 63 breaks are at their pieces' middles, at drags of 2, 4, 8, 16, 32 and 64, and home's step is the next places' width at each, for every grain; with flaws the breaks are 0.037 of the piece off the middle on the mean, 0.992 bits an act; long and alike, 0.125 off in pieces over an eighth of the layer and 0.003 in shorter ones. The page's own layers do the same, at 293 grains and on 40 layers of each kind. Every button, the grain dragged, nicks put to the most there may be and mended, the slider by keys, a run to its end, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

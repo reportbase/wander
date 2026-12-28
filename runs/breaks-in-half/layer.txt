@@ -1,0 +1,6 @@
+short, alike: every break at its piece's middle: True | pieces 64 | drag asked, a halving each: [2, 4, 8, 16, 32, 64]
+   home's step the next places' width at every act, for every grain: True
+short, flaws: off its piece's middle, of the piece: 0.037 in pieces over an eighth long, 0.037 in shorter ones; 0.992 bits an act
+long, alike: off its piece's middle, of the piece: 0.125 in pieces over an eighth long, 0.003 in shorter ones; 0.921 bits an act
+long, flaws: off its piece's middle, of the piece: 0.126 in pieces over an eighth long, 0.035 in shorter ones; 0.928 bits an act
+a break anywhere alike: 0.250 off, 0.721 bits
