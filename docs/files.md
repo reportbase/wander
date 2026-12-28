@@ -173,6 +173,17 @@ mean of the squares and in the middling run. Running away is of the mean, and th
 `?p=` 0 to 1 or `blur`, `?wide=1` or `0.5`, `?line=one`, `quarter` or `against`, `?thing=still`, `?go=0`.
 `window.__door`. No text on it.
 
+*`lamp-post.html`, a lamp and a long road (28 Dec 2026, Tom, after the arrow page: "build the next demo").*
+`plans/claim-demos.md`, section 43; §3's "Calibrated against the map" and "Where the slots fall", and §9's "Extents by
+degrees" (C3.32, C3.28, C9.3; R1629, R1659). A lamp on a post beside a road, tipped from straight down to level by K
+even clicks, and the patch of road each click lights; the one that lights the parcel in green, with the post laid down
+under it to set it against, and gold one post out. Under it how many doublings of the clicks place a thing to within one
+post, for every way out, with a line at the clicks the lamp has; and the same parcel under every height of post, its
+patch shortest with the post as tall as the parcel is far. Drag the parcel, or the lamp up and down; press either lower
+figure; the arrow keys. Even clicks, or even patches of road, which need an end to the road, at 6 of the 10 drawn. `?K=`
+4 to 128; `?by=` clicks, patches; `?post=` 0.4 to 3; `?d=` 0 to 10; `?go=0`. `window.__lamp` (`state`, `patch`, `need`,
+`draw`, `play`, `END`, `FAR`, `view`). Its check is `runs/lamp-post/lamp.py`. No text on it.
+
 *`arrow-round.html`, an arrow carried round (28 Dec 2026, Tom, asked whether to build a walk round a triangle on a
 globe: "yes").* `plans/claim-demos.md`, section 42; §10's "Gauss–Bonnet, from no standpoint and from one" and "The
 relation creates the curve" (C10.12, C10.13; R1690, R1692). An arrow carried along three straight ways on a globe and

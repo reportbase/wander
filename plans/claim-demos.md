@@ -65,6 +65,7 @@ concepts of the papers."):
 | A record tells the order of its acts and nothing of their spacing (§11, C11.4, C11.14, R1788) | `tune-by-order.html` | yes: the wheel taken away; its rounds not counted; the wheel slowing |
 | Packaging adds and the cycle multiplies; two reads go in no order only where their counts share no factor (§15b, C6a.3, R1795) | `two-dials.html` | yes: two counts that share a factor, read in no order; one of the two not looked at |
 | Two turns of space, in the two orders, end apart, and a loop of them comes back turned (§10, C10.10, R1486) | `book-turns.html` | yes: both turns about one line. Two half turns about square lines agree as well |
+| To place a thing d thumbs out to within a thumb takes K = (π/2)(1 + d²) slots (§3, C3.32; C3.28, C9.3) | `lamp-post.html` | yes: even patches of road in place of even clicks, and the road then has to end |
 | A loop on a globe comes back turned by the area it goes round, and on a flat field not at all (§10, C10.12, C10.13, R1690) | `arrow-round.html` | yes: the arrow set by a compass; one slip on the way |
 | Two even turns, one after the other, do not spread directions evenly; a turn and a height do, or three amounts together (§10, C10.3, C10.1) | `globe-dots.html` | yes: two turns; three amounts each even |
 | Read always toward one place across, the acts never place a direction; toward two in turn they do, each act with all of K (§10, C10.5, R1780, R1783) | `find-star.html` | yes: along only; up only; which was asked when lost |
@@ -966,3 +967,21 @@ page is unchanged; its descriptions say so.
 **What is put in.** The globe; a stiff arrow; straight ways for the sides. The result is classical (Girard 1629, Gauss 1828).
 
 **Checked.** `runs/arrow-round/arrow.py`, in fractions, on 1,000 triangles: the turn, had from the arrow alone, and the area, had from the corners alone, have the same half-slope; the same from any corner; the other way round, the other way turned; cut in three, the parts compose to the whole; a slip is composed with it. All 1,000 of each. Halved again and again, 90, 18.17, 4.32, 1.07 degrees. The page's own arrow agrees with the area to 10⁻¹⁵ on its 260 walks, and after corners were dragged. Every button, drags by mouse and touch, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 43. A lamp and a long road (`lamp-post.html`)
+
+28 December. Tom, after the arrow page: "build the next demo". The passages are §3's "Calibrated against the map" and "Where the slots fall", and §9's "Extents by degrees" (C3.32, C3.28, C9.3; R1629, R1659).
+
+**What it shows.** A lamp on a post beside a road is tipped by even clicks, from straight down to level. A parcel lies on the road, and all that is kept is which click lights it. Near the post that says closely where it is. Far out it says little, since one click lights a long patch. To say where it is to within one post height takes about four times the clicks for a parcel twice as far.
+
+**What goes in.** Where the parcel lies, how tall the post is and how many clicks there are.
+
+**What is taken away.** The even clicks. Cut the road into even patches and a parcel far out costs no more than one close by. But then the road has to have an end, and past it nothing is lit, however many the clicks.
+
+**Every case at once.** The clicks needed for every way out, by doublings, with a line at the clicks this lamp has. And every height of post for the parcel where it is: the patch is shortest with the post as tall as the parcel is far.
+
+**What it does not show.** That a K has to be as large as that: K is the thing's. That the swelling along the road ever falls: more clicks halve every patch alike. A second post, which places a thing far better (section 39).
+
+**What is put in.** The post, whose height is an amount beside the road and the only measure there; a sharp answer; where the cut road ends.
+
+**Checked.** `runs/lamp-post/lamp.py`: the width of a patch, exact in fractions 1,000 times of 1,000; the clicks needed at distances from ½ to 32 posts, 3.99 times as many from 16 to 32; half the clicks fall within one post; (h + 1/h)/2 for a post off its best height. The page's own patches agree with the exact width to 10⁻¹³ at 5,310 places, with none left out between them. The probe found one fault, the parcel stopping short of the road's end when sent out, and it was put right. Every button, drags by mouse and touch, the keys, a run to its end, reduced motion, light and dark, and windows of 320, 390 and 700, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

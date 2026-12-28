@@ -1,0 +1,28 @@
+a patch from e posts out is t(1 + e²)/(1 - e·t) wide, t one click's slope: exact in 1000 of 1000
+
+to place a thing d posts out to within one post: (π/2)(1 + d²) clicks; beside it the fewest from which on the patch it lies in is never wider
+   d =  0.5:      2.0,     2, 1.019 times; doublings 0.97
+   d =    1:      3.1,     5, 1.592 times; doublings 1.65
+   d =    2:      7.9,    11, 1.401 times; doublings 2.97
+   d =    4:     26.7,    33, 1.236 times; doublings 4.74
+   d =    8:    102.1,   114, 1.117 times; doublings 6.67
+   d =   16:    403.7,   428, 1.060 times; doublings 8.66
+   d =   32:   1610.1,  1660, 1.031 times; doublings 10.65
+   from 16 to 32 posts out the clicks go up 3.988 times, two doublings
+
+K clicks: patches ending by one post out; the last end; how far out a patch is still within a post, √(2K/π - 1)
+   K =   4:  2;   2.41, 2K/π =   2.55; 1.24
+   K =   8:  4;   5.03, 2K/π =   5.09; 2.02
+   K =  16:  8;  10.15, 2K/π =  10.19; 3.03
+   K =  32: 16;  20.36, 2K/π =  20.37; 4.40
+   K =  64: 32;  40.74, 2K/π =  40.74; 6.30
+   K = 128: 64;  81.48, 2K/π =  81.49; 8.97
+
+the same clicks from a post h, for a thing 1 off: the patch over what it is with h = 1, (h + 1/h)/2
+   h = 0.25: 2.1250, 2.1250
+   h = 0.5: 1.2500, 1.2500
+   h = 1: 1.0000, 1.0000
+   h = 2: 1.2500, 1.2500
+   h = 4: 2.1250, 2.1250
+
+even patches instead: a road of L posts in K parts has every patch L/K; past its end there is none, at any K
