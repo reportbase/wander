@@ -2621,6 +2621,11 @@ being no gap, line 3 of the six now naming the places of b : c with a left to ru
 that a and b are different, are still held, and what each could be changed for is said. C2.54 is changed and C2.55
 added. The first page is as it was.*
 
+*28 December 2026, evening: §4 gains "One function, two directions" (Tom: "arctan let's you sweep n relation space anf
+cautchy let's you sweep k relation space."; R1948): the arctangent and the Cauchy are one function; the N relation space
+goes through it by the arctangent and N, paying π, the K relation space by K equal shares and tangent addition, with no
+arctangent. C4.52. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

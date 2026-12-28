@@ -421,6 +421,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - Never mention the inscribed or central sweep. (R889)
 
 ### The two vantages
+- The arctangent and the Cauchy are one function, arctan(t)/π + ½ the Cauchy's weight out to t. The N relation space goes through it by the arctangent and N, paying π, the dual vantage's way; the K relation space by K equal shares, tangent addition and division, no arctangent, the single vantage's. Never that a read takes an arctangent, nor two weights. (R1948, on R1685, R1697)
 - That the two vantages give the same number is a result: the check that the method keeps the physics it started from. A different number for the same question, from the same premises, puts the method in question first, not the physics. Where they ask different things, say what each asks. Never count agreement as evidence about the world. (R1928, refining R1598, R1606, R1710)
 - The relation space is uniform. The single vantage gives it a preferred place, home, and the nexus comes with home, so every place is the nexus of some home. To the dual vantage the nexus is nothing special. Stuff that sets a apart from b itself, a swing or a beam's two weights, marks a nexus to either. Never say the nexus is special in relation space by itself. (R1894, refining R1765)
 - Each link of a chain of pivots is told by the read that ends on it. Walked back, the pair is turned over, z to 1/z; as one slope it changes sign, s to −s. Never say a link reads 1/s from its far end: that is a change of names. (R1890, correcting R1389)
