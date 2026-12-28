@@ -10651,6 +10651,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   laid on top.** That K places are alike is said of slots laid on the weight, so it does not replace "each has a
   next", the swap R1947 offered. The first page, which gets the weight from K places and the move between them, is not
   changed by this. On R1690, R1881, R1904, R1926, R1937. *Reads and Writes* §2 and §3; C2.55, C3.33.
+- **R1953** (28 Dec 2026; Tom: "if a or b changes than its a new relation space. browsing means browsing an already laid
+  relation."; "maybe your right, you can't browse relation space, it is recreated whole."; "the k relation space just
+  exists, it does not need to be created"; "it doesn't actually exist, it's before existence. it's free, costs nothing,
+  is always there."; "forget the browsing metaphor. the relation space is created by two points. but it was not created,
+  it's just the mathmatical space of two points."; "browsing is human activity, id say remove it."). **The relation
+  space is the mathematical space of two points, a and b: it comes with them, and is not created, built or gone through.
+  What is built is the arctangent's array of N, from N and the whole round. "Browse" is a person's doing and is dropped
+  from our prose, kept only in Tom's words.** Retires R1951 ("a relation space is browsed with the Cauchy"), and the
+  browsing in R1949 ("each is for browsing") and R1952 ("only browsed"); R1952's heading "Rebuilt, or already built"
+  becomes "Told afresh, or already built", and its "rebuilt" is said "told afresh". As R1684 and R1679 have it; as R1720
+  did for "sweep". The older live uses of "browse", in §5, §15 and §15b, are not yet changed. §4 "Alike in purpose" and
+  "Told afresh, or already built"; C4.52, C4.53.
 - **R1952** (28 Dec 2026; Tom: "with cautchy, the relation space continuously rebuilds around the  nexus.  there is no
   rebuilding of relational space with arctan, that space has all ready been built, you just browse a pre built
   structure."). **With the Cauchy the relation space is rebuilt about each home, its nexus with it; with the
