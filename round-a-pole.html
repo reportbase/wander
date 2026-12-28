@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Round a pole</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 11, "Euler's formula
+   as a count of reads", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --out: #7a3cff;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --out: #b79aff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --out: #b79aff; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#plan, #every, #told { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } #every, #told { touch-action: pan-y; cursor: ew-resize; } #every:focus:not(:focus-visible) { outline: none; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Round a pole</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegN">Steps</span><div class="seg" id="segN" role="group" aria-labelledby="lsegN"><button type="button" data-v="6">6</button><button type="button" data-v="12">12</button><button type="button" data-v="24">24</button><button type="button" data-v="48">48</button><button type="button" data-v="96">96</button><button type="button" data-v="384">384</button></div></div>
+      <div class="ctl"><span id="lsegB">Each step</span><div class="seg" id="segB" role="group" aria-labelledby="lsegB"><button type="button" data-v="share">A share of how far off</button><button type="button" data-v="rope">The same, on a rope</button><button type="button" data-v="same">One length</button></div></div>
+      <div class="ctl"><span id="lsegW">To go</span><div class="seg" id="segW" role="group" aria-labelledby="lsegW"><button type="button" data-v="half">Half round</button><button type="button" data-v="once">Once round</button></div></div>
+      <div class="ctl"><span id="lo">The walk</span><div class="seg" role="group" aria-labelledby="lo"><button type="button" id="bWalk">Walk it</button></div></div>
+    </div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="plan" viewBox="0 0 360 360" role="img" aria-label="A pole seen from above, and a walk round it in straight steps, each setting off square to the line to the pole. The ring is as far off as the walk set out, from the cross. Green is how far short of the way round it ends, and violet how much farther off."></svg></div>
+    <div class="figure"><svg id="every" viewBox="0 0 360 360" tabindex="0" role="group" aria-label="Every number of steps, from 4 at the left to 768 at the right, each doubling as wide as the next. Green is how far short the walk ends and violet how much too far off, and each line down is half the last. Press or drag, or the arrow keys, to choose the number of steps."></svg></div>
+  </div>
+  <div class="figure"><svg id="told" role="group" aria-label="The same walk told from the pole. Below, the way round laid straight with a mark where each step ends, and what is left at the end in green. Above in violet, how far off the walk is. Drag along it."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // ROUND A POLE (28 Dec 2026, Tom, after the sparks page: "build the next demo"; plans/claim-demos.md, section 46).
+  // The paper's section 11, "Euler's formula as a count of reads" (C11.9); runs/round-a-pole/pole.py and runs/elm.
+  //
+  // Walk round a pole in n straight steps. Each sets off square to the line to the pole, and is theta/n as long as you are far off, theta the whole way round. Where do you end?
+  // Not where you set out: a little short of it, and farther off. The place is (1 + i theta/n)^n, exact at every count, and e^(i theta) is only what it closes in on, never at any count.
+  // The two misfits are not alike. Twice the steps, and you are half as much too far off; but only a quarter as much short.
+  // Told from the pole by direction alone, each step is the same turn, however far off you have got: the distance is in no one's reading. Walk on a rope, put back on the ring after every step, and the turns are the very same.
+  // Taken away: that each step is a share of how far off you are. Make every step one length, and the turns are each smaller than the last, and the shortfall only halves when the steps double.
+  // Put in: how far the whole way round is, 2 pi, which is the dual vantage's and is declared; and the walk, a record of steps, which no one read is.
+  // A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), one = (k, d, L) => L.includes(q.get(k)) ? q.get(k) : d, num = (k, d, a, b) => { const v = parseFloat(q.get(k)); return Number.isFinite(v) ? clamp(v, a, b) : d; };
+  const LEAST = 4, MOST = 768, state = { n: Math.round(num('n', 24, LEAST, MOST)), by: one('by', 'share', ['share', 'rope', 'same']), way: one('way', 'once', ['once', 'half']), shown: 1, going: false }, whole = () => state.way === 'half' ? Math.PI : 2 * Math.PI;
+  // the walk: where each step ends, how far round it has come and how far off it is
+  function walk(n = state.n, by = state.by, th = whole()) { const P = [[1, 0, 0, 1]]; let x = 1, y = 0, a = 0, r = 1; for (let i = 0; i < n; i++) { const c = th / n / (by === 'same' ? r : 1); a += Math.atan(c); [x, y] = [x - c * y, y + c * x]; r = Math.hypot(x, y); if (by === 'rope') { x /= r; y /= r; r = 1; } P.push([x, y, a, r]); } return P; }
+  const V = 360, C = V / 2; let W, U, key = '', curves = null;
+  function plan() {
+    const th = whole(), n = state.n, k = state.shown * n, i = Math.min(n, Math.floor(k)), far = Math.max(...W.map(p => Math.max(Math.abs(p[0]), Math.abs(p[1])))); U = 158 / Math.max(1.12, far); const X = x => C + x * U, Y = y => C - y * U, r = U, E = W[n], z = state.way === 'half' ? -1 : 1; let s = '';
+    const pt = p => f(X(p[0])) + ',' + f(Y(p[1])), here = i >= n ? W[n] : (p => { const g = k - i, c = th / n / (state.by === 'same' ? p[3] : 1); return [p[0] - g * c * p[1], p[1] + g * c * p[0]]; })(W[i]);
+    s += `<circle cx="${C}" cy="${C}" r="${f(r)}" fill="none" stroke="${css('line')}" stroke-width="3"/>`;
+    if (state.shown >= 1) { const L = Math.max(E[3], 1) * U + 4, a = E[2], big = th - a; s += `<path d="M${C},${C}L${f(C + L * Math.cos(a))},${f(C - L * Math.sin(a))}A${f(L)},${f(L)} 0 ${big > Math.PI ? 1 : 0} 0 ${f(C + L * Math.cos(th))},${f(C - L * Math.sin(th))}z" fill="${css('over')}" fill-opacity="0.3" stroke="${css('over')}" stroke-width="1.5"/>`; }
+    if (n <= 48) for (let j = 0; j <= i; j++) s += `<path d="M${C},${C}L${pt(W[j])}" stroke="${css('line')}" stroke-width="1"/>`;
+    s += `<path d="M${W.slice(0, i + 1).map(pt).join('L')}L${pt(here)}" fill="none" stroke="${css('fg')}" stroke-width="3" stroke-linejoin="round"/>`; if (n <= 48) for (let j = 1; j <= i; j++) s += `<circle cx="${f(X(W[j][0]))}" cy="${f(Y(W[j][1]))}" r="3" fill="${css('fg')}"/>`;
+    if (state.shown >= 1) s += `<path d="M${f(C + U * Math.cos(E[2]))},${f(C - U * Math.sin(E[2]))}L${pt(E)}" stroke="${css('out')}" stroke-width="7"/>`;
+    s += `<circle cx="${C}" cy="${C}" r="7" fill="${css('fg')}"/><path d="M${f(X(1))},${C - 11}v22M${f(X(1) - 11)},${C}h22" stroke="${css('fg')}" stroke-width="4" stroke-linecap="round"/>`; if (z < 0) s += `<circle cx="${f(X(-1))}" cy="${C}" r="10" fill="none" stroke="${css('fg')}" stroke-width="3" stroke-dasharray="4 4"/>`; s += `<circle cx="${pt(here).split(',')[0]}" cy="${pt(here).split(',')[1]}" r="8" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="4"/>`; $('plan').innerHTML = s;
+  }
+  // every count of steps, each mark across twice the last: how far short, and how much too far off, a line down a halving
+  const G = 14, TOP = 3.5, LOW = -18, XN = n => G + (Math.log2(n) - 2) / Math.log2(MOST / LEAST) * (V - 2 * G), YV = v => 10 + (TOP - clamp(Math.log2(Math.max(v, 1e-9)), LOW, TOP)) / (TOP - LOW) * (V - 20);
+  function every() {
+    const th = whole(); if (key !== state.by + state.way) { key = state.by + state.way; curves = []; for (let i = 0; i <= 60; i++) { const n = Math.round(LEAST * 2 ** (i / 60 * Math.log2(MOST / LEAST))), E = walk(n)[n]; curves.push([n, 1 - E[2] / th, E[3] - 1]); } } let s = ''; for (let k = -17; k <= 3; k++) s += `<path d="M${G},${f(YV(2 ** k))}H${V - G}" stroke="${css('line')}" stroke-width="1"/>`;
+    s += `<path d="M${f(XN(state.n))},8V${V - 8}" stroke="${css('fg')}" stroke-width="2" stroke-dasharray="5 5"/>`; const E = W[state.n]; for (const [j, col, v] of [[1, 'over', 1 - E[2] / th], [2, 'out', E[3] - 1]]) { if (j === 2 && state.by === 'rope') continue; s += `<path d="M${curves.map(c => f(XN(c[0])) + ',' + f(YV(c[j]))).join('L')}" fill="none" stroke="${css(col)}" stroke-width="4" stroke-linejoin="round"/><circle cx="${f(XN(state.n))}" cy="${f(YV(v))}" r="8" fill="${css('panel')}" stroke="${css(col)}" stroke-width="4"/>`; } $('every').innerHTML = s;
+  }
+  // the walk told from the pole: across, how far round; a mark for each step's end, and what is left at the end in green. Over it how far off you are, which no direction tells
+  const wide = el => Math.max(300, Math.min(832, el.clientWidth || 832)); let sw = 0;
+  function told() {
+    const el = $('told'), w = sw = wide(el), H = 150, m = 14, th = whole(), n = state.n, k = state.shown * n, i = Math.min(n, Math.floor(k)), X = a => m + a / th * (w - 2 * m), top = Math.max(1.25, ...W.map(p => p[3])), Y = r => 92 - r / top * 80; el.setAttribute('viewBox', `0 0 ${w} ${H}`); let s = `<path d="M${m},${f(Y(1))}H${w - m}" stroke="${css('line')}" stroke-width="2"/>`, d = '';
+    for (let j = 0; j <= i; j++) d += (j ? 'L' : 'M') + f(X(W[j][2])) + ',' + f(Y(W[j][3])); s += `<path d="${d}L${f(X(W[i][2]))},92L${m},92z" fill="${css('out')}" fill-opacity="0.2"/><path d="${d}" fill="none" stroke="${css('out')}" stroke-width="3"/>`;
+    s += `<rect x="${m}" y="104" width="${w - 2 * m}" height="34" fill="none" stroke="${css('line')}" stroke-width="2"/>`; let t = ''; for (let j = 0; j <= i; j++) t += `M${f(X(W[j][2]))},104v34`; s += `<path d="${t}" stroke="${css('fg')}" stroke-width="${f(clamp((w - 2 * m) / n * .3, .5, 3))}"/>`; if (state.shown >= 1) s += `<rect x="${f(X(W[n][2]))}" y="104" width="${f(w - m - X(W[n][2]))}" height="34" fill="${css('over')}"/>`; el.innerHTML = s;
+  }
+  function draw() { W = walk(); plan(); every(); told(); for (const [id, v] of [['segN', String(state.n)], ['segB', state.by], ['segW', state.way]]) for (const b of $(id).children) if (b.dataset.v) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  let raf = 0, was = 0; const go = () => { if (!raf) raf = requestAnimationFrame(tick); }; function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000; was = Math.max(was, t); state.shown = Math.min(1, state.shown + dt / clamp(state.n * .3, 3, 6)); if (state.shown >= 1) state.going = false; draw(); go(); }
+  function play(on = true) { if (on && !calm) { state.shown = 0; state.going = true; was = performance.now(); go(); } else { state.shown = 1; state.going = false; } draw(); }
+  const full = () => { state.going = false; state.shown = 1; draw(); }; for (const [id, k, g] of [['segN', 'n', Number], ['segB', 'by', String], ['segW', 'way', String]]) $(id).addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state[k] = g(b.dataset.v); full(); } }); $('bWalk').addEventListener('click', () => play());
+  const at = (el, e, w, h) => { const b = el.getBoundingClientRect(); return [(e.clientX - b.left) / b.width * w, (e.clientY - b.top) / b.height * h]; };
+  function hold(el, move) { let id = null; el.addEventListener('pointerdown', e => { id = e.pointerId; try { el.setPointerCapture(id); } catch (_) {} move(e); e.preventDefault(); }); el.addEventListener('pointermove', e => { if (e.pointerId === id) move(e); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { id = null; }); }
+  // on the counts, how many steps; along the strip, how far the walk has gone
+  hold($('every'), e => { state.n = clamp(Math.round(LEAST * 2 ** ((at($('every'), e, V, V)[0] - G) / (V - 2 * G) * Math.log2(MOST / LEAST))), LEAST, MOST); full(); }); hold($('told'), e => { const a = clamp((at($('told'), e, sw, 1)[0] - 14) / (sw - 28), 0, 1) * whole(); state.going = false; let i = 0; while (i < state.n && W[i + 1][2] <= a) i++; state.shown = i >= state.n ? 1 : i / state.n; draw(); });
+  $('every').addEventListener('keydown', e => { const k = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[e.key]; if (!k) return; e.preventDefault(); state.n = clamp(state.n + k, LEAST, MOST); full(); });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__pole = { state, walk, whole, draw, play }; play(q.get('go') !== '0');
+})();
+</script>
+</body>
+</html>
