@@ -58,3 +58,21 @@ script; its figures were not read past the last line, "every K: True".
 **Kills.** Any failure says the proof as written is wrong at that step.
 
 **What it would not say.** Anything of the world: the relation space is mathematics, and so is this.
+
+## Results
+
+*Run 28 December 2026 (Tom: "yes"), `runs/horizon-home/check.txt`, two seconds.*
+
+| | Found |
+| --- | --- |
+| P1, pair product's ratio is the composition, 10,000 pairs | yes |
+| P2, home at 0, the horizon at K, steps add all round, every K | yes |
+| P3, (a, b) ↦ (−b, a) takes edge j to j + K, every K | yes |
+| P4, twice gives (−a, −b), every K | yes |
+| P5, the ratio 0 first comes back after 2K steps, every K | yes (4 at K = 2, 128 at K = 64) |
+| P6, each place keeps 1/(2K) with home out to t | worst off 2.4 × 10⁻¹⁶ |
+
+**Held:** all six. **So.** The proof's steps hold exactly at every K tried: the read whose home is the horizon is home's
+read laid K places on, home and the horizon each the other's horizon, and the construction closes after 2K steps. The
+pieces are classical (the turn's composition, roots of unity, the Cauchy kept under it); what is the paper's is the
+reading, that no join is needed for home and the horizon to meet. No R number is taken; a wording goes to Tom.
