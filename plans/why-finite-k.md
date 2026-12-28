@@ -2,7 +2,8 @@
 
 *28 December 2026 (Claude; Tom, asked whether to look for a reason why a read has only a finite number of places:
 "yes, look for a reason why K is finite"). `runs/why-finite-k/check.py`, under a second. Exact mathematics and an
-argument, so no predictions were written. The paper is unchanged; a wording is at the end.*
+argument, so no predictions were written. Ruled the same day, R1926, and in §2, "Why a read has a finite number of
+places".*
 
 **The answer.** There is a reason. A read's places each have a next one, to either side, with nothing between. On a
 ring with no gap that can only be so for a finite number of them. So "finite" need not be said by itself: it comes with
@@ -78,7 +79,7 @@ Of what is put in for the read, that there is no fourth member is then the only 
   stated was not searched for.
 - No new number (R1698).
 
-## A wording offered, not ruled
+## Ruled, 28 December 2026 (R1926; Tom, asked whether to record it as a ruling and add it to section 2: "Record and add it")
 
 *A read has a finite number of places because each has a next one, to either side, with nothing between. On a ring with
 no gap an endless row of them would pile up on some way to stand, and the place there would have no next. That each has

@@ -2377,6 +2377,11 @@ ruling is made and no premise is moved.*
 "build the next demo"). §9 gains a paragraph on which kept pairs are spare and how wide a gap a misread corner leaves,
 and C9.4 says both and has one more check, `runs/round-a-shape/walk.py`. No ruling is made and no premise is moved.*
 
+*28 December 2026, and after that: why a read has a finite number of places (Tom, asked whether to record it as a
+ruling and add it to section 2: "Record and add it"; R1926; `plans/why-finite-k.md`). §2 has a new passage of that
+name after "Why every read has its K places", and the block's opening counts eight. New claim C2.53, new check
+`runs/why-finite-k/check.py`. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

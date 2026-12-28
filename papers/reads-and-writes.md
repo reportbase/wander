@@ -1223,13 +1223,13 @@ pendulum swinging 90 degrees each way. By its rate it goes toward the cube, meet
 equal places over the cubic swing too, in which its time falls unevenly, as paint may. So the swings say nothing for or
 against mixture in the read; they show that the other premises do not bring it with them (`runs/swing-third/check.py`).
 
-**Why these things are worth putting in.** The passages above ask what the things put in give. The seven from here to
+**Why these things are worth putting in.** The passages above ask what the things put in give. The eight from here to
 "One function, two uses" ask why they are put in, a reason for each but that there is no fourth member, and the
 sentence the reasons have in common. They start from one thing held and not shown, which is that sentence (R1918). The
 first page gets back from what it puts in that a and b have no size and that no place is preferred, and there they are
 results. Here they are where the reasons begin. So the reasons say why what is put in is worth holding, and are no
 derivation of it. Taken for one they would go round: the one number uses reads at every K, the K places come by a
-theorem that has one number to a read in it already, and so each would rest on the other. Of all seven: each is a
+theorem that has one number to a read in it already, and so each would rest on the other. Of all eight: each is a
 reason and no proof, no premise is saved, and each is argued, with its exact parts in the script named, and was not
 searched for.
 
@@ -1398,6 +1398,28 @@ place there to any other (exact). The first page keeps the K places, which are s
 reason for them: nothing marks a place, and that every place is like every other is, said of a read that closes, that
 its K places are alike. A pair by itself needs more, as before (`plans/why-k-places.md`,
 `runs/why-k-places/check.py`).
+
+*Why a read has a finite number of places* (R1926). Because each place has a next one, to either side, with nothing
+between. Go from home by the next place, and the next, and say it never ended. A read closes, so the places cannot run
+off, and their edges close on some way to stand. With no gap (above) that way is there, and it is in some slot or
+starts one. If it is inside one, that slot takes in all the edges near it, and those are endless. If it starts one,
+the slot next to it on the near side has some width with nothing between, and the endless edges would have to be
+there. So the row ends, and K is finite (exact; classical in kind, Bolzano's and Weierstrass's). Edges at b/a = 0, 1,
+2, 4, 8 and on never end, but the horizon is a place like another: give its slot any width, and only so many are left
+before it.
+
+It needs no weight, nor places alike. It does need that there is no gap: among the fractions, edges can close from
+both sides on the root of 2 less 1, and endless slots, each with a next to either side, hold every fraction. And it
+needs that reads close, which must be had here from the one number (R1915) or put in, not from the K steps. In §5 a
+finite capacity with no last place has to close ("The join"). This is the other half: what closes, with no gap and a
+next place to each, is finite.
+
+What is held, and not shown, is that each place has a next, so that a read keeps a place and not a point. The reason
+is the write's. A point is an amount, and any knock makes it another point, while a place kept can be put back to its
+middle and outlasts knocks under half its width (R1867). That a read leaves a finite number of bits is no reason. An
+answer spread evenly over a third of the ring round where the thing is leaves log₂ 3 bits, as three places do, and has
+no places. So it is a swap for the word "finite". It says that K is finite and never which K; that K is 2 or more is
+only that with one place nothing is told (`plans/why-finite-k.md`, `runs/why-finite-k/check.py`).
 
 *Why a third should be possible* (R1906). Because a and b have no size. What is read is the ratio b/a. With sizes it
 would be one amount over another. Without them it has to be told by how places stand to each other. Reads that cross

@@ -10645,6 +10645,15 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1926** (28 Dec 2026; Tom: "yes, look for a reason why K is finite"; asked whether to record it as a ruling and
+  add it to section 2: "Record and add it"). **A read has a finite number of places because each has a next one, to
+  either side, with nothing between. On a ring with no gap an endless row of them would pile up on some way to stand,
+  and the place there would have no next. That each has a next is held: a write keeps one of the places, and a point,
+  having no width, is an amount and no place. The bits a read leaves do not give it, since an answer spread over part
+  of the ring leaves a finite number and has no places. It says K is finite and never which K. It is a swap, and no
+  premise is saved.** On R1867, R1915 and R1921. Held: that each place has a next. The step from there is exact and
+  classical in kind. No premise moves on the first page. Argued; not searched for, and no new number (R1698).
+  `plans/why-finite-k.md`, `runs/why-finite-k/check.py`.
 - **R1925** (28 Dec 2026; Tom, asked whether to look at what gives the beat as another thing's leaving: "yes"; then "Run
   the check", and of the wording drafted, "Rule and record"). **Within the framing a beat can be another thing's
   leaving. One cycle reads two things, and each leaving of the second is a read at a beat for the first. A still thing
@@ -14863,6 +14872,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   gives, not 2.6 × 10⁻⁴ (EBD's recorded verdict stands as it was fixed); and the phase no purity moves stands where
   the loop encloses a quarter of the sphere, not a hemisphere (BWL's figures are as they were). No run was made. No
   premise moves; no new number.
+- **R1926 recorded** (28 Dec 2026; Tom, asked whether to record it as a ruling and add it to section 2: "Record and
+  add it"): *Reads and Writes* §2 has "Why a read has a finite number of places", after the reason for the K places;
+  C2.53 is new; both rules files; the state page; `plans/why-finite-k.md`.
 - **R1924 recorded** (27 Dec 2026; Tom: "yes, record the ruling and change the first page's clause"): *Reads and
   Writes*, first page, "K places" and its table; §1, §2, "One clause for the weight" and "The weight is a count",
   §3 and §5; the state page, C0.4, C2.33, C2.50, C2.52, `docs/rules.md` and `CLAUDE.md`.
