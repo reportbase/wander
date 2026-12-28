@@ -275,11 +275,11 @@ evidence. A prediction that failed is reported as failed, and a fix is a new pre
 ### 1.5 What follows
 
 §2 gives the geometry in brief. §3 is the dictionary: quantity by quantity, read or written, and the bridge. Then the
-cases: motion and time (§4), the moving sky, two boosts joined and a black hole (§5), light and the inverse square,
-and gravity on the same stage (§6), distance and parallax (§7), waves and the qubit (§8), two detectors read together
-(§9), and many bodies (§10). §11 reports where the sort failed and what each failure taught. §12 says what the sort
-changes and what is open, and §12.3 reads five reproductions on measured data together. §13, where the vantages part,
-is the paper's finding: the seams between the two vantages, sorted by kind.
+cases: motion and time (§4), the moving sky, two boosts joined and a black hole (§5), light and the inverse square, and
+gravity on the same stage (§6), distance and parallax (§7), waves and the qubit (§8), two detectors read together (§9),
+and many bodies (§10). §11 gathers the predictions that failed and taught most. §12 says what the sort changes and what
+is open, and §12.3 reads five reproductions on measured data together. §13, where the vantages part, is the paper's
+finding: the seams between the two vantages, sorted by kind.
 
 ## 2. The geometry, in brief
 
@@ -729,11 +729,12 @@ sample gives 22% more than Secrest et al. publish; by their recipe the whole sam
 give 2.3, 2.8 and 4.6 times it, which no motion of the observer can do. On the errors fixed before the run the odds of
 that are 2.6 × 10⁻⁴, and the second test failed. Leaving out parts of the sky shows those errors to be about 1.7 times
 too small, and with that the odds are about 0.06: a doubt, and not a finding. The direction lies 21–28° from the
-background's. So part of the dipole may belong to what arrives, or to a selection that depends on colour. The sort does
-not settle where the dipole comes from. It says which part could be the observer's. Others find the same excess in this
-catalogue by another method, 2.7 times (Dam, Lewis and Brewer 2023), and one in radio galaxies, less surely (Secrest et
-al. 2022). Two other samples agree with the background's speed (Darling 2022; Mittal, Oayda and Lewis 2024). What makes
-them differ is open.
+background's. By our estimator, at 21.4°, that failed its test too; on errors 1.7 times wider it would not have, the 99%
+circle being then about 31°. So part of the dipole may belong to what arrives, or to a selection that depends on colour.
+The sort does not settle where the dipole comes from. It says which part could be the observer's. Others find the same
+excess in this catalogue by another method, 2.7 times (Dam, Lewis and Brewer 2023), and one in radio galaxies, less
+surely (Secrest et al. 2022). Two other samples agree with the background's speed (Darling 2022; Mittal, Oayda and Lewis
+2024). What makes them differ is open.
 
 ### 5.3 Two boosts joined [exact]
 
@@ -830,7 +831,7 @@ to 2.6 sr, both directions and one or one and a half loops, follow the solid ang
 with slope 1.013, ± 0.003 by their own scatter, the figure's axes being good to about 1%; the loop that undoes itself
 leaves no turn but an offset of 0.2 rad. The strength of the field and the length of the sequence enter nowhere in the
 comparison. Four later runs, on measurements of an NV centre, a phase qubit, light and nuclear spins, hold in part and
-miss in part; they are told in §8.5 and §11 (BWL).
+miss in part; they are told in §8.5 and §11.2 (BWL).
 
 In a spectrum the leftover shows as Thomas's half (Thomas 1926). An electron's frame, carried round its orbit, comes
 home turned, and that precession halves the spin–orbit splitting a magnet alone would give. Hydrogen's 2P₃/₂–2P₁/₂
@@ -2330,10 +2331,11 @@ then be a quarter turn at every purity but 0, where there is no fringe, and the 
 empty, r. The visibility was so on light, in all 16 series within 3 errors (Ericsson et al. 2005), and on nuclear spins
 (Ghosh and Kumar 2005). The phase was so on Du et al.'s (2003) twelve, from purity 0.13 to 1, within 2°. But the test,
 over 14 phases of nuclear spins, was killed by one of another experiment (Du et al. 2007), 5.9 errors off, and on light
-one of 14 lies 7 errors off. Away from that quarter, two experiments' loops passed on wide errors, and light and a third
-experiment's spins, whose cone's tilt varied, failed point by point; a loop tomographed apart from its phase passed,
-again only on wide errors. That the loop's leftover and the click share are one number is not shown. The runs, the kills
-and their causes are in §11, "A loop's leftover". [data: BWL, HOL; the share a reading]
+one of 14 lies 7 errors off. Away from that quarter, two experiments' loops passed on wide errors, and light failed
+point by point, as did a third experiment's spins where the tilt varied, with no loop run and a partner spin turned by
+the phase a cone would leave; a loop tomographed apart from its phase passed, again only on wide errors. That the loop's
+leftover and the click share are one number is not shown. The runs, the kills and their causes are in §11.2. [data: BWL,
+HOL; the share a reading]
 
 ### 8.6 Faraday rotation [data]
 
@@ -3018,106 +3020,147 @@ one speed and takes the average heading of those within a set distance, itself i
   continuous is contested at larger sizes (Grégoire and Chaté 2004). A reproduction of the model, and not of its
   exponents. [simulation]
 
-## 11. Where the sort failed
+## 11. Where the predictions failed [data, exact, simulation]
 
-Predictions are written before the runs, so some fail. The ones that teach most:
+Every prediction here was written before its run, and some failed. Most are told where they fell, in §§4 to 10. Gathered
+here are those that teach most: where the world did not do as a reading said (§11.1), a spin's loop, put to data four
+times (§11.2), and where the fault was in our own prediction or method (§11.3).
 
-- **Seeds falling.** The test that could fail. Seeds falling from a plant spread with a fat tail, and the turn can be
-  named beforehand: a seed leaving its release point straight, every downward direction alike, lands as the
-  hemisphere's Cauchy, Clark's 2Dt with shape p = ½ and a tail falling as r⁻³ (Clark et al. 1999). On Bullock et al.'s
-  compiled kernels (2017), the 35 that could be fitted of 38 picked as wind-dispersed from their labels alone say
-  otherwise: median p 0.10, a tail falling about as r⁻², shapes spread widely, and no nearer the turn's than kernels
-  carried by animals. The fat tail there is a mixture over wind speeds, as the literature reads it: amounts, not a
-  turn. So a Cauchy-like law shows an evenly turning play only where the turn can be named apart from the law's shape,
-  and a fat tail alone is no evidence of one.
-- **The quasar dipole's colours** (§5.2). The colour slices disagree, by the errors fixed beforehand and much less
-  surely by wider ones, and the direction is 21–28° off: part of the dipole may not be the observer's motion. One
-  estimator of mine missed the published amplitude by 22%.
-- **Star counts.** The disc was predicted to flatten counts toward the poles more than in the plane; both give 1.23. The
-  K0 giants, against an even spread's 3 and 1.5, gave 2.58 by distance from 40 to 140 pc and 1.10 by light within 140
-  pc: the label is not one kind, and the catalogue is not complete that far. On Gaia within 100 pc all four predictions
-  failed: a quality cut on the astrometry removes more near stars than far ones and steepened the counts, and a fifth of
-  the G and K colours within 50 pc are white dwarfs. Colour alone is not a kind, and a kind is the bridge.
-- **The ladder** (§7.3). Hubble's rungs are not one factor each. Nor do two methods keep one factor between them on
-  Cosmicflows-4: supernovae and the Fundamental Plane drift apart on the galaxies that have both, and a loop through
-  them did not close.
-- **Relief on real worlds.** On seven published shape models, relief per octave of spherical-harmonic degree was
-  predicted to follow one power law, falling by half each octave, on every body. Earth, Mars and Venus hold near power
-  laws (slopes −0.34 to −0.44); the airless bodies bend, their relief highest at a tenth to a fortieth of the radius. How
-  relief is shared across scales is the world's, and no reading predicts it.
-- **The near field, counted otherwise** (§6.2): an angle or an unprojected solid angle switches off s = 1, not
-  symmetrically.
-- **A black hole's size** (§5.5). The ring's diameter was predicted steady across 2017's days and against 2018's; my fits
-  moved it by 7% between years, then by 13.7% and 25% across 2017's days as the emission model grew. The hole's own
-  geometry and its gas did not come apart from these data.
-- **A weak value read as the far reading** (WVD, R1549). Iinuma et al.'s weak values (2011), read exactly from the
-  arXiv source's vector figure, against the bare weak value 1/tan φ, the exchange's far reading 1/s: the form held
-  (odd, diverging toward φ = 0 and capped there), the numbers did not (the points 15–30% above 1/tan φ between 10° and
-  45°, A_w·tan φ median 1.155). The paper's own prediction for its finite-strength measurement runs above the bare
-  weak value by the same amount: the predictions were set against the wrong curve. The bare reading is the weak limit,
-  which this experiment does not reach; the measurement's strength sets the numbers, and the reading cannot supply it.
-- **A loop's leftover** (BWL, R1567–R1570). The phase a spin keeps per full turn round a cone was predicted to be a full
-  turn times v², the share at the half-slope of the field's tilt (§8.5), the tilt the ratio of two frequencies the
-  experimenters set. On Zhang et al.'s NV centre (2014), 100 points read exactly from the arXiv source's vector figure
-  with its own error bars, the phase runs a fifth above it (slope 1.204 ± 0.003; χ² 16,148 on 100): killed. The authors
-  give the cause: their microwave circuitry bent the field's path from the stated loop; a simulation of the measured
-  faults with no free parameter shows the same deviation, and one fitted Rabi frequency brings the data onto the
-  prediction. A fitted tilt is not a test: the run says only that the phase is not the share at the tilt as stated, and
-  the reading cannot supply the loop the spin went round. Leek et al.'s qubit (§5), read for the solid angle, comes
-  within 1.3% on axes good to 1%; a transmon's (Berger et al. 2013) could not be counted, its figure not fixing which
-  multiple of the solid angle it plots. A second run took a phase qubit whose loop was itself tomographed through the
-  turn (Zhang, Wang et al. 2017), read exactly from the arXiv source's vector figures, so the phase could be set against
-  the measured loop's share, the carried state's click share along the cone's axis. The loop as run was 6% and 9%
-  smaller in share than designed, a kill against the design. The phase came within 0.7 and 1.5 errors of the measured
-  share, a pass only because the errors registered, half a tick of the figure's axis, are two to five times the data's
-  own scatter; on that scatter the phase sits 12–15% above the measured share (3.3 errors at one tilt's point, 9 and 15
-  on the line through every pair) and 4–8% above the designed one. The measured loop's offset is there from the turn's
-  first third, not a drift that grows with decay, and the paper gives no error for its tomography. So the loop's
-  leftover and the click share are not shown to be one number: the registered test passes, and the data's scatter parts
-  them, the phase following the designed loop more closely than the measured one. A third run took light, whose loop is
-  set by a half-wave plate on a stage good to 0.01° and whose phases carry stated errors (Ericsson et al. 2005):
-  circular polarizations carried round a lune, mixtures of a purity measured apart, and the fringe predicted as the
-  click shares' pair (Sjöqvist et al. 2000; §8.5). Read exactly from the arXiv source's vector figure, 225 points with
-  their bars and the theory bands for the purity, both predictions are killed: the phases give χ² 194 on 113 and the
-  visibilities 167 on 112. The authors' own reduced χ² for the photons, 0.94 to 1.36, is smaller than the 1.07 to 3.10
-  per point their figure gives here, and how theirs was weighted is not stated; the figure's axes and its 60 theory
-  curves read back to the formula. What holds: one line through all 113 phases has slope 1.0065 ± 0.0025 and intercept
-  −0.18° ± 0.15°, and where the loop encloses a quarter of the sphere the visibility over its value with the loop empty
-  is the measured purity for all 16 series within 3 errors, the click shares' difference met twice. The misses sit where
-  the phase moves fastest with the stage (small purity near that same quarter, where one laser point lies 7 errors from
-  the quarter turn no purity can move) and in the quartz visibilities. Whether the stated errors are too small or the
-  loop as run parted from the lune, the figure cannot say. A fourth run took the same pair to nuclear spins turned by
-  radio-frequency pulses (Du et al. 2003; Ghosh and Kumar 2005; Du et al. 2007), read exactly from the arXiv sources'
-  vector figures, with two tests added: the pair on the loop that each series' own pure point measures, which parts a
-  loop as run from the pair, and the quarter turn of a loop round a quarter of the sphere, which no purity moves. On the
-  first two experiments' lunes, on errors of half a tick of the figures' axes, about four times the phases' scatter
-  about the pair, the phases (54) pass on the loop as set and on each series' pure point, and the visibilities (27) on
-  the loop as set; twelve phases of such a loop stand at a quarter turn within 1.9° for every purity from 0.13 to 1, and
-  the visibility there is the purity within those errors. The third sets its phase factors as a cone's and states its
-  errors, ±3°. There the phase against the purity at two tilts passes, on the loop as set and on its pure point; the
-  phase against the tilt at two purities fails (χ² 387 on 52), and one of its points, −107.8° at the quarter turn, 5.9
-  errors from it, fails that quarter turn's test. Those two panels are titled each with the other's purity, as their own
-  curves and the four settings the figure measures twice both show; exchanged, the misses come down to two points 6
-  errors off, where the phase moves fastest with the tilt, and a tilt 2° to 4° past the setting would carry the pair to
-  them. No pure point stands at those tilts, so whether the loop as run or the pair misses there, the figure cannot say.
-  Put to run 3's figure (its data seen before), the pair on each column's own pure point brings its two phase panels
-  with a pure series to χ² 36.0 on 35 and 39.5 on 40, the second 92.6 on the loop as set.
-- **One bit after a jump** (BTL). The 1-bit loop was predicted faster than the log filter after jumps under two decades,
-  slower past them, with recovery times from its full step alone. It is never faster at the matched error: 78 and 92
-  cycles at one decade against the filter's 77 and 68. The full step holds only far from the target; near it the mean
-  step shrinks as the turn's distribution function, and integrating that gives every recovery measured within 17%. The
-  tie at equal response, the run's other half, held on both data sets. In the same run the rational score at gain 2/n
-  failed by its first step, where the rational update is exactly H₁ = x₁²/H₀, a jump a bounded score cannot undo.
-  BTL run 2 predicted from that drift, with the gain started at 2/(n + 10), and both held; its one-decade recoveries
-  came early at every K (0.81 to 0.97 of the drift's time), the wander reaching the band a few σ before the mean path.
-- **The chord's root in space** (OCT). The simplex's square root was predicted at every node; payloads of odd degree in
-  the direction's components need none, since they bring their own powers of |x| and the total power comes out even.
-  The rest of the run held: the chord pays a root in odd dimensions, and the half-slope chart is space's root-free one.
-- **Constructions carry systematics.** Least squares on bearing lines left a floor on the shape error that more reads did
-  not remove (errors in the variables); maximum likelihood removed it.
+### 11.1 Where the world did otherwise [data]
 
-Other kills were mine: a tolerance under the sampling error, a derivation with a slip, a test that left out a term. Each
-stays recorded beside the run that replaced it.
+- **Seeds falling** (TCF). Seeds falling from a plant spread with a fat tail, and the turn can be named beforehand: a
+  seed leaving its release point straight, every downward direction alike, lands as the hemisphere's Cauchy, Clark's 2Dt
+  with shape p = ½, the seeds per unit area falling as r⁻³ far out (Clark et al. 1999). On Bullock et al.'s compiled
+  kernels (2017), 38 were picked as wind-dispersed from their labels alone, and 35 could be fitted. Their median p is
+  0.10, and the tails of the 26 that had one fall, by the median, as r⁻²: both predictions were killed. The fits are
+  poor. 21 ended on a bound, 17 of them at the lowest p allowed; the 14 that did not have a median of 0.61, but five of
+  those lie outside the band too (seen after the run). The wind's kernels were no nearer the turn's than those carried
+  by animals. Three more predictions could not be tried, the file having no heights. The literature reads the fat tail
+  as a mixture over wind speeds, which would be amounts and not a turn. That would fit, and it was not tested here. A
+  fat tail alone is no evidence of a turn (§12.1).
+- **Relief on real worlds** (REF). On seven published shape models (Hirt and Rexer 2015; Wieczorek 2015, 2024; Maia
+  2024), relief per octave of spherical-harmonic degree was predicted to follow one power law on every body, falling by
+  half each octave, a slope of −1. All three predictions were killed. Earth, Mars and Venus hold near power laws, but
+  with slopes of −0.34 to −0.44. The airless bodies' slopes run from −0.21 (the Moon) to −0.98 (Vesta), and their relief
+  bends: at wavelengths of a tenth to a fortieth of the radius it stands above the body's own line, and at the finest
+  octave it falls below (seen after the run). On these seven it follows no one law, and nothing in a read says what it
+  should be.
+- **Star counts** (CNT, GCN; §6.3). The disc was predicted to flatten counts by light toward the poles more than in the
+  plane. Number grows as flux to the −1.23 in both. The K0 giants grow in number as distance to the 2.58 from 40 to 140
+  pc, where an even spread gives 3, and as flux to the −1.10 within 140 pc, where it gives −1.5: the label is not one
+  kind, and the catalogue is not complete that far. On Gaia within 100 pc all four predictions failed. Two fell to a
+  quality cut on the astrometry, which removes more near stars than far ones and steepened the counts (seen after the
+  run); one because a fifth of the G and K colours within 50 pc are white dwarfs; and the counts by light passed their
+  ceiling by 0.02 at most. Colour alone is not a kind, and a kind is the bridge.
+- **The quasar dipole** (§5.2). The colour slices disagree by the errors fixed beforehand, and the direction is 21–28°
+  off, so part of the dipole may not be the observer's motion. On the wider errors that leaving out parts of the sky
+  gives, neither is a finding.
+- **The distance ladder** (§7.3). Hubble's rungs are not one factor each. Supernovae and the Fundamental Plane drift
+  apart on the 58 galaxies of Cosmicflows-4 that have both, and a loop through them did not close. Away from those 58
+  neither drifts by more than 0.016 mag a magnitude.
+- **A black hole's size** (EHO; §5.5). The ring's diameter was predicted steady across 2017's days and against 2018's. A
+  first fit held 2017's days to 2.7% and put 2018's 7% larger. The same ring fitted to closures alone spread 2017's days
+  by 13.7%, and one with more structure by 25%. In these fits the hole's own geometry and its gas did not come apart.
+
+### 11.2 A loop's leftover [data]
+
+The phase a spin keeps per full turn round a cone was predicted to be a full turn times v², the share at the half-slope
+of the field's tilt (§8.5; BWL, R1567–R1570). It, and what the share gives for a mixture, were put to six experiments in
+four runs. Each one's figures were read exactly from the arXiv source's vector drawings. Leek et al.'s qubit (§5.4),
+read for the solid angle, comes within 1.3% on axes good to 1%. Two pairs of words are used below. A mixture's fringe
+holds both states' phases, each weighted by its click share (Sjöqvist et al. 2000; §8.5): call that *the pair*. And a
+series' *pure point* is the one measured at purity 1, which tells the loop as it was run.
+
+**An NV centre (run 1).** The tilt is the ratio of two frequencies the experimenters set (Zhang et al. 2014). On 100
+points with the figure's own error bars the phase runs a fifth above the share: killed (χ² 16,148 on 100). One line
+through them has slope 1.204, ± 0.003 by the bars and ± 0.012 by its own scatter, and an offset of 0.083 rad. The
+authors give the cause: their microwave circuitry bent the field's path from the stated loop. They report that a
+simulation of the measured faults, with no free parameter, shows the same deviation, which was not checked here. One
+fitted drive strength brings the data to within about 3% of the prediction, though not within the errors (χ² 159 and 392
+on 49), and a fitted tilt is not a test. The run says only that the phase is not the share at the tilt as stated. The
+reading cannot supply the loop the spin went round. A transmon's phases (Berger et al. 2013) could not be counted, the
+figure not fixing which multiple of the solid angle it plots.
+
+**A phase qubit, its loop measured (run 2).** Here the loop was itself tomographed through the turn (Zhang, Wang et al.
+2017), so the phase could be set against the measured loop's share. The loop as run was 6% and 9% smaller in share than
+designed, which killed the prediction that it would be as designed. The phase came within 0.7 and 1.5 errors of the
+measured share, a pass, but only because the errors registered, half a tick of the figure's axis, are two to five times
+the data's own scatter. On that scatter the phase stands 12 to 15% above the measured share, if the share is of the
+state's direction alone, as the rule fixed beforehand had it: 1.5 and 3.3 errors at the two tilts' points, 9 and 15 on
+the line through every pair. If the state's shrinking by decay is kept, it stands 2 to 7% above. It stands 4 to 8% above
+the designed share. The measured loop's offset is there from the turn's first third, not a drift that grows with decay,
+and the paper gives no error for its tomography. So most of the gap hangs on how decay is counted, and that the loop's
+leftover and the click share are one number is not shown, either way.
+
+**Light (run 3).** The loop is set by a half-wave plate on a stage good to 0.01°, and the phases carry stated errors
+(Ericsson et al. 2005). Circular polarizations are carried round a lune, the figure between two half great circles, in
+mixtures of a purity measured apart, and the fringe was predicted as the pair. On 225 points, with their bars and the
+theory's bands for the purity, both predictions were killed: the phases give χ² 194 on 113 and the visibilities 167 on
+112. The authors' own reduced χ² for the photons, 0.94 to 1.36, is smaller than the 1.07 to 3.10 a point their figure
+gives here, and how theirs was weighted is not stated. The figure's axes read true, and its 60 theory curves read back
+to the formula, two series' at a purity or a spread other than their legend's. What holds: one line through all 113
+phases has slope 1.0065 ± 0.0025, 2.6 errors from 1 where 3 were allowed, and intercept −0.18° ± 0.15°; and where the
+loop encloses a quarter of the sphere the visibility, over its value with the loop empty, is the measured purity for all
+16 series within 3 errors, the click shares' difference met twice. The largest misses are the laser's, where the phase
+moves fastest with the stage (small purity near that same quarter), and one point there lies 7 errors from the quarter
+turn that the pair gives at every purity. Others are the entangled photons' at purity 0.04, 3.4 and 3.7 errors off, and
+the quartz visibilities. Whether the stated errors are too small or the loop as run parted from the lune, the figure
+cannot say.
+
+**Nuclear spins (run 4).** The same pair was put to spins turned by radio-frequency pulses (Du et al. 2003; Ghosh and
+Kumar 2005; Du et al. 2007), with two tests added: the pair on the loop that each series' pure point measures, which
+parts a loop as run from the pair, and the quarter turn of a loop round a quarter of the sphere.
+
+- *The first two passed, on wide errors.* These are half a tick of the figures' axes, about four times the phases'
+  scatter about the pair. The 54 phases pass on the loop as set and on each series' pure point, and Ghosh and Kumar's 27
+  visibilities on the loop as set. Du et al.'s (2003) twelve phases for a loop round a quarter of the sphere stand at a
+  quarter turn within 1.9° for every purity from 0.13 to 1. Ghosh and Kumar's nine visibilities there are the purity
+  within errors of 0.1.
+- *The third did not.* It runs no loop: a partner spin is turned by the phase a cone would leave, and the errors are
+  stated, ±3°. The phase against the purity at two tilts passes, on the tilt as set and on its pure point. The phase
+  against the tilt at two purities fails (χ² 380 on 26), and one of its points, −107.8° where a quarter turn was due,
+  5.9 errors off, fails that test. Those two panels are titled each with the other's purity, as their own curves and the
+  four settings the figure measures twice both show. Exchanged, the prediction still fails (χ² 105 on 52 over the
+  experiment), on two points 6 errors off where the phase moves fastest with the tilt; a tilt 2° to 4° past the setting
+  would carry the pair to them. No pure point stands at those tilts, so whether the setting or the pair misses there,
+  the figure cannot say.
+
+Put to run 3's figure, whose data had been seen, the pair on each column's own pure point brings the two phase panels
+that have a pure series to χ² 36.0 on 35 and 39.5 on 40; the second is 92.6 on the loop as set.
+
+### 11.3 Where the fault was our own [exact, data, simulation]
+
+- **The near field, counted otherwise** (NRF; §6.2). A thin line, and a disc counted by plain solid angle, were
+  predicted to turn from near to far at s = 1, as a disc counted by the receiver's cosine does. Their slopes are half
+  way at 0.72 and 0.79, and not symmetrically.
+- **A weak value against the wrong curve** (WVD, R1549). Iinuma et al.'s weak values (2011), read exactly from the arXiv
+  source's vector figure, were set against the bare weak value, 1/tan φ. They are odd in φ and grow toward φ = 0, where
+  they are capped. But from 10° to 45° they scatter from 0.71 to 1.45 of it, with a middle of 1.20, and at 50° they are
+  0.58 of it; and one point under 4° stands above it, 15.96 against 14.52, where none was to. Two of four predictions
+  were killed. The figure has no error bars. Read after the run, the paper's own prediction for its finite-strength
+  measurement runs 20 to 22% above the bare value, and the points scatter about that. The bare value is the limit of a
+  weak measurement, which this experiment does not reach; the measurement's strength sets the numbers, and the reading
+  cannot supply it.
+- **One bit after a jump** (BTL; §9.4). The one-bit loop was predicted faster than the log filter after jumps under two
+  decades and slower past them, its recovery times worked out from its full step alone. At none of the three jumps
+  tried, one, five and ten decades, is it faster beyond the noise: at one decade 78 and 92 cycles against the filter's
+  77 and 68. The full step holds only far from the target. Near it an answer is right only a little more often than
+  wrong, and the mean step shrinks; with that worked in, after the run, every recovery measured is had within 17%. A
+  second run foretold from it, and held. Recoveries from one decade came early even so, at 0.81 to 0.97 of the time
+  foretold, perhaps because the loop's wander reaches the band before its mean path does. In the same first run the
+  turn's score with a falling step failed by its first step, which carries the scale H₀ to x₁²/H₀, x₁ the first amount
+  to arrive: a jump that a bounded score cannot undo. Started smaller, in the second run, it held.
+- **The chord's root in space** (OCT; §12.3). Laid on the chord in space, h + v + v₂ = 1, the even weight was predicted
+  to cost a square root at every point where it is worked out, whatever is summed. It costs one for the total and for
+  whatever is of even degree in the direction's components. What is of odd degree brings its own power of the distance,
+  and the root clears (worked out after the run). The rest held: the half-slope chart is space's root-free one.
+- **Least squares on bearing lines** (STC; §7.3). In a simulation of our own the first fit left an error in the shape
+  that more standpoints did not take away, the reads' errors being in the lines themselves. Maximum likelihood removed
+  it.
+- **An amplitude of our own** (§5.2). Our estimator of the quasar dipole missed the published amplitude by 22%.
+
+Others were slips: a tolerance under the sampling error, a derivation, a test that left out a term. Each stays recorded,
+with the run that replaced it where there is one.
 
 ## 12. What this changes, and what is open
 
@@ -4405,7 +4448,8 @@ record. By section:
   `plans/mrb/`, `plans/haf-plan.md`, `runs/haf/`; the equation of state, `plans/eos-plan.md`, `runs/eos/`,
   `plans/evd-plan.md`, `runs/evd/`, `runs/fly/`; the face from home, `plans/cfh-plan.md`, `runs/cfh/`; the flock,
   `plans/vsk-plan.md`, `runs/vsk/`. The data are Taylor's table and JPL's Small-Body Database.
-- §11: seeds, `plans/tcf-plan.md`, `runs/tcf/`; relief, `plans/ref-plan.md`.
+- §11: seeds, `plans/tcf-plan.md`, `runs/tcf/`; relief, `plans/ref-plan.md`, `plans/ref/`. The others are under the
+  sections they point to.
 
 Each dataset's source, licence and checksum are in its plan; large data are not committed. The working record of all of
 it is `papers/physics.md`.
@@ -4781,6 +4825,8 @@ Letac, G. (1977). Which functions preserve Cauchy laws? *Proceedings of the Amer
 
 Lindstrom, P. (2019). Universal coding of the reals using bisection. *CoNGA '19*, ACM, DOI 10.1145/3316279.3316286.
 
+Maia, J. (2024). Spherical harmonic models of the shape of Mercury. Zenodo, 10809345. CC BY 4.0.
+
 Mandelbrot, B. (1963). The variation of certain speculative prices. *The Journal of Business* 36, 394–419. (Not
 opened.)
 
@@ -4811,6 +4857,10 @@ weak gravitational lensing. *Monthly Notices of the Royal Astronomical Society* 
 
 Hill, R. J. (1992). Rietveld refinement round robin. I. Analysis of standard X-ray and neutron data for PbSO₄. *Journal
 of Applied Crystallography* 25, 589–610.
+
+Hirt, C. and Rexer, M. (2015). Earth2014: 1 arc-min shape, topography, bedrock and ice-sheet models, available as
+gridded data and degree-10,800 spherical harmonics. *International Journal of Applied Earth Observation and
+Geoinformation* 39, 103–112. (Not opened; its data used.)
 
 Hofsäss, S., Padilla-Castillo, J. E., Wright, S. C., Kray, S., Thomas, R., Sartakov, B. G., Ohayon, B., Meijer, G. and Truppe, S. (2023). High-resolution isotope-shift spectroscopy of Cd I. arXiv:2210.11425.
 
@@ -5171,6 +5221,11 @@ Wheeler, J. A. and Feynman, R. P. (1945). Interaction with the absorber as the m
 Modern Physics* 17, 157–181.
 
 Whitehead, A. N. (1929). *Process and Reality: An Essay in Cosmology*. Macmillan. (Opened at p. 32.)
+
+Wieczorek, M. A. (2015). Spherical harmonic model of the planet Venus: VenusTopo719. Zenodo, 3870926. CC BY 4.0.
+
+Wieczorek, M. (2024). Spherical harmonic models of the shape of Mars [MOLA], of the Moon [LOLA], and of asteroids (4)
+Vesta and (1) Ceres [DLR SPG]. Zenodo, 10820719, 10820774, 10820681 and 10820608. CC BY 4.0.
 
 Wiener, T. F. (1962). *Theoretical Analysis of Gimballess Inertial Reference Equipment Using Delta-Modulated Instruments*. Sc.D. thesis, Massachusetts Institute of Technology.
 

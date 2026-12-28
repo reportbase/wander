@@ -2729,3 +2729,13 @@ was not tried; the cooling gas's shortfall agrees with the published one in sign
 equation of state is reproduced on exact contacts at one filling. Told now: the killed predictions of POL, POR, ENG,
 PEX, PTA, MJA, CNB, RUB, MRB, HAF's first run, CFH and VSK. One row of §13 and "Code and data" are in step, and 15
 references are added. No run's verdict is changed.*
+
+*28 December 2026: §11 read cold and its 34 repairs made (Tom, asked whether to make them: "yes, make the 34 repairs to
+section 11"; `plans/physics-cold-13.md`). Its name was "Where the sort failed"; about half of what it holds was at fault
+in our own prediction or method, and it has three parts now. Put right: of the airless bodies only the Moon has its most
+relief at a tenth to a fortieth of the radius; the weak values scatter from 0.71 to 1.45 of the bare curve; the failed
+χ² of 387 was over panels that passed as well; the ring's 13.7% came of the closures and not of a richer model; and the
+two distance methods drift apart on the 58 galaxies that have both, and not away from them. Said now: that 21 of 35 seed
+fits ended on a bound and the mixture of winds was not tested; that the phase qubit's gap is 2 to 7% if decay is kept
+and 12 to 15% if not; and what was seen only after its run. §5.2, §8.5 and "Code and data" are in step, and four
+references are added. No run's verdict is changed.*

@@ -14739,6 +14739,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper's §11 repaired** (28 Dec 2026; Tom, asked whether to make the 34 repairs: "yes, make the 34
+  repairs to section 11"; `plans/physics-cold-13.md`, "What was done"; no ruling). All 34. The section is "Where the
+  predictions failed" now, in three parts: where the world did otherwise, a loop's leftover, and where the fault was
+  our own. Four references added; WVD's plan has a dated note. No run's verdict and no ruling is moved.
 - **The physics paper read cold, its §11** (28 Dec 2026; Tom, asked whether to read it next: "yes, read section 11
   cold"; `plans/physics-cold-13.md`, `runs/physics-cold/thirteenth.py`; no ruling). "Where the sort failed", by a
   Claude new to it and by the one that keeps it: 34 repairs listed and none made, nine passages drafted. No killed run
