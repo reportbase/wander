@@ -2342,6 +2342,10 @@ that sets the two numbers and the whole list side by side on the same looks, wit
 from eight knocks off the list is much the closer after a thousand looks. C5.83 says so now and has one more check,
 `runs/growing-body/guess.py`. No ruling is made and no premise is moved.*
 
+*28 December 2026: the first page's table, the row "K not free to change", last cell (Tom, asked whether to make the
+one-line mend: "yes"). It asked what holds K where it is, and §15a has a case: a home in a row of like hollows. The
+cell now says so, and that for the fitted step nothing is seen. No premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
