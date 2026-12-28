@@ -2387,6 +2387,9 @@ whether to build a walk round a triangle on a globe: "yes"). §10 gains a paragr
 ground, a slip and a compass beside it, and C10.13 says it and has one more check, `runs/arrow-round/arrow.py`. No
 ruling is made and no premise is moved.*
 
+*28 December 2026, and after that: the first page's "a finite number K" points to its reason in §2, "Why a read has a
+finite number of places" (Tom, asked whether to add the pointer: "ok"; R1926). Nothing else is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

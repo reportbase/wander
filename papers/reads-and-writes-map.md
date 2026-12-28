@@ -10,7 +10,7 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | --- | --- | --- | --- |
 | 1–6 | **Reads and Writes** | 2 | 0 |
 | 7–35 | For the reader | 0 | 3 |
-| 36–259 | The model on one page | 13 | 74 |
+| 36–259 | The model on one page | 13 | 75 |
 | 260–314 | Opening | 5 | 22 |
 | 315–316 | **Part I. Relation space** | 0 | 0 |
 | 317–505 | 1. Relation a and relation b | 20 | 53 |
@@ -54,7 +54,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 
 ### The model on one page (line 36)
 
-- 50: Put in for the read — R1702, R1739, R1742, R1817, R1819, R1826, R1829, R1830, R1837, R1840, R1844, R1850, R1921, R1924 — [C0.4]
+- 50: Put in for the read — R1702, R1739, R1742, R1817, R1819, R1826, R1829, R1830, R1837, R1840, R1844, R1850, R1921, R1924, R1926 — [C0.4]
 - 70: Said of a pair alone,
 - 74: What follows for the read — R1695, R1704, R1705, R1736, R1739, R1761, R1804, R1819, R1821, R1824, R1826, R1827, R1828, R1829, R1830, R1838, R1844
 - 114: Put in for the write — R1746, R1783, R1831, R1836, R1847, R1854, R1857, R1862, R1863, R1898, R1903, R1910
@@ -1173,7 +1173,7 @@ read again.
 - R1922: 4951 (11, What no record tells)
 - R1924: 50 (The model on one page, Put in for the read); 220 (The model on one page, To explore it, drop one thing); 370 (1, Laid straight); 716 (2, What it rests on); 1055 (2, One clause for the weight); 1065 (2, The weight is a count); 1374 (2, Why every read has its K places); 1601 (2, What is put in, what is not known, and what is o); 1743 (3, Nothing picks a point); 1806 (3, What it is not)
 - R1925: 3136 (5, Another thing's leavings); 7442 (Closing, Open questions)
-- R1926: 1402 (2, Why a read has a finite number of places)
+- R1926: 50 (The model on one page, Put in for the read); 1402 (2, Why a read has a finite number of places)
 
 ## Runs the paper cites
 
