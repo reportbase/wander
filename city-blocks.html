@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>City blocks</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 3, "Where a stream
+   comes in parts", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#map, #every, #bar { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; touch-action: none; cursor: grab; } #every { touch-action: pan-y; cursor: pointer; } #bar { touch-action: pan-y; cursor: ew-resize; } #map:focus:not(:focus-visible) { outline: none; } .seg button:disabled { opacity: .4; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 14px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>City blocks</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegN">Blocks to walk</span><div class="seg" id="segN" role="group" aria-labelledby="lsegN"><button type="button" id="bLess" aria-label="One block fewer">−</button><button type="button" data-v="3">3</button><button type="button" data-v="7">7</button><button type="button" data-v="11">11</button><button type="button" data-v="24">24</button><button type="button" id="bMore" aria-label="One block more">+</button></div></div>
+      <div class="ctl"><span id="lsegO">Over</span><div class="seg" id="segO" role="group" aria-labelledby="lsegO"><button type="button" data-v="town">A town</button><button type="button" data-v="field">An open field</button></div></div>
+      <div class="ctl"><span id="lsegK">Places</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="4">4</button><button type="button" data-v="8">8</button><button type="button" data-v="16">16</button><button type="button" data-v="32">32</button></div></div>
+      <div class="ctl"><span id="lo">The walks</span><div class="seg" role="group" aria-labelledby="lo"><button type="button" id="bAll">Every one</button></div></div>
+    </div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="map" viewBox="0 0 360 360" tabindex="0" role="group" aria-label="A town in square blocks, seen from above, and a walk of so many blocks from the corner at the lower left: east in blue, then north in red. Every walk as long as that ends on the slanting line. The lines from the first corner are the edges of the read's places. A place is green if some walk can end in it, and broken where none can. Gold is as much east as north. Drag the end, or the arrow keys."></svg></div>
+    <div class="figure"><svg id="every" viewBox="0 0 360 360" role="group" aria-label="Every number of blocks, a row each, one block at the top. Across are the places, all east at the right and all north at the left, green where some walk of so many blocks can end. The rows are full from some way down. Press a square to walk there."></svg></div>
+  </div>
+  <div class="figure"><svg id="bar" role="group" aria-label="The same walk as one bar, blue for east and red for north, cut into its blocks. Under it are the read's places, and a dot for every way a walk of so many blocks can be shared. A place with no dot in it is empty. Drag the cut."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // CITY BLOCKS (28 Dec 2026, Tom, after the lamp page: "build the next demo"; plans/claim-demos.md, section 44).
+  // The paper's section 3, "Where a stream comes in parts" (C3.17; R1843); runs/city-blocks/blocks.py and runs/no-count/check.py.
+  //
+  // Walk a set number of blocks from one corner of a town, some of them east (a, blue) and the rest north (b, red). How do a and b stand where you end?
+  // A read of K places has them laid from home (all east) to the horizon (all north), and it lays the same K places whatever the town: it never asks how many blocks there were.
+  // What the blocks change is where you can end. n whole blocks end at n + 1 corners and nowhere else, so with few blocks some places have no corner in them, and no walk ends there.
+  // At K = 8 three blocks end in 4 of the places, seven in 6, and from eleven on there is a corner in every one: to a read of few places many blocks are as good as no blocks.
+  // Taken away: the blocks. Over an open field you can stop anywhere along the last line, and every place can be ended in, at every K.
+  // Put in: which it is, the town or the field. It is the paint's and never the read's (that streams are continuous is put in). The green says where a walk can end; the read does not work that out.
+  // A demonstration, never evidence.
+  const $ = id => document.getElementById(id), css = n => 'var(--' + n + ')', q = new URLSearchParams(location.search), calm = matchMedia('(prefers-reduced-motion: reduce)').matches, f = v => (Math.round(v * 100) / 100).toString(), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), one = (k, d, L) => L.includes(q.get(k)) ? q.get(k) : d, num = (k, d, a, b) => { const v = parseFloat(q.get(k)); return Number.isFinite(v) ? clamp(v, a, b) : d; };
+  const state = { K: +one('K', '8', ['4', '8', '16', '32']), on: one('on', 'town', ['town', 'field']), n: 0, b: num('north', .4, 0, 1), going: false }; // b: the share of the walk that went north
+  const most = (K = state.K) => K > 16 ? 48 : 24, town = () => state.on === 'town'; state.n = Math.round(num('n', 5, 1, most()));
+  const share = () => town() ? Math.round(state.b * state.n) / state.n : state.b; // in a town a walk ends on a corner
+  // the place of the K that b of the walk, as a share, ends in; the nexus is told by comparing the two, never by its angle
+  function place(b, K = state.K) { return b >= 1 ? K - 1 : b === .5 ? K / 2 : Math.min(K - 1, Math.floor(2 * K * Math.atan2(b, 1 - b) / Math.PI + 1e-12)); }
+  const edge = (j, K = state.K) => { if (j <= 0) return 0; if (j >= K) return 1; if (j === K / 2) return .5; const t = Math.tan(j * Math.PI / (2 * K)); return t / (1 + t); };
+  function met(n, K = state.K) { const s = new Set(); if (!town()) for (let j = 0; j < K; j++) s.add(j); else for (let b = 0; b <= n; b++) s.add(place(b / n, K)); return s; }
+  const O = 22, S = 316, V = 360; // the town drawn, home at the lower left
+  function map() {
+    const n = state.n, u = S / n, X = a => O + a * S, Y = b => V - O - b * S, b = share(), a = 1 - b, now = place(b), M = met(n); let s = '';
+    if (town()) { const g = Math.min(5, u * .16); let d = ''; for (let i = 0; i < n; i++) for (let j = 0; i + j < n; j++) d += `M${f(O + i * u + g)},${f(V - O - (j + 1) * u + g)}h${f(u - 2 * g)}v${f(u - 2 * g)}h${f(2 * g - u)}z`; s += `<path d="${d}" fill="${css('line')}" opacity="0.55"/>`; } else s += `<path d="M${X(0)},${Y(0)}H${X(1)}L${X(0)},${Y(1)}z" fill="${css('line')}" opacity="0.4"/>`;
+    for (let j = 0; j < state.K; j++) if (M.has(j)) { const p = edge(j), r = edge(j + 1); s += `<path d="M${X(0)},${Y(0)}L${f(X(1 - p))},${f(Y(p))}L${f(X(1 - r))},${f(Y(r))}z" fill="${css('over')}" fill-opacity="${j === now ? .5 : .15}"/>`; }
+    for (let j = 0; j <= state.K; j++) { const p = edge(j); s += `<path d="M${X(0)},${Y(0)}L${f(X(1 - p))},${f(Y(p))}" stroke="${css('fg')}" stroke-width="${state.K > 16 ? .7 : 1}" opacity="0.45"/>`; }
+    // the line where every walk of this length ends: green along a place a walk can end in, broken along one it cannot
+    for (let j = 0; j < state.K; j++) { const p = edge(j), r = edge(j + 1); s += `<path d="M${f(X(1 - p))},${f(Y(p))}L${f(X(1 - r))},${f(Y(r))}" stroke="${css(M.has(j) ? 'over' : 'fg')}" stroke-width="${M.has(j) ? 5 : 1.5}"${M.has(j) ? '' : ' stroke-dasharray="3 4"'}/>`; }
+    if (town()) for (let i = 0; i <= n; i++) s += `<circle cx="${f(X(1 - i / n))}" cy="${f(Y(i / n))}" r="${f(clamp(u * .16, 2, 5))}" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="1.5"/>`;
+    s += `<path d="M${X(0)},${Y(0)}H${f(X(a))}" stroke="${css('a')}" stroke-width="6" stroke-linecap="round"/><path d="M${f(X(a))},${Y(0)}V${f(Y(b))}" stroke="${css('b')}" stroke-width="6" stroke-linecap="round"/><path d="M${f(X(.5) + 9)},${f(Y(.5) - 9)}l11,-3l-8,-8z" fill="#e8a500"/><circle cx="${X(0)}" cy="${Y(0)}" r="6" fill="${css('fg')}"/><circle cx="${f(X(a))}" cy="${f(Y(b))}" r="10" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="4"/>`; $('map').innerHTML = s;
+  }
+  // every number of blocks, a row each, few at the top, and the K places across, home at the right: green where some walk of so many blocks ends. Each place is drawn as wide as the next
+  const G = 8;
+  function every() { const K = state.K, R = most(), cw = (V - 2 * G) / K, rh = (V - 2 * G) / R, now = place(share()); let s = '', y = '', e = ''; for (let n = 1; n <= R; n++) { const M = met(n); for (let j = 0; j < K; j++) { const c = `M${f(G + (K - 1 - j) * cw + .5)},${f(G + (n - 1) * rh + .5)}h${f(cw - 1)}v${f(rh - 1)}h${f(1 - cw)}z`; if (M.has(j)) y += c; else e += c; } } s = `<path d="${e}" fill="${css('line')}" opacity="0.45"/><path d="${y}" fill="${css('over')}" opacity="0.6"/>`;
+    const t = G + (state.n - 1) * rh; s += `<rect x="${f(G + (K - 1 - now) * cw + 1)}" y="${f(t + 1)}" width="${f(cw - 2)}" height="${f(rh - 2)}" fill="${css('over')}"/><rect x="${G - 3}" y="${f(t - 1)}" width="${V - 2 * G + 6}" height="${f(rh + 2)}" rx="2" fill="none" stroke="${css('fg')}" stroke-width="2.5"/>`; $('every').innerHTML = s; }
+  // the walk as a bar, east in blue and north in red, cut into its blocks, and the K places under the cut
+  const wide = el => Math.max(300, Math.min(832, el.clientWidth || 832)); let bw = 0;
+  function bar() { const el = $('bar'), w = bw = wide(el), n = state.n, b = share(), M = met(n), now = place(b), m = 14, L = w - 2 * m, X = v => m + v * L; el.setAttribute('viewBox', `0 0 ${w} 104`); let s = `<rect x="${m}" y="12" width="${f((1 - b) * L)}" height="30" fill="${css('a')}"/><rect x="${f(X(1 - b))}" y="12" width="${f(b * L)}" height="30" fill="${css('b')}"/>`; if (town()) for (let i = 1; i < n; i++) s += `<path d="M${f(X(i / n))},12v30" stroke="${css('panel')}" stroke-width="${n > 24 ? 1 : 2}"/>`;
+    for (let j = 0; j < state.K; j++) { const p = X(1 - edge(j + 1)), r = X(1 - edge(j)); s += M.has(j) ? `<rect x="${f(p + .75)}" y="58" width="${f(r - p - 1.5)}" height="26" fill="${css('over')}" fill-opacity="${j === now ? .85 : .3}"/>` : `<rect x="${f(p + 1.5)}" y="59" width="${f(r - p - 3)}" height="24" fill="none" stroke="${css('fg')}" stroke-width="1.2" stroke-dasharray="3 4"/>`; } if (town()) for (let i = 0; i <= n; i++) s += `<circle cx="${f(X(i / n))}" cy="71" r="${n > 24 ? 2 : 3}" fill="${css('fg')}"/>`;
+    s += `<path d="M${f(X(1 - b))},6V90" stroke="${css('fg')}" stroke-width="3" stroke-linecap="round"/><path d="M${f(X(.5))},90l-6,10h12z" fill="#e8a500"/>`; el.innerHTML = s; }
+  function draw() { map(); every(); bar(); for (const [id, v] of [['segK', String(state.K)], ['segO', state.on], ['segN', String(state.n)]]) for (const b of $(id).children) if (b.dataset.v) b.setAttribute('aria-pressed', b.dataset.v === v); $('bLess').disabled = state.n <= 1; $('bMore').disabled = state.n >= most(); }
+  // ── every walk of this length in turn, from all east round to all north, and back to where you were ──
+  let raf = 0, was = 0, run = 0, back = 0; const go = () => { if (!raf) raf = requestAnimationFrame(tick); }, stop = () => { state.going = false; };
+  function tick(t) { raf = 0; if (!state.going) return; const dt = clamp(t - was, 0, 100) / 1000; was = Math.max(was, t); run += dt / clamp(state.n * .45, 3.5, 9); if (run >= 1) { state.going = false; state.b = back; } else { const c = town() ? Math.min(state.n, Math.floor(run * (state.n + 1))) / state.n : run; if (c !== state.b) state.b = c; else { go(); return; } } draw(); go(); }
+  function play(on = true) { if (!state.going) back = share(); if (on && !calm) { run = 0; state.b = 0; state.going = true; was = performance.now(); go(); } draw(); }
+  const set = n => { stop(); const b = state.b; state.n = clamp(n, 1, most()); state.b = b; draw(); };
+  $('segK').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.K = +b.dataset.v; state.n = Math.min(state.n, most()); draw(); } }); $('segO').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.on = b.dataset.v; draw(); } }); $('segN').addEventListener('click', e => { const b = e.target.closest('button'); if (b && b.dataset.v) set(+b.dataset.v); }); $('bLess').addEventListener('click', () => set(state.n - 1)); $('bMore').addEventListener('click', () => set(state.n + 1)); $('bAll').addEventListener('click', () => play());
+  const at = (el, e, w, h) => { const b = el.getBoundingClientRect(); return [(e.clientX - b.left) / b.width * w, (e.clientY - b.top) / b.height * h]; };
+  function hold(el, move) { let id = null; el.addEventListener('pointerdown', e => { stop(); id = e.pointerId; try { el.setPointerCapture(id); } catch (_) {} move(e); e.preventDefault(); }); el.addEventListener('pointermove', e => { if (e.pointerId === id) move(e); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { id = null; }); }
+  // on the map the end goes to the place on the last line nearest the finger; on the bar to the cut under it; on the rows to so many blocks, and the corner nearest the place pressed
+  hold($('map'), e => { const [x, y] = at($('map'), e, V, V); state.b = clamp(.5 + ((V - O - y) - (x - O)) / S / 2, 0, 1); draw(); }); hold($('bar'), e => { state.b = clamp(1 - (at($('bar'), e, bw, 104)[0] - 14) / (bw - 28), 0, 1); draw(); });
+  hold($('every'), e => { const [x, y] = at($('every'), e, V, V), K = state.K, j = K - 1 - clamp(Math.floor((x - G) / (V - 2 * G) * K), 0, K - 1); state.n = 1 + clamp(Math.floor((y - G) / (V - 2 * G) * most()), 0, most() - 1); state.b = (edge(j) + edge(j + 1)) / 2; if (town()) for (let i = 0; i <= state.n; i++) if (place(i / state.n) === j) { state.b = i / state.n; break; } draw(); });
+  $('map').addEventListener('keydown', e => { const s = town() ? 1 / state.n : .01, k = { ArrowUp: s, ArrowLeft: s, ArrowDown: -s, ArrowRight: -s }[e.key]; if (!k) return; e.preventDefault(); stop(); state.b = clamp(share() + k, 0, 1); draw(); });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__blocks = { state, place, edge, met, share, most, draw, play }; play(q.get('go') !== '0');
+})();
+</script>
+</body>
+</html>
