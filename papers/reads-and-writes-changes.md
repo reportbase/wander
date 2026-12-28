@@ -2562,6 +2562,12 @@ read, physical space the write", with the box figures of `plans/box-count.md`; "
 "K is a setting from physical space", the connection being the thumb's value. C4.46 added; C3.22, C4.8, C4.17, C5a.9 and
 C9.6 reworded; the state page's one use. The first page is as it was.*
 
+*28 December 2026, last: §4 gains "The noise hypothesis" (Tom: "hypothesis: physical space finds k indirectly, by
+aggregating at a resolution less than the systems noise, so that distortion of laying discrete blocks onto a continuous
+cauchy is small enough to not be noticed."; "record the first part as a hypothesis"; R1940): physical space finds K by
+aggregating finer than its noise, about 0.8/σ² equal boxes under a noise σ. Kept apart as the world-of-cycles hypothesis
+is; the part on conscious systems left out under R1747. C4.47; the state page names it. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

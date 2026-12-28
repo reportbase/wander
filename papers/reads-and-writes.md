@@ -2400,6 +2400,18 @@ its middle, they leave w/(2π) of the weight inside them at any count; for N box
 (`plans/box-count.md`, three predictions written first, all held). The thumb's value enters none of it. The boxes are
 the write's, a proposal of Tom's; how they stand to the K places of equal weight is not worked.
 
+**The noise hypothesis** (R1940; Tom: "hypothesis: physical space finds k indirectly, by aggregating at a resolution
+less than the systems noise, so that distortion of laying discrete blocks onto a continuous cauchy is small enough to
+not be noticed."; "record the first part as a hypothesis"). Physical space finds K indirectly: things aggregate at a
+resolution finer than their own noise, so that the gap left by laying discrete boxes on the continuous Cauchy is under
+the noise and goes unnoticed. It is a hypothesis, kept apart from what the paper claims, as the world-of-cycles
+hypothesis is (R1745): nothing rests on it, and it is no ruling that things find a K (R1809, R1854). With the box
+figures above it has a number. The gap left at resolution w is about w/π of the weight, so under a noise σ, counted as a
+share of the weight (a choice), w is under πσ and the count at least 8/w², about 0.8/σ². A system twice as noisy needs a
+quarter of the boxes, and where the noise is that of m independent parts, σ going as 1/√m, the count grows as m. So it
+is a claim a measurement could fail: a system whose count is far from 0.8/σ² would count against it. No data are known
+that give both a system's noise and its count, and no run is planned.
+
 **K is a setting from physical space.** It is not where relation space is joined to physical space: that is where the
 thumb is given a value, and K, the resolution, is a second setting, not tied to it (R1939). Because K is unitless and
 named by both sides, it is what can be measured across them: only when routes sharing no premise agree on one thing's K,

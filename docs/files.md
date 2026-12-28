@@ -704,7 +704,8 @@ amend then run"), under two seconds: all three held, P1 to 0.04% or better, P2 t
 + 1, the one more the box at home; coarse, at w = 2, the gap inside is 11% under w/(2π); at every resolution the gap
 left at the count is about w/π and the reach about 4/w thumbs. Recorded the same day as R1939 (Tom: "Rule and sweep"),
 in §4 "Relation space is the read, physical space the write", C4.46, with "physics" swept to "physical space" where it
-names where a value comes from.
+names where a value comes from. Its figures give the noise hypothesis a number (R1940, the same day): under a noise σ,
+about 0.8/σ² boxes.
 
 *`plans/mutual-curve.md` and `runs/mutual-curve/check.py`, the mutual curve of three, and the fisheye (28 Dec 2026; Tom:
 "three things in a b c in a relation space have a mutual curve. seems like the fisheye is related to that somehow"):*

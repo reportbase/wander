@@ -298,6 +298,7 @@ and C5.53's place is the first page. New rows take the next number of their sect
 | C4.44 | K has no unit and is named by the read and the write both, so it is what can be measured across them, and only where routes sharing no premise agree on one thing's K; one route is a reading. | reading | KMS; FPK | none | R1659, R1802 | §4 "K is a setting from physical space" |
 | C4.45 | A number in a unit is an amount, a count gives a size, and a convention or a frame is no write. The bits got by running the cycle on data are bookkeeping about the data. What living things do is out of scope, and nothing is said of it. | def | | | R1746, R1747, R1421, R1175, R1176 | §4 "What counts as a write" |
 | C4.46 | Laid as boxes all one width w on the Cauchy, the first centred at home, the gap inside is w/(2π) at any count, the best width for N boxes 2√2/√N, and at resolution w the count past which more boxes stop helping 8/w² and one more; the thumb's value enters none of it. | exact | `runs/box-count/check.py` | none | R1939 | §4 "Relation space is the read, physical space the write" |
+| C4.47 | Hypothesis: physical space finds K indirectly, aggregating at a resolution finer than its noise, so the gap of discrete boxes on the Cauchy goes unnoticed; with equal boxes the count is then at least about 0.8/σ², σ the noise as a share of the weight. No data tried. | open | | none | R1940, R1939, R1809 | §4 "The noise hypothesis" |
 
 ### §5. The cycle
 
