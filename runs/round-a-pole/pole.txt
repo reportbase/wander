@@ -1,0 +1,22 @@
+in fractions, the place walked to has the slopes composed and is (1 + t^2)^(n/2) off: 200 of 200
+once round
+     6 steps: short by 0.22799 of the way, the same on a rope;   9.2164 times as far off | all one length: short by 0.48325, 2.7531 times
+    12 steps: short by 0.07878 of the way, the same on a rope;   4.2789 times as far off | all one length: short by 0.35580, 2.0712 times
+    24 steps: short by 0.02195 of the way, the same on a rope;   2.2156 times as far off | all one length: short by 0.24114, 1.6263 times
+    48 steps: short by 0.00565 of the way, the same on a rope;   1.5034 times as far off | all one length: short by 0.14983, 1.3500 times
+    96 steps: short by 0.00142 of the way, the same on a rope;   1.2277 times as far off | all one length: short by 0.08618, 1.1880 times
+   192 steps: short by 0.00036 of the way, the same on a rope;   1.1082 times as far off | all one length: short by 0.04679, 1.0980 times
+   384 steps: short by 0.00009 of the way, the same on a rope;   1.0527 times as far off | all one length: short by 0.02448, 1.0501 times
+   768 steps: short by 0.00002 of the way, the same on a rope;   1.0260 times as far off | all one length: short by 0.01254, 1.0254 times
+   twice the steps, of 3,072: the shortfall over 4.000, the distance over 2.003; all one length: over 1.994 and 1.997
+half round
+     6 steps: short by 0.07878 of the way, the same on a rope;   2.0686 times as far off | all one length: short by 0.24887, 1.6263 times
+    12 steps: short by 0.02195 of the way, the same on a rope;   1.4885 times as far off | all one length: short by 0.15250, 1.3500 times
+    24 steps: short by 0.00565 of the way, the same on a rope;   1.2261 times as far off | all one length: short by 0.08700, 1.1880 times
+    48 steps: short by 0.00142 of the way, the same on a rope;   1.1080 times as far off | all one length: short by 0.04702, 1.0980 times
+    96 steps: short by 0.00036 of the way, the same on a rope;   1.0527 times as far off | all one length: short by 0.02454, 1.0501 times
+   192 steps: short by 0.00009 of the way, the same on a rope;   1.0260 times as far off | all one length: short by 0.01255, 1.0254 times
+   384 steps: short by 0.00002 of the way, the same on a rope;   1.0129 times as far off | all one length: short by 0.00635, 1.0128 times
+   768 steps: short by 0.00001 of the way, the same on a rope;   1.0064 times as far off | all one length: short by 0.00319, 1.0064 times
+   twice the steps, of 3,072: the shortfall over 4.000, the distance over 2.001; all one length: over 1.999 and 1.999
+a thousand steps, half round: 1.005 times as far off
