@@ -1,0 +1,9 @@
+== glg_tte_n0_190814_01z_v00.fit.gz  sha256 ok
+   T= 0.01: bins= 209110 mean n=    10.67  SD(z)=0.9961  sigma_q=0.15248  w_half=0.33136  w_half/(C sigma_q)=1.0451 held  w sqrt(n)=1.0823  K_weight=     2.37  N_width=        5.6
+   T=  0.1: bins=  20921 mean n=   106.63  SD(z)=0.9892  sigma_q=0.04790  w_half=0.09983  w_half/(C sigma_q)=1.0024 held  w sqrt(n)=1.0309  K_weight=     7.87  N_width=       51.2
+   T=    1: bins=   2091 mean n=  1066.24  SD(z)=1.0653  sigma_q=0.01631  w_half=0.03069  w_half/(C sigma_q)=0.9047 FAILED  w sqrt(n)=1.0020  K_weight=    25.59  N_width=      532.0
+== glg_tte_n0_190814_02z_v00.fit.gz  sha256 ok
+   T= 0.01: bins= 362474 mean n=    12.07  SD(z)=0.9992  sigma_q=0.14380  w_half=0.31220  w_half/(C sigma_q)=1.0440 held  w sqrt(n)=1.0846  K_weight=     2.52  N_width=        6.1
+   T=  0.1: bins=  36257 mean n=   120.67  SD(z)=0.9929  sigma_q=0.04520  w_half=0.09508  w_half/(C sigma_q)=1.0116 held  w sqrt(n)=1.0444  K_weight=     8.26  N_width=       56.3
+   T=    1: bins=   3625 mean n=  1206.66  SD(z)=1.0540  sigma_q=0.01517  w_half=0.03061  w_half/(C sigma_q)=0.9701 held  w sqrt(n)=1.0631  K_weight=    25.66  N_width=      534.8
+P1 FAILED

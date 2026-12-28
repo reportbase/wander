@@ -1,0 +1,8 @@
+== glg_tte_n0_190814_01z_v00.fit.gz
+   T= 0.01: SD(z)=0.9961 1.4826 MAD(z)=1.0484 |z|>5: 0  w_half/(C sigma by SD)=1.0451  w_half/(C sigma by MAD)=0.9929
+   T=  0.1: SD(z)=0.9892 1.4826 MAD(z)=0.9851 |z|>5: 0  w_half/(C sigma by SD)=1.0024  w_half/(C sigma by MAD)=1.0066
+   T=    1: SD(z)=1.0653 1.4826 MAD(z)=0.9921 |z|>5: 1  w_half/(C sigma by SD)=0.9047  w_half/(C sigma by MAD)=0.9714
+== glg_tte_n0_190814_02z_v00.fit.gz
+   T= 0.01: SD(z)=0.9992 1.4826 MAD(z)=1.0484 |z|>5: 0  w_half/(C sigma by SD)=1.0440  w_half/(C sigma by MAD)=0.9951
+   T=  0.1: SD(z)=0.9929 1.4826 MAD(z)=0.9941 |z|>5: 1  w_half/(C sigma by SD)=1.0116  w_half/(C sigma by MAD)=1.0105
+   T=    1: SD(z)=1.0540 1.4826 MAD(z)=1.0167 |z|>5: 2  w_half/(C sigma by SD)=0.9701  w_half/(C sigma by MAD)=1.0058
