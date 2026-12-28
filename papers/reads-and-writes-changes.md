@@ -2434,6 +2434,13 @@ moved.*
 vantage, pointing to physics §12.2 (Tom: "physics has many constants, perhaps some of them can be attributed to dhv vs
 shv framing", then "add it as a open question"). No ruling is made and no premise is moved.*
 
+*28 December 2026, and after that: the first page, read cold, has its 19 repairs (Tom, asked whether to make them and
+add a row for the middle: "yes, make the repairs and add the row"; `plans/first-page-cold-2.md`). A thing that holds
+still is told without end by a leaning answer only where the lean goes with the places and is small enough, or the
+step is made to shrink; on a row of the table K steps end at two places, and no home has two across; conditions left
+out are put back; and the table has a row for a home that does not go to the middle of the kept place (R1929). No
+premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

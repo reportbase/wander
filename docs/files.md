@@ -1,7 +1,8 @@
 *`plans/first-page-cold-2.md`, `runs/first-page-cold-2/check.py` (28 Dec 2026, Tom, asked whether to read the first page of
 *Reads and Writes* cold and list what needs repair: "yes, read the first page cold"):* no result falls. 19 repairs are
-listed and none is made: six errors, the chief being that a still thing is not told without end by every answer that leans,
-six conditions left out and seven points of clarity. One point is for Tom, a row for a home that does not go to the middle.
+listed, and were made the same day: six errors, the chief being that a still thing is not told without end by every answer
+that leans, six conditions left out and seven points of clarity. The table gained a row for a home that does not go to the
+middle.
 
 *`plans/why-the-write.md`, `runs/why-the-write/check.py` (28 Dec 2026, Tom, asked whether to go through what is put in for
 the write and list which parts have a reason: "yes, go through the write"):* two parts are held with no reason, that

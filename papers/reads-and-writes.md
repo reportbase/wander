@@ -67,14 +67,14 @@ together. A *step* is one of the K, or it is home's, and then it is called so.
 And one naming: a, b and c name three places too, all a, all b and all c, each across from the others. Three such
 always exist, and any three such are alike (R1830).
 
-**Said of a pair alone,** the second is *a change of names*: K steps change nothing but which of the two is called a.
-With that, a possible third comes to the same as *mixture*, that a read is every mixture of a and b: with a third
-mixture follows (below), and a pair that has both leaves room for one (§2, "Which pairs a third could join").
+**Said of a pair alone,** the second is *a change of names*: for every K, K steps change nothing but which of the two
+is called a. With that, a possible third comes to the same as *mixture*, that a read is every mixture of a and b: with
+a third mixture follows (below), and a pair that has both leaves room for one (§2, "Which pairs a third could join").
 
 **What follows for the read.** The step from the two things to the ordinary relation space, where any place can be
-carried to any other and the moves are turns, rests on theorems of Salzmann's (1962) and an argument between them that
-no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). The first four
-below are that step, and are argued. The rest is exact or classical once that step is granted.
+carried to any other and the moves are turns, rests on theorems of Salzmann's (1962, 1969) and an argument between
+them that no mathematician has read (§2, "The K places in place of the clause", "Crossing names the ratios"). The
+first four below are that step, and are argued. The rest is exact or classical once that step is granted.
 
 - *A surface.* Two numbers tell the places near any one, so the places of a, b and c are a surface, in one piece and
   with no edge (§2, "One number"; R1844).
@@ -90,8 +90,8 @@ below are that step, and are argued. The rest is exact or classical once that st
 - *The sides.* With a third, a place also says which side of home each member stands on (§2, "Which side each stands
   on"; R1827, R1838).
 - *The ratio.* Reads crossing make the one number a ratio, how b stands to a, s = b/a (§2, "Crossing names the
-  ratios"; R1829). Swapping the names, with nothing turned, turns s into 1/s and leaves one ratio where it was, a = b,
-  the **nexus**. (On the ring, below, it leaves the join as well.) One of a counts as one of b (§2).
+  ratios"; R1829). Swapping the names, with nothing turned, turns s into 1/s and leaves one ratio above 0 where it
+  was, a = b, the **nexus**. (On the ring, below, it leaves the join as well.) One of a counts as one of b (§2).
 - *Mixture.* A read is every mixture of its home and what lies across, all a to all b (§2, "One premise in place of
   two").
 - *The turn.* K steps take (a, b) to (−b, a). That changes only the names and which way round, and so no ratio stays
@@ -130,8 +130,8 @@ reason, and which two have none, is in §5, "Why the parts of the write" (R1929)
 
 Say first that the place it is in is kept for certain, a *sharp answer*, and that K is the first count that keeps the
 third clause, as it is where home's last step sets the threshold (below, "Left to physics"; R1898). Its places are as
-wide as the step, or a little narrower, K being whole. The clause leaves a larger K open, which loses less and leaves
-more bits (§5, "Half the last step").
+wide as the step, or narrower, by little when the step is small, K being whole. The clause leaves a larger K open,
+which loses less and leaves more bits (§5, "Half the last step").
 
 *A thing that holds still* is closed in on without end (exact). After the first read it is always in one of the two
 places beside home. So each step is half a place, K doubles, and each read tells one bit more, but for a few near the
@@ -139,11 +139,11 @@ start. A read's quantization loss is what the reads after it bring, and it goes 
 loss is the steps still to come"; R1853).
 
 *For a thing that moves*, the move sets the step, the step sets K, and K sets the loss. What the move takes is its
-mean square, once right round being 2π. For a small move that is the share it takes from what is held, so the loss can
-be set against it. By small moves not told by the ones before, the loss settles, on the mean, at about a tenth of that
-(computed), and where their mean is zero it is never over a half (exact). By larger moves it is a smaller part. After
-a jump home can be off by more than the loss (§5, "What is lost", "As wide as the step", "Home can be farther off than
-the loss").
+mean square, once right round being 2π. For a small move that is the share it takes from what a read holds of where
+the thing is, so the loss can be set against it. By small moves not told by the ones before, the loss settles, on the
+mean, at about a tenth of that (computed), and where their mean is zero it is never over a half (exact). By larger
+moves it is a smaller part. After a jump home can be off by more than the loss (§5, "What is lost", "As wide as the
+step", "Home can be farther off than the loss").
 
 *Home cannot run away*, whatever the moves are, large or small. In the long run its steps are never more than six
 times the moves, by the root of the mean of their squares (exact). Any limit on the places' width under twice the step
@@ -158,11 +158,11 @@ narrower the places are is left open (R1862), and how small a loss is enough is 
 *Where K is not free to grow* the clause cannot always be kept. If K has a most, a thing that holds still is told to
 half a place and never closer, and the loss stops at the quantization loss of that most (exact; §5, "A most to K").
 Home goes under that if it steps by shares, and not to the middle, once its step is down to the narrowest place and
-the place kept is beside it. The two shares are then put in (§5, "One write under a most"). If K has to stay as it is,
-at 2 say, the step is fitted instead, half way between the last step and the most the thing can move between reads.
-That most is then put in, or two shares are that stand in for it at some cost: the step grows by one when the thing is
-on the same side again, and shrinks by the other when it is not (§5, "One rule for the step", "What could fit the
-step"; R1847, R1852).
+the place kept is beside it. Two shares, one to grow the step by and one to shrink it (below), are then put in (§5,
+"One write under a most"). If K has to stay as it is, at 2 say, the step is fitted instead, half way between the last
+step and the most the thing can move between reads. That most is then put in, or two shares are that stand in for it
+at some cost: the step grows by one when the thing is on the same side again, and shrinks by the other when it is not
+(§5, "One rule for the step", "What could fit the step"; R1847, R1852).
 
 *An answer may lean*, the place a thing is in being kept only more often than any other (§5, "An answer that leans"
 and "A lean and the next places"; R1848, R1893). Nothing said of the read asks how sharply a place is kept, so long as
@@ -170,13 +170,15 @@ the lean is alike at every place. A read then misses the quantization loss and t
 
 For the write it matters which kind of lean it is. One with a width of its own only stops the places narrowing, and
 home cannot run away. One that goes with the places keeps the place next door as often however narrow they are, and by
-it home can run away. By places as wide as the step it cannot, on any line, while the lean's part is smaller than the
-loss, which is next door in under one read of twelve; on one line, or by quarter turns, there is more room. By places
-half as wide any chance of next door is allowed (R1912). Some leans no narrowing mends.
+it home can run away. By places as wide as the step it cannot, on any line, by moves not told by the ones before and a
+lean alike to either side, while the lean's part is smaller than the loss, which is next door in under one read of
+twelve; on one line, or by quarter turns, there is more room. By places half as wide any chance of next door is
+allowed (R1912). Some leans no narrowing mends.
 
 Running away is said of the mean of the squares over many runs: just past the limit most runs still close in, and a
 few go far. A sharp answer is wanted only where every read of a thing that holds still is to leave all its bits, and
-by the stretch (the next paragraph). By an answer that leans such a thing is still told without end, more slowly.
+by the stretch (the next paragraph). By an answer that leans such a thing is still told without end, more slowly,
+where the lean goes with the places and is small enough, or where the step is made to shrink as one over the act.
 
 *The stretch in place of the step.* The last kept place can be laid over the whole again, the *handover*, and each
 read then leaves log₂ K bits. The places before it can be dropped. This needs a stretch, which no move is, and of a
@@ -185,16 +187,16 @@ record of a thing that holds still as steps that halve. Unless it is stretched s
 never the next read, since they do not lie across from each other (§5, "What the next read is").
 
 **Put in for size.** One thing: the 1 is a length (§6; R1766). The 1 is the read's unit, by which one of a counts as
-one of b. Then there are amounts, a total, the circle and π, which are geometry's (Part II).
+one of b. Then there are amounts, a total of them, the circle and its π, which are geometry's (Part II).
 
-**Left to physics.** What a and b are, which K holds, in a cycle past what the third clause asks, where the thing
-stands and so which place is kept, what keeps it, and when the next read comes (§4; §5, "When the thing has gone a
-place", "What a beat is for"; Part III). K is the first count at which the *fisheye* next to home is no more than the
-*paint's threshold*, or a larger one that a thing keeps, unless it is a whole number already in the thing's own law
-(§3, §4, "What K is"; R1876, R1883). The fisheye next to home is how much wider the outer half of the place there is
-than its inner half, once places alike are laid on a straight line, and the threshold is what is too small there to
-matter in the paint. In a cycle that threshold is the fisheye of home's last step, so the third clause of the write
-and this are one rule (§5, "The two ways to K are one"; R1871).
+**Left to physics.** What a and b are, which K a thing has, in a cycle how much larger than the third clause asks,
+where the thing stands and so which place is kept, what keeps it, and when the next read comes (§4; §5, "When the
+thing has gone a place", "What a beat is for"; Part III). K is the first count at which the *fisheye* next to home is
+no more than the *paint's threshold*, or a larger one that a thing keeps, unless it is a whole number already in the
+thing's own law (§3, §4, "What K is"; R1876, R1883). The fisheye next to home is how much wider the outer half of the
+place there is than its inner half, once places alike are laid on a straight line, and the threshold is what is too
+small there to matter in the paint. In a cycle that threshold is the fisheye of home's last step, so the third clause
+of the write and this are one rule (§5, "The two ways to K are one"; R1871).
 
 **Used in saying the four, and not derived from them.** A step taken *again*, as often as you like. "A finite number
 K" says it of places and "the next read" says it of acts. "Without a gap", said in full, speaks of every collection of
@@ -224,14 +226,14 @@ is worked out, and what is open. The open cells are where to push.
 
 | Dropped or changed | What is left | Where, and how sure | Open |
 | --- | --- | --- | --- |
-| **No third possible** | A pair with its K places and without mixture, since one with both leaves room for a third. There is such a pair, lacking mixture alone. | §2, "Which pairs a third could join"; exact | What else in the world, beside §2's one case, goes by such a rule: its play and not the read's. |
+| **No third possible** | A pair with its K places and without mixture, since one with both leaves room for a third. There is such a pair, lacking mixture alone. | §2, "Which pairs a third could join"; exact | As in the next row. |
 | **No mixture**, for a pair | Any increasing rule that keeps the exchange, with a density for each, the lemniscate's among them. Asked of three members' homes alone, mixture leaves the powers s^k, one stage under other names. | §2, "What the first premise comes out of"; exact, classical | Things that move by another rule: §2 has one ("Which pairs a third could join"). That is their play and not the read's. What else does is not looked for. |
-| **One name preferred** | A thumb of t: the nexus's edge moves to s = t, and swapping the names no longer keeps the law. For t² a fraction the exact points, the ratios that relating by themselves brings home, are four, six or two (R1787). | §2, "Its thumb is 1"; §6a, §15b; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
-| **K places on some reads between members and not on others**, so that c can stand apart from a and b | How c stands to the other two follows any law at all. With the read about c still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
-| **K places that do not end at what lies across**, so that a home has more than one place across on a read, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2, with K like places and its median at the nexus. α is twice how far a and b are the same stuff: 2 is two buckets, containers with sizes of their own, and above 2 is a boost, the rule by which an event's time and place mix. For three members alike α goes by how far apart they stand and by how the surface they are on is bent. Between −2 and −1 they are on a band with a half twist, whose closed reads, taken from a home to what lies across it, keep the Cauchy and whose open ones have no K places that hold them. A kept place's own two ends, read as a pair, are such a case. So is the positive side of the ratio of two normals of one size and mean 0, correlated by ρ, with α = −2ρ, so a paint can have it. | §2, "One premise in place of two", "The read on the twisted band"; §3, "A renaming in place of the peak", "What α is"; §5, "What the next read is"; exact, the normals classical | What else between 0 and 2 would be. |
+| **One name preferred** | A thumb of t: the K = 2 edge moves off the nexus, to s = t, and swapping the names no longer keeps the law. For t² a fraction the exact points, the ratios that relating by themselves brings home, are four, six or two (R1787). | §2, "Its thumb is 1"; §6a, §15b; exact | Nothing by itself: what moves a thumb is amounts, the paint's (§5a). |
+| **K places on some reads between members and not on others**, so that c can stand apart from a and b | How c stands to the other two follows any law at all. With the read between a and b still having its K places, for every K, the pair a, b keeps its Cauchy, the same at every share of c. With no read having them and only the names alike, the pair keeps its nexus as median and nothing else. | §2, "If some place were preferred"; exact | None seen: no read of the pair could tell that c stands apart. |
+| **K places that do not end at what lies across**, so that K steps from a home end at two places, one each way, or, for a pair alone, a ring closed by more than a renaming | 1/(1 + αs + s²), α above −2, with K like places and its median at the nexus. From 0 to 2, α is twice how far a and b are the same stuff: 2 is two buckets, containers with sizes of their own, and above 2 is a boost, the rule by which an event's time and place mix. For three members alike α goes by how far apart they stand and by how the surface they are on is bent. Between −2 and −1 they are on a band with a half twist, whose closed reads, taken from a home to what lies across it, keep the Cauchy and whose open ones have no K places that hold them. A kept place's own two ends, read as a pair, are such a case. So is the positive side of the ratio of two normals of one size and mean 0, correlated by ρ, with α = −2ρ, so a paint can have it. | §2, "One premise in place of two", "The read on the twisted band"; §3, "A renaming in place of the peak", "What α is"; §5, "What the next read is"; exact, the normals classical | What else between 0 and 2 would be. |
 | **What lies across chosen read by read**, and not taken along by the steps | The ordinary relation space still, with crossing naming its ratios, and K places on each read. But the steps of two reads can together stretch a third, which draws its places toward one, and then there is no weight they keep: no density, no median, no quantization loss. | §2, "What carrying the places along is for" (R1842, R1850); argued, the stretch exact | None seen. |
 | **A weight other than the count of places** | The ordinary relation space, its turns, its nexus and its K places all stand without a weight. Another weight laid on the same places leaves places alike weighing differently, and then there is no one density and nothing to say how much a read misses. | §2, "The weight is a count" (R1850, R1924); by definition | Nothing by itself: a weight that falls otherwise is the paint's. For a pair alone the ways to the law are in §2, "What it rests on". |
-| **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads, on the reads between members alone, could do so on some other plane of reads, if nothing were said of what lies across. With it said, or with a step on every read, none can (§2, "Crossing names the ratios", "What carrying the places along is for"). |
+| **Moves that keep the weight alone**, and need not take reads to reads | Each read between members still has its K places, the K steps still change only the names, and the even weight can still be kept everywhere. Nearness goes: near places fly apart. | §2, "What a move has to keep"; computed at K = 2 | Whether steps that do take reads to reads, on the reads between members alone, could keep the weight and lose nearness on some other plane of reads, if nothing were said of what lies across. With it said, or with a step on every read, none can (§2, "Crossing names the ratios", "What carrying the places along is for"). |
 | **Two numbers to say how a and b stand**, and not one | A read like the surface of a ball: its places are no ring, and home does not cut it in two, so there is no side to count. One step can still come to what lies across, but there are no K places for K of 2 or more, since some place is always back where it was after two goes. | §2, "One number" (R1837); exact, classical | Nothing here. All the states of a spin take two numbers; with the phase held they are rings of one, and a and b stand on many (§13; R1839). |
 | **Crossing reads that near ones can pass by**, so that there can be a fourth member | Two reads need not cross, and it takes three numbers to tell a place. Each read still has its K places, and the Cauchy is still the density on it. | §2, "One number" (R1844); exact, classical | None seen. No read is changed by it, and a, b and c among themselves stand as before. |
 | **No read between most places**, near ones among them | Reads in three directions only, on a ring of rings. Each has its K places at every K, and a, b and c can each lie across from the others. What lies across from a home is three places and no read; no mixture, no Cauchy. | §2, "One read between any two" (R1840); exact | None seen. Said of near places alone the clause gives all the rest, by an argument no mathematician has read. |
@@ -241,17 +243,18 @@ is worked out, and what is open. The open cells are where to push.
 | **No last place**, K without end | The relation space itself: no slot, no bit, no quantization loss. | §3, §4 (R1804, R1707); by definition | None seen. |
 | **Nothing keeps a place** | Reads, with no record, no order and no cycle. | §4, §5; by definition | What does the keeping in general (R1713). |
 | **A place kept, and the next read not taken from it** | A row of reads that stand alone. With their homes set beforehand, n of them tell a thing that holds still on a pair's ring to log₂ nK bits at most, where what is kept, setting each next read, gives a bit a read or more, without end. | §5, "What the next read is" (R1831); exact | What makes a next read start from what was kept, in general. A grain of dust and a layer that breaks each do it by a law of their own (§15a; R1846, R1849). |
-| **K not free to change** from read to read | The step fitted in its place. At K = 2, each step half way between the last and the most the thing can move tells it, by the widest it can be out, as well as the whole record does, but that most is put in, or two shares are. | §5, "One rule for the step", "What could fit the step" (R1847, R1852); exact, the shares computed | For the fitted step, nothing seen. K is held where a home sits in one of a row of like hollows and goes on by one when the thing has gone one (§15a, "What gives way"; R1862, R1895), but that goes by the row *No beat between reads*. |
+| **K not free to change** from read to read | The step fitted in its place. At K = 2, each step half way between the last and the most the thing can move (up to half a place a read) tells it, by the widest it can be out, as well as the whole record does, but that most is put in, or two shares are. | §5, "One rule for the step", "What could fit the step" (R1847, R1852); exact, the shares computed | For the fitted step, nothing seen. K is held where a home sits in one of a row of like hollows and goes on by one when the thing has gone one (§15a, "What gives way"; R1862, R1895), but that goes by the row *No beat between reads*. |
 | **K free to change, but with a most** | The same cycle while the thing's moves are large beside the narrowest place. Under that the clause cannot be kept, and the loss stops at the quantization loss of the most K. A home that steps less than half a place goes under it, at the price of the row above. | §5, "A most to K", "K from home's last step" (R1862); the floor exact, the rest computed | What in the world goes from the one way to the other. One rule does (§5, "One write under a most"). |
 | **No beat between reads**, K held, and the next read when the thing has gone one place from home | Home goes that one place, to its end and not its middle, so the write's first two clauses change. For a thing that makes no jump the third is then kept at every K, with nothing of the thing's put in. The record is the same at any pace, and at K = 2 the read comes at the nexus. A thing that holds still brings no read, and is told to a place and never closer. | §5, "When the thing has gone a place" (R1862, R1788); exact | What in the world would be a beat. With one, one rule also closes in on a thing that holds still (§5, "What a beat is for"; R1866). Some things give way so, at a reach of their own (§15a, "What gives way"). |
+| **Home not to the middle** of the kept place, but some other part of the way along | The same cycle, and a number put in, the part. For the parts tried, a quarter to two fifths, K grows faster and home ends nearer a thing that moves too, by a larger K. Home is then no longer sure of being within half a place of a thing that holds still. | §5, "Why the parts of the write" (R1929); the half place exact, the rest computed | Which part suits a thing: the thing's. |
 | **Home does not stay between reads**, but takes its last step again | The same cycle, home's new step being its last and a correction. A thing that goes on evenly is told as one that holds still is, both more slowly than a still thing is where home stays. The next places have to be under ⅔ of the change in home's step, so a ratio is put in. For a thing that moves by chance the loss is twice as large, the places being half as wide as the step in the one and as the change in the step in the other. | `runs/home-goes-on/check.py`, `plans/home-goes-on.md` (R1863); a steady move and the ⅔ exact, the closing in by the half argued, the rest computed | How far home should go on. Nothing in the write says, and it hangs on how far a move is told by the last, which is paint. |
 | **Places wider than home's last step**, or a fixed part of it, f times as wide | The same cycle up to any limit under twice the step. At twice it a thing that holds still need never be closed in on. By a fixed part the loss is about f²/12 of what the move takes for a small f, and about a tenth at f = 1, the first page's example, where a thing that holds still is told by a bit a read. With K the nearest whole number, from f = 1.6 on K never leaves 2 once it is there. | §5, "K from home's last step", "As wide as the step", "Half the last step" (R1854, R1857, R1862, R1898); exact, the losses computed | What in the world keeps a next read's places within home's own step, for a thing that moves. For one that holds still a layer of rock that breaks at its middle does (§15a, "A layer that breaks"; R1895). |
 | **The next read along another line**, with a third possible | Home cannot run away, and the loss is about a tenth of what the whole move takes, by any rule for the line that does not look at the thing. How near home comes hangs on the turning: a thing that holds still is closed in on in both directions by quarter turns, and slowly by a slow turn. If the line never turns, home comes as near the thing as that line goes, and no nearer, and no record says so. A pair alone has one line. | §10, "The first page's write on a line that turns"; the bound on home's steps exact where no move is told by the ones before, the rest computed | What in the world turns the line. It is in neither the relation space nor the record (R1783, R1910). |
 | **Places as wide as home's steps on the mean** over many reads, and not as the last | No more kept, and the loss is again about a tenth of what the move takes, if no move is told by the ones before. A thing that holds still is told far more slowly, and a strict to and fro badly. For a thing that moves by chance, places three tenths as wide as that mean do better than half the last step, bit for bit. Where few places are kept on each side of home the mean does better too (`plans/one-rule.md`). | §5, "The width by many steps", "Half the last step" (R1856, R1857); computed | None seen. The last step alone suits a thing that holds still and one that moves, where all the places are there. |
-| **The last place alone kept, and nothing stretched** | Homes that go half a slot to and fro. A thing that holds still on a pair's ring is told no better after the second read. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does, by the widest it can be out (§5, "One rule for the step"; R1847). What in the world takes each step so, or stretches a place. A grain of dust has a step that is always the same, and a layer that breaks at its middle one that halves (§15a; R1846, R1849). |
-| **No sharp answer**, the place a thing is in kept only more often than any other | All that is said of the read, which then misses the quantization loss and the lean's own part together. With places no wider than home's last step home still cannot run away if the lean has a width of its own. If the lean goes with the places it can, once the place next door is kept in more than about half the reads on one line, or one in twelve on lines that may lie anyhow. Places half as wide as the step mend that, but not every lean. A thing that holds still is told without end, by steps that shrink as one over the act, but not by all its bits at every read. Where a read tells only the side of home, one step, the spread of the thing's moves, still serves for one that moves. The stretch soon runs out. | §5, "An answer that leans" (R1848, R1893), "A lean and the next places" (R1912, R1914); the step exact in the sense given there, the rest computed or classical | How one answer comes to be left when it leans (§15). |
+| **The last place alone kept, K held, and nothing stretched** | Homes that go half a slot to and fro. A thing that holds still on a pair's ring is told no better after the second read. One that moves a sixth of a slot or more a read is told to a width at most twice what the whole record gives. | §5, "What the next read is", "How much of the record is enough" (R1836, R1845); exact | With home's last step kept too, one rule tells either kind as the whole record does, by the widest it can be out (§5, "One rule for the step"; R1847). What in the world takes each step so, or stretches a place. A grain of dust has a step that is always the same, and a layer that breaks at its middle one that halves (§15a; R1846, R1849). |
+| **No sharp answer**, the place a thing is in kept only more often than any other | All that is said of the read, which then misses the quantization loss and the lean's own part together. With places no wider than home's last step home still cannot run away if the lean has a width of its own. If the lean goes with the places it can, once the place next door is kept in more than about half the reads on one line, or one in twelve on lines that may lie anyhow (by moves not told by the ones before and a lean alike to either side). Places half as wide as the step mend that, but not every lean. A thing that holds still is told without end if the step is made to shrink as one over the act, or by the clause if the lean goes with the places and is small enough, but not by all its bits at every read. Where a read tells only the side of home, one step, the spread of the thing's moves, still serves for one that moves. The stretch soon runs out. | §5, "An answer that leans" (R1848, R1893), "A lean and the next places" (R1912, R1914); the step exact in the sense given there, the rest computed or classical | How one answer comes to be left when it leans (§15). |
 | **A place kept in part** | A share of a write, held between the two that met. | §4 (R1750); quantum mechanics put in | How one answer comes to be left. |
-| **The 1 not a length** | How a and b stand, and no amount, total, circle or π. | §6 (R1766); by definition | None seen. |
+| **The 1 not a length** | How a and b stand, and no amount, no total of amounts and no circle. | §6 (R1766); by definition | None seen. |
 | **The 1 a wrong length** | Every length off by the one factor B*/A, B* being b's true size, which no read has; so an area by its square and a volume by its cube. | §6, §9 (R1613); exact | None seen. |
 | **More than two facings** | The same read. The shape held whole and its middle change, and from four on its total. | §2 (R1764, R1807); exact | Why a shape has the facings it has (R1732). |
 | ***Again* not said**, each statement one about ratios, with K named | Each K by itself: its places, and which rings lie inside its ring. No one such statement, of all ratios and not of the fractions alone, picks out an endless row, so none is of every count at once. | §5, "What a row takes" (R1834); classical (Tarski 1951) | None seen. |

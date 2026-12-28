@@ -3,9 +3,10 @@
 28 December 2026 (Tom, asked whether to read the first page cold and list what needs repair: "yes, read the first page
 cold"). *Reads and Writes*, "The model on one page", lines 36 to 260, as it stood after #2379. It was read cold on 27
 December (`plans/first-page-cold.md`), and has changed since: the finite K, the count as weight, the gap, the write's
-reasons and two leans are later. A Claude that had not seen the work read it straight through and checked it against the
-sections it names. I read it too. Each point below was then checked in those sections, or by calculation
-(`runs/first-page-cold-2/check.py`, made data). Line numbers are the paper's as it stood. Nothing has been changed.
+reasons and two leans are later. A Claude that had not seen the work read it straight through and checked it against
+the sections it names. I read it too. Each point below was then checked in those sections, or by calculation
+(`runs/first-page-cold-2/check.py`, made data). Line numbers are the paper's as it stood. The 19 repairs were made and
+the row added the same day (Tom: "yes, make the repairs and add the row"); D2's words are given in full at 252.
 
 **What holds.** No premise is touched and no result falls. The counts agree (four things, three clauses, five words, the
 first four that are argued). Every passage the page names is in the section it gives. The figures match their sections:
