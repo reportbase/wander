@@ -5401,11 +5401,12 @@ harmonic is excluded at 8.3σ (BNT). No mechanism for the correlations is offere
 Concurrence is 2ab = sech(ln s), twice the density per ln s (§8; Wootters 1998), and the Bell maximum 2√(1 + (2ab)²)
 runs from 2 at home to 2√2 at the corner (ENH, exact on 2,000 rational slopes).
 
-Berry's phase per turn round a cone is a full turn × b² (BWL, HOL), the loop crossing many rings: held at 1% on Leek et
-al., killed on an NV centre whose field path bent (slope 1.204 ± 0.003). On Ericsson et al. the line's slope is 1.0065 ±
-0.0025, 2.6σ from 1, and both predictions were killed (χ² 194 on 113 and 167 on 112). Faraday rotation from the angle
-alone gives the rotation measure on 14 of 15 sources, median 0.19σ from the full fit, dividing by intensity moving it
-10⁻¹⁴ (FRD; Anderson et al. 2016).
+Berry's phase per turn round a cone is a full turn × b² (BWL, HOL), the loop crossing many rings: on Leek et al., read
+for the solid angle, the slope is 1.013 ± 0.003, on axes good to about 1%; killed on an NV centre whose field path bent
+(slope 1.204 ± 0.003). On Ericsson et al. the line's slope is 1.0065 ± 0.0025, 2.6σ from 1, and both predictions were
+killed (χ² 194 on 113 and 167 on 112). Faraday rotation from the angle alone gives the rotation measure on 14 of 15
+sources, median 0.19σ from the full fit, dividing by intensity moving it 10⁻¹⁴; that a straight line would fit the angle
+to its errors was predicted and killed, 5 of the 15 (FRD; Anderson et al. 2016).
 
 **A pull** (R1632, R1774; physics §6.4). A pull at a place is the reads of two vantages there, back to back, taken
 together, with a payload whose parts' orientations cancel. It is reads and not one read: in space a read is home and

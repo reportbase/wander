@@ -2062,17 +2062,18 @@ was killed: that half scatters less against its errors, and the two halves' tail
 
 ### 8.1 The qubit: a read and its doubled point [exact, classical]
 
-A qubit's state is a ray of two amplitudes. With the phase between them held it is a ray with real amplitudes h and v,
-a direction [h : v] (at θ in the dual hemispherical vantage's angle): a read. Its Bloch point is at 2θ, (2hv, 0, h² −
-v²), the 0 the phase held: the point at twice the angle (Euclid III.20, the DHV's), in the read's slope s = v/h the
-doubled turn (1 + is)/(1 − is). Born's rule is the point's foot, h². Orthogonal states are antipodal on the sphere; a
-turn of the state by 2π gives −ψ, so 720° returns it; the complex ratio ψ₁/ψ₀ is the Bloch sphere's stereographic
-chart; a pure state lies on the sphere and a mixture inside. How one pure state stands to one other is one number at
-any phases; all of them together take two. From a home, h and v stand on many rings, one for each phase, sharing the
-home and the one place across from it (R1839; *Reads and Writes* §13). In one sweep the chart and the circle are
-§6.2's pick: the read's line point 1 + is and the circle's point (1 + is)/(1 + s²) are each other's 1/conj, the line's
-even turn the circle's even arc, and the corner s = 1 the circle's equator. All textbook; the reading is the sort's.
-Entanglement, Bell's theorem and measurement are not touched here; §8.4 sorts measurement.
+A qubit's state is a ray of two amplitudes. With the phase between them held it is a ray with real amplitudes h and v, a
+direction [h : v], at θ in the dual hemispherical vantage's angle: a read, whose slope is s = v/h. (Below, ζ is the
+slope with its phase, so |ζ| = s, and t is the same slope for a spin.) Its Bloch point is at Θ = 2θ, (2hv, 0, h² − v²),
+the 0 the phase held: the point at twice the angle (Euclid III.20), in the slope the doubled turn (1 + is)/(1 − is).
+Born's weight is h², the foot's share of the sphere's diameter. Orthogonal states are antipodal on the sphere. A turn of
+the Bloch point by 360°, the spin turned once round in space, takes the ray half round and gives −ψ, and a second brings
+ψ back. The complex ratio ψ₁/ψ₀ is the sphere's stereographic chart; a pure state lies on the sphere and a mixture
+inside. How one pure state stands to one other is one number at any phases; all of them together take two. From a home,
+h and v stand on many rings, one for each phase and its opposite, sharing the home and the one place across from it
+(R1839; *Reads and Writes* §13). With the phase held the chart and the circle are §6.2's pair: the read's point on the
+line, 1 + is, and the circle's, (1 + is)/(1 + s²), are each other's 1/conj, the line's even turn the circle's even arc,
+and the corner s = 1 the circle's equator. All textbook; the reading is the sort's.
 
 **Real and complex amplitudes** (QRC, R1548; heat and paint, R1558). The heat is the stage's: Born's weight over the
 slope ζ = ψ₁/ψ₀ between the analyser and the state, 1/(1 + |ζ|²), the same for real-valued and complex amplitudes. The
@@ -2083,29 +2084,31 @@ weights the arcsine law, and the ratio of two amplitudes is Cauchy at every numb
 the relative phase is a second direction: ζ's law is 1/(π(1 + |ζ|²)²), the Fubini–Study measure seen stereographically,
 and the Born weights are uniform. That is not the 2D Cauchy but the plane's other law, the law of an even sky taken
 through a face (FCL run 6), Born's weight squared (PFL; "The plane's two laws", below). Only the corner, the median at
-|ζ| = 1, is kept by both. No read meets either spread: both are one mixed state, ρ = I/2, unpolarized light, and no
-measurement on single copies tells them apart (Hughston, Jozsa and Wootters 1993). That is even paint over directions,
-the play the same in every slot: every analyser setting passes half, the heat's own average by the exchange s ↔ 1/s, so
-the frame is the heat's layout alone. The Cauchy is never the paint; it is the stage, under every play (R1560). Over
-frequency, a decaying state's line has the stage's form, the paint of a phase turning evenly, and its centre and width are the
-play's amounts, met and measured (§4.3). [exact; R4 killed by my standard-error measure, post hoc KS clean]
+|ζ| = 1, and the exchange are kept by both. No read meets either spread: both are one mixed state, ρ = I/2, unpolarized
+light, and no measurement on single copies tells them apart (Hughston, Jozsa and Wootters 1993). That is even paint over
+directions, the play the same in every slot: every analyser setting passes half, the heat's own average by the exchange
+s ↔ 1/s, so the frame is the heat's layout alone. The Cauchy is never the paint; it is the stage, under every play
+(R1560). Over frequency, a decaying state's line has the stage's form, the paint of a phase turning evenly and fading,
+and its centre and width are the play's amounts, met and measured (§4.3). [exact; R4 killed by my measure of the
+standard error; twelve tests of the laws made afterward gave p from 0.028 to 0.82, three of them under 0.05, and are not
+counted]
 
-**Arctan replaced** (QSL, R1552). Every place quantum mechanics turns a ratio of amplitudes into an angle by arctan holds
-in slopes and half-slopes with a count of quarter turns, as the Regge hinges do (§5.4). A state is its ratio ζ, not its
-Bloch angle 2·arctan|ζ|; a measurement along the direction whose state is η has weight
-|1 + η̄ζ|²/((1 + |ζ|²)(1 + |η|²)), the writer's cos²(Θ/2); a phase is a pair and its winding a count; a gate is its
-Rodrigues vector, half-slope times a rational axis, and two gates compose to another rationally, a half turn kept as a
-projective pair rather than a pole; a two-level mixing gives sin²2θ = 4V²/(Δ² + 4V²) and its Rabi evolution, at
+**Arctan replaced** (QSL, R1552). Each place tried where quantum mechanics turns a ratio of amplitudes into an angle by
+arctan holds in slopes and half-slopes with a count of quarter turns, as the Regge hinges do (§5.4). A state is its
+ratio ζ, not its Bloch angle 2·arctan|ζ|; a measurement along the direction whose state is η has weight |1 + η̄ζ|²/((1 +
+|ζ|²)(1 + |η|²)), the writer's cos²(Θ/2); a phase is a pair and its winding a count; a gate is its Rodrigues vector,
+half-slope times a rational axis, and two gates compose to another rationally, a half turn kept as a projective pair
+rather than a pole; a two-level mixing, at mixing angle χ, gives sin²2χ = 4V²/(Δ² + 4V²) and its Rabi evolution, at
 rational half-slope steps, an exact transition probability; a resonance's phase shift is the pair (E₀ − E, Γ/2), the
 count stepping once at E₀ where sin²δ = 1; polarizers set by slope give CHSH = 82/29 at 0, 1 | ±2/5 and 2√2 exactly at
-√2 − 1. All against the angle forms to 10⁻⁴⁰ or better with no trigonometric call; a root only where the energies need
-one. Born's weight is the slope's throughout, 1/(1 + s²). The angle enters with a measured amount carried in: a time
+√2 − 1. All but the CHSH values, which are exact, were checked against the angle forms, to 10⁻⁴⁰ or better, with no
+trigonometric call; a root only where the energies need one. The angle enters with a measured amount carried in: a time
 needs one tan, tan(Ωt/2), where R1525 puts π. Textbook formulas (Cayley, Rodrigues, stereographic projection,
 Breit–Wigner); a rewriting checked to the last digit, not a claim about nature. Not tried: many entangled qubits,
 continuous variables, a phase from a path length. [exact; run 1's Q3 killed by my code, run 1b clean]
 
-**The inverse square's form** (R1561; ISX, QSL). Born's weight is the curve an evenly bright disc gives along its own
-axis, 1/(1 + s²), s there the distance over the disc's radius and here the slope between the state and the analyser
+**The inverse square's form** (R1561; ISX, QSL). Born's weight as a curve in s is the one an evenly bright disc gives
+along its own axis, s there the distance over the disc's radius and here the slope between the state and the analyser
 (§6.1). It reads in the same three parts. Near, it is flat: a state close to the analyser almost always passes. Far, it
 falls as 1/s², the inverse square's form: a state nearly crossed with the analyser passes about once in s² copies. As
 with the disc, the exchange s ↔ 1/s makes the two sides complements, and here the complements are the two outcomes: the
@@ -2119,115 +2122,156 @@ premise is space's, three dimensions and conservation, not the measurement's. [e
 checked here]
 
 **The plane's two laws** (PFL, R1564). On a line one law serves the three plays: a look's heat per slope, a line mass's
-pull and Born's weight are h² = 1/(1 + s²), and an even spread of real two-outcome states has that form too. Only on the
-line is the weight also a density's form. On a plane there are two laws. Counted plainly, every direction once, an even
-spread lands as h³, the 2D Cauchy: half within √3 of the foot, no exchange. A look's heat on a flat screen has this
-form, as do one mass's pull laid on a plane and an even spread of real three-outcome states. Counted through a face,
-every direction weighted by its part along the facing, h (Lambert's cosine), it lands as h⁴, Born's weight squared: half
-within the corner, s ↔ 1/s exact. Light taken through a face has this form, a disc's share on its axis its total within
-the disc (ISX), as do a pull taken through a face (FCL run 6) and an even spread of complex qubit states. So the stage
-under the three plays (R1560) is one law on a line and a pair on a plane, the same pair for each, and a complex
-amplitude's phase does for an even spread of states what a face does for a look or a pull. As Student's t the two are
-the laws with one and two degrees of freedom; for amplitudes the degrees count the home amplitude's real parts. Born's
-weight stays h² on the plane, a weight at one state with no finite total there (π·ln(1 + R²) within R). Of the plain and
-faced laws on one to six directions only the plain line and the faced plane keep the exchange and the half at the
-corner, and those are where a two-outcome measurement's even spread falls; with three outcomes it keeps neither (half
-within √3 real, within 1.5538 complex). No read meets any of these spreads (R1558). [exact: PFL, QRC, ISD, FCL; the sort
-a reading]
+pull and Born's weight, all h², and an even spread of real two-outcome states has that form too. Only on the line is the
+weight also a density's form. On a plane there are two laws. Counted plainly, every direction once, an even spread lands
+as h³, the 2D Cauchy: half within √3 of the foot, no exchange. A look's heat on a flat screen has this form, as do one
+mass's pull laid on a plane and an even spread of real three-outcome states. Counted through a face, every direction
+weighted by its part along the facing, h (Lambert's cosine), it lands as h⁴, Born's weight squared: half within the
+corner, s ↔ 1/s exact. Light taken through a face has this form, a disc's share on its axis its total within the disc
+(ISX), as do a pull taken through a face (FCL run 6) and an even spread of complex qubit states. So the stage under the
+three plays (R1560) is one law on a line and a pair on a plane, the same pair for each, and a complex amplitude's phase
+does for an even spread of states what a face does for a look or a pull. As Student's t the two are the laws with one
+and two degrees of freedom, the second at scale 1/√2; for amplitudes the degrees count the home amplitude's real parts.
+Born's weight stays h² on the plane, a weight at one state with no finite total there (π·ln(1 + R²) within R). Of the
+plain and faced laws on one to six directions only the plain line and the faced plane keep the exchange and the half at
+the corner, and those are where a two-outcome measurement's even spread falls; with three outcomes it keeps neither
+(half within √3 real, within 1.5538 complex). No read meets any of these spreads (R1558). [exact: PFL, QRC, ISD, FCL;
+the sort a reading]
 
-**The smallest faced thing, and the faceless state as its orientations summed** (R1621, R1624; SML, exact). A spin-½
-state has an orientation n; its weight along u, Born's probability of finding it along u when it is measured along u
-(a weight of that measurement, not a response to whatever arrives from u), is (1 + n · u)/2 = cos²(θ/2) = 1/(1 + t²),
-with t = tan(θ/2), which is the stereographic radius about n: the heat on the chart's own coordinate. Averaged over
-every orientation it is I/2, the unpolarized state, ½ in every direction; in the chart the sum is rational (radial
-total 1) and π enters only as the turn and the declared 4π. A balanced count of orientations cancels it exactly (two
-opposite, 6, 12, 20), where a Lambert face, cut off at its hemisphere, keeps a residue on every finite count (RAD);
-random orientations leave a polarization √(8/(3πN)). Reproductions (Pauli 1927; Bloch 1946); the reading, that a
-faceless state is faced things summed, is R1621's. Whether such a face carries a pull is another matter: FRS excludes
-it by 19 to 21 orders of magnitude, and what, if anything, supplies the faces a pull's sum cancels is open (§6.4.2,
-"What the faces are").
+**The smallest faced thing, and the faceless state as its orientations summed** (R1621, R1624; SML). A spin-½ state has
+an orientation n. Born's probability of finding it along u when it is measured along u is (1 + n · u)/2 = cos²(Θ/2), Θ
+the angle between n and u: a weight of that measurement, not a response to whatever arrives from u. It is the heat at
+the slope t = tan(Θ/2), which is the stereographic radius about n. Averaged over every orientation it is I/2, the
+unpolarized state, ½ in every direction; in the chart the sum is rational (radial total 1) and π enters only as the turn
+and the declared 4π. A balanced count of orientations cancels it exactly (two opposite, 6, 12, 20), where a Lambert
+face, cut off at its hemisphere, keeps a residue on every finite count (RAD); random orientations leave a polarization
+of √(8/(3πN)) on the mean, for large N [simulation]. Reproductions (Pauli 1927; Bloch 1946). That a faceless state can
+be written as faced things summed is R1621's reading: it is a decomposition, one of many, and the state need not have
+come so, half of an entangled pair being I/2 too. Whether such a face carries a pull is another matter: FRS excludes it
+by 19 to 21 orders of magnitude, and what, if anything, supplies the faces a pull's sum cancels is open (§6.4.2, "What
+the faces are"). [exact, but where marked]
 
-**The half-angle sweep is the stage; the spin is played on it** (R1626, R1839). In the chart about n every state has
-one number, its slope: t = 0 along n, heat 1; t = 1 at the equator, heat ½, the corner; t → ∞ at the opposite pole,
-the horizon. With the phase held these are the places of one sweep. The whole sphere is many, and the slope does not
-say which. The hemisphere about n is the near field (t ≤ 1), the opposite hemisphere the far field; that is the half
-angle's layout, and R1624's two facings count the same hemisphere in the full angle. The slope is a ratio of two
-parts: writing the state α|n⟩ + β|−n⟩ for the measurement along u, t = |β/α|, with |α|² = 1/(1 + t²) and |β|² = t²/(1
-+ t²), two parts of one whole in the arc's form, the corner equal amplitudes. That the stereographic coordinate of the
-Bloch sphere is the amplitude ratio tan(θ/2)e^{iφ} is classical (Majorana 1932; Bloch 1946); the reading of it as
-pivot, corner and horizon is ours. The layout is the stage, the same for every spin; the spin is the play. Its
-orientation is where the play puts the pivot, never the pivot itself; precession and measurement are physics acting on
-the play, not on the stage. Born's weight is symmetric in n and u, so taking the state's orientation for the pivot
-rather than the measurement's axis is a choice, named. Where classical physics keeps geometry and physics apart, it
-does so here too (kinematics against dynamics; Gleason 1957 derives Born's weight from the state space's geometry in
-three or more dimensions); where it merges them is general relativity, whose geometry is the gravitational field: the
-stage made part of the play (R1625, a flaw named), where the SHV keeps one fixed stage and puts gravity in the paint
-and its aggregation (§6.4.2), with the same numbers (TNS, SHF, QFC). [reading; the identities exact]
+**The half-angle sweep is the stage; the spin is played on it** (R1626, R1839). In the chart about n every state has one
+number, its slope: t = 0 along n, heat 1; t = 1 at the equator, heat ½, the corner; t → ∞ at the opposite pole, the
+horizon. With the phase held these are the places of one sweep. The whole sphere is many, and the slope does not say
+which. The hemisphere about n is the near field (t ≤ 1), the opposite hemisphere the far field. The slope is a ratio of
+two parts: writing the state α|u⟩ + β|−u⟩ over the two ends of the measurement along u, t = |β/α|, with |α|² = 1/(1 +
+t²) and |β|² = t²/(1 + t²), two parts of one whole in the arc's form, the corner equal amplitudes. That the
+stereographic coordinate of the Bloch sphere is the amplitude ratio tan(Θ/2)e^{iφ} is classical (Majorana 1932); the
+reading of it as pivot, corner and horizon is ours. The layout is the stage, the same for every spin; the spin is the
+play. Its orientation is where the play puts the pivot, never the pivot itself; precession and measurement are physics
+acting on the play, not on the stage. Born's weight is symmetric in n and u, so taking the state's orientation for the
+pivot rather than the measurement's axis is a choice, named. Classical physics keeps geometry and physics apart here
+too, as kinematics and dynamics. Gleason (1957) gets Born's weight from the state space's geometry in three or more
+dimensions, given that chances add over a measurement's outcomes; a qubit has two, and there other weights pass, (1 +
+(n · u)³)/2 for one. Where geometry and physics are merged, in general relativity, is §13's. [reading; the identities
+exact]
 
-**The qubit is a sweep with named ends; a measurement meets it as a bit** (R1643, R1626). The sweep is the read's unit, whole and not divisible (§2); the bit is the write's. On the spin's stage the play names the sweep's two ends, the poles along u, and a measurement records one of them: there, and only where a play names the ends, the sweep is met as a bit, the outcome the cycle's write (R1620). The stage is not cut down by it: the next read is a whole sweep again, about whatever pivot the play then puts. That is physics on the play, not the stage's (R1560). The factor of two between the sweep and Jeffreys's prior is this section's half angle. Over a probability p and its complement, the sweep's weight dp/(p² + (1 − p)²) is even in the angle of (p, 1 − p): in log-odds L = ln(p/(1 − p)) it is the hyperbolic secant 1/(π cosh L). Jeffreys's arcsine prior, which is Wootters's statistical distance made a measure (Wootters 1981), is even in the angle of the amplitudes (√p, √(1 − p)): 1/(2π cosh(L/2)), the same law at twice the scale. With p = |α|² = cos²(θ/2), the amplitudes' angle is θ/2, so Jeffreys's is the even turn in the polar angle θ itself, and the area on the Bloch sphere gives Bayes–Laplace's uniform p. The stage over amplitudes (t = |β/α|, this section) gives the half-angle sweep; the stage over the parts themselves gives the full one; Jeffreys pays a root where the sweep is rational in p. [reading; the changes of variable checked; the assembly searched for and not found, SPN R1643]
+**The qubit is a sweep with named ends; a measurement meets it as a bit** (R1643, R1626). The sweep is whole and not
+divisible (§2); the bit is the write's unit. On the spin's stage the play names the sweep's two ends, the poles along u,
+and a measurement records one of them. There, and only where a play names the ends, the sweep is met as a bit, the
+outcome the cycle's write (R1620). The stage is not cut down by it: the next read is a whole sweep again, about whatever
+pivot the play then puts. That is physics on the play, not the stage's (R1560). [reading]
 
-**A bit implies its relation space; the superposition principle read as the cycle** (R1645). Picking a bit implies a relation space over it: its two values are two parties, and naming both gives every way they share the 1, the sweep, centred on the value picked. What the bit implies is the space, not its weight: the half-angle Cauchy on it comes from the even turn, a premise (§2), and two outcomes imply the interval of chances but no prior on it (Bayes–Laplace, Jeffreys's arcsine and the sweep are three weights on it, the paragraph above). On the spin's stage this is the superposition principle with the phase held, two distinguishable states implying every superposition between them on one ring, read as the cycle's turn (every superposition at every phase, the whole Bloch sphere, is all the rings together and not one relation space; R1839): a measurement leaves a bit (the write), the bit implies its sweep (the next read's relation space, with the half-angle Cauchy and the corner at the equator), and the state moves continuously over it until the next measurement leaves a bit again. So nothing carries the discrete outcome over to the continuous state: the outcome picked implies the continuum, and the continuum's read leaves an outcome (R1587 at its smallest). Classically the same shape is the interval of chances [0, 1] two outcomes imply, and a clocked latch. The numbers are unchanged; the superposition principle, Born's weight and the evolution between measurements are classical; what is ours is the reading of the implied space as the sweep and of the implication as how a write becomes the next read. [reading]
+**Two weights on a chance** (R1643). A chance p and its complement can be weighed evenly in two ways. Even in the turn
+of the amplitudes (√p, √(1 − p)), which is the spin's stage, it is Jeffreys's arcsine prior, Wootters's statistical
+distance made a measure (1981): 1/(2π cosh(L/2)) in the log-odds L = ln(p/(1 − p)). Even in the turn of the chances (p,
+1 − p) themselves it is dp/(p² + (1 − p)²) but for a constant, and 1/(π cosh L). They are one law at two scales, and the
+factor of two is Born's square: the chances' slope (1 − p)/p is the square of the amplitudes'. The first pays a root
+where the second is rational in p. The area of the Bloch sphere is a third way, and gives p evenly (Bayes and Laplace).
+[the changes of variable checked; the assembly searched for and not found, SPN R1643]
+
+**A bit implies its relation space; the superposition principle read as the cycle** (R1645, R1839). Picking a bit
+implies a relation space over it: its two values are two members, and naming both gives every way they share the 1, the
+sweep, centred on the value picked. What the bit implies is the space, not its weight: the Cauchy on the amplitudes'
+slope comes from the even turn, a premise (§2), and two outcomes imply the interval of chances but no prior on it.
+Jeffreys's, which is that Cauchy told of the chance, the even turn of the chances, and the uniform one are three weights
+on the one interval. On the spin's stage this is the superposition principle with the phase held, two distinguishable
+states implying every superposition between them on one ring, read as the cycle. (Every superposition at every phase,
+the whole Bloch sphere, is all the rings together and not one relation space.) A measurement leaves a bit, the write.
+The bit implies its sweep, the next read's relation space, with the Cauchy on the slope and the corner at the equator.
+The state then moves over the sphere, along one ring only where the phase is held, until the next measurement leaves a
+bit again. So nothing carries the discrete outcome over to the continuous state: the outcome picked implies the
+continuum, and the continuum's read leaves an outcome (R1587 at its smallest). Classically the same shape is the
+interval of chances [0, 1] two outcomes imply, and a clocked latch. The numbers are unchanged; the superposition
+principle, Born's weight and the evolution between measurements are classical; what is ours is the reading of the
+implied space as the sweep and of the implication as how a write becomes the next read. [reading]
 
 ### 8.2 The duality relation [exact, data]
 
-In the DHV's angle, sin 2θ = 2hv and cos 2θ = h² − v²; a read has 2hv and h² − v² themselves. With h and v two paths' amplitudes, the fringe visibility is at
-most 2hv and the which-path predictability is |h² − v²|, so V² + P² ≤ 1, with equality for a pure state (Greenberger and
-Yasin 1988; Englert 1996). Full visibility comes only at the corner, and 2hv is sech of the logarithm of the amplitudes'
-ratio, already in print as V = sech θ, P = tanh θ (Bramon, Garbarino and Hiesmayr 2004). The bridge is Born's rule: an
-amplitude is the square root of a share of the counts.
+In the DHV's angle, sin 2θ = 2hv and cos 2θ = h² − v²; a read has 2hv and h² − v² themselves. With h and v two paths'
+amplitudes, the fringe visibility V is at most 2hv and the which-path predictability P is |h² − v²|, so V² + P² ≤ 1,
+with equality for a pure state (Greenberger and Yasin 1988; Englert 1996). Full visibility comes only at the corner, and
+2hv is sech of the logarithm of the amplitudes' ratio, already in print as V = sech θ, P = tanh θ, θ there that
+logarithm (Bramon, Garbarino and Hiesmayr 2004). The bridge is Born's rule: an amplitude is the square root of a share
+of the counts.
 
-- **Single photons.** On Aspden, Padgett and Spalding's frames (2016), a double slit lit one heralded photon at a time,
-  the two slits' counts 9,026 : 10,465 and 11,993 : 11,891 give 2hv = 2√(n₁n₂)/(n₁ + n₂) = 0.997 and 1.000, the pair at
-  its corner; the measured contrast, 0.69 and 0.56, lies below that bound, short by the source's coherence. The bound is
-  the shares', the geometry's; how far below it a pattern falls is what arrives.
-- **Neutrons.** Summhammer, Rauch and Tuppinger (1987), one path attenuated to transmission a, read from their figure:
-  foils (each neutron passes with probability a, a pure pair with amplitudes 1 and √a) keep √a of the fringe
-  amplitude, six points from a = 0.05 to 0.47 within 1.3σ; a chopper open a share a of the time (a mixture) keeps a,
-  three points within 0.6σ. The gold foil (a = 0.226, √a = 0.475) keeps 0.447 ± 0.003 on the fringe panels, 3.2σ below
-  the duality circle, and lies on the circle within its error on the amplitude plot; the chopper (a = 0.242) keeps
-  0.243 ± 0.003, inside it. The thinnest gadolinium foils fall below √a, which the paper ascribes to uneven thickness.
+- **Single photons.** Aspden, Padgett and Spalding (2016) lit a double slit one heralded photon at a time. The slits'
+  counts come from runs that imaged the slits, not from the fringes' own photons, and are taken as the fringes' lighting
+  too: 9,026 : 10,465, and 11,993 : 11,891 in their ghost arrangement. They give 2hv = 2√(n₁n₂)/(n₁ + n₂) = 0.997 and
+  1.000, the pair at its corner. The measured contrast, 0.69 and 0.56, lies below that bound. The bound is the shares',
+  the geometry's; how far below it a pattern falls is what arrives. That the source's coherence is what is short is a
+  reading, not measured apart.
+- **Neutrons.** Summhammer, Rauch and Tuppinger (1987) attenuated one path to transmission a. The paper itself was not
+  to hand: the figure, and the paper's account of it, are from Rauch's slides of 2013. A foil passes each neutron with
+  probability a, a pure pair with amplitudes 1 and √a, and should keep √a of the fringe's amplitude; a chopper open a
+  share a of the time makes a mixture, and should keep a. Six foils from a = 0.05 to 0.47 keep √a within 1.3σ, and three
+  chopper points keep a within 0.6σ. The fringe's contrast is its amplitude over the mean light that comes through,
+  2√a/(1 + a) for a foil, which is 2hv. On the fringe panels the gold foil (a = 0.226, √a = 0.475) keeps 0.447 ± 0.003
+  of the amplitude, a contrast of 0.729 where the duality circle has 0.776, 3.2σ below it; on the amplitude plot it lies
+  on the circle within its error. The chopper (a = 0.242) keeps 0.243 ± 0.003, inside the circle. The prediction for the
+  foils was killed by the most absorbing, of gadolinium, which let through 0.5% and less: two of them lie 4.5σ below √a.
+  The paper, by the slides, puts it to uneven thickness. [DUO]
 
 ### 8.3 Weak values and a missing frame [exact]
 
-On one ring through σz's two ends, a state pre-selected at θ_i and post-selected at θ_f has the weak value of σz equal to ⟨σz⟩ − V·tan(θ_f −
-θ_i), with ⟨σz⟩ = h² − v² and V = 2hv (Aharonov, Albert and Vaidman 1988); in the read's slopes the tangent is (s_f −
-s_i)/(1 + s_i·s_f). A phase between the two states gives the weak value a second part, an imaginary one, so there it
-takes two numbers (R1839). Under a uniform turn of the post-selection it follows the Cauchy at ⟨σz⟩ + iV: a read laid
-by the turn, its point the state's Bloch point. A party without a shared phase reference averages over what it cannot
-fix (Bartlett, Rudolph and Spekkens 2007): the twirl, an operation on the payload. It lowers the ensemble's visibility
-and changes no member's overlap: amounts are lost, readings kept. Two copies twirled together keep only their overlap,
-(1 + n₁·n₂)/2.
+On one ring through σz's two ends, a state pre-selected at θ_i and post-selected at θ_f has the weak value of σz equal
+to ⟨σz⟩ − 2hv·tan(θ_f − θ_i), with ⟨σz⟩ = h² − v² (Aharonov, Albert and Vaidman 1988); in the read's slopes the tangent
+is (s_f − s_i)/(1 + s_i·s_f). A phase between the two states gives the weak value a second part, an imaginary one, so
+there it takes two numbers (R1839). If the post-selection is turned evenly and every setting counts alike, the weak
+value follows the Cauchy at ⟨σz⟩ + 2hv·i, a read laid by the turn, its point the state's Bloch point. Counted instead by
+the runs in which the post-selection succeeds, it has a mean, ⟨σz⟩, and a spread, 2hv (WVR).
+
+A party without a shared phase reference averages over what it cannot fix (Bartlett, Rudolph and Spekkens 2007): the
+twirl, an operation on the payload. It lowers the ensemble's visibility and changes no member's overlap: amounts are
+lost, readings kept. Two spins that lack the whole frame, every turn averaged over, keep only their overlap, (1 +
+n₁·n₂)/2, n₁ and n₂ their Bloch directions; with only the phase lost they keep more.
 
 ### 8.4 Born's weight as the read's share, and a Bell test [exact, data]
 
-The ray, with the phase held, is the read: a direction with no length, unmoved by scaling the amplitudes. Its reading
-is ζ = ψ₁/ψ₀. Normalising (Σ|ψ|² = 1) puts the amplitudes in one unit: the one-length circle, a convention that moves
-no ray. Born's weights are the read's shares, 1/(1 + |ζ|²) and |ζ|²/(1 + |ζ|²), or with n outcomes |s_k|²/(1 +
-Σ|s_j|²) over one shared denominator: rational in the slopes, with no angle and no π. The two outcomes are the read's
-ends, home and the horizon; the exchange swaps them and the corner gives even odds. For spin-½ the amplitude slope is
-the half-slope tan(φ/2) of the Bloch angle, so the half angle is the read's own. Each click is a write, and a
-frequency is a count laid over clicks, tending to the share. That it does is Born's rule, the bridge (§8.1); it is not
-derived here. The Bloch sphere held whole is the DHV, and the state is fixed by counted writes over many copies, not
-read from one (no-cloning).
+The ray, with the phase held, is the read: a direction with no length, unmoved by scaling the amplitudes. Its reading is
+ζ = ψ₁/ψ₀. Normalising (Σ|ψ|² = 1) puts the amplitudes in one unit: the one-length circle, a convention that moves no
+ray. Born's weights are the read's shares, 1/(1 + |ζ|²) and |ζ|²/(1 + |ζ|²), or with n outcomes |s_k|²/(1 + Σ|s_j|²)
+over one shared denominator: rational in the slopes, with no angle and no π. The two outcomes are the read's ends, home
+and the horizon; the exchange swaps them and the corner gives even odds. For spin-½ the amplitude slope is the
+half-slope tan(Θ/2) of the Bloch angle, so the half angle is the read's own. Each click is a write, and a frequency is a
+count laid over clicks, tending to the share. That it does is Born's rule, the bridge (§8.1); it is not derived here.
+The Bloch sphere held whole is the DHV, and the state is fixed by counted writes over many copies: one measurement
+leaves one outcome, and a copy cannot be made to be measured again (no-cloning).
 
-Born's weight is the Cauchy's heat at one slope, unnormalized: h² = 1/(1 + |ζ|²) is the SHV's heat per slope (R1557).
-What is not Born's weight is that heat totalled from home, the arctangent, which needs π (the conflation of R1540). In
-calculus' terms (R1593) Born's weight is the rate, had exactly per slope, and the arctangent its integral, whose total
-the fundamental theorem puts at the far end; neither is the identities' cancellation, whose 1 is the thumb's. The
-identity is per slope, on a line: over the plane of complex ζ the weight has no finite total, and an even spread of
-states there has the form of its square (§8.1, PFL). Taking the total for the
-weight would make a singlet's correlation linear in the analysers' angle, E = −v·(1 − 2φ/π). The read's share
-gives E = −v·(1 − t²)/(1 + t²) = −v·cos φ. The two agree at 0°, 90° and 180° and part at CHSH's 45° and 135°, where the
-linear share bounds |S| by 2 for any v ≤ 1.
-- **Weihs et al. 1998**, counts as tabulated by Gill (2023), 14,573 coincidences: S = 2.728 ± 0.024. The linear
-  share needs v = 1.365 ± 0.012, 30σ past 1, and is killed; the read's share at v = 0.965 gives 2.729.
-- **Killed by my set-up.** One visibility for all four setting pairs (one pair at 0.87), and marginals from coincidences,
-  which depend on the other side's setting through the detection loophole.
-- **Post hoc, not counted.** Zhang et al.'s event-ready atoms (2022), with no coincidence selection, give S = 2.58 ± 0.08
-  and setting-free marginals.
-- **On the raw tags** (Weihs's Zenodo record): binomial scatter, no heavy tail. The correlation's shape, cosine against
-  line, not made: the bias scans' settings sit half a period apart and the sine scans mix configurations (my set-up,
-  twice); it needs one configuration with one side's settings a fixed rotation apart.
+Born's weight is the heat at one slope, unnormalized (§8.1; R1557). What is not Born's weight is that heat totalled from
+home, the arctangent, which needs π. In calculus' terms (R1593) Born's weight is the rate, had exactly per slope, and
+the arctangent its integral, whose total the fundamental theorem puts at the far end. The identity is per slope, on a
+line: over the plane of complex ζ the weight has no finite total, and an even spread of states there has the form of its
+square (§8.1, PFL). Taking the total for the weight would make a singlet's correlation linear in φ, the angle between
+the analysers on the Bloch sphere: E = −w·(1 − 2φ/π), w the visibility. The read's share gives E = −w·(1 − t²)/(1 +
+t²) = −w·cos φ, with t = tan(φ/2). The two agree at 0°, 90° and 180° and part at CHSH's 45° and 135°, where the linear
+share bounds |S| by 2 for any w ≤ 1.
+
+- **Weihs et al. 1998**, counts as tabulated by Gill (2023), 14,573 coincidences: S = 2.728 ± 0.024. The linear share
+  needs w = 1.365 ± 0.012, 30σ past 1, and is killed. The read's share needs w = 0.965, the mean of the four
+  correlations over cos 45°; that it gives S = 2.729 back is arithmetic and no test.
+- **Two predictions on them killed.** One visibility for all four setting pairs: χ² 40.1 on 3, one pair at 0.87. And
+  each side's share of outcomes, taken from coincidences, the same whatever the other side's setting: it moves with it,
+  by up to 7.9 errors. Both were my set-up: only about one pair in 400 is detected at both sides, and such a selection
+  allows a drift of the second kind; that it is the cause is not shown.
+- **Post hoc, not counted.** Zhang et al.'s event-ready atoms (2022), with no coincidence selection, give S = 2.58 ±
+  0.08 and setting-free marginals.
+- **On the raw time tags** (Weihs's Zenodo record). In blocks of a second or less the counts scatter as counts do, with
+  no heavy tail; over 4 s a slow drift shows. The correlation's shape, the cosine against the line, was put to these
+  scans twice, and six predictions were killed. Neither shape fits, the line the less badly, for the scans were not
+  taken for it: in one kind the two settings stand half a period apart, and the other mixes arrangements. They say
+  nothing for either shape.
 - **The shape, made** (BNT run 4). Dehlinger and Mitchell's teaching-lab scans (2002), polarizers turned on rotation
   mounts, so no cosine in the angle map; the raw counts read exactly from the arXiv source's vector figures. On four
   scans of 19 settings (β from 0° to 180°, α = 0°, 45°, 90°, 135°) the coincidences are a pure second harmonic in β (p
@@ -2237,51 +2281,59 @@ linear share bounds |S| by 2 for any v ≤ 1.
   (S does part them, above, because it bounds the amplitude.) Q2 killed in its letter by my set-up for that reason.
 
 **Entanglement is the heat per ratio** (ENH, R1557). A pure state of two qubits can always be written, in some local
-frames, as h|00⟩ + v|11⟩ with h, v ≥ 0 (the Schmidt form): a reader's pair, one slope s = v/h. Its concurrence
-(Wootters 1998) is 2hv = 2s/(1 + s²) = sech(ln s), twice the read's heat per ratio at s, s/(1 + s²) (R1539). Its
-largest CHSH value is 2√(1 + (2hv)²) (Gisin 1991; Horodecki, Horodecki and Horodecki 1995): 2 at home and the horizon,
-where the state is a product, 2√2 at the corner, the maximally entangled state. The reduced state's Bloch length is
-|h² − v²|, so (2hv,
-|h² − v²|) is §8.2's visibility and predictability one level up, on (2hv)² + (h² − v²)² = 1 (Jakob and Bergou 2007). The
-read's heat map over the Schmidt slopes is then the map of entanglement and of the Bell maximum, densest at the corner.
-Checked exactly on 2,000 rational slopes, with no trigonometric call and no root, and on 10⁴ random states in arbitrary
-frames (Wootters' and Horodecki's forms against 2s/(1 + s²) to 2·10⁻¹⁵). An even spread of states is a different thing:
-a source's build, met by no read except as its mixed state (R1558). Laid over the sweep per unit of ln s, it is
-(1/π)·sech for one qubit's real-valued amplitudes, the heat's own form, and ½·sech² for complex ones, both densest at
-the corner (QRC); for two qubits' Schmidt slopes it takes the extra factor |h² − v²|, or its square for complex
-amplitudes (Lloyd and Pagels 1988; Życzkowski and Sommers 2001), so it vanishes at the corner and peaks at s = √2 ± 1,
-where 2hv = |h² − v²| (10⁶ states each, KS under 0.0015). What a read meets of any of these spreads is its average, I/2
-or I/4; the heat at each state's slope, Born's weight and the entanglement 2hv, is unchanged by which spread the source
-drew from. TSR and TSH (R1555, R1556) looked for the corner in the measurement settings and found it forced only where
-the state's two largest correlations are equal, which for a pure state is this corner, s = 1. The identities are
-Gisin's, Horodecki's, Wootters', Lloyd and Pagels's; the reading, one heat map for Born's weight, visibility,
-entanglement and the Bell maximum, is ours. [exact]
+frames, as h|00⟩ + v|11⟩ with h, v ≥ 0 (the Schmidt form): a reader's pair, one slope s = v/h. Its concurrence (Wootters
+1998) is 2hv = 2s/(1 + s²) = sech(ln s), twice the read's heat per ratio at s, s/(1 + s²) (R1539). Its largest CHSH
+value is 2√(1 + (2hv)²) (Gisin 1991; Horodecki, Horodecki and Horodecki 1995): 2 at home and the horizon, where the
+state is a product, 2√2 at the corner, the maximally entangled state. The reduced state's Bloch length is |h² − v²|, so
+(2hv, |h² − v²|) is §8.2's visibility and predictability one level up, on (2hv)² + (h² − v²)² = 1 (Jakob and Bergou
+2007). The read's heat map over the Schmidt slopes is then, but for a factor of 2, the map of entanglement, densest at
+the corner. The Bell maximum rises with it and not in proportion: at s = ¼ the concurrence has 47% of its height and the
+Bell maximum 25% of its gain from 2. Checked exactly on 2,000 rational slopes, with no trigonometric call and no root,
+and on 10⁴ random states in arbitrary frames (Wootters's form for a pure state, and Horodecki's, to 2·10⁻¹⁵; Wootters's
+general form to 3·10⁻⁸). An even spread of states is a different thing: a source's build, met by no read except as its
+mixed state (R1558). Laid over the sweep per unit of ln s, it is (1/π)·sech for one qubit's real-valued amplitudes, the
+heat's own form, and ½·sech² for complex ones, both densest at the corner (QRC); for two qubits' Schmidt slopes it takes
+the extra factor |h² − v²|, or its square for complex amplitudes (Lloyd and Pagels 1988; Życzkowski and Sommers 2001),
+so it vanishes at the corner and peaks at s = √2 ± 1, where 2hv = |h² − v²| (10⁶ states each, KS under 0.0015). What a
+read meets of any of these spreads is its average, I/2 or I/4; the heat at each state's slope, Born's weight and the
+entanglement 2hv, is unchanged by which spread the source drew from. TSR and TSH (R1555, R1556) looked for the corner in
+the measurement settings that reach the Bell maximum. They foretold that a state's settings would show it, by slopes
+fixed by its two largest correlations or as a heat about s = 1, and four of those predictions were killed (T2 and T4 of
+TSR's second run, H2 and H3 of TSH; TSR's first run died of my measure). The corner is forced only where the two
+correlations are equal, which for a pure state is this corner, s = 1. The identities are Gisin's, Horodecki's,
+Wootters', Lloyd and Pagels's; the reading, one heat map for Born's weight, visibility and entanglement, with the Bell
+maximum rising along it, is ours. [exact]
 
 This is quantum mechanics passing. The sort places the pieces and gives no mechanism for the correlations, which is
 Bell's.
 
 ### 8.5 Berry's phase [classical; the runs data]
 
-A spin carried slowly round a closed loop of field directions comes back with two phases (Berry 1984). The geometric one
-is half the solid angle the loop of directions encloses: it depends on which directions were visited and nothing else,
-the same taken twice as slowly, in a field twice as strong, or in an apparatus twice the size. The dynamical one is
-energy times time and moves with all three. Experiments have separated them by keeping the loop and changing the rest:
+Taken slowly enough, a spin ½ carried round a closed loop of field directions comes back with two phases (Berry 1984).
+The geometric one is half the solid angle the loop encloses (for light, the whole of it), and depends on which
+directions were visited and nothing else: the same taken twice as slowly, or in a field twice as strong. The dynamical
+one, energy times time, moves with both. Experiments have separated them by keeping the loop and changing the rest:
 photons in a coiled fibre (Tomita and Chiao 1986) and neutrons in a turning field (Bitter and Dubbers 1987). Both tests
-sort it: scaling, and changing what is carried, each move only the dynamical phase. The half is the doubled angle
-(the DHV's account): the state at θ has its point at 2θ, so a loop counted on the sphere of states is counted twice.
+sort it: scaling, and changing what is carried, each move only the dynamical phase. The half is the doubled angle (the
+DHV's account): the state at θ has its point at 2θ, so a loop counted on the sphere of states is counted twice.
 
-A loop crosses many of a spin's rings, so it takes both of a state's numbers; on a cone its size is one (R1839). Round a
-cone, the leftover per full turn is a full turn times v² = s²/(1 + s²), s the half-slope of the field's tilt (BWL,
-R1567). That v² is the share of an even spread of complex states inside the loop's cap (Archimedes; PFL) and, for the
-state carried on the cone, measured along the cone's axis, the Born weight of the opposite outcome. The tilt is a ratio
-the experimenters set, a drive's strength over its detuning, so no amount enters. Tested as such, on Leek et al.'s qubit
-(§5) it holds at 1%. A mixture of purity r gives a fringe holding both states' phases, each weighted by its click share
-(Sjöqvist et al. 2000; the reading restates this and changes nothing), so where the loop encloses a quarter of the
-sphere the phase is a quarter turn at every purity and the visibility, over its value with the loop empty, is r: the
-visibility was met on light in all 16 series within 3 errors (Ericsson et al. 2005), and both on nuclear spins from
-purity 0.13 to 1 (Du et al. 2003; Ghosh and Kumar 2005). Elsewhere it failed or was not decided: killed on an NV centre
-and, point by point, on light and on spins whose cone's tilt varied, and passed on a loop tomographed apart from its
-phase only on wide errors. That the loop's leftover and the click share are one number is not shown. The runs, the kills
+A loop crosses many of a spin's rings, so it takes both of a state's numbers; on a cone one of the two, how far along,
+stays put, and one number gives the leftover's size (R1839). Round a cone, the leftover per full turn is a full turn
+times v² = s²/(1 + s²), s the half-slope of the field's tilt (BWL, R1567). That v² is the share of an even spread of
+complex states inside the loop's cap (Archimedes; PFL) and, for the state carried on the cone, measured along the cone's
+axis, the Born weight of the opposite outcome. The tilt is a ratio the experimenters set, a drive's strength over its
+detuning, so no amount enters. On Leek et al.'s qubit (§5), read for the solid angle, the slope is 1.013 ± 0.003 by the
+points' scatter, on axes good to about 1%; the share as such, put to an NV centre, was killed.
+
+A mixture of purity r gives a fringe that holds both states' phases, each weighted by its click share (Sjöqvist et al.
+2000; the reading restates this and changes nothing). Where the loop encloses a quarter of the sphere the phase should
+then be a quarter turn at every purity but 0, where there is no fringe, and the visibility, over its value with the loop
+empty, r. The visibility was so on light, in all 16 series within 3 errors (Ericsson et al. 2005), and on nuclear spins
+(Ghosh and Kumar 2005). The phase was so on Du et al.'s (2003) twelve, from purity 0.13 to 1, within 2°. But the test,
+over 14 phases of nuclear spins, was killed by one of another experiment (Du et al. 2007), 5.9 errors off, and on light
+one of 14 lies 7 errors off. Away from that quarter, two experiments' loops passed on wide errors, and light and a third
+experiment's spins, whose cone's tilt varied, failed point by point; a loop tomographed apart from its phase passed,
+again only on wide errors. That the loop's leftover and the click share are one number is not shown. The runs, the kills
 and their causes are in §11, "A loop's leftover". [data: BWL, HOL; the share a reading]
 
 ### 8.6 Faraday rotation [data]
@@ -2289,11 +2341,15 @@ and their causes are in §11, "A loop's leftover". [data: BWL, HOL; the share a 
 **Faraday rotation.** Polarized light through a magnetized plasma turns its plane by RM·λ², the rotation measure RM a
 column of electrons times the field along the line. The usual fit takes both Stokes amounts, Q and U, and a model of the
 fractional polarization. The turn alone is the polarization angle χ = ½·atan2(U, Q), a direction, no amount; its slope
-against λ² is RM. On Anderson et al.'s broadband channels for 36 sources (2016; 1.3–10 GHz), where one rotation measure
-fits (15 of 25 analysed), the angle read alone gives it on 14, at a median 0.19σ from the full fit, and dividing Q and U
-by the total intensity moves the angle's RM by 10⁻¹⁴ while the full fit's moves. The one miss is the angle's own catch: a
-turn read between samples is fixed only to whole half turns, and one source (RM ≈ −711 rad m⁻²) slipped by π across the
-band's gap. **Checked** (FRD; F3 and F4 killed).
+against λ² is RM. On Anderson et al.'s broadband channels for 36 sources (2016; 1.3–10 GHz), 25 could be analysed. One
+rotation measure fits 15 of them, and on 14 of them the angle alone gives it, at a median 0.19σ from the full fit. The
+sizes of Q and U enter only in which channels are kept and how each is weighed; with those held, dividing by the total
+intensity moves the angle's measure by 10⁻¹⁴. Two predictions were killed: a straight line in λ² fits the angle to its
+stated errors on only 5 of the 15, where four in five was foretold; and where the two routes part, two of the three
+sources are ill fitted, where four in five was foretold again. The third, 1315-46, is the angle's own catch, a turn read
+between samples being fixed only to whole half turns. A single channel lies beyond the band's gap, and across it the
+angle lost about four of them (−158 rad m⁻²). The full fit's own value there is not settled either: −711, or −649 if the
+amplitude keeps its sign. [FRD]
 
 ## 9. Two detectors, one ratio [data]
 
@@ -2755,37 +2811,37 @@ Predictions are written before the runs, so some fail. The ones that teach most:
   give the cause: their microwave circuitry bent the field's path from the stated loop; a simulation of the measured
   faults with no free parameter shows the same deviation, and one fitted Rabi frequency brings the data onto the
   prediction. A fitted tilt is not a test: the run says only that the phase is not the share at the tilt as stated, and
-  the reading cannot supply the loop the spin went round. Leek et al.'s qubit (§5) is the one experiment where the share
-  holds as stated, at 1%; a transmon's (Berger et al. 2013) could not be counted, its figure not fixing which multiple
-  of the solid angle it plots. A second run took a phase qubit whose loop was itself tomographed through the turn
-  (Zhang, Wang et al. 2017), read exactly from the arXiv source's vector figures, so the phase could be set against the
-  measured loop's share, the carried state's click share along the cone's axis. The loop as run was 6% and 9% smaller in
-  share than designed, a kill against the design. The phase came within 0.7 and 1.5 errors of the measured share, a pass
-  only because the errors registered, half a tick of the figure's axis, are two to five times the data's own scatter; on
-  that scatter the phase sits 12–15% above the measured share (3.3 errors at one tilt's point, 9 and 15 on the line
-  through every pair) and 4–8% above the designed one. The measured loop's offset is there from the turn's first third,
-  not a drift that grows with decay, and the paper gives no error for its tomography. So the loop's leftover and the
-  click share are not shown to be one number: the registered test passes, and the data's scatter parts them, the phase
-  following the designed loop more closely than the measured one. A third run took light, whose loop is set by a
-  half-wave plate on a stage good to 0.01° and whose phases carry stated errors (Ericsson et al. 2005): circular
-  polarizations carried round a lune, mixtures of a purity measured apart, and the fringe predicted as the click shares'
-  pair (Sjöqvist et al. 2000; §8.5). Read exactly from the arXiv source's vector figure, 225 points with their bars and
-  the theory bands for the purity, both predictions are killed: the phases give χ² 194 on 113 and the visibilities 167
-  on 112. The authors' own reduced χ² for the photons, 0.94 to 1.36, is smaller than the 1.07 to 3.10 per point their
-  figure gives here, and how theirs was weighted is not stated; the figure's axes and its 60 theory curves read back to
-  the formula. What holds: one line through all 113 phases has slope 1.0065 ± 0.0025 and intercept −0.18° ± 0.15°, and
-  where the loop encloses a quarter of the sphere the visibility over its value with the loop empty is the measured
-  purity for all 16 series within 3 errors, the click shares' difference met twice. The misses sit where the phase moves
-  fastest with the stage (small purity near that same quarter, where one laser point lies 7 errors from the quarter turn
-  no purity can move) and in the quartz visibilities. Whether the stated errors are too small or the loop as run parted
-  from the lune, the figure cannot say. A fourth run took the same pair to nuclear spins turned by radio-frequency
-  pulses (Du et al. 2003; Ghosh and Kumar 2005; Du et al. 2007), read exactly from the arXiv sources' vector figures,
-  with two tests added: the pair on the loop that each series' own pure point measures, which parts a loop as run from
-  the pair, and the quarter turn of a loop round a quarter of the sphere, which no purity moves. On the first two
-  experiments' lunes, on errors of half a tick of the figures' axes, about four times the phases' scatter about the
-  pair, the phases (54) pass on the loop as set and on each series' pure point, and the visibilities (27) on the loop as
-  set; twelve phases of such a loop stand at a quarter turn within 1.9° for every purity from 0.13 to 1, and the
-  visibility there is the purity within those errors. The third sets its phase factors as a cone's and states its
+  the reading cannot supply the loop the spin went round. Leek et al.'s qubit (§5), read for the solid angle, comes
+  within 1.3% on axes good to 1%; a transmon's (Berger et al. 2013) could not be counted, its figure not fixing which
+  multiple of the solid angle it plots. A second run took a phase qubit whose loop was itself tomographed through the
+  turn (Zhang, Wang et al. 2017), read exactly from the arXiv source's vector figures, so the phase could be set against
+  the measured loop's share, the carried state's click share along the cone's axis. The loop as run was 6% and 9%
+  smaller in share than designed, a kill against the design. The phase came within 0.7 and 1.5 errors of the measured
+  share, a pass only because the errors registered, half a tick of the figure's axis, are two to five times the data's
+  own scatter; on that scatter the phase sits 12–15% above the measured share (3.3 errors at one tilt's point, 9 and 15
+  on the line through every pair) and 4–8% above the designed one. The measured loop's offset is there from the turn's
+  first third, not a drift that grows with decay, and the paper gives no error for its tomography. So the loop's
+  leftover and the click share are not shown to be one number: the registered test passes, and the data's scatter parts
+  them, the phase following the designed loop more closely than the measured one. A third run took light, whose loop is
+  set by a half-wave plate on a stage good to 0.01° and whose phases carry stated errors (Ericsson et al. 2005):
+  circular polarizations carried round a lune, mixtures of a purity measured apart, and the fringe predicted as the
+  click shares' pair (Sjöqvist et al. 2000; §8.5). Read exactly from the arXiv source's vector figure, 225 points with
+  their bars and the theory bands for the purity, both predictions are killed: the phases give χ² 194 on 113 and the
+  visibilities 167 on 112. The authors' own reduced χ² for the photons, 0.94 to 1.36, is smaller than the 1.07 to 3.10
+  per point their figure gives here, and how theirs was weighted is not stated; the figure's axes and its 60 theory
+  curves read back to the formula. What holds: one line through all 113 phases has slope 1.0065 ± 0.0025 and intercept
+  −0.18° ± 0.15°, and where the loop encloses a quarter of the sphere the visibility over its value with the loop empty
+  is the measured purity for all 16 series within 3 errors, the click shares' difference met twice. The misses sit where
+  the phase moves fastest with the stage (small purity near that same quarter, where one laser point lies 7 errors from
+  the quarter turn no purity can move) and in the quartz visibilities. Whether the stated errors are too small or the
+  loop as run parted from the lune, the figure cannot say. A fourth run took the same pair to nuclear spins turned by
+  radio-frequency pulses (Du et al. 2003; Ghosh and Kumar 2005; Du et al. 2007), read exactly from the arXiv sources'
+  vector figures, with two tests added: the pair on the loop that each series' own pure point measures, which parts a
+  loop as run from the pair, and the quarter turn of a loop round a quarter of the sphere, which no purity moves. On the
+  first two experiments' lunes, on errors of half a tick of the figures' axes, about four times the phases' scatter
+  about the pair, the phases (54) pass on the loop as set and on each series' pure point, and the visibilities (27) on
+  the loop as set; twelve phases of such a loop stand at a quarter turn within 1.9° for every purity from 0.13 to 1, and
+  the visibility there is the purity within those errors. The third sets its phase factors as a cone's and states its
   errors, ±3°. There the phase against the purity at two tilts passes, on the loop as set and on its pure point; the
   phase against the tilt at two purities fails (χ² 387 on 52), and one of its points, −107.8° at the quarter turn, 5.9
   errors from it, fails that quarter turn's test. Those two panels are titled each with the other's purity, as their own
@@ -4066,14 +4122,15 @@ record. By section:
   `plans/lth-plan.md`, `runs/lth/`, `plans/ltr-plan.md`, `runs/ltr/`; many standpoints, `plans/stc-plan.md`,
   `runs/stc/`; the values of H₀, `plans/hmd-plan.md`, `runs/hmd/`; the figures worked again,
   `runs/physics-cold/ninth.py`.
-- §8: the qubit, `plans/qbt-plan.md`; the duality relation, `plans/wvp-plan.md`, `plans/duo-plan.md`; weak values and
-  the twirl, `plans/qso-plan.md`, `plans/wvr-plan.md`; Born's weight and the Bell test, `plans/born-reread.md`,
-  `plans/bnt-plan.md`, `runs/bnt/` (run 4, the shape: `runs/bnt/shape.py`, Dehlinger and Mitchell's points read from the
-  arXiv source); real against complex amplitudes, `plans/qrc-plan.md`, `runs/qrc/`; arctan replaced by slopes,
-  `plans/qsl-plan.md`, `runs/qsl/`; the corner of the Bell settings, `plans/tsr-plan.md`, `runs/tsr/`,
-  `plans/tsh-plan.md`, `runs/tsh/`; entanglement as the heat per ratio, `plans/enh-plan.md`, `runs/enh/`; weak values,
-  `plans/wvd-plan.md`, `runs/wvd/`; the plane's two laws, `plans/pfl-plan.md`, `runs/pfl/`; Berry's phase as the share,
-  `plans/bwl-plan.md`, `runs/bwl/`; Faraday rotation, `plans/frd-plan.md`.
+- §8: the qubit, `plans/qbt-plan.md`; the duality relation, `plans/wvp-plan.md`, `plans/duo-plan.md`, `runs/wvp/`,
+  `runs/duo/`; weak values and the twirl, `plans/qso-plan.md`, `plans/wvr-plan.md`; Born's weight and the Bell test,
+  `plans/born-reread.md`, `plans/bnt-plan.md`, `runs/bnt/` (run 4, the shape: `runs/bnt/shape.py`, Dehlinger and
+  Mitchell's points read from the arXiv source); real against complex amplitudes, `plans/qrc-plan.md`, `runs/qrc/`;
+  arctan replaced by slopes, `plans/qsl-plan.md`, `runs/qsl/`; the corner of the Bell settings, `plans/tsr-plan.md`,
+  `runs/tsr/`, `plans/tsh-plan.md`, `runs/tsh/`; entanglement as the heat per ratio, `plans/enh-plan.md`, `runs/enh/`;
+  weak values, `plans/wvd-plan.md`, `runs/wvd/`; the plane's two laws, `plans/pfl-plan.md`, `runs/pfl/`; Berry's phase
+  as the share, `plans/bwl-plan.md`, `runs/bwl/`; Faraday rotation, `plans/frd-plan.md`, `runs/frd/`; the figures worked
+  again, `runs/physics-cold/tenth.py`.
 - §12.3 and §13: the chord in space, `plans/oct-plan.md`, `runs/oct/`.
 - §9: LIGO, `plans/lgo-plan.md`, `runs/lgo/`; which even weight a measured ratio carries, `plans/fwd-plan.md`, `runs/fwd/`; h and v in a tide and in the pole, `plans/kdt-plan.md`, `plans/kdt2-plan.md`, `runs/kdt/`; buckets and one turn seen twice, `plans/bkt-plan.md`, `runs/bkt/`; a read in bits, `plans/bit-plan.md`, `runs/bit/`; one bit a cycle in a loop,
   `plans/btl-plan.md`, `runs/btl/`; K slots a cycle, `plans/btl2-plan.md`, `runs/btl2/`; a gear in the write, `plans/btl3-plan.md`, `runs/btl3/`; the fairer race, `plans/btl4-plan.md`, `runs/btl4/`; K and memory matched, `plans/btl5-plan.md`, `runs/btl5/`. The bit's own cycle: `plans/cbu-plan.md`, `runs/cbu/`; uniqueness and the tie, `plans/cbu2-plan.md`, `runs/cbu2/`; the corner's turn and the reader's depth, `plans/cbu3-plan.md`, `runs/cbu3/`; the next read and the last write, `plans/cbu4-plan.md`, `runs/cbu4/`; bytes and the arithmetic of slopes, `plans/cbu5-plan.md`, `runs/cbu5/`; the number system's shape and what needs a root, `plans/cbu6-plan.md`, `runs/cbu6/`; a word on the plane, `plans/cbu7-plan.md`, `runs/cbu7/`; the Cauchy as a number system, `plans/cns-plan.md`, `runs/cns/`.
@@ -4117,6 +4174,9 @@ Arnold, B. C. and Brockett, P. L. (1992). On distributions whose component ratio
 Statistician* 46, 25–26.
 
 Andersen, T. and Sørensen, G. (1973). *Journal of Quantitative Spectroscopy and Radiative Transfer* 13, 369.
+
+Anderson, C. S., Gaensler, B. M., Feain, I. J. et al. (2016). A study of broadband Faraday rotation and polarization
+behavior over 1.3–10 GHz in 36 discrete radio sources. *Astrophysical Journal* 825, 59. Data: VizieR J/ApJ/825/59.
 
 Anderson, J. D., Campbell, J. K., Ekelund, J. E., Ellis, J. and Jordan, J. F. (2008). Anomalous orbital-energy changes
 observed during spacecraft flybys of Earth. *Physical Review Letters* 100, 091102.

@@ -7,7 +7,7 @@ and §9 on is to follow. Two Claudes that had not seen the work read these lines
 was made first and was not shown to them. Each point was then checked in the paper, in the runs' own plans and outputs,
 or by calculation (`runs/physics-cold/tenth.py`, its parts named in brackets). Line numbers are the paper's as it stood.
 There are 45 repairs. None of them moves a ruling, so no wording is offered for one. Nothing in the paper was changed by
-the reading.
+the reading. The repairs were made the same day, below.
 
 **In short.** The identities stand, and the figures are nearly all as the runs have them. Three statements are wrong in
 themselves. The factor of two between two weights on a chance is put to the half angle, and it is Born's square (row 1).
@@ -174,3 +174,22 @@ BNT, ENH, HOL, BWL and FRD that is not in the tables; the 19 to 21 orders.
 Not checked: the cited works in the original, but for what the runs' plans quote; the runs' data against their archives,
 except Anderson et al.'s table, fetched again for row 41 (its header carries a new date, so its sha256 differs from the
 plan's).
+
+## What was done
+
+28 December 2026 (Tom, asked whether to make the 45 repairs: "yes, make the 45 repairs"). All 45 are made. Otherwise
+than listed or drafted:
+
+- Rows 1 and 2: the two weights stand in a paragraph of their own, after the one on the sweep's named ends.
+
+- Row 9: "parties" are members in this paper; the ruling's own words in SPN are left.
+
+- Row 20: χ for the mixing angle, so that θ is the ray's alone, but for one place in §8.2, where it is another paper's
+and said to be.
+
+- Row 21: Born's weight at one slope is told at QRC. What each later passage adds to it is kept.
+
+- Row 44: Euclid has no entry, as listed.
+
+- Outside the lines: §11 had Leek et al.'s as the one experiment where the share holds as stated; it now says what was
+read. *Reads and Writes* §13 and C13.3 are in step, and DUO's and FRD's plans have dated notes.

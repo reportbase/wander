@@ -14713,6 +14713,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   before the change, none found wrong. What was told twice is told once, loose facts are put right, the later rulings
   (R1703, R1741, R1742, R1788) are brought in where an item touched them, and twelve references are added. No run was
   made and no run's record changed.
+- **The physics paper's §8 repaired** (28 Dec 2026; Tom, asked whether to make the 45 repairs: "yes, make the 45
+  repairs"; `plans/physics-cold-10.md`, "What was done"; no ruling). *Reads and Writes in Physics*, all 45. The two
+  weights on a chance have a paragraph of their own. The weak value's law is said for settings counted alike and for
+  the runs that succeed. The killed predictions of DUO, BNT, TSR, TSH, BWL and FRD are told with what they had said.
+  R1645's "two parties" are members there (R1823), and the state between measurements moves over the sphere, along one
+  ring only where the phase is held (R1839). §11's line on Leek et al. and "Code and data" are in step, with one
+  reference added. *Reads and Writes* §13 has two passages put right and its claims row, and the plans of DUO and FRD
+  carry dated notes. No run's verdict changes; no premise moves; no new number.
 - **The physics paper read cold, its §8** (28 Dec 2026; Tom, asked whether to read it next: "yes";
   `plans/physics-cold-10.md`, `runs/physics-cold/tenth.py`; no ruling). *Reads and Writes in Physics*, lines 2061 to
   2297, checked sentence by sentence by two Claudes that had not seen the work and by me: 45 repairs. The identities

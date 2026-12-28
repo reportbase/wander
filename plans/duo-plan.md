@@ -144,3 +144,7 @@ same P. At a ≈ 0.24 the pure pair keeps 0.447 and the mixture 0.243. The kill 
 whose unevenness the paper itself names. All of this is classical (Summhammer, Rauch and Tuppinger 1987), and the sech
 form is in print (Bramon et al. 2004; Krause et al. 2014). The reading adds only names: the corner of the pair is where
 V = 1, and a mixture of corner and home is not the pair at its facing.
+
+*28 December 2026, from the cold reading of the physics paper (`plans/physics-cold-10.md`): the foils called thinnest
+here, "thin enough for a < 0.005", are the ones that let least through, so the most absorbing. The kill of D1 stands,
+and the account of it by uneven thickness is the one on Rauch's slides.*
