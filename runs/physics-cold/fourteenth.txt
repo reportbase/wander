@@ -1,0 +1,32 @@
+[1] a constant offset z in parallax: the factor on 1/parallax, true 10, 5, 1, 0.2 mas, z = -0.02 mas
+    [1.002, 1.004, 1.0204, 1.1111]  an additive shift, no common factor
+    a factor k in the light standard moves every distance alike: 10^(dM/5), dM = 0.1 -> 1.0471
+[2] theta/theta-dot over distance/speed, theta the half angle R/D = tan theta: at the corner 1.5708 = pi/2;  the whole angle gives the same
+[3] contrast 2ab/(a^2+b^2) = sech(ln(a/b)): 0
+[4] VGT run 1, from runs/vgt/run1.txt
+    recordings 125 ; free Gaussian not at zero from 500 Torr up: [('R12', 250, 500, 0.521), ('R12', 274, 500, 0.663), ('R12', 285, 500, 0.543), ('R12', 295, 500, 0.59), ('R12', 320, 500, 0.666), ('R12', 320, 750, 0.547)]
+     250 K, 50 and 100 Torr: below Doppler by 11 to 20 %
+     295 K, 50 and 100 Torr: below Doppler by 11 to 18 %
+     320 K, 50 and 100 Torr: below Doppler by 10 to 17 %
+     from 250 Torr a plain Lorentzian fits better than the layered fit in 70 of 75
+[5] precision bounds of the five runs, kept or killed (a list made by hand from the verdicts in the plans)
+    kept 19 killed 7 : ['ISO G4 15%, SDSS', 'VGT V2 10%', 'VGT W3 5%', 'VGT D1 3%', 'VGT D2 3%', 'GRH U1 6 mGal', 'GRH U5 4 mGal']
+[6] DRV: a slope at which the heat is not rational: 1/(1+s^2) at s = 2^(1/4) = -1 + sqrt(2) ; at s = sqrt(2) it is 1/3, with s irrational
+[7] share of [0, 1/2]: arctan(1/2)/(pi/2) = 0.295167   irrational (Niven), and then transcendental (Gelfond-Schneider): the constant C cancels, pi does not
+[8] sphere: median spread 1/(2 g(sqrt3)) = 4*sqrt(3)/3 = 4/sqrt3; tan 1 / sqrt 3 = 0.8992
+[9] octant: 1 x pi/2
+[10] steel ball: 2/1.343 = 1.4892
+[11] late pull, masses 0.5 0.5 : dL/L an orbit / (v/c) = 4 pi mu/M = 3.1416
+[11] late pull, masses 0.25 0.75 : dL/L an orbit / (v/c) = 4 pi mu/M = 2.3562
+     carried aim, equal masses, v/c 0.01 : dL/L /(v/c)^3 = 1.0471  pi/3 = 1.0472 ;  1:3 -> 0.7853
+     carried aim, equal masses, v/c 0.02 : dL/L /(v/c)^3 = 1.0467  pi/3 = 1.0472 ;  1:3 -> 0.785
+     for any masses it is (4 pi mu/3M)(v/c)^3: 1:3 -> 0.7854
+[12] PIT: 10 + 10 + 14 + 7 = 41 of 39: a result can hold a declared V and a convention; one more (U9) is a total of another law
+[13] OCT, 4 slots an octant and 16: log2 K kept to 0.0012 and 0.0024 bits of spread: 4e-4 is inside the noise
+[14] SHR: degree of the first cut tan(pi/2q), the factor of Re(1+it)^q it is a root of
+     q 32 degree [16]
+     q 47 degree [46]
+     q 53 degree [52]
+     q 59 degree [58]
+     q 61 degree [60]
+     q 64 degree [32]

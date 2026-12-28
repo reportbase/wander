@@ -1333,6 +1333,11 @@ the density map is centred at home, and a link walked back has its pair turned o
 section 10").* `papers/reads-and-writes-physics.md`: all 50, under four headings, 10.1 to 10.4. The plans of VSK and
 HAF have a dated note each. From §11 the paper is still to be read.
 
+*`plans/physics-cold-14.md`, `runs/physics-cold/fourteenth.py` (28 Dec 2026, Tom, asked whether to read it next:
+"yes"): §12 of the physics paper, what the sort changes and what is open, read by a Claude new to it and by the one
+that keeps the paper. 38 repairs listed, none made, with a new layout and the main passages drafted; no ruling is
+moved.*
+
 *The physics paper's §11 repaired (28 Dec 2026, Tom, asked whether to make the 34 repairs: "yes, make the 34 repairs to
 section 11").* `papers/reads-and-writes-physics.md`: all 34; §11 is "Where the predictions failed", 11.1 to 11.3. WVD's
 plan has a dated note. From §12 the paper is still to be read.
