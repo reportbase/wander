@@ -375,10 +375,10 @@ turns land, and the reciprocal of where one lands, stay in the Cauchy family.
 **h, v and 1: four ways to fill the 1** (R1617, R1618; FRM) [exact]. Two parts set against one whole are set four ways,
 and which is fixed by how the parts stand. End to end on one line they add, the **chord** h + v = 1 (two balls touching,
 the thin lens, parallel resistors, a centre of mass, R + T, the energy a head-on collision keeps and passes); h + v = 1
-is h and v with the thumb's value as the unit, since h + v is that value, and divided by it they are a and b (R1963).
-Square to each other, as one thing's legs, their squares add, the **arc** h² + v² = 1 (the thumb's legs, Born's
-two-state amplitudes, Lorentz's β² + 1/γ² = 1, energy–momentum, Fresnel's amplitudes weighted by the flux). The larger
-capped is the **square**, max(h, v) = 1, the corner's chart and no law's. A ratio against its inverse is the
+is h and v in the chord's chart, the whole they make as the unit; in the slope chart the unit is h, and v/h = t either
+way (R1963). Square to each other, as one thing's legs, their squares add, the **arc** h² + v² = 1 (the thumb's legs,
+Born's two-state amplitudes, Lorentz's β² + 1/γ² = 1, energy–momentum, Fresnel's amplitudes weighted by the flux). The
+larger capped is the **square**, max(h, v) = 1, the corner's chart and no law's. A ratio against its inverse is the
 **exchange**, x · 1/x = 1 (the lever, Snell, and in Rutherford's scattering the half-slope of the deflection against
 that of the angle left to a half turn, §6.6). Malus holds one thing in two: amplitudes on the arc, intensities on the
 chord, since the heat 1/(1 + s²) is h² on the arc. FRM's census of seventeen rows found each where its parts put it, the

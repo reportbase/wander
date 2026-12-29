@@ -2765,6 +2765,12 @@ it was.*
 relation space and asks no size, the write is in physical space and needs sizes, the thumb's value is the hinge, and
 taken together sizes come into the read. No new ruling (R1939, R1956); the first page is as it was.*
 
+*29 December 2026: the thumb's two descriptions reconciled (Tom: "reconcile the thumb's two descriptions in the paper";
+"make those changes"). The thumb as the gap laid from home to the nexus (R1822) and R1963's h = L·a, v = L·b are one
+assignment in two charts: the slope chart sets h = L, the chord's chart h + v = L, and L divides out the same way, v/h =
+t. R1963's passage no longer says the whole is the thumb's value without its chart, nor does the physics paper's chord
+sentence. C4.60 reworded. No new ruling; the first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

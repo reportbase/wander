@@ -414,10 +414,12 @@ V, are in relation space or placed in it.
 then un assign it cleanly."; "rule and record"). Assigning the thumb's value L is one multiplication, h = L·a and v =
 L·b, so it is undone by one division with nothing left over, in three ways, each exact: by L, if it is known, h/L = a
 and v/L = b; by v over h, v/h = b/a = t, L cancelling unknown (R1961); and by the whole, since h + v = L(a + b) = L, so
-h/(h + v) = a and v/(h + v) = b, L again unknown. The whole the two make is the thumb's value, and (h + v)/L = 1 = a +
-b. It is clean only where one value is given to both. Were a and b given different values, H·a and V·b, the ratio would
-carry V/H, which nothing in h and v removes, only a bridge (R1766, §6 "B = A and B*"); that one value serves both is
-what the declaration V = H says (R1962). The multiplying and dividing are physical space's (R1957).
+h/(h + v) = a and v/(h + v) = b, L again unknown. Written in the chord's chart, h + v = L and (h + v)/L = 1 = a + b;
+written in the slope chart, the thumb laid from home, h = L and v = t·L, the thumb ending at the nexus where v = h
+(R1822). L is one factor either way and divides out the same way, v/h = t: the two are one assignment in two charts. It
+is clean only where one value is given to both. Were a and b given different values, H·a and V·b, the ratio would carry
+V/H, which nothing in h and v removes, only a bridge (R1766, §6 "B = A and B*"); that one value serves both is what the
+declaration V = H says (R1962). The multiplying and dividing are physical space's (R1957).
 
 *Why the two are kept apart* (Tom: "so the question is why bother separating relational space from physical space. it's
 because of the read itself is in relational space and the write is in physical space."; "add the why bother to the
