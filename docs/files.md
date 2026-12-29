@@ -973,6 +973,15 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`leaf-stream.html`, a leaf on a stream that forks (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`,
+section 64; the picture in §15a's "A ridge" (C5.30, R1835). A stream drawn as wide as its flow, forking five times into
+32 mouths, and a leaf let go anywhere across it. Under it each branch the leaf was in, drawn as wide as the first
+stream; the piece of the first stream the turns tell; every start against ten forks; and every start against the place
+told. Green where the piece told holds the start, violet where it does not. `?stirred=` 0, 0.01 or 0.1, the spread of
+the knock before each fork in widths of the branch; `?forks=` even, third or mistold; `?at=` 0 to 1; `?go=0`.
+`window.__leaf` (`state`, `float`, `draw`, `D`, `DEEP`). `runs/ridge/check.py`, its sixth part, is the paper's own run.
+No text on it.
+
 *`on-a-hilltop.html`, a ball on a hilltop (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section
 63; §15a's "A ridge" (C5.29, R1835). A round hill from above with 2, 4 or 8 hollows evenly about it, a ridge between
 each two, and a wind the same all over it. The ball is let go just on top, a little off, or knocked, and is green where

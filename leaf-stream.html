@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A leaf on a stream that forks</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 15a, "A ridge",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --water: #bcd9f3; --deep: #6fa8dc;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --water: #28455f; --deep: #4a86b8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --water: #28455f; --deep: #4a86b8; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#river { touch-action: pan-y; cursor: grab; } #tell, #every, #back { touch-action: pan-y; cursor: ew-resize; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 12px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A leaf on a stream that forks</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegW">The water</span><div class="seg" id="segW" role="group" aria-labelledby="lsegW"><button type="button" data-v="0">Smooth</button><button type="button" data-v="0.01">Stirred a little</button><button type="button" data-v="0.1">Stirred</button></div></div>
+      <div class="ctl"><span id="lsegF">The forks</span><div class="seg" id="segF" role="group" aria-labelledby="lsegF"><button type="button" data-v="even">Even</button><button type="button" data-v="third">A third to the left</button><button type="button" data-v="mistold">A third, told as even</button></div></div>
+      <div class="ctl"><span id="lp">The leaf</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bPlay">Let go</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="river"  role="group" tabindex="0" aria-label="A stream that forks five times, and a leaf let go on it. Over the stream a bar shows the piece of it where the turns say the leaf began, green if it did and violet if not. Drag across the stream to begin somewhere else, or use the arrow keys."></svg></div>
+  <div class="duo">
+  <div class="figure"><svg id="whole" viewBox="0 0 360 360" role="img" aria-label="Each branch the leaf was in, one under another, all drawn as wide as the first stream. The line is the tip of the next fork. The side the leaf goes is the whole of the next."></svg></div>
+  <div class="figure"><svg id="tell" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="The first stream, once for each fork passed, with the piece of it where the turns so far say the leaf began. The dashed line is where it did. Press or drag to begin somewhere else."></svg></div>
+  </div>
+  <div class="duo">
+  <div class="figure"><svg id="every" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="Every place to begin, across, and ten forks, down. Green where the turns so far tell a piece with the start in it, violet from the fork where they no longer do."></svg></div>
+  <div class="figure"><svg id="back" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="Every place to begin, across, and the place told by ten turns, up. On the line across they are the same."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A LEAF ON A STREAM THAT FORKS (29 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 64).
+  // The paper's section 15a, "A ridge", its picture of a whole cycle (C5.30, R1835); runs/ridge/check.py, section 6.
+  //
+  // The stream is drawn as wide as what flows in it. A leaf has so much of the flow on its left, u of its branch's.
+  // Nothing is lost, so past a fork it has as much on its left as before, less the left branch if it went right, and the
+  // whole it is told against is its own branch: at an even fork u is doubled, less one past the tip. Told from the turns
+  // alone the start is in a piece of the first stream, and the piece is cut again at every fork. Stirred, the leaf is
+  // moved by chance before each fork, by a bell, in widths of its branch, and turned back at the banks.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, D = 5, DEEP = 10, STRAIGHT = .42, M = 14, IN = 332, STARTS = 166, THIRD = 1 / 3;
+  const pick = (k, l, d) => l.includes(q.get(k)) ? q.get(k) : d;
+  const state = { water: +pick('stirred', ['0', '0.01', '0.1'], '0'), forks: pick('forks', ['even', 'third', 'mistold'], 'even'), start: q.has('at') ? clamp(+q.get('at') || 0, 0, .9999) : .37, seed: 3, t: Infinity };
+  const part = (o = state) => o.forks === 'even' ? .5 : THIRD, told = (o = state) => o.forks === 'third' ? THIRD : .5;
+  function rand(seed) { let a = (seed * 2654435761) >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  // one leaf: before each fork where it comes in, where it stands at the tip, its turn, and the piece the turns tell so far
+  function float(o = state, n = D) {
+    const p = part(o), c = told(o), g = rand(o.seed); let u = o.start, lo = 0, hi = 1; const way = [];
+    for (let i = 0; i < n; i++) {
+      const from = u; if (o.water) { u = Math.abs(u + o.water * Math.sqrt(-2 * Math.log(1 - g())) * Math.cos(2 * Math.PI * g())); if (u >= 1) u = 2 - u; u = clamp(u, 0, 1 - 1e-12); }
+      const at = u, right = u >= p ? 1 : 0; u = right ? (u - p) / (1 - p) : u / p; u = Math.min(u, 1 - 1e-12); const cut = lo + (hi - lo) * c; if (right) lo = cut; else hi = cut;
+      way.push({ from, at, right, lo, hi, good: o.start >= lo && o.start < hi });
+    }
+    return { way, end: u };
+  }
+  // the stream: a branch at depth d is the j-th of 2^d, with the part lo to hi of the first stream's flow
+  let W = 800, H = 560, F = null; const wide = () => .44 * W, TOP = 34, low = d => TOP + 34 + d * (H - TOP - 74) / D, ease = v => v * v * (3 - 2 * v);
+  function span(d, j) { const p = part(); let lo = 0, hi = 1; for (let i = d - 1; i >= 0; i--) { const m = lo + (hi - lo) * p; if (j >> i & 1) lo = m; else hi = m; } return [lo, hi]; }
+  // a branch stands over the middle of its mouths, and the mouths stand evenly apart
+  const mouth = v => { const [lo, hi] = span(D, v), gap = (W - 12 - wide()) / 2 ** D; return [6 + (v + .5) * gap + lo * wide(), 6 + (v + .5) * gap + hi * wide()]; };
+  const mid = (d, j) => d ? (mouth(j << (D - d))[0] + mouth(((j + 1) << (D - d)) - 1)[1]) / 2 : W / 2;
+  // across at u of the branch j at depth d, v of the way on to the next depth: straight at first, then to the child's place
+  function across(d, j, u, v) {
+    const p = part(), [lo, hi] = span(d, j), w = (hi - lo) * wide(), here = mid(d, j) + (u - .5) * w; if (v <= STRAIGHT || d >= D) return here;
+    const r = u >= p ? 1 : 0, cw = w * (r ? 1 - p : p), cu = r ? (u - p) / (1 - p) : u / p, there = mid(d + 1, 2 * j + r) + (cu - .5) * cw; return here + (there - here) * ease((v - STRAIGHT) / (1 - STRAIGHT));
+  }
+  const down = (d, v) => low(d) + v * (low(Math.min(D, d + 1)) - low(d));
+  function strip(d, j, r, on, far = 1) {                              // one branch from its middle stretch into its left or right child
+    const p = part(), a = r ? p : 0, b = r ? 1 : p - 1e-9, L = [], R = []; for (let i = 0; i <= 16; i++) { const v = i / 16 * far, y = down(d, v); L.push(f(across(d, j, a, v)) + ',' + f(y)); R.unshift(f(across(d, j, b - (r ? 1e-9 : 0), v)) + ',' + f(y)); }
+    return `<path d="M${L.join('L')}L${R.join('L')}Z" fill="${css(on ? 'deep' : 'water')}" stroke="${css(on ? 'deep' : 'water')}" stroke-width=".8"/>`;
+  }
+  const depth = () => Math.min(state.t, D + .5), done = () => Math.min(D, Math.floor(depth() + 1e-9 + (1 - STRAIGHT) * .5));   // forks passed
+  function river() {
+    W = Math.max(292, Math.min(832, $('river').clientWidth || 800)); H = W < 500 ? 500 : 580; $('river').setAttribute('viewBox', `0 0 ${W} ${H}`); let s = '';
+    const n = done(); let j = 0; const on = [0]; for (let i = 0; i < n; i++) { j = 2 * j + F.way[i].right; on.push(j); }
+    const x0 = mid(0, 0) - wide() / 2; s += `<rect x="${f(x0)}" y="${TOP}" width="${f(wide())}" height="${f(low(0) - TOP + 1)}" fill="${css('deep')}"/>`;
+    for (let d = 0; d < D; d++) for (let k = 0; k < 2 ** d; k++) for (const r of [0, 1]) if (!(d < n && on[d + 1] === 2 * k + r)) s += strip(d, k, r, false); for (let d = 0; d < n; d++) s += strip(d, on[d], 1 - F.way[d].right, true, STRAIGHT) + strip(d, on[d], F.way[d].right, true); if (n < D && n) s += strip(n, on[n], 0, true, STRAIGHT) + strip(n, on[n], 1, true, STRAIGHT);
+    for (let k = 0; k < 2 ** D; k++) { const [lo, hi] = span(D, k), w = (hi - lo) * wide(), own = n === D && on[D] === k; s += `<rect x="${f(mid(D, k) - w / 2)}" y="${f(low(D) - .5)}" width="${f(Math.max(.6, w))}" height="${f(H - low(D))}" fill="${css(own ? 'deep' : 'water')}"/>`; }
+    // over the stream, the piece of it the turns tell the leaf began in, and where it was let go
+    const w = n ? F.way[n - 1] : { lo: 0, hi: 1, good: true }, X = v => x0 + v * wide(); s += `<rect x="${f(x0)}" y="10" width="${f(wide())}" height="14" rx="3" fill="${css('faint')}"/><rect x="${f(X(w.lo))}" y="10" width="${f(Math.max(3, (w.hi - w.lo) * wide()))}" height="14" rx="2" fill="${css(w.good ? 'over' : 'off')}"/><path d="M${f(X(state.start))},4V${TOP + 14}" stroke="${css('fg')}" stroke-width="2"/>`;
+    // the leaf and the way it came
+    const T = depth(), xy = t => { const d = Math.min(D, Math.floor(t)), v = t - d, k = on[Math.min(d, on.length - 1)]; if (d >= D) return [across(D, onAll(D), F.end, 0), low(D) + v * 2 * (H - 10 - low(D)) * .7]; const o = F.way[d], u = o.from + (o.at - o.from) * ease(clamp(v / STRAIGHT, 0, 1)); return [across(d, onAll(d), v < STRAIGHT ? u : o.at, v), down(d, v)]; };
+    let p = ''; p += `M${f(X(state.start))},${TOP + 14}`; for (let t = 0; t < T; t += .04) p += 'L' + xy(t).map(f).join(','); const e = T > 0 ? xy(T) : [X(state.start), TOP + 14]; p += 'L' + e.map(f).join(','); s += `<path d="${p}" fill="none" stroke="${css('fg')}" stroke-width="1.5" stroke-dasharray="3 4"/>` + leaf(e[0], e[1], 11, w.good); $('river').innerHTML = s;
+  }
+  const onAll = d => { let j = 0; for (let i = 0; i < d; i++) j = 2 * j + F.way[i].right; return j; };
+  const leaf = (x, y, r, good) => `<path transform="translate(${f(x)},${f(y)}) rotate(-35)" d="M${-r},0Q0,${-r}${' '}${r},0Q0,${r}${' '}${-r},0Z" fill="${css(good ? 'over' : 'off')}" stroke="${css('panel')}" stroke-width="1.6"/>`;
+  const row = i => 24 + i * 62, X = v => M + v * IN;
+  // each branch drawn as wide as the first stream, the half that is taken being the next whole
+  function whole() {
+    const n = done(), p = part(); let s = ''; for (let i = 0; i <= n; i++) { const y = row(i), o = F.way[i]; s += `<rect x="${M}" y="${y - 10}" width="${IN}" height="20" fill="${css('water')}"/>`;
+      if (i < n) { const a = o.right ? p : 0, b = o.right ? 1 : p; s += `<rect x="${f(X(a))}" y="${y - 10}" width="${f((b - a) * IN)}" height="20" fill="${css('deep')}"/><path d="M${f(X(a))},${y + 10}L${M},${row(i + 1) - 10}H${M + IN}L${f(X(b))},${y + 10}Z" fill="${css('deep')}" fill-opacity=".28"/>`; }
+      if (i < D) s += `<path d="M${f(X(p))},${y - 14}v28" stroke="${css('fg')}" stroke-width="2"/>`; const u = i < n ? o.at : i < D ? (state.t > i + .42 ? o.at : o.from) : F.end; s += leaf(X(u), y, 11, i ? F.way[i - 1].good : true); } $('whole').innerHTML = s;
+  }
+  // what the turns tell of the first stream, a cut more at each fork
+  function tell() {
+    const n = done(); let s = ''; for (let i = 0; i <= n; i++) { const o = i ? F.way[i - 1] : { lo: 0, hi: 1, good: true }, y = row(i); s += `<rect x="${M}" y="${y - 10}" width="${IN}" height="20" fill="${css('faint')}"/><rect x="${f(X(o.lo))}" y="${y - 10}" width="${f(Math.max(3, (o.hi - o.lo) * IN))}" height="20" fill="${css(o.good ? 'over' : 'off')}"/>`; }
+    s += `<path d="M${f(X(state.start))},8V${row(D) + 16}" stroke="${css('fg')}" stroke-width="2" stroke-dasharray="3 4"/>`; $('tell').innerHTML = s;
+  }
+  // every place to begin, across, and ten forks one under another; and the place told after all ten
+  let kept = '', all = [];
+  function every() {
+    const key = [state.water, state.forks, state.seed].join(); if (key !== kept) { kept = key; all = Array.from({ length: STARTS }, (_, i) => { const start = (i + .5) / STARTS; return [start, float({ ...state, start, seed: state.seed * 1000 + i }, DEEP).way]; }); }
+    const w = IN / STARTS, h = IN / DEEP; let s = `<rect x="${M}" y="${M}" width="${IN}" height="${IN}" fill="${css('faint')}"/>`, t = `<rect x="${M}" y="${M}" width="${IN}" height="${IN}" rx="4" fill="${css('faint')}"/><path d="M${M},${M + IN}L${M + IN},${M}" stroke="${css('fg')}" stroke-opacity=".35" stroke-width="1.5"/>`;
+    all.forEach(([x, way], i) => { let k = way.findIndex(o => !o.good); if (k < 0) k = DEEP; const at = M + i * w; if (k) s += `<rect x="${f(at)}" y="${M}" width="${f(w + .3)}" height="${f(k * h)}" fill="${css('over')}"/>`; if (k < DEEP) s += `<rect x="${f(at)}" y="${f(M + k * h)}" width="${f(w + .3)}" height="${f((DEEP - k) * h)}" fill="${css('off')}"/>`; const o = way[DEEP - 1], v = (o.lo + o.hi) / 2; t += `<circle cx="${f(X(x))}" cy="${f(M + IN - v * IN)}" r="2.6" fill="${css(Math.abs(v - x) < .5 ** D ? 'over' : 'off')}"/>`; });
+    for (let i = 1; i < DEEP; i++) s += `<path d="M${M},${f(M + i * h)}h${IN}" stroke="${css('panel')}" stroke-width="${i === D ? 3.5 : 1}"/>`;
+    const line = `<path d="M${f(X(state.start))},${M - 8}v${IN + 16}" stroke="${css('fg')}" stroke-width="1.8" stroke-dasharray="3 4"/>`; $('every').innerHTML = s + line; $('back').innerHTML = t + line;
+  }
+  function buttons() { for (const [id, v] of [['segW', state.water], ['segF', state.forks]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === String(v)); }
+  const live = () => { river(); whole(); tell(); }; function draw() { F = float(); live(); every(); buttons(); }
+  let raf = 0, was = 0; const stop = () => { if (raf) cancelAnimationFrame(raf); raf = 0; };
+  function tick(t) { const dt = clamp(t - was, 0, 60) / 1000; was = t; state.t += dt * .75; const on = state.t < D + .5; raf = on ? requestAnimationFrame(tick) : 0; live(); }
+  function play() { stop(); state.t = calm ? Infinity : 0; draw(); if (!calm) { was = performance.now(); raf = requestAnimationFrame(tick); } }
+  const press = (id, fn) => $(id).addEventListener('click', e => { const b = e.target.closest('button'); if (b) { fn(b.dataset.v); play(); } });
+  press('segW', v => { state.water = +v; }); press('segF', v => { state.forks = v; }); $('bPlay').addEventListener('click', () => { state.seed++; play(); });
+  const set = (v, t) => { stop(); state.start = clamp(v, 0, .9999); state.t = t; draw(); };
+  const drag = (id, at, t, lift) => { let held = false; const el = $(id), go = e => { const b = el.getBoundingClientRect(); set(at((e.clientX - b.left) / b.width), t); }; el.addEventListener('pointerdown', e => { held = true; try { el.setPointerCapture(e.pointerId); } catch (_) { } go(e); }); el.addEventListener('pointermove', e => { if (held) go(e); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { if (held) { held = false; if (lift) lift(); } }); el.addEventListener('keydown', e => { const d = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); set(state.start + d * .01, Infinity); } }); };
+  drag('river', x => (x * W - mid(0, 0)) / wide() + .5, 0, play); const box = x => (x * 360 - M) / IN; for (const id of ['tell', 'every', 'back']) drag(id, box, Infinity);
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__leaf = { state, float, draw, D, DEEP }; if (q.get('go') === '0' || calm) draw(); else play();
+})();
+</script>
+</body>
+</html>
