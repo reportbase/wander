@@ -44,3 +44,10 @@ and set a ball all but stopped to rest; either had the pair closing again. Both 
 to rest too (`runs/tlt/heaps-again.txt`).
 
 Limits: the other engine (`relations.mjs`) was not given posts, so nothing sets the many-ball shots beside a second engine but the tick.
+
+## Run 2. A post overlapped
+
+The same day. Games' Demolition, played by the tick, still had its steel moved by up to 0.14 after run 1. Two balls sunk into each other and not closing are put apart by half the overlap each,
+and the post took its half: run 1's posts were never set down sunk, so prediction 2 held on what it asked and did not ask this. Now the post stays and the other
+takes the whole (`respond`). `posts.mjs lap`, a check of the mending and no prediction: of 6,000 such meetings the post moved in 3,954 before and in none after, and no pair is
+left sunk. Predictions 1, 3, 4, 5 (60 breaks) and 7 asked again: the same.
