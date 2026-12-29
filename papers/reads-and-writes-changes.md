@@ -2937,6 +2937,11 @@ rest brings no read. The second question now asks for the middle (C5.93). Search
 *29 December 2026, the same day: `ball-under-cups.html` for §5's "How many places to a side", C5.94 (Tom: "build the
 next demo"). The passage names the page. No ruling is made and no claim is changed.*
 
+*29 December 2026, the same day: a condition put into §5's "How many places to a side", after §15a's table was put
+right: what cannot follow is going to the middle of the place next door. One that goes on by a whole place, as the
+ring's count does, can (R1862). Essay 74 had the grooved card's places as not as wide as its step; put right there too.
+C5.94 stands.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

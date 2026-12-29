@@ -3268,10 +3268,12 @@ next place is more than (J − ½)f times as wide as the last. Where that is und
 go in all no farther than (J − ½)/(1 − (J − ½)f) of the first places, so a thing that goes farther is lost (exact). With
 only the place next door, J of 1, that is so for places as wide as the step, and for any f under 2. At one step wide,
 two to a side will do, and a bell's moves then leave home 0.78 of their spread off after a read, against 0.32 with 64.
-By 0.625, a new ripple's part of the stroke (§15a), two are too few and three will do (computed). So keeping a place
-sharply, one next door at a time, and making places as wide as the step do not together follow a thing that moves: the
-far places have to be there as well, as a read's K are (`runs/side-by-side/check.py`, not searched for). *A ball under
-cups* (`ball-under-cups.html`) shows it, with 1 to 8 cups to a side.
+By 0.625, a new ripple's part of the stroke (§15a), two are too few and three will do (computed). So going to the middle
+of the place next door, kept sharply, and making places as wide as that step do not together follow a thing that moves:
+the far places have to be there as well, as a read's K are. (A home that goes on by a whole place, to its end, keeps its
+places as wide as they were, and follows no closer than one: "When the thing has gone a place", below.) The run is
+`runs/side-by-side/check.py`, and it was not searched for. *A ball under cups* (`ball-under-cups.html`) shows it, with 1
+to 8 cups to a side.
 
 *The width by many steps* (R1856, R1857). The places can follow home's steps over many reads, as ripples in sand follow
 the water's strokes, which are not home's (§15a): at each read the square of their width goes a part 1/T of the way to
