@@ -9,8 +9,9 @@ standpoint can read and which need an amount carried in. What is ours is that so
 two vantages part.*
 
 *Letters and words. The geometry is* Reads and Writes*'s (`papers/reads-and-writes.md`), and where the two differ that
-paper stands. This one keeps the older letters and words (R1720, R1725, R1726). h and v are that paper's a and b, two
-relations with no length. H and V are the same two given lengths, and V\* is the true breadth, which no read holds. The*
+paper stands. This one keeps the older letters and words (R1720, R1725, R1726). h and v are that paper's a and b with
+the thumb given a value by physical space; dividing one by the other divides it out and returns a and b, two relations
+with no length (R1961). H and V are the same two given lengths, and V\* is the true breadth, which no read holds. The*
 corner *is the nexus, where the two are equal; the* sweep *is the relation space; the* heat *is the density, the weight
 per unit. A* read *presents that weight, from one standpoint, and a* write *lays K places on it in one act (R1955). The*
 single *hemispherical vantage (SHV) is one read's: ratios, and no size. The* dual *one (DHV) holds the whole shape at
@@ -293,17 +294,18 @@ vantages part, is the paper's finding: the seams between the two vantages, sorte
 
 What follows is *Reads and Writes*'s, stated only as far as this paper needs it.
 
-**What is read.** It is a *relation space*: relation a and relation b and every way they can stand, from all a to all
-b, given at once (*Reads and Writes* §1). a and b are unit relations, each from 0 to 1, with no length. This paper
-keeps the older letters (R1725): h and v for a and b, H and V for the same two given lengths, V\* for the true
-breadth, and the *corner* for the place where the two are equal, which *Reads and Writes* calls the nexus wherever no
-direction is drawn. The two must be anchored, neither to be had without the other; they must be different; and they
-must compose by the turn. So two detectors' values are two buckets, and energy with momentum is a pair composed by a
-boost, and neither is a relation space, though a formula of either may have the same form (R1692). Relation space
-comes before geometry, which is its completion by lengths (R1682, R1694). A read is one act, with no duration. It
-presents the relation space whole, as a density, with no concept of K (R1955). A write lays K places of equal weight
-on that, K the capacity, and the places close into a ring, the last next to the first (R1707). What the act costs goes
-by K and not by N, how many things there are. What is continuous is the map the places lie on.
+**What is read.** It is a *relation space*: relation a and relation b and every way they can stand, from all a to all b,
+given at once (*Reads and Writes* §1). a and b are unit relations, each from 0 to 1, with no length. This paper keeps
+the older letters (R1725): h and v for a and b with the thumb valued, their ratio a and b again (R1961), H and V for the
+same two given lengths, V\* for the true breadth, and the *corner* for the place where the two are equal, which *Reads
+and Writes* calls the nexus wherever no direction is drawn. The two must be anchored, neither to be had without the
+other; they must be different; and they must compose by the turn. So two detectors' values are two buckets, and energy
+with momentum is a pair composed by a boost, and neither is a relation space, though a formula of either may have the
+same form (R1692). Relation space comes before geometry, which is its completion by lengths (R1682, R1694). A read is
+one act, with no duration. It presents the relation space whole, as a density, with no concept of K (R1955). A write
+lays K places of equal weight on that, K the capacity, and the places close into a ring, the last next to the first
+(R1707). What the act costs goes by K and not by N, how many things there are. What is continuous is the map the places
+lie on.
 
 **The read.** A read is taken from one standpoint, a *pivot*. It has that pivot and a picked point, nothing more
 (R1633), the point forced by the single vantage, nothing picking it (R1701, R1703): the gap between them is the thumb,

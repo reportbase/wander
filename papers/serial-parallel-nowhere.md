@@ -10645,6 +10645,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1961** (29 Dec 2026; Tom: "h and v are a and b, with one difference, the thumb has been assigned a value from
+  physical space."; "you can divide out the thumbs physical space assignment by dividing h from v, which returns it to a
+  and b, relation space."; "rule and record"). **h and v are a and b with one difference: the thumb has a value,
+  assigned by physical space. Dividing v by h divides it out and returns a and b, the relation space.** v/h = b/a = s, a
+  = 1/(1 + s), b = s/(1 + s), a + b = 1 (R1959). The dividing is physical space's (R1957); what it returns is the
+  relation space's. Rewords "they are the same things" (R1720, R1722, R1724) and the physics paper's "two relations with
+  no length"; H and V stay the two given lengths. §1, "h and v, the thumb valued"; C4.58.
 - **R1960** (29 Dec 2026; Tom: "pi happens when you declare a=b. pi/2 is the distance from a to b."; "sorry. no distance
   in relation space, that is physical space. pi/2 is the sum of the weights between a and b."; "rule and record"). **π/2
   is the sum of the weights between a and b, the Cauchy density from all a to all b; there is no distance in relation

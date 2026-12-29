@@ -348,11 +348,12 @@ read as one, "Natural or made", below). What makes it so is that a and b are **a
 other, and **different**, not two lots of the same stuff (R1689), and that they compose by the turn and not by another
 law ("Not relation spaces", below; R1692).
 
-*Two ends and a middle.* All a is **home** (a names the end a read is taken from; which end that is comes below), all
-b is the **horizon**, and a = b is the **nexus**, where the two are equal. Between them every split is one way the two
-can stand, and all of them at once are the relation space. There is no index into it: no place in it is looked up, and
-none is reached before another (R1720). Earlier pages and quoted rulings call the relation space the sweep and the
-nexus the corner, and write a, b, A and B as h, v, H and V; they are the same things (R1720, R1722, R1724).
+*Two ends and a middle.* All a is **home** (a names the end a read is taken from; which end that is comes below), all b
+is the **horizon**, and a = b is the **nexus**, where the two are equal. Between them every split is one way the two can
+stand, and all of them at once are the relation space. There is no index into it: no place in it is looked up, and none
+is reached before another (R1720). Earlier pages and quoted rulings call the relation space the sweep and the nexus the
+corner, and write a, b, A and B as h, v, H and V (R1720, R1722, R1724). h and v are a and b with the thumb given a value
+by physical space, and their ratio returns a and b (R1961; "π, the sum of the weights" and the passage after it).
 
 *Relation space and physical space* (R1956; Tom: "all the pieces are well explored, we are just trying to put them back
 together again"; "physical space gives the whole, a read can't declare it"; "the relation space may seem not very
@@ -392,6 +393,14 @@ space's (R1957). There is no distance in relation space (R1694): the quarter arc
 it is physical space's, once the 1 has a size. π comes with the declaration a = b: the thumb is the 1 that puts a = b at
 the nexus, t = 1, so a = b is already in the weights, and the sum splits evenly about it, π/4 on each side. Never call
 π/2 a distance in relation space.
+
+*h and v, the thumb valued* (R1961; Tom: "h and v are a and b, with one difference, the thumb has been assigned a value
+from physical space."; "you can divide out the thumbs physical space assignment by dividing h from v, which returns it
+to a and b, relation space."; "rule and record"). h and v are a and b with one difference: the thumb has a value,
+assigned by physical space (R1955). Dividing v by h divides that value out and returns a and b, the relation space: v/h
+= b/a = s, and from s the shares a = 1/(1 + s) and b = s/(1 + s), with a + b = 1, the relation space's sizeless 1
+(R1959). The dividing is physical space's (R1957); what it returns is the relation space's. So h or v alone, a length in
+thumbs, is physical space's, and only their ratio is the relation (R1960). H and V stay the two given lengths.
 
 *The exchange.* Swapping a and b changes how the two ends are written: what was all a is now all b. It moves no home
 (§5; R1880), and it leaves the nexus where it is. Written as the **ratio** s = b/a, which runs from 0 at home without

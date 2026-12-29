@@ -205,6 +205,7 @@ ruling stands. A new rule goes at the top of its group in both files: here in a 
 in full. The short lines use the current words; a line kept from before 20 Dec 2026 has h, v, H, V, "heat" and "sweep".
 
 ### The sweep, the read and Ω
+- h and v are a and b with the thumb given a value by physical space; dividing v by h divides it out and returns a and b, the relation space. The dividing is physical space's; the ratio is the relation space's. H and V stay the given lengths. (R1961)
 - π/2 is the sum of the weights between a and b, from all a to all b; no distance in relation space, distance is physical space's. The weights are relation space's, the summing physical space's; π comes with a = b, π/4 each side. Never call π/2 a distance in relation space. (R1960)
 - The relation space is all the ways a and b stand such that a + b = 1, the same for every anchored pair, whatever a and b are; nothing of physical space in it. Its 1 has no size, like the thumb's; physical space gives the 1 its size. Never say a + b = 1 is physical space's. π stays the dual vantage's. (R1959)
 - The read does no logic and no computation: it presents the density in thumbs, and a write of 64 slots is one act, not six halvings. Every computation, comparison and choice is physical space's, m's and the step's included. Powers of two taking only square roots gives no K a place. Never a read finding, taking, working out, halving, choosing or computing. (R1957, on R1801, R1955)
@@ -581,7 +582,7 @@ in full. The short lines use the current words; a line kept from before 20 Dec 2
 - The ratio is b/a, 0 without end; a share is a part of a whole, 0 to 1; the norm is a² + b², never a length; a turn is named by its part of the whole round. Say "relation space", not "geometry", for what makes no test, names no K and fixes the loss. Name the sign meant: a ratio past the horizon, a side of home, or the relation's own, (a, b) against (−a, −b). (R1820)
 - Say "dual vantage" for the DHV; "double vantage" stays in quoted words and in older texts. (R1767)
 - Say "density" for the weight per unit and "weight" for an amount of it; "heat" is the physical thing, which is paint. Older texts and page names keep "heat". (R1726)
-- h, v, H and V are still right in the legacy papers, with the same case rule. (R1725)
+- h, v, H and V are still right in the legacy papers, with the same case rule; h and v are a and b with the thumb valued (R1961). (R1725)
 - New writing uses a and b (unit relations, no length) and A and B (the same two given lengths): B = A, B*, s = b/a, the third member c and C. Never read b as B or b/a as B/A. Keep A from beginning a sentence; a second slope is t, a baseline ℓ. (R1724)
 - The place a = b of a relation space is the nexus; with three members the lines meet at a = b = c. Say "nexus" only of a relation space, never in geometry: there the word is "corner", the nexus drawn, which stays in Parts II and III, the pages and older texts. Keep the nexus apart from the join. (R1722, R1723)
 - "Sweep" is dropped: say "relation space"; where it counted acts, a read; where it meant the weight, the density map; for the dual vantage's motion, the turn. Quoted words, page names and older texts keep it. (R1720)
