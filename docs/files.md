@@ -950,6 +950,16 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`with-a-stick.html`, measured with a stick (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section
+59; §11's "One length counted makes the rationals; two lengths make square roots; a limit makes the transcendentals"
+(C11.8). A plank, the brace of a gate or a wheel rolled once, its size to drag, and against it one stick cut into n
+parts and counted, two such counts set square, or halves of halves laid on. The two ends under seven glasses, each ten
+times the last; every cut, 1 to 60 or 1 to 20 halvings, by how close it comes; and the three things against the three
+ways, green where it comes out, dashed where only without end, violet where never. Whether it comes out is told in whole
+numbers. `?thing=` plank, gate, wheel; `?way=` one, two, on; `?plank=` twelfths of a stick, 12 to 60; `?gate=4x3`;
+`?wheel=` halves of a stick wide, 1 to 3; `?n=`; `?go=0`. `window.__stick` (`state`, `near`, `ever`, `long`, `draw`,
+`count`). No text on it.
+
 *`enlarged.html`, enlarged and brought back (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section
 58; §1's "The thumb, assigned and unassigned" (C4.60, R1963) and §6's "B = A and B*". Four squares. A sheet a wide in
 blue and b high in red, a + b = 1, its edges laid end to end under it, to draw on and to cut to another shape. The sheet

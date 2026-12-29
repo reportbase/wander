@@ -5653,7 +5653,8 @@ thumbs gives rational multiples of the thumb, and read geometry's operations (re
 direction rational; the corner is 1, met whole. √2 is the diagonal of [1 : 1] and needs two axes held at once; halving a
 ratio is read geometry's, halving a turn, (√(1 + s²) − 1)/s, the dual vantage's; straightedge and compass give nested
 square roots only (Wantzel 1837). A transcendental is reached as a value only through a limit, though it may have a
-finite exact definition (tan 1, Ω = 2·arctan 1); a read meets tan 1 whole and does not make it.
+finite exact definition (tan 1, Ω = 2·arctan 1); a read meets tan 1 whole and does not make it. `with-a-stick.html`
+shows the three, on a plank, the brace of a gate and a wheel rolled once.
 
 Ω completes the relation space: Ω/2 = 1 − 1/3 + 1/5 − … (Madhava, Gregory, Leibniz); Machin's 1/5 composed four times by
 ⊕ is 120/119, taken back by 1/239 to exactly 1, the corner, rational; Viète's 1/Ω is a product of nested roots. e
@@ -8142,8 +8143,8 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `push-by-push.html` and `bakers-fold.html` for §5; `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3;
 `plank.html` and `plate.html` for §5a; `wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and
 `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html`
-for §10; `there-and-back.html`, `tune-by-order.html`, `two-taps.html` and `round-a-pole.html` for §11;
-`running-guess.html`, `breaks-in-half.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
+for §10; `there-and-back.html`, `tune-by-order.html`, `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for
+§11; `running-guess.html`, `breaks-in-half.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

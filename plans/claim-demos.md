@@ -63,6 +63,7 @@ concepts of the papers."):
 | Three pairs close where the product of their thumbs is 1, and one thumb for all three is 1 (§2, "Closing agrees", C2.3) | `round-three.html` | yes: one pivot for all three, anywhere but the middle. With a pivot each, two of them tell the third |
 | Which way round a read runs is told only between two, by something that is not its own mirror (§5, C5.10 to C5.12, R1770, R1771, R1773) | `which-way-round.html` | yes: a letter that is its own mirror; four places right round |
 | There are four exact points, and which thumbs give any others (§6a, C6a.12; §15b, C6a.13; R1785, R1787) | `wedges-round.html` | yes: the squares √3 as tall, six; √2 as tall, two. Twice as tall is a fraction, and four again |
+| One length counted makes the fractions, two make square roots, and a limit the rest (§11, C11.8) | `with-a-stick.html` | yes: the square corner, and the brace never comes out; the going on without end, and the wheel never does |
 | Turns told as ratios take a walk back exactly, with no angle (§11, C11.2) | `there-and-back.html` | yes: the heading kept to so many places. A lucky walk still comes home |
 | Order alone tells whether two things' acts can both be even, and never whether they are uneven alike (§11, C11.5) | `two-taps.html` | yes: a tap that drips by chance, or one drip called the other's |
 | n kept reads composed give (1 + iθ/n)ⁿ, exact at every n, and e^(iθ) only in the limit (§11, C11.9) | `round-a-pole.html` | yes: steps all of one length, which are not one turn over and over, and the shortfall only halves |
@@ -1347,3 +1348,33 @@ at the size it knows it had. `coin-photo.html` is the size.
 in 10¹², and with two the ratio is out by V/H. The corner dragged both ways, a line drawn, the sheet cut again, the
 arrow keys, every button, a square pressed, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with
 no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 59. Measured with a stick (`with-a-stick.html`)
+
+29 December. Tom: "build the next demo". The passage is §11's "One length counted makes the rationals; two lengths make
+square roots; a limit makes the transcendentals" (C11.8).
+
+**What it shows.** Three things to measure with a stick. Cut the stick into equal parts and count them along a plank,
+and at some cut it comes out. Along the brace of a gate two sticks by two it never does, however fine the cut. Set two
+counts square to each other and the way across is the brace at once. A wheel rolled once comes out by neither. Lay on
+halves, and halves of halves, and each is closer than the last; only without end is it the length itself.
+
+**What goes in.** The size of the plank, the gate or the wheel, and how finely the stick is cut.
+
+**What is taken away.** The square corner, and the brace is lost. The going on without end, and the wheel is.
+
+**The exception.** A gate three sticks by four has a brace of five, and one stick does it.
+
+**Every case at once.** Every cut from 1 to 60 by how close it comes, and the three things against the three ways.
+
+**What it does not show.** That no chain of square corners at all gives the wheel. The page sets one corner; that none
+does is Lindemann (1882). Nor that the wheel is any less exact: its length is a length like the others. The dashed green
+is a limit, which no count on the page reaches. Most planks and braces want halves without end as well, so the last way
+is not the wheel's alone; what is the wheel's is that it has no other. What is dragged on a screen is always a fraction,
+so the plank goes by twelfths, and the gate and wheel by whole and half sticks. All of it is classical.
+
+**Checked.** In the page's own code, every size of every thing by every way at every cut, 8,960 cases: each count called
+exact is so to 10⁻¹², none that is not is nearer than 1.9·10⁻⁷, and the nine squares agree with what the counts found, a
+wheel's by the theorem. Dragging, the arrow keys, every button, a cut and a square pressed, touch, reduced motion, light
+and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run, nor a
+real phone.
