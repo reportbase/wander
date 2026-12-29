@@ -7148,7 +7148,8 @@ So this is not §5's cycle, which keeps one place of the K at each read. Held by
 is far enough off. What is held for good has no next read, as with grains that turn to the earth's field in still water
 and are then caught in mud. All of it is laws of motion put in, and it is one way and not a showing that every write is
 kept so. The mechanics is classical, and the reading was not searched for (`runs/next-home/check.py`;
-`plans/next-home.md`).
+`plans/next-home.md`). *A compass that sticks* (`sticky-compass.html`) shows the drawing in, what the hold costs and
+what it is for.
 
 **A ridge** (R1835). One place of the K can be kept with a jump, once. Set a ball just on top of a round hill with
 hollows evenly about it, one to a slot, and push it toward the thing. Let nothing knock it, its motion be passed on at
@@ -8166,8 +8167,8 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`,
 `arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`,
 `tune-by-order.html`, `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`,
-`breaks-in-half.html`, `folded-card.html`, `on-a-hilltop.html`, `leaf-stream.html`, `marble-elastic.html`,
-`sand-ripples.html`, `leaning-stack.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
+`breaks-in-half.html`, `folded-card.html`, `sticky-compass.html`, `on-a-hilltop.html`, `leaf-stream.html`,
+`marble-elastic.html`, `sand-ripples.html`, `leaning-stack.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
