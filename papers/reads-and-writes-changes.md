@@ -2750,6 +2750,11 @@ and geometry declares about physical space that V = H. "What it is not" no longe
 space by a writer, and the physics paper's "Relation space, not lengths or volume" no longer has them placed on it by a
 bridge. C4.59 added. The first page is as it was.*
 
+*29 December 2026: R1961 carried through the physics paper (Tom: "fix all three"). The front matter's "h and v its two
+shares", §2's "h and v each a share of the thumb between 0 and 1" and "the chord a + b = 1 (h + v = 1)" no longer give h
+and v a and b's sizeless shares: h and v are a and b with the thumb valued, and their ratio returns b/a. No new ruling;
+the first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
