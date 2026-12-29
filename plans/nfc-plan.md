@@ -157,3 +157,59 @@ first crossing of the 32 and 64 curves, with no check of the next heat:
     reading, and the plan's verdict stands: not told.
 - **Unchanged.** Nothing in the paper is changed. C4.47 stays open. Any wording, and whether to run again with a rule
   fixed beforehand (more sweeps, or a fit to the crossing instead of one heat), go to Tom.
+
+## Run 3, the rerun: planned
+
+*Plan, 29 December 2026 (Tom: "plan the rerun"). Written, committed and merged before run 3. Run 2's verdict, not
+told, stands whatever run 3 gives.*
+
+**What went wrong in run 2.**
+
+- **The cause.** The border came from one pair of heats, and the rule asked the next heat to agree. High above the
+  border m_q is near 0 with errors of a few hundredths, so a stray sign there moved the border.
+- **The two halves.** They came from one chain, so they were not independent: a chain stuck in one place for long
+  shows in both.
+- **The coarse grid.** Run 2's twelve heats spanned 0.6 to 1.4 times 8π/q², about 7% apart, so only two or three fell
+  where the curves cross.
+
+**What changes.**
+
+- **Heats.** Ten heats from 0.85 to 1.15 times 8π/q², evenly spaced, for q = 6, 8, 10 and 12. The window is chosen from
+  run 2, where every first crossing fell within 0.94 to 1.02 of 8π/q². That is said here, and it is why border-against-
+  8π/q² is no longer a prediction.
+- **Sizes.** L = 32 and 64, with 16 kept for the record.
+- **Independent chains.** Each point is four chains with their own seeds. Each settles 10⁴ sweeps from the ordered start
+  and measures 7.5×10⁴, so 3×10⁵ measured sweeps a point, three times run 2's.
+- **The border, by a fit.** d(T) = m_q(64) − m_q(32), averaged over the four chains. A cubic is fitted to d over the
+  ten heats, by least squares, each heat weighted by one over its chain-to-chain variance.
+  - The border is the cubic's root in the window at which d goes from positive to negative. If there is none, or more
+    than one, the border is not told.
+  - The same fit is made on each chain alone, which gives four borders. Their standard deviation is the border's
+    error.
+  - A border is **told** when the root exists, all four chains give one, and their standard deviation is no more than
+    5% of the border.
+- **The spread.** s* is the L = 64 spread at the border, by a straight line between heats.
+- **The scripts.** `runs/nfc/clock3.py` and `runs/nfc/score3.py`, both written and committed before any of run 3's
+  output is read. About 1.5 hours on four cores.
+
+**Predictions for run 3.**
+
+- **R1.** A border is told for all four q.
+- **R2.** The slope of ln q against ln s* is within 0.15 of −1, and not within 0.15 of −½ or −⅓.
+- **R3.** At every q, q·s* is between 2.5 and 6.
+- **R4, on the hypothesis.** At every q, the hypothesis's count under the σ declared, π/√(8s*), is under half of q.
+  As an amount, (π³/(32 s*))^⅓, it is under half of q too.
+
+**What it would say.** R2, R3 and R4 holding would fail C4.47 on the clock model under the σ declared and as an amount.
+The count would be shown to follow the place's width against the noise, not the fisheye next to home. That is one
+model, with a classical law and a handed q. Never say from it that a magnet finds K. A wording for §4's "The noise
+hypothesis" and C4.47's row goes to Tom; nothing in the paper is changed by this plan.
+
+**What would save the hypothesis.** R2's slope coming out within 0.15 of −½, or R4 failing at two or more q.
+
+**Not told.** Run 3 is not told if R1 fails for two or more q. In that case R2 to R4 are scored on the q told only if
+at least three are told; with fewer, nothing is scored.
+
+### Run 3 results
+
+*None yet. Run 3 waits on Tom's go-ahead.*
