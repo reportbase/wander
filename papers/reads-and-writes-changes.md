@@ -3261,3 +3261,10 @@ and the reservoir, the layouts and how things aggregate were each found told in 
 before they were cut here. Two lines are not carried over, that words are writes put together and that human
 observation is a metaphor only, being outside the series' scope (R1747); they stand in SPN under R1670. No figure,
 verdict or ruling is changed.*
+
+*29 December 2026, the same day: the abstract and the introduction shortened where they restated *Reads and Writes*
+(Tom, asked whether to: "yes"). The abstract points to §2 for the two properties that force the stage and for the
+plane, and to §13 for the vantages. In §1.1 the read, the chain of pivots and the ways of synthesis are told in a line
+or two each; the surveyor's traverse, the roll, the room swept and the ripple, which *Reads and Writes* does not tell
+so, stay. In §1.3 what each vantage stands on, and where π comes in, were told three times and are told once; the
+calculus and the gradients point to *Reads and Writes* §7 and to §6.4.4. No verdict or ruling is changed.*
