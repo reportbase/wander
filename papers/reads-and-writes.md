@@ -413,18 +413,19 @@ space, that B = A, written V = H in the older letters (R1766). Relation space ha
 no B = A (R1644). The circle, the angle and π are drawn once B = A is declared (§6; R1960). Never say A and B, or H and
 V, are in relation space or placed in it.
 
-*The thumb, assigned and unassigned* (R1963; Tom: "does the thumb divide out cleanly. we should be able to assign it
-and then un assign it cleanly."; "rule and record"). Assigning the thumb's value L is one multiplication, h = L·a and
-v = L·b, so it is undone by one division with nothing left over, in three ways, each exact: by L, if it is known, h/L
-= a and v/L = b; by v over h, v/h = b/a = t, L cancelling unknown (R1961); and by the whole, since h + v = L(a + b) =
-L, so h/(h + v) = a and v/(h + v) = b, L again unknown. Written in the chord's chart, h + v = L and (h + v)/L = 1 =
-a + b; written in the slope chart, the thumb laid from home, h = L and v = t·L, the thumb ending at the nexus where v =
-h (R1822). L is not the same stretch in the two. On the chord it is the whole the two make, and the nexus is half way
-along it, h = v = L/2; in the slope chart it is the thumb itself, and ends at the nexus. In each it is the chart's
-unit, one factor given to both, and it divides out the same way, v/h = t: one assignment in two charts. It is clean
-only where one value is given to both. Were a and b given different values, H·a and V·b, the ratio would carry V/H,
-which nothing in h and v removes, only a bridge (R1766, §6 "B = A and B*"); that one value serves both is what the
-declaration V = H says (R1962). The multiplying and dividing are physical space's (R1957).
+*The thumb, assigned and unassigned* (R1963; Tom: "does the thumb divide out cleanly. we should be able to assign it and
+then un assign it cleanly."; "rule and record"). Assigning the thumb's value L is one multiplication, h = L·a and v =
+L·b, so it is undone by one division with nothing left over, in three ways, each exact: by L, if it is known, h/L = a
+and v/L = b; by v over h, v/h = b/a = t, L cancelling unknown (R1961); and by the whole, since h + v = L(a + b) = L, so
+h/(h + v) = a and v/(h + v) = b, L again unknown. Written in the chord's chart, h + v = L and (h + v)/L = 1 = a + b;
+written in the slope chart, the thumb laid from home, h = L and v = t·L, the thumb ending at the nexus where v = h
+(R1822). L is not the same stretch in the two. On the chord it is the whole the two make, and the nexus is half way
+along it, h = v = L/2; in the slope chart it is the thumb itself, and ends at the nexus. In each it is the chart's unit,
+one factor given to both, and it divides out the same way, v/h = t: one assignment in two charts. It is clean only where
+one value is given to both. Were a and b given different values, H·a and V·b, the ratio would carry V/H, which nothing
+in h and v removes, only a bridge (R1766, §6 "B = A and B*"); that one value serves both is what the declaration V = H
+says (R1962). The multiplying and dividing are physical space's (R1957). `enlarged.html` shows it, with a picture
+enlarged and brought back from the enlarged one alone.
 
 *Why the two are kept apart* (Tom: "so the question is why bother separating relational space from physical space. it's
 because of the read itself is in relational space and the write is in physical space."; "add the why bother to the
@@ -8135,14 +8136,14 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
-`apex.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and `places-for-three.html`
-for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`,
-`reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html` and
-`bakers-fold.html` for §5; `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and
-`plate.html` for §5a; `wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for
-§9; `book-turns.html`, `arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html` for §10;
-`there-and-back.html`, `tune-by-order.html`, `two-taps.html` and `round-a-pole.html` for §11; `running-guess.html`,
-`breaks-in-half.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
+`apex.html` and `enlarged.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and
+`places-for-three.html` for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4;
+`join.html`, `sieve.html`, `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`,
+`push-by-push.html` and `bakers-fold.html` for §5; `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3;
+`plank.html` and `plate.html` for §5a; `wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and
+`coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html`
+for §10; `there-and-back.html`, `tune-by-order.html`, `two-taps.html` and `round-a-pole.html` for §11;
+`running-guess.html`, `breaks-in-half.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
