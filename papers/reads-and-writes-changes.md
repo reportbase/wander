@@ -2845,6 +2845,11 @@ offered: "yes, bring section 16 into line with that wording"). It called a physi
 that K is a count that comes out of a thing's situation, and that for no thing has it been worked out ahead in a way
 physics does not already have. No ruling is made, and no claim or number is changed.*
 
+*29 December 2026, the same day: R1965 (Tom, of the wording offered: "yes, record the ruling and bring section 3 into
+line"). §3's "The Cauchy is the read's mechanism" no longer has the K places come with the Cauchy, and "Capacity,
+thumb and map, one package" has the three come together in a write, a read having the thumb and the map. A clause each
+to match in §4, §5, §8 and the Closing; C3.5 and C3.25. The first page is as it was, and no number is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

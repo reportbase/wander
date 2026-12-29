@@ -2050,19 +2050,21 @@ write. The dual vantage declares one thing more, that the thumb is a length, B =
 R1766).
 
 **The Cauchy is the read's mechanism, said as a weight** (R1878, R1702; Tom: "the cauchy is component of a large
-mechanism. it can't be pulled out as a stand alone part. it is the mechanism."). The discrete meets a continuous stream
-through a finite capacity. The Cauchy is not one part of the read, made by another part. The ratio, the join, the K
-places, the steps, the nexus and what lies across come with it, all together and none first. Pulled out, as a curve on a
-line with two ends, no step leaves it as it was. Joined, and read as b/a, its steps are relations composed. It does not
-say which K, where home is, or what is kept.
+mechanism. it can't be pulled out as a stand alone part. it is the mechanism."). The discrete meets a continuous
+stream through a finite capacity. The Cauchy is not one part of the read, made by another part. The ratio, the join,
+the nexus, what lies across and the steps that keep it, of every size, come with it, all together and none first. The
+K places do not: they are the write's, laid on it, and it has even room for them at every K (R1965). Pulled out, as a
+curve on a line with two ends, no step leaves it as it was. Joined, and read as b/a, its steps are relations composed.
+It does not say which K, where home is, or what is kept.
 
-*Capacity, thumb and map, one package.* The same things can be counted as three (R1702). The capacity is the K places,
-joined, with the steps from each to the next. The thumb is the unit they are counted in, from home to the nexus. The map
-is the weight. The three are what a single vantage is, which is why they come together (R1703). The slots need the
-thumb: they must have edges, and at K = 2 the one edge is the nexus. The thumb needs the slots: nothing selects a point
-but the capacity. The map needs both, since equal shares are laid about a unit, so many of them, and they need a map to
-have equal shares of. The pattern is §5's, a bit and its relation space each implying the other (R1645). The package is
-the reading of classical quantization.
+*Capacity, thumb and map, one package.* They come together in a write, none first (R1702, R1965). A read has the thumb
+and the map and no capacity: the density in thumbs, the same at every K and with none. The capacity is the K places,
+joined, with the steps from each to the next. The thumb is the unit they are counted in, from home to the nexus. The
+map is the weight. A single vantage that is to write has all three (R1703). The slots need the thumb: they must have
+edges, and at K = 2 the one edge is the nexus. The thumb is 1 with no slots, since neither a nor b is preferred (§2;
+R1761), but nothing selects the point where it ends except the capacity. The slots need the map, to be equal shares of
+something, and equal shares are laid about a unit, so many of them. The pattern is §5's, a bit and its relation space
+each implying the other (R1645). The package is the reading of classical quantization.
 
 Capacity alone does not say which map, since any density can be cut into K equal shares. With a third possible the K
 places of every read have the Cauchy at any one K (§2; R1830, R1850). A pair with no third has it where, at every K, K
@@ -2527,7 +2529,7 @@ farther and steps finer at the nexus, pays a root at inner edges and, as faces s
 four times the parts a bit; with no last place there are no slots, and what is left is the relation space itself,
 which the dual vantage lays as an angle (the first page; R1662). A write at a large K keeps more, log₂ K bits (R1821),
 and needs more, so the trade-off is what a write keeps against what it has to hold. K is not special; it is as large
-as it needs to be (R1661), and comes with the thumb and the map (§3; R1702).
+as it needs to be (R1661), and in a write it comes with the thumb and the map (§3; R1702, R1965).
 
 **Which K it is** (R1796). Nothing in the premises or the primes picks it. That K is a whole number, 2 or more, is put
 in (§6a; R1879), and all the stage says of K runs one way as K grows: each slot 1/K of the weight, the bits log₂ K,
@@ -4210,10 +4212,10 @@ marked for what it stands on.
   numbers given to unroll with. That q, if it is had at all, is had as a record is not shown (C5.8).
 - **The arithmetic** (shown, in whole numbers). A ring rolled along a row lands where it divides, which gives
   divisibility, the primes, the common measure and a number's digits.
-- **The map.** K equal shares need a map, and the Cauchy comes with the ring and its steps, neither made by the other
-  (§3, "The Cauchy is the read's mechanism, said as a weight"; R1878). With a third possible the K places of every read
-  have it at any one K; a pair with no third has it at every K, or by the cycle repeating with the handover (§2; R1686,
-  R1702, R1830, R1850).
+- **The map.** K equal shares need a map, and the Cauchy comes with the ring and its steps, neither made by the other,
+  and stands with no K laid on it as well (R1965; §3, "The Cauchy is the read's mechanism, said as a weight"; R1878).
+  With a third possible the K places of every read have it at any one K; a pair with no third has it at every K, or by
+  the cycle repeating with the handover (§2; R1686, R1702, R1830, R1850).
 
 So the Cauchy comes with a premise about a vantage and the two things named next, and the arithmetic of whole numbers
 uses nothing more, *again* being already in the saying of them (R1716, R1834). The order is the reverse of the
@@ -4993,12 +4995,12 @@ dense spot. Laid flat on Lambert's equal-area map about the centre, a reading r 
 so equal rings hold equal shares; its radial scale is off by 0.9%, 3.4% and 7.6% at what the dual vantage calls 15°,
 30° and 45° (`crosshairs.html`). Three thumbs at the crosshair: THM.
 
-**A is a zoom.** The read is counted in the thumb, from where the orientation gives (R1757), and K sets how finely it is
-laid (R1661), the thumb and K coming together with the map (§3; R1702): a small thumb is fine near, a large one fine
-far, and re-sizing is not zooming. The cull's span is about (2K/π)², 0.4·K², for a large K, 8.80 in ln at K = 128; at K
-= 2, with one edge, it is 1. A toolbar is the case in use (`ring.html`): in a bar 1,200 pixels wide with the thumb at 8
-tools, the ring shows 23 at every N, and the line chart, s/(1 + |s|), which keeps a place for every tool however far
-off, tells 27 apart.
+**A is a zoom.** The read is counted in the thumb, from where the orientation gives (R1757), and K sets how finely it
+is laid (R1661), the thumb and K coming together with the map in a write (§3; R1702, R1965): a small thumb is fine
+near, a large one fine far, and re-sizing is not zooming. The cull's span is about (2K/π)², 0.4·K², for a large K,
+8.80 in ln at K = 128; at K = 2, with one edge, it is 1. A toolbar is the case in use (`ring.html`): in a bar 1,200
+pixels wide with the thumb at 8 tools, the ring shows 23 at every N, and the line chart, s/(1 + |s|), which keeps a
+place for every tool however far off, tells 27 apart.
 
 **Where K goes** (KAL, runs 1 and 2; R1628). Even slots, each with 1/K of the weight, hold the most, log₂ K bits. Slots
 laid all but one in the near field hold 1 + ½·log₂(K − 1) bits, with an error in ln r of at least 0.375. The least error
@@ -8012,12 +8014,13 @@ stage is configured, by the shape held whole in how many facings there are and b
 same under every configuration (§2; R1732, R1769).
 
 Then comes a chain from the single vantage and what the first page puts in (§5; R1716, R1719). The vantage's finite
-capacity closes into a ring by the join, from inside, with no total and no N (R1704, R1711). The ring rolled along a row
-gives the arithmetic of whole numbers (§5, §6a), and the Cauchy comes with its K places and their steps, all together
-and none first: it is what the read presents, said as a weight (R1955, R1957) (§3; R1878). The order is the reverse of
-the classical one, which takes the circle as given or builds it from the whole numbers already had (R1717). The chain is
-not from nothing, and §5 names what it puts in, a third possible and K places on every read (R1819, R1830). Every piece
-is classical; as an assembly and a derivation it is new, on a thin search (R1806).
+capacity closes into a ring by the join, from inside, with no total and no N (R1704, R1711). The ring rolled along a
+row gives the arithmetic of whole numbers (§5, §6a), and the Cauchy comes, on the first page's way, with the K places
+and their steps. It is what the read presents, said as a weight, and it stands with no K laid on it (§3; R1878, R1955,
+R1957, R1965). The order is the reverse of the classical one, which takes the circle as given or builds it from the
+whole numbers already had (R1717). The chain is not from nothing, and §5 names what it puts in, a third possible and K
+places on every read (R1819, R1830). Every piece is classical; as an assembly and a derivation it is new, on a thin
+search (R1806).
 
 There is a mechanism besides, for driving the thumb (§5a; R1756): any a and b that something acts on alike, tied so
 that a + b = 1, a thumb driven by which way they tip to where they are level, and the ring of K counted in it, with no
