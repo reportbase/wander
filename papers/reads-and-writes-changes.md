@@ -2882,6 +2882,11 @@ is of the place that was kept, as the first page has it. It stays a separate hyp
 goes from event to event and points to its paper, and that a write, not a read, fills a law's empty place (R1955). A
 go-ahead quoted in §15a is out. No figure changed, and no claim's row.
 
+*29 December 2026: §4's "The noise hypothesis" says how it has done (Tom: "yes, put the paragraph into section 4"). In
+its one test, a simulated clock model with a handed count (NFC run 4), it failed as worded: the count went as one over
+the noise, with a place's width and not the fisheye next to home. The hypothesis is left as it was put. C4.47, the
+state page and R1945's rule say the same. R1876's definition of K stands, and no ruling is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

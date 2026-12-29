@@ -2579,9 +2579,24 @@ in, and K goes as the cube root of how many times the noise that scale is: 10 at
 sixth root of m (computed, `runs/noise-fisheye/check.py`). Which of the two a system's noise is has to be said first.
 The places themselves can be far wider than the noise; what is under it is the fisheye. And it is so next to home
 only, since toward the horizon no K makes the fisheye small (R1870). The box figures above are of another layout, and
-give no count here. It is a claim a measurement could fail, by a system whose K, found some other way, is far from
-this. The one run made, on photons, held the noise against the width of a place and not against the fisheye, so it
-does not test this (`plans/k-layout.md`).
+give no count here.
+
+*How it has done* (NFC run 4, `plans/nfc-plan.md`). It is a claim that a test could fail, and in the one test that
+bears on it, it failed as worded. The test was a simulated sheet of small magnets. Each favours one of q even
+directions, and heat jostles them. What stands for the noise is how far a magnet's direction strays from its
+neighbour's. With 6, 8, 10 and 12 directions the run found the heat at which they stop showing and pass for
+continuous. The noise there was 0.66, 0.47, 0.38 and 0.31, so the count goes as one over the noise. By the hypothesis
+it would go as one over its square root, and be 1 to 2.
+
+One part of it held on this model: under enough noise, discrete places do pass for continuous. What failed is what the
+noise is held against. Here that is the width of a place, which stops showing when it is about 1.6 to 1.7 times the
+noise, and not the fisheye next to home. So the places were not far wider than the noise, as the hypothesis allows.
+
+It is one model, a simulation of a known law (José, Kadanoff, Kirkpatrick and Nelson 1977), and its count is handed to
+it. So it is no evidence about the world, and it does not say how anything finds a K. The hypothesis stands here as it
+was put, with this against it. To hold the noise against a place's width instead would be another hypothesis. It would
+need a prediction and a test of its own, since this result has been seen. (An earlier run, on photons, held the noise
+against a place's width too, so it did not test this; `plans/k-layout.md`.)
 
 **K is a setting from physical space.** It is not where relation space meets physical space: that is where the thumb
 is given a value, and K, the resolution, is a second setting, not tied to it (R1939). It is the write's, and the read
@@ -8660,6 +8675,9 @@ order, the map from the records and the checklist of what must survive are in `p
 - Zhilenko, D., Krivonosova, O., Gritsevich, M. and Read, P. (2018). Wave number selection in the presence of noise:
   experimental results. *Chaos* 28, 053110. The introduction and results read; the randomness is quoted there from
   their earlier work, not opened.
+
+José, J. V., Kadanoff, L. P., Kirkpatrick, S. and Nelson, D. R. (1977). Renormalization, vortices, and
+symmetry-breaking perturbations in the two-dimensional planar model. *Physical Review B* 16, 1217–1241. (Not read.)
 
 The entries were checked against Crossref and library catalogues on 3 November 2026; Malmquist (1926) is given as it is
 usually cited, Lie (1880), added 10 November, as `plans/srb-plan.md` cites it, and Buffon (1777), Cauchy (1841) and
