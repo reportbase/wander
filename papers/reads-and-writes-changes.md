@@ -2882,6 +2882,11 @@ is of the place that was kept, as the first page has it. It stays a separate hyp
 goes from event to event and points to its paper, and that a write, not a read, fills a law's empty place (R1955). A
 go-ahead quoted in §15a is out. No figure changed, and no claim's row.
 
+*29 December 2026: the noise hypothesis's first test written in (Tom: "make those changes"). §4's "The noise hypothesis"
+says it has failed on one made system, the q-state clock model (NFC run 4), where the count at which q places pass for
+continuous goes as one over the noise and the hypothesis gives 3 to 6 times too few; a simulation, a handed count, no
+measured system tried. C4.47's claim says the same and stays open; the state page notes it. No ruling, no R number.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
