@@ -3298,3 +3298,12 @@ killed prediction left. §12.4 no longer says that the textbook has the Cauchy o
 a duration as §3 does, where it called it open. §12.4's count of tagged passages, 102, is taken out as stale. The sort
 of the constants (CST) is told in §12.4, and only the question it leaves in §12.2. The total in space (OCT) is told in
 full in §12.4 and in short in §13.3. No figure of a run, verdict or ruling is changed.*
+
+*29 December 2026, the same day: §6.4 read cold, and seven changes made (Tom, of the wording offered for the cycle and
+six fixes: "Make all seven changes"). Motion under a pull is no longer called the read–write cycle, as R1318 had it:
+its write adds an amount and keeps no place of the K, so by R1865 and R1899 it is no cycle, and its steps are put in.
+It is called the stepped pull, here and in §§1.1, 2, 12.2 and 12.4. A write is said to be faceless taken whole,
+whatever its parts have. "Play" is kept for what is met on the stage. "The fine read" is "K places laid on a row",
+places and mean being a write's (R1965). Overlapping Cauchys (SEP) are moved to §9.6, and blurs and pixels (CDW) to
+§9.3. The stage's form of a point's pull, what one place tells of a mass, and the shell's equal chords are told once
+each. The slips in setting and code are in §11.3. No figure or verdict is changed.*
