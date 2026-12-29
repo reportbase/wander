@@ -2957,6 +2957,10 @@ world gives two reads" (`plans/orientation.md`), "With three members the cycle i
 step" (`plans/moving-record.md`). About 47 lines off §5. Every ruling, classical source and script the passages cited
 is still cited; no ruling and no claim's kind changed, and the claims keep their headings.*
 
+*29 December 2026: a passage in §15a after "What gives way", "Hollows that are shaken", with claim C5.95 (Tom, asked
+whether to add it: "yes"). Shaken, a home in hollows brings reads of a thing at rest, and the record of its goings
+tells the thing with no clock; home itself does not close in. No ruling is made or changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
