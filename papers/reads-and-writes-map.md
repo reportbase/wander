@@ -37,7 +37,7 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 7852–7994 | 16. The ground checked | 11 | 34 |
 | 7995–8136 | Closing | 6 | 86 |
 | 8137–8172 | How this paper is kept | 0 | 3 |
-| 8173–8879 | References | 0 | 0 |
+| 8173–8880 | References | 0 | 0 |
 
 ## Paragraphs
 
