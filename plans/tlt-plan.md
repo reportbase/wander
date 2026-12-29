@@ -37,6 +37,20 @@ Predictions.
 3. The pieces are off by a quarter as much when half as long: second order. Killed outside 0.2 to 0.3.
 4. With δ = 0.05 the pieces are nearer the exact path than the tick is, with fewer steps. Killed if not in 95 of 100 shots.
 
+### What came out
+
+`runs/tlt/one.txt`, three seeds of 200 shots.
+
+1. **Held.** The end of a slip agrees with the exact form to 7·10⁻¹⁶ of it.
+2. **Held.** The tick is off by about 0.025 R in the middle and 0.10 at most; half as long, by 0.50, 0.495 and 0.50 as much.
+3. **Held.** Pieces of one length are off by 0.26 to 0.27 as much when half as long.
+4. **Killed.** 157, 171 and 159 shots of 200. A piece cut by how far q turns is long where q is nearly straight up the slope, and there q can stop and swing
+   round within it.
+
+Found afterwards, so no prediction: cutting uphill pieces shorter was not enough either (160, 178 and 166 of 200). What does it is to cut each piece by the miss it would make, ε of R,
+and to place its end by four looks at the law (Runge and Kutta). At ε = 10⁻⁵ all 200 of 200 are nearer than the tick with fewer steps, on each seed: 1.5·10⁻⁶ R off in the middle and about 28 pieces,
+against 384 ticks.
+
 ## Run 2. The engine
 
 If run 1 holds: the pieces in `simulateEvents`, the pull in `holdOf` (a ball held against others or a cushion by the slope), a shot that ends when every
@@ -47,3 +61,23 @@ Predictions.
 6. Against the tick made finer, 1, 2, 4, 8 times: shots of one ball struck at another on a slope come nearer the events' end as the tick is finer, in the middle.
 7. A heap of balls let onto a slope comes to rest against the low cushion: none frozen, none through a cushion, none sunk into another by more than 2·10⁻⁵.
 8. The scale test holds bit for bit.
+
+### What came out
+
+`runs/tlt/table.mjs`, `table.txt`. The engine cuts its pieces at ε = 10⁻⁶ (`RATIO.bend`).
+
+5. **Held.** 265 shots of 265 bit for bit: the 15 reference shots, 150 on scattered balls and 100 breaks.
+6. **Held.** The tick from the events, in the middle of 40 shots, by three seeds: 1.0 to 1.3·10⁻² R; with a tick 2, 4 and 8 times as fine about 6.8, 3.0 and 1.6·10⁻³. It halves as the tick does, toward the events.
+7. **Held**, once four faults it showed had been mended: 40 heaps of 40, on seeds first used after the last change (41 to 48; seeds 31 to 38 the same before them). None frozen, none given to the tick, none past a cushion,
+   none in another by more than 10⁻¹⁴ of a width.
+8. **Held.** 15 of 15 bit for bit, on a slope.
+
+What the heaps showed first:
+- The pushes in a heap were found from nothing at every piece. On a slope they begin from the piece before's.
+- After a meeting taken together the grips could leave a pair closing by a hair, and it met again at the same moment without end. The pushes are now taken once more, without grips.
+- A ball gripped at three places was turned past its stop and back, piece after piece. A grip whose slip has turned round is now halved.
+- A leaning ball crept on at about 10⁻³ R a second. That is no motion of the balls: a grip is sized to end its slip within a piece, so when slow it drags where it should hold.
+  A heap no ball of which has gone 0.02 R in about a second is now at rest. This is a rule put in, and the resting place is uncertain by about that much.
+
+Limits. A big heap is slow: of the 80 heaps on seeds 31 to 48 the middle one took about a second, one 15 and one 37. The balls'
+places in heaps were not set beside another engine; only the two-ball shots were, and those against the tick. The easing and the rest are used on a slope only.

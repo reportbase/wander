@@ -1,0 +1,27 @@
+200 shots (seed 7), a tick 4.2e-3 s; places against the exact form, in R
+1. when the slip is gone, against the form: furthest 4.4e-16 of it
+2. the tick: middle 2.5e-2, most 1.0e-1; half as long: 1.2e-2; the ratio, middle 0.500; ticks, middle 384
+3. pieces of one length (s): 0.02: 1.2e-4, 0.01: 3.5e-5, 0.005: 9.8e-6; ratios, middle 0.271 0.267
+   pieces by the turn: δ 0.4: middle 3.7e-2, most 8.0e-1, pieces 2 (most 7); δ 0.2: middle 3.0e-2, most 8.0e-1, pieces 2 (most 14); δ 0.1: middle 2.3e-2, most 1.5e-1, pieces 2 (most 28); δ 0.05: middle 1.0e-2, most 1.4e-1, pieces 3 (most 58); δ 0.025: middle 6.7e-3, most 2.2e-1, pieces 5 (most 116); ratios 1.000 1.000 0.851 0.718
+4. at δ 0.05 nearer than the tick and fewer: 157 of 200
+4b. going uphill, cut by how soon it may turn: δ 0.4: middle 3.6e-2, most 3.2e-1, pieces 2 (most 11); δ 0.2: middle 2.8e-2, most 1.8e-1, pieces 2 (most 21); δ 0.1: middle 1.7e-2, most 1.5e-1, pieces 3 (most 41); δ 0.05: middle 8.5e-3, most 1.4e-1, pieces 4 (most 80); δ 0.025: middle 5.1e-3, most 8.6e-1, pieces 6 (most 169); at δ 0.05 nearer than the tick and fewer: 160 of 200
+4c. cut by the miss it makes: ε 0.001: middle 2.0e-4, most 8.5e-4, pieces 6 (most 13); ε 0.0001: middle 1.7e-5, most 8.5e-5, pieces 13 (most 28); ε 0.00001: middle 1.8e-6, most 8.6e-6, pieces 27 (most 60); ε 0.000001: middle 1.8e-7, most 8.6e-7, pieces 59 (most 128); at ε 1e-5 nearer than the tick and fewer: 200 of 200
+    the furthest three at ε 1e-5 [R, slope, pull over drag]: 0.00000860 0.00241 0.221; 0.00000842 0.00882 0.808; 0.00000841 0.0177 1.62
+200 shots (seed 8), a tick 4.2e-3 s; places against the exact form, in R
+1. when the slip is gone, against the form: furthest 6.7e-16 of it
+2. the tick: middle 2.4e-2, most 7.7e-2; half as long: 1.1e-2; the ratio, middle 0.495; ticks, middle 384
+3. pieces of one length (s): 0.02: 1.5e-4, 0.01: 4.6e-5, 0.005: 1.2e-5; ratios, middle 0.269 0.264
+   pieces by the turn: δ 0.4: middle 3.9e-2, most 1.6e+0, pieces 2 (most 7); δ 0.2: middle 3.1e-2, most 1.6e+0, pieces 2 (most 14); δ 0.1: middle 2.0e-2, most 1.6e+0, pieces 2 (most 26); δ 0.05: middle 1.1e-2, most 1.5e-1, pieces 3 (most 52); δ 0.025: middle 6.0e-3, most 4.1e-1, pieces 6 (most 116); ratios 1.000 1.000 0.708 0.668
+4. at δ 0.05 nearer than the tick and fewer: 171 of 200
+4b. going uphill, cut by how soon it may turn: δ 0.4: middle 3.7e-2, most 3.4e-1, pieces 2 (most 11); δ 0.2: middle 2.9e-2, most 2.1e-1, pieces 2 (most 22); δ 0.1: middle 1.6e-2, most 1.3e-1, pieces 3 (most 44); δ 0.05: middle 8.8e-3, most 1.2e-1, pieces 4 (most 89); δ 0.025: middle 5.1e-3, most 3.1e-1, pieces 9 (most 188); at δ 0.05 nearer than the tick and fewer: 178 of 200
+4c. cut by the miss it makes: ε 0.001: middle 1.8e-4, most 3.8e-3, pieces 6 (most 14); ε 0.0001: middle 1.4e-5, most 3.6e-4, pieces 13 (most 31); ε 0.00001: middle 1.7e-6, most 1.2e-5, pieces 28 (most 66); ε 0.000001: middle 2.0e-7, most 8.8e-7, pieces 61 (most 142); at ε 1e-5 nearer than the tick and fewer: 200 of 200
+    the furthest three at ε 1e-5 [R, slope, pull over drag]: 0.0000120 0.00466 0.427; 0.00000836 0.0263 2.41; 0.00000836 0.0241 2.21
+200 shots (seed 9), a tick 4.2e-3 s; places against the exact form, in R
+1. when the slip is gone, against the form: furthest 5.6e-16 of it
+2. the tick: middle 2.8e-2, most 9.0e-2; half as long: 1.4e-2; the ratio, middle 0.500; ticks, middle 384
+3. pieces of one length (s): 0.02: 1.3e-4, 0.01: 3.6e-5, 0.005: 1.0e-5; ratios, middle 0.270 0.268
+   pieces by the turn: δ 0.4: middle 4.1e-2, most 1.4e+0, pieces 2 (most 6); δ 0.2: middle 3.4e-2, most 1.4e+0, pieces 2 (most 44); δ 0.1: middle 2.0e-2, most 1.4e+0, pieces 2 (most 32); δ 0.05: middle 1.2e-2, most 7.3e-1, pieces 3 (most 62); δ 0.025: middle 6.4e-3, most 5.3e-1, pieces 6 (most 131); ratios 1.000 1.000 0.807 0.643
+4. at δ 0.05 nearer than the tick and fewer: 159 of 200
+4b. going uphill, cut by how soon it may turn: δ 0.4: middle 4.1e-2, most 7.0e-1, pieces 2 (most 33); δ 0.2: middle 2.4e-2, most 2.1e-1, pieces 2 (most 29); δ 0.1: middle 1.6e-2, most 1.8e-1, pieces 3 (most 56); δ 0.05: middle 9.0e-3, most 1.7e-1, pieces 4 (most 111); δ 0.025: middle 5.5e-3, most 8.1e-1, pieces 7 (most 224); at δ 0.05 nearer than the tick and fewer: 166 of 200
+4c. cut by the miss it makes: ε 0.001: middle 1.5e-4, most 1.4e-3, pieces 6 (most 14); ε 0.0001: middle 1.8e-5, most 2.3e-4, pieces 13 (most 30); ε 0.00001: middle 1.5e-6, most 2.4e-5, pieces 28 (most 64); ε 0.000001: middle 2.1e-7, most 2.4e-6, pieces 60 (most 138); at ε 1e-5 nearer than the tick and fewer: 200 of 200
+    the furthest three at ε 1e-5 [R, slope, pull over drag]: 0.0000236 0.00797 0.731; 0.0000170 0.0209 1.91; 0.00000848 0.0185 1.69

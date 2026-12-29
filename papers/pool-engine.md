@@ -195,7 +195,18 @@ than a set small speed gives nothing back, and the two stay together, with a ste
 they part of themselves (Moreau; Baraff 1994). A cushion is a contact of the same kind, one that does not move. Such a path is no curve of the simple kind, so while two balls are held the shot
 goes by pieces of 0.02 of √(R/G). That is a step put in, and it can be seen: with pieces half as long, a ball squeezed on a cushion by others ends up to 0.07 R elsewhere (TBT run 4).
 
-Steps are still used for a sloping table, for crowds of more than 40 balls, and for a few games' own rules.
+**On a slope.** The pull of a slope is steady, and the cloth's drag has one size and points against the motion, so a rolling ball
+bends as it slows. Let q be its speed as a pair, A the pull along the table and K the drag. Then K|q| + A·q falls at the steady
+rate K² − |A|², so the moment it stops is known, and the moment a slip ends in the same way, when the drag is the larger; when it
+is not, a ball need never stop. The law is the classical one of a skier on a slope. The way between is an exact form in powers, but where
+two such ways touch is the root of no polynomial. So the ball goes by pieces of steady pull, short enough that none leaves its
+way by much more than a millionth of R (TLT runs 1 and 2). A level table asks none of this and plays bit for bit as before.
+
+A heap let onto a slope runs down to the low cushion and rests there. Two rules are put in for that. A ball gripped at several places at once has
+its grips eased when they turn it back and forth, and a heap none of whose balls has gone a fiftieth of R in about a second is at rest.
+A large heap is slow to work out: mostly a second or two, and once in 80 half a minute.
+
+Steps are still used for crowds of more than 40 balls, and for a few games' own rules.
 
 ## 9. An engine that keeps relations only
 
@@ -292,7 +303,8 @@ The throw is Alciatore's fit to his own measurements, so agreement with those wo
 
 ## 12. What is open
 
-- A sloping table by events. A rolling ball's path on a slope is no parabola, so its moments are harder to have.
+- A heap leaning on a slope. Its grips drag where they should hold, so the last of its creep is stopped by a rule (§8) and not by
+  the contacts themselves.
 - A cushion that gives back less at speed, which would bring in a number with a speed in it: by §7 it has to be told
   against √(R·G), or against the cushion's own stuff.
 - How three balls touching at once share a push. The engine has a rule for it that asks no order, but springs of two kinds
