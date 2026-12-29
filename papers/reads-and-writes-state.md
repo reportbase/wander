@@ -127,7 +127,7 @@ Each was looked for and is kept as a limit, not closed.
   in the record either; for a thing that holds still, read by the first page's write, kept places tell most of it
   (R1783, R1919); and where two cycles at one vantage, one reading a moving thing and one a still one, are tied by one
   rule for both, which is put in, the still one's kept places tell most of it for both (R1931, R1933).
-- The primes: 3 on the line, the half points at eight, which K a read uses, a read telling a three-member turn apart,
+- The primes: 3 on the line, the half points at eight, which K it is, a read telling a three-member turn apart,
   the laws that do not commute (R1800).
 - K's routes check consistency and give no number (R1802); a K named before its data predicts only by two routes physics
   does not already tie and whose tie hangs on no criterion (R1805); any K works and nothing in a relation is a size
@@ -202,9 +202,11 @@ Held, not ruled:
    once, in "What the two things put in do", that the places are a write's, laid in physical space, and that its
    arithmetic is the same whoever lays them. The physics paper's two lines and six claim rows (C3.10, C3.14, C3.19,
    C4.4, C5a.8, C5.82) are reworded; the §2 rows keep theirs under that passage; 15 rule lines and 11 CLAUDE.md lines
-   are marked, wording kept. Left as they are by Tom's word: the first page and the K note (`papers/k-note.pdf`). The
-   first page stays as it is (R1958): its "every read has its K places" reads as the read done from physical space, K
-   coming out of physical space's situation, the distortion against what it can absorb, and not set.
+   are marked, wording kept. A second pass on 29 Dec took the lines the first had missed, chiefly in §3 to §5, and §3
+   now says why the read does not rest on the write. In Part III "read" still stands for the act of measuring. Left as
+   they are by Tom's word: the first page and the K note (`papers/k-note.pdf`). The first page stays as it is (R1958):
+   its "every read has its K places" reads as the read done from physical space, K coming out of physical space's
+   situation, the distortion against what it can absorb, and not set.
 
 ## Open questions
 

@@ -121,11 +121,11 @@ statement, set here for comparison and found nowhere among the things measured. 
 these is the read. A write made with the pivot kept changes only what arrives, never a direction, so the two do not
 collide; a write that moves the pivot is parallax, and changes the directions (§7.1). The table sorts what is met and
 what is put down, not the acts. Between a thing and a direction the two properties are one: a discrete thing has a
-boundary, so a size, so scaling moves it, and a direction has neither. The read itself is discrete, one act holding K
-places; what is continuous is the map the places lie on (*Reads and Writes* §3; R1707). A count and the number line
-are descriptions, not acts. π and e sit in no box of the table: pure ratios that scaling does not move and no count
-reaches, they are how both hemispheres at once, completeness and no standpoint are put into numbers (*Reads and
-Writes* §11).
+boundary, so a size, so scaling moves it, and a direction has neither. The act is discrete, K places laid at once by
+the write; what is continuous is the density they lie on, which is all the read presents (*Reads and Writes* §3;
+R1707, R1955). A count and the number line are descriptions, not acts. π and e sit in no box of the table: pure ratios
+that scaling does not move and no count reaches, they are how both hemispheres at once, completeness and no standpoint
+are put into numbers (*Reads and Writes* §11).
 
 A law is a synthesis (*Reads and Writes* §14, R1332). It holds every case at once, and a read holds one relation and
 meets one case of it. A sweep is synthesized into larger shapes in various ways (R1346), each adding one thing the sweep
@@ -174,11 +174,12 @@ no mean, the transformation bias (Smith and Eichhorn 1996; §7.2); averaging a C
 that never settles, where its median does. Whether a misplaced boundary is what causes other known difficulties is a
 question this paper raises and does not settle.
 
-*Which side is physics* (R1956). Physical space is physics, named to stand against relation space (R1939). It gives the
-two things, their sizes and the whole they share, which is a, the thumb's value and K; and which strategy a system
-takes, with its options, history and trade-offs, is physics. Relation space gives one thing, how the two stand, which
-can be known without their size; a measured length is such a relation, to a standard. So this paper's sorting is that
-one: what is the relation, and what physical space puts in.
+*Which side is physics* (R1956). Physical space is physics, named to stand against relation space (R1939). It gives
+the two things, their sizes and the whole they share, which is a, the thumb's value and K (it does not set K, which
+comes out of its situation; R1958); and which strategy a system takes, with its options, history and trade-offs, is
+physics. Relation space gives one thing, how the two stand, which can be known without their size; a measured length
+is such a relation, to a standard. So this paper's sorting is that one: what is the relation, and what physical space
+puts in.
 
 ### 1.2 Two tests, as physics uses them
 
@@ -292,16 +293,17 @@ vantages part, is the paper's finding: the seams between the two vantages, sorte
 
 What follows is *Reads and Writes*'s, stated only as far as this paper needs it.
 
-**What is read.** It is a *relation space*: relation a and relation b and every way they can stand, from all a to all b,
-given at once (*Reads and Writes* §1). a and b are unit relations, each from 0 to 1, with no length. This paper keeps
-the older letters (R1725): h and v for a and b, H and V for the same two given lengths, V\* for the true breadth, and
-the *corner* for the place where the two are equal, which *Reads and Writes* calls the nexus wherever no direction is
-drawn. The two must be anchored, neither to be had without the other; they must be different; and they must compose by
-the turn. So two detectors' values are two buckets, and energy with momentum is a pair composed by a boost, and neither
-is a relation space, though a formula of either may have the same form (R1692). Relation space comes before geometry,
-which is its completion by lengths (R1682, R1694). A read is one act, with no duration. It holds the relation space
-whole in K places of equal weight, K its capacity, and the places close into a ring, the last next to the first (R1707).
-What a read costs is set by K and not by N, how many things there are. What is continuous is the map the places lie on.
+**What is read.** It is a *relation space*: relation a and relation b and every way they can stand, from all a to all
+b, given at once (*Reads and Writes* §1). a and b are unit relations, each from 0 to 1, with no length. This paper
+keeps the older letters (R1725): h and v for a and b, H and V for the same two given lengths, V\* for the true
+breadth, and the *corner* for the place where the two are equal, which *Reads and Writes* calls the nexus wherever no
+direction is drawn. The two must be anchored, neither to be had without the other; they must be different; and they
+must compose by the turn. So two detectors' values are two buckets, and energy with momentum is a pair composed by a
+boost, and neither is a relation space, though a formula of either may have the same form (R1692). Relation space
+comes before geometry, which is its completion by lengths (R1682, R1694). A read is one act, with no duration. It
+presents the relation space whole, as a density, with no concept of K (R1955). A write lays K places of equal weight
+on that, K the capacity, and the places close into a ring, the last next to the first (R1707). What the act costs goes
+by K and not by N, how many things there are. What is continuous is the map the places lie on.
 
 **The read.** A read is taken from one standpoint, a *pivot*. It has that pivot and a picked point, nothing more
 (R1633), the point forced by the single vantage, nothing picking it (R1701, R1703): the gap between them is the thumb,
@@ -331,16 +333,16 @@ or a slot, the play. So the sweep is one whole with no smaller one inside it: a 
 and 1, whose own symmetry fixes the corner, the near field's border. Its ends are a bit's 0 and 1; the bit is the
 write's unit, the thumb the read's (*Reads and Writes* §3, §5). [reading]
 
-**A read is laid on the heat map, and synchronous.** (R1539–R1542, R1881.) A read holds the whole at once by its K
-places, the map being the weight they share, and it is not one value on the map; arctan, which turns the map into one
-number accumulated from home, is the DHV's. The same heat looks different by what it is counted per: per unit of v/h it
-is highest at home, per unit of ln(v/h) it is hv = ½·sech(ln(v/h)), with the arc's h and v (below), highest at the
-corner (in space h·v·v₂, again with the arc's, highest on the thumbs' diagonal). In computing terms the read is one
-frame: the heat its fixed layout, the paint landing in every slot at once, with no order inside it, no stored state and
-no clock; state and order begin where a write latches it. For physics the one caution: the read is synchronous in
-arrival, not in the world's events. What lands together at a standpoint left its sources at different times, which is
-why a look points to where a moving mass was. (An evenly moving mass's pull points to where it is; §6.4.2, MVM.) These
-describe how a standpoint works, not what the world computes.
+**A read is laid on the heat map, and synchronous.** (R1539–R1542, R1881.) A read presents the whole at once, and a
+write lays its K places on it, the map being the weight they share (R1955); neither is one value on the map; arctan,
+which turns the map into one number accumulated from home, is the DHV's. The same heat looks different by what it is
+counted per: per unit of v/h it is highest at home, per unit of ln(v/h) it is hv = ½·sech(ln(v/h)), with the arc's h
+and v (below), highest at the corner (in space h·v·v₂, again with the arc's, highest on the thumbs' diagonal). In
+computing terms the read is one frame: the heat its fixed layout, the paint landing in every slot at once, with no
+order inside it, no stored state and no clock; state and order begin where a write latches it. For physics the one
+caution: the read is synchronous in arrival, not in the world's events. What lands together at a standpoint left its
+sources at different times, which is why a look points to where a moving mass was. (An evenly moving mass's pull
+points to where it is; §6.4.2, MVM.) These describe how a standpoint works, not what the world computes.
 
 **A point is the geometric index** (*Reads and Writes*, R1596). An array is points with an index on each, and a point
 is an index drawn. In physics the array is the instrument's: a detector's pixels, a spectrometer's channels, a
@@ -3487,92 +3489,93 @@ A seam is a question on which the two vantages, set side by side, do not do the 
   been found; four candidates were searched and found stated (R1598).
 
 Under the three kinds lies one axis (R1658), and it is what is new in the series (R1666), a framing not found in the
-searches made (§13.4), not a number: the SHV is the K relation space, the DHV the N relation space (here N is a count of
-things, not the kind N above). A read is fixed by K alone, K one package with the thumb and the map (R1702), with how
-tightly its slots are packed about the corner, a layout free to every thing (R1661, R1663, R1669): its slots, their
-edges, its reach and its bit, at a cost that does not grow with what lies out there; it has the median, the corner,
-ratios and the bit, and no total, mean, scale or place. The DHV needs the whole, counted or, where N is endless,
-declared (V = H, with π): it has the mean, scale, places and mass. Seams of kind N are mostly the same number had from K
-alone and from the whole; seams of kind Q are questions only the whole can ask. The contrast is not small against large
-(Hill's estimator also keeps a fixed top k, HLR) but fixed from K alone, with no total, against needing the whole. Along
-that axis K is a trade-off (R1662): small K exact and holding little per sweep, large K holding more per sweep at roots
-and about 0.234 K² parts, K without bound the continuous angle, the N relation space itself; whatever K, one read leaves
-one bit (R1660), and reads are synthesized into writes, log₂ K reads to a write of K slots (R1664). The DHV is a
-synthesis of reads too, of the other kind: a write stops at K slots and stays the K relation space, the DHV joins every
-read into one sphere and makes the N relation space (R1667). Put to work, the axis shows in practice (PBY, PIW, XMT).
-Parallax carried on byte after byte gives every LIGO and KiDS slope its exact equal-heat address to 24 bits, in order,
-and LIGO's slots fill as evenly as chance allows (Miller's shortfall to the percent) with every edge fixed from K alone;
-two streams addressed apart merge by address and are looked up in each other exactly, while slot edges taken from one
-stream's data and sent to the other double the shortfall, the data's edges carrying their sample's chance and the
-stage's none; and on the sky the same index matches Hipparcos-2 to Gaia DR3 with the pairs of a k-d tree on the sphere
-held whole and Gaia's published best neighbour for 99.73%. Each is a reproduction (a radix tree on the Cauchy CDF,
-bucket merging, a gnomonic grid match). On a stream with no end (ENS run 3) the index needs no N: 67 million LIGO
-slopes, 4.55 hours, fill its 65,536 slots as evenly as chance allows at every N from a million to the whole, nothing
-rebuilt, while edges taken from the stream's first million level at that sample's chance and end 61 times as uneven. The
-stream stayed on the stage's corner throughout. Read so that it leans from the stage by a known amount (ENS run 4, FDD's
-ratios of totals, F(d, d)), the same stream puts the index's shortfall at the paint's relative entropy to the stage, the
-model's to 2.5%, at every N: the stage's edges beat a sample's below the sample's chance (d = 2, 0.032 bits, 1.28 times)
-and lose above it (d = 6, 0.217 bits, 5.3 times), every address exact. A reproduction (bucket sort with a known
-distribution; a code fitted to the wrong law, Cover and Thomas §5.4). The same route finds a physical object (PLM). Each
-Gaia DR3 star's proper motion near the Pleiades, read as a pair, parts as the vantages do: its bearing has no scale, and
-members share it whatever their distance; its speed carries the distance. Read from the field's median, the speed's mode
-was the cluster's, far out where the read is diffuse, and the field crowded in (run 2, killed: purity 65%; run 1,
-reading about the median itself, found no member at all). Moving the pivot to that speed and reading again held the
-cluster at the corner: 96% of Babusiaux et al.'s members at 83% purity, the field stars caught falling from 381 to 63.
-The members' tangential speed came out at 31.90 km/s against 32.02, their speed scaling with their parallax (slope
-0.81), the classical moving-cluster method reproduced. A read, a write that moves the pivot, and a read again is one
-cycle, and so a cycle comes to hold a thing at its corner. A second cycle on the same cluster moves the pivot again, to
-the selection's median parallax, and reads the distance as the speed was read (PLM run 4): the cluster held at the
-corner of its distance, about ±12% kept, no member lost and no field star left (63 to none). What remained, 140 stars
-outside Babusiaux et al.'s list, was put to a second list made from DR3 by another method (Hunt and Reffert 2023): it
-holds 129, mostly at its lower probabilities, and 11 are in neither, so 99% of the selection are members by one list or
-the other. The leftover was where two catalogues' cuts disagree, not field the read let in. Two moved pivots, two
-corners, the motion's and the distance's; a reproduction (membership from proper motion and parallax). Frozen and run
-blind on two clusters it was never fitted to (BLC), the route found Praesepe unchanged, 99.6% of Hunt and Reffert's
-members at 99.0% purity, and failed on α Persei, near the Galactic plane, where the field fills every bearing slot with
-some 4,300 stars and the cluster adds at most 196: a count of one part is what a crowded field wins. Counting a word of
-two parts instead, the bearing's slot and the speed's together (run 2), the fullest cell is the cluster's in all three
+searches made (§13.4), not a number: the SHV is the K relation space, the DHV the N relation space (here N is a count
+of things, not the kind N above). What a single vantage lays is fixed by K alone, K one package with the thumb and the
+map (R1702), with how tightly its slots are packed about the corner, a layout free to every thing (R1661, R1663,
+R1669): its slots, their edges, its reach and its bit, at a cost that does not grow with what lies out there; it has
+the median, the corner, ratios and the bit, and no total, mean, scale or place. The DHV needs the whole, counted or,
+where N is endless, declared (V = H, with π): it has the mean, scale, places and mass. Seams of kind N are mostly the
+same number had from K alone and from the whole; seams of kind Q are questions only the whole can ask. The contrast is
+not small against large (Hill's estimator also keeps a fixed top k, HLR) but fixed from K alone, with no total,
+against needing the whole. Along that axis K is a trade-off (R1662): small K exact and holding little per sweep, large
+K holding more per sweep at roots and about 0.234 K² parts, K without bound the continuous angle, the N relation space
+itself; one write of K slots keeps log₂ K bits, one bit at K = 2 (R1821), and it can be laid in one act or put
+together from log₂ K acts at K = 2 (R1664). The DHV is a synthesis of reads too, of the other kind: a write stops at K
+slots and stays the K relation space, the DHV joins every read into one sphere and makes the N relation space (R1667).
+Put to work, the axis shows in practice (PBY, PIW, XMT). Parallax carried on byte after byte gives every LIGO and KiDS
+slope its exact equal-heat address to 24 bits, in order, and LIGO's slots fill as evenly as chance allows (Miller's
+shortfall to the percent) with every edge fixed from K alone; two streams addressed apart merge by address and are
+looked up in each other exactly, while slot edges taken from one stream's data and sent to the other double the
+shortfall, the data's edges carrying their sample's chance and the stage's none; and on the sky the same index matches
+Hipparcos-2 to Gaia DR3 with the pairs of a k-d tree on the sphere held whole and Gaia's published best neighbour for
+99.73%. Each is a reproduction (a radix tree on the Cauchy CDF, bucket merging, a gnomonic grid match). On a stream
+with no end (ENS run 3) the index needs no N: 67 million LIGO slopes, 4.55 hours, fill its 65,536 slots as evenly as
+chance allows at every N from a million to the whole, nothing rebuilt, while edges taken from the stream's first
+million level at that sample's chance and end 61 times as uneven. The stream stayed on the stage's corner throughout.
+Read so that it leans from the stage by a known amount (ENS run 4, FDD's ratios of totals, F(d, d)), the same stream
+puts the index's shortfall at the paint's relative entropy to the stage, the model's to 2.5%, at every N: the stage's
+edges beat a sample's below the sample's chance (d = 2, 0.032 bits, 1.28 times) and lose above it (d = 6, 0.217 bits,
+5.3 times), every address exact. A reproduction (bucket sort with a known distribution; a code fitted to the wrong
+law, Cover and Thomas §5.4). The same route finds a physical object (PLM). Each Gaia DR3 star's proper motion near the
+Pleiades, read as a pair, parts as the vantages do: its bearing has no scale, and members share it whatever their
+distance; its speed carries the distance. Read from the field's median, the speed's mode was the cluster's, far out
+where the read is diffuse, and the field crowded in (run 2, killed: purity 65%; run 1, reading about the median
+itself, found no member at all). Moving the pivot to that speed and reading again held the cluster at the corner: 96%
+of Babusiaux et al.'s members at 83% purity, the field stars caught falling from 381 to 63. The members' tangential
+speed came out at 31.90 km/s against 32.02, their speed scaling with their parallax (slope 0.81), the classical
+moving-cluster method reproduced. A read, a write that moves the pivot, and a read again is one cycle, and so a cycle
+comes to hold a thing at its corner. A second cycle on the same cluster moves the pivot again, to the selection's
+median parallax, and reads the distance as the speed was read (PLM run 4): the cluster held at the corner of its
+distance, about ±12% kept, no member lost and no field star left (63 to none). What remained, 140 stars outside
+Babusiaux et al.'s list, was put to a second list made from DR3 by another method (Hunt and Reffert 2023): it holds
+129, mostly at its lower probabilities, and 11 are in neither, so 99% of the selection are members by one list or the
+other. The leftover was where two catalogues' cuts disagree, not field the read let in. Two moved pivots, two corners,
+the motion's and the distance's; a reproduction (membership from proper motion and parallax). Frozen and run blind on
+two clusters it was never fitted to (BLC), the route found Praesepe unchanged, 99.6% of Hunt and Reffert's members at
+99.0% purity, and failed on α Persei, near the Galactic plane, where the field fills every bearing slot with some
+4,300 stars and the cluster adds at most 196: a count of one part is what a crowded field wins. Counting a word of two
+parts instead, the bearing's slot and the speed's together (run 2), the fullest cell is the cluster's in all three
 cones, the field spread in both parts and the cluster compact in both: 94% to 100% of the members, 97% to 99% purity,
-tangential speeds within 0.05 km/s, the rest of the route unchanged. Run 2 was set after run 1's look at α Persei, so it
-is checked, not blind, there. Run blind on four more (run 3), the same route found NGC 2516 and lost IC 2602, IC 2391
-and Coma Berenices, near and poor: the word's mode is a count, and there the field's fullest cell outnumbers the
+tangential speeds within 0.05 km/s, the rest of the route unchanged. Run 2 was set after run 1's look at α Persei, so
+it is checked, not blind, there. Run blind on four more (run 3), the same route found NGC 2516 and lost IC 2602, IC
+2391 and Coma Berenices, near and poor: the word's mode is a count, and there the field's fullest cell outnumbers the
 cluster's though the cluster's is compact and apart. Each choice of a place was then made a contrast (R1957), the cell
-weighed against the ring of cells about it by the balance beam's tilt times the root of the load, (n − m)/√(n + m), and
-each band set about a moved pivot, the corner's slots the same width in speed and parallax for every cluster (runs 4 and
-5, set after seeing these clusters). Frozen so and run on six clusters it had never seen, its prediction written before
-their stars were fetched (run 6), it found the five predicted, Blanco 1, NGC 2547, NGC 3532, M67 and Ruprecht 147, at
-94% to 100% recovery and 94% to 100% purity, tangential speeds within 0.1 km/s, and lost NGC 6633, whose 2.2 mas/yr lies
-inside the field's own slow stars, as written. In NGC 3532's cone, at b = +1.4°, the parallax's median was the field's
-and the contrast kept the cluster's slot, 2.087 against Hunt and Reffert's 2.088 mas. Ten of thirteen clusters are found
-by one route with nothing set per cluster; the three lost fail at the first read, where the cluster's cell does not
-stand above the field's chance. Hunt and Reffert find clusters by a density contrast too: two routes, one membership; a
-reproduction. Six more runs looked for where the route stops (BLC runs 7 to 12, nineteen and then thirty-seven clusters,
-each blind set fetched after its prediction was written). Made a word of three parts, bearing, speed and parallax at
-once, the first read finds clusters but not always the one asked: a richer group in the same cone, NGC 2451B over NGC
-2451A, M4's stars in HSC 2907's, wins the contrast. Held to the inner half of the cone, it keeps the asked cluster's
-cell or the one beside it in 33 of 37; the four it does not are lost to a stronger group or a chance cell in the cone,
-IC 2391 taking CWNU 1044's first read from a degree away. The band about the moved pivot was then read from the
-cluster's own rings of motion: with its edge where the rings taken together stand furthest above the field, (C − B)/√(C
-+ B) on the running counts, the members are recovered, 90% or more in 28 of 31 clusters, all six blind ones among them,
-the tangential speeds within 1 km/s. Purity against Hunt and Reffert does not follow. Of the stars kept beyond their
-members in the eight cones under 90%, 653 of 655 belong to no cluster of theirs: field, taken in because the band runs
-three to four times wider than the members. Three ways of setting the band's edge (runs 9, 11, 12) each mended what the
-last broke, and blind each left half the poor clusters impure. Hunt and Reffert weigh each star's membership against a
-model of the field's density; a band keeps or drops a whole ring of motion, and where a cluster thins into a field of
-like density no edge does both. That is a reading, not checked. The route reproduces their clusters and their members;
-it does not reproduce their edges. The bearings carry a geometry of their own (HYC). The Hyades' members' great circles
-of motion, each a direction with no scale, meet at one convergent point, found from bearings alone at (97.29°, +6.97°);
-the DHV's route, every star placed by its parallax before the mean velocity is taken, points 0.15° from it. One bridge
-to amounts, each star's radial velocity, then gives every distance, ϖ = 4.74 μ / (v_r tan λ), tan λ a slope from the
-point: Gaia's parallaxes to 0.7% in the median and 2% star by star, the space speed 46.32 against 46.43 km/s, the
-cluster at 46.2 against 46.6 pc. The one trend left, the brightest stars about 1% far, is the size of the radial
-velocities' own shifts (gravitational redshift, convection): it sits in the bridge, not the geometry. One read has no
-scale, and scale enters by a named bridge (R1635); here the read holds the motion's whole shape and one measured speed
-carries it to distance. A reproduction (the convergent-point method, Boss 1908). Found by votes (CPV run 1), the same
-point needs no squares: each star gives one bit a step, which side of its great circle the candidate lies, and the
-candidate moves by the votes. That is the least-absolute point (Boscovich), 0.034° from the least-squares one. Against
-real field stars, whose circles crowd at their own centre on the sky, it holds at a tenth of the sample (0.74° against
-the least-squares point's 17.65°) and gives way at a quarter.
+weighed against the ring of cells about it by the balance beam's tilt times the root of the load, (n − m)/√(n + m),
+and each band set about a moved pivot, the corner's slots the same width in speed and parallax for every cluster (runs
+4 and 5, set after seeing these clusters). Frozen so and run on six clusters it had never seen, its prediction written
+before their stars were fetched (run 6), it found the five predicted, Blanco 1, NGC 2547, NGC 3532, M67 and Ruprecht
+147, at 94% to 100% recovery and 94% to 100% purity, tangential speeds within 0.1 km/s, and lost NGC 6633, whose 2.2
+mas/yr lies inside the field's own slow stars, as written. In NGC 3532's cone, at b = +1.4°, the parallax's median was
+the field's and the contrast kept the cluster's slot, 2.087 against Hunt and Reffert's 2.088 mas. Ten of thirteen
+clusters are found by one route with nothing set per cluster; the three lost fail at the first read, where the
+cluster's cell does not stand above the field's chance. Hunt and Reffert find clusters by a density contrast too: two
+routes, one membership; a reproduction. Six more runs looked for where the route stops (BLC runs 7 to 12, nineteen and
+then thirty-seven clusters, each blind set fetched after its prediction was written). Made a word of three parts,
+bearing, speed and parallax at once, the first read finds clusters but not always the one asked: a richer group in the
+same cone, NGC 2451B over NGC 2451A, M4's stars in HSC 2907's, wins the contrast. Held to the inner half of the cone,
+it keeps the asked cluster's cell or the one beside it in 33 of 37; the four it does not are lost to a stronger group
+or a chance cell in the cone, IC 2391 taking CWNU 1044's first read from a degree away. The band about the moved pivot
+was then read from the cluster's own rings of motion: with its edge where the rings taken together stand furthest
+above the field, (C − B)/√(C + B) on the running counts, the members are recovered, 90% or more in 28 of 31 clusters,
+all six blind ones among them, the tangential speeds within 1 km/s. Purity against Hunt and Reffert does not follow.
+Of the stars kept beyond their members in the eight cones under 90%, 653 of 655 belong to no cluster of theirs: field,
+taken in because the band runs three to four times wider than the members. Three ways of setting the band's edge (runs
+9, 11, 12) each mended what the last broke, and blind each left half the poor clusters impure. Hunt and Reffert weigh
+each star's membership against a model of the field's density; a band keeps or drops a whole ring of motion, and where
+a cluster thins into a field of like density no edge does both. That is a reading, not checked. The route reproduces
+their clusters and their members; it does not reproduce their edges. The bearings carry a geometry of their own (HYC).
+The Hyades' members' great circles of motion, each a direction with no scale, meet at one convergent point, found from
+bearings alone at (97.29°, +6.97°); the DHV's route, every star placed by its parallax before the mean velocity is
+taken, points 0.15° from it. One bridge to amounts, each star's radial velocity, then gives every distance, ϖ = 4.74 μ
+/ (v_r tan λ), tan λ a slope from the point: Gaia's parallaxes to 0.7% in the median and 2% star by star, the space
+speed 46.32 against 46.43 km/s, the cluster at 46.2 against 46.6 pc. The one trend left, the brightest stars about 1%
+far, is the size of the radial velocities' own shifts (gravitational redshift, convection): it sits in the bridge, not
+the geometry. One read has no scale, and scale enters by a named bridge (R1635); here the read holds the motion's
+whole shape and one measured speed carries it to distance. A reproduction (the convergent-point method, Boss 1908).
+Found by votes (CPV run 1), the same point needs no squares: each star gives one bit a step, which side of its great
+circle the candidate lies, and the candidate moves by the votes. That is the least-absolute point (Boscovich), 0.034°
+from the least-squares one. Against real field stars, whose circles crowd at their own centre on the sky, it holds at
+a tenth of the sample (0.74° against the least-squares point's 17.65°) and gives way at a quarter.
 
 A thing is a write; the relation space is what is read (R1679, R1684). A relation space is two points and every way
 they relate, continuous and read; a thing is a write, discrete, the smallest one bit, and the record of writes is what
@@ -3610,9 +3613,10 @@ unit, no V = H, no bridge; two equal amounts are that corner once sizes are give
 in this paper (a pair's equal share, the stage's median of a ratio, the K = 2 read's edge) is where a thumb ends for
 some named pair of parties, and none of them carries an amount until a bridge is named.
 
-Throttled to K (R1675). The heat map holds the whole sweep in K slots of equal heat, home to the horizon, so the read
-is throttled to K, not truncated; N is never read, only K. Every number in this paper that needs N, a total, a mean, a
-place, an amount, comes by a count of writes or a declaration, and a bridge carries it; none of it comes out of a read.
+Throttled to K (R1675). The heat map holds the whole sweep, and a write lays K slots of equal heat on it, home to the
+horizon, so what is kept is throttled to K, not truncated (R1955); N is never read, only K. Every number in this paper
+that needs N, a total, a mean, a place, an amount, comes by a count of writes or a declaration, and a bridge carries
+it; none of it comes out of a read.
 
 The river and the reservoir (R1678). N is the river, continuously flowing, the play's; K is the reservoir, the relation
 space in K equal-heat slots, holding the whole river at every K. The throttle is the exchange, which folds the far

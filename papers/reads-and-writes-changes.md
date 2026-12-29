@@ -2722,6 +2722,13 @@ their count is a record's. Of the paper's 156 "put in", all but the first page's
 as of b at a) name what physical space gives, sorted by keywords and so roughly; "What is put in, what is not known, and
 what is ours" now says the two kinds. No new ruling; the first page is as it was.*
 
+*29 December 2026: lines that still gave K to the read, or had it set (Tom: "yes, fix the leftovers and add the note
+to section 3"; R1955, R1958). §3 to §5 are reworded, with a line or two each in §1, §6, §6a, §15b and the Closing: a
+write lays the K places and keeps one, and K comes out of physical space's situation. Two passages have new names, "A
+write's K places are a ring of K pointers" (§3) and "Which K it is" (§4). §3 has a note, "The read does not rest on
+the write". C3.1, C3.2, C3.22 and C4.7 follow. In Part III "read" is left where it means the act of measuring. No new
+ruling; the first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -3052,3 +3059,7 @@ for a differing number is dated, 49 passages then and 102 now. An example of wha
 constants"; CST, `plans/constants-plan.md`, `runs/constants/sort.py`). By units the list sorts, but for e, and that is
 dimensional analysis. That a constant's 2π or 4π marks a declared whole is broken, by the Stefan–Boltzmann and
 Sackur–Tetrode constants, and because most of the 2π's go with the choice of h or ħ. No ruling is made.*
+
+*29 December 2026: K is the write's here too (Tom: "yes, fix the leftovers and add the note to section 3"; R1955,
+R1958). §1, §2 and §13 no longer have a read holding K places, and §1 says that physical space does not set K. §13 had
+one read leaving one bit whatever K; it is log₂ K bits, one at K = 2 (R1821). No new ruling.*
