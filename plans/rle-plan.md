@@ -143,3 +143,10 @@ and 5 to the turning, until they are level. They are two amounts, as two balls' 
 a + b = 1 says when they touch.
 
 **Not done.** A ball off the cloth (the jump and the massé), a slope, a crowd.
+
+## The facings put right, 29 December 2026
+
+Tom: "yes, fix the pocket directions in both places". In `pool-engine.js` each facing's pair is now divided by its length
+(`unit2`), and the games page's copy is changed with it. After it the made shots agree on 60 of 60 and the break still
+parts; the 15 reference shots are solved by the events and by the tick, end where they did, and scale bit for bit
+(`runs/psv/check.mjs`). The outputs beside run 2 are of the engine as it was then, and are kept.

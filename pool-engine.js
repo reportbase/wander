@@ -65,7 +65,11 @@ const gripOf = slide => RATIO.gripA + RATIO.gripB * Math.exp(-RATIO.gripC * slid
 //    round nose at the jaw point. The facings' directions are written as their unit vectors (the blueprint's geometry,
 //    given, not turned): corner (0.788, 0.616), side (0.242, 0.970). A ball drops when its centre is over the pocket's
 //    hole (a circle just past the mouth). All in R. ══
-const JAW = { cMouth: 4, sMouth: 4.444, cDir: [0.788, 0.616], sDir: [0.242, 0.970], depth: 1.778, nose: 0.15,
+//    The three-digit pairs are divided by their lengths (29 Dec 2026, RLE run 2: their squares added to 1.0004 and 0.99946, and
+//    `han` puts a ball's motion back together on the facing's normal as if to 1, so a ball left a facing up to 0.04% too fast
+//    or too slow).
+const unit2 = (x, z) => { const l = Math.sqrt(x * x + z * z); return [x / l, z / l]; };
+const JAW = { cMouth: 4, sMouth: 4.444, cDir: unit2(0.788, 0.616), sDir: unit2(0.242, 0.970), depth: 1.778, nose: 0.15,
               cHole: [0.3, 1.9], sHole: [0.9, 1.6] };   // a hole: [its centre's distance past the corner or rail, its radius], in R
 let RAIL_SEGS = [], NOSES = [], HOLES = [], CUSH_ALL = [], CUSH_BOX = [0, 0];
 // the table's kind (setTable): six pockets with jaws (the default), no pockets (`pockets: 'none'`), or plain round holes at

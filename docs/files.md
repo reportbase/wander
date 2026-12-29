@@ -11,8 +11,8 @@ places do on 20 of 20 scenes, has no place, turn, size or pace of the whole, and
 by; how fast the whole turns has to be kept. Run 2 (the same day; "yes, add the cloth and spin"), `relations.mjs`: the pool
 engine's own table, cloth, spin, grip and cushions with one number more, the cloth's pull against the going; 71 of 73 shots
 alike, the break parting where the pool engine parts from itself, and one a kill, which was a slip in `pool-engine.js`: its
-pocket facings' directions are not of length 1 (0.788, 0.616; 0.242, 0.970), left as it is until the games copy is changed
-with it. No ball in the air. A check, never evidence about the world.
+pocket facings' directions are not of length 1 (0.788, 0.616; 0.242, 0.970), put right the same day, there and in the games
+copy (`unit2`). No ball in the air. A check, never evidence about the world.
 
 *`runs/noise-fisheye/check.py` (28 Dec 2026; Tom: "fish eye is the distortion that noise is compared against"; R1945):* the
 first K at which the fisheye next to home is under a noise, the noise told as a share or as an amount. K goes as 1.11/√σ, or
