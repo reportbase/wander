@@ -2887,6 +2887,11 @@ its one test, a simulated clock model with a handed count (NFC run 4), it failed
 the noise, with a place's width and not the fisheye next to home. The hypothesis is left as it was put. C4.47, the
 state page and R1945's rule say the same. R1876's definition of K stands, and no ruling is made.*
 
+*29 December 2026: the noise hypothesis's first test written in (Tom: "make those changes"). §4's "The noise hypothesis"
+says it has failed on one made system, the q-state clock model (NFC run 4), where the count at which q places pass for
+continuous goes as one over the noise and the hypothesis gives 3 to 6 times too few; a simulation, a handed count, no
+measured system tried. C4.47's claim says the same and stays open; the state page notes it. No ruling, no R number.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
