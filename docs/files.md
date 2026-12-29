@@ -752,7 +752,10 @@ hypothesis").* After NFC failed C4.47 on the simulated clock model, a plan to tr
 clock law; σ declared beforehand as the rms neighbour spread in radians. Run 1 is a search, candidates named in order
 (the hexagonal manganites first), the first meeting all four criteria chosen; run 2 scores it, M1 (the hypothesis's
 count under half of q, which fails it) and M2 (q·s* from 2.5 to 6, the clock law reproduced). A crystal hands its q, so
-it tests the hypothesis's number, never that physical space finds K. Results appended under the plan.
+it tests the hypothesis's number, never that physical space finds K. Run 1 (the same day, Tom: "start run 1") not told:
+no candidate met all four criteria, none with a measured spread of the direction at the washing out (YMnO₃'s places wash
+out only at T_C, its spread inferred from fits; monolayer NiPS₃'s two heats measured by transport, 124 K and 60 K, with
+no spread); nothing scored; Gao et al.'s polarimetry, behind a login, the one lead left, in `plans/to-do.md`.
 
 *`plans/nfc-plan.md`, the noise hypothesis against the clock model (29 Dec 2026; Tom: "plan the C4.47 test").* The first
 plan that could fail C4.47 as R1945 says it: the q-state clock model, whose q even places wash out under heat at about q

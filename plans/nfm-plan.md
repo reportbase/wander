@@ -93,4 +93,64 @@ spread's range runs across that band.
 
 ## Results
 
-*None yet. Run 1 waits on Tom's go-ahead.*
+### Run 1: the search (29 December 2026; Tom: "start run 1")
+
+**Not told: no candidate meets all four criteria, so nothing is scored and the plan stops here.** No washing out and
+spread were written down together. Two numbers were read to check criterion 2, and they are recorded as read.
+
+**How it was searched.** Six web searches, for the four kinds of candidate in the plan's order, then arXiv's own
+search. Three papers were read whole: arXiv 1707.09649 and arXiv 2511.16065, downloaded each into its own directory
+and read as text, and the arXiv search pages. Every other source is from search summaries only, and is marked so. The
+network refused nature.com's login page, osti.gov, ethz.ch, PubMed and Europe PMC; arxiv.org, osti.gov and
+nature.com were allowed during the run, but the Nature article still asks for a login.
+
+Files read, by sha256 (not committed):
+
+- `1ba238f1ee72ab6c4fbb63b2adfba3448c99243e0f4faf3b9f3b530bf681857b`, arXiv 1707.09649 (12 pages)
+- `ad587a9df4ad16f8acc6c5289c412758ac70cad7bad981b0fa3cf3e95ed0360b`, arXiv 2511.16065
+
+**1. The hexagonal manganites.**
+- **YMnO₃, by neutron total scattering** (Skjærvø et al., *Phys. Rev. X* 9, 031001, 2019; arXiv 1707.09649, read
+  whole).
+  - Criterion 1 is met: six places, Φ = nπ/3 (§I).
+  - Criterion 2 is not met. Its Fig. 5 has the six places fixed at low heat, the local angle smeared between 800 K and
+    T_C with each domain's mean angle held, and only near T_C the system disorders "between all possible angles Φ".
+    So the places stop mattering where the long-range order goes too, not at a heat with the direction still held.
+    The 800 K mark is the onset of fluctuations, not a washing out. (That the bulk, being three-dimensional, has no
+    separate heat for this is my reading, not the paper's.)
+  - Criterion 3 is not met. The paper infers the fluctuations of Φ from how its fits fail: "Instead, we propose that
+    the system has large Φ order parameter fluctuations" (§III), and its Fig. 5 is a picture. It gives no measured
+    spread of Φ, about the mean or between neighbours.
+- **YMnO₃ films, by electron energy-loss spectroscopy** (ETH Zürich, from a summary only; the host was refused).
+  The local angle is said to broaden to a continuum at T_C. The washing out is again at T_C, and no spread was seen.
+  Not met.
+- **ErMnO₃, by STEM** (Holtz et al. 2017, from summaries). Histograms of Q and Φ at room heat show the six domains,
+  far from any washing out. Criterion 2 is not met.
+
+**2. Colloids on a patterned substrate.** None found with q ≥ 5 places on a ring, a washing out and a measured spread.
+The closest, colloids in circular traps going from three-fold to six-fold (arXiv 1809.04326, from a summary), have no
+direction held to q places.
+
+**3. Two-dimensional magnets and adsorbed layers.**
+- **Monolayer NiPS₃, by transport** (Cheon et al. 2025, "Nature of 2D XY antiferromagnetism in a van der Waals
+  monolayer", arXiv 2511.16065, read whole).
+  - Criterion 1 is met: hexagonal anisotropy in the monolayer (Fig. 3).
+  - Criterion 2 is met. There are two measured heats, T_C = 124 K from the peak of dG/dT and T* = 60 K where the
+    magnetoresistance and the six-fold spin-flop set in (Fig. 4). These are the two numbers read along the way.
+  - Criterion 3 is not met. Transport gives no spread of the spin direction, and any spread from the exchange would
+    come from the clock law, which the plan bars.
+  - Its data are open (Yareta, University of Geneva), but they are resistance data.
+- **Monolayer NiPS₃, by optical second-harmonic micropolarimetry** (Gao et al., *Nature Materials* 25, 1361–1369,
+  2026). The article asks for a login and no preprint was found on arXiv. From summaries only: a BKT phase that gives
+  way, on cooling, to six-fold long-range order, the polarimetry pattern going six-fold. Whether it measures a spread
+  of the direction is not known. Criterion 4 is not met for now; the article goes in `plans/to-do.md`.
+- **CF₃Br on graphite** (Monte Carlo and X-ray work, from summaries): a six-state clock model on a triangular lattice.
+  The summaries say the fluctuations of the middle phase would be far below what X-ray or neutron diffraction on such
+  layers can see. Criterion 3 is not met.
+
+**4. Others.** Every other q ≥ 5 clock result the searches turned up was simulation or theory.
+
+**What it says.** The hypothesis is untested on measured data. No measured system was found where both the q places'
+washing out and the spread of the direction there are measured. The one lead left is Gao et al.'s polarimetry, if it
+measures the spread without a model. The paper's "No measured system has been tried" still holds, so nothing in the
+paper changes.
