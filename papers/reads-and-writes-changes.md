@@ -2898,6 +2898,13 @@ stack: "proceed"). The passage names the page. No ruling is made and no claim is
 *29 December 2026, the same day: `sand-ripples.html` for §15a's "Ripples under a wave", C5.44 (Tom: "build the next
 demo"). The passage names the page. No ruling is made and no claim is changed.*
 
+*29 December 2026: the join's old wording swept (Tom: "fix rule 149's join", then "yes" to sweeping the rest). Four
+places, in §5's "Ring and circle" (twice), §6 and the Closing, said the ring is closed "by the join", which R1938 and
+R1946 withdrew: no join is put in, and "the join" only names where home and the horizon meet. Each now says the ring
+closes where home and the horizon meet, by composition alone. C6.7's row, four rules in `docs/rules.md`, two lines in
+`CLAUDE.md`, and the `two-vantages.html` entry in `docs/files.md` changed to match. No new ruling, and no claim's kind
+changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

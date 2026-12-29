@@ -3888,19 +3888,19 @@ join is the stage's, all of it, and no paint enters it (R1704). Number comes aft
 numbers begin at a first that nothing leads to (Peano 1889), and a ring has a first once it is cut at a marked place,
 its home, but it has a last as well ("What a row takes", below).
 
-**Ring and circle.** A ring is closed from inside, by the join, with no total. A circle is closed from outside, by a
-total, π or N, and is the dual vantage's (R1711). Closed by the join, a step from all b to all a through no place
-between, the relation space is the read's ring. Carried on past all b instead, the turn makes the circle, by way of a =
-−b, outside the relation space, and four steps of the nexus come home, in whole numbers. The exchange leaves two places
-unmoved on either, as a reflection of any ring does (R1735): the nexus and the join on the ring, the nexus and a = −b on
-the circle. (A turn is named by its part of the relation's whole round, which is four quarter turns: the horizon is the
-quarter turn and the nexus the eighth, on the ring as on the circle.) The ring is the circle folded by the quarter turn:
-the circle's two apexes fall together into the one nexus, and its two ends into the one join. Under the stage's even
-weight the two unmoved places are alike. On the ring the eighth turn s ↦ (s + 1)/(1 − s), which is half way round it,
-carries each to the other, commutes with the exchange and keeps the K equal-weight edges for even K; so the nexus is
-told from the join only by the orientation the ring was closed from, home all a (R1703, R1744). (On the chord they are
-not alike, which is the chord's and not the stage's: "The ends and infinity", above.) The relation space is never put on
-a circle (R1731).
+**Ring and circle.** A ring is closed from inside, where home and the horizon meet, with no total. A circle is closed
+from outside, by a total, π or N, and is the dual vantage's (R1711). Closed where home and the horizon meet, all b next
+to all a with no place between, by composition alone (R1938, R1946), the relation space is the read's ring. Carried on
+past all b instead, the turn makes the circle, by way of a = −b, outside the relation space, and four steps of the nexus
+come home, in whole numbers. The exchange leaves two places unmoved on either, as a reflection of any ring does (R1735):
+the nexus and the join on the ring, the nexus and a = −b on the circle. (A turn is named by its part of the relation's
+whole round, which is four quarter turns: the horizon is the quarter turn and the nexus the eighth, on the ring as on
+the circle.) The ring is the circle folded by the quarter turn: the circle's two apexes fall together into the one
+nexus, and its two ends into the one join. Under the stage's even weight the two unmoved places are alike. On the ring
+the eighth turn s ↦ (s + 1)/(1 − s), which is half way round it, carries each to the other, commutes with the exchange
+and keeps the K equal-weight edges for even K; so the nexus is told from the join only by the orientation the ring was
+closed from, home all a (R1703, R1744). (On the chord they are not alike, which is the chord's and not the stage's: "The
+ends and infinity", above.) The relation space is never put on a circle (R1731).
 
 **The join is the horizon and home at once** (R1736). On the ring all a and all b are one place, so K slots have K
 edges, not K + 1; "home" and "the horizon" name the join's two sides, the first slot's and the last's, as the
@@ -4480,11 +4480,12 @@ searched.)
 **By its curve, or by its coming home.** In the dual vantage the curve has a size, one over the radius, which no count
 makes smaller, and the circle closes because its bends add up to a whole turn. In the single vantage the curve has no
 size, and a read shows none of it: it presents the density, and a write's K places are given on it at once, alike from
-the vantage, their ring closed by the join (R1955) (§3; R1704, R1830). The curve is shown only by places kept, a record
-of writes. Laid one at a time, four kept edges show less of it the larger K is, yet the last place still lands on the
-first. The dual vantage knows the circle by its curve, declared. A record knows the ring by its coming home, and that
-shows plainly at any K. Four edges held exactly tell a record the ring and its K too (§3, "The stretch tells K"), but
-they have to be held the more finely the larger K is. A read has the ring whole and tells neither.
+the vantage, their ring closing where home and the horizon meet (R1955, R1938) (§3; R1704, R1830). The curve is shown
+only by places kept, a record of writes. Laid one at a time, four kept edges show less of it the larger K is, yet the
+last place still lands on the first. The dual vantage knows the circle by its curve, declared. A record knows the ring
+by its coming home, and that shows plainly at any K. Four edges held exactly tell a record the ring and its K too (§3,
+"The stretch tells K"), but they have to be held the more finely the larger K is. A read has the ring whole and tells
+neither.
 
 Three marks on the circle, with their lengths, give the dual vantage its one over the radius at any count, and as right
 as the length it declared. The single vantage has no lengths, so a record of its places takes four edges, and what they
@@ -8009,13 +8010,13 @@ stage is configured, by the shape held whole in how many facings there are and b
 same under every configuration (§2; R1732, R1769).
 
 Then comes a chain from the single vantage and what the first page puts in (§5; R1716, R1719). The vantage's finite
-capacity closes into a ring by the join, from inside, with no total and no N (R1704, R1711). The ring rolled along a
-row gives the arithmetic of whole numbers (§5, §6a), and the Cauchy comes, on the first page's way, with the K places
-and their steps. It is what the read presents, said as a weight, and it stands with no K laid on it (§3; R1878, R1955,
-R1957, R1965). The order is the reverse of the classical one, which takes the circle as given or builds it from the
-whole numbers already had (R1717). The chain is not from nothing, and §5 names what it puts in, a third possible and K
-places on every read (R1819, R1830). Every piece is classical; as an assembly and a derivation it is new, on a thin
-search (R1806).
+capacity closes into a ring from inside, where home and the horizon meet, with no total and no N (R1704, R1711). The
+ring rolled along a row gives the arithmetic of whole numbers (§5, §6a), and the Cauchy comes, on the first page's way,
+with the K places and their steps. It is what the read presents, said as a weight, and it stands with no K laid on it
+(§3; R1878, R1955, R1957, R1965). The order is the reverse of the classical one, which takes the circle as given or
+builds it from the whole numbers already had (R1717). The chain is not from nothing, and §5 names what it puts in, a
+third possible and K places on every read (R1819, R1830). Every piece is classical; as an assembly and a derivation it
+is new, on a thin search (R1806).
 
 There is a mechanism besides, for driving the thumb (§5a; R1756): any a and b that something acts on alike, tied so
 that a + b = 1, a thumb driven by which way they tip to where they are level, and the ring of K counted in it, with no
