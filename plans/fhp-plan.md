@@ -1,0 +1,29 @@
+# FHP: heaps on a slope, faster
+
+*29 December 2026, Tom: "Speed up the heaps". Engine work. Not a test of the read–write hypothesis, and no evidence for it.*
+
+A big heap let onto a slope takes the pool engine half a minute at worst (TLT, FXB). In the slowest table of heaps the pushes are gone through some two million times, and each time builds small arrays and looks each ball up in a map.
+
+## Run 1. The same arithmetic, laid out for speed
+
+The same sums in the same order, held as plain numbers. Written before the change:
+
+1. Every heap, break and shot is bit for bit what it was. Killed by one.
+2. The slowest heap of TLT's table (seeds 61 to 76) takes a fifth of the time it did, or less.
+
+(The times given in TLT and FXB were taken with the engine loaded in Node's `vm`, where each word such as `Math` is looked up afresh, which a page does not do. Loaded as a page loads it, it took between a third and a half of them: 5.8 s and not 26 at the worst.
+From here the times are of the engine so loaded.)
+
+## Run 2. Longer pieces while nothing changes
+
+A held heap goes by pieces of 0.02 √(R/G), about a millisecond, whatever it is doing. In about half of them the pushes are exactly those of the piece before. A piece can be longer
+by how little the pushes change: if a ball's pull changes at the rate j, a steady pull puts it out by j·h³/6 in a piece h long, so h is the longest that keeps that under `RATIO.bend` of a radius, the measure a free ball's pieces have. It is never shorter than
+now, never twice the last, never past `RATIO.long`, 0.32 √(R/G), about a frame, and it does not run past a ball's stop or a slip's end. Anything met puts it back to the short one. On a slope only: a level table is left as it is.
+
+Written before the change:
+
+3. On a level table every shot and break is bit for bit what it was.
+4. The places the balls come to rest in are no farther from those found with pieces a quarter as long as now, in the middle, than one and a half times what today's are.
+5. Every heap comes to rest: TLT's 80, and 96 with posts, none frozen, none given to the tick, none in another by more than 2·10⁻⁵ of a width.
+6. The slowest of TLT's 80 takes a fifth or less of what it did.
+7. A slope scaled is the same bit for bit.

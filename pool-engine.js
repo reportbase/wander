@@ -509,9 +509,13 @@ function rootsIn(c, a, b, tu) {   // the real roots of the polynomial c (lowest 
 const sloped = () => SLOPE[0] !== 0 || SLOPE[1] !== 0;
 const lawAt = (q, A, K) => { const l = Math.hypot(q[0], q[1]), a = Math.hypot(A[0], A[1]); if (l > 1e-9 * Math.sqrt(G * R)) return [A[0] - K * q[0] / l, A[1] - K * q[1] / l];   // how q changes
     const s = a > K ? 1 - K / a : 0; return [A[0] * s, A[1] * s]; };                                                      // all but gone: down the slope, or it stays
-function lawOn(q, A, K, h) {   // q after h, and how far it has gone
-    const a = lawAt(q, A, K), b = lawAt([q[0] + a[0] * h / 2, q[1] + a[1] * h / 2], A, K), c = lawAt([q[0] + b[0] * h / 2, q[1] + b[1] * h / 2], A, K), d = lawAt([q[0] + c[0] * h, q[1] + c[1] * h], A, K);
-    return [0, 1].map(i => q[i] + h * (a[i] + 2 * b[i] + 2 * c[i] + d[i]) / 6).concat([0, 1].map(i => q[i] * h + h * h * (a[i] + b[i] + c[i]) / 6)); }
+function lawOn(q, A, K, h) {   // q after h, and how far it has gone (lawAt four times, on plain numbers: FHP)
+    const q0 = q[0], q1 = q[1], A0 = A[0], A1 = A[1], an = Math.hypot(A0, A1), few = 1e-9 * Math.sqrt(G * R), s = an > K ? 1 - K / an : 0, r0 = A0 * s, r1 = A1 * s;
+    let l = Math.hypot(q0, q1), x, z; const a0 = l > few ? A0 - K * q0 / l : r0, a1 = l > few ? A1 - K * q1 / l : r1;
+    x = q0 + a0 * h / 2; z = q1 + a1 * h / 2; l = Math.hypot(x, z); const b0 = l > few ? A0 - K * x / l : r0, b1 = l > few ? A1 - K * z / l : r1;
+    x = q0 + b0 * h / 2; z = q1 + b1 * h / 2; l = Math.hypot(x, z); const c0 = l > few ? A0 - K * x / l : r0, c1 = l > few ? A1 - K * z / l : r1;
+    x = q0 + c0 * h; z = q1 + c1 * h; l = Math.hypot(x, z); const d0 = l > few ? A0 - K * x / l : r0, d1 = l > few ? A1 - K * z / l : r1;
+    return [q0 + h * (a0 + 2 * b0 + 2 * c0 + d0) / 6, q1 + h * (a1 + 2 * b1 + 2 * c1 + d1) / 6, q0 * h + h * h * (a0 + b0 + c0) / 6, q1 * h + h * h * (a1 + b1 + c1) / 6]; }
 function pieceOf(q, A, K) {   // { T how long, last whether q is gone then, a the steady pull that goes as far }
     const l = Math.hypot(q[0], q[1]), a = Math.hypot(A[0], A[1]), along = A[0] * q[0] + A[1] * q[1], T = K > a ? (K * l + along) / (K * K - a * a) : Infinity, p = lawAt(q, A, K);
     if (l <= 1e-9 * Math.sqrt(G * R)) return { T: a > K ? Infinity : T, last: true, a: p };
@@ -525,6 +529,8 @@ function slopeMotion(b) {   // motionOf on a slope: ph, the steady pull of this 
     if (us > EPS) { const p = pieceOf(u, g, 3.5 * MU_S); return { ph: 'slide', ax: A[0] + 2 / 7 * p.a[0], az: A[1] + 2 / 7 * p.a[1], T: p.T, last: p.last, A: g, K: 3.5 * MU_S }; }
     if (!(b.vx || b.vz) && Math.hypot(A[0], A[1]) <= MU) return { ph: 'still', ax: 0, az: 0, T: Infinity };
     const p = pieceOf([b.vx, b.vz], A, MU); return { ph: 'roll', ax: p.a[0], az: p.a[1], T: p.T, last: p.last, A, K: MU }; }
+// how a ball on a slope goes, its piece not yet asked: a heap's balls have another (FHP)
+const phaseOf = b => { if (b.sunk || b.fixed || airborne(b)) return motionOf(b); const u = slipOf(b); return { ph: Math.hypot(u[0], u[1]) > EPS ? 'slide' : !(b.vx || b.vz) && 5 / 7 * G * Math.hypot(SLOPE[0], SLOPE[1]) <= MU ? 'still' : 'roll', bare: true }; };
 function advanceSloped(b, m, dt, end, met) {   // met: it has come to something, and stands where the steady pull has it, as the meeting was found
     if (dt === 0) return; const gone = end && m.last, slide = m.ph === 'slide', q = slide ? slipOf(b) : [b.vx, b.vz], n = lawOn(q, m.A, m.K, dt), v = [b.vx, b.vz];
     if (met || gone) { b.x += v[0] * dt + 0.5 * m.ax * dt * dt; b.z += v[1] * dt + 0.5 * m.az * dt * dt; }
@@ -584,8 +590,8 @@ const EV_MAX = 40000;   // a shot not at rest by then is played by the tick inst
    A cushion is a contact like the rest, one that does not move (Tom, the same day: "yes, work on the ball pressed against a cushion"; run 4): met slower
    than PRESS it gives nothing back, and the ball stays against it, with Han's friction along it, till it goes. ══ */
 const lightOf = b => b.fixed ? 0 : (R / b.r) ** 3, pushed = (a, b) => a.fixed ? b.m * lightOf(b) : a.m * lightOf(a), NEAR0 = 1e-6;   // one over its mass, by its size, as `respond` has it; a closing under NEAR0 of PRESS is none
-const nearTo = (a, b) => !a.sunk && !b.sunk && !airborne(a) && !airborne(b) && Math.hypot(b.x - a.x, b.z - a.z) < (a.r + b.r) * (1 + 1e-9);   // touching, or sunk into each other however far: the hold puts them back
-function touchingOf(B) { const P = []; for (let i = 0; i < B.length; i++) for (let j = i + 1; j < B.length; j++) if (!(B[i].fixed && B[j].fixed) && nearTo(B[i], B[j])) P.push([i, j]); return P; }
+const nearTo = (a, b) => !a.sunk && !b.sunk && !airborne(a) && !airborne(b) && Math.hypot(b.x - a.x, b.z - a.z) < (a.r + b.r) * (1 + 1e-9), near2 = (a, b) => { const x = b.x - a.x, z = b.z - a.z, l = 1.001 * (a.r + b.r); return x * x + z * z < l * l; };   // touching, or sunk into each other however far: the hold puts them back
+function touchingOf(B) { const P = []; for (let i = 0; i < B.length; i++) for (let j = i + 1; j < B.length; j++) if (near2(B[i], B[j]) && !(B[i].fixed && B[j].fixed) && nearTo(B[i], B[j])) P.push([i, j]); return P; }
 const slowest = () => Math.max(EPS, NEAR0 * PRESS);   // closing slower than this is not met but held: one speed for both, or a ball between two would do neither
 // the cushions a ball on the cloth is against: { i, a, n from the ball to it, rho how near it can come, p or c the line's or the point's place, id as simulateEvents asks of it }
 function wallsOf(B, off = 1e-9) {   // off: how far from it, as a share of rho, still counts
@@ -618,16 +624,24 @@ function meetAll(B, P, log, wall) {   // P: the pairs [i, j] found closing at on
         if (sloped()) settleMeet(B, T, 0, null, W, true);   // the grips have some closing again by a hair: the pushes once more, bare, or a heap on a slope meets so without end
         partSunk([...T.map(([i, j]) => ({ a: B[i], b: B[j] })), ...W]); }
 }
+// room for the numbers a heap is worked out on, kept from one time to the next (FHP)
+const ROOM = [new Float64Array(256), new Float64Array(256)]; let ROOM_I = new Int32Array(64);
+const room = (k, n) => ROOM[k].length < n ? ROOM[k] = new Float64Array(2 * n) : ROOM[k], roomI = n => ROOM_I.length < n ? ROOM_I = new Int32Array(2 * n) : ROOM_I;
 function settleMeet(B, P, e, log, W = [], bare) {   // bare: the pushes alone, no grip
     const C = P.map(([i, j]) => { const a = B[i], b = B[j], air = a.y > 0 || b.y > 0, x = b.x - a.x, y = air ? b.y - a.y : 0, z = b.z - a.z, d = Math.hypot(x, y, z), n = [x / d, y / d, z / d];
         return { i, j, a, b, air, d, n, cl: n[0] * (b.vx - a.vx) + (air ? n[1] * (b.vy - a.vy) : 0) + n[2] * (b.vz - a.vz), g: 0 }; }), D3 = new Map(), F = [];
     W = W.map(c => ({ ...c, cl: -(c.n[0] * c.a.vx + c.n[1] * c.a.vz), g: 0 })); for (const c of W) D3.set(c.i, [0, 0, 0]);
     for (const c of C) for (const i of [c.i, c.j]) D3.set(i, [0, 0, 0]);   // what the pushes change each ball's motion by
-    for (let q = 0; q < 100000; q++) { let most = 0;
-        for (const c of C) { const A = D3.get(c.i), Z = D3.get(c.j), la = lightOf(c.a), lb = lightOf(c.b), n = c.n, w = c.cl + n[0] * (Z[0] - A[0]) + n[1] * (Z[1] - A[1]) + n[2] * (Z[2] - A[2]), g = Math.max(0, c.g - w / (la + lb)), x = g - c.g;
-            c.g = g; most = Math.max(most, Math.abs(x)); for (let h = 0; h < 3; h++) { A[h] -= x * la * n[h]; Z[h] += x * lb * n[h]; } }
-        for (const c of W) { const A = D3.get(c.i), g = Math.max(0, c.g - (c.cl - c.n[0] * A[0] - c.n[1] * A[2])), x = g - c.g; c.g = g; most = Math.max(most, Math.abs(x)); A[0] -= x * c.n[0]; A[2] -= x * c.n[1]; }   // g: over the ball's mass
-        if (most < 1e-3 * EPS) break; }
+    {   // the pushes gone through again and again, on plain numbers (FHP): a pair's nx, ny, nz, closing, push, one over each mass, and a cushion's nx, nz, closing, push
+        const nc = C.length, nw = W.length, at = new Map(), D = room(0, 3 * D3.size), K = room(1, 7 * nc + 4 * nw), I = roomI(2 * nc + nw); let k = 0; for (const i of D3.keys()) at.set(i, 3 * k++); D.fill(0, 0, 3 * k);
+        C.forEach((c, m) => { K[7 * m] = c.n[0]; K[7 * m + 1] = c.n[1]; K[7 * m + 2] = c.n[2]; K[7 * m + 3] = c.cl; K[7 * m + 4] = 0; K[7 * m + 5] = lightOf(c.a); K[7 * m + 6] = lightOf(c.b); I[2 * m] = at.get(c.i); I[2 * m + 1] = at.get(c.j); });
+        const w0 = 7 * nc, i0 = 2 * nc; W.forEach((c, m) => { K[w0 + 4 * m] = c.n[0]; K[w0 + 4 * m + 1] = c.n[1]; K[w0 + 4 * m + 2] = c.cl; K[w0 + 4 * m + 3] = 0; I[i0 + m] = at.get(c.i); });
+        for (let q = 0; q < 100000; q++) { let most = 0;
+            for (let m = 0; m < nc; m++) { const o = 7 * m, A = I[2 * m], Z = I[2 * m + 1], n0 = K[o], n1 = K[o + 1], n2 = K[o + 2], la = K[o + 5], lb = K[o + 6], w = K[o + 3] + n0 * (D[Z] - D[A]) + n1 * (D[Z + 1] - D[A + 1]) + n2 * (D[Z + 2] - D[A + 2]), was = K[o + 4], h = was - w / (la + lb), g = h > 0 ? h : 0, x = g - was;
+                K[o + 4] = g; if (x > most) most = x; else if (-x > most) most = -x; const xa = x * la, xb = x * lb; D[A] -= xa * n0; D[A + 1] -= xa * n1; D[A + 2] -= xa * n2; D[Z] += xb * n0; D[Z + 1] += xb * n1; D[Z + 2] += xb * n2; }
+            for (let m = 0; m < nw; m++) { const o = w0 + 4 * m, A = I[i0 + m], n0 = K[o], n1 = K[o + 1], was = K[o + 3], h = was - (K[o + 2] - n0 * D[A] - n1 * D[A + 2]), g = h > 0 ? h : 0, x = g - was; K[o + 3] = g; if (x > most) most = x; else if (-x > most) most = -x; D[A] -= x * n0; D[A + 2] -= x * n1; }   // the push: over the ball's mass
+            if (most < 1e-3 * EPS) break; }
+        C.forEach((c, m) => { c.g = K[7 * m + 4]; }); W.forEach((c, m) => { c.g = K[w0 + 4 * m + 3]; }); for (const [i, k] of at) D3.set(i, [D[k], D[k + 1], D[k + 2]]); }
     if (!bare) for (const c of W) if (c.g > 0) c.f = noseGrip(c.a, c.n, c.g);
     if (!bare) for (const c of C) { if (!(c.g > 0)) continue; const { a, b, d } = c, l2 = Math.hypot(c.n[0], c.n[2]) || 1, n = [c.n[0] / l2, c.n[2] / l2], va = (1 + e) * c.g * lightOf(a);   // va: what this push gives a
         if (log) log(a, b, { v: a.r / d }, { v: b.r / d }, { n, tau: 0, hvC: (a.r + b.r) / d });
@@ -653,17 +667,31 @@ function holdOf(B, M, mem) {   // mem: on a slope, the pushes of the piece befor
         if (M[i].ph === 'roll' && Math.hypot(b.vx, b.vz) < (sloped() ? EPS : 1e-3 * MU * T1)) { b.vx = b.vz = b.wx = b.wz = 0; M[i] = { ph: 'still', ax: 0, az: 0, T: Infinity }; }
         let a = [M[i].ax, M[i].az], d = a; if (sloped() && M[i].ph !== 'still') { const s = M[i].ph === 'slide', q = s ? slipOf(b) : [b.vx, b.vz], k = (s ? MU_S : MU) / len(q), p = s ? G : 5 / 7 * G;   // the pull now, not the piece's; d the cloth's part of it
             d = [-k * q[0], -k * q[1]]; a = [p * SLOPE[0] + d[0], p * SLOPE[1] + d[1]]; }
-        on.set(i, { b, ph: M[i].ph, a, d, F: [0, 0], g: [0, 0], q: [0, 0, 0] }); }   // F the pushes, g the grips, q what the grips do to r·ω
+        on.set(i, { b, ph: M[i].ph, a, d, F: [0, 0], g: [0, 0], q: [0, 0, 0], k: 11 * on.size }); }   // F the pushes, g the grips, q what the grips do to r·ω; k its place in Q, below
     const goes = o => { if (o.b.fixed) return [0, 0]; const F = [o.F[0] + o.g[0], o.F[1] + o.g[1]]; if (o.ph === 'slide') return [o.a[0] + F[0], o.a[1] + F[1]];
         const r = [(5 * F[0] - 2 * o.q[2]) / 7, (5 * F[1] + 2 * o.q[0]) / 7]; if (o.ph === 'still' && sloped()) { r[0] += 5 / 7 * G * SLOPE[0]; r[1] += 5 / 7 * G * SLOPE[1]; } if (o.ph === 'roll') return [o.a[0] + r[0], o.a[1] + r[1]];
         const l = len(r); return l <= MU ? [0, 0] : [r[0] * (1 - MU / l), r[1] * (1 - MU / l)]; };
     // on a slope a push may have to climb to what the cloth can hold by the same hair a round: past 100 rounds less will do, a hundredth of a thousandth of G at
     // a thousand, which over a piece is 10⁻⁷ of a radius a second, and the piece's end (mendHeld) takes it out
     const sl = sloped();
-    const settle = () => { for (let q = 0; q < 20000; q++) { let most = 0; for (const c of C) { const oa = on.get(c.i), ob = on.get(c.j), la = lightOf(c.a), lb = lightOf(c.b), A = goes(oa), Z = goes(ob), n = c.n;
-        const f = Math.max(0, c.f - (n[0] * (Z[0] - A[0]) + n[1] * (Z[1] - A[1]) + c.turn) / (la + lb)); const x = f - c.f; c.f = f; most = Math.max(most, Math.abs(x)); for (const h of [0, 1]) { oa.F[h] -= x * la * n[h]; ob.F[h] += x * lb * n[h]; } }
-        for (const c of W) { const o = on.get(c.i), A = goes(o), f = Math.max(0, c.f + c.n[0] * A[0] + c.n[1] * A[1] - c.turn); const x = f - c.f; c.f = f; most = Math.max(most, Math.abs(x)); o.F[0] -= x * c.n[0]; o.F[1] -= x * c.n[1]; }
-        if (most < (sl ? 1e-7 * Math.max(1, q * q / 1e4) : 1e-13) * G) return; } };
+    // on plain numbers (FHP): of a ball Q has the pushes on it, the grips, what they do to r·ω level, the cloth's and the slope's part, how it goes by them all (`goes`), and its kind, 0 fixed,
+    // 1 sliding, 2 rolling, 3 at rest, two of each but the last; of a pair K has its line, its turn, its push and one over each mass, of a cushion the first four
+    const nc = C.length, nw = W.length, Q = room(0, 11 * on.size), K = room(1, 6 * nc + 4 * nw), I = roomI(2 * nc + nw), w0 = 6 * nc, i0 = 2 * nc, s0 = sl ? 5 / 7 * G * SLOPE[0] : 0, s1 = sl ? 5 / 7 * G * SLOPE[1] : 0;
+    C.forEach((c, m) => { const o = 6 * m; K[o] = c.n[0]; K[o + 1] = c.n[1]; K[o + 2] = c.turn; K[o + 4] = lightOf(c.a); K[o + 5] = lightOf(c.b); I[2 * m] = on.get(c.i).k; I[2 * m + 1] = on.get(c.j).k; });
+    W.forEach((c, m) => { const o = w0 + 4 * m; K[o] = c.n[0]; K[o + 1] = c.n[1]; K[o + 2] = c.turn; I[i0 + m] = on.get(c.i).k; });
+    const goQ = k => { const kd = Q[k + 10]; if (kd === 0) return; const F0 = Q[k] + Q[k + 2], F1 = Q[k + 1] + Q[k + 3]; if (kd === 1) { Q[k + 8] = Q[k + 6] + F0; Q[k + 9] = Q[k + 7] + F1; return; }
+        const r0 = (5 * F0 - 2 * Q[k + 5]) / 7, r1 = (5 * F1 + 2 * Q[k + 4]) / 7; if (kd === 2) { Q[k + 8] = Q[k + 6] + r0; Q[k + 9] = Q[k + 7] + r1; return; }
+        const t0 = r0 + s0, t1 = r1 + s1, l = Math.hypot(t0, t1); if (l <= MU) Q[k + 8] = Q[k + 9] = 0; else { Q[k + 8] = t0 * (1 - MU / l); Q[k + 9] = t1 * (1 - MU / l); } };
+    const settle = () => {
+        for (const o of on.values()) { const k = o.k; Q[k] = o.F[0]; Q[k + 1] = o.F[1]; Q[k + 2] = o.g[0]; Q[k + 3] = o.g[1]; Q[k + 4] = o.q[0]; Q[k + 5] = o.q[2]; Q[k + 6] = o.a[0]; Q[k + 7] = o.a[1]; Q[k + 8] = Q[k + 9] = 0; Q[k + 10] = o.b.fixed ? 0 : o.ph === 'slide' ? 1 : o.ph === 'roll' ? 2 : 3; goQ(k); }
+        for (let m = 0; m < nc; m++) K[6 * m + 3] = C[m].f; for (let m = 0; m < nw; m++) K[w0 + 4 * m + 3] = W[m].f;
+        for (let q = 0; q < 20000; q++) { let most = 0;
+            for (let m = 0; m < nc; m++) { const o = 6 * m, a = I[2 * m], z = I[2 * m + 1], n0 = K[o], n1 = K[o + 1], la = K[o + 4], lb = K[o + 5], was = K[o + 3], h = was - (n0 * (Q[z + 8] - Q[a + 8]) + n1 * (Q[z + 9] - Q[a + 9]) + K[o + 2]) / (la + lb), f = h > 0 ? h : 0, x = f - was;
+                if (x === 0) continue; K[o + 3] = f; if (x > most) most = x; else if (-x > most) most = -x; const xa = x * la, xb = x * lb; Q[a] -= xa * n0; Q[a + 1] -= xa * n1; Q[z] += xb * n0; Q[z + 1] += xb * n1; goQ(a); goQ(z); }
+            for (let m = 0; m < nw; m++) { const o = w0 + 4 * m, a = I[i0 + m], n0 = K[o], n1 = K[o + 1], was = K[o + 3], h = was + n0 * Q[a + 8] + n1 * Q[a + 9] - K[o + 2], f = h > 0 ? h : 0, x = f - was;
+                if (x === 0) continue; K[o + 3] = f; if (x > most) most = x; else if (-x > most) most = -x; Q[a] -= x * n0; Q[a + 1] -= x * n1; goQ(a); }
+            if (most < (sl ? 1e-7 * Math.max(1, q * q / 1e4) : 1e-13) * G) break; }
+        for (const o of on.values()) { o.F[0] = Q[o.k]; o.F[1] = Q[o.k + 1]; } for (let m = 0; m < nc; m++) C[m].f = K[6 * m + 3]; for (let m = 0; m < nw; m++) W[m].f = K[w0 + 4 * m + 3]; };
     const name = c => c.b ? c.i * B.length + c.j : -1 - c.i * 10000 - c.id;
     if (sl && mem) for (const c of [...C, ...W]) { const f = mem.get(name(c)); if (!f) continue; c.f = f; const o = on.get(c.i), s = c.b ? lightOf(c.a) : 1; for (const h of [0, 1]) { o.F[h] -= f * s * c.n[h]; if (c.b) on.get(c.j).F[h] += f * lightOf(c.b) * c.n[h]; } }
     settle();
@@ -697,17 +725,30 @@ function advanceHeld(b, o, m, dt) {   // o: what holdOf found for it; m its moti
     b.wx = b.vz / b.r; b.wz = -b.vx / b.r;
 }
 function partSunk(H) {   // pairs put back to just touching, each ball by the other's share of the mass
-    for (let q = 0; q < 500; q++) { let most = 0; for (const { a, b, n, rho, p, c } of H) {
-        if (!b) { const ex = p ? 0 : c[0] - a.x, ez = p ? 0 : c[1] - a.z, l = p ? (p[0] - a.x) * n[0] + (p[1] - a.z) * n[1] : Math.hypot(ex, ez), o = rho - l, m = p ? n : [ex / l, ez / l]; if (p || l < rho || Math.abs(o) < 1e-3 * rho) { a.x -= o * m[0]; a.z -= o * m[1]; most = Math.max(most, Math.abs(o) / rho); } continue; }
-        const x = b.x - a.x, z = b.z - a.z, l = Math.hypot(x, z), o = (a.r + b.r - l) / l, fa = lightOf(a) / (lightOf(a) + lightOf(b)); most = Math.max(most, Math.abs(o));
-        a.x -= o * fa * x; a.z -= o * fa * z; b.x += o * (1 - fa) * x; b.z += o * (1 - fa) * z; } if (most < 1e-14) break; }
+    const nh = H.length, at = new Map(), X = room(0, 4 * nh), K = room(1, 6 * nh), I = roomI(2 * nh), put = b => { let k = at.get(b); if (k === undefined) { at.set(b, k = 2 * at.size); X[k] = b.x; X[k + 1] = b.z; } return k; };   // places, on plain numbers (FHP)
+    H.forEach(({ a, b, n, rho, p, c }, m) => { const o = 6 * m; I[2 * m] = put(a); if (b) { I[2 * m + 1] = put(b); K[o] = 0; K[o + 1] = a.r + b.r; K[o + 2] = lightOf(a) / (lightOf(a) + lightOf(b)); return; }
+        K[o] = p ? 1 : 2; K[o + 1] = rho; K[o + 2] = (p || c)[0]; K[o + 3] = (p || c)[1]; K[o + 4] = n[0]; K[o + 5] = n[1]; });
+    for (let q = 0; q < 500; q++) { let most = 0;
+        for (let m = 0; m < nh; m++) { const s = 6 * m, a = I[2 * m], kd = K[s], rho = K[s + 1];
+            if (kd > 0) { let m0 = K[s + 4], m1 = K[s + 5], l; const ex = K[s + 2] - X[a], ez = K[s + 3] - X[a + 1]; if (kd === 1) l = ex * m0 + ez * m1; else { l = Math.hypot(ex, ez); m0 = ex / l; m1 = ez / l; }
+                const o = rho - l; if (kd === 1 || l < rho || Math.abs(o) < 1e-3 * rho) { X[a] -= o * m0; X[a + 1] -= o * m1; most = Math.max(most, Math.abs(o) / rho); } continue; }
+            const b = I[2 * m + 1], x = X[b] - X[a], z = X[b + 1] - X[a + 1], l = Math.hypot(x, z), o = (rho - l) / l, fa = K[s + 2]; most = Math.max(most, Math.abs(o));
+            X[a] -= o * fa * x; X[a + 1] -= o * fa * z; X[b] += o * (1 - fa) * x; X[b + 1] += o * (1 - fa) * z; } if (most < 1e-14) break; }
+    for (const [b, k] of at) { b.x = X[k]; b.z = X[k + 1]; }
 }
 function mendHeld(B, H, M) {   // a piece's end: the held put back to touching, and to neither closing nor parting
     partSunk(H);
-    for (let q = 0; q < 500; q++) { let most = 0; for (const { i, j, a, b, n, p, c: at } of H) {
-        if (!b) { let m = n; if (!p) { const ex = at[0] - a.x, ez = at[1] - a.z, l = Math.hypot(ex, ez); m = [ex / l, ez / l]; } const v = a.vx * m[0] + a.vz * m[1]; most = Math.max(most, Math.abs(v)); a.vx -= v * m[0]; a.vz -= v * m[1]; if (M[i].ph !== 'slide') { a.wx = a.vz / a.r; a.wz = -a.vx / a.r; } continue; }
-        const x = b.x - a.x, z = b.z - a.z, l2 = x * x + z * z, c = (x * (b.vx - a.vx) + z * (b.vz - a.vz)) / l2, fa = lightOf(a) / (lightOf(a) + lightOf(b)); most = Math.max(most, Math.abs(c) * Math.sqrt(l2));
-        a.vx += c * fa * x; a.vz += c * fa * z; b.vx -= c * (1 - fa) * x; b.vz -= c * (1 - fa) * z; for (const [k, p] of [[i, a], [j, b]]) if (M[k].ph !== 'slide') { p.wx = p.vz / p.r; p.wz = -p.vx / p.r; } } if (most < 1e-2 * EPS) break; }
+    // on plain numbers (FHP): each ball's going in V; of a contact its line, its length squared, the first's share and the length (a cushion's: its line, and a length of 0)
+    const nh = H.length, at = new Map(), V = room(0, 4 * nh), K = room(1, 5 * nh), I = roomI(2 * nh), put = (i, b) => { let k = at.get(i); if (k === undefined) { at.set(i, k = 2 * at.size); V[k] = b.vx; V[k + 1] = b.vz; } return k; };
+    H.forEach(({ i, j, a, b, n, p, c }, m) => { const o = 5 * m; I[2 * m] = put(i, a); if (!b) { let u = n; if (!p) { const ex = c[0] - a.x, ez = c[1] - a.z, l = Math.hypot(ex, ez); u = [ex / l, ez / l]; } K[o] = u[0]; K[o + 1] = u[1]; K[o + 4] = 0; return; }
+        const x = b.x - a.x, z = b.z - a.z, l2 = x * x + z * z; I[2 * m + 1] = put(j, b); K[o] = x; K[o + 1] = z; K[o + 2] = l2; K[o + 3] = lightOf(a) / (lightOf(a) + lightOf(b)); K[o + 4] = Math.sqrt(l2); });
+    for (let q = 0; q < 500; q++) { let most = 0;
+        for (let m = 0; m < nh; m++) { const o = 5 * m, a = I[2 * m], x = K[o], z = K[o + 1], l = K[o + 4];
+            if (l === 0) { const v = V[a] * x + V[a + 1] * z; if (v > most) most = v; else if (-v > most) most = -v; V[a] -= v * x; V[a + 1] -= v * z; continue; }
+            const b = I[2 * m + 1], c = (x * (V[b] - V[a]) + z * (V[b + 1] - V[a + 1])) / K[o + 2], fa = K[o + 3], w = Math.abs(c) * l; if (w > most) most = w;
+            const ca = c * fa, cb = c * (1 - fa); V[a] += ca * x; V[a + 1] += ca * z; V[b] -= cb * x; V[b + 1] -= cb * z; }
+        if (most < 1e-2 * EPS) break; }
+    for (const { i, j, a, b } of H) for (const [k, p] of b ? [[i, a], [j, b]] : [[i, a]]) { const u = at.get(k); p.vx = V[u]; p.vz = V[u + 1]; if (M[k].ph !== 'slide') { p.wx = p.vz / p.r; p.wz = -p.vx / p.r; } }
 }
 function simulateEvents(B0, ang, power, w, vy) {
     const B = B0.map(b => ({ y: 0, vy: 0, wx: 0, wy: 0, wz: 0, ...b })), n = B.length, cue = B.find(b => b.cue && !b.sunk);
@@ -741,9 +782,9 @@ function simulateEvents(B0, ang, power, w, vy) {
     let since = null;
     while (t < tEnd && events < EV_MAX) {
         if (sloped()) for (const b of B) if (!b.sunk && !airborne(b) && Math.hypot(b.vx, b.vz) <= EPS && Math.hypot(...slipOf(b)) <= EPS) b.vx = b.vz = b.wx = b.wz = 0;   // a going that is none: a heap held to 10⁻¹⁴ is at rest
-        const M = B.map(motionOf);
+        const M = B.map(sloped() ? phaseOf : motionOf), K = holdOf(B, M, pushes);
+        if (sloped()) for (let i = 0; i < n; i++) if (M[i].bare) M[i] = motionOf(B[i]);
         let Tm = Infinity; for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T);
-        const K = holdOf(B, M, pushes);
         if (K) { if (!over.size && M.every(m => m.ph === 'still' || m.ph === 'none')) break; Tm = RATIO.piece * TU; for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T); }
         for (const o of over.values()) Tm = Math.min(Tm, Math.max(0, o.t - t));
         // a grip as slow as a heap's last creep is sized to end the slip in a piece, so it drags where it should hold, and a ball leaning on another went on at a
@@ -762,6 +803,9 @@ function simulateEvents(B0, ang, power, w, vy) {
                 const c = B[j], mc = M[j]; if (c.sunk) continue;
                 if (K && K.pair.has(i * n + j)) continue;
                 if (!mv && !(mc.ph === 'slide' || mc.ph === 'roll' || mc.ph === 'air')) continue;
+                // too far to meet by then, told first with nothing built: the sums of the sides are no less than the lengths asked below (FHP)
+                const px = c.x - b.x, pz = c.z - b.z, tl = Math.min(tBest + TOL, Tm), far = b.r + c.r + (Math.abs(c.vx - b.vx) + Math.abs(c.vz - b.vz)) * tl + (Math.abs(mc.ax - m.ax) + Math.abs(mc.az - m.az)) * tl * tl + 1e-8 * R;
+                if (px * px + pz * pz > far * far) continue;
                 const P = [c.x - b.x, c.z - b.z], Q = [c.vx - b.vx, c.vz - b.vz], A2 = [(mc.ax - m.ax) / 2, (mc.az - m.az) / 2], rr = b.r + c.r, tm = Math.min(tBest + TOL, Tm);
                 if (Math.hypot(P[0], P[1]) - rr > Math.hypot(Q[0], Q[1]) * tm + Math.hypot(A2[0], A2[1]) * tm * tm + 1e-9 * R) continue;
                 const poly = quart(P, Q, A2, rr);
