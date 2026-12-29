@@ -706,7 +706,9 @@ plan that could fail C4.47 as R1945 says it: the q-state clock model, whose q ev
 = √(8πJ_R/T), one over the spread, where the hypothesis, its σ declared beforehand as the spread, gives one over its
 root. Run 1 checks the law of 1977 from its sources; run 2 (`runs/nfc/clock.py`, not yet written) makes the magnets and
 measures the border and the spread. The crystal hands q, so it tests the number and never that physical space finds K.
-Waiting on Tom; no R number.
+Run 29 Dec 2026: run 1 held, from summaries (η = 4/q², Tomita and Okabe); run 2,
+`runs/nfc/clock.py` scored by `score.py`, not told by its own rule, the halves apart on three q; `reading.py`, written
+after, puts the border at q·s* ≈ 3.5, the hypothesis's count 3 to 6 times too small. No R number.
 
 *`plans/k-layout.md` and `runs/k-layout/check.py`, which count follows from the noise (28 Dec 2026; Tom, of R1940: "look
 for data"; "plan the check"):* on the two Fermi GBM hours KMS read, the share of a bin's photons in its second half, and
