@@ -1612,6 +1612,11 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*`plans/cauchy-searches.md` (29 Dec 2026, Tom, asked whether to fix the wording and move the searches: "yes").* The five
+searches of 10 and 11 December that stood in *Reads and Writes in Physics* §13.4, word for word, with the references only
+they used; the paper keeps what they found and did not find. In the same pass seven faults of wording against later rulings
+were put right there (R1821, R1877, R1945, R1954, R1955, R1964; the pool engine's events), §9.3 now "Slots laid on a read".
+
 *The physics paper's §10 repaired (28 Dec 2026, Tom, asked whether to make the 50 repairs: "yes, make the 50 repairs to
 section 10").* `papers/reads-and-writes-physics.md`: all 50, under four headings, 10.1 to 10.4. The plans of VSK and
 HAF have a dated note each. From §11 the paper is still to be read.

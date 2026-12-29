@@ -3216,3 +3216,12 @@ Sackur–Tetrode constants, and because most of the 2π's go with the choice of 
 *29 December 2026: K is the write's here too (Tom: "yes, fix the leftovers and add the note to section 3"; R1955,
 R1958). §1, §2 and §13 no longer have a read holding K places, and §1 says that physical space does not set K. §13 had
 one read leaving one bit whatever K; it is log₂ K bits, one at K = 2 (R1821). No new ruling.*
+
+*29 December 2026: the paper read whole against the later rulings, and seven faults put right (Tom, asked whether to
+fix them and to move the searches out: "yes"). (1) K places are laid by a write, on the weight, in §2, §6.4, §9.3,
+§9.4 and §13; §9.3 is "Slots laid on a read" (R1955, R1965). (2) One bit a read is said of K = 2 only (R1821). (3) A
+relation space is a relation pair's, not two points' (R1954). (4) π comes with a total however it is had (R1964). (5)
+§13.5 no longer has a tick among the cycle's claims (R1877). (6) §13.5 says what K a thing has by the fisheye next to
+home and the paint's threshold, with the noise hypothesis named as one (R1870, R1876, R1945). (7) §10.1 says that the
+pool engine goes by events now. The five searches of §13.4 are in `plans/cauchy-searches.md` word for word, and what
+they found and did not find is told in their place. No figure and no verdict is changed, and no ruling is made.*
