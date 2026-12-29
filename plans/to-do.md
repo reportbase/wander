@@ -61,10 +61,11 @@ commit a paper or a book scan; give the file to a session instead.
 
 ## Papers and pages to get
 
-- [ ] **Gao et al. 2026**, "Six-state clock physics in an atomically thin antiferromagnet", *Nature Materials* 25,
+- [x] **Gao et al. 2026**, "Six-state clock physics in an atomically thin antiferromagnet", *Nature Materials* 25,
   1361–1369 (doi 10.1038/s41563-026-02516-7). Behind a login, no preprint found. The one lead left for a measured test
   of the noise hypothesis: does its polarimetry give the spread of the spin direction near the lower of its two heats
-  without a model (`plans/nfm-plan.md`, run 1)?
+  without a model (`plans/nfm-plan.md`, run 1)? Done 29 December 2026: Tom gave the article. It measures the two heats
+  and no spread of the direction, so the lead is closed; its supplementary information was not checked.
 - [ ] **Früh and Read 1997**, "Wave interactions and the transition to chaos of baroclinic waves in a thermally driven
   rotating annulus", *Phil. Trans. R. Soc. A* 355, 101–153. It has a ring that switches by itself
   between two counts (`plans/baf-plan.md`).
