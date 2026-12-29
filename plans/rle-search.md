@@ -36,7 +36,7 @@ cushions kept as relations only, nor one for a game. That is what is left to cla
 
 ## How it was looked for
 
-Seventeen web searches, among them relational and shape dynamics with code, distances as the only variables, Lagrange's reduction,
+Eighteen web searches, among them relational and shape dynamics with code, distances as the only variables, Lagrange's reduction,
 regularization by pairs, hard spheres and billiards told relationally, engines storing pairs only, pool simulators without
 units, and learnt simulators. Eight papers were opened in part, by searching their text: arXiv 0706.3934, 0809.1168, 1302.0912,
 1310.5167, 1409.0917, 2002.09405, 2410.14737, and Mikkola's history of regularisation (doi:10.1017/S1743921308015639). Lagrange, Albouy and
