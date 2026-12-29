@@ -33,7 +33,7 @@ they are in a row.
 | --- | --- | --- | --- | --- |
 | A stiff layer that breaks in half | yes | yes | yes, just | no: it only gets shorter |
 | A ball on a hilltop | yes, one of many | no: it lies in a hollow, not on a ridge | no | no: it falls once |
-| A marble in a grooved card, on an elastic | yes, the next one | yes | no: the grooves stay as they are | yes, no closer than a groove |
+| A marble in a grooved card, on an elastic | yes, the next one | yes, though a whole groove on and not at a middle | yes, just: both are one groove, always the same | yes, no closer than a groove |
 | Ripples in sand | no: nothing is chosen | no | as wide as a part of a step, the wave's | no |
 | A compass that sticks | no: it comes round by degrees | yes, where it stops is home | no | yes, once it is far enough off |
 | A stack that leans | no | yes, and its step grows | no places | yes, if something tells it the side |
@@ -51,14 +51,15 @@ there is one in parts.
 Look at the grooved card and the sand. They miss opposite things.
 
 The marble keeps a place as cleanly as you could wish. It sits in its groove while the hand goes on, and then it is in
-the next one, and the list of where it has been is the same however fast the hand went. What it has not got is places of
-the right size. The grooves were cut before it came.
+the next one, and the list of where it has been is the same however fast the hand went. Its step is one groove and its
+places are one groove, so there too it does as the rule asks. What it has not got is places that change. The grooves
+were cut before it came.
 
 The sand makes places of the right size and does nothing else. Halve the stroke of the water and each hollow is cut in
 two. What it has not got is a stroke that has to do with anything kept. The wave makes that.
 
-So put the marble in the sand. Let it go from hollow to hollow after the hand, and let each of its goings be the stroke
-that sets the hollows. One keeps the place, the other sets the size.
+So put the marble in the sand. Let it go to the hollow next door after the hand, to the middle of it as the rule has it,
+and let each of its goings be the stroke that sets the hollows. One keeps the place, the other sets the size.
 
 I tried it, on a made-up thing that moves by chance, and it is lost. After a few thousand moves home is some fifty
 moves' worth off, and going farther all the time, with hollows too narrow to measure.
@@ -68,13 +69,14 @@ moves' worth off, and going farther all the time, with hollows too narrow to mea
 The marble goes to the hollow next door. Going there from the edge between two, to the middle of one, is a step of half
 a hollow. So the next hollows are half as wide. The step after is half of that.
 
-You may say that the marble goes from the middle of one hollow to the middle of the next, which is a whole hollow and
-not a half. Then the next hollows are as wide as the last, or by sand's own part of a stroke a good deal less. They
-still never come out wider.
+You may say that a marble in a groove goes from the middle of one to the middle of the next, a whole hollow and not a
+half. That is so, and then with hollows as wide as the step nothing changes, neither narrower nor wider. It follows as
+it did in its card, no closer than a groove, and the sand has done nothing for it. With sand's own part of a stroke the
+hollows narrow again. Either way they never come out wider.
 
-That is the whole trouble. Where the thing moves off, home should take longer steps, and for that it needs wider hollows, and
-for those it needs a longer step. It has no way to begin. The one thing the marble did so well, going to the next place
-and never missing one out, is what stops the sand from ever making a wider one.
+That is the whole trouble. Where the thing moves off, home should take longer steps, and for that it needs wider
+hollows, and for those it needs a longer step. It has no way to begin. The one thing the marble did so well, going to
+the next place and never missing one out, is what stops the sand from ever making a wider one.
 
 And now the layer is not so different from it. A piece has two halves, one on each side of the middle. There is no third
 piece farther off for the grain to be found in. That is why the layer closes in so neatly, and it is why it cannot
