@@ -7162,9 +7162,14 @@ relation's sign as well, R1798.) §5a's beam made top-heavy is the case of two, 
 
 But it has to be set on the ridge more finely than the push is strong. Set off by as much as the push would move it, any
 way round, it goes right three times in four with two hollows, where chance gives one in two, and once in four with
-eight, where chance gives one in eight (exact, for a top that is round; `runs/section-15a-cold/check.py`). And the push
-has to be more than the knocks: it always falls some way, so a whole bit is always kept, and it need not be the thing's.
-*A ball on a hilltop* (`on-a-hilltop.html`) shows both, with a wind for the push.
+eight, where chance gives one in eight (exact, for a top that is round; `runs/section-15a-cold/check.py`). A tenth as
+far off, it goes right 98 times in a hundred with two hollows, 96 with four and 92 with eight, and ten times as far off
+hardly more often than by chance. And the push has to be more than the knocks: it always falls some way, so a whole bit
+is always kept, and it need not be the thing's. Knocked by as much as it is pushed, it goes right 73 times in a hundred
+with two hollows, 52 with four and 31 with eight (computed, for a round top, `runs/ridge/miss.py`). And nothing in what
+is kept says whether it is the right one: the ball lies in the wrong hollow just as it would in the thing's own. Only
+something beside it can tell, such as another read. *A ball on a hilltop* (`on-a-hilltop.html`) shows both, with a wind
+for the push.
 
 For another act a ridge must stand where it came to rest, as where a valley's floor forks; lifted back to the first
 ridge it has lost the place. And the push goes as what is left over, about half as much at each fork in two. On the
@@ -7371,12 +7376,19 @@ at each passage, leaving q of it. Then the body goes out q² as far after each, 
 (exact), and it closes in on a sheet at rest. A sheet that goes on evenly is the same as one at rest, since what is
 taken is of the speed against the sheet (exact).
 
-*How well it follows* a sheet that moves by chance, σ being counted in the way the body goes in one read from rest.
-With half its speed taken at a passage it is off before a read by 1.4 σ at a σ of 1, 2.2 at 4, 3.8 at 16 and 6.6 at
-64, where the contacts of "A step that grows" give 2.4, 1.9, 2.1 and 2.9 (computed). So it does better for small moves
-and worse for wide ones, and the more is taken at a passage the better. Both have a size. In T reads either home can
-go about T², and the thing wanders about σ√T, so the two meet at a T of about σ to the ⅔, and home is off by about the
-third root of σ, in σ (argued). The runs come near that far out.
+*How well it follows* a sheet that moves by chance, σ being counted in the way the body goes in one read from rest. Let
+each move be made in one jump between two reads. With half its speed taken at a passage it is off before a read by 1.4 σ
+at a σ of 1, 2.2 at 4, 3.8 at 16 and 6.6 at 64, where the contacts of "A step that grows" give 2.4, 1.9, 2.1 and 2.9
+(computed). So it does better for small moves and worse for wide ones, and the more is taken at a passage the better.
+Both have a size. In T reads either home can go about T², and the thing wanders about σ√T, so the two meet at a T of
+about σ to the ⅔, and home is off by about the third root of σ, in σ (argued). The runs come near that far out.
+
+*A move drawn out is easier to follow*, up to a point. Let the sheet be where it was at every read, and go from the one
+place to the next evenly instead of in a jump. What is taken is of the speed against the sheet, so it now carries the
+body along. With half taken the body is off by 0.6, 1.2, 2.1 and about 5.6 σ, at a σ of 1, 4, 16 and 64, where the jumps
+give 1.4, 2.2, 3.8 and 6.6. But the more is taken the better holds no longer. With all of it taken the body is off by
+0.6 σ at a σ of 1, and by 2.4, 11 and 46 at the others, far worse than for jumps. It leaves each passage with the
+sheet's own speed, and by the next read the sheet has another (argued; the figures computed, `runs/two-parts/drawn.py`).
 
 *In the world* a star or a black hole that goes round a great mass on a tilted path, through a disc of gas twice a
 round, is nearly this. By theory the gas takes a share of its speed against the gas, near enough the same share each
