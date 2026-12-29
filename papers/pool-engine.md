@@ -271,7 +271,9 @@ The throw is Alciatore's fit to his own measurements, so agreement with those wo
 - A cushion that gives back less at speed, which would bring in a number with a speed in it: by §7 it has to be told
   against √(R·G), or against the cushion's own stuff.
 - Three balls touching at once, which the engine takes in an order. The laws put in do not say what happens.
-- Whether an engine of relations only has been written before. That was not searched for.
+- How new the engine of §9 is. Leaving out place, turn and size is old, and has been computed for a few points pulling on
+  each other. An engine of that kind for things that touch was not found, on a search that was not deep
+  (`plans/rle-search.md`).
 
 ## Where it is kept
 
