@@ -1937,12 +1937,13 @@ pointers and no K, only the density (R1955). Joined, the ring has no first place
 continuity it has; the continuum is the relation space's, the map's and the paint's (R1707). The map is the one on
 which such a ring lies evenly, each slot the last one turned (R1706).
 
-**The read by itself.** The whole of a read can be put as two facts and a capacity, with nothing said of what is read
-(R1751). *It is densest at its centre*: with a side either way, the density per unit of s is greatest there. *It is read
-evenly*: every slot holds the same share, and any place could have been the centre, the read looking the same from
-there. The two seem to pull against each other. For the Cauchy they are one fact seen two ways; for other laws they come
-apart ("What breaks with what", below). Density times width is the same for every slot, so the slots are narrow near the
-centre and wide far out; and the peak is no mark on a place, since every place has it when it is the centre.
+**The read by itself.** The whole of a read can be put as two facts, and a capacity for the write that lays slots on
+it (R1955), with nothing said of what is read (R1751). *It is densest at its centre*: with a side either way, the
+density per unit of s is greatest there. *It is read evenly*: every slot holds the same share, and any place could
+have been the centre, the read looking the same from there. The two seem to pull against each other. For the Cauchy
+they are one fact seen two ways; for other laws they come apart ("What breaks with what", below). Density times width
+is the same for every slot, so the slots are narrow near the centre and wide far out; and the peak is no mark on a
+place, since every place has it when it is the centre.
 
 Every place is one whole, a + b = 1. No place has more in it than another; what differs from place to place is only
 the ratio of a to b, and that ratio is which place it is. So the peak can't come from the places. It is the read's,
@@ -2067,8 +2068,8 @@ something, and equal shares are laid about a unit, so many of them. The pattern 
 each implying the other (R1645). The package is the reading of classical quantization.
 
 Capacity alone does not say which map, since any density can be cut into K equal shares. With a third possible the K
-places of every read have the Cauchy at any one K (§2; R1830, R1850). A pair with no third has it where, at every K, K
-steps that recombine a and b change nothing but the names (above). Or it has it by the cycle repeating with §5's
+places laid on every read have the Cauchy at any one K (§2; R1830, R1850). A pair with no third has it where, at every
+K, K steps that recombine a and b change nothing but the names (above). Or it has it by the cycle repeating with §5's
 handover, the kept slot laid over the whole again, the Cauchy being the one map the same after it (§5; CBU; Chin, Jung
 and Markowsky 2019). That handover is the turn's own: each law between has another, which leaves that law as it was
 ("What α is", above). So this is §2's premise stated as the cycle's.
@@ -2128,7 +2129,7 @@ same at every N from 100 to 10¹⁵ and without end (`ring.html`).
 are the same. What changes is what can land in them. A and B that come in n whole parts between them stand in n + 1
 ways and no more. Three parts can land in 4 of the slots at K = 8, seven in 6, and from 11 parts on in all 8 (counted,
 `runs/no-count/check.py`). Two continuous streams can land in every slot at every K. So a stream in many parts is, to
-a read of few slots, like a continuous one, and this too asks only how n stands to K. That the streams are continuous
+a write of few slots, like a continuous one, and this too asks only how n stands to K. That the streams are continuous
 is the paint's, and is put in, not shown. That the relation space has no gap is its own, whatever is laid on it (§2).
 And being continuous takes away the count, not the amount: a stream with no N in it can still be so many litres. That
 neither a nor b has a size comes from elsewhere, neither being preferred (§2; R1843).
@@ -2253,20 +2254,20 @@ kinds, and that a step which comes home is a turn, are classical; the use made o
 **Checked** (`runs/read-alone/joined.py`): in fractions for N = 3 to 120, and by going on from four edges for N = 4 to
 200, 997 and 1000 (`four-edges.html` shows it).
 
-**Four edges tell where the vantage stands.** Two places side by side on a line look alike only from where the distances
-to their two outer edges are as the two widths, and those places make a circle (Apollonius's). Three places in a row
-give two such circles. For the edges of a ring the two cross, once on each side of the line, and from either crossing
-every later step looks the same. So four edges held on the line, kept places and so a record's, tell the vantage's place
-with K: the spot on the line straight ahead of it, and how far off the line it stands, all but which side it is on. Even
-steps have two straight lines in place of the circles, which never cross, and doublings have one circle inside the
-other. So what never comes home has no place off the line from which its steps look alike. A read is one act and never
-names its edges (R1643, R1796); the edges are a record's, and so is what they tell. Three things are not told. The spot
-straight ahead is the line's and not the read's home, since any place can be home. The distance comes in the widths on
-the line, and is a length only where the line is measured, so nothing is sized by it (R1674). And the place goes with
-the line, as K does not: the same four in a picture of the line tell the same K and another vantage. It is told as well
-as K is and no better: the vantage is out by the share of its distance off the line that K is out by of itself. The
-circles are classical; that four kept edges give a read's vantage and its K together was not found in two searches.
-**Checked** (`runs/read-alone/stands.py`): in fractions, on 3,000 vantages and lines got by chance.
+**Four edges tell where the vantage stands.** Two places side by side on a line look alike only from where the
+distances to their two outer edges are as the two widths, and those places make a circle (Apollonius's). Three places
+in a row give two such circles. For the edges of a ring the two cross, once on each side of the line, and from either
+crossing every later step looks the same. So four edges held on the line, kept places and so a record's, tell the
+vantage's place with K: the spot on the line straight ahead of it, and how far off the line it stands, all but which
+side it is on. Even steps have two straight lines in place of the circles, which never cross, and doublings have one
+circle inside the other. So what never comes home has no place off the line from which its steps look alike. A read is
+one act and never names its edges (R1643, R1796); the edges are a record's, and so is what they tell. Three things are
+not told. The spot straight ahead is the line's and not the read's home, since any place can be home. The distance
+comes in the widths on the line, and is a length only where the line is measured, so nothing is sized by it (R1674).
+And the place goes with the line, as K does not: the same four in a picture of the line tell the same K and another
+vantage. It is told as well as K is and no better: the vantage is out by the share of its distance off the line that K
+is out by of itself. The circles are classical; that four kept edges give the vantage and the K together was not found
+in two searches. **Checked** (`runs/read-alone/stands.py`): in fractions, on 3,000 vantages and lines got by chance.
 
 **Equal slots carry the most.** Slots with equal shares of the paint carry the most bits, the quantile quantizer's
 classical result. The stage's slots have equal shares of the stage, so they carry the most only as far as the paint
@@ -2451,8 +2452,8 @@ up is the address, its write the record of its moves (`runs/rtm/rtm.py`; on the 
 
 **Three kinds of synthesis.** A write: one slot kept of K, a place among K slots, with no total. Parallax or a carried
 link: a scale, in thumbs. The dual vantage: every read joined into one figure with B = A declared, the whole, π at the
-declaration (§6). And apart from these, another way to the whole: the record of many writes, counted (R1667, R1814). One
-read is no synthesis, though at K slots it leaves the same write as the first kind (R1821).
+declaration (§6). And apart from these, another way to the whole: the record of many writes, counted (R1667, R1814).
+One read is no synthesis, though one write of K slots laid on it is the same write as the first kind (R1821, R1955).
 
 **Parallax compares pointers.** Two rings laid from pivots a link apart give a thing's place in thumbs from its two
 places on the rings and the link. The pointers are compared, this one with that one, and none is followed: nothing is
@@ -2705,18 +2706,18 @@ reads nothing is laid out (R1620). And classical arithmetic gets the same ratios
 from another, so this is a difference in what is needed and what is kept, and not in a number (`runs/rebuilt/check.py`).
 
 *The buttons' heights* (R1941; Tom: "in our toolbars, the button widths are the same, and around 40 buttons, the fish
-eye distortion is to small to notice."; "to be accurate, the toolbar buttons would need to vary in height not width. but
-we clip the buttons height to equal it's width, but this is just a physical space concern."; asked whether to rule and
-record it with the figure: "rule and record, add the figure"). The read's boxes are all one width and differ in height:
-each holds 1/K of the weight, and drawn as tall as the span of slopes it holds, home's the unit, it grows nearly as 1 +
-t², t the slope at its middle (`runs/button-heights/check.py`, checked against the page's own edges). On a bar of 41 the
-button next to home is 1.006 as tall as home's, the one half way out 1.9, the one three quarters out 6.0 and the last
-before the end 85; the end buttons hold everything out to the horizon and have no top. A toolbar that draws them square
-has clipped them. The clipping is physical space's, the write's display, and it hides the swelling: next to home it is
-too small to notice from a few dozen buttons on, and toward the horizon no count makes it small (R1870).
-`two-toolbars.html` draws the same buttons unclipped under the bar. These boxes are equal in the read, each 1/K of the
-weight; the box figures of "Relation space is the read, physical space the write" are for boxes equal in the ratio, a
-different layout. Never say the clipped buttons are the read.
+eye distortion is to small to notice."; "to be accurate, the toolbar buttons would need to vary in height not width.
+but we clip the buttons height to equal it's width, but this is just a physical space concern."; asked whether to rule
+and record it with the figure: "rule and record, add the figure"). The read's boxes are all one width and differ in
+height: each holds 1/K of the weight, and drawn as tall as the span of slopes it holds, home's the unit, it grows
+nearly as 1 + t², t the slope at its middle (`runs/button-heights/check.py`, checked against the page's own edges). On
+a bar of 41 the button next to home is 1.006 as tall as home's, the one half way out 1.9, the one three quarters out
+6.0 and the last before the end 85; the end buttons hold everything out to the horizon and have no top. A toolbar that
+draws them square has clipped them. The clipping is physical space's, the write's display, and it hides the swelling:
+next to home it is too small to notice from a few dozen buttons on, and toward the horizon no count makes it small
+(R1870). `two-toolbars.html` draws the same buttons unclipped under the bar. These boxes are equal in the read's
+weight, each 1/K of it; the box figures of "Relation space is the read, physical space the write" are for boxes equal
+in the ratio, a different layout. Never say the clipped buttons are the read.
 
 *The toolbar as a picture of the cycle* (R1942; Tom: "the hypothesis is that our tool bar is a metaphor for the read
 write cycle. notice that the height is allowed to grow to match the relation space curve, but the width is fixed. the
@@ -3001,10 +3002,12 @@ hollows, at one setting, goes on by one when the thing has gone a place, with K 
 thing with no place of the K kept, and a ridge keeps one, once (R1833, R1835). Other cases each have a part of what
 would make the next places, or home's next step, as large as they should be (R1855, R1858, R1859, R1861, R1865).
 
-Three things hold of all these passages and are not said again in each. The streams their figures were worked on were
-made for them, and are no evidence about the world. And there is no new number (R1698). And a letter holds only for the
-passage that says what it is: s is home's step in most of them and b/a in the rest, and σ, r, e, w and q each stand for
-more than one thing in the section.
+Four things hold of all these passages and are not said again in each. A read here is the act done from physical
+space, and a write is laid on it. So where a read is said to have places so wide, to leave or bring a bit, or to tell
+something, the places, the bits and what is kept are the write's, and the read itself has only the density (R1955,
+R1957, R1958). The streams their figures were worked on were made for them, and are no evidence about the world. And
+there is no new number (R1698). And a letter holds only for the passage that says what it is: s is home's step in most
+of them and b/a in the rest, and σ, r, e, w and q each stand for more than one thing in the section.
 
 **A bit and its relation space imply each other.** A write leaves which place was kept, a bit at K = 2, and the next
 read is taken from it (R1831). A bit's two values, named, are two ends, and every way those relate is a relation space
@@ -3351,10 +3354,10 @@ home, so any rule for K can be said in its words; what is found is what it may b
 searched for (`runs/k-two-ways/check.py`; `plans/k-two-ways.md`). `fisheye.html` shows it for a thing that holds
 still: held against home's last step K doubles at each read, and held against a share that stays put K stops.
 
-**A most to K** (R1862, R1810). Say K can grow no further than some most. The places of a read are alike right round,
-so none is missing and the thing is never out of reach. All that a most does is stop the places from narrowing, at w =
-π/K for the most K. But the clause is lost there. Home is an edge, so its step is half a place at the least, and a
-step of w/2 asks for places no wider than w/2, and there are none.
+**A most to K** (R1862, R1810). Say K can grow no further than some most. The places laid on a read are alike right
+round, so none is missing and the thing is never out of reach. All that a most does is stop the places from narrowing,
+at w = π/K for the most K. But the clause is lost there. Home is an edge, so its step is half a place at the least,
+and a step of w/2 asks for places no wider than w/2, and there are none.
 
 *A thing that holds still* is then never closed in on past half a place. Home goes to and fro across it by w/2 without
 end, and all the kept places together leave it a width of w/2 however many reads there are (exact). The loss stops at
@@ -3774,10 +3777,11 @@ fourteen web searches, nor by its name in four papers of Lindstrom's; it is his 
 
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
 between any two members, the density over it, the nexus their equal share; written, the record keeps one of the two, 0
-or 1, and, by the handover, the old nexus becomes an end of the next read. Bits are read over a continuum and written as
-a choice, the continuum being the relation space's and its map's and the read a ring of K places (R1707). A bit is the
-record's and not the read's (R1644). By this handover, among laws with a density, only the Cauchy gives the next read
-the same structure again (CBU); two buckets have a handover of their own that keeps them.
+or 1, and, by the handover, the old nexus becomes an end of the next read. Bits are read over a continuum and written
+as a choice, the continuum being the relation space's and its map's, and the ring of K places the write's, laid on the
+read (R1707, R1955). A bit is the record's and not the read's (R1644). By this handover, among laws with a density,
+only the Cauchy gives the next read the same structure again (CBU); two buckets have a handover of their own that
+keeps them.
 
 **The read's frame needs no angle.** A bit is two poles and the relation space between them: its frame is the chord, the
 weight da/(a² + b²), the nexus the chord's midpoint, the exchange s ↔ 1/s, with no plane, right angle or arc (R1646).
@@ -3791,12 +3795,12 @@ kind of posit ("What no range costs", above). Of the four laws tried so, the Cau
 **The ends and infinity.** With home written as 0, the ratio's chart gives home the greatest density and the horizon
 none, and by the handover, at K = 2, a write's old nexus lands on one of the two, on the horizon when the half next to
 home is kept and on home when the other is (R1882). Which end is home comes with the orientation, the direction a read
-faces, and no chart chooses it (R1880, R1744). A chart chooses only which end is written as 0. In the ratio's chart the
-density is greatest there, and that does not make it home: on the chord the two ends weigh the same, 1 each, and the
-nexus 2. The exchange, taken as another way to write the two ends, moves no home. Taken as a move of the places it is a
-mirror (R1897; "The orientation is carried, never made", below). The relation space prefers neither end (R1739). Through
-the pair a read of capacity K meets infinity, the last slot's far edge, reached in K equal steps and met again every
-cycle (R1648).
+faces, and no chart chooses it (R1880, R1744). A chart chooses only which end is written as 0. In the ratio's chart
+the density is greatest there, and that does not make it home: on the chord the two ends weigh the same, 1 each, and
+the nexus 2. The exchange, taken as another way to write the two ends, moves no home. Taken as a move of the places it
+is a mirror (R1897; "The orientation is carried, never made", below). The relation space prefers neither end (R1739).
+Through the pair a write of capacity K meets infinity, the last slot's far edge, reached in K equal steps and met
+again every cycle (R1648).
 
 **The handover.** After a write keeps a half, that half is laid over the whole relation space again, a stretch and one
 of the three ways on (R1831, R1896). The focused half, from home to the nexus, is laid by s ↦ 2s/(1 − s²): home stays
@@ -4214,8 +4218,8 @@ marked for what it stands on.
   divisibility, the primes, the common measure and a number's digits.
 - **The map.** K equal shares need a map, and the Cauchy comes with the ring and its steps, neither made by the other,
   and stands with no K laid on it as well (R1965; §3, "The Cauchy is the read's mechanism, said as a weight"; R1878).
-  With a third possible the K places of every read have it at any one K; a pair with no third has it at every K, or by
-  the cycle repeating with the handover (§2; R1686, R1702, R1830, R1850).
+  With a third possible the K places laid on every read have it at any one K; a pair with no third has it at every K,
+  or by the cycle repeating with the handover (§2; R1686, R1702, R1830, R1850).
 
 So the Cauchy comes with a premise about a vantage and the two things named next, and the arithmetic of whole numbers
 uses nothing more, *again* being already in the saying of them (R1716, R1834). The order is the reverse of the
@@ -5218,10 +5222,10 @@ the half and the thirds are needed for an even spread and are not enough. The do
 whole.
 
 **The wedge is the dual vantage's; one vantage has the hemisphere's density.** The hemisphere is four wedges, one with
-no leg turned round and one for each leg turned against the other two, and with three members it takes the four for a
-read's K places to be alike (§2, "Which side each stands on"; R1827). The wedge with its faces and edges is drawn whole
-from outside. One vantage has, in its reads taken together, the density over every direction in front out to the
-horizon, densest where it points; pointed down the diagonal [1 : 1 : 1], every pair is at its corner.
+no leg turned round and one for each leg turned against the other two, and with three members it takes the four for
+the K places laid on a read to be alike (§2, "Which side each stands on"; R1827). The wedge with its faces and edges
+is drawn whole from outside. One vantage has, in its reads taken together, the density over every direction in front
+out to the horizon, densest where it points; pointed down the diagonal [1 : 1 : 1], every pair is at its corner.
 
 *How this stands to §2* (R1772). From home toward any one place across, a read is one relation with its middle at 1,
 however many facings there are (R1764). In space a whole ring of places lies across from one home, so one vantage has
@@ -5243,11 +5247,12 @@ by how far out from its foot, half are within √3 heights. They are the same ma
 be far along the other. Turn it evenly and tip it evenly instead, which is the reads averaged, and half are within 1
 out, but along any line half are then within 0.55, and no line has the Cauchy.
 
-*One K, and a ring of reads.* One act is one read, and that read has all of K (R1780). K is not divided among a
-vantage's reads: they are taken in turn, an act each. A vantage has one capacity, and K slots for each of endlessly many
-reads would be no finite capacity. One read uses all of K and has nothing over: its K slots, with the third share left
-free, are K slices round the axis, each 1/K of the weight, and together they are every direction the wedge holds. K
-joined places, each the last one turned, go round one axis, so a ring of K is always one read's.
+*One K, and a ring of reads.* One act is one read, and the write on it has all of K (R1780, R1955). K is not divided
+among a vantage's reads: they are taken in turn, an act each. A vantage has one capacity, and K slots for each of
+endlessly many reads would be no finite capacity. The write on one read uses all of K and has nothing over: its K
+slots, with the third share left free, are K slices round the axis, each 1/K of the weight, and together they are
+every direction the wedge holds. K joined places, each the last one turned, go round one axis, so a ring of K is
+always one read's.
 
 Were K divided, K₁ slots toward b and K₁ toward c in one act, it would be two rings, and they would overlap, having home
 in common. Both ratios are nearer than a thumb for a third of the weight, not a quarter, and what is held falls short of
