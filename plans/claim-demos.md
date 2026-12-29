@@ -84,6 +84,7 @@ concepts of the papers."):
 | Ratios of one kind related one after another go to the Cauchy, whatever the kind (§5, C5.81) | `push-by-push.html` | yes: a table with catches; a straight track |
 | Parallax: two reads from the ends of a walk give a distance, best with the walk twice as long as it (§9, C9.2, R1426, R1595) | `tree-sights.html` | yes: the second look from the same spot; the paces not counted; the places close or far apart |
 | A shape is a chain of pivots, kept as each link against the last (§9, C9.4, R1387, R1390) | `round-a-shape.html` | yes: a third corner left out; the turns alone; one corner misread |
+| The thumb's value goes in by one multiplication and comes out by one division, clean only where one value is given to both (§1, C4.60, R1963) | `enlarged.html` | yes: a value for each; a thing known to be round puts it right |
 | An amount needs a unit carried in, and one bridge puts every length right (§9, "The zero: a unit carried in", C9.6; §6, R1613, R1766, R1768) | `coin-photo.html` | yes: no coin, and a size declared; the coin held nearer the camera |
 | Point and band are one thing, told by the wait against how many failures must come together (§4, C4.21, C4.24, R1812) | `two-heaters.html` | yes: a longer wait; fewer looks to fail together; bars so large that no whole count is right |
 | A knock to home and a move of the thing leave one record; a start knocked less than home tells them apart, and none tells whether it has moved itself (§5, C5.62, C5.65, R1868, R1869) | `two-trains.html` | yes: the platform hidden; on wheels; rolling as much as the train is jolted |
@@ -1316,3 +1317,33 @@ from one thumb above, its turn among N equal turns of the half round) and the Ca
 equal places, each edge laid down onto the line by its tangent). The section's heading and its "What it shows" are of
 the figure before the split. Checked: 769 pixels at K = 4, 6 and 16, every slot's edges the bar's own; 600 places at N =
 8, 22 and 10⁶, every item the arctangent's; clicks and arrow keys; light and dark, 1200 and 390 px, with no errors.
+
+## 58. Enlarged, and brought back (`enlarged.html`)
+
+29 December. Tom: "build the next demo". The passage is §1's "The thumb, assigned and unassigned" (C4.60, R1963), with
+§6's "B = A and B*" for what puts it right.
+
+**What it shows.** A picture on a sheet a wide and b high, a + b = 1. Enlarge it by one value for both edges, however
+large, and the enlarged one by itself gives the first shape back, with the value never told: a is h/(h + v). The corner
+runs along one line.
+
+**What goes in.** The visitor's own drawing, the sheet's shape, and the value.
+
+**What is taken away.** The one value. Give a one and b another and the boat comes back tall and thin, or flat. Nothing
+in the enlarged sheet says so, since a sheet may be any shape.
+
+**What puts it right.** The sun, if it is known to be round. It is as wide as it is high on the first sheet alone, so it
+tells V/H, and every case comes back. That is a bridge: something known beforehand, carried in.
+
+**Every case at once.** The value a is given against the value b is given, 1 to 4 by halves, with the shape each gives
+back. The green ones are one line. The wrong ones are alike along every other line from the corner, since only V/H is
+carried.
+
+**What it does not show.** Anything in the relation space being enlarged. The multiplying is done to the sheet and is
+physical space's (R1957). Nor how large the first sheet was: the shape comes back, never the size, and the page draws it
+at the size it knows it had. `coin-photo.html` is the size.
+
+**Checked.** In the page's own code, 4,000 sheets and values: with one value, and with the sun known, a comes back to 1
+in 10¹², and with two the ratio is out by V/H. The corner dragged both ways, a line drawn, the sheet cut again, the
+arrow keys, every button, a square pressed, touch, reduced motion, light and dark, and windows of 320, 390 and 700, with
+no errors and nothing off the side. `npm test` was not run, nor a real phone.
