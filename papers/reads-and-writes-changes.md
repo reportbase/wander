@@ -3284,3 +3284,10 @@ it holds. §2 tells the cycle and the handover. The abstract and §13.4 say when
 they need not (R1710, R1928). §13.5 says that physical space does not set K, where it could be read otherwise. §13.3
 no longer calls the sweep the read's unit, which is the thumb. In §13.4 the octant's node count is told once, and what
 the DHV contributes stands apart from its flaws. No figure, verdict or ruling is changed.*
+
+*29 December 2026, the same day: six faults found by reading §12 against §13, put right (Tom: "yes"). §13 says three
+times that tangent addition is exact on integer turns only while the integers fit the float, which is what SHX's
+killed prediction left. §12.4 no longer says that the textbook has the Cauchy only as a probability law. §12.1 classes
+a duration as §3 does, where it called it open. §12.4's count of tagged passages, 102, is taken out as stale. The sort
+of the constants (CST) is told in §12.4, and only the question it leaves in §12.2. The total in space (OCT) is told in
+full in §12.4 and in short in §13.3. No figure of a run, verdict or ruling is changed.*

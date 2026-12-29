@@ -3503,31 +3503,17 @@ It changes no physics. It sorts, and the sort gives four working rules.
   join: a depth from two standpoints is an extent (a gap in space); which read came first is an order; a rotation left
   by two boosts is a map between the looks, with no gap. None of these is moved by a change of units. What is kept in
   the world of such a joining is a write (R1746): the thing that kept the earlier look and the step taken, where one
-  standpoint moved. The amount, once a unit is carried in, is bookkeeping about it. How a duration from two moments is
-  to be classed is open.
+  standpoint moved. The amount, once a unit is carried in, is bookkeeping about it. A duration from two moments is a
+  count of ticks laid over what was kept (§3). No change of units moves it, but the record gives only the order: that
+  the ticks are even is declared (R1788).
 
 ### 12.2 Open
 
-- **Which of physics' constants belong to a vantage.** Two questions were put to each of the 355 entries of the CODATA
-  2022 list, by a rule and predictions written first (CST, `plans/constants-plan.md`). *Does its number turn on the
-  units?* Of a thing's own, as the electron's mass, there are 170; joins between units, as c, h, k_B and G, 82; agreed
-  amounts, 6; pure numbers, 93. The dual vantage, which gives sizes, needs the first two, and a read of how a and b
-  stand meets neither. That is of the number alone: that there is one top speed is a fact of the world, and no vantage
-  accounts for it. The pure numbers are the same in both vantages, and neither gives them (*Reads and Writes* §14, "One
-  top"; R1451). This sort is dimensional analysis, and classical. e would not go in one place, being a join and the
-  electron's own charge (4 entries). And seven numbers are printed twice, once as an amount in u and once as pure: where
-  the unit is a thing in the world, the amount is a ratio already. *Does it carry a π of a declared whole?* The idea was
-  that a 2π or a 4π marks what the dual vantage declares, the whole round or all the directions. That is broken. Written
-  with h, 67 entries have a π. Two constants have one that is of neither a round nor the directions: the
-  Stefan–Boltzmann constant, a π⁴ from a sum over all frequencies, and the Sackur–Tetrode constant, a bell's. And of the
-  rest most come and go with the writing: with ħ for h, 53 entries lose their π and 55 others gain one. So a 2π mostly
-  tells which of h and ħ was used, and no vantage. PIT had found as much in 39 results: ħ and the 4π's there are
-  conventions, and a bell's √π is no total of the stage's (§12.4). The directions' π does better, in the few entries
-  that have one: the first radiation constant has a π for the half-sphere, and said for one unit of solid angle it has
-  none, as Newton's law has none and Gauss's 4πGM has (R1917). Some completed total can be named behind every π met,
-  which could hardly have failed. Open: whether anything is left for the framing here past the first sort, which it
-  shares with dimensional analysis. An earlier blind test nearby, of whether writing Ω for π/2 helps where a quarter
-  turn is taken, was void by its own condition, and what it gave did not support it (OMP, R917).
+- **Whether the sort of physics' constants leaves anything for the framing.** Its first question is dimensional
+  analysis, and its second, whether a π marks what the dual vantage declares, was answered no (CST, §12.4). Whether
+  anything is left past the first, which the framing shares with dimensional analysis, is open. An earlier blind test
+  nearby, of whether writing Ω for π/2 helps where a quarter turn is taken, was void by its own condition, and what it
+  gave did not support it (OMP, R917).
 - **The duality relation with photons, at unequal shares.** The contrast as sech of the logarithm of the amplitudes'
   ratio, the same at k and 1/k, is in print and holds for neutrons (§8.2). A double slit recorded photon by photon, one
   slit behind an attenuator and the shares measured with the fringe, would try it on light.
@@ -3637,9 +3623,8 @@ None was found (DIF, `plans/dif-plan.md`, the classes and predictions committed 
 this paper had on 9 December 2026, two agents who saw only the passages and the classes put 39 with the textbook's own
 formula, 7 with a reading of the textbook's or the data's numbers and 2 with mathematics. One, the read–write cycle's
 late and aimed reads (§6.4.1), gave numbers that Newton and general relativity do not, and measured orbits killed it;
-what they leave is a limit on any even tick that a law of motion might be given. The paper has 102 such passages now,
-and those added since have not been sorted. None of the five results above is new either: each number was in print
-before its run. [exact: DIF]
+what they leave is a limit on any even tick that a law of motion might be given. The passages added since have not
+been sorted. None of the five results above is new either: each number was in print before its run. [exact: DIF]
 
 *Is its route simpler?* Three of the results above were derived by both routes, the targets, the counting rule and the
 predictions committed before the derivations were written, and every identity checked exactly or to 10⁻¹² (DRV,
@@ -3654,15 +3639,34 @@ law in three roles, is a reading and was not what was counted. [exact: DRV]
 It is the π-free version of geometry, carried into physics by the Cauchy reimagined. A π-free geometry is already in
 print, Wildberger's rational trigonometry (2005), whose spread and cross are a direction's two squared shares (*Reads
 and Writes* §16; R1600); it has no even weight on directions, so it cannot say how an even spread lands. The textbook
-has that weight, the Cauchy, only as a probability law normalized by 1/π and used through its total. The SHV holds it
-as the stage, the heat 1/(1 + s²) with no constant, read whole from one standpoint, and has no π, which comes in only
-with a total, however had (R1964), or a declared V. Since it changes no number, what can be tested is that claim
-itself: that each result holds without π, or takes π from a declaration that can be named (PIT, `plans/pit-plan.md`).
-On the 39 results that are the textbook's by construction, two agents traced every π: 10 results hold none, 10 only
-totals, and no π comes from the geometry or the heat itself; the rest take π from a declared V, nearly always a period
-in radians (14), or a convention, ħ or a rationalized 4π (7). The counts overlap, since a result can hold a declared V
-and a convention both. The prediction that every total is the stage's own was killed: three π are totals of laws laid
-over the stage, the Gaussian's √π in a walker's passage times and the faced law's π (Lambert's, Born's). [exact: PIT]
+has that weight, the Cauchy, most often as a probability law normalized by 1/π, and with its constant left free as the
+measure that the turns keep, Haar's. The SHV's part is the reading: it holds the weight as the stage, the heat 1/(1 +
+s²) with no constant, read whole from one standpoint, and has no π, which comes in only with a total, however had
+(R1964), or a declared V. Since it changes no number, what can be tested is that claim itself: that each result holds
+without π, or takes π from a declaration that can be named (PIT, `plans/pit-plan.md`). On the 39 results that are the
+textbook's by construction, two agents traced every π: 10 results hold none, 10 only totals, and no π comes from the
+geometry or the heat itself; the rest take π from a declared V, nearly always a period in radians (14), or a
+convention, ħ or a rationalized 4π (7). The counts overlap, since a result can hold a declared V and a convention
+both. The prediction that every total is the stage's own was killed: three π are totals of laws laid over the stage,
+the Gaussian's √π in a walker's passage times and the faced law's π (Lambert's, Born's). [exact: PIT]
+
+Physics' constants were sorted the same way. Two questions were put to each of the 355 entries of the CODATA 2022
+list, by a rule and predictions written first (CST, `plans/constants-plan.md`). *Does its number turn on the units?*
+Of a thing's own, as the electron's mass, there are 170; joins between units, as c, h, k_B and G, 82; agreed amounts,
+6; pure numbers, 93. The dual vantage, which gives sizes, needs the first two, and a read of how a and b stand meets
+neither. That is of the number alone: that there is one top speed is a fact of the world, and no vantage accounts for
+it. The pure numbers are the same in both vantages, and neither gives them (*Reads and Writes* §14, "One top"; R1451).
+This sort is dimensional analysis, and classical. e would not go in one place, being a join and the electron's own
+charge (4 entries). And seven numbers are printed twice, once as an amount in u and once as pure: where the unit is a
+thing in the world, the amount is a ratio already. *Does it carry a π of a declared whole?* The idea was that a 2π or
+a 4π marks what the dual vantage declares, the whole round or all the directions. That is broken. Written with h, 67
+entries have a π. Two constants have one that is of neither a round nor the directions: the Stefan–Boltzmann constant,
+a π⁴ from a sum over all frequencies, and the Sackur–Tetrode constant, a bell's. And of the rest most come and go with
+the writing: with ħ for h, 53 entries lose their π and 55 others gain one. So a 2π mostly tells which of h and ħ was
+used, and no vantage. PIT had found as much in its 39 results, above. The directions' π does better, in the few
+entries that have one: the first radiation constant has a π for the half-sphere, and said for one unit of solid angle
+it has none, as Newton's law has none and Gauss's 4πGM has (R1917). Some completed total can be named behind every π
+met, which could hardly have failed. [exact: CST]
 
 The reimagined Cauchy has a proof of its own with no π (R1601; RCP, `plans/rcp-plan.md`). A turn acts on slopes by
 tangent addition, s ↦ (s + a)/(1 − a·s), a rational map; 1/(1 + s²) is unmoved by every such map, as an identity of
@@ -3712,22 +3716,24 @@ angle is 1 radian, whose slope tan 1 = 1.557 misses the median √3 by 10%; its 
 sample's median is algebraic on the sphere, 4/√3 over √n, where the line's carries π; that was found after the run.
 [exact and float: SHS]
 
-The line's chord does not carry over to space as it stands (OCT, `plans/oct-plan.md`, `runs/oct/`). Projected along its
-rays, the simplex Σhᵢ = 1 in d dimensions carries the even weight (Σhᵢ²)^(−d/2) (the classical solid angle of a
+The line's chord does not carry over to space as it stands (OCT, `plans/oct-plan.md`, `runs/oct/`). Projected along
+its rays, the simplex Σhᵢ = 1 in d dimensions carries the even weight (Σhᵢ²)^(−d/2) (the classical solid angle of a
 hyperplane element, p·dA/r^d, p = 1/√d and dA = √d·dh, the √d cancelling; det(x, ∂x/∂h) = ±1 checked for d = 2 … 6):
-rational in even dimensions, a square root in odd ones, physical space among them, dh dv/(h² + v² + v₂²)^(3/2) on h + v
-+ v₂ = 1. A payload of odd degree in the direction u = h/|h| clears the root: the directional element u·dΩ = h dh
+rational in even dimensions, a square root in odd ones, physical space among them, dh dv/(h² + v² + v₂²)^(3/2) on h +
+v + v₂ = 1. A payload of odd degree in the direction u = h/|h| clears the root: the directional element u·dΩ = h dh
 dv/|h|⁴ and the face flux (n·h) dh dv/|h|⁴ are rational on the simplex, the root falling on totals and even payloads.
-That was found and not foretold: an odd payload was predicted to keep the root (killed; §11.3). The root-free chart of
-space is the half-slope's, 4 dt₁ dt₂/(1 + t²)², the hemisphere the unit disk and the equator its median (the half-angle
-sweep); laid by radius and the azimuth's half-slope, the octant's total separates as ∫₀¹ 4r dr/(1 + r²)², exactly 1,
-times the line's total, and Archimedes' axial share, uniform, separates it the same way. So π is paid once in space as
-on the line, at the line's total. To float64 rounding the octant's total took 7 nodes a dimension in spherical
-coordinates (a transcendental call a node), 13 on the half-slope chart and 12 on Archimedes' share (none), 23 on the
-simplex (a root a node; the error falls by 0.178 a node, near the line's chord rate, 0.172). On 4,441 Fermi GBM burst
-directions, equal solid-angle slots laid with no transcendental call (Archimedes' bands and BIT's lay) carried log₂ K to
-4·10⁻⁴ bits, inside the scatter of so many directions (0.0012 bits at four slots), and the simplex's slots cost their
-exact 0.036 to 0.064 bits within 0.008, against the line's chord 0.031. [exact and data: OCT]
+That was found and not foretold: an odd payload was predicted to keep the root (killed; §11.3). The simplex's weight
+is classical; the parity in dimension and in payload degree is the assembly. The root-free chart of space is the
+half-slope's, 4 dt₁ dt₂/(1 + t²)², the hemisphere the unit disk and the equator its median (the half-angle sweep);
+laid by radius and the azimuth's half-slope, the octant's total separates as ∫₀¹ 4r dr/(1 + r²)², exactly 1, times the
+line's total, and Archimedes' axial share, uniform, separates it the same way. So π is paid once in space as on the
+line, at the line's total. To float64 rounding the octant's total took 7 nodes a dimension in spherical coordinates
+(whose integrand, sin θ, is entire; a transcendental call a node), 13 on the half-slope chart and 12 on Archimedes'
+share (none), 23 on the simplex (a root a node; the error falls by 0.178 a node, near the line's chord rate, 0.172).
+On 4,441 Fermi GBM burst directions, equal solid-angle slots laid with no transcendental call (Archimedes' bands and
+BIT's lay) carried log₂ K to 4·10⁻⁴ bits, inside the scatter of so many directions (0.0012 bits at four slots), and
+the simplex's slots cost their exact 0.036 to 0.064 bits within 0.008, against the line's chord 0.031. [exact and
+data: OCT]
 
 ## 13. Where the vantages part [exact, data, simulation]
 
@@ -3804,7 +3810,7 @@ The kinds are §13.1's: N for what each route needs, Q for two questions, # for 
 | A direction's middle on the line | the median, slope 1, fixed by the exchange s ↔ 1/s; no total | the mean angle π/4, a sum normalized; needs π; its slope is 1 | Q, meeting | SHX |
 | The middle on the sphere | the median cap slope √3, algebraic; the mean cosine ½ meets it | the mean polar angle 1 radian, slope tan 1 = 1.557, 10% off | Q | SHS |
 | A share of the sweep or the hemisphere | its heat, the identities (s × 1/s = 1) and the share itself, k/q from its cut (SHR) or in binary from the handover's signs, whatever the total | the share as an angle over the whole, E/(2π) or of π/2, which needs the total declared | N | SHX, SHS, R1592, R1603 |
-| A turn | tangent addition on a held pair or quaternion; exact on integer turns | an angle added; a transcendental call a turn | N | SHX, SHS |
+| A turn | tangent addition on a held pair or quaternion; exact on integer turns while the integers fit the float | an angle added; a transcendental call a turn | N | SHX, SHS |
 | A direction held as two shares | the chord h + v = 1, h = 1/(1 + s): no root, no V; the turn's weight on it dh/(h² + v²), rational, median at the corner | the arc h² + v² = 1, a square root a direction, the 1 declared a length (V = H); the weight the even angle | N | FRM, R1617 |
 | Where π is paid | once, at the total (R1964): every coordinate (s, h, t) and the weight rational | in the coordinate at every point: the angle θ = arctan s, transcendental at every nonzero rational slope, the weight flat | N | FRM part D, R1619 |
 | The total itself, evaluated | on the chord, ∫₀¹ dh/(h² + v²), each node a rational evaluation: float64's rounding at n = 20 Gauss–Legendre nodes (12 split at the corner), the error falling by (1 + √2)⁻² a node; in exact rationals Simpson at m⁻⁶, no π, root or float; still a completion (R1639) | the round trip, the hemisphere's arc ∫₋₁¹ dx/√(1 − x²) halved, singular at both ends: 1.4·10⁻² off at n = 40, about 1/n; or π/2 taken as a library constant | N | SWD |
@@ -3886,7 +3892,10 @@ transcendental call and no second hemisphere. The total is a completion on every
 fell on the chord's side, faster than predicted; the substitution and the quadrature theory are classical. Kind N.
 [exact]
 
-*The total in space* (OCT, `plans/oct-plan.md`, `runs/oct/`). The same question one dimension up, where SWD's win does not carry over whole. The chord's simplex in space pays a square root ((Σhᵢ²)^(−d/2), root-free only in even dimensions) and converges at the line's chord rate, 23 nodes a dimension; the half-slope chart and Archimedes' share are root-free and call-free and reach rounding at 13 and 12, the octant's total on both a rational 1 times the line's; but the sphere's own coordinates, whose integrand sin θ is entire, reach it at 7 with a transcendental call a node. In space the read's route wins on calls and the DHV's on nodes. A payload of odd degree in the direction's components comes out rational even on the simplex (over |x|^(3+k)), which the plan did not foresee (O4, killed): the directional element and the face flux, the odd objects of pull and flux integrals, are root-free there, and the root falls on totals and even payloads. The simplex weight itself is classical (the hyperplane element p·dA/r^d); the parity in dimension and in payload degree is the assembly. On measured sky directions, slots of equal solid angle laid with no transcendental call carry log₂ K. A reproduction; kind N. [exact, data]
+*The total in space* (OCT; §12.4). One dimension up, SWD's win does not carry over whole. The chord's simplex pays a
+square root and needs 23 nodes a dimension; the charts with no root need 13 and 12, and make no transcendental call;
+the sphere's own coordinates need 7, with a call a node. So in space the read's route wins on calls and the DHV's on
+nodes. A reproduction; kind N. [exact, data]
 
 *The bits a write of K slots keeps* (BIT, `plans/bit-plan.md`, `runs/bit/`; R1644). A write of K slots keeps log₂ K
 bits, from one read, or from log₂ K reads at K = 2 put together (R1664, R1821). BYS run 1 put them together two ways,
@@ -3991,8 +4000,8 @@ these is a wrong number for the same question.
   at the corner whatever V (R1609, R1461). On Gaia's parallaxes of two clusters the mean of the reciprocal does not
   settle where the error is as large as the parallax, and a per-star distance needs a declared prior that, where the
   parallax is weak, sets the answer: too long in one cluster and too short in the other (PLX, §7.2). [exact, data]
-- **It is less accurate in floats.** Turns by angles are 2 to 4 times less accurate than tangent addition, which is exact
-  on integer turns (SHX, SHS). [simulation]
+- **It is less accurate in floats.** Turns by angles are 2 to 4 times less accurate than tangent addition, which is
+  exact on integer turns while its products stay below 2⁵³ (SHX, SHS; §12.4). [simulation]
 - **It makes transcendental calls a read does not:** 13 a shot (PSV), 3 a particle-step (VSK), both agreeing to
   rounding with the SHV's arithmetic, and two a step, with two roots, for a drone's attitude, the SHV's charts there
   agreeing far below the gyro's error (DRN). [simulation, data]
@@ -4095,8 +4104,8 @@ path wherever directions are computed, estimated from data, or given their even 
 where the errors are honest and the sample clean (§13.5). The one number of a computation that favours the DHV is told
 below.
 - **Computing with directions.** Pairs and tangent addition in place of angles: fewer transcendental calls and better
-  float accuracy, exact on integer turns (SHX, SHS, PSV, VSK, the drone); the pool and swarm engines are built on it
-  (R1604). Preferred in practice. [simulation, exact]
+  float accuracy, exact on integer turns while the integers fit (SHX, SHS, PSV, VSK, the drone); the pool and swarm
+  engines are built on it (R1604). Preferred in practice. [simulation, exact]
 - **Estimating from heavy-tailed or directional data.** The median at the corner holds where the carried mean fails
   (SHS, PLX, R1609); where a play paints the stage evenly (KiDS's shapes, ground motion, tides and the pole: ISO, SMN,
   KDT), the read's median and slots meet it closely (KiDS's quartiles within 0.6%, the tides and the pole inside bands
