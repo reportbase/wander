@@ -2915,6 +2915,10 @@ can be stepped as a read and a write in turn, that its write keeps no place of t
 §15 says that continuous laws are the limit of a write that adds an amount, which is not §5's, and that the hypothesis
 loses gravity as a case.*
 
+*29 December 2026: §15a has its cases in one table (Tom: "Add table and fix lines"). Fourteen are sorted by the three
+things the write's rule asks. The layer of rock meets all three, four meet them in part, three are one write and no
+cycle, five are no cycle, and the decay is open. New: C5.93. No ruling is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -3320,3 +3324,7 @@ each. The slips in setting and code are in §11.3. No figure or verdict is chang
 
 *29 December 2026, the same day: §6.4.1's wording on the stepped pull is recorded as R1966, and its account of the
 world-of-cycles hypothesis no longer has the cycle played as dynamics.*
+
+*29 December 2026, the same day: §8.1 and §13.4 no longer call a measurement's outcome the read–write cycle's write
+outright. It is a write of the cycle's kind, and a cycle only in part, since the kept place does not say what is asked
+next (Tom: "Add table and fix lines").*

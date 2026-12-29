@@ -2143,10 +2143,12 @@ dimensions, given that chances add over a measurement's outcomes; a qubit has tw
 exact]
 
 **The qubit is a sweep with named ends; a measurement meets it as a bit** (R1643, R1626). The sweep is whole and not
-divisible (§2); the bit is the write's unit. On the spin's stage the play names the sweep's two ends, the poles along u,
-and a measurement records one of them. There, and only where a play names the ends, the sweep is met as a bit, the
-outcome the cycle's write (R1620). The stage is not cut down by it: the next read is a whole sweep again, about whatever
-pivot the play then puts. That is physics on the play, not the stage's (R1560). [reading]
+divisible (§2); the bit is the write's unit. On the spin's stage the play names the sweep's two ends, the poles along
+u, and a measurement records one of them. There, and only where a play names the ends, the sweep is met as a bit. The
+outcome is a write of the cycle's kind, one place of two kept (R1620). Measured again it is a cycle only in part,
+since what is asked next is the setting's to say and not the kept place's (*Reads and Writes* §15a, "The cases
+sorted"). The stage is not cut down by it: the next read is a whole sweep again, about whatever pivot the play then
+puts. That is physics on the play, not the stage's (R1560). [reading]
 
 **Two weights on a chance** (R1643). A chance p and its complement can be weighed evenly in two ways. Even in the turn
 of the amplitudes (√p, √(1 − p)), which is the spin's stage, it is Jeffreys's arcsine prior, Wootters's statistical
@@ -3979,25 +3981,26 @@ the rule is moved to the stage's premise, not removed (R1686). Superposition, a 
 phase held, the whole sweep with its density map on it, never a point (R1590, R1889), and two outcomes named imply
 every superposition between them as a bit implies its sweep (R1645), at every phase many sweeps and not one (R1839);
 asking which point reads a sweep as a value (R1540). No definite value before measurement is the read having a median
-and no mean (R1605): a value is had by carrying a total, which needs a V. Collapse is the read–write cycle's write
-(the working wording, R1713): the read one discrete act, the outcome what is written after it (R1620). Where the play
-names the sweep's ends, the outcome is a bit, the write's unit, met on the whole sweep (R1643; §8.1). Complementarity
-is the pivot a choice (R1626): another axis, another stage. Contextuality proper (Kochen and Specker 1967), one
-outcome shared by several measurements in three dimensions or more, is not reached here. And the state's freedom, a
-ray fixed only up to one complex factor, is R1631's figure exact up to one factor: normalizing declares a total, the
-global phase is the unit's free choice, every measurable quantity got from a ratio, a complex one and so two numbers;
-the factor carried along a path is Weyl's gauge become a phase (1929), and where the carrying depends on the path it
-is measured (Aharonov–Bohm; Berry's phase, BWL); with no frame carried, the join fails and the relational part is lost
-(Bartlett, Rudolph and Spekkens 2007). Where the reading stops: entanglement's correlations break every local
-hidden-variable model, and no framing moves those numbers; TSR and BNT reproduced them on the stage, which makes them
-plainer to state, not less so. R1615 holds (no chart-free number changes) and R1627 holds (the SHV is not called
-preferred in quantum mechanics until measured there). Checked on a fixed list (QCL, `plans/qcl-plan.md`): Wikipedia's
-sixteen quantum paradoxes, bins and rule fixed first, classed by Claude and by a blind second classifier. Both put
-seven in a demand the read cannot meet or the stage (the double slit, EPR, Mott, Schrödinger's cat, the quantum
-Cheshire cat, interaction-free measurement; Aharonov–Bohm) and six in numbers no framing touches (Bell, extinction,
-Klein, uncertainty, Hartman, Scharnhorst); they part on Hardy, quantum Zeno and Wigner's friend, each of which Claude
-put in the first two bins and the blind classifier among the numbers. The test's agreement condition was killed, so
-"much" is narrowed: about seven of sixteen dissolve under the rulings as they stand. [reading, tested]
+and no mean (R1605): a value is had by carrying a total, which needs a V. Collapse is a write of the cycle's kind (the
+working wording, R1713): the read one discrete act, the outcome what is written after it (R1620), one place kept. The
+cycle is there only in part, since what is asked next is the setting's to say (§8.1). Where the play names the sweep's
+ends, the outcome is a bit, the write's unit, met on the whole sweep (R1643; §8.1). Complementarity is the pivot a
+choice (R1626): another axis, another stage. Contextuality proper (Kochen and Specker 1967), one outcome shared by
+several measurements in three dimensions or more, is not reached here. And the state's freedom, a ray fixed only up to
+one complex factor, is R1631's figure exact up to one factor: normalizing declares a total, the global phase is the
+unit's free choice, every measurable quantity got from a ratio, a complex one and so two numbers; the factor carried
+along a path is Weyl's gauge become a phase (1929), and where the carrying depends on the path it is measured
+(Aharonov–Bohm; Berry's phase, BWL); with no frame carried, the join fails and the relational part is lost (Bartlett,
+Rudolph and Spekkens 2007). Where the reading stops: entanglement's correlations break every local hidden-variable
+model, and no framing moves those numbers; TSR and BNT reproduced them on the stage, which makes them plainer to
+state, not less so. R1615 holds (no chart-free number changes) and R1627 holds (the SHV is not called preferred in
+quantum mechanics until measured there). Checked on a fixed list (QCL, `plans/qcl-plan.md`): Wikipedia's sixteen
+quantum paradoxes, bins and rule fixed first, classed by Claude and by a blind second classifier. Both put seven in a
+demand the read cannot meet or the stage (the double slit, EPR, Mott, Schrödinger's cat, the quantum Cheshire cat,
+interaction-free measurement; Aharonov–Bohm) and six in numbers no framing touches (Bell, extinction, Klein,
+uncertainty, Hartman, Scharnhorst); they part on Hardy, quantum Zeno and Wigner's friend, each of which Claude put in
+the first two bins and the blind classifier among the numbers. The test's agreement condition was killed, so "much" is
+narrowed: about seven of sixteen dissolve under the rulings as they stand. [reading, tested]
 
 ### 13.4 What the seams show, and the DHV's flaws
 

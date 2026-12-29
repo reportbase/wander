@@ -1677,6 +1677,9 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The cases of the write in the world sorted (29 Dec 2026, Tom: "Add table and fix lines").* *Reads and Writes* §15a has a
+table of fourteen, "The cases sorted"; a new case found goes in it as well as in a passage of its own.
+
 *The physics paper's §6.4 read cold, seven changes (29 Dec 2026, Tom: "Make all seven changes").* Motion under a pull is
 the "stepped pull", not the read–write cycle; SEP is told in §9.6 and CDW's blurs in §9.3; "the fine read" is "K places
 laid on a row".
