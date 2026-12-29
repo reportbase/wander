@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A leaning stack</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 15a, "A step that grows",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --pad: #dfb98a; --pad2: #cfa36f; --soft: #7b8290;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --pad: #8a6a44; --pad2: #745736; --soft: #9aa1ae; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --pad: #8a6a44; --pad2: #745736; --soft: #9aa1ae; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#stack { touch-action: pan-y; cursor: grab; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 12px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A leaning stack</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegR">The pads</span><div class="seg" id="segR" role="group" aria-labelledby="lsegR"><button type="button" data-v="1">Some stick more</button><button type="button" data-v="0">None sticks</button></div></div>
+      <div class="ctl"><span id="lsegK">The weights</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="1">Left on</button><button type="button" data-v="0">Taken off again</button></div></div>
+      <div class="ctl"><span id="lp">The ring</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bPlay">Go again</button><button type="button" id="bOurs">The first way</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="stack"  role="group" tabindex="0" aria-label="A stack of pads. A cord from its top goes over a pulley to either side, and one weight a turn is moved to the side the ring is on. The top of the stack goes after the ring. Drag the ring, or use the arrow keys."></svg></div>
+  <div class="duo">
+  <div class="figure"><svg id="gone" viewBox="0 0 360 360" role="img" aria-label="Turn by turn, where the ring was, in black, and where the top of the stack was. Up is to the right."></svg></div>
+  <div class="figure"><svg id="steps" viewBox="0 0 360 360" role="img" aria-label="Every step the top of the stack took, turn by turn, to the right above the line and to the left below it. They grow while it goes the same way and start small after a turn."></svg></div>
+  </div>
+  <div class="duo">
+  <div class="figure"><svg id="loop" viewBox="0 0 360 360" role="img" aria-label="Where the top of the stack stands, up, against the weight that has added up, across. It goes out along one bend and comes back along another."></svg></div>
+  <div class="figure"><svg id="size" viewBox="0 0 360 360" role="img" aria-label="For moves of the ring of every size, small at the left to a thousand times as large at the right, how far off the stack is, told in the size of the move. Green is pads of which some stick more. Violet is a step that is always the same."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A LEANING STACK (29 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 66).
+  // The paper's section 15a, "A step that grows" (C5.48, R1859); runs/growing-step/check.py is its own run.
+  //
+  // A stack of pads. Each joint between two pads holds until the push along it is more than its rub, and then gives by
+  // what is over, as a spring does; the rubs run evenly from weak to strong, two to a weight. One weight a turn is moved
+  // to the side the thing is on, and stays, so the push is what has added up. The top is home. Then its steps the same
+  // way go 1, 3, 5, 7 and after a turn 1/2, 3/2, 5/2 (Rayleigh 1887, Masing; classical). What hangs the weights on the
+  // side of the thing, and leaves them, is put in. With no rub every joint gives alike and the step is always the same.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, J = 24, RUB = Array.from({ length: J }, (_, i) => (i + .5) / 2), R = 17, SHOWN = 40, MOST = 400, BEAT = .42, M = 14, IN = 332;
+  const state = { rub: q.get('rub') !== '0', kept: q.get('kept') !== '0', way: null, own: false, t: Infinity };
+  function rand(seed) { let a = (seed * 2654435761) >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  const bell = g => Math.sqrt(-2 * Math.log(1 - g())) * Math.cos(2 * Math.PI * g());
+  // where the thing is at each turn: far to the right, far to the left, and then going by chance
+  const FIRST = (() => { const g = rand(11), w = [15, 15, 15, 15, -7, -7, -7, -7, -7, -7]; let x = -7; while (w.length < SHOWN) { x += 3.2 * bell(g); if (x > 15) x = 30 - x; if (x < -15) x = -30 - x; w.push(+x.toFixed(2)); } return w; })();
+  state.way = FIRST.slice();
+  // every turn: how each joint stands after it, the push, and home. With the weights taken off again a turn has a middle too
+  function run(way, o = state) {
+    let p = new Float64Array(J), u = 0; const all = [{ p, u, home: 0, step: 0 }]; const sum = v => v.reduce((a, b) => a + b, 0);
+    const to = v => { const n = new Float64Array(J); for (let i = 0; i < J; i++) n[i] = o.rub ? clamp(p[i], v - RUB[i], v + RUB[i]) : v / J; p = n; u = v; };
+    for (const x of way) { const was = all[all.length - 1].home, s = x >= was ? 1 : -1; let mid = null; to(o.kept ? u + s : s); if (!o.kept) { mid = { p, u, home: sum(p) }; to(0); } const home = sum(p); all.push({ p, u, home, step: home - was, mid, side: s }); }
+    return all;
+  }
+  // the same law told from its turns alone: a joint's stand is not needed one by one (a loop closed is forgotten)
+  function sticky() { let m = [], u = 0; const at = () => { if (!m.length) return u * Math.abs(u); let y = m[0] * Math.abs(m[0]), v = m[0]; for (const w of [...m.slice(1), u]) { y += Math.sign(w - v) * (w - v) ** 2 / 2; v = w; } return y; };
+    let last = 0; return s => { if (last && s !== last) m.push(u); last = s; u += s; while (m.length > 1 && Math.abs(u - m[m.length - 1]) >= Math.abs(m[m.length - 2] - m[m.length - 1])) m.length -= 2; if (m.length === 1 && Math.abs(u) >= Math.abs(m[0])) m = []; return at(); }; }
+  // how far home is off before a read, in spreads of the move, for a thing that goes by chance: the mean of many runs
+  function off(sig, rub, P = 60, T = 1500) { const g = rand(Math.round(sig * 64) + 7); let sq = 0, n = 0; for (let k = 0; k < P; k++) { const go = sticky(); let x = 0, h = 0; for (let t = 0; t < T; t++) { x += sig * bell(g); if (t >= T / 2) { sq += (x - h) ** 2; n++; } const s = x >= h ? 1 : -1; h = rub ? go(s) : h + s; } } return Math.sqrt(sq / n) / sig; }
+  let cases = null; const SIG = Array.from({ length: 11 }, (_, i) => 2 ** (i - 2)), every = () => cases || (cases = SIG.map(s => [s, off(s, true), off(s, false)]));
+
+  let W = 800, H = 330, ALL = []; const edge = () => clamp(W * .1, 40, 78), X = v => edge() + (v + R) / (2 * R) * (W - 2 * edge()), col = () => css(state.rub && state.kept ? 'over' : 'off');
+  const now = () => { const n = state.way.length, t = Math.min(state.t, n), k = Math.min(Math.floor(t), n - 1); return [k, t - k]; };
+  function pose() { const [k, u] = now(), a = ALL[k], b = ALL[k + 1], e = v => { v = clamp(v, 0, 1); return v * v * (3 - 2 * v); }, mix = (p, r, w) => Array.from(p, (v, i) => v + (r[i] - v) * w); return { k, x: state.way[k], push: b.mid && u < .75 ? b.mid.u : b.u, p: b.mid ? (u < .5 ? mix(a.p, b.mid.p, e(u / .4)) : mix(b.mid.p, b.p, e((u - .55) / .4))) : mix(a.p, b.p, e(u / .7)) }; }
+  function stack() {
+    W = Math.max(292, Math.min(832, $('stack').clientWidth || 800)); $('stack').setAttribute('viewBox', `0 0 ${W} ${H}`); const o = pose(), k = (W - 2 * edge()) / (2 * R), wide = clamp(W * .15, 52, 118), top = 84, foot = 300, h = (foot - top) / (J + 1), c = col(); let s = '';
+    for (let v = -16; v <= 16; v += 2) s += `<path d="M${f(X(v))},46v${v % 8 ? 5 : 10}" stroke="${css('line')}" stroke-width="2"/>`;
+    s += `<path d="M0,${foot}H${W}" stroke="${css('soft')}" stroke-width="3"/>`;
+    // the pads, the stickiest joint lowest, each standing on the one below it moved by what their joint has given
+    let x = X(0), body = ''; for (let i = J; i >= 0; i--) { if (i < J) x += o.p[i] * k; const y = foot - (J - i + 1) * h; body += `<rect x="${f(x - wide / 2)}" y="${f(y + .5)}" width="${f(wide)}" height="${f(h - 1)}" rx="2.5" fill="${css(i % 2 ? 'pad' : 'pad2')}"/>`; }
+    const hx = x, py = top + h / 2; s += `<path d="M${edge() * .45},${py}H${W - edge() * .45}" stroke="${css('soft')}" stroke-width="2"/>` + body;
+    // the weights: what has added up hangs on the one side
+    for (const z of [-1, 1]) { const px = z < 0 ? edge() * .45 : W - edge() * .45, n = Math.max(0, Math.round(o.push * z)), b = clamp(edge() * .62, 25, 40), floor = 254, wh = Math.min(13, 130 / Math.max(1, n)); s += `<circle cx="${f(px)}" cy="${f(py)}" r="7" fill="${css('panel')}" stroke="${css('soft')}" stroke-width="3"/><path d="M${f(px)},${f(py + 7)}V${floor}M${f(px - b / 2 - 3)},${floor}h${f(b + 6)}" stroke="${css('soft')}" stroke-width="2.5"/>`; for (let i = 0; i < n; i++) s += `<rect x="${f(px - b / 2)}" y="${f(floor - (i + 1) * wh)}" width="${f(b)}" height="${f(wh - 2)}" rx="2" fill="${css('fg')}"/>`; }
+    s += `<path d="M${f(hx)},${top}V62" stroke="${c}" stroke-width="5" stroke-linecap="round"/><path d="M${f(hx)},48l-9,15h18z" fill="${c}"/><circle cx="${f(X(o.x))}" cy="26" r="13" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="5"/>`; $('stack').innerHTML = s;
+  }
+  const from = () => Math.max(0, now()[0] + 1 - SHOWN), cx = i => M + (i - from()) / SHOWN * IN;
+  // the thing and home, turn by turn
+  function gone() { const [k] = now(), a = from(), y = v => 180 - v / R * 156; let s = `<rect x="${M}" y="18" width="${IN}" height="324" rx="4" fill="${css('faint')}"/><path d="M${M},180h${IN}" stroke="${css('panel')}" stroke-width="2"/>`, t = '', h = `M${f(cx(a))},${f(y(ALL[a].home))}`; for (let i = a; i <= k; i++) { t += `${i > a ? 'L' : 'M'}${f(cx(i))},${f(y(state.way[i]))}L${f(cx(i + 1))},${f(y(state.way[i]))}`; h += `L${f(cx(i + 1))},${f(y(clamp(ALL[i + 1].home, -R, R)))}`; } $('gone').innerHTML = s + `<path d="${t}" fill="none" stroke="${css('fg')}" stroke-width="2"/><path d="${h}" fill="none" stroke="${col()}" stroke-width="4.5" stroke-linejoin="round"/>`; }
+  // each step by itself, right over the line and left under it
+  function steps() { const [k] = now(), a = from(), top = Math.max(8, ...ALL.map(o => Math.abs(o.step))), g = 156 / top, w = IN / SHOWN; let s = `<rect x="${M}" y="18" width="${IN}" height="324" rx="4" fill="${css('faint')}"/>`; for (let i = a; i <= k; i++) { const v = ALL[i + 1].step, q = Math.abs(v) * g; s += `<rect x="${f(cx(i) + 1)}" y="${f(v > 0 ? 180 - q : 180)}" width="${f(w - 2)}" height="${f(Math.max(q, 1.5))}" rx="1.5" fill="${col()}"/>`; } $('steps').innerHTML = s + `<path d="M${M},180h${IN}" stroke="${css('fg')}" stroke-width="1.5"/>`; }
+  // where home stands against the weight that has added up: out along the square, back along another
+  function loop() { const [k] = now(), a = from(), U = Math.max(6, ...ALL.map(o => Math.abs(o.u))), x = v => 180 + v / U * 156, y = v => 180 - clamp(v, -R, R) / R * 156; let s = `<rect x="${M}" y="18" width="${IN}" height="324" rx="4" fill="${css('faint')}"/><path d="M${M},180h${IN}M180,18v324" stroke="${css('panel')}" stroke-width="2"/>`, d = `M${f(x(ALL[a].u))},${f(y(ALL[a].home))}`;
+    const seg = (A, B) => { for (let j = 1; j <= 8; j++) { const v = A.u + (B.u - A.u) * j / 8; let h = 0; for (let i = 0; i < J; i++) h += state.rub ? clamp(A.p[i], v - RUB[i], v + RUB[i]) : v / J; d += `L${f(x(v))},${f(y(h))}`; } }; for (let i = a; i <= k; i++) { const A = ALL[i], B = ALL[i + 1]; if (B.mid) { seg(A, B.mid); seg(B.mid, B); } else seg(A, B); }
+    s += `<path d="${d}" fill="none" stroke="${col()}" stroke-width="2.5" stroke-linejoin="round"/>`; const l = ALL[k + 1], e = l.mid || l; $('loop').innerHTML = s + `<circle cx="${f(x(e.u))}" cy="${f(y(e.home))}" r="8" fill="${col()}" stroke="${css('panel')}" stroke-width="2.5"/>`; }
+  // every size of move from a quarter of the first step to 256 of them
+  function size() { const x = s => M + (Math.log2(s) + 2) / 10 * IN, y = v => 342 - Math.log2(v) / 5.4 * 324, C = every(), line = j => C.map((c, i) => `${i ? 'L' : 'M'}${f(x(c[0]))},${f(y(c[j]))}`).join(''); let s = `<rect x="${M}" y="18" width="${IN}" height="324" rx="4" fill="${css('faint')}"/>`; for (let v = 1; v <= 32; v *= 2) s += `<path d="M${M},${f(y(v))}h${IN}" stroke="${css('panel')}" stroke-width="1.5"/>`; for (const [j, c] of [[2, 'off'], [1, 'over']]) { s += `<path d="${line(j)}" fill="none" stroke="${css(c)}" stroke-width="4" stroke-linejoin="round"/>`; for (const q of C) s += `<circle cx="${f(x(q[0]))}" cy="${f(y(q[j]))}" r="4" fill="${css('panel')}" stroke="${css(c)}" stroke-width="2.5"/>`; } $('size').innerHTML = s; }
+  function buttons() { for (const [id, v] of [['segR', state.rub], ['segK', state.kept]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === (v ? '1' : '0')); }
+  const live = () => { stack(); gone(); steps(); loop(); }; function draw() { ALL = run(state.way); live(); buttons(); }
+  let raf = 0, was = 0, held = null, rest = 0; const stop = () => { if (raf) cancelAnimationFrame(raf); raf = 0; };
+  function tick(t) { const dt = clamp(t - was, 0, 60) / 1000; was = t; const k0 = now()[0]; state.t += dt / BEAT;
+    if (state.t >= state.way.length && (held !== null || rest > 0) && state.way.length < MOST) { if (held === null) rest--; state.way.push(held !== null ? held : state.way[state.way.length - 1]); ALL = run(state.way); }
+    const on = state.t < state.way.length; if (!on) state.t = Infinity; if (!on || now()[0] !== k0) { gone(); steps(); loop(); } stack(); raf = on ? requestAnimationFrame(tick) : 0; }
+  const start = () => { stop(); was = performance.now(); raf = requestAnimationFrame(tick); };
+  function play() { stop(); held = null; rest = 0; state.t = calm ? Infinity : 0; draw(); if (!calm) start(); }
+  for (const [id, k] of [['segR', 'rub'], ['segK', 'kept']]) $(id).addEventListener('click', v => { const b = v.target.closest('button'); if (b) { state[k] = b.dataset.v === '1'; play(); } }); $('bPlay').addEventListener('click', play); $('bOurs').addEventListener('click', () => { state.way = FIRST.slice(); state.own = false; play(); });
+  // the visitor's own way: the thing is where it is held, a weight a turn, and a few turns more when it is let go
+  const place = v => { const b = $('stack').getBoundingClientRect(); return +clamp(((v.clientX - b.left) / b.width * W - edge()) / (W - 2 * edge()) * 2 * R - R, -16, 16).toFixed(2); };
+  $('stack').addEventListener('pointerdown', v => { held = place(v); rest = 8; state.way = [held]; state.own = true; state.t = 0; try { $('stack').setPointerCapture(v.pointerId); } catch (_) { } draw(); if (calm) return; start(); }); $('stack').addEventListener('pointermove', v => { if (held === null) return; held = place(v); if (calm) { state.way.push(held); state.t = Infinity; if (state.way.length > MOST) state.way.shift(); draw(); } else { state.way[state.way.length - 1] = state.t % 1 < .15 ? held : state.way[state.way.length - 1]; if (state.t % 1 < .15) ALL = run(state.way); } });
+  for (const n of ['pointerup', 'pointercancel']) $('stack').addEventListener(n, () => { if (held === null) return; if (calm) { for (let i = 0; i < 8; i++) state.way.push(held); state.t = Infinity; draw(); } held = null; });
+  $('stack').addEventListener('keydown', v => { const d = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 }[v.key]; if (!d) return; v.preventDefault(); stop(); const x = state.way[now()[0]]; if (!state.own) { state.way = [x]; state.own = true; } if (state.way.length < MOST) state.way.push(clamp(x + 2 * d, -16, 16)); state.t = Infinity; draw(); });
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; live(); } });
+  window.__stack = { state, run, sticky, off, every, draw, FIRST }; size(); if (q.get('go') === '0' || calm) draw(); else play();
+})();
+</script>
+</body>
+</html>
