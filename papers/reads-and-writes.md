@@ -2513,9 +2513,10 @@ has to be looking: an aggregate that holds or comes apart is a difference in the
 at every K (§5; R1707), so the joining does not say which K. At K = 2 they join with a fisheye of 41%. This is a K
 that is found; one handed over as a count is not come by so (below; R1811).
 
-**K, where read and write meet.** K is the slots a write keeps one of (R1679): the count both sides name, how finely a
-read is laid and how many parts a write has. It is unitless, so it crosses from the read to the write with no B = A and
-no B*. Its layouts are free to every thing, as the relation space is (R1669): packing about the nexus, the pivot, the
+**Where read and write meet.** The read and the write meet at the thumb's value, which is 1 to the read and a length
+to the write (R1939). K is the write's: the slots it lays and keeps one of (R1679, R1955). It is a count, with no
+unit, so naming it asks for no B = A and no B*, and its slots can be told against the thumb or in the thumb's value
+alike. Its layouts are free to every thing, as the relation space is (R1669): packing about the nexus, the pivot, the
 zoom; none names a setter, and the count and the push are physical space's, the thing's and the play's.
 
 **K's settings and its trade-off.** K mirrors an instrument's settings, as analogies only (R1663): the thumb the zoom
@@ -2543,12 +2544,13 @@ partition never loses entropy, Cover and Thomas 2006); the reading is the series
 can set its own K as it goes, by home's last step (§5, "K from home's last step", "Half the last step"; R1854, R1857),
 and that K is the cycle's on a thing and not the thing's.
 
-**Where physical space steps in** (R1801). K is where the relation space, continuous, meets a count, discrete, and it is
-that at every K. Relation space has no size and calculates nothing, so it says nothing of whether K is small or large:
-the same structure is free at every K (R1669), and the stage's quantities running one way as K grows describe the Ks
-side by side, never a lean toward large ones. Where K falls for a thing is where physical space steps in: how many parts
-it has, how it aggregates. That most things have a large K, so that what is seen reads as continuous, is the world's if
-it is so, never the stage's; a thing of few parts, two outcomes and no more, has a small one.
+**Where physical space steps in** (R1801). K is a count, discrete, laid by the write on the relation space, which is
+continuous, and it is that at every K (R1950, R1955). Relation space has no size and calculates nothing, so it says
+nothing of whether K is small or large: the same structure is free at every K (R1669), and the stage's quantities
+running one way as K grows describe the Ks side by side, never a lean toward large ones. Where K falls for a thing is
+where physical space steps in: how many parts it has, how it aggregates. That most things have a large K, so that what
+is seen reads as continuous, is the world's if it is so, never the stage's; a thing of few parts, two outcomes and no
+more, has a small one.
 
 *The read does no logic and no computation* (R1957; Tom: "the read must have no logic or computation."; "any computation
 or logic is in physical space."; held at his word ("save it for later consideration"; "yes, fold it into the held
@@ -2598,12 +2600,12 @@ this. The one run made, on photons, held the noise against the width of a place 
 does not test this (`plans/k-layout.md`).
 
 **K is a setting from physical space.** It is not where relation space meets physical space: that is where the thumb
-is given a value, and K, the resolution, is a second setting, not tied to it (R1939). Because K is unitless and named
-by both sides, it is what can be measured across them: only when routes sharing no premise agree on one thing's K,
-from its parts (about √(πen/2) for n independent ones), its nexus step (π/K) or its reach ((2K/π)²), step and reach
-tied (range about 4/w²). One route is a reading; disagreement shows where the stage stops. What they measure is the K
-that has come out for that thing, not a fixed property. Physical space does not set it (above, R1958), and what it
-comes out of, parts or mass, stays open (R1659).
+is given a value, and K, the resolution, is a second setting, not tied to it (R1939). It is the write's, and the read
+has no concept of it (R1955). Because it is a count, with no unit, it can be measured for a thing with no size brought
+in: only when routes sharing no premise agree on one thing's K, from its parts (about √(πen/2) for n independent
+ones), its nexus step (π/K) or its reach ((2K/π)²), step and reach tied (range about 4/w²). One route is a reading;
+disagreement shows where the stage stops. What they measure is the K that has come out for that thing, not a fixed
+property. Physical space does not set it (above, R1958), and what it comes out of, parts or mass, stays open (R1659).
 
 **What K's routes give** (R1802). No number of the series' own. Relation space names no K (above, R1801), so each route
 takes it from physical space, and where two routes agree on a thing the law tying them is physics' own. K from a bin's

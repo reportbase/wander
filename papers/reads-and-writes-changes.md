@@ -2834,6 +2834,12 @@ it. The first page is as it was, and no number is changed.*
 *29 December 2026, the same day: `leaf-stream.html` for the forking stream of §15a's "A ridge", C5.30 (Tom: "build the
 next demo"). The passage names the page. No ruling is made and no claim is changed.*
 
+*29 December 2026, the same day: §4 brought into line with R1939 and R1955 on where the read and the write meet (Tom,
+of the wording offered: "yes, bring section 4 into line with that wording"). The passage "K, where read and write
+meet" is "Where read and write meet": they meet at the thumb's value, 1 to the read and a length to the write, and K
+is the write's. "Where physical space steps in" and "K is a setting from physical space" have a clause each to match,
+no longer giving K to both sides. No ruling is made, and no claim or number is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
