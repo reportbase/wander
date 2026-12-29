@@ -212,4 +212,37 @@ at least three are told; with fewer, nothing is scored.
 
 ### Run 3 results
 
-*None yet. Run 3 waits on Tom's go-ahead.*
+*Run 29 December 2026 (Tom: "start run 3", then "score it when done"), after its plan was merged. The scripts were
+committed before any output, `runs/nfc/clock3.py` and `score3.py`; four processes, about 77 minutes; logs
+`clock3_q*.log`, output `clock3_q*.json` and `score3.txt`.*
+
+**R1 failed: told for 2 of 4 q, so run 3 is not told and nothing is scored.** The script exits 2.
+
+| q | border, mean d | over 8π/q² | chain borders | chain sd | s* | told |
+| --- | --- | --- | --- | --- | --- | --- |
+| 6 | 0.684 | 0.98 | 0.675, 0.685, 0.685, 0.688 | 0.8% | 0.623 | yes |
+| 8 | 0.433 | 1.10 | 0.436, none, 0.446, 0.415 | | 0.481 | no |
+| 10 | 0.286 | 1.14 | 0.278, 0.283, none, none | | 0.382 | no |
+| 12 | 0.195 | 1.12 | 0.196, 0.193, 0.199, 0.192 | 1.8% | 0.309 | yes |
+
+**Why it fell.**
+
+- **Noisy single chains.** Past the crossing a single chain's m_q moves by about 0.1 from chain to chain (the logs
+  show it). At L = 64 the whole sheet's direction wanders slowly, so 7.5×10⁴ sweeps a chain are too few there.
+- **No root, or two.** A cubic fitted to one chain then had no root, or more than one, in the window.
+- **The window.** It was set from run 2's first crossings, at 0.94 to 1.02 of 8π/q². The fitted borders fell higher, at
+  0.98 to 1.14, so the window's top held only two or three heats past the crossing.
+- **The method.** Local Metropolis steps, kept from run 2, are slow at large L. A cluster update would not be.
+
+*A reading of the two q told, no rescue.* At q = 6, q·s* = 3.74; at q = 12, 3.71. The slope of ln q against ln s*
+through the two is −0.99. The hypothesis's count under the σ declared is 1.41 and 2.00 there, and as an amount 1.24
+and 1.47, all under half of q. That agrees with run 2's reading, but two points make no slope that tells, and the run
+is not told.
+
+**Where the test stands.**
+
+- **The verdicts.** Runs 2 and 3 are both not told by their own rules.
+- **The readings.** Both put the clock model's washing out at q·s* ≈ 3.4 to 3.7, one over the noise. The hypothesis's
+  count there is 3 to 6 times too small.
+- **The paper.** C4.47 stays open and nothing in it is changed. A run that could tell would need a cluster update
+  (Wolff's), so single chains decorrelate at L = 64; that would be a new plan, for Tom.
