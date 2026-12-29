@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How heavy is it?</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 5, "What no range
+   costs", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --gold: #e8a500;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --gold: #e8a500; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --gold: #e8a500; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#left, #every { touch-action: pan-y; cursor: ew-resize; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 12px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>How heavy is it?</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegK">Against a known weight</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="egg">An egg</button><button type="button" data-v="brick">A brick</button><button type="button" data-v="car">A car</button></div></div>
+      <div class="ctl"><span id="lsegT">On a scale that goes to</span><div class="seg" id="segT" role="group" aria-labelledby="lsegT"><button type="button" data-v="10">10 kg</button><button type="button" data-v="100">100 kg</button><button type="button" data-v="1000">1,000 kg</button></div></div>
+      <div class="ctl"><span id="lsegP">Told to</span><div class="seg" id="segP" role="group" aria-labelledby="lsegP"><button type="button" data-v="10">A tenth</button><button type="button" data-v="100">A hundredth</button></div></div>
+      <div class="ctl"><span id="ll">Look</span><div class="seg" role="group" aria-labelledby="ll"><button type="button" id="bStart">None yet</button><button type="button" id="bMore">Once more</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="scene"  role="img" aria-label="A beam with the known weight at its left end, in blue, and the thing at its right, in red. The pivot is set, the beam tips, and the dark stretch is where it could still balance. Or a scale that ends, halved. The dots are the looks so far, red for more and blue for less."></svg></div>
+  <div class="duo">
+  <div class="figure"><svg id="left" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="What weights are still open after each look, a row for each, from less than a paper clip at the left to more than a railway engine at the right. Press or drag across it, or use the arrow keys, for a thing of another weight."></svg></div>
+  <div class="figure"><svg id="every" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="Every weight, by how many looks it takes. Violet is a weight the scale never tells. Press or drag across it, or use the arrow keys, for a thing of another weight."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // HOW HEAVY IS IT? (29 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 60).
+  // The paper's section 5, "What no range costs" (C5.33); runs/no-range/check.py.
+  //
+  // A known weight hangs at one end of a beam and the thing at the other. The pivot is set and the beam tips one way:
+  // the thing is more or less than s of the known weight, where s is the pivot's distance from the known weight over its
+  // distance from the thing. Any weight at all balances somewhere along the beam, so none is ever out of range. The
+  // pivot goes to the middle, by weight of the read, of the places still open: from s = tan(πm/2ⁿ⁺¹) to the next. Telling
+  // a thing to a part f of itself then takes about log₂(π(s + 1/s)/2f) looks. A scale that goes up to T is halved evenly
+  // instead: about log₂(T/(w·f)) looks, and never for a thing past T.
+  // The balance is an aid, and what tips it is the play's.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, M = 14, U = 332, LO = -3.5, HI = 5.5, CAP = 32;
+  const KNOWN = { egg: .06, brick: 2.5, car: 1300 }, TOPS = { 10: 10, 100: 100, 1000: 1000 }, THINGS = [['clip', .001], ['egg', .06], ['brick', 2.5], ['case', 20], ['barrel', 200], ['car', 1300], ['engine', 1e5]];
+  const top0 = q.get('top') in TOPS ? q.get('top') : '', state = { w: q.has('thing') && +q.get('thing') > 0 ? clamp(+q.get('thing'), 10 ** LO, 10 ** HI) : 200, known: q.get('known') in KNOWN ? q.get('known') : 'brick', top: top0, part: q.get('part') === '100' ? 100 : 10, look: 0, p: 1 };
+  // the stretch still open after n looks: [from, to] in kilograms, and how each look went
+  function open(n, w = state.w, top = state.top, known = state.known) {
+    const T = top ? TOPS[top] : 0, A = KNOWN[known]; let m = 0, k = 1; const went = [], at = v => top ? v * T : v >= 1 ? Infinity : v <= 0 ? 0 : A * Math.tan(v * Math.PI / 2);
+    for (let i = 0; i < n; i++) { m *= 2; k *= 2; const more = w >= at((m + 1) / k); went.push(more); if (more) m++; }
+    return { lo: at(m / k), hi: at((m + 1) / k), next: at((2 * m + 1) / (2 * k)), went };
+  }
+  const told = (o, w = state.w, part = state.part) => o.lo > 0 && o.hi < Infinity && w <= o.hi * (1 + 1e-12) && o.hi - o.lo <= Math.sqrt(o.lo * o.hi) / part;
+  // looks needed, or Infinity where the scale ends short of the thing
+  function need(w = state.w, top = state.top, known = state.known, part = state.part) { if (top && w > TOPS[top]) return Infinity; for (let n = 1; n <= 60; n++) if (told(open(n, w, top, known), w, part)) return n; return Infinity; }
+  const cost = (w, top, known, part = state.part) => top ? w > TOPS[top] ? Infinity : Math.log2(TOPS[top] * part / w) : Math.log2(Math.PI * part * (w / KNOWN[known] + KNOWN[known] / w) / 2);
+  // the things, each about 26 wide with its foot at (0, 0)
+  const ART = { clip: '<path d="M-7,-3L4,-14a3.5,3.5 0 0 1 5,5L-2,2a5,5 0 0 1 -7,-7L1,-15" fill="none" stroke-width="1.8"/>', egg: '<ellipse cy="-8" rx="6.5" ry="8.5" stroke="none"/>', brick: '<path d="M-13,-10H13V0H-13Z" stroke="none"/>', case: '<path d="M-11,-15H11V0H-11Z" stroke="none"/><path d="M-4,-15v-4h8v4" fill="none" stroke-width="2.2"/>', barrel: '<path d="M-8,0Q-13,-11 -8,-22H8Q13,-11 8,0Z" stroke="none"/>', car: '<path d="M-15,-4V-9L-8,-10L-4,-16H6L10,-10L15,-9V-4Z" stroke="none"/><circle cx="-8" cy="-3" r="3.4" stroke="none"/><circle cx="8" cy="-3" r="3.4" stroke="none"/>', engine: '<path d="M-16,-5V-20H-6V-14H8V-20H12V-14H16V-5Z" stroke="none"/><circle cx="-10" cy="-3" r="3.6" stroke="none"/><circle cx="0" cy="-3" r="3.6" stroke="none"/><circle cx="10" cy="-3" r="3.6" stroke="none"/>' };
+  const art = (name, x, y, c, z = 1) => `<g transform="translate(${f(x)},${f(y)}) scale(${z})" fill="${css(c)}" stroke="${css(c)}">${ART[name]}</g>`;
+  const near = w => THINGS.reduce((b, t) => Math.abs(Math.log(t[1] / w)) < Math.abs(Math.log(b[1] / w)) ? t : b)[0];
+  const done = () => told(open(state.look)), lost = () => state.top && state.w > TOPS[state.top];
+  const ease = t => t * t * (3 - 2 * t);
+  function scene() {
+    const el = $('scene'), w = Math.max(300, Math.min(832, el.clientWidth || 832)), small = w < 520, H = small ? 210 : 230, x0 = small ? 42 : 70, x1 = w - x0, y0 = 84; el.setAttribute('viewBox', `0 0 ${w} ${H}`); let s = '';
+    const n = state.look, o = open(n), before = n ? open(n - 1) : null, end = done(), good = end ? 'over' : lost() ? 'off' : 'fg';
+    if (state.top) {
+      const T = TOPS[state.top], X = v => x0 + (x1 - x0) * Math.min(1, v / T); s += `<path d="M${x0},${y0 + 40}H${x1}" stroke="${css('line')}" stroke-width="10"/>`; let d = ''; for (let i = 0; i <= 10; i++) d += `M${f(x0 + (x1 - x0) * i / 10)},${y0 + 52}v${i % 5 ? 8 : 14}`; s += `<path d="${d}" stroke="${css('fg')}" stroke-width="1.5"/>`;
+      s += `<path d="M${f(X(o.lo))},${y0 + 40}H${f(Math.max(X(o.lo) + 2, X(o.hi)))}" stroke="${css(end ? 'over' : lost() ? 'off' : 'b')}" stroke-width="16"/>`; const at = before ? before.next : o.next, more = state.w >= at; s += `<path d="M${f(X(at))},${y0 + 24}v32" stroke="${css('fg')}" stroke-width="3"/>`;
+      if (n) s += `<path d="M${f(X(at) + (more ? 8 : -8))},${y0 + 22}l${more ? 12 : -12},-7v14Z" transform="translate(0,-8)" fill="${css('fg')}"/>`; const out = lost(); s += art(near(state.w), out ? x1 + (small ? 14 : 32) : X(state.w), y0 + 10 - (small ? 14 : 18), 'b', small ? 1.3 : 1.7);
+    } else {
+      const A = KNOWN[state.known], X = v => v === Infinity ? 1 : v / A / (1 + v / A), L = x1 - x0, cur = before ? X(before.next) : .5, was = n > 1 ? X(open(n - 2).next) : cur, e = ease(clamp(state.p / .55, 0, 1)), piv = was + (cur - was) * e, tip = before ? ease(clamp((state.p - .55) / .45, 0, 1)) : 0, near1 = Math.min(1, Math.abs(state.w * (1 - cur) - A * cur) / (state.w * (1 - cur) + A * cur) * 3), dir = before ? before && state.w >= before.next ? 1 : -1 : 0;
+      const ang = dir * tip * (.012 + .05 * near1) * (small ? .8 : 1), px = x0 + piv * L, at = u => [px + (u - piv) * L * Math.cos(ang), y0 + (u - piv) * L * Math.sin(ang)], P0 = at(0), P1 = at(1), up = [Math.sin(ang), -Math.cos(ang)];
+      s += `<path d="M${f(px)},${y0 + 6}L${f(px - 15)},${H - 14}H${f(px + 15)}Z" fill="${css('faint')}" stroke="${css('line')}" stroke-width="1.5"/>`;
+      s += `<path d="M${f(P0[0])},${f(P0[1])}L${f(P1[0])},${f(P1[1])}" stroke="${css('line')}" stroke-width="8" stroke-linecap="round"/>`;
+      const c0 = at(X(o.lo)), c1 = at(X(o.hi)), thin = Math.hypot(c1[0] - c0[0], c1[1] - c0[1]) < 3; s += `<path d="M${f(c0[0] - (thin ? 1.5 : 0))},${f(c0[1])}L${f(c1[0] + (thin ? 1.5 : 0))},${f(c1[1])}" stroke="${css(end ? 'over' : 'fg')}" stroke-width="12"/>`;
+      const g = at(.5); s += `<path d="M${f(g[0] + up[0] * 12)},${f(g[1] + up[1] * 12)}L${f(g[0] - up[0] * 12)},${f(g[1] - up[1] * 12)}" stroke="${css('gold')}" stroke-width="3"/><circle cx="${f(px)}" cy="${y0}" r="6" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2.5"/>`;
+      for (const [P, name, c] of [[P0, state.known, 'a'], [P1, near(state.w), 'b']]) { const z = small ? 1.4 : 1.9; s += `<path d="M${f(P[0])},${f(P[1])}v${small ? 22 : 24}" stroke="${css('fg')}" stroke-width="1.5"/><path d="M${f(P[0] - 28)},${f(P[1] + (small ? 72 : 78))}L${f(P[0])},${f(P[1] + 22)}L${f(P[0] + 28)},${f(P[1] + (small ? 72 : 78))}Z" fill="none" stroke="${css('line')}" stroke-width="1.5"/>` + art(name, P[0], P[1] + (small ? 71 : 77), c, z); }
+    }
+    // the looks, written down: more to the right and red, less to the left and blue
+    const r = small ? 4 : 5.5, gap = Math.min(r * 2 + 5, (w - 24) / CAP), sx = w / 2 - (Math.max(1, n) - 1) * gap / 2; o.went.forEach((m, i) => { s += `<circle cx="${f(sx + i * gap)}" cy="20" r="${r}" fill="${css(m ? 'b' : 'a')}"/>`; });
+    $('scene').innerHTML = s;
+  }
+  const X = w => M + (Math.log10(w) - LO) / (HI - LO) * U, BOT = 306;
+  const shelf = () => THINGS.map(([n, w]) => art(n, X(w), 342, Math.abs(Math.log(w / state.w)) < .03 ? 'b' : 'line', .86)).join('') + `<path d="M${M},${BOT}H${M + U}" stroke="${css('line')}" stroke-width="1.5"/><path d="M${f(X(state.w))},${BOT}v8" stroke="${css('b')}" stroke-width="3"/>`;
+  // what is still open after each look, from a feather's weight to a train's, each ten times the last the same way along
+  function left() {
+    const n = state.look, total = need(), rows = Math.max(12, Math.min(CAP, isFinite(total) ? total : CAP)) + 1, h = (BOT - M - 6) / rows; let s = '';
+    for (let i = 0; i <= n; i++) { const o = open(i), a = o.lo > 0 ? clamp(X(o.lo), M, M + U) : M, b = o.hi < Infinity ? clamp(X(o.hi), M, M + U) : M + U, wd = Math.max(2.5, b - a), y = M + i * h; s += `<rect x="${f(Math.min(a, M + U - 2.5))}" y="${f(y + h * .14)}" width="${f(wd)}" height="${f(h * .72)}" rx="2" fill="${css(i === n && done() ? 'over' : lost() ? 'off' : 'fg')}" opacity="${i === n ? 1 : .38}"/>`; }
+    $('left').innerHTML = `<path d="M${f(X(state.w))},${M}V${BOT}" stroke="${css('b')}" stroke-width="1.5" stroke-dasharray="3 4"/>` + s + shelf();
+  }
+  // every weight, by how many looks it takes: the columns counted, the line the formula; faint, the other known weights
+  function every() {
+    const N = 83, top = 34, Y = v => BOT - Math.min(v, top) / top * (BOT - M), cw = U / N, now = Math.log10(state.w); let s = '';
+    for (let i = 0; i < N; i++) { const lw = LO + (i + .5) / N * (HI - LO), n = need(10 ** lw), bad = n === Infinity; s += `<rect x="${f(M + i * cw + .5)}" y="${f(bad ? M : Y(n))}" width="${f(cw - 1)}" height="${f(bad ? BOT - M : BOT - Y(n))}" fill="${css(bad ? 'off' : Math.abs(lw - now) <= (HI - LO) / N / 2 ? 'over' : 'faint')}" ${bad ? 'opacity=".55"' : ''}/>`; }
+    const line = (T, K) => { let d = ''; for (let i = 0; i <= 160; i++) { const lw = LO + i / 160 * (HI - LO), c = cost(10 ** lw, T, K); if (!isFinite(c)) break; d += (d ? 'L' : 'M') + f(X(10 ** lw)) + ',' + f(Y(c)); } return d; };
+    if (state.top) s += `<path d="${line(state.top)}" fill="none" stroke="${css('fg')}" stroke-width="2.5"/>`; else { for (const K in KNOWN) if (K !== state.known) s += `<path d="${line('', K)}" fill="none" stroke="${css('line')}" stroke-width="1.2" stroke-dasharray="4 4"/>`; s += `<path d="${line('', state.known)}" fill="none" stroke="${css('fg')}" stroke-width="2.5"/>` + `<path d="M${f(X(KNOWN[state.known]))},${f(Y(cost(KNOWN[state.known], '', state.known)) - 9)}V${BOT}" stroke="${css('gold')}" stroke-width="2.5"/>`; }
+    const n = need(); s += `<circle cx="${f(X(state.w))}" cy="${f(isFinite(n) ? Y(n) : M + 6)}" r="6.5" fill="${css(isFinite(n) ? 'over' : 'off')}" stroke="${css('panel')}" stroke-width="2"/>`;
+    $('every').innerHTML = s + shelf();
+  }
+  function buttons() { for (const b of $('segK').children) b.setAttribute('aria-pressed', !state.top && b.dataset.v === state.known); for (const b of $('segT').children) b.setAttribute('aria-pressed', b.dataset.v === state.top); for (const b of $('segP').children) b.setAttribute('aria-pressed', b.dataset.v === String(state.part)); $('bMore').disabled = done() || state.look >= CAP; }
+  function draw() { scene(); left(); every(); buttons(); }
+  let raf = 0, was = 0, all = false; const stop = () => { if (raf) cancelAnimationFrame(raf); raf = 0; };
+  const more = () => { if (done() || state.look >= CAP) return false; state.look++; state.p = calm ? 1 : 0; left(); buttons(); return true; };
+  function tick(t) { raf = 0; const dt = clamp(t - was, 0, 60) / 1000; was = t; state.p += dt * (state.look > 4 ? 2.6 : 1.25); if (state.p >= 1.25) { state.p = 1; if (!all || !more()) { scene(); return; } } scene(); raf = requestAnimationFrame(tick); }
+  const go = () => { stop(); was = performance.now(); raf = requestAnimationFrame(tick); };
+  const rest = () => { stop(); state.p = 1; }, finish = () => { rest(); state.look = Math.min(CAP, need()); draw(); };
+  function begin() { rest(); state.look = 0; all = true; if (calm) { finish(); return; } more(); draw(); go(); }
+  $('segK').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.known = b.dataset.v; state.top = ''; begin(); } }); $('segT').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.top = b.dataset.v; begin(); } });
+  $('segP').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.part = +b.dataset.v; begin(); } });
+  $('bStart').addEventListener('click', () => { rest(); state.look = 0; draw(); }); $('bMore').addEventListener('click', () => { rest(); all = false; if (more()) { draw(); if (!calm) go(); } });
+  // press or drag across either lower figure for a thing of another weight
+  const set = e => { const b = e.currentTarget.getBoundingClientRect(), x = clamp((e.clientX - b.left) / b.width * 360, M, M + U), t = THINGS.find(([, w]) => Math.abs(X(w) - x) < 5); state.w = t ? t[1] : 10 ** (LO + (x - M) / U * (HI - LO)); finish(); };
+  for (const id of ['left', 'every']) { let on = false; const el = $(id); el.addEventListener('pointerdown', e => { on = true; try { el.setPointerCapture(e.pointerId); } catch (_) { } set(e); }); el.addEventListener('pointermove', e => { if (on) set(e); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { on = false; }); el.addEventListener('keydown', e => { const d = { ArrowLeft: -.1, ArrowRight: .1 }[e.key]; if (d) { e.preventDefault(); state.w = 10 ** clamp(Math.log10(state.w) + d, LO, HI); finish(); } }); }
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__heavy = { state, open, need, cost, draw, KNOWN, TOPS }; if (q.has('look')) { state.look = clamp(Math.round(+q.get('look')) || 0, 0, Math.min(CAP, need())); draw(); } else if (q.get('go') === '0' || calm) finish(); else begin();
+})();
+</script>
+</body>
+</html>

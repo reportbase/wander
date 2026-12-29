@@ -3751,7 +3751,8 @@ more, too large and too small alike: 0.3 of a bit for 2, 2.3 for 10, 9 for 1,000
 be guessed, and a bad guess costs little.
 
 Far out, with A left as it is, a thing twice as far costs one bit more told to the same part of itself, and two told to
-the same amount.
+the same amount. `how-heavy.html` shows the price, with a thing weighed against a known weight, and on a scale that
+ends.
 
 Each law has a price of its own. Two buckets, 1/(1 + s)², pay 2 bits at the nexus. The law of one kind of posit, a way
 computers write numbers (even up to the nexus and falling as 1/s² past it; Lindstrom 2019), pays 1. Far out the order
@@ -8140,11 +8141,12 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `apex.html` and `enlarged.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and
 `places-for-three.html` for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4;
 `join.html`, `sieve.html`, `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`,
-`push-by-push.html` and `bakers-fold.html` for §5; `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3;
-`plank.html` and `plate.html` for §5a; `wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and
-`coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html`
-for §10; `there-and-back.html`, `tune-by-order.html`, `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for
-§11; `running-guess.html`, `breaks-in-half.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
+`push-by-push.html`, `bakers-fold.html` and `how-heavy.html` for §5; `any-centre.html`, `lamp-post.html` and
+`city-blocks.html` for §3; `plank.html` and `plate.html` for §5a; `wedges-round.html` for §6a; `tree-sights.html`,
+`round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html`,
+`sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`, `two-taps.html`,
+`round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`, `breaks-in-half.html` and `in-step.html` for
+§15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
