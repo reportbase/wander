@@ -5780,15 +5780,15 @@ Two tidal constituents at one station, M2 (twice a day) and K1 (once a day), are
 stage (its height and rate), but nothing turns the one's height into the other's: buckets (R1692). Between them there
 is no relation space, so no map under their ratio; what a count of that ratio shows is the paint alone, each sine's
 own spread of values, divided. Predicted from that paint, |s| over its median has quartiles 0.5905 and 1.6936, not the
-map's edges 0.4142 and 2.4142 (tan(π/8), tan(3π/8)); Seattle and Los Angeles give 0.5915, 1.6907 and 0.5906, 1.7130,
+map's own 0.4142 and 2.4142 (tan(π/8), tan(3π/8)); Seattle and Los Angeles give 0.5915, 1.6907 and 0.5906, 1.7130,
 0.091 from the map in Kolmogorov distance and 0.005 to 0.006 from the paint's own law.
 
 M2 at two stations a continent apart is two instruments, each had alone, as LIGO's two detectors are; but one phase
 drives both, so their heights are two components of one turned vector, a and b (R1693), and under their ratio stands
 the same map, seen through a skewed pair: the ratio is (b/a)(cos φ + sin φ tan θ), which keeps the stage and moves its
 frame, the pivot to Re z and the thumb to |Im z|, with z = (b/a)e^{iφ} from 2024's amplitudes and lag. Seattle over
-Boston and Charleston over Boston put 2023's hours in that map's slots, the centre and the edges within 0.007 of where
-z put them (−0.116 − 0.761i, −0.094 − 0.550i).
+Boston and Charleston over Boston put 2023's hours in slots laid on that map, the centre and the edges within 0.007 of
+where z put them (−0.116 − 0.761i, −0.094 − 0.550i).
 
 What decides whether a map stands under a ratio is what turns what, not how many instruments read it; LIGO's ratio
 showed the map's numbers with no map under it, because its paint, two centred normals of equal spread, happens to fall
@@ -5836,9 +5836,9 @@ change with the evidence (Tom, 25 November: "This is an internal document so we 
 accurate, our assessments can can be modified later.").
 
 **Find the z: a sort of plays.** A Cauchy met in data is paint, never the stage: the count of a play that turns
-evenly, filling the stage's slots alike (R1695). "Find the z" asks whether a play turns evenly, with the point z and
-what is even named apart from the curve; a fat tail alone is no evidence of a turn, since a mixture of amounts makes
-one too (R719).
+evenly, filling slots of equal weight alike (R1695). "Find the z" asks whether a play turns evenly, with the point z
+and what is even named apart from the curve; a fat tail alone is no evidence of a turn, since a mixture of amounts
+makes one too (R719).
 
 The rule has sorted where it was tried, the turn named from the apparatus before the data each time: four passes on a
 and b, ambient seismic noise at 1–4 Hz (LIGO's ratio of two detectors, counted here before, is buckets, R1692; SMN, the
@@ -6073,9 +6073,12 @@ read only under a carried premise, one material, the mass ratio (b/a)³. Restitu
 numbers put in, amounts and ratios of amounts; the write is the push that leaves each ball its new motion, not the
 numbers it is worked from (R1421).
 
-When, for all balls at once, is the dual vantage's: the world frame, the shared tick, the integrator. "Where and which
-way is read, how much is written, and when is the double vantage's." Every contact sits on a + b = 1 to 2·10⁻¹⁶ (POL
-runs 1 and 9).
+When, for all balls at once, is the dual vantage's: the world frame, and which event comes first over the whole table.
+"Where and which way is read, how much is written, and when is the double vantage's." The engine goes from event to
+event: between two of them each ball's path on the cloth is known whole, and two balls meet at a root of a quartic.
+Steps of a shared tick are left for a sloping table, for crowds of more than 40 balls, for a few games' own rules, and
+for the rare break whose events run out (*The Pool Engine*, `papers/pool-engine.md`, §8). Every contact sits on a + b
+= 1 to 2·10⁻¹⁶ (POL runs 1 and 9).
 
 Contact is the chord's sum, not the arc's squares (R1325): the two agree at the quadrant's ends and part at the
 corner, (½, ½) against (1/√2, 1/√2); the sum joins two parties' readings, stays a sum in every dimension, and needs no
@@ -6204,11 +6207,11 @@ order's, 0.16 to 0.20 against 0.45 ± 0.07): the fit's failure, not the vantage'
 (Grégoire and Chaté 2004 contest continuity). Checked by `runs/vsk/engine-check.mjs` against `vicsek.py`.
 
 **Laws and memory.** The engines keep a law, not a history. Tangent addition, w(s)·w(1/s) = −1 for the turn's writing
-w(s) = (1 + is)/(1 − is) (§7), and Euler's formula hold for every pair of steps at once: what steps do is a law, given;
-which steps were taken is a history, and only history needs keeping. A law leaves an empty place (n, or s) that a read
-fills (which place) or a count (how many, so far); it shortens a chain of writes to its least, and the least is one
-counted step, never zero: "the law gives the expression; one write fills its empty place". A law is a synthesis across
-reads (R1332) and is held where it is stated.
+w(s) = (1 + is)/(1 − is) (§7), and Euler's formula hold for every pair of steps at once: what steps do is a law,
+given; which steps were taken is a history, and only history needs keeping. A law leaves an empty place (n, or s) that
+a write fills (which place) or a count (how many, so far); it shortens a chain of writes to its least, and the least
+is one counted step, never zero: "the law gives the expression; one write fills its empty place". A law is a synthesis
+across reads (R1332) and is held where it is stated.
 
 What is kept is a count laid over writes, held only in things: a number with nothing holding it is nowhere in the
 world. The geometry keeps no memory and no unit; a count keeps memory and no unit; a write both.
@@ -6239,10 +6242,10 @@ One thing is said here for all of them: no data settle the stage (R1695). Where 
 as in QND, HND and SFT, that is the play's layout, and bears on nothing of the Cauchy's.
 
 **The world-of-cycles hypothesis** (R1320, R1745; Tom: "This is read write cycle is very elegant, so much so that it
-might be engine of reality. Just a hypothesis."). What happens in the world is reads and writes in turn: a read holds a
-relation space whole, a write is what it leaves, the next read is of the writes accumulated, and continuous laws are
-the cycle at its limit (R807, R1239). It is a separate hypothesis and not the paper's thesis: the read, the stage and
-the one cycle of §5 stand without it. Nor is it a result. It fails where a write has no read behind it (R1319); a
+might be engine of reality. Just a hypothesis."). What happens in the world is reads and writes in turn: a read
+presents how things stand, a write keeps one place, and the next read is of the place that was kept; continuous laws
+are the cycle at its limit (R807, R1239). It is a separate hypothesis and not the paper's thesis: the read, the stage
+and the one cycle of §5 stand without it. Nor is it a result. It fails where a write has no read behind it (R1319); a
 nucleus decaying is the open case (R1435).
 
 **The tick's bound** (TCK). The cycle has no tick (§4; R1877), so this is a limit on any that a law of motion might be
@@ -6902,34 +6905,36 @@ A reproduction of Hecke; the identification is the reason, not an instance, and 
 says anything of observation.
 
 **The cutoff paints, the Cauchy culls** (HTS, HTT). Fractions counted up to a size fall on the map in a way the size
-sets, four sizes four ways, while the map's K slots stay where they are; and the cull at K = 2, half on each side of
-the corner, is exact under all four, for pairs and for triples.
+sets, four sizes four ways, while K slots laid on the map stay where they are; and the cull at K = 2, half on each
+side of the corner, is exact under all four, for pairs and for triples.
 
 A pair of whole numbers in lowest terms, b/a, is the direction of a point of the whole-number grid, its two components
 with the size removed, a and b themselves (R1692, R1693): the rational slopes are a discrete count, N points laid on
-the relation space. The Cauchy is the density map over it, K slots of equal weight from home to the horizon, fixed from
-K alone, and its purpose is to cull N into K: it is how the discrete meets the continuous (R1687).
+the relation space. The Cauchy is the density map over it. A write lays its K slots on the map, of equal weight from
+home to the horizon, fixed from K alone (R1955), and the map's purpose is to cull N into K: it is how the discrete
+meets the continuous (R1687).
 
 **Three sizes, three paints.** Counting the points needs a declared size, and the size sets how the paint falls on the
-map, never the map. Sized by the length, √(a² + b²), the root of Part I's norm (the Gaussian integers), the paint falls
-on the map's own edges, its quartiles tan(π/8) and tan(3π/8); sized by the sum (fractions up to a denominator) it leans
-to the ends, the sum share's 1/3 and 3; by the larger it leans to the corner, the line's 1/2 and 2: FWD's three laws, in
-integers, as three paints on one map, within 1.4·10⁻⁴ at N = 10⁴, the lean settling as 1/N, lowest terms changing
-nothing.
+map, never the map. Sized by the length, √(a² + b²), the root of Part I's norm (the Gaussian integers), the paint
+falls as the map does, with the map's quartiles, tan(π/8) and tan(3π/8); sized by the sum (fractions up to a
+denominator) it leans to the ends, the sum share's 1/3 and 3; by the larger it leans to the corner, the line's 1/2 and
+2: FWD's three laws, in integers, as three paints on one map, within 1.4·10⁻⁴ at N = 10⁴, the lean settling as 1/N,
+lowest terms changing nothing.
 
 **A size that is no norm.** Here "norm" is the word's wider classical use, a size that grows in step with the pair and
 is never more for two put together than for the two added; the sum, the length and the larger are norms. Sized by the
-product, which is not one, the counts have no total (the cutoff only caps the logarithms' sum, independent amounts under
-a lid) and the paint never settles: ln s spreads as ln N, the ray's dx/x, more of the count landing in the end slots as
-N grows, while the map's K slots still hold all of it; the paint's quartiles at finite N, of ln s over ln N, are ±(½ +
-c/ln N), the lattice's rows giving c = γ − ½ and lowest terms c = γ − ½ − ζ′(2)/ζ(2) (Dirichlet's hyperbola method; a
-guess from the area alone, a smooth stand-in for the count, was killed, this one held blind at N = 10⁸ to 2·10⁻⁵).
+product, which is not one, the counts have no total (the cutoff only caps the logarithms' sum, independent amounts
+under a lid) and the paint never settles: ln s spreads as ln N, the ray's dx/x, more of the count landing in the end
+slots as N grows, while K slots laid on the map still hold all of it; the paint's quartiles at finite N, of ln s over
+ln N, are ±(½ + c/ln N), the lattice's rows giving c = γ − ½ and lowest terms c = γ − ½ − ζ′(2)/ζ(2) (Dirichlet's
+hyperbola method; a guess from the area alone, a smooth stand-in for the count, was killed, this one held blind at N =
+10⁸ to 2·10⁻⁵).
 
 **What the size does not touch.** What is the map's alone held without exception: the cull at K = 2, half the points
-each side of the corner, exactly, under all four sizes at every N. The four sizes are R1618's four ways two parts stand
-against a whole, now as four paints on one map. A reproduction (Peyre 1995; Franel and Landau 1924); the four read as
-one fact was not found in two searches. On the map's own 256 slots the Gaussian lattice is some 600 times more even
-than chance, where the Gaussian primes sit near chance (GPD): that evenness is the primes'.
+each side of the corner, exactly, under all four sizes at every N. The four sizes are R1618's four ways two parts
+stand against a whole, now as four paints on one map. A reproduction (Peyre 1995; Franel and Landau 1924); the four
+read as one fact was not found in two searches. In 256 slots of equal weight laid on the map the Gaussian lattice is
+some 600 times more even than chance, where the Gaussian primes sit near chance (GPD): that evenness is the primes'.
 
 **Triples.** In three members (HTT) the map is the 2D Cauchy on the octant and the cull at K = 2 holds again: the six
 orderings of (a, b, c) equal in count at every N. Under the sum, the length and the larger each pair's paint falls on
@@ -6982,11 +6987,11 @@ reached in finitely many steps (R1607), a writer's arithmetic; the doubling work
 density, a total and a whole bit a pass come together only for the doubling of the two; an end on every fraction is
 Euclid's alone.
 
-**Against the map.** In the map's terms (R1687): the discrete side's own fold keeps no density map that culls. Its ds/s
-reaches neither end in any number of slots of equal weight, where the Cauchy reaches both in K (R1630); its 2²⁴ slots,
-cut at fractions, hold on the Cauchy density map what about 172,000 slots of equal weight would (24 bits less the 6.61
-above), the map's own edges being fractions only at home and the corner (Niven); and the cull's cost is fixed from K
-where Euclid's is set by N.
+**Against the map.** In the map's terms (R1687): the discrete side's own fold keeps no density map that culls. Its
+ds/s reaches neither end in any number of slots of equal weight, where K slots laid on the Cauchy reach both (R1630);
+its 2²⁴ slots, cut at fractions, hold on the Cauchy density map what about 172,000 slots of equal weight would (24
+bits less the 6.61 above), the edges of slots laid evenly on the map being fractions only at home and the corner
+(Niven); and the cull's cost is fixed from K where Euclid's is set by N.
 
 **What is known.** Every piece is classical (Euclid; Stern 1858; Brocot 1861; Minkowski 1904; Daniels and Parry 1962;
 Thaler 1983): a reproduction, nothing killed, the reading ours. It places Euclid's fold beside the handover and does not
@@ -6995,8 +7000,9 @@ force the Cauchy, since the chord's fold has a whole bit too (R1686).
 ## 15a. The write in the world, in part
 
 A place is kept, home goes to its middle and stays there, and the next read's places are no wider than that step. That
-is the rule of the write, and §5 works it out. This section asks what in the world does any of it, and what does all of
-it.
+is the rule of the write, and §5 works it out. As there, the places, the bits and what is kept are the write's, laid
+on a read's density, also where a read is said to have them (R1955). This section asks what in the world does any of
+it, and what does all of it.
 
 It asks three things. What keeps one place of the K, act after act, and starts the next read from what is kept? "A
 grain of dust" does, by an answer that leans (§5, "An answer that leans", says what the lean costs), and "A layer that
@@ -7107,16 +7113,16 @@ again for ever. And against knocks it takes a hold as well, something that resis
 turned to mud.
 
 *What a hold costs.* Home stops where the push falls to the hold, a little short of the thing, and a thing nearer than
-that does not move it. By the push above the places a hold cannot tell apart are alike wherever home stands, 2K of them
-right round, with K about π/2 times the greatest push over the hold. This K is a limit on how fine, and not a K found
-(R1811): only the knocks stop the hold from being as small as you like. It is R1958 in one case (Tom: "Record it"): only
-the greatest push and the hold go in, and no Cauchy, and the 2K places the hold cannot tell apart come out of the two,
+that does not move it. By the push above the places a hold cannot tell apart are alike wherever home stands, 2K of
+them right round, with K about π/2 times the greatest push over the hold. This K is a limit on how fine, and not a K
+found (R1811): only the knocks stop the hold from being as small as you like. It is R1958 in one case: only the
+greatest push and the hold go in, and no Cauchy, and the 2K places the hold cannot tell apart come out of the two,
 each an equal share of the Cauchy wherever home stands (computed; `runs/r1958-hold/check.py`). What is compared is the
-push against what the thing can absorb, not the fisheye against its noise (R1876), so this K is a ceiling and not the K
-at which a thing holds. So where home stands, taken by itself, tells log₂ 2K bits at most, what one write of K places
-keeps right round (R1821; R1955), and waiting tells no more. It is somewhat less, since a thing just across gives no
-push either, and home cannot tell it from a thing at home: from a start anywhere, 1.2 bits for 2 at K = 2 and 3.7 for 4
-at K = 8 (computed; `runs/section-15a-cold/check.py`).
+push against what the thing can absorb, not the fisheye against its noise (R1876), so this K is a ceiling and not the
+K at which a thing holds. So where home stands, taken by itself, tells log₂ 2K bits at most, what one write of K
+places keeps right round (R1821; R1955), and waiting tells no more. It is somewhat less, since a thing just across
+gives no push either, and home cannot tell it from a thing at home: from a start anywhere, 1.2 bits for 2 at K = 2 and
+3.7 for 4 at K = 8 (computed; `runs/section-15a-cold/check.py`).
 
 *What is kept so.* Home gets there without a jump, and where it stands is one of K only when told against another ring.
 So this is not §5's cycle, which keeps one place of the K at each read. Held by friction, home goes again once the thing
@@ -7231,14 +7237,14 @@ a piece at its middle again and again with the thing loose in it (`runs/fit-step
 
 **Ripples under a wave** (R1855). The layer's places are kept no wider than home's last step, for a thing that holds
 still. Is there anything in the world whose places are kept so for one that moves? §5's "K from home's last step" asks
-for three things together: a place is kept and home goes to it, the next places are no wider than a step because of that
-step, and the step is home's. The second is met. A wave moves the water at the bottom to and fro, and the sand lies in
-ripples. While the wave is not too strong for the grain, their width is a fixed part of the water's whole stroke, about
-0.65 of it (Miller and Komar 1980, as cited in Wiberg and Harris 1994), whatever the grain or the beat. The stroke is
-what makes it so, by the eddy it leaves behind each crest. And let the stroke fall far enough, and a new ripple grows
-between each two of the old, so each hollow becomes two (Hansen and others 2001), as a read's places are cut when K
-doubles. They follow many strokes and not the last: in one tank a new crest took a quarter of an hour to come up, some
-700 strokes (Nienhuis and others 2014, read in part).
+for three things together: a place is kept and home goes to it, the next places are no wider than a step because of
+that step, and the step is home's. The second is met. A wave moves the water at the bottom to and fro, and the sand
+lies in ripples. While the wave is not too strong for the grain, their width is a fixed part of the water's whole
+stroke, about 0.65 of it (Miller and Komar 1980, as cited in Wiberg and Harris 1994), whatever the grain or the beat.
+The stroke is what makes it so, by the eddy it leaves behind each crest. And let the stroke fall far enough, and a new
+ripple grows between each two of the old, so each hollow becomes two (Hansen and others 2001), as a write's places are
+cut when K doubles. They follow many strokes and not the last: in one tank a new crest took a quarter of an hour to
+come up, some 700 strokes (Nienhuis and others 2014, read in part).
 
 *What is missing* is that the stroke is the wave's. Which hollow a grain lies in changes nothing about the next stroke,
 so the width follows a step, and the step follows nothing that is kept. It is no cycle. Were the step home's, sand's way
@@ -7474,11 +7480,11 @@ one a square root, which is the handover (found so for sixteen K to 30).
 
 *Fermat's little theorem is how soon an edge comes back.* Where K and M share no factor, an edge of M slots returns
 under the K-fold after as many passes as K's order among the remainders of M, never more than φ(M): at K = 2, three
-passes for M = 7, five for 31, seven for 127. The M slots here go right round. A read's M slots, from home to the
+passes for M = 7, five for 31, seven for 127. The M slots here go right round. A write's M slots, from home to the
 horizon, have edges between those as well, and at an even K the edges between go over to the others and do not come
 back, seven of the thirteen at K = 2 and M = 7. For how many primes the handover visits every edge is Artin's
-conjecture, open; of the 9,591 odd primes below 100,000 it does for 3,603, a share 0.3757 against Artin's 0.3740 (Hooley
-1967).
+conjecture, open; of the 9,591 odd primes below 100,000 it does for 3,603, a share 0.3757 against Artin's 0.3740
+(Hooley 1967).
 
 *Archimedes' polygons are the calibration.* K times the first slot's width is a quarter of the 2K-sided polygon drawn
 round the circle; by the handover's square roots alone it closes on the total by a factor of 4 a pass and reaches it
@@ -7547,17 +7553,17 @@ fractions factoring one way).
 ratios are on the line (Dirichlet 1837; Hecke 1918, 1920; GPD): how fast that paint's lean falls away is the open
 question about the primes, and it is the paint's, never the stage's (R1699).
 
-*A prime is a K.* The whole numbers are browsed K at a time by their remainders: K equal slots, fixed from K alone
+*A prime is a K.* The whole numbers are taken K at a time by their remainders: K equal slots, fixed from K alone
 however far the numbers go, and a ring, the first slot joined to the last, on which slots are added and multiplied
-with no count of how many times round (Gauss 1801); that count, where it is kept, is what the next act browses, a
-digit an act. The join and its crossings are the ones the line has at the horizon (§5, "What crosses the join"; the
-slot by signs, R1697, R1700).
+with no count of how many times round (Gauss 1801); that count, where it is kept, is what the next act takes, a digit
+an act. The join and its crossings are the ones the line has at the horizon (§5, "What crosses the join"; the slot by
+signs, R1697, R1700).
 
 *None of this needs numbers.* A ring of K places holding fruit closes the same way, and the numbers are a paint on the
 ring as the fruit would be.
 
-*A browse of K* is its primes' browses, side by side and one after another, in one way: a ring of six places is a ring
-of two and a ring of three turned together, so which K split is the rings' own.
+*A ring of K* is its primes' rings, side by side and one after another, in one way: a ring of six places is a ring of
+two and a ring of three turned together, so which K split is the rings' own.
 
 *Packaging adds and the cycle multiplies* (R1795). Members packaged as one member of another add: m members in a
 package that is one of n make m + n − 1, and N members always make N − 1 relations of two, however they are packaged
@@ -7565,27 +7571,26 @@ package that is one of n make m + n − 1, and N members always make N − 1 rel
 kept slot is laid out as a whole, which is the relation related with itself K₁ times, then laid in K₂ slots, is a
 write of K₁K₂ slots, for any factoring, and the order goes into the record as digits: (7, 5) is in slot 2 of 6,
 recorded (0, 2) read two then three and (1, 0) read three then two. The same slot is had in no order exactly when the
-parts share no factor, as a browse of six is browses of two and three turned together (above): K₁ slots of the
-relation related with itself K₂ times, and K₂ slots of it related K₁ times, each give the slot's remainder, and
-together the slot, one way. The finest split in no order is into K's prime powers, one way; a prime power can be had
-only in order, so a byte is eight reads of two, each of the next fold. The cost of laying the edges exactly splits the
-same way, φ(K) the product of its prime powers' costs. A read is still one act (R1780): in no order means across acts
-taken in any order, never at once. Checked exactly in pairs, the slot counted as crossings (§5, "What crosses the
-join"), with no angle: 400 relations, K = 2 to 60, every factoring (`runs/prime-share/packaging.py`). This is
-classical (the Chinese remainder theorem; Gauss 1801); the reading is the series'. `two-dials.html` shows both: two
-dials on a chain whose places tell a third, in no order or one inside the other, beside a package opened in one of its
-members alone.
+parts share no factor, as a ring of six is rings of two and three turned together (above): K₁ slots of the relation
+related with itself K₂ times, and K₂ slots of it related K₁ times, each give the slot's remainder, and together the
+slot, one way. The finest split in no order is into K's prime powers, one way; a prime power can be had only in order,
+so a byte is eight reads of two, each of the next fold. The cost of laying the edges exactly splits the same way, φ(K)
+the product of its prime powers' costs. A read is still one act (R1780): in no order means across acts taken in any
+order, never at once. Checked exactly in pairs, the slot counted as crossings (§5, "What crosses the join"), with no
+angle: 400 relations, K = 2 to 60, every factoring (`runs/prime-share/packaging.py`). This is classical (the Chinese
+remainder theorem; Gauss 1801); the reading is the series'. `two-dials.html` shows both: two dials on a chain whose
+places tell a third, in no order or one inside the other, beside a package opened in one of its members alone.
 
 *A prime needs no number either.* On a row it is a place no shorter ring lands on (§5, "The tie"; R1715). By itself it
 is a ring of places on which every turning other than none takes one place through every place, so fruit of several
 kinds, unless all one kind, looks different under every turning, which counted is Fermat's theorem (Golomb 1956). The
-stage at p is the browse p at a time carried on without end, where no whole number is far.
+stage at p is the whole numbers taken p at a time, carried on without end, where no whole number is far.
 
 *What a capacity costs, at the primes.* The ratios at p are a ring too, of p + 1 or p − 1, its size found from inside
-by composing until home returns. The edges of K slots, which cost φ(K) on the line, are remainders at p exactly when 2K
-divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes below five million), the primes
-falling evenly in φ(K) of a browse's K slots: what a capacity costs on the line is how rare the primes are at which its
-edges are remainders, and K = 2 is free on the line and at every odd prime.
+by composing until home returns. The edges of K slots, which cost φ(K) on the line, are remainders at p exactly when
+2K divides that count, and that is so at 1/φ(K) of the primes (K = 2 to 16, the primes below five million), the primes
+falling evenly in φ(K) of the K slots of a ring: what a capacity costs on the line is how rare the primes are at which
+its edges are remainders, and K = 2 is free on the line and at every odd prime.
 
 *What it stands on.* The account at a prime was checked for the odd primes below 200, by exact count
 (`plans/stage-at-a-prime.md`). Every piece is classical. No relation space and nothing read is shown at a prime
@@ -7717,20 +7722,20 @@ the naming leaves alone. Classical: only the Gaussian and the Eisenstein fields 
 rational turn has order 1, 2, 3, 4 or 6 (Niven 1956; the crystallographic restriction).
 
 *What a relation space needs to count each prime.* That prime's turns (R1790). With z a q-th turn, add the turns z^a
-with + where a is a square at q and − where it is not: in whole numbers the sum squares to ±q, + for q = 4k + 1 (q = 3,
-5, 7, 11, 13), as z + 1/z for the eighth turn squares to 2 (above). At a prime p the p-fold sends z to z^p, and keeps
-the sum exactly when ±q is a square at p, exactly when p is a square at q, which is reciprocity (each of the five, all
-1,227 odd primes below 10,000). The line's whole relations hold the eighth turns only: of every relation with |a|, |b|
-up to 40, the 320 whose 8-, 12-, 20-, 28-, 44- or 52-fold is real are the same 320, already real at the 4-fold. So the
-line counts 2 and the horizon alone. The stage holds every prime's turns, as the edges of its slots, the ratios the
-q-fold sends home, laid at the cost q − 1 (above); the polynomial they solve has q for its constant term, so q's
-positive edges multiply to √q, as in reciprocity read on the edges ("Five more", above). So the stage counts every
-prime, each at the price of laying its slots, and 2 alone is counted free, by a whole relation. The chain is relating,
-the K-folds, the edges of K slots, each prime's root as its turns summed or its edges multiplied, and reciprocity as the
-p-fold keeping it: the primes' quadratic laws come from the turns, and the turns from relating. It is how primes are
-counted, not made; a prime itself is a K-fold that does not factor. Past the quadratic the turns still count every law
-that commutes, and no more (below, R1799). Classical: Gauss's sums (Gauss 1811), Eisenstein's edges (Eisenstein 1845),
-Kronecker–Weber (Kronecker 1853; Weber 1886).
+with + where a is a square at q and − where it is not: in whole numbers the sum squares to ±q, + for q = 4k + 1 (q =
+3, 5, 7, 11, 13), as z + 1/z for the eighth turn squares to 2 (above). At a prime p the p-fold sends z to z^p, and
+keeps the sum exactly when ±q is a square at p, exactly when p is a square at q, which is reciprocity (each of the
+five, all 1,227 odd primes below 10,000). The line's whole relations hold the eighth turns only: of every relation
+with |a|, |b| up to 40, the 320 whose 8-, 12-, 20-, 28-, 44- or 52-fold is real are the same 320, already real at the
+4-fold. So the line counts 2 and the horizon alone. The stage holds every prime's turns, as the edges of slots laid on
+it, the ratios the q-fold sends home, laid at the cost q − 1 (above); the polynomial they solve has q for its constant
+term, so q's positive edges multiply to √q, as in reciprocity read on the edges ("Five more", above). So the stage
+counts every prime, each at the price of laying q slots, and 2 alone is counted free, by a whole relation. The chain
+is relating, the K-folds, the edges of K slots, each prime's root as its turns summed or its edges multiplied, and
+reciprocity as the p-fold keeping it: the primes' quadratic laws come from the turns, and the turns from relating. It
+is how primes are counted, not made; a prime itself is a K-fold that does not factor. Past the quadratic the turns
+still count every law that commutes, and no more (below, R1799). Classical: Gauss's sums (Gauss 1811), Eisenstein's
+edges (Eisenstein 1845), Kronecker–Weber (Kronecker 1853; Weber 1886).
 
 *Past the quadratic* (R1799). The turns still count every law that commutes. Sum a prime q's turns in k groups rather
 than two, by which k-th powers at q the exponents are (Gauss's periods): the sums solve a polynomial in whole numbers,
