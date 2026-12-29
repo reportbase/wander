@@ -8175,8 +8175,6 @@ order, the map from the records and the checklist of what must survive are in `p
 - Aaronson, J. (1978). Ergodic theory for inner functions of the upper half plane. *Annales de l'Institut Henri Poincaré
   B*
   14(3), 233–253.
-- José, J. V., Kadanoff, L. P., Kirkpatrick, S. and Nelson, D. R. (1977). Renormalization, vortices, and
-  symmetry-breaking perturbations in the two-dimensional planar model. *Physical Review B* 16, 1217–1241. (Not read.)
 - Åström, K. J. and Bernhardsson, B. (2002). Comparison of Riemann and Lebesgue sampling for first order stochastic
   systems. *Proceedings of the 41st IEEE Conference on Decision and Control*. (A search's summary only.)
 - Aldajani, M. A. and Sayed, A. H. (2001). A stable adaptive structure for delta modulation with improved performance.
@@ -8216,6 +8214,8 @@ order, the map from the records and the checklist of what must survive are in `p
   109(9), 796–805. (The paper not opened; volume and pages checked, its result as later papers give it.)
 - Jones, O. D. and Shen, Y. (2004). Estimating the Hurst index of a self-similar process via the crossing tree. *IEEE
   Signal Processing Letters* 11(4), 416–419. (As a later paper gives it.)
+- José, J. V., Kadanoff, L. P., Kirkpatrick, S. and Nelson, D. R. (1977). Renormalization, vortices, and
+  symmetry-breaking perturbations in the two-dimensional planar model. *Physical Review B* 16, 1217–1241. (Not read.)
 - Kaheman, K., Fasel, U., Bramburger, J. J., Strom, B., Kutz, J. N. and Brunton, S. L. (2022). The experimental
   multi-arm pendulum on a cart. arXiv:2205.06231. (The data read, doi:10.5281/zenodo.6633719.)
 - Kieffer, J. C. (1982). Stochastic stability for feedback quantization schemes. *IEEE Transactions on Information
@@ -8679,6 +8679,7 @@ order, the map from the records and the checklist of what must survive are in `p
 - Zhilenko, D., Krivonosova, O., Gritsevich, M. and Read, P. (2018). Wave number selection in the presence of noise:
   experimental results. *Chaos* 28, 053110. The introduction and results read; the randomness is quoted there from
   their earlier work, not opened.
+
 The entries were checked against Crossref and library catalogues on 3 November 2026; Malmquist (1926) is given as it is
 usually cited, Lie (1880), added 10 November, as `plans/srb-plan.md` cites it, and Buffon (1777), Cauchy (1841) and
 Crofton (1868),
