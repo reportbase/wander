@@ -2834,6 +2834,44 @@ it. The first page is as it was, and no number is changed.*
 *29 December 2026, the same day: `leaf-stream.html` for the forking stream of §15a's "A ridge", C5.30 (Tom: "build the
 next demo"). The passage names the page. No ruling is made and no claim is changed.*
 
+*29 December 2026, the same day: §4 brought into line with R1939 and R1955 on where the read and the write meet (Tom,
+of the wording offered: "yes, bring section 4 into line with that wording"). The passage "K, where read and write
+meet" is "Where read and write meet": they meet at the thumb's value, 1 to the read and a length to the write, and K
+is the write's. "Where physical space steps in" and "K is a setting from physical space" have a clause each to match,
+no longer giving K to both sides. No ruling is made, and no claim or number is changed.*
+
+*29 December 2026, the same day: §16, "The cycle's own claims", brought into line with R1958 (Tom, of the wording
+offered: "yes, bring section 16 into line with that wording"). It called a physical K "a free number". It now says
+that K is a count that comes out of a thing's situation, and that for no thing has it been worked out ahead in a way
+physics does not already have. No ruling is made, and no claim or number is changed.*
+
+*29 December 2026, the same day: R1965 (Tom, of the wording offered: "yes, record the ruling and bring section 3 into
+line"). §3's "The Cauchy is the read's mechanism" no longer has the K places come with the Cauchy, and "Capacity,
+thumb and map, one package" has the three come together in a write, a read having the thumb and the map. A clause each
+to match in §4, §5, §8 and the Closing; C3.5 and C3.25. The first page is as it was, and no number is changed.*
+
+*29 December 2026, the same day: §3, §4, §5 and §10 no longer give a read K places, slots or a capacity of its own;
+they are the write's, laid on the read (R1955, R1965; Tom: "yes, put right those passages in sections 3, 4, 5 and
+10"). §5's head says how its shorter "a read leaves a bit" is meant, as §2 has it for the first page's words. No
+ruling is made, and no claim or number is changed.*
+
+*29 December 2026, the same day: `marble-elastic.html` for §15a's "What gives way", C5.63 (Tom: "build the next demo").
+The passage names the page. No ruling is made and no claim is changed.*
+
+*29 December 2026, the same day: the history of the rulings is taken out of §1 and §4 (Tom: "yes, clean the ruling
+history out of sections 1 and 4"): what was asked and answered, what each ruling reworded or retired, and the "Never
+say" lines, whose points are said plainly where the passage did not say them already. Every ruling's number stays
+except R1948 and R1951, which R1949 reworded and R1953 retired, and so do the words of Tom's that carry the idea. The
+rest of Tom's words are with the rulings in SPN, or were only a go-ahead ("add the why bother to the paper", "yes, add
+a moving thing", "yes, show the ends meeting", "yes, add the sentence"). No claim or number is changed.*
+
+*29 December 2026, the same day: §3 is cleaned of its rulings' history as §1 and §4 were (Tom: "yes, clean section 3
+and fix that line in section 5"), in "What a read is" and "The read in the thumb, the write in its value", and a blank
+line is put back in §5 before "It is no better write". No claim or number is changed.*
+
+*29 December 2026, the same day: `leaning-stack.html` for §15a's "A step that grows", C5.48 (Tom: "build the next
+demo"). The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

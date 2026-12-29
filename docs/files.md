@@ -974,6 +974,21 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`leaning-stack.html`, a leaning stack (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section 66;
+§15a's "A step that grows" (C5.48, R1859). A stack of pads whose joints stick, weakly to strongly, pushed at its top by
+weights, one a turn moved to the side a ring is on. Under it the ring and the top turn by turn; every step; the top
+against the push, Rayleigh's loops; and for moves from a quarter of the first step to 256 of them how far off the top
+is, against a step always the same. `?rub=0`, `?kept=0`, `?go=0`. `window.__stack` (`state`, `run`, `sticky`, `off`,
+`every`, `draw`, `FIRST`). `runs/growing-step/check.py` is the paper's own run. No text on it.
+
+*`marble-elastic.html`, a marble on an elastic (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`,
+section 65; §15a's "What gives way" (C5.63, R1862). A marble in a grooved card, tied by an elastic to a hand; it holds
+until the hand is G grooves off and then goes to the next. Under it the way the hand went and the same way at one pace
+with its stops left out, each with its list, green where the two agree and violet where not; and for every reach from a
+half to two, what it costs for a hand that goes by chance, and how many goings undo the one before. `?reach=` 0.51 to 2;
+`?shaken=1`; `?go=0`. `window.__elastic` (`state`, `run`, `evenly`, `hand`, `shared`, `walk`, `deep`, `reachOf`, `lies`,
+`cost`, `draw`, `long`). `runs/gives-way/check.py` is the paper's own run. No text on it.
+
 *`leaf-stream.html`, a leaf on a stream that forks (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`,
 section 64; the picture in §15a's "A ridge" (C5.30, R1835). A stream drawn as wide as its flow, forking five times into
 32 mouths, and a leaf let go anywhere across it. Under it each branch the leaf was in, drawn as wide as the first
