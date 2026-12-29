@@ -246,3 +246,59 @@ is not told.
   count there is 3 to 6 times too small.
 - **The paper.** C4.47 stays open and nothing in it is changed. A run that could tell would need a cluster update
   (Wolff's), so single chains decorrelate at L = 64; that would be a new plan, for Tom.
+
+## Run 4, with a cluster update: planned
+
+*Plan, 29 December 2026 (Tom, asked whether to plan run 4 with a cluster update or leave C4.47 open: "yes"). Written,
+committed and merged before run 4. The verdicts of runs 2 and 3, not told, stand whatever run 4 gives.*
+
+**Why runs 2 and 3 could not tell.** Both moved one magnet at a time. At L = 64 near the border, the direction of the
+whole sheet then wanders so slowly that a chain of 7.5×10⁴ sweeps does not explore it. Past the crossing, single
+chains differed by about 0.1 in m_q.
+
+**What changes.**
+
+- **The update.** Each step is one Metropolis sweep, as before, followed by Wolff clusters until about L² magnets have
+  been flipped.
+  - A cluster is grown about one of the 2q mirror lines at the places' own angles, πj/q, chosen at random. A mirror
+    there takes a place to a place: k → (j − k) mod q.
+  - A neighbour joins with probability 1 − exp(−2(r·sᵢ)(r·sⱼ)/T) where that product is positive, r being the line's
+    direction (Wolff 1989; for clock models, e.g. Tomita and Okabe).
+  - The kernel is in C, compiled at run time with gcc and called from Python, since a cluster grown in Python is too
+    slow at L = 64. The C is a few dozen lines and is committed with the scripts.
+- **A check on the chains.** For each chain and point, the integrated autocorrelation time of cos(qΦ) is estimated by
+  the usual windowed sum. A point is **flagged** if it is more than a hundredth of the chain's measured steps.
+- **Heats.** Twelve heats from 0.85 to 1.25 times 8π/q², evenly spaced. Run 3's borders fell at 0.98 to 1.14, so the
+  window now leaves room above them. Said here, it is why border-against-8π/q² is not a prediction.
+- **Sizes and chains.** L = 32 and 64, with 16 kept for the record. Four independent chains a point, each settling 2×10³
+  steps from the ordered start and measuring 2×10⁴ steps.
+- **The border.** As in run 3: a cubic fitted to d = m_q(64) − m_q(32) over the heats, weighted by the chains' standard
+  error; one root going from positive to negative, or not told. Each chain fitted alone gives four borders, and the
+  border is told when all four exist and their standard deviation is at most 5% of the border.
+- **The scripts.** `runs/nfc/clock4.py`, its C kernel and `runs/nfc/score4.py`, written and committed before any of run
+  4's output is read. If the run passes four hours it is stopped and is not told.
+
+**Predictions for run 4.**
+
+- **R0, that the method works.** The border at q = 6 is within 5% of 0.701, the literature's lower border (Tomita and
+  Okabe, 0.7014). At these sizes the crossing can sit off the large-sheet value, and 5% allows for that. Also, no more
+  than one point in eight is flagged.
+- **R1.** A border is told for all four q.
+- **R2.** The slope of ln q against ln s* is within 0.15 of −1, and not within 0.15 of −½ or −⅓.
+- **R3.** At every q, q·s* is between 2.5 and 6.
+- **R4, on the hypothesis.** At every q, the hypothesis's count, π/√(8s*) under the σ declared and (π³/(32 s*))^⅓ as an
+  amount, is under half of q.
+
+**Not told.** Run 4 is not told if R0 fails, or if R1 fails for two or more q. If exactly one q is not told, R2 to R4
+are scored on the other three.
+
+**What it would say.** R0 to R4 holding would fail C4.47 on the clock model, under the σ declared and as an amount. On
+this model the count follows the width of a place against the noise, not the fisheye next to home. It is one model, a
+simulation with a classical law and a handed q. It is no evidence about the world, and never says that a magnet finds
+K. A wording for §4 and C4.47's row would then go to Tom.
+
+**What would save the hypothesis.** R2's slope within 0.15 of −½, or R4 failing at two or more q.
+
+### Run 4 results
+
+*None yet. Run 4 waits on Tom's go-ahead.*
