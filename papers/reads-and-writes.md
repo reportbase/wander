@@ -5636,8 +5636,8 @@ came with no angle, even spacing least in every minimization tried (FAB).
 
 Behind the calendar's dial, y = (x − c)/(x + c) with Chebyshev leaves held ratio content to the same error from 10 to
 10¹² thumbs (1.14 to 1.23·10⁻³ at 24 leaves), K terms and no N, while content with a size was lost by a ratio window
-at once (DBR, `dial-bridge.html`). **Checked** (`tb_classical.md`, `tb_algebra.md` and `tb_spectral.md`, in the draw
-repository; Merilees 1973, Orszag 1974).
+at once (DBR, `dial-bridge.html`). **Checked** (`tb_algebra.md` and `tb_spectral.md`, in the draw repository; Merilees
+1973, Orszag 1974).
 
 **What the read alone holds: what is rational in its slopes** (RAH). The read alone is here one vantage's reads taken
 together (§10; R1772), against both hemispheres. Of the 84 monomials a^p b^q c^r to degree 6, the 50 of even degree

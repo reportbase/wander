@@ -2812,6 +2812,12 @@ demo"). The passage names the page. No ruling is made and no claim is changed.*
 *29 December 2026, the same day: `on-a-hilltop.html` for §15a's "A ridge", C5.29 (Tom: "build the next demo"). The
 passage names the page. No ruling is made and no claim is changed.*
 
+*29 December 2026, the same day: §11's "The Tangent Bridge" cites draw's `tb_algebra.md` and `tb_spectral.md`, and no
+longer `tb_classical.md`, the theorem's earlier presentation, all of which `tb_algebra.md` carries (Tom, of draw's papers:
+"yes, archive tb_classical and fix the other papers"). Draw's papers had called the halving by two forced; it comes with
+a first cut at the corner and any other factor tiles from a cut of its own, as R1803 has it for K, and essay 34 says so.
+No ruling is made, and no claim or number is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

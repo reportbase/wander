@@ -372,8 +372,8 @@ completed circle's tools. Essay 34 gathers them.
 
 ## Sources
 
-The Tangent Bridge papers in the draw project (`reportbase/draw`, `papers/`): *The Tangent Bridge Theorem* (the classical
-presentation, `tb_classical.md`), its algebraic presentation (`tb_algebra.md`), *The Tangent Bridge in the Spectral
+The Tangent Bridge papers in the draw project (`reportbase/draw`, `papers/`): *The Tangent Bridge Theorem*
+(`tb_algebra.md`, which has taken the place of the classical presentation), *The Tangent Bridge in the Spectral
 Court* (`tb_spectral.md`, §§17–22: the slope kernel as a rotation raised to the depth, aliasing, the fast transform as the
 cascade, Fejér's cure), and *TVF — The Tangent Vector Format* (`tvf.md`). The classical results they restate are
 Lebesgue's lemma, Jackson's estimate, Erdős and Turán's bound on the Lebesgue constant, Faber's theorem, Fejér's
