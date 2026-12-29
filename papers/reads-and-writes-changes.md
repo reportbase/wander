@@ -2865,6 +2865,10 @@ except R1948 and R1951, which R1949 reworded and R1953 retired, and so do the wo
 rest of Tom's words are with the rulings in SPN, or were only a go-ahead ("add the why bother to the paper", "yes, add
 a moving thing", "yes, show the ends meeting", "yes, add the sentence"). No claim or number is changed.*
 
+*29 December 2026, the same day: §3 is cleaned of its rulings' history as §1 and §4 were (Tom: "yes, clean section 3
+and fix that line in section 5"), in "What a read is" and "The read in the thumb, the write in its value", and a blank
+line is put back in §5 before "It is no better write". No claim or number is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

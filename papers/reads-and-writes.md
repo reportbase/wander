@@ -1864,27 +1864,22 @@ slots fall on a line, and what four of their edges, kept, tell, which K it is, a
 and what K slots hold, and what they are calibrated against. It ends with a drawing of a look.
 
 **What a read is.** A read presents the whole, every way a and b stand, as the Cauchy density, dt/(1 + t²), in thumbs,
-and has no concept of anything, K or N (R1955, rewording R1881; R1584). A write lays its K places on it, from home to
-the horizon, all at once, in the value physical space gives the thumb; the density map is the weight the K places share.
+and has no concept of anything, K or N (R1955, R1881, R1584). A write lays its K places on it, from home to the
+horizon, all at once, in the value physical space gives the thumb; the density map is the weight the K places share.
 Neither the read nor the write is a value or a point in the relation space, which is what the arctangent, turning a
 ratio into an angle, makes of it (R1540). The laying is one act, discrete, with no duration; what is continuous is the
 density it is laid on, never the act (R1620). It is synchronous: whatever arrives lands in every slot of the layout in
 one frame, not in a sequence or a lookup (R1541). The relation space is not walked, run, covered or indexed; nothing
 goes some way toward the horizon (R1584, R1546).
 
-*The read in the thumb, the write in its value* (R1955, rewording R1881; Tom: "the one idea that seems impactful is
-the idea of the thumb and the Nexus. the read presents the cautchy density, the write lays it's k on top. in
-relational space, the k is in terms of the thumb. in physical space, the k is in terms of value physical space
-assignment to the thumb."; "the read is in terms of the thumb, the write is in terms of the assigned value to the
-thumb. the read has no concept of N, so it would not care about were the Nexus is. that just separates K."; "the read
-has no concept of anything, k or N."; asked whether to record it with the first page left as it is: "rule and record,
-leave the first page"; as R1950's "we just overlay k on top"). The read presents the Cauchy density in thumbs: home,
-the horizon and the weight between, with no K, and no concept of anything. The write lays its K slots on top, in the
-value physical space gives the thumb. The nexus is where the write's K is separated, half before and half after; it is
-nothing to the read. The count and each slot's weight are the same in thumbs and in the thumb's value, so the value
-sets no K (R1939). What is kept, one of K slots, and its log₂ K bits, are the write's. The first page is left in its
-own words, and its "every read has its K places" is said of the read done from physical space (R1958). Never say a
-read lays, has, holds, leaves, marks or knows anything; say what the density is, and what the write lays on it.
+*The read in the thumb, the write in its value* (R1955, R1881, R1950; Tom: "the read is in terms of the thumb, the
+write is in terms of the assigned value to the thumb. the read has no concept of N, so it would not care about were
+the Nexus is. that just separates K."). The read presents the Cauchy density in thumbs: home, the horizon and the
+weight between, with no K, and no concept of anything. The write lays its K slots on top, in the value physical space
+gives the thumb. The nexus is where the write's K is separated, half before and half after; it is nothing to the read.
+The count and each slot's weight are the same in thumbs and in the thumb's value, so the value sets no K (R1939). What
+is kept, one of K slots, and its log₂ K bits, are the write's; the read lays, keeps and marks nothing. The first page
+is left in its own words, and its "every read has its K places" is said of the read done from physical space (R1958).
 
 **K is laid on top** (R1950; Tom: "we have k discrete slots thats it.   but a relation space creates the curviture.
 we just overlay k on top."). Two things meet in a read, and each brings its own. K brings slots, a finite number of
@@ -3549,6 +3544,7 @@ with none, leave the same list, all 2,000 times tried. A clock on the train's ow
 still the lists are the same, since it rests when the train does. With a clock on the wall they part, and a train that
 has stood for twenty strikes is told to a millionth of the way between two stations, at even strikes or uneven. So what
 is needed is not a clock but something that does not stop when the thing does.
+
 *It is no better write.* The first page's write is this rule with the leavings bringing no read, and it does both
 things already, by reading at every beat. Worked with places half as wide as the step, and to as many reads, home is
 off by about as much for a thing that goes by chance, 0.27 of what the move takes against 0.25, and by more for a
