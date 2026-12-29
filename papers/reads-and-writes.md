@@ -419,6 +419,19 @@ b. It is clean only where one value is given to both. Were a and b given differe
 carry V/H, which nothing in h and v removes, only a bridge (R1766, §6 "B = A and B*"); that one value serves both is
 what the declaration V = H says (R1962). The multiplying and dividing are physical space's (R1957).
 
+*Why the two are kept apart* (Tom: "so the question is why bother separating relational space from physical space. it's
+because of the read itself is in relational space and the write is in physical space."; "add the why bother to the
+paper"). The read is in relation space and the write in physical space (R1939, R1956), and that is the reason to keep
+the two apart. The read asks no size, so it is the same for every anchored pair, whatever a and b are (R1959): kept in
+relation space, nothing about it changes from one thing to another. The write needs sizes: it lays K places in lengths,
+the thumb's value given (R1955), and K comes out of physical space's situation (R1958). The thumb's value is the hinge:
+assigned for the write and divided out for the read, cleanly, so neither side carries into the other (R1963). Taken
+together, sizes come into the read, and with them what belongs to physical space: a declared total and π (R1960), V = H
+(R1962), the circle and the angle, and an error B*/A that only a bridge removes (R1766). The pieces are classical; what
+classical physics leaves conflated is which side each belongs to (Tom: "these two things are known, but conflated and
+not clearly separated by classical physics."). A read is done from physical space (R1958), and what it presents is
+relation space's, the density in thumbs.
+
 *The exchange.* Swapping a and b changes how the two ends are written: what was all a is now all b. It moves no home
 (§5; R1880), and it leaves the nexus where it is. Written as the **ratio** s = b/a, which runs from 0 at home without
 end toward the horizon, the exchange is s ↔ 1/s, and of all the ratios only the nexus, s = 1, is its own inverse.
