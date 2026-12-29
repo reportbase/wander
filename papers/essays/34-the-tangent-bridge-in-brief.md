@@ -2,7 +2,7 @@
 
 *The thirty-fourth of a series of essays on what can be known from where one stands. Draft, 26 November 2026. A summary
 of the draw project's four Tangent Bridge papers, read through on that day: *The Tangent Bridge Theorem* in its algebraic
-presentation (`tb_algebra.md`, which carries forward everything of the earlier `tb_classical.md`), *The Tangent Bridge in
+presentation (`tb_algebra.md`, which carries forward everything of an earlier, classical one), *The Tangent Bridge in
 the Spectral Court* (§§17–22) and its preliminary §23 on the aperture. Every number below is the papers'; nothing was
 rerun here, except §8, the series' own test of the bridge on the read's hemisphere (TBH). Essay 10 took up the same papers from the side of an array; this one gathers their results in one place and
 says which are classical, which are the papers' own, and where the papers' wording goes further than this series' rulings.*
@@ -100,8 +100,8 @@ Three findings come with it.
 
 - **The reachable counts are Gauss's.** tan(π/2N) is constructible exactly when 2N is a power of two times distinct
   Fermat primes, so the halving builds N = 2^m, and with the seeds tan(π/6) and tan(π/10) also 3·2^m and 5·2^m; at
-  N = 33 or 72 the tangent comes back. The radix the papers force for tiling, 2, is also the one that keeps every leaf
-  constructible.
+  N = 33 or 72 the tangent comes back. The papers halve because their first cut is at the corner; cut elsewhere, any
+  other factor tiles as well. Two and its powers are the only ones that keep every leaf constructible at every depth.
 - **The written form of the half-angle matters.** The textbook (√(1 + t²) − 1)/t is the same number and subtracts
   near-equals; built that way the lattice drifts to 1.6·10⁻⁹ by N = 2048, against 10⁻¹³ for the rationalised form. Four
   orders of magnitude between two expressions equal on paper.
@@ -362,9 +362,9 @@ ruler and ratios alone.
 
 ## Sources
 
-The four Tangent Bridge papers in the draw project (`reportbase/draw`, `papers/`): *The Tangent Bridge Theorem*,
-algebraic presentation (`tb_algebra.md`, §§1–16 and Appendices A–B; the classical presentation `tb_classical.md` is its
-earlier draft), *The Tangent Bridge in the Spectral Court* (`tb_spectral.md`, §§17–22) and *§23 — The aperture band is
+The Tangent Bridge papers in the draw project (`reportbase/draw`, `papers/`): *The Tangent Bridge Theorem*,
+algebraic presentation (`tb_algebra.md`, §§1–16 and Appendices A–B, which has taken the place of the classical
+presentation), *The Tangent Bridge in the Spectral Court* (`tb_spectral.md`, §§17–22) and *§23 — The aperture band is
 constructible* (`tb_spectral_notes.md`, preliminary). The classical results they restate are Lebesgue's lemma, Jackson's
 estimate, Erdős and Turán's bound, Erdős (1961), Lozinski and Kharshiladze, Faber's theorem, Fejér's summation,
 Bernstein's inequality, Chebyshev interpolation, the periodic Shannon multiresolution analysis, the Cooley–Tukey

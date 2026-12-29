@@ -133,8 +133,8 @@ terms. What needs no table is the steering, a sign at each step; making the targ
 ## 7. The Tangent Bridge: proved from no standpoint, run from one
 
 One algorithm does in a single place what this essay and the last have been sorting. It is draw's Tangent Bridge, a set
-of papers in the draw project (reportbase/draw: a classical presentation, `tb_classical.md`, and an algebraic one,
-`tb_algebra.md`), set out at length in essay 10. Nothing here is new to them; this section only places them in the
+of papers in the draw project (reportbase/draw: the theorem, `tb_algebra.md`, and its spectral companion,
+`tb_spectral.md`), set out at length in essay 10. Nothing here is new to them; this section only places them in the
 sorting. It is not part of ALG's test, and draw was not rerun for it.
 
 **The problem.** Store N values of a curve at N places spaced evenly round a circle, and rebuild the curve from them. The
@@ -282,7 +282,7 @@ atan does: a single slope was asked to do a pair's work past a quarter turn.
   run the test"; "Yes, write essay 29".
 - `plans/alg-plan.md`, `runs/alg/alg.py`, `runs/alg/alg2.py`, outputs `runs/alg/alg-run1.txt`, `alg-run2.txt`.
 - Essay 28 (`28-two-statements-of-one-theorem.md`): the theorems sorted. Essay 10 (`10-arrays-and-the-circle.md`)
-  §3–§4: the Tangent Bridge in full; draw's `papers/tb_classical.md` and `papers/tb_algebra.md` (reportbase/draw). Essay 22 (`22-god-mode-and-a-vantage.md`): the
+  §3–§4: the Tangent Bridge in full; draw's `papers/tb_algebra.md` (reportbase/draw). Essay 22 (`22-god-mode-and-a-vantage.md`): the
   walk on whole numbers, TWK and PWL. Essay 12 (`12-what-an-array-is.md`) §9: what a machine can keep. Essay 24
   (`24-only-a-name.md`): notation and content.
 - J. E. Bresenham, "Algorithm for computer control of a digital plotter", *IBM Systems Journal* 4(1), 1965. J. E. Volder,
