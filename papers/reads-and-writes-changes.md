@@ -2924,6 +2924,11 @@ C5.94 (Tom, asked whether to add essay 74's finding: "Add it to section 5"). Tha
 was there. New are any part f, the exact bound on how far home can go, and the figures at 1 and 0.625. No ruling is made
 and no premise is moved.*
 
+*29 December 2026: §5's B4 made (Tom: "Section 5 cuts"; "Apply and continue"; `plans/section-5-cuts.md`). "One pair,
+two uses" takes in "The read's frame needs no angle", "The Cauchy as a number system" its checks and its shape, and "The
+cycle as a system" its round table, tightened: 78 lines to 66. Every ruling, run, script and figure is kept, and so are
+C5.4 and C5.81, whose headings stand. No ruling and no claim's kind changed.*
+
 *29 December 2026: the table of §15a's cases put right (found while looking for a moving thing that does all of the
 write). It said that the ring's places and the crystal's are wider than home's step. §5 has them just as wide at every
 act (R1862). What those two miss is that home goes to the kept place's end and not its middle, and that a thing at
