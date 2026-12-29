@@ -3805,72 +3805,32 @@ slots and stays the K relation space, the DHV joins every read into one sphere a
 What slots laid from K alone do on data is in §9.5: addresses, and clusters of stars found by a read, a moved pivot
 and a read again. Other measured data read by comparisons are in §9.6, and primes and number fields in §9.7.
 
-A thing is a write; the relation space is what is read (R1679, R1684). A relation space is a relation pair, a and b,
-and every way they stand (R1954), continuous and read; a thing is a write, discrete, the smallest one bit, and the
-record of writes is what this paper's counts, means, masses and places come from (kept in the world whether or not
-anyone knows it, R1746; what keeps it is not known, R1713). No thing reads. The relation space is the set of all
-possible ways two relations stand relative to each other; a bit picked implies its two ends and every way they stand,
-the next read (R1645). A facing is a member, and a relation space is every way its facings stand relative to each
-other (R1733).
+*What this rests on, told in* Reads and Writes. Relation space comes first, and each play in this paper, light, mass,
+a spin's state, a star's parallax, is laid on a stage already there (its §1; R1672, R1684). There too are why relation
+a and relation b are not buckets (§1; R1681), why the slots throttle and do not truncate, with the river and the
+reservoir (§3; R1675, R1678), and why the slots' layout is free to every thing, what pushes a write and how many parts
+a thing has being physical space's (§4; R1669). Four things of it are needed for the seams.
 
-Relation space comes first (R1672, R1679). What the papers describe is relation space, and their pictures are human
-aids. Its geometry is universal, free to every actor and play, and logically prior to any physics: each play in this
-paper, light, mass, a spin's state, a star's parallax, is laid on a stage already there. That what is read is a
-relation space is no separate premise: the single vantage, forced, has one (R1719). The premise put in is that a and b
-recombine linearly (R1686, R1742). The classical echoes are Leibniz, Kant and Rovelli.
+*Where sizes come in* (R1673, R1674, R1681). The SHV sizes neither relation and reads how a and b stand, the chord a +
+b = 1 (in h and v, v/h = b/a; R1961), half the weight each side of the corner whatever N. The DHV gives a and b sizes,
+H and V, and declares that the 1 is a length, V = H (R1766), to get a whole: a total, a scale, a mean. Every length is
+then off by V*/H until a bridge. H and V are physical space's, and there is none in relation space (R1962). So V = H
+enters only where the relation is turned into amounts, and that is where this paper's bridges are needed.
 
-Relation space, not lengths or volume (R1673). The relation space is every possible way two things relate, given whole.
-The corner and the exchange follow from it; the stage's weight is laid on it, a premise (R1686). H and V are the total
-sizes of the two relations, physical space's, which a bridge carries in, the physics this paper tests; there is no H and
-V in relation space (R1962), they are not the relation, and reading them as it brings in scale and V*/H. It is relation
-a and relation b, the chord a + b = 1 (in h and v, v/h = b/a; R1961), home and horizon both reached, the weight greatest
-where a = b (R1681).
+*Where N comes in* (R1675, R1678). A read has no N, and a write has only K. Every number in this paper that needs N, a
+total, a mean, a place, an amount, comes from a count of writes or from a declaration, and a bridge carries it; none
+of it comes out of a read. The writes are the record that counts, means, masses and places are had from, kept in the
+world whether or not anyone knows it (R1746); what does the keeping is not known (R1713).
 
-Relation a and relation b, not buckets (R1681). A relation space is relation a and relation b, the two parts of one
-relation, so the more of a, the less of b, with nothing added; buckets are containers, two things that never relate,
-and picture a thing, not a relation. The SHV reads how a and b stand and sizes neither; the DHV gives a and b sizes, H
-and V, and declares that the 1 is a length, V = H (R1766), and only there does the relation become the amounts this
-paper's bridges carry.
+*What a corner carries* (R1677, R1822). The thumb is the read's unit, the gap from the pivot to the picked point, and
+laid from home it ends at the corner, a = b, s = 1, the stage's median, with no unit, no V = H and no bridge. Every
+corner in this paper (a pair's equal share, the stage's median of a ratio, the edge at K = 2) is where a thumb ends
+for some named pair, and none of them carries an amount until a bridge is named.
 
-The two vantages on a and b (R1674, R1681). With N unknown, the SHV sizes neither relation and reads how a and b
-stand, the chord's a = 1/(1 + s), every value held in K slots, half the heat each side of the corner whatever N; the
-DHV gives a and b sizes and declares that the 1 is a length, V = H (R1766), to get a whole: a total, scale, a mean and
-π, every length off by V*/H until a bridge. That is the K and N relation spaces of §13.1 in one picture, and it says
-where V = H enters: only where the relation is turned into amounts, which is where this paper's bridges are needed.
-
-The thumb ends at the corner (R1677, R1822). In the SHV neither relation has a size, and the thumb is the gap from the
-pivot to the picked point, the read's unit. Laid from home it ends at the corner a = b, s = 1, the stage's median: no
-unit, no V = H, no bridge; two equal amounts are that corner once sizes are given, a step toward the DHV. Every corner
-in this paper (a pair's equal share, the stage's median of a ratio, the K = 2 read's edge) is where a thumb ends for
-some named pair, and none of them carries an amount until a bridge is named.
-
-Throttled to K (R1675). The heat map holds the whole sweep, and a write lays K slots of equal heat on it, home to the
-horizon, so what is kept is throttled to K, not truncated (R1955); N is never read, only K. Every number in this paper
-that needs N, a total, a mean, a place, an amount, comes by a count of writes or a declaration, and a bridge carries
-it; none of it comes out of a read.
-
-The river and the reservoir (R1678). N is the river, continuously flowing, the play's; K is the reservoir, the relation
-space in K equal-heat slots, holding the whole river at every K. The throttle is the exchange, which folds the far
-field onto the near; a spillway, which holds the level by discarding the excess, is what the Cauchy does not do. What
-builds up over time is the record of writes, counted, and every N in this paper comes from it or from a declaration.
-
-Geometry names no setter (R1669). The stage prefers no end, so what tips a write is injected from outside the cycle,
-by the play: gravity on a beam, a chemical gradient, anything that acts on both members; the tilt is the sign of h − v
-whatever supplies it (R1655). A write meets the stage through a discrete capacity K, the slots it keeps one of
-(R1679), adapted to its purpose geometrically, by its layout: the packing about the corner, where the pivot stands,
-the zoom. Every layout is open to every thing at no cost, as the stage is; what a thing has to hand (its count of
-parts) and what pushes it are physics, the thing's and the play's, and the runs that would measure them (DGT's routes,
-R1659) are of that side. Nothing in the tables above changes: the settings were geometry's before they had a name.
-
-A relation pair, and a bit (R1670, R1679, R1954). The pair's relation space is what a read presents, open to the
-horizon. A write keeps one of K places of it, log₂ K bits, and at K = 2 that is one bit, the smallest thing (R1821).
-The sweep between two picked points, at a locked pivot, is a second kind: no horizon, endless points between its ends,
-one stage with the open sweep under the Cauchy (a Möbius map), kept only where two ends are held at once, by writes
-put together. Bounded sweeps are geometry's byte mechanism, bit for bit the handover's (BYS run 1's first route is
-this); parallax, the pivot moved and a link carried, is the play's and gives scale. Words are writes put together.
-Things are writes, and they can aggregate, their faces cancelling into the payload's pull (R1632) or summing to a
-single collective face; how they aggregate is not known. Human observation, built from these and far more complicated,
-is a metaphor only.
+*Two kinds of sweep* (R1670). The relation space of the pair a and b (R1954) is open to the horizon. The sweep between
+two picked points, at a locked pivot, is a second kind: no horizon, one stage with the open one under the Cauchy (a
+Möbius map), and kept only where two ends are held at once, by writes put together. A byte got by halving it is bit
+for bit the handover's (BYS run 1). Parallax, the pivot moved and a link carried, is the play's and gives scale.
 
 ### 13.2 The seams found
 
