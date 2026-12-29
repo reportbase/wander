@@ -950,6 +950,16 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`how-heavy.html`, how heavy is it (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section 60; §5's
+"What no range costs" (C5.33). A beam with a known weight at one end, blue, and a thing at the other, red. At each look
+the pivot is set at the middle of the places still open, by the read's weight, and the beam tips one way; gold is where
+the two would be equal. Or a scale that ends at 10, 100 or 1,000 kg, halved evenly. Under it what weights are still open
+after each look, and every weight from a third of a gram to 300 tonnes by how many looks it takes, the columns counted
+and the line the formula, violet where the scale never tells. Press or drag either for a thing of another weight.
+`?thing=` kilograms; `?known=` egg, brick, car; `?top=` 10, 100, 1000; `?part=100`; `?look=`; `?go=0`. `window.__heavy`
+(`state`, `open`, `need`, `cost`, `draw`). `no-end.html` is the slider with no largest amount; this is what that costs.
+No text on it.
+
 *`with-a-stick.html`, measured with a stick (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section
 59; §11's "One length counted makes the rationals; two lengths make square roots; a limit makes the transcendentals"
 (C11.8). A plank, the brace of a gate or a wheel rolled once, its size to drag, and against it one stick cut into n
