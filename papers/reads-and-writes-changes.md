@@ -2869,6 +2869,9 @@ a moving thing", "yes, show the ends meeting", "yes, add the sentence"). No clai
 and fix that line in section 5"), in "What a read is" and "The read in the thumb, the write in its value", and a blank
 line is put back in §5 before "It is no better write". No claim or number is changed.*
 
+*29 December 2026, the same day: `leaning-stack.html` for §15a's "A step that grows", C5.48 (Tom: "build the next
+demo"). The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -7310,11 +7310,12 @@ thing that holds still is not closed in on: that has the marks of the passage be
 
 *What is still put in* is the push. In rock it is a field from outside, and nothing there gives one like push at each
 read toward the side a thing is on, or keeps the pushes added up. If each came and went the steps would not grow. The
-grain of dust keeps every arrival, but as a step it has taken and not as a push (R1846). The plain part that goes
-beside the square in Rayleigh's law was left out of the sums, and it would make the first step larger. So what is left
-is not the step but what pushes home toward the thing and holds what it has pushed, and the next passage takes that
-up. A body on ice also goes by steps that grow, 1, 2, 3, but a turn does not shorten them, and it swings past. This
-rests on seven searches of summaries, which is thin (`runs/growing-step/check.py`; `plans/growing-step.md`).
+grain of dust keeps every arrival, but as a step it has taken and not as a push (R1846). The plain part that goes beside
+the square in Rayleigh's law was left out of the sums, and it would make the first step larger. So what is left is not
+the step but what pushes home toward the thing and holds what it has pushed, and the next passage takes that up. A body
+on ice also goes by steps that grow, 1, 2, 3, but a turn does not shorten them, and it swings past. This rests on seven
+searches of summaries, which is thin (`runs/growing-step/check.py`; `plans/growing-step.md`). *A leaning stack*
+(`leaning-stack.html`) shows the steps, and what is lost when nothing sticks or the pushes are not kept.
 
 **Home as a wall** (R1861). What gives home a like push toward the thing at each read, and keeps it? One thing can do
 both. Let home be a wall, with something coming from the thing at each read and staying on the side it fell. Then the
@@ -8139,8 +8140,8 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
 `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`,
 `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`, `breaks-in-half.html`,
-`folded-card.html`, `on-a-hilltop.html`, `leaf-stream.html`, `marble-elastic.html` and `in-step.html` for §15a;
-`two-dials.html` for §15b.
+`folded-card.html`, `on-a-hilltop.html`, `leaf-stream.html`, `marble-elastic.html`, `leaning-stack.html` and
+`in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

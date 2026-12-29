@@ -81,6 +81,7 @@ concepts of the papers."):
 | One place of the K can be kept with a jump, once, by a ball set just on a ridge and pushed toward the thing (§15a, C5.29, R1835) | `on-a-hilltop.html` | yes: set down a little off the top; knocked |
 | An ideal stream that forks pictures the whole cycle: the kept half is the next whole (§15a, C5.30, R1835) | `leaf-stream.html` | yes: the water stirred; uneven forks told as even |
 | A home in a row of like hollows holds, gives way and goes one place, and its record is the same at any pace (§15a, C5.63, R1862) | `marble-elastic.html` | yes: the card shaken |
+| A thing held by contacts of all strengths goes by steps that grow the same way and start small after a turn (§15a, C5.48, R1859) | `leaning-stack.html` | yes: nothing sticks; the weights taken off again |
 | Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
 | Tied and shaken, far things keep step in a block, and not in a row or a sheet, though none is at rest (§15a, C5.79, R1869) | `in-step.html` | yes: the ties to the sides cut, and all are rows; a tenth as strong, a block still does |
 | A comparison, the difference over the total, is the ratio told with home at the nexus, and changing the two over changes its side alone (§2, C2.39) | `up-and-down.html` | yes: the change told against what was there, and there and back is not home |
@@ -1600,3 +1601,44 @@ slid downhill in the page's own hollows gives way at 0.602, 1.002 and 1.602 for 
 groove each time. The walks lie on the exact lines within their scatter. A drag, the keys, the figures pressed, every
 button, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side.
 `npm test` was not run, nor a real phone.
+
+## 66. A leaning stack (`leaning-stack.html`)
+
+29 December. Tom: "build the next demo". The passage is §15a's "A step that grows" (C5.48, R1859).
+
+**What it shows.** A stack of 25 pads. The joint between two pads sticks, and gives only when the push along it is more
+than it can hold, and then by what is over. Some stick hardly at all and some hard. Each turn one weight more is moved
+to the side a ring is on, by a cord from the top of the stack. The first weight moves only the weakest joints. The next
+moves them again and some more besides. So the top goes 1, 3, 5, 7. When the ring is passed and a weight goes over to
+the other side, every joint has first to be turned round, and the steps are ½, 1½, 2½. How each joint stands can be seen
+in the lean of the stack, and it is all that is kept.
+
+**What goes in.** The ring, dragged where the visitor likes, a weight a turn for as long as it is held and eight turns
+more.
+
+**What is taken away, first.** The sticking. The stack then leans evenly, and every weight moves the top as far as the
+last. It is late for a ring that has gone far. For a ring that moves about as much as the one step it does better than
+the sticking stack, and the last figure shows both.
+
+**What is taken away, second.** The weights left on. Each is put on and taken off again before the next. The top goes
+out by 1 and back by ½, and after that the same weight on the same side brings nothing. It is the paper's "if each came
+and went the steps would not grow".
+
+**Every case at once.** Moves by chance, their spread from a quarter of the first step to 256 of them. The sticking
+stack is off before a read by about two to five of those spreads all the way. The step that is always the same is off by
+1.3 where the two are alike and by about 30 at the far end, and there it is still falling behind when the run stops.
+
+**The loops.** Where the top stands against the push: out along a square, back along another, and a small loop closed is
+forgotten. They are Rayleigh's of 1887, with Masing's rule, classical, first met in iron.
+
+**What it does not show.** A cycle: what puts each weight on the ring's side, and leaves the weights on, is put in, and
+in iron it is a field from outside. That a thing that holds still is closed in on: the top goes to and fro by ½ or more.
+That it goes on for ever: past the strongest joint every step is alike. Real pads, whose rubs would not run evenly from
+weak to strong, and which would give a little plainly too.
+
+**Checked.** In the page's own code. The first eleven steps are 1, 3, 5, 7, −½ to −6½. The top as told from the turns
+alone is the sum of the joints, exactly, over 300 ways of 60 turns. How far off, 60 runs of 1,500 turns for each size,
+is 2.42, 1.83, 2.08, 2.87 and 4.26 spreads at 1, 4, 16, 64 and 256, against the paper's 2.44, 1.85, 2.07, 2.95 and 4.48;
+and for the step always the same 1.27, 2.85, 10.4, 25 and 32 against 1.26, 2.98, 12.2, 27 and 33, which wander more from
+run to run. A drag by mouse and by touch, the keys, every button, reduced motion, light and dark, and windows of 320,
+390, 700 and 920, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
