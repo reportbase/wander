@@ -33,7 +33,9 @@ function roots(c, a, b) {
 }
 const quart = (P, Q, A, c2) => [dot(P, P) - c2, 2 * dot(P, Q), dot(Q, Q) + 2 * dot(P, A), 2 * dot(Q, A), dot(A, A)];
 
-export function play(S0, watch) {
+// TBT run 2 (29 Dec 2026, plans/tbt-plan.md): c.together takes the contacts of one moment all at once (Smith and others 2012), c.press and
+// c.sink are the pool engine's rule for a ball leaning on another; without them it plays as RLE's runs did. peek(z, w, e) sees each round
+export function play(S0, watch, peek) {
     const S = structuredClone(S0), { z, w, e, k, y, u: up, N, c, table: T, name } = S, n = k.length, out = k.map(() => false), log = [];
     const t0 = Math.sqrt(T.ref / N), v0 = Math.sqrt(T.ref * N), TOL = 1e-12 * t0, EPS = c.eps * v0;   // the thing's own pace, for the thresholds
     const muS = c.slide * N, mu = c.roll * N, muSp = c.spin * N;
@@ -69,6 +71,22 @@ export function play(S0, watch) {
         log.push(['ball', name[i], name[j]].join(' ')); tell(i, [gi * Z[0], gi * Z[1]]); tell(j, [gj * Z[0], gj * Z[1]]);
         if (y[i] > 0 || gi * Z[2] > 0) up[i] += gi * Z[2]; if (y[j] > 0 || gj * Z[2] > 0) up[j] += gj * Z[2];   // the slate takes a push down
     }
+    function together(P) {   // every closing pair of a moment: pushes, none pulling, that together stop them, then eBall as far again; then each pair's grip
+        const C = P.map(([i, j]) => { const air = y[i] > 0 || y[j] > 0, Z = [...z[i][j], air ? y[j] - y[i] : 0], W = [...w[i][j], air ? up[j] - up[i] : 0], l = Math.hypot(...Z), m = (k[j] / k[i]) ** 3;
+            return { i, j, air, m, n: Z.map(a => a / l), W, g: 0 }; }).filter(a => a.n[0] * a.W[0] + a.n[1] * a.W[1] + a.n[2] * a.W[2] < -EPS);
+        if (!C.length) return; const M3 = i => (k[i] / k[1]) ** 3, d3 = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], g = {};
+        for (const a of C) for (const i of [a.i, a.j]) g[i] = [0, 0, 0];   // what the pushes change each ball's going by
+        for (let r = 0; r < 100000; r++) { let d = 0; for (const a of C) { const A = g[a.i], B = g[a.j], mi = 1 / M3(a.i), mj = 1 / M3(a.j);
+            const cl = d3(a.n, a.W) + d3(a.n, B) - d3(a.n, A), q = Math.max(0, a.g - cl / (mi + mj)), x = q - a.g; a.g = q; d = Math.max(d, Math.abs(x));
+            for (let h = 0; h < 3; h++) { A[h] -= x * mi * a.n[h]; B[h] += x * mj * a.n[h]; } } if (d < 1e-3 * EPS) break; }
+        const F = []; for (const a of C) { a.J = (1 + c.eBall) * a.g / M3(a.i);   // the push on i, over its mass
+            log.push(['ball', name[a.i], name[a.j]].join(' ')); if (a.air || !(a.J > 0)) continue;
+            const { i, j, m } = a, [nx, nz] = a.n, tx = nz, tz = -nx, s = -(a.W[0] * tx + a.W[1] * tz) + e[i][1] + e[j][1], sv = e[i][2] * nx - e[i][0] * nz + e[j][2] * nx - e[j][0] * nz, ss = Math.hypot(s, sv);
+            if (ss > EPS) { const q = (3.5 * s * s + 2.5 * sv * sv) / (ss * ss), f = Math.min((c.gripA + c.gripB * Math.exp(-c.gripC * ss / v0)) * a.J, ss / (q * (1 + 1 / m))); F.push([i, j, m, nx, nz, f * s / ss, f * sv / ss]); } }
+        for (const i in g) { const d = g[i].map(a => a * (1 + c.eBall)); tell(+i, d); if (y[i] > 0 || d[2] > 0) up[i] += d[2]; }
+        for (const [i, j, m, nx, nz, Ft, Fv] of F) { tell(i, [-Ft * nz, Ft * nx]); tell(j, [Ft * nz / m, -Ft * nx / m]); e[i][1] -= 2.5 * Ft; e[j][1] -= 2.5 * Ft / m;
+            e[i][0] += 2.5 * Fv * nz; e[i][2] -= 2.5 * Fv * nx; e[j][0] += 2.5 * Fv * nz / m; e[j][2] -= 2.5 * Fv * nx / m; }
+    }
     function cushion(i, o) {   // Han's, in rates of the ball's own mass: his R and ω only ever come together, as e
         const v = w[0][i], E = e[i], sm = c.cushH - 1, sr = c.cushH * T.ref / k[i] - 1, sh = Math.abs(sr) > sm * 1.000001 ? Math.sign(sr) * sm : sr, ch = Math.sqrt(1 - sh * sh), t = [o[1], -o[0]];
         const vX = dot(v, o), vY = dot(v, t), eX = E[0] * o[0] + E[2] * o[1], eY = E[0] * t[0] + E[2] * t[1], eZ = E[1];
@@ -79,11 +97,15 @@ export function play(S0, watch) {
         const fX = eX - 2.5 * py * sh, fY = eY + 2.5 * (dX * sh - dZ * ch); E[0] = fX * o[0] + fY * t[0]; E[2] = fX * o[1] + fY * t[1]; E[1] = eZ + 2.5 * py * ch;
         log.push('rail ' + name[i]);
     }
-    for (let step = 0; step < 20000; step++) {
+    let step = 0; for (; step < (c.most || 20000); step++) {
         const M = k.map((_, i) => motion(i)), mv = M.map(m => m.ph !== 'still'); let Tm = Infinity; for (const m of M) Tm = Math.min(Tm, m.T);
         if (!isFinite(Tm)) break;
         let best = Tm, found = []; const ask = (t, x) => { if (t < best - TOL) { best = t; found = [x]; } else if (t <= best + TOL) found.push(x); };
-        const meets = (P, Q, A, r, x, ok, H) => { const p = quart(P, Q, A, r * r); if (H) { const h = quart([H[0], 0], [H[1], 0], [H[2], 0], 0); for (let q = 0; q < 5; q++) p[q] += h[q]; } if (p[0] <= 1e-12 * r * r) { if (p[1] < 0 && (!ok || ok(0))) ask(0, x); return; }
+        const meets = (P, Q, A, r, x, ok, H) => { const p = quart(P, Q, A, r * r); if (H) { const h = quart([H[0], 0], [H[1], 0], [H[2], 0], 0); for (let q = 0; q < 5; q++) p[q] += h[q]; } if (p[0] <= 1e-12 * r * r) { 
+                if (c.press && x.ball) { if (p[1] < -2 * EPS * r) return ask(0, x);   // touching: as the pool engine asks it
+                    const back = q => roots(q, 0, Math.min(best + TOL, Tm)).find(t => pev(pder(q), t) < 0), b = back(p), t = b !== undefined && pev(pder(p), b) < -2 * c.press * v0 * r ? b : back([p[0] + 2 * c.sink * r * r, ...p.slice(1)]);
+                    if (t !== undefined) ask(t, x); return; }
+                if (p[1] < 0 && (!ok || ok(0))) ask(0, x); return; }
             const tm = Math.min(best + TOL, Tm), reach = len(Q) * tm + len(A) * tm * tm; if (!H && len(P) - r > reach * 1.000001) return;
             for (const t of roots(p, 0, tm)) if (pev(pder(p), t) < 0) { if (!ok || ok(t)) ask(t, x); break; } };
         for (let i = 1; i < n; i++) { if (!live(i)) continue;
@@ -123,8 +145,11 @@ export function play(S0, watch) {
                 const l = len(d); if (!(r > l) || l === 0) continue; const o = [d[0] / l, d[1] / l]; shift(i, [-(r - l) * o[0], -(r - l) * o[1]]); if (dot(w[0][i], o) > 0) cushion(i, o); } }
         for (const f of found) if (f.off && live(f.i)) { out[f.i] = true; log.push('pot ' + name[f.i] + ' -1'); }
         for (const f of found) if (f.hole && !out[f.i]) { out[f.i] = true; log.push('pot ' + name[f.i] + ' ' + f.hole.name); }
-        for (const f of found) if (f.ball && !out[f.ball[0]] && !out[f.ball[1]]) (y[f.ball[0]] > 0 || y[f.ball[1]] > 0 ? aloft : touch)(...f.ball);
+        const P = c.together ? found.filter(f => f.ball && !out[f.ball[0]] && !out[f.ball[1]]).map(f => f.ball) : [];
+        if (peek && found.some(f => f.ball)) peek(z, w, e, 0);
+        if (c.together) together(P); else for (const f of found) if (f.ball && !out[f.ball[0]] && !out[f.ball[1]]) (y[f.ball[0]] > 0 || y[f.ball[1]] > 0 ? aloft : touch)(...f.ball);
+        if (peek && found.some(f => f.ball)) peek(z, w, e, 1);
         for (const f of found) if ((f.o || f.p) && !f.hole && !out[f.i]) { let o = f.o; if (!o) { const d = [f.p[0] - z[0][f.i][0], f.p[1] - z[0][f.i][1]], l = len(d); o = [d[0] / l, d[1] / l]; } if (dot(w[0][f.i], o) > 0) cushion(f.i, o); }
     }
-    return { log, at: k.map((_, i) => i && !out[i] ? z[0][i].slice() : null) };
+    return { log, steps: step, at: k.map((_, i) => i && !out[i] ? z[0][i].slice() : null) };
 }

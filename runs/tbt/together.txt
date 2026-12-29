@@ -1,0 +1,20 @@
+2. THE V, in turn: (-0.125000000, 0.216506351) (0.750000000, -0.433012702) (0.375000000, 0.216506351)
+2. THE V, at once: (-0.200000000, 0.000000000) (0.600000000, -0.346410162) (0.600000000, 0.346410162)
+   2√3/5 is 0.692820323
+1. 302 SHOTS IN THE AIR: at once as in turn 302, to 2.3e-8 R; the leaning rule leaves 301 as they were; at once as the pool engine 302
+3. THE TIGHT RACK, 3.25° off, in turn: pots 13 (849 events in 2297 steps, 774 rounds); other listings: other pots in 19 of 20, farthest ball 9.9e+1 R; nudged: 0 of 10, 1.8e-4 R; 5. the most a round adds to what is moving 0.0e+0
+3. THE TIGHT RACK, 3.25° off, at once: pots 13 (60 events in 83 steps, 16 rounds); other listings: other pots in 0 of 20, farthest ball 1.7e-11 R; nudged: 0 of 10, 9.2e-12 R; 5. the most a round adds to what is moving -1.1e-5
+4. THE TIGHT RACK, dead straight, in turn: pots none (112 events in 262 steps, 78 rounds); other listings: other pots in 3 of 20, farthest ball 9.9e+1 R; nudged: 0 of 10, 7.7e-10 R; mirror at rest off by 2.5e+1 R; 5. the most a round adds to what is moving -2.2e-16
+4. THE TIGHT RACK, dead straight, at once: pots none (82 events in 69 steps, 31 rounds); other listings: other pots in 0 of 20, farthest ball 4.4e-12 R; nudged: 0 of 10, 2.4e-12 R; mirror at rest off by 4.5e-14 R; 5. the most a round adds to what is moving -1.4e-9
+6. A BREAK THE POOL ENGINE GIVES TO ITS TICK (seed 4242): steps in turn 40000, at once 40000 (40000: not at rest)
+6. A BREAK THE POOL ENGINE GIVES TO ITS TICK (seed 4242): steps in turn 8142, at once 40000 (40000: not at rest)
+6. A BREAK THE POOL ENGINE GIVES TO ITS TICK (seed 4242): steps in turn 40000, at once 40000 (40000: not at rest)
+6. A BREAK THE POOL ENGINE GIVES TO ITS TICK (seed 7): steps in turn 40000, at once 40000 (40000: not at rest)
+6. A BREAK THE POOL ENGINE GIVES TO ITS TICK (seed 90210): steps in turn 40000, at once 40000 (40000: not at rest)
+6. A BREAK THE POOL ENGINE GIVES TO ITS TICK (seed 90210): steps in turn 40000, at once 40000 (40000: not at rest)
+6. A BREAK THE POOL ENGINE GIVES TO ITS TICK (seed 90210): steps in turn 40000, at once 40000 (40000: not at rest)
+6. A BREAK THE POOL ENGINE GIVES TO ITS TICK (seed 90210): steps in turn 40000, at once 40000 (40000: not at rest)
+   why: rounds that move two balls 3530, three or more 6409; the last 5000 events: ball 4 6 × 1718, ball 13 6 × 1656, ball 4 12 × 1625, rail 11 × 1
+   why: rounds that move two balls 19510, three or more 190; the last 5000 events: ball 4 6 × 2500, ball 13 6 × 2500
+   why: rounds that move two balls 18904, three or more 436; the last 5000 events: ball 7 15 × 2500, ball 14 7 × 2500
+   why: rounds that move two balls 16258, three or more 1487; the last 5000 events: ball 13 6 × 2500, ball 4 6 × 2500
