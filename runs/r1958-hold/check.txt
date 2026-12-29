@@ -1,0 +1,9 @@
+[1] Places the hold cannot tell apart, counted right round (slopes run over a half turn), against (pi/2) Fmax/h:
+    hold/greatest push = 0.1: K = 15.682; (pi/2)/0.1 = 15.708
+    hold/greatest push = 0.02: K = 78.535; (pi/2)/0.02 = 78.540
+    hold/greatest push = 0.004: K = 392.698; (pi/2)/0.004 = 392.699
+[2] The zone at a hold of a tenth of the greatest push, at four homes: its width in t = b/a, and its share of the Cauchy
+    home at t = +0.000: width 0.100, share 0.03188
+    home at t = +0.423: width 0.118, share 0.03188
+    home at t = +1.965: width 0.492, share 0.03188
+    home at t = -3.602: width 1.448, share 0.03188

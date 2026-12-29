@@ -7046,10 +7046,14 @@ turned to mud.
 *What a hold costs.* Home stops where the push falls to the hold, a little short of the thing, and a thing nearer than
 that does not move it. By the push above the places a hold cannot tell apart are alike wherever home stands, 2K of them
 right round, with K about π/2 times the greatest push over the hold. This K is a limit on how fine, and not a K found
-(R1811): only the knocks stop the hold from being as small as you like. So where home stands, taken by itself, tells
-log₂ 2K bits at most, what one write of K places keeps right round (R1821; R1955), and waiting tells no more. It is
-somewhat less, since a thing just across gives no push either, and home cannot tell it from a thing at home: from a
-start anywhere, 1.2 bits for 2 at K = 2 and 3.7 for 4 at K = 8 (computed; `runs/section-15a-cold/check.py`).
+(R1811): only the knocks stop the hold from being as small as you like. It is R1958 in one case (Tom: "Record it"): only
+the greatest push and the hold go in, and no Cauchy, and the 2K places the hold cannot tell apart come out of the two,
+each an equal share of the Cauchy wherever home stands (computed; `runs/r1958-hold/check.py`). What is compared is the
+push against what the thing can absorb, not the fisheye against its noise (R1876), so this K is a ceiling and not the K
+at which a thing holds. So where home stands, taken by itself, tells log₂ 2K bits at most, what one write of K places
+keeps right round (R1821; R1955), and waiting tells no more. It is somewhat less, since a thing just across gives no
+push either, and home cannot tell it from a thing at home: from a start anywhere, 1.2 bits for 2 at K = 2 and 3.7 for 4
+at K = 8 (computed; `runs/section-15a-cold/check.py`).
 
 *What is kept so.* Home gets there without a jump, and where it stands is one of K only when told against another ring.
 So this is not §5's cycle, which keeps one place of the K at each read. Held by friction, home goes again once the thing
