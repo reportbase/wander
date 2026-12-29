@@ -7984,8 +7984,10 @@ tested so far is an identity of the construction (no call, cost from K alone, th
 curvatures), a reproduction (QND to SWN on measured plays, and all above), or a simple model of the cycle meeting a
 laboratory whose own theory does better (DCH, ZNO).
 
-The one claim the classical account does not make is a physical K, a free number. A tick is not among them: the cycle has
-none (§4; R1877), and measured orbits bound any that is put in (§15; TCK).
+The one claim the classical account does not make is a physical K, a count that comes out of a thing's situation, its
+distortion now against what it can absorb (R1958). For no thing has it yet been worked out ahead in a way physics does
+not already have (R1802, R1805). A tick is not among them: the cycle has none (§4; R1877), and measured orbits bound
+any that is put in (§15; TCK).
 
 So the read–write cycle stands as a complete π-free reformulation, adequate wherever it has been taken, that as stated
 predicts nothing of its own. One number named elsewhere is not the cycle's: ACT's K, 4.807·N for its first layout (§13),

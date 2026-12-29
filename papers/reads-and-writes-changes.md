@@ -2840,6 +2840,11 @@ meet" is "Where read and write meet": they meet at the thumb's value, 1 to the r
 is the write's. "Where physical space steps in" and "K is a setting from physical space" have a clause each to match,
 no longer giving K to both sides. No ruling is made, and no claim or number is changed.*
 
+*29 December 2026, the same day: §16, "The cycle's own claims", brought into line with R1958 (Tom, of the wording
+offered: "yes, bring section 16 into line with that wording"). It called a physical K "a free number". It now says
+that K is a count that comes out of a thing's situation, and that for no thing has it been worked out ahead in a way
+physics does not already have. No ruling is made, and no claim or number is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
