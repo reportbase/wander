@@ -31,12 +31,12 @@ Physics is written. Its laws are stated in amounts, a mass in kilograms, a dista
 every amount needs a unit carried in from outside. But a great deal of what physics knows was read before it was
 written: taken from one standpoint as directions, ratios and orders, with no amount in it, and only afterwards given a
 size by something carried in. A *read* is taken from a standpoint, with a pivot and a picked point and nothing more, the
-gap between them the thumb (no H picked, no V; *Reads and Writes*, R1633); every reading is a direction [h : v], h and v
-its two shares, so a ratio, and no amount survives into it. An *extent* is a distance in thumbs or steps, a ratio of
-distances with no unit in it: two looks held together have it by reading, as a number got from their two slopes, and
-counted out in steps it is a count, a description laid over the steps. A *write* is discrete and moved by scaling, that
-is, by a change of the units: a bounded thing with a size, a stride, a mark, a metre bar; an amount put down in a unit
-carried in is the observer's bookkeeping about one. This paper sorts known physics by the two.
+gap between them the thumb (no H picked, no V; *Reads and Writes*, R1633); every reading is a direction [h : v], whose
+ratio v/h divides out the thumb's value and is b/a (R1961), so no amount survives into it. An *extent* is a distance in
+thumbs or steps, a ratio of distances with no unit in it: two looks held together have it by reading, as a number got
+from their two slopes, and counted out in steps it is a count, a description laid over the steps. A *write* is discrete
+and moved by scaling, that is, by a change of the units: a bounded thing with a size, a stride, a mark, a metre bar; an
+amount put down in a unit carried in is the observer's bookkeeping about one. This paper sorts known physics by the two.
 
 Two tests do the sorting, and both are tests physics already uses. Change the units, each base unit by a factor of its
 own: the number of a read, an extent or a count is unchanged, and an amount's moves (the test of dimensional analysis,
@@ -310,11 +310,12 @@ lie on.
 **The read.** A read is taken from one standpoint, a *pivot*. It has that pivot and a picked point, nothing more
 (R1633), the point forced by the single vantage, nothing picking it (R1701, R1703): the gap between them is the thumb,
 the read's unit (R1757); it picks no H (a picked H would imply a missing V) and holds no V. A reading is a direction met
-from the pivot, [h : v], h and v each a share of the thumb between 0 and 1, charted as the ratio v/h. Neither share can
-pass 1, so every relation turns over at one point, v = h, the *corner*, the one reading the reciprocal x ↦ 1/x leaves
-where it is. At one end is *home*, v/h = 0, the direction faced; at the other the *horizon*, [0 : 1], which no slope
-reaches and the pair does, in K equal steps (R1736). V\*, the other member's breadth, never enters a read: every reading
-is a ratio of the thumb's own shares, and nothing is put in V\*'s place (what stands for where a thing is, is in §1.3).
+from the pivot, [h : v], h and v being a and b with the thumb valued, charted as the ratio v/h, which returns b/a
+(R1961). Neither share, a or b, can pass 1, so every relation turns over at one point, v = h, the *corner*, the one
+reading the reciprocal x ↦ 1/x leaves where it is. At one end is *home*, v/h = 0, the direction faced; at the other the
+*horizon*, [0 : 1], which no slope reaches and the pair does, in K equal steps (R1736). V\*, the other member's breadth,
+never enters a read: every reading is a ratio of the thumb's own shares, and nothing is put in V\*'s place (what stands
+for where a thing is, is in §1.3).
 
 **The heat.** Turned uniformly, the thumb's readings follow the Cauchy law. On the relation space from h to v, one side
 of home, normalized over the DHV's quarter turn, the density in v/h is (2/π)/(1 + (v/h)²), its median at the corner, its
@@ -3596,8 +3597,8 @@ Relation space, not lengths or volume (R1673). The relation space is every possi
 The corner and the exchange follow from it; the stage's weight is laid on it, a premise (R1686). H and V are the total
 sizes of the two relations, physical space's, which a bridge carries in, the physics this paper tests; there is no H and
 V in relation space (R1962), they are not the relation, and reading them as it brings in scale and V*/H. It is relation
-a and relation b, the chord a + b = 1 (h + v = 1), home and horizon both reached, the weight greatest where a = b
-(R1681).
+a and relation b, the chord a + b = 1 (in h and v, v/h = b/a; R1961), home and horizon both reached, the weight greatest
+where a = b (R1681).
 
 Relation a and relation b, not buckets (R1681). A relation space is relation a and relation b, the two parts of one
 relation, so the more of a, the less of b, with nothing added; buckets are containers, two things that never relate, and
