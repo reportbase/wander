@@ -223,11 +223,14 @@ larger, sent along and speeded up, a scene gives the same state to 2·10⁻¹⁴
 | 60 made shots of 7 balls | 60, to 3·10⁻¹² |
 | 302 shots with a ball in the air | 301, to 2·10⁻¹¹; in the other a ball leans on another |
 | 1,400 breaks, both with the rules of §8 for balls touching together | 1,400, to 10⁻³ R, the middle one to 6·10⁻¹³ R |
-| 540 made shots that press balls against a cushion | 531, to 10⁻³ R; the other 9, three balls together, by up to 0.024 R |
+| 540 made shots that press balls against a cushion | 540, to 10⁻⁷ R |
 
 The break parts because it doubles any error many times over: moved by 10⁻¹⁵ of a table the pool engine parts from itself
 as well. The 60 were 59 when first run. The one that parted led to a slip in the pool engine, whose pocket edges were given
-as directions not quite of length 1, and which has been put right (RLE run 2).
+as directions not quite of length 1, and which has been put right (RLE run 2). The 540 were 531. The other 9 led to another:
+a pair that meets was still slid back to where it had touched, as if found late, when by events it is found on time. The
+slide is some billionths of a radius. It was enough to part one moment into two, and the meetings were then taken one after
+another. It has been taken out (TBT run 4).
 
 **What it does not gain.** It is no more exact: over a long run of contacts the two ways of keeping lose the order at the
 same place (RLE run 1). And with a table there, every ball is told against the table, so those relations alone would do,

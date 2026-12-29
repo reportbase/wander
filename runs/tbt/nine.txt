@@ -1,0 +1,37 @@
+THE NINE (29 Dec 2026): the 540 made shots of cushion.txt again, a meeting taken at its moment and a slow one put back against the cushions too
+node runs/tbt/cushion.mjs shots 11 180
+the white by itself: 60 shots; most events at one moment 6; 3. pieces half as long 0.0e+0 / 1.0e-2, press a tenth 0.0e+0 / 1.4e-2; 4. like the relations 60 (9.9e-15 / 2.7e-11), where a nudge parts it 0, otherwise 0; without the rule there, other in 35
+behind a ball on the cushion: 60 shots; most events at one moment 7; 3. pieces half as long 0.0e+0 / 3.6e-2, press a tenth 0.0e+0 / 3.7e-2; 4. like the relations 60 (6.4e-14 / 4.9e-11), where a nudge parts it 0, otherwise 0; without the rule there, other in 8
+behind two on the cushion: 60 shots; most events at one moment 4; 3. pieces half as long 1.4e-3 / 5.6e-2, press a tenth 1.4e-3 / 7.5e-2; 4. like the relations 60 (5.5e-13 / 2.2e-10), where a nudge parts it 0, otherwise 0; without the rule there, other in 22
+node runs/tbt/cushion.mjs shots 12 180
+the white by itself: 60 shots; most events at one moment 0; 3. pieces half as long 0.0e+0 / 5.4e-3, press a tenth 0.0e+0 / 1.5e-2; 4. like the relations 60 (7.0e-15 / 2.0e-13), where a nudge parts it 0, otherwise 0; without the rule there, other in 31
+behind a ball on the cushion: 60 shots; most events at one moment 6; 3. pieces half as long 0.0e+0 / 2.6e-2, press a tenth 0.0e+0 / 3.5e-2; 4. like the relations 60 (2.2e-14 / 3.9e-11), where a nudge parts it 0, otherwise 0; without the rule there, other in 8
+behind two on the cushion: 60 shots; most events at one moment 5; 3. pieces half as long 2.2e-3 / 4.6e-2, press a tenth 2.2e-3 / 8.8e-2; 4. like the relations 60 (5.4e-13 / 7.8e-8), where a nudge parts it 0, otherwise 0; without the rule there, other in 27
+node runs/tbt/cushion.mjs shots 13 180
+the white by itself: 60 shots; most events at one moment 0; 3. pieces half as long 0.0e+0 / 3.7e-3, press a tenth 0.0e+0 / 1.4e-2; 4. like the relations 60 (7.9e-15 / 3.5e-14), where a nudge parts it 0, otherwise 0; without the rule there, other in 24
+behind a ball on the cushion: 60 shots; most events at one moment 7; 3. pieces half as long 0.0e+0 / 3.1e-2, press a tenth 0.0e+0 / 2.0e-2; 4. like the relations 60 (2.1e-14 / 1.9e-11), where a nudge parts it 0, otherwise 0; without the rule there, other in 9
+behind two on the cushion: 60 shots; most events at one moment 6; 3. pieces half as long 1.9e-3 / 7.0e-2, press a tenth 1.3e-3 / 6.3e-2; 4. like the relations 60 (8.3e-13 / 7.5e-8), where a nudge parts it 0, otherwise 0; without the rule there, other in 23
+
+fresh shots
+node runs/tbt/cushion.mjs shots 41 180
+the white by itself: 60 shots; most events at one moment 1; 3. pieces half as long 0.0e+0 / 1.2e-2, press a tenth 0.0e+0 / 3.7e-3; 4. like the relations 60 (5.5e-15 / 4.5e-7), where a nudge parts it 0, otherwise 0; without the rule there, other in 30
+behind a ball on the cushion: 60 shots; most events at one moment 7; 3. pieces half as long 0.0e+0 / 4.7e-2, press a tenth 0.0e+0 / 2.2e-2; 4. like the relations 60 (2.0e-14 / 2.0e-10), where a nudge parts it 0, otherwise 0; without the rule there, other in 15
+behind two on the cushion: 60 shots; most events at one moment 7; 3. pieces half as long 1.6e-3 / 5.1e-2, press a tenth 4.1e-4 / 4.4e-2; 4. like the relations 60 (2.9e-13 / 4.7e-8), where a nudge parts it 0, otherwise 0; without the rule there, other in 18
+node runs/tbt/cushion.mjs shots 42 180
+the white by itself: 60 shots; most events at one moment 0; 3. pieces half as long 0.0e+0 / 1.8e-3, press a tenth 0.0e+0 / 1.3e-5; 4. like the relations 60 (7.0e-15 / 3.1e-14), where a nudge parts it 0, otherwise 0; without the rule there, other in 32
+behind a ball on the cushion: 60 shots; most events at one moment 7; 3. pieces half as long 0.0e+0 / 3.5e-2, press a tenth 0.0e+0 / 1.7e-2; 4. like the relations 60 (3.1e-14 / 7.8e-10), where a nudge parts it 0, otherwise 0; without the rule there, other in 8
+behind two on the cushion: 60 shots; most events at one moment 7; 3. pieces half as long 5.3e-3 / 7.4e-2, press a tenth 5.8e-3 / 1.3e-1; 4. like the relations 60 (1.1e-12 / 7.0e-9), where a nudge parts it 0, otherwise 0; without the rule there, other in 30
+
+node runs/tbt/cushion.mjs breaks 101 600; node runs/tbt/engine.mjs 101 150
+1. 600 BREAKS (seed 101): frozen 0, by the tick 0, most events 2709, most at one moment 12
+150 BREAKS (seed 101), the pool engine against the relations: alike to 0.001 R 150, the middle one to 5.9e-13 R; parted where a nudge of 1e-14 parts the engine from itself 0; otherwise 0 
+
+node runs/tbt/now.mjs OLD_ENGINE SEED 250 (seeds 5, 6, 7)
+250 shots at one of six balls (seed 5), against the engine before: within 0.001 R 250, the middle 3.1e-13 and the most 7.0e-9 R; parted where a nudge of 1e-12 parts it too 0; otherwise 0
+250 breaks (seed 5), against the engine before: within 0.001 R 250, the middle 2.9e-13 and the most 3.5e-5 R; parted where a nudge of 1e-12 parts it too 0; otherwise 0
+250 shots at one of six balls (seed 6), against the engine before: within 0.001 R 250, the middle 2.1e-13 and the most 1.6e-9 R; parted where a nudge of 1e-12 parts it too 0; otherwise 0
+250 breaks (seed 6), against the engine before: within 0.001 R 250, the middle 4.4e-13 and the most 3.9e-7 R; parted where a nudge of 1e-12 parts it too 0; otherwise 0
+250 shots at one of six balls (seed 7), against the engine before: within 0.001 R 250, the middle 2.5e-13 and the most 1.1e-9 R; parted where a nudge of 1e-12 parts it too 0; otherwise 0
+250 breaks (seed 7), against the engine before: within 0.001 R 250, the middle 3.7e-13 and the most 2.4e-9 R; parted where a nudge of 1e-12 parts it too 0; otherwise 0
+
+only the relations engine's half: 531 of 540 alike; only the pool engine's step taken out: 539; both: 539; both and the line taken at the moment: 540
