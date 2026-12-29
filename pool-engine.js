@@ -146,6 +146,10 @@ const ballOf = (n, x, z) => ({ n, x, z, y: 0, vx: 0, vz: 0, vy: 0, wx: 0, wy: 0,
 
 // ══ played from inside (pool.html, POL runs 1–2) ══
 // what arrives at a from b: b's direction and v = r_b/d
+// FIXED (29 Dec 2026, FXB; Tom: "yes", to fixed balls by events): a ball marked `fixed` is a post, which nothing moves. Its share of a push was nothing
+// already; its share of the faces' rub was one over its mass, so a post not held by its game was set going and turning. Its mass is without end here, so
+// one over it is nothing, and a push or a rub on it changes the other ball alone
+const massOf = b => b.fixed ? Infinity : b.m;
 function image(a, b) { const dx = b.x - a.x, dz = b.z - a.z, d = Math.hypot(dx, dz); return { n: [dx / d, dz / d], v: b.r / d, fix: !!b.fixed, rail: b.rail || null }; }
 // what a does with it, in its own size: the other's motion converted by v/h, the mass ratio (h/v)³ (one material)
 // want (11 Dec 2026, EOS run 1's E1): the path the pair's first ball took, { exact, tau }. Each ball finds the moment of contact
@@ -204,7 +208,7 @@ function pairsGrid(B, log) {
 }
 function meet(A, Bb, log, touch) {   // touch: the event integrator (EVT) calls it at the moment h + v = 1, not past it
     {
-        if (A.sunk || Bb.sunk) return;
+        if (A.sunk || Bb.sunk || (A.fixed && Bb.fixed)) return;
         if (A.y > 0 || Bb.y > 0) { inAir(A, Bb, log, touch); return; }   // one of them off the cloth: the reading takes the height in
         const ex = Bb.x - A.x, ez = Bb.z - A.z, d2 = ex * ex + ez * ez, rr = A.r + Bb.r;
         if (!touch && (!(rr * rr > d2) || d2 === 0)) return;   // the pair's h + v, squared, below 1: no root taken until it nears contact
@@ -223,14 +227,14 @@ function meet(A, Bb, log, touch) {   // touch: the event integrator (EVT) calls 
         if (ra.hit) {
             const n = ra.n, tx = n[1], tz = -n[0], s = (A.vx - Bb.vx) * tx + (A.vz - Bb.vz) * tz + A.r * A.wy + Bb.r * Bb.wy;
             const sv = (A.vy - Bb.vy) + A.r * (A.wz * n[0] - A.wx * n[1]) + Bb.r * (Bb.wz * n[0] - Bb.wx * n[1]);   // (ω × n)·ŷ
-            const Jn = A.m * Math.hypot(ra.du[0], ra.du[1]) * A.r, ss = Math.hypot(s, sv), im = 1 / A.m + 1 / Bb.m;
+            const Jn = A.fixed ? Bb.m * Math.hypot(rb.du[0], rb.du[1]) * Bb.r : A.m * Math.hypot(ra.du[0], ra.du[1]) * A.r, ss = Math.hypot(s, sv), mA = massOf(A), mB = massOf(Bb), im = 1 / mA + 1 / mB;
             if (ss > EPS) {
                 const k = (3.5 * s * s + 2.5 * sv * sv) / (ss * ss), J = Math.min((muB ?? gripOf(ss)) * Jn, ss / (k * im)), Jt = J * s / ss, Jv = J * sv / ss;
                 // the upright pull −Jv·ŷ on A at r_a·n, +Jv·ŷ on B at −r_b·n: each spin turns by −(5/2)·Jv/(m r) about n × ŷ
                 const nxy = [-n[1], 0, n[0]];   // n × ŷ, n = (n0, 0, n1)
-                ft = { ax: -Jt * tx / A.m, az: -Jt * tz / A.m, bx: Jt * tx / Bb.m, bz: Jt * tz / Bb.m,
-                       wa: -2.5 * Jt / (A.m * A.r), wb: -2.5 * Jt / (Bb.m * Bb.r),
-                       ua: nxy.map(x => -2.5 * Jv * x / (A.m * A.r)), ub: nxy.map(x => -2.5 * Jv * x / (Bb.m * Bb.r)) };
+                ft = { ax: -Jt * tx / mA, az: -Jt * tz / mA, bx: Jt * tx / mB, bz: Jt * tz / mB,
+                       wa: -2.5 * Jt / (mA * A.r), wb: -2.5 * Jt / (mB * Bb.r),
+                       ua: nxy.map(x => -2.5 * Jv * x / (mA * A.r)), ub: nxy.map(x => -2.5 * Jv * x / (mB * Bb.r)) };
             }
         }
         if (log && (ra.hit || rb.hit)) log(A, Bb, ia, ib, ra);   // before either changes its motion
@@ -253,14 +257,14 @@ function inAir(A, Bb, log, touch) {   // touch: the events call it at the moment
     const dx = Bb.x - A.x, dy = Bb.y - A.y, dz = Bb.z - A.z, d = Math.hypot(dx, dy, dz), rr = A.r + Bb.r;
     if (!(touch || d < rr) || d === 0) return;
     const n = [dx / d, dy / d, dz / d], vr = (Bb.vx - A.vx) * n[0] + (Bb.vy - A.vy) * n[1] + (Bb.vz - A.vz) * n[2];
-    const push = touch ? 0 : (rr - d) / 2;
-    A.x -= n[0] * push; A.z -= n[2] * push; Bb.x += n[0] * push; Bb.z += n[2] * push;
-    if (A.y > 0) A.y = Math.max(0, A.y - n[1] * push); if (Bb.y > 0) Bb.y = Math.max(0, Bb.y + n[1] * push);
+    const push = touch ? 0 : (rr - d) / 2, pA = A.fixed ? 0 : Bb.fixed ? 2 * push : push, pB = Bb.fixed ? 0 : A.fixed ? 2 * push : push, mA = massOf(A), mB = massOf(Bb);
+    A.x -= n[0] * pA; A.z -= n[2] * pA; Bb.x += n[0] * pB; Bb.z += n[2] * pB;
+    if (A.y > 0) A.y = Math.max(0, A.y - n[1] * pA); if (Bb.y > 0) Bb.y = Math.max(0, Bb.y + n[1] * pB);
     if (!(vr < 0)) return;
-    const J = (1 + E_BALL) * vr / (1 / A.m + 1 / Bb.m), l2 = Math.hypot(n[0], n[2]) || 1;
+    const J = (1 + E_BALL) * vr / (1 / mA + 1 / mB), l2 = Math.hypot(n[0], n[2]) || 1;
     if (log) log(A, Bb, { v: A.r / d }, { v: Bb.r / d }, { n: [n[0] / l2, n[2] / l2], tau: 0, hvC: rr / d });
-    A.vx += J / A.m * n[0]; A.vz += J / A.m * n[2]; Bb.vx -= J / Bb.m * n[0]; Bb.vz -= J / Bb.m * n[2];
-    const ay = J / A.m * n[1], by = -J / Bb.m * n[1];
+    A.vx += J / mA * n[0]; A.vz += J / mA * n[2]; Bb.vx -= J / mB * n[0]; Bb.vz -= J / mB * n[2];
+    const ay = J / mA * n[1], by = -J / mB * n[1];
     if (A.y > 0 || ay > 0) A.vy += ay; if (Bb.y > 0 || by > 0) Bb.vy += by;
 }
 // ══ a cushion, met (PEX 2, 5): a rail or a facing is a segment, a jaw's nose a small round post. Each is read as a ball
@@ -342,6 +346,7 @@ function railOn(b) { const t = b.rail, s = b.vx * t[0] + b.vz * t[1], q = b.z * 
 function own(B, h, onSink, onRail) {
     for (const b of B) {
         if (b.sunk) continue;
+        if (b.fixed) { if (TRAP) TRAP(b); continue; }   // a post: nothing moves it (FXB)
         if (b.y > 0 || b.vy > 0) {   // off the cloth: no grip, only the fall; on landing, a bounce off the slate (or it stays down)
             b.vy -= G * h; b.y += b.vy * h;
             if (b.y <= 0) { b.y = 0; b.vy = -b.vy * E_TABLE > BOUNCE ? -b.vy * E_TABLE : 0; }
@@ -455,12 +460,12 @@ function blastStep(B, c, h) {
    air, stepped by the tick until then, in the order small steps lead to on 19 shots of 62): it falls at G in closed form, and
    its events are its landing, another ball met with the height in the distance (a quartic still), a cushion met while its foot
    is no higher than the nose, a hole met while it is low, its coming down past either height, and its leaving the table. On a slope the moments are
-   kept and the way between them goes by pieces (A SLOPE, BY ITS LAW, below; the same day). A ball on a rail, a fixed ball, a TRAP or a crowd plays
-   by the tick whole (eventsFit). Every tolerance is of the top (lengths in R, times in √(R/G)), so the scale test still holds. No
+   kept and the way between them goes by pieces (A SLOPE, BY ITS LAW, below; the same day), and a fixed ball
+   is met as any other and never moves (FXB). A ball on a rail, a TRAP or a crowd plays by the tick whole (eventsFit). Every tolerance is of the top (lengths in R, times in √(R/G)), so the scale test still holds. No
    trigonometry but the first contact's recorded cut, as in simulate. ══ */
 let EVENTS = true;   // on by default since 5 Dec 2026 (Tom: "Flip it"); useEvents(false) for the fixed tick
 function useEvents(on) { EVENTS = !!on; }
-const eventsFit = B0 => !TRAP && B0.length <= CROWD_N && B0.every(b => !b.rail && !b.fixed);
+const eventsFit = B0 => !TRAP && B0.length <= CROWD_N && B0.every(b => !b.rail);
 const pev = (c, x) => { let s = 0; for (let i = c.length - 1; i >= 0; i--) s = s * x + c[i]; return s; };
 const pder = c => c.slice(1).map((v, i) => v * (i + 1));
 function rootsIn(c, a, b, tu) {   // the real roots of the polynomial c (lowest power first) in [a, b], by its turning points and halving
@@ -516,6 +521,7 @@ const airborne = b => b.y > 0 || b.vy > 0, heightAt = (b, t) => airborne(b) ? b.
 function fallTo(b, lev) { const q = b.vy * b.vy + 2 * G * (b.y - lev); return b.y > lev || (b.vy > 0 && q > 0) ? (b.vy + Math.sqrt(q)) / G : Infinity; }
 function motionOf(b) {   // x(t) = x + vx·t + ½·ax·t², valid for t ≤ T
     if (b.sunk) return { ph: 'none', ax: 0, az: 0, T: Infinity };
+    if (b.fixed) return { ph: 'still', ax: 0, az: 0, T: Infinity };
     if (airborne(b)) return { ph: 'air', ax: 0, az: 0, T: fallTo(b, 0) };
     if (sloped()) return slopeMotion(b);
     const u = slipOf(b), us = Math.hypot(u[0], u[1]);
@@ -559,13 +565,13 @@ const EV_MAX = 40000;   // a shot not at rest by then is played by the tick inst
    rolling one 5/7, one at rest does not stir under less than its drag. Balls in the air are not held.
    A cushion is a contact like the rest, one that does not move (Tom, the same day: "yes, work on the ball pressed against a cushion"; run 4): met slower
    than PRESS it gives nothing back, and the ball stays against it, with Han's friction along it, till it goes. ══ */
-const lightOf = b => (R / b.r) ** 3, NEAR0 = 1e-6;   // one over its mass, by its size, as `respond` has it; a closing under NEAR0 of PRESS is none
+const lightOf = b => b.fixed ? 0 : (R / b.r) ** 3, pushed = (a, b) => a.fixed ? b.m * lightOf(b) : a.m * lightOf(a), NEAR0 = 1e-6;   // one over its mass, by its size, as `respond` has it; a closing under NEAR0 of PRESS is none
 const nearTo = (a, b) => !a.sunk && !b.sunk && !airborne(a) && !airborne(b) && Math.hypot(b.x - a.x, b.z - a.z) < (a.r + b.r) * (1 + 1e-9);   // touching, or sunk into each other however far: the hold puts them back
-function touchingOf(B) { const P = []; for (let i = 0; i < B.length; i++) for (let j = i + 1; j < B.length; j++) if (nearTo(B[i], B[j])) P.push([i, j]); return P; }
+function touchingOf(B) { const P = []; for (let i = 0; i < B.length; i++) for (let j = i + 1; j < B.length; j++) if (!(B[i].fixed && B[j].fixed) && nearTo(B[i], B[j])) P.push([i, j]); return P; }
 const slowest = () => Math.max(EPS, NEAR0 * PRESS);   // closing slower than this is not met but held: one speed for both, or a ball between two would do neither
 // the cushions a ball on the cloth is against: { i, a, n from the ball to it, rho how near it can come, p or c the line's or the point's place, id as simulateEvents asks of it }
 function wallsOf(B, off = 1e-9) {   // off: how far from it, as a share of rho, still counts
-    const W = []; for (let i = 0; i < B.length; i++) { const a = B[i]; if (a.sunk || airborne(a) || (Math.abs(a.x) < CUSH_BOX[0] - a.r * (1.001 + off) && Math.abs(a.z) < CUSH_BOX[1] - a.r * (1.001 + off))) continue;
+    const W = []; for (let i = 0; i < B.length; i++) { const a = B[i]; if (a.sunk || a.fixed || airborne(a) || (Math.abs(a.x) < CUSH_BOX[0] - a.r * (1.001 + off) && Math.abs(a.z) < CUSH_BOX[1] - a.r * (1.001 + off))) continue;
         const add = (ex, ez, rho, id) => { const l = Math.hypot(ex, ez); if (l > 0 && l < rho * (1 + off)) W.push({ i, a, n: [ex / l, ez / l], rho, c: [a.x + ex, a.z + ez], id }); };
         RAIL_SEGS.forEach((g, k) => { const dx = g.q[0] - g.p[0], dz = g.q[1] - g.p[1], u = ((a.x - g.p[0]) * dx + (a.z - g.p[1]) * dz) / (dx * dx + dz * dz);
             if (g.whole || (u >= 0 && u <= 1)) { const d = (g.p[0] - a.x) * g.o[0] + (g.p[1] - a.z) * g.o[1]; if (d > 0 && d < a.r * (1 + off)) W.push({ i, a, n: g.o, rho: a.r, p: g.p, id: 3 * k }); }
@@ -581,7 +587,7 @@ function noseGrip(b, n, P) { const [sh, ch] = noseOf(b), t = [n[1], -n[0]], r = 
     return { v: [-px * sh * n[0] + py * t[0], -px * sh * n[1] + py * t[1]], q: [X * n[0] + Y * t[0], 2.5 * py * ch, X * n[1] + Y * t[1]] }; }
 // how two faces slide where they touch, n from a to b: across the line, upright, and both
 function slideOf(a, b, n) { const s = (a.vx - b.vx) * n[1] - (a.vz - b.vz) * n[0] + a.r * a.wy + b.r * b.wy, sv = (a.vy - b.vy) + a.r * (a.wz * n[0] - a.wx * n[1]) + b.r * (b.wz * n[0] - b.wx * n[1]); return [s, sv, Math.hypot(s, sv)]; }
-const gripShare = (a, b, s, sv, ss, J) => Math.min((muB ?? gripOf(ss)) * J, ss / ((3.5 * s * s + 2.5 * sv * sv) / (ss * ss) * (1 / a.m + 1 / b.m)));
+const gripShare = (a, b, s, sv, ss, J) => Math.min((muB ?? gripOf(ss)) * J, ss / ((3.5 * s * s + 2.5 * sv * sv) / (ss * ss) * (1 / massOf(a) + 1 / massOf(b))));
 function meetAll(B, P, log, wall) {   // P: the pairs [i, j] found closing at one moment; wall: a ball has come to a cushion at a crawl
     const closing = ([i, j]) => { const a = B[i], b = B[j], x = b.x - a.x, z = b.z - a.z; return -(x * (b.vx - a.vx) + z * (b.vz - a.vz)) / Math.hypot(x, z); };
     P = P.filter(([i, j]) => !B[i].sunk && !B[j].sunk);
@@ -608,10 +614,10 @@ function settleMeet(B, P, e, log, W = [], bare) {   // bare: the pushes alone, n
     if (!bare) for (const c of C) { if (!(c.g > 0)) continue; const { a, b, d } = c, l2 = Math.hypot(c.n[0], c.n[2]) || 1, n = [c.n[0] / l2, c.n[2] / l2], va = (1 + e) * c.g * lightOf(a);   // va: what this push gives a
         if (log) log(a, b, { v: a.r / d }, { v: b.r / d }, { n, tau: 0, hvC: (a.r + b.r) / d });
         if (a.brk) a.jolt = Math.max(a.jolt || 0, va); if (b.brk) b.jolt = Math.max(b.jolt || 0, (1 + e) * c.g * lightOf(b));
-        if (c.air) continue; const [s, sv, ss] = slideOf(a, b, n); if (ss > EPS) { const J = gripShare(a, b, s, sv, ss, a.m * va); F.push([a, b, n, J * s / ss, J * sv / ss]); } }
+        if (c.air) continue; const [s, sv, ss] = slideOf(a, b, n); if (ss > EPS) { const J = gripShare(a, b, s, sv, ss, a.fixed ? (1 + e) * c.g * pushed(a, b) : a.m * va); F.push([a, b, n, J * s / ss, J * sv / ss]); } }
     for (const [i, v] of D3) { const b = B[i], y = v[1] * (1 + e); b.vx += v[0] * (1 + e); b.vz += v[2] * (1 + e); if (b.y > 0 || y > 0) b.vy += y; }
-    for (const [a, b, n, Jt, Jv] of F) { a.vx -= Jt * n[1] / a.m; a.vz += Jt * n[0] / a.m; b.vx += Jt * n[1] / b.m; b.vz -= Jt * n[0] / b.m;
-        for (const q of [a, b]) { const k = 2.5 / (q.m * q.r); q.wy -= k * Jt; q.wx += k * Jv * n[1]; q.wz -= k * Jv * n[0]; } }
+    for (const [a, b, n, Jt, Jv] of F) { a.vx -= Jt * n[1] / massOf(a); a.vz += Jt * n[0] / massOf(a); b.vx += Jt * n[1] / massOf(b); b.vz -= Jt * n[0] / massOf(b);
+        for (const q of [a, b]) { const k = 2.5 / (massOf(q) * q.r); q.wy -= k * Jt; q.wx += k * Jv * n[1]; q.wz -= k * Jv * n[0]; } }
     for (const { a, f } of W) if (f) { a.vx += f.v[0]; a.vz += f.v[1]; a.wx += f.q[0] / a.r; a.wy += f.q[1] / a.r; a.wz += f.q[2] / a.r; }
 }
 // the held pairs of this moment and how each of their balls goes, { H, by, pair }, or null if none is; a ball all but at rest, or all but rolling, is made so
@@ -622,12 +628,15 @@ function holdOf(B, M, mem) {   // mem: on a slope, the pushes of the piece befor
     const W = wallsOf(B).filter(c => { const a = c.a, cl = c.n[0] * a.vx + c.n[1] * a.vz; c.f = 0; c.turn = c.p ? 0 : Math.max(0, a.vx * a.vx + a.vz * a.vz - cl * cl) / Math.hypot(c.c[0] - a.x, c.c[1] - a.z); return Math.abs(cl) <= slowest(); });
     if (!C.length && !W.length) return null;
     for (const c of [...C, ...W]) for (const i of c.b ? [c.i, c.j] : [c.i]) { if (on.has(i)) continue; const b = B[i];
-        if (M[i].ph === 'slide') { const u = slipOf(b); if (len(u) < 3.5e-3 * MU_S * T1) { b.vx -= u[0] / 3.5; b.vz -= u[1] / 3.5; b.wx = b.vz / b.r; b.wz = -b.vx / b.r; M[i] = motionOf(b); if (M[i].ph === 'slide') { const s = Math.hypot(b.vx, b.vz), p = sloped() ? 5 / 7 * G : 0; M[i] = { ph: 'roll', ax: p * SLOPE[0] - MU * b.vx / s, az: p * SLOPE[1] - MU * b.vz / s, T: s / MU }; } } }
-        if (M[i].ph === 'roll' && Math.hypot(b.vx, b.vz) < 1e-3 * MU * T1) { b.vx = b.vz = b.wx = b.wz = 0; M[i] = { ph: 'still', ax: 0, az: 0, T: Infinity }; }
+        // (on a slope the slip is taken out of the spin and the going left: taken from the going, a pair just met closed again by a hair, was met at the
+        //  same moment, was given its slip back by the grip, and so without end; found by FXB run 1, in heaps with posts and in balls that touched none; nor, for the
+        //  same reason, is a ball hardly going set to rest there: the piece it stops in does that)
+        if (M[i].ph === 'slide') { const u = slipOf(b); if (len(u) < 3.5e-3 * MU_S * T1) { if (!sloped()) { b.vx -= u[0] / 3.5; b.vz -= u[1] / 3.5; } b.wx = b.vz / b.r; b.wz = -b.vx / b.r; M[i] = motionOf(b); if (M[i].ph === 'slide') { const s = Math.hypot(b.vx, b.vz), p = sloped() ? 5 / 7 * G : 0; M[i] = { ph: 'roll', ax: p * SLOPE[0] - MU * b.vx / s, az: p * SLOPE[1] - MU * b.vz / s, T: s / MU }; } } }
+        if (M[i].ph === 'roll' && Math.hypot(b.vx, b.vz) < (sloped() ? EPS : 1e-3 * MU * T1)) { b.vx = b.vz = b.wx = b.wz = 0; M[i] = { ph: 'still', ax: 0, az: 0, T: Infinity }; }
         let a = [M[i].ax, M[i].az], d = a; if (sloped() && M[i].ph !== 'still') { const s = M[i].ph === 'slide', q = s ? slipOf(b) : [b.vx, b.vz], k = (s ? MU_S : MU) / len(q), p = s ? G : 5 / 7 * G;   // the pull now, not the piece's; d the cloth's part of it
             d = [-k * q[0], -k * q[1]]; a = [p * SLOPE[0] + d[0], p * SLOPE[1] + d[1]]; }
         on.set(i, { b, ph: M[i].ph, a, d, F: [0, 0], g: [0, 0], q: [0, 0, 0] }); }   // F the pushes, g the grips, q what the grips do to r·ω
-    const goes = o => { const F = [o.F[0] + o.g[0], o.F[1] + o.g[1]]; if (o.ph === 'slide') return [o.a[0] + F[0], o.a[1] + F[1]];
+    const goes = o => { if (o.b.fixed) return [0, 0]; const F = [o.F[0] + o.g[0], o.F[1] + o.g[1]]; if (o.ph === 'slide') return [o.a[0] + F[0], o.a[1] + F[1]];
         const r = [(5 * F[0] - 2 * o.q[2]) / 7, (5 * F[1] + 2 * o.q[0]) / 7]; if (o.ph === 'still' && sloped()) { r[0] += 5 / 7 * G * SLOPE[0]; r[1] += 5 / 7 * G * SLOPE[1]; } if (o.ph === 'roll') return [o.a[0] + r[0], o.a[1] + r[1]];
         const l = len(r); return l <= MU ? [0, 0] : [r[0] * (1 - MU / l), r[1] * (1 - MU / l)]; };
     // on a slope a push may have to climb to what the cloth can hold by the same hair a round: past 100 rounds less will do, a hundredth of a thousandth of G at
@@ -647,9 +656,9 @@ function holdOf(B, M, mem) {   // mem: on a slope, the pushes of the piece befor
     for (let r = 0; r < 3 && (C.some(c => c.f > 0) || W.some(c => c.f > 0)); r++) {   // the faces' grip, by the pushes just found; then the pushes again
         for (const o of on.values()) { o.g = [0, 0]; o.q = [0, 0, 0]; }
         for (const c of C) { if (!(c.f > 0)) continue; const { a, b, n } = c, [s, sv, ss] = slideOf(a, b, n); if (!(ss > EPS)) continue;
-            const J = ease(c, [s, sv]) * gripShare(a, b, s, sv, ss, a.m * c.f * lightOf(a) * T1) / T1, Jt = J * s / ss, Jv = J * sv / ss, oa = on.get(c.i), ob = on.get(c.j);
-            oa.g[0] -= Jt * n[1] / a.m; oa.g[1] += Jt * n[0] / a.m; ob.g[0] += Jt * n[1] / b.m; ob.g[1] -= Jt * n[0] / b.m;
-            for (const o of [oa, ob]) { const k = 2.5 / o.b.m; o.q[1] -= k * Jt; o.q[0] += k * Jv * n[1]; o.q[2] -= k * Jv * n[0]; } }
+            const J = ease(c, [s, sv]) * gripShare(a, b, s, sv, ss, a.fixed ? c.f * pushed(a, b) * T1 : a.m * c.f * lightOf(a) * T1) / T1, Jt = J * s / ss, Jv = J * sv / ss, oa = on.get(c.i), ob = on.get(c.j);
+            oa.g[0] -= Jt * n[1] / massOf(a); oa.g[1] += Jt * n[0] / massOf(a); ob.g[0] += Jt * n[1] / massOf(b); ob.g[1] -= Jt * n[0] / massOf(b);
+            for (const o of [oa, ob]) { const k = 2.5 / massOf(o.b); o.q[1] -= k * Jt; o.q[0] += k * Jv * n[1]; o.q[2] -= k * Jv * n[0]; } }
         for (const c of W) { if (!(c.f > 0)) continue; const w = noseGrip(c.a, c.n, c.f * T1), o = on.get(c.i); if (!w) continue; const k = ease(c, [...w.v, ...w.q]) / T1; for (const h of [0, 1]) o.g[h] += w.v[h] * k; for (const h of [0, 1, 2]) o.q[h] += w.q[h] * k; }
         settle(); }
     if (sl && mem) { mem.clear(); mem.eased = eased; for (const c of [...C, ...W]) if (c.f > 0) mem.set(name(c), c.f); }
