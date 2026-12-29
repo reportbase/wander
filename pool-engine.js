@@ -530,7 +530,7 @@ function slopeMotion(b) {   // motionOf on a slope: ph, the steady pull of this 
     if (!(b.vx || b.vz) && Math.hypot(A[0], A[1]) <= MU) return { ph: 'still', ax: 0, az: 0, T: Infinity };
     const p = pieceOf([b.vx, b.vz], A, MU); return { ph: 'roll', ax: p.a[0], az: p.a[1], T: p.T, last: p.last, A, K: MU }; }
 // how a ball on a slope goes, its piece not yet asked: a heap's balls have another (FHP)
-const phaseOf = b => { if (b.sunk || b.fixed || airborne(b)) return motionOf(b); const u = slipOf(b); return { ph: Math.hypot(u[0], u[1]) > EPS ? 'slide' : !(b.vx || b.vz) && 5 / 7 * G * Math.hypot(SLOPE[0], SLOPE[1]) <= MU ? 'still' : 'roll', bare: true }; };
+const slopePhase = b => { if (b.sunk || b.fixed || airborne(b)) return motionOf(b); const u = slipOf(b); return { ph: Math.hypot(u[0], u[1]) > EPS ? 'slide' : !(b.vx || b.vz) && 5 / 7 * G * Math.hypot(SLOPE[0], SLOPE[1]) <= MU ? 'still' : 'roll', bare: true }; };
 function advanceSloped(b, m, dt, end, met) {   // met: it has come to something, and stands where the steady pull has it, as the meeting was found
     if (dt === 0) return; const gone = end && m.last, slide = m.ph === 'slide', q = slide ? slipOf(b) : [b.vx, b.vz], n = lawOn(q, m.A, m.K, dt), v = [b.vx, b.vz];
     if (met || gone) { b.x += v[0] * dt + 0.5 * m.ax * dt * dt; b.z += v[1] * dt + 0.5 * m.az * dt * dt; }
@@ -793,7 +793,7 @@ function simulateEvents(B0, ang, power, w, vy) {
     let since = null;
     while (t < tEnd && events < EV_MAX) {
         if (sloped()) for (const b of B) if (!b.sunk && !airborne(b) && Math.hypot(b.vx, b.vz) <= EPS && Math.hypot(...slipOf(b)) <= EPS) b.vx = b.vz = b.wx = b.wz = 0;   // a going that is none: a heap held to 10⁻¹⁴ is at rest
-        const M = B.map(sloped() ? phaseOf : motionOf); let Tm = Infinity; if (!sloped()) for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T);
+        const M = B.map(sloped() ? slopePhase : motionOf); let Tm = Infinity; if (!sloped()) for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T);
         const K = holdOf(B, M, pushes);
         if (sloped()) for (let i = 0; i < n; i++) { if (M[i].bare) M[i] = motionOf(B[i]); if (M[i].ph !== 'none') Tm = Math.min(Tm, M[i].T); }   // (after the hold, which may have ended a slip)
         if (K) { if (!over.size && M.every(m => m.ph === 'still' || m.ph === 'none')) break; Tm = sloped() ? longer(K) : short; for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T); }
