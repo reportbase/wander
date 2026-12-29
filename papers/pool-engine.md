@@ -229,6 +229,17 @@ in. This is Newton's bucket (1687), and that the start needs just this much more
 (1902); theories that do without it are Barbour and Bertotti's (1982). With a table it is put in by taking the table not
 to turn.
 
+**Who came before.** The idea is old. Lagrange (1772) described three bodies by the distances between them, which leaves out
+where the whole is and which way it is turned; Albouy and Chenciner (1998) did it for any number. Heggie (1974) kept a
+vector for every pair, each as if it were free, to compute the motion of a few stars. Barbour (2003) left out the size as
+well. It has been run on a computer too, for three points: Anderson (2008) solved for a triangle's shape alone, and Rose and
+Dullin (2013) compute three bodies from the sides of their triangle, the size kept and the whole not turning.
+
+In all of these the things are points that pull on each other. Here they have sizes and touch, at a + b = 1, and spin, slide
+and bounce, and the whole may turn. No earlier engine that keeps only relations for things that touch was found. The search
+was not deep, and web searches are poor at finding code with no paper (`plans/rle-search.md`). So what may be new is how this
+one is put together, and not the idea.
+
 **What is physical space's.** The relations are the state. Going on from one moment to the next, finding which event is
 first, and all the working out are done in physical space. The relation space does none of it.
 
@@ -271,9 +282,7 @@ The throw is Alciatore's fit to his own measurements, so agreement with those wo
 - A cushion that gives back less at speed, which would bring in a number with a speed in it: by §7 it has to be told
   against √(R·G), or against the cushion's own stuff.
 - Three balls touching at once, which the engine takes in an order. The laws put in do not say what happens.
-- How new the engine of §9 is. Leaving out place, turn and size is old, and has been computed for a few points pulling on
-  each other. An engine of that kind for things that touch was not found, on a search that was not deep
-  (`plans/rle-search.md`).
+- A deeper search for engines that keep only relations, above all for code with no paper (§9).
 
 ## Where it is kept
 
@@ -282,12 +291,17 @@ each `plans/<code>-plan.md` and `runs/<code>/`. *Reads and Writes* §14 has the 
 
 ## References
 
-The two papers of Mathavan and others were read for MPD. None of the rest was opened for this draft.
+The two papers of Mathavan and others were read for MPD. Anderson, and Rose and Dullin, were opened in part. None of the rest
+was opened for this draft: what §9 says of Lagrange, Albouy and Chenciner, Heggie and Barbour is from papers that cite them.
 
+- Albouy, A. and Chenciner, A. (1998). Le problème des n corps et les distances mutuelles. *Inventiones Mathematicae* 131,
+  151–184.
 - Alciatore, D. G. Technical proofs TP A.14 (throw) and TP A.31 (squirt). *Billiards and Pool Principles, Techniques, and
   Resources*, Colorado State University.
 - Alder, B. J. and Wainwright, T. E. (1959). Studies in molecular dynamics. I. General method. *Journal of Chemical
   Physics* 31, 459–466.
+- Anderson, E. (2008). Triangleland. I. Classical dynamics with exchange of relative angular momentum. arXiv:0809.1168.
+- Barbour, J. (2003). Scale-invariant gravity: particle dynamics. *Classical and Quantum Gravity* 20, 1543.
 - Barbour, J. B. and Bertotti, B. (1982). Mach's principle and the structure of dynamical theories. *Proceedings of the
   Royal Society of London A* 382, 295–306.
 - Buckingham, E. (1914). On physically similar systems; illustrations of the use of dimensional equations. *Physical
@@ -295,8 +309,10 @@ The two papers of Mathavan and others were read for MPD. None of the rest was op
 - Coriolis, G. (1835). *Théorie mathématique des effets du jeu de billard.* Carilian-Goeury, Paris.
 - Han, I. (2005). Dynamics in carom and three cushion billiards. *Journal of Mechanical Science and Technology* 19(4),
   976–984.
+- Heggie, D. C. (1974). A global regularisation of the gravitational N-body problem. *Celestial Mechanics* 10, 217–241.
 - Kiefl, E. (2024). Pooltool: a Python package for realistic billiards simulation. *Journal of Open Source Software*
   9(101), 7301.
+- Lagrange, J.-L. (1772). *Essai sur le problème des trois corps.*
 - Leckie, W. and Greenspan, M. (2006). An event-based pool physics simulator. *Advances in Computer Games*, Lecture Notes
   in Computer Science 4250, 247–262.
 - Mathavan, S., Jackson, M. R. and Parkin, R. M. (2009). Application of high-speed imaging to determine the dynamics of
@@ -305,3 +321,5 @@ The two papers of Mathavan and others were read for MPD. None of the rest was op
   on a rough surface. *Sports Engineering*. doi:10.1007/s12283-014-0158-y.
 - Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
 - Poincaré, H. (1902). *La Science et l'hypothèse.* Flammarion, Paris.
+- Rose, D. and Dullin, H. R. (2013). A symplectic integrator for the symmetry reduced and regularised planar 3-body problem
+  with vanishing angular momentum. arXiv:1302.0912.
