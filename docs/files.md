@@ -746,6 +746,14 @@ home between acts by a spin times the wait. Even waits give the fixed roll; wait
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
 
+*`plans/nfm-plan.md`, the noise hypothesis on a measured system (29 Dec 2026; Tom: "plan a measured test of the noise
+hypothesis").* After NFC failed C4.47 on the simulated clock model, a plan to try it on measured data: a system with q ≥
+5 even places on a ring, a measured washing out, and a measured spread of the direction there, not inferred from the
+clock law; σ declared beforehand as the rms neighbour spread in radians. Run 1 is a search, candidates named in order
+(the hexagonal manganites first), the first meeting all four criteria chosen; run 2 scores it, M1 (the hypothesis's
+count under half of q, which fails it) and M2 (q·s* from 2.5 to 6, the clock law reproduced). A crystal hands its q, so
+it tests the hypothesis's number, never that physical space finds K. Results appended under the plan.
+
 *`plans/nfc-plan.md`, the noise hypothesis against the clock model (29 Dec 2026; Tom: "plan the C4.47 test").* The first
 plan that could fail C4.47 as R1945 says it: the q-state clock model, whose q even places wash out under heat at about q
 = √(8πJ_R/T), one over the spread, where the hypothesis, its σ declared beforehand as the spread, gives one over its
