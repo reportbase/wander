@@ -2771,6 +2771,13 @@ assignment in two charts: the slope chart sets h = L, the chord's chart h + v = 
 t. R1963's passage no longer says the whole is the thumb's value without its chart, nor does the physics paper's chord
 sentence. C4.60 reworded. No new ruling; the first page is as it was.*
 
+*29 December 2026: an outside evaluation's findings that held (Tom: "make the fixes"). Kinds: C10.17 and C5.92 measured
+to exact, being simulations on made streams; C4.52, C4.54 and C5.69 argued to reading; C5.53 exact to argued, its
+weakest part. Prior art: C4.13 is classical error budgeting, its "new" withdrawn; the Cauchy as the one law unchanged by
+tangent addition of a fixed rational slope leaves the small results not in print, a corollary of Niven and Weyl; C3.13's
+bound is named as Wirtinger's inequality. §2's short argument for C2.27 now rules out going round giving the identity.
+The first page is as it was; its tension with R1955, which the evaluation names, is left for Tom.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
