@@ -150,7 +150,19 @@ direction held to q places.
 
 **4. Others.** Every other q ≥ 5 clock result the searches turned up was simulation or theory.
 
+**The lead closed** (the same day). Tom gave the article, read whole and not committed (sha256
+`8d47f97034f271a094a7ace75cc1b01fe71ee8be806c0a7f7a21317453574081`); its supplementary information was not given. Gao et
+al. measure the two heats in the monolayer by optical second harmonics: T_BKT ≈ 141 K from the scaling of the signal
+(Fig. 3d), and T_N = 120 K from a kink in it and from the patterns turning two-fold below 120 K (Figs. 3d, 4b). These
+are the two numbers read along the way. The article itself gives the transport heats as 124 K and 60 K, and puts the
+difference down to the devices and their gating. Criterion 3 is still not met. The signal goes as the square of the
+order parameter's size, and ρ measures only how two-fold the pattern is (equation (4)); neither is a spread of the spin
+direction. Between the two heats the six lobes come from "spatial and temporal averaging over multiple fluctuating
+domains", with no spread given. The six-fold anisotropy K₆ = 2 meV is a setting of their Monte Carlo, not a measurement,
+and a spread from it would come from a model, which the plan bars. Whether the supplementary information holds a spread
+was not checked. Run 1 stays not told.
+
 **What it says.** The hypothesis is untested on measured data. No measured system was found where both the q places'
-washing out and the spread of the direction there are measured. The one lead left is Gao et al.'s polarimetry, if it
-measures the spread without a model. The paper's "No measured system has been tried" still holds, so nothing in the
-paper changes.
+washing out and the spread of the direction there are measured. Gao et al.'s polarimetry, the one lead left, measures
+the two heats and no spread. The paper's "No measured system has been tried" still holds, so nothing in the paper
+changes.
