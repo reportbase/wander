@@ -731,7 +731,8 @@ measures the border and the spread. The crystal hands q, so it tests the number 
 Run 29 Dec 2026: run 1 held, from summaries (η = 4/q², Tomita and Okabe); run 2,
 `runs/nfc/clock.py` scored by `score.py`, not told by its own rule, the halves apart on three q; `reading.py`, written
 after, puts the border at q·s* ≈ 3.5, the hypothesis's count 3 to 6 times too small. Run 3, a rerun with ten heats near the border, four
-independent chains a point and the border by a fitted cubic, planned the same day (Tom: "plan the rerun"). No R number.
+independent chains a point and the border by a fitted cubic, planned the same day (Tom: "plan the rerun"), run (`clock3.py`, `score3.py`) and not told: two of four q told, single chains too
+noisy past the crossing; a reading of the two puts q·s* at 3.7. No R number.
 
 *`plans/k-layout.md` and `runs/k-layout/check.py`, which count follows from the noise (28 Dec 2026; Tom, of R1940: "look
 for data"; "plan the check"):* on the two Fermi GBM hours KMS read, the share of a bin's photons in its second half, and
