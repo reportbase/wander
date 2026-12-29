@@ -401,8 +401,8 @@
         soundLabel(); if (soundOn) audio(); });
     soundLabel();
     // the physics by its events or by the fixed tick (5 Dec 2026, Tom: "Add a menu option"; EVT, plans/evt-plan.md): the
-    // event integrator places each slip's end, stop, contact and cushion at its own moment; a jump's flight, a slope and the
-    // games' extras stay on the tick either way. On by default since 5 Dec ("Flip it"); `?events=1` or `0` overrides, and the choice is kept here.
+    // event integrator places each slip's end, stop, contact and cushion at its own moment; a jump's flight and a slope too since
+    // 29 Dec 2026; the games' extras stay on the tick either way. On by default since 5 Dec ("Flip it"); `?events=1` or `0` overrides, and the choice is kept here.
     let eventsOn = q.get('events') != null ? q.get('events') === '1' : (() => { try { return localStorage.getItem('wander.trick.events') !== 'off'; } catch (e) { return true; } })();
     const eventsLabel = () => { $('events').textContent = 'physics: ' + (eventsOn ? 'events' : 'ticks'); };
     const setEvents = on => { eventsOn = !!on; useEvents(eventsOn); eventsLabel(); dirty = true; };
