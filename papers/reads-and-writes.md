@@ -410,6 +410,15 @@ space, that B = A, written V = H in the older letters (R1766). Relation space ha
 no B = A (R1644). The circle, the angle and π are drawn once B = A is declared (§6; R1960). Never say A and B, or H and
 V, are in relation space or placed in it.
 
+*The thumb, assigned and unassigned* (R1963; Tom: "does the thumb divide out cleanly. we should be able to assign it and
+then un assign it cleanly."; "rule and record"). Assigning the thumb's value L is one multiplication, h = L·a and v =
+L·b, so it is undone by one division with nothing left over, in three ways, each exact: by L, if it is known, h/L = a
+and v/L = b; by v over h, v/h = b/a = t, L cancelling unknown (R1961); and by the whole, since h + v = L(a + b) = L, so
+h/(h + v) = a and v/(h + v) = b, L again unknown. The whole the two make is the thumb's value, and (h + v)/L = 1 = a +
+b. It is clean only where one value is given to both. Were a and b given different values, H·a and V·b, the ratio would
+carry V/H, which nothing in h and v removes, only a bridge (R1766, §6 "B = A and B*"); that one value serves both is
+what the declaration V = H says (R1962). The multiplying and dividing are physical space's (R1957).
+
 *The exchange.* Swapping a and b changes how the two ends are written: what was all a is now all b. It moves no home
 (§5; R1880), and it leaves the nexus where it is. Written as the **ratio** s = b/a, which runs from 0 at home without
 end toward the horizon, the exchange is s ↔ 1/s, and of all the ratios only the nexus, s = 1, is its own inverse.

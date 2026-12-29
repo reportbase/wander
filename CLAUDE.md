@@ -205,6 +205,7 @@ ruling stands. A new rule goes at the top of its group in both files: here in a 
 in full. The short lines use the current words; a line kept from before 20 Dec 2026 has h, v, H, V, "heat" and "sweep".
 
 ### The sweep, the read and Ω
+- The thumb's value assigns and unassigns cleanly: h = L·a, v = L·b, undone by L, by v/h = b/a, or by the whole h + v = L. Clean only with one value for both; H·a and V·b leave V/H, which only a bridge removes; one value for both is what V = H declares. h + v = 1 is the thumb's value as the unit. (R1963)
 - No A and B, nor H and V, in relation space: they are the total sizes of the two relations, physical space's. Geometry declares about physical space that V = H (B = A). Relation space has a = b only as a place, the nexus. Never say A and B, or H and V, are in relation space or placed in it. (R1962)
 - h and v are a and b with the thumb given a value by physical space; dividing v by h divides it out and returns a and b, the relation space. The dividing is physical space's; the ratio is the relation space's. H and V stay the given lengths. (R1961)
 - π/2 is the sum of the weights between a and b, from all a to all b; no distance in relation space, distance is physical space's. The weights are relation space's, the summing physical space's; π comes with a = b, π/4 each side. Never call π/2 a distance in relation space. (R1960)

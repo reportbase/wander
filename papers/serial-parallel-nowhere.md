@@ -10645,6 +10645,12 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1963** (29 Dec 2026; Tom: "does the thumb divide out cleanly. we should be able to assign it and then un assign it
+  cleanly."; "rule and record"). **The thumb's value assigns and unassigns cleanly: h = L·a, v = L·b, undone exactly by
+  L, by v/h = b/a, or by the whole, h + v = L; clean only where one value is given to both.** Given H·a and V·b, the
+  ratio carries V/H, which only a bridge removes (R1766); one value for both is what V = H declares (R1962). The whole
+  the two make is the thumb's value, (h + v)/L = 1 = a + b. The physics paper's chord h + v = 1 is h and v with the
+  thumb's value as the unit, which covers every h + v = 1 in it. §1, "The thumb, assigned and unassigned"; C4.60.
 - **R1962** (29 Dec 2026; Tom: "there is no A and B in relational space. H and V are the total sizes of the two
   realtions, and that is a physical space concept."; "right, geometry makes a declaration about physical space, that
   A=B."; "right V=H, sorry"; "rule and record"). **There is no A and B, nor H and V, in relation space: they are the
