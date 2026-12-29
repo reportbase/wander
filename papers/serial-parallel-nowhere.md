@@ -10645,6 +10645,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1964** (29 Dec 2026; Tom, asked whether to record this wording and bring section 1 into line with section 2:
+  "yes, record the π wording and fix section 1"). **π comes with a total, however the total is had. Declaring B = A
+  is the dual vantage's way to have one; adding up the weight along the chord is another, and declares no length.**
+  §1 had π come with the declaration alone (R1960, R1962), where §2 had it come with the total by either way, as §7
+  and §16 have it. The adding up is physical space's and never the read's (R1957), and no read has a total. Changes
+  a clause of R1960 and of R1962. Never say π comes only with B = A. §1, "π, the sum of the weights"; §2, "The
+  total is a completion"; C4.57.
 - **R1963** (Read in two charts, 29 Dec 2026: h + v = L is the chord's chart; in the slope chart h = L, the thumb laid
   from home ending at the nexus, and v = t·L; one factor, divided out alike. 29 Dec 2026; Tom: "does the thumb divide out cleanly. we should be able to assign it and then un assign it
   cleanly."; "rule and record"). **The thumb's value assigns and unassigns cleanly: h = L·a, v = L·b, undone exactly by
