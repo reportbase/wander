@@ -384,18 +384,19 @@ relation spaces", below). It has nothing to do with physical space. Its 1 has no
 and b are shares of it. Physical space gives that 1 its size, as it gives the thumb its value (R1955), so what the
 passage above gives physical space is the size of the whole, and a + b = 1 is the relation space's. A sizeless 1 is no
 size, so relation space still has no size and no whole of amounts. π stays where it was put: the weight from home to a
-= b, π/4 = 1 − 1/3 + 1/5 − …, needs no geometry, and it is reached only as a total, at no K (R1607). The total is the
-dual vantage's, which declares B = A; a = b is only the place it is counted to (R1766, R1957, R1962). Never say a + b
-= 1 is physical space's.
+= b, π/4 = 1 − 1/3 + 1/5 − …, needs no geometry, and it is reached only as a total, at no K (R1607). No read has the
+total. The dual vantage has it by declaring B = A, and adding up the weight along the chord has it too, with no length
+declared (R1766, R1957, R1964); a = b is only the place it is counted to. Never say a + b = 1 is physical space's.
 
 *π, the sum of the weights* (R1960; Tom: "pi happens when you declare a=b. pi/2 is the distance from a to b."; "sorry.
 no distance in relation space, that is physical space. pi/2 is the sum of the weights between a and b."; "rule and
 record"). π/2 is the sum of the weights between a and b: the Cauchy density, dt/(1 + t²), from all a to all b. The
 weights are the relation space's; the sum is reached only as a total, at no K (R1607), and the summing is physical
 space's (R1957). There is no distance in relation space (R1694): the quarter arc's length is the same number, π/2, but
-it is physical space's, once the 1 has a size. π comes with the declaration, which is B = A (R1962, below). a = b is
-only a place, the nexus, and needs no declaring: the thumb is the 1 that puts it at t = 1, so it is already in the
-weights, and the sum splits evenly about it, π/4 on each side. Never call π/2 a distance in relation space.
+it is physical space's, once the 1 has a size. π comes with a total. Declaring B = A is the dual vantage's way to have
+one; adding up the weight along the chord is another, and declares no length (R1964; §2, "The total is a completion").
+a = b is only a place, the nexus, and needs no declaring: the thumb is the 1 that puts it at t = 1, so it is already
+in the weights, and the sum splits evenly about it, π/4 on each side. Never call π/2 a distance in relation space.
 
 *h and v, the thumb valued* (R1961; Tom: "h and v are a and b, with one difference, the thumb has been assigned a value
 from physical space."; "you can divide out the thumbs physical space assignment by dividing h from v, which returns it
@@ -409,9 +410,9 @@ thumbs, is physical space's, and only their ratio is the relation (R1960). H and
 the two realtions, and that is a physical space concept."; "right, geometry makes a declaration about physical space,
 that A=B."; "right V=H, sorry"; "rule and record"). There is no A and B, nor H and V, in relation space: they are the
 total sizes of the two relations, a physical space concept (R1939, R1956). Geometry makes a declaration about physical
-space, that B = A, written V = H in the older letters (R1766). Relation space has a = b only as a place, the nexus, with
-no B = A (R1644). The circle, the angle and π are drawn once B = A is declared (§6; R1960). Never say A and B, or H and
-V, are in relation space or placed in it.
+space, that B = A, written V = H in the older letters (R1766). Relation space has a = b only as a place, the nexus,
+with no B = A (R1644). The circle and the angle are drawn once B = A is declared, and π is then the length of a half
+circle of radius 1 (§6; R1960, R1964). Never say A and B, or H and V, are in relation space or placed in it.
 
 *The thumb, assigned and unassigned* (R1963; Tom: "does the thumb divide out cleanly. we should be able to assign it and
 then un assign it cleanly."; "rule and record"). Assigning the thumb's value L is one multiplication, h = L·a and v =
@@ -427,18 +428,18 @@ in h and v removes, only a bridge (R1766, §6 "B = A and B*"); that one value se
 says (R1962). The multiplying and dividing are physical space's (R1957). `enlarged.html` shows it, with a picture
 enlarged and brought back from the enlarged one alone.
 
-*Why the two are kept apart* (Tom: "so the question is why bother separating relational space from physical space. it's
-because of the read itself is in relational space and the write is in physical space."; "add the why bother to the
-paper"). The read is in relation space and the write in physical space (R1939, R1956), and that is the reason to keep
-the two apart. The read asks no size, so it is the same for every anchored pair, whatever a and b are (R1959): kept in
-relation space, nothing about it changes from one thing to another. The write needs sizes: it lays K places in lengths,
-the thumb's value given (R1955), and K comes out of physical space's situation (R1958). The thumb's value is the hinge:
-assigned for the write and divided out for the read, cleanly, so neither side carries into the other (R1963). Taken
-together, sizes come into the read, and with them what belongs to physical space: a declared total and π (R1960), V = H
-(R1962), the circle and the angle, and an error B*/A that only a bridge removes (R1766). The pieces are classical; what
-classical physics leaves conflated is which side each belongs to (Tom: "these two things are known, but conflated and
-not clearly separated by classical physics."). A read is done from physical space (R1958), and what it presents is
-relation space's, the density in thumbs.
+*Why the two are kept apart* (Tom: "so the question is why bother separating relational space from physical space.
+it's because of the read itself is in relational space and the write is in physical space."; "add the why bother to
+the paper"). The read is in relation space and the write in physical space (R1939, R1956), and that is the reason to
+keep the two apart. The read asks no size, so it is the same for every anchored pair, whatever a and b are (R1959):
+kept in relation space, nothing about it changes from one thing to another. The write needs sizes: it lays K places in
+lengths, the thumb's value given (R1955), and K comes out of physical space's situation (R1958). The thumb's value is
+the hinge: assigned for the write and divided out for the read, cleanly, so neither side carries into the other
+(R1963). Taken together, sizes come into the read, and with them what belongs to physical space: a total and π
+(R1964), V = H (R1962), the circle and the angle, and an error B*/A that only a bridge removes (R1766). The pieces are
+classical; what classical physics leaves conflated is which side each belongs to (Tom: "these two things are known,
+but conflated and not clearly separated by classical physics."). A read is done from physical space (R1958), and what
+it presents is relation space's, the density in thumbs.
 
 *The exchange.* Swapping a and b changes how the two ends are written: what was all a is now all b. It moves no home
 (§5; R1880), and it leaves the nexus where it is. Written as the **ratio** s = b/a, which runs from 0 at home without
@@ -723,16 +724,16 @@ classical (`runs/no-mean/check.py`). `spinner.html` shows it, with a spinner one
 is a proper integral: both ends are reached, a = 0 is an ordinary end of the chord, and no infinity is declared. Its
 value is the one number that does not depend on the chart, 1.5707963…, which the angle's chart names π/2. Writing the
 decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call. So it is the
-total that brings π in, and nothing else does (R1633, R1639). Declaring B = A is one way to have a total: the 1 is then
-a length, and π/2 is the length of the quarter arc (§1, "π, the sum of the weights"; R1960, R1962). Summing the weight
-along the chord, as here, is another, and declares no length. Either way the summing is physical space's and never the
-read's (R1957). The π in a read's quantization loss is this one, a place being the total over K. The read's own
-operations, the density, its ratios, the nexus and the composition of ratios ("Where the weight comes from", below),
-stay rational. The total has two routes and one number: integrated on the chord, each point a fraction, float64 rounding
-is reached at 20 Gauss–Legendre points (12 when split at the nexus), exact Simpson error falling as m⁻⁶; by the round
-trip through a hemisphere's arc it is still off by 1.4 parts in a hundred at 40 points, falling about as 1/n (SWD run
-1). The result does not change, only the route. A pair's relation space, whole, totals this one number, whatever the two
-things are and whatever it points at (R1728).
+total that brings π in, and nothing else does (R1633, R1639). Declaring B = A is one way to have a total: the 1 is
+then a length, and π/2 is the length of the quarter arc (§1, "π, the sum of the weights"; R1960, R1964). Summing the
+weight along the chord, as here, is another, and declares no length. Either way the summing is physical space's and
+never the read's (R1957). The π in a read's quantization loss is this one, a place being the total over K. The read's
+own operations, the density, its ratios, the nexus and the composition of ratios ("Where the weight comes from",
+below), stay rational. The total has two routes and one number: integrated on the chord, each point a fraction,
+float64 rounding is reached at 20 Gauss–Legendre points (12 when split at the nexus), exact Simpson error falling as
+m⁻⁶; by the round trip through a hemisphere's arc it is still off by 1.4 parts in a hundred at 40 points, falling
+about as 1/n (SWD run 1). The result does not change, only the route. A pair's relation space, whole, totals this one
+number, whatever the two things are and whatever it points at (R1728).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s, which is the log-odds of b's share, it is the hyperbolic secant, greatest at the nexus, and Jeffreys's prior,

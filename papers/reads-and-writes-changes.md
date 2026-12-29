@@ -2826,6 +2826,11 @@ longer `tb_classical.md`, the theorem's earlier presentation, all of which `tb_a
 a first cut at the corner and any other factor tiles from a cut of its own, as R1803 has it for K, and essay 34 says so.
 No ruling is made, and no claim or number is changed.*
 
+*29 December 2026, the same day: R1964 (Tom, asked whether to record this wording and bring section 1 into line with
+section 2: "yes, record the π wording and fix section 1"). §1 said that π comes with declaring B = A, and §2 that it
+comes with a total, the declaration being one way to have one. §1 now says as §2 does, in four places, and C4.57 with
+it. The first page is as it was, and no number is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
