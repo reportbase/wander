@@ -1,0 +1,31 @@
+1. WHERE HOME STANDS, taken by itself (mean over x), in places
+   T      home off, mean square   its long mean off x, at most
+   0.02   0.0847                  0.39   (4 pi T e^(-2 pi^2 T) = 0.17)
+   0.05   0.0916                  0.3   (4 pi T e^(-2 pi^2 T) = 0.23)
+   0.1    0.1161                  0.18   (4 pi T e^(-2 pi^2 T) = 0.17)
+   0.2    0.2012                  0.048   (4 pi T e^(-2 pi^2 T) = 0.048)
+   0.3    0.3001                  0.01   (4 pi T e^(-2 pi^2 T) = 0.01)
+   0.5    0.5000                  0.00032   (4 pi T e^(-2 pi^2 T) = 0.00032)
+   1      1.0000                  3.4e-08   (4 pi T e^(-2 pi^2 T) = 3.4e-08)
+   not shaken: mean square 1/12 = 0.0833, and off by up to 0.5
+
+2. THE ORDER OF THE GOINGS, no times kept: what one going tells of x (I), and how long it takes
+   T      I at x=0   0.25     0.5      least over x   goings for 1/10 of a place, worst x   time for one, x=0
+   0.05   50         1.33     0.0182   0.0182         5507                                  37.1
+   0.1    12.5       3.53     0.66     0.66           151                                   3.09
+   0.15   5.58       3.08     1.43     1.43           70                                    1.42
+   0.2    3.19       2.35     1.63     1.63           61                                    1.01
+   0.3    1.53       1.41     1.29     1.29           78                                    0.767
+   0.5    0.653      0.65     0.647    0.647          155                                   0.642
+   1      0.199      0.199    0.199    0.199          503                                   0.567
+
+3. TRIED: x told from the order alone, 300 rings, T = 0.2, x spread over a place
+   100    goings: off by 0.0666 of a place; 1/sqrt(N I) = 0.0667
+   1000   goings: off by 0.0207 of a place; 1/sqrt(N I) = 0.0211
+   10000  goings: off by 0.0068 of a place; 1/sqrt(N I) = 0.0067
+   not killed
+
+4. T TAKEN WRONG by a tenth, 100,000 goings, x = 0.3: told as 0.3127; with T right 0.2983
+
+5. THE THING SHAKEN AS WELL, by s a going, and home held or not: only x - n enters, so a knock to the row of
+   hollows is a move of the thing. Best mean square then is about s/sqrt(I): s = 0.01, T = 0.2: 0.0065
