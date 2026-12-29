@@ -2744,6 +2744,12 @@ physical space."; "rule and record"). §1's note on the older letters no longer 
 b, and gains "h and v, the thumb valued": dividing v by h divides the thumb's value out and returns a and b. The physics
 paper's front matter and "What is read" say the same. C4.58 added. The first page is as it was.*
 
+*29 December 2026: R1962 (Tom: "there is no A and B in relational space."; "right V=H, sorry"; "rule and record"). §1
+gains "The sizes, and the declaration": A and B, H and V, are the total sizes of the two relations, physical space's,
+and geometry declares about physical space that V = H. "What it is not" no longer has A and B placed on the relation
+space by a writer, and the physics paper's "Relation space, not lengths or volume" no longer has them placed on it by a
+bridge. C4.59 added. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -402,6 +402,14 @@ assigned by physical space (R1955). Dividing v by h divides that value out and r
 (R1959). The dividing is physical space's (R1957); what it returns is the relation space's. So h or v alone, a length in
 thumbs, is physical space's, and only their ratio is the relation (R1960). H and V stay the two given lengths.
 
+*The sizes, and the declaration* (R1962; Tom: "there is no A and B in relational space. H and V are the total sizes of
+the two realtions, and that is a physical space concept."; "right, geometry makes a declaration about physical space,
+that A=B."; "right V=H, sorry"; "rule and record"). There is no A and B, nor H and V, in relation space: they are the
+total sizes of the two relations, a physical space concept (R1939, R1956). Geometry makes a declaration about physical
+space, that B = A, written V = H in the older letters (R1766). Relation space has a = b only as a place, the nexus, with
+no B = A (R1644). The circle, the angle and π are drawn once B = A is declared (§6; R1960). Never say A and B, or H and
+V, are in relation space or placed in it.
+
 *The exchange.* Swapping a and b changes how the two ends are written: what was all a is now all b. It moves no home
 (§5; R1880), and it leaves the nexus where it is. Written as the **ratio** s = b/a, which runs from 0 at home without
 end toward the horizon, the exchange is s ↔ 1/s, and of all the ratios only the nexus, s = 1, is its own inverse.
@@ -436,17 +444,17 @@ is comes with the orientation (R1744, R1815).
 
 **What it is not.** Three pictures have been tried and each fails in a way that teaches.
 
-- *Lengths.* A and B, a breadth for each member, are amounts placed on the relation space by a writer. Taken for it,
-  they bring in scale, a second size and an error B*/A, B* being b's true size, that only a bridge, an amount known from
-  outside, removes (§6). The relation is the same whatever lengths are placed on it (R1673).
-- *Containers.* A bucket, a tank, an account: each holds its own amount and changes without the other noticing. Two
+- *Lengths.* A and B, the total sizes of the two relations, are physical space's; relation space has none (R1962). Taken
+  for it, they bring in scale, a second size and an error B*/A, B* being b's true size, that only a bridge, an amount
+  known from outside, removes (§6). The relation is the same whatever sizes physical space gives the two (R1673, R1962).
+  - *Containers.* A bucket, a tank, an account: each holds its own amount and changes without the other noticing. Two
   containers are two things, and "filling one empties the other" has to be imposed by fixing a total. A container is a
-  fair picture of a thing with an amount, a write (§4), and never of a relation (R1681).
-- *Facings.* A relation space is every way relation a and relation b stand relative to each other, and it is not put
-  together out of facings. A facing is bookkeeping: a member, a or b, as kept reads count it, all there or not there at
-  all ("full or empty"; R1817, R1733). Counted alone it measures a quarter turn, π/2, the dual vantage's name for it
-  (R1637, R1679; §2, "The shape, member by member"). The direction faced is another thing, the **orientation**, and it
-  is the orientation that gives home (R1624, R1744).
+  fair picture of a thing with an amount, a write (§4), and never of a relation (R1681). - *Facings.* A relation space
+  is every way relation a and relation b stand relative to each other, and it is not put together out of facings. A
+  facing is bookkeeping: a member, a or b, as kept reads count it, all there or not there at all ("full or empty";
+  R1817, R1733). Counted alone it measures a quarter turn, π/2, the dual vantage's name for it (R1637, R1679; §2, "The
+  shape, member by member"). The direction faced is another thing, the **orientation**, and it is the orientation that
+  gives home (R1624, R1744).
 
 **The relation space is what is read.** It is the set of all possible ways relation a and relation b stand relative to
 each other (R1684). A thing with a size is itself a write (§4). A write keeps which of the K places it laid, at K = 2

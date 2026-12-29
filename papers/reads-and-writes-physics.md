@@ -3592,11 +3592,12 @@ paper, light, mass, a spin's state, a star's parallax, is laid on a stage alread
 relation space is no separate premise: the single vantage, forced, has one (R1719). The premise put in is that a and b
 recombine linearly (R1686, R1742). The classical echoes are Leibniz, Kant and Rovelli.
 
-Relation space, not lengths or volume (R1673). The relation space is every possible way two things relate, given
-whole. The corner and the exchange follow from it; the stage's weight is laid on it, a premise (R1686). H and V are
-amounts placed on it by a bridge, the physics this paper tests; they are not the relation, and reading them as it
-brings in scale and V*/H. It is relation a and relation b, the chord a + b = 1 (h + v = 1), home and horizon both
-reached, the weight greatest where a = b (R1681).
+Relation space, not lengths or volume (R1673). The relation space is every possible way two things relate, given whole.
+The corner and the exchange follow from it; the stage's weight is laid on it, a premise (R1686). H and V are the total
+sizes of the two relations, physical space's, which a bridge carries in, the physics this paper tests; there is no H and
+V in relation space (R1962), they are not the relation, and reading them as it brings in scale and V*/H. It is relation
+a and relation b, the chord a + b = 1 (h + v = 1), home and horizon both reached, the weight greatest where a = b
+(R1681).
 
 Relation a and relation b, not buckets (R1681). A relation space is relation a and relation b, the two parts of one
 relation, so the more of a, the less of b, with nothing added; buckets are containers, two things that never relate, and

@@ -10645,6 +10645,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1962** (29 Dec 2026; Tom: "there is no A and B in relational space. H and V are the total sizes of the two
+  realtions, and that is a physical space concept."; "right, geometry makes a declaration about physical space, that
+  A=B."; "right V=H, sorry"; "rule and record"). **There is no A and B, nor H and V, in relation space: they are the
+  total sizes of the two relations, a physical space concept. Geometry makes a declaration about physical space, that V
+  = H (B = A in *Reads and Writes*' letters; R1766).** Relation space has a = b only as a place, the nexus, with no V =
+  H. "A and B … are amounts placed on the relation space by a writer" (§1, "What it is not") and the physics paper's
+  "amounts placed on it by a bridge" are reworded. Never say A and B, or H and V, are in relation space or placed in it.
+  §1, "The sizes, and the declaration"; C4.59.
 - **R1961** (29 Dec 2026; Tom: "h and v are a and b, with one difference, the thumb has been assigned a value from
   physical space."; "you can divide out the thumbs physical space assignment by dividing h from v, which returns it to a
   and b, relation space."; "rule and record"). **h and v are a and b with one difference: the thumb has a value,
