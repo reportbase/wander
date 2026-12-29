@@ -5,7 +5,8 @@ way: 10 of 352 breaks of the page's own rack freeze, two grazing balls asked abo
 leaning on another and lost track of. Put right the same day ("yes, put the freeze fix in both"; `freeze.mjs`): 0 of 5,000. Run 2 (`together.mjs`): contacts at one moment
 taken at once in RLE's `relations.mjs` (`c.together`, off by default; `c.press`, `c.sink` the leaning rule): no listing matters
 and a mirror is kept to rest; breaks with a ball held between two still do not end. Run 3 (`lasting.mjs`): contacts
-that last, a steady push while two balls stay together (`c.last`, the piece's length, off by default): 4,500 breaks of 4,500 come to rest.
+that last, a steady push while two balls stay together (`c.last`, the piece's length, off by default): 4,500 breaks of 4,500 come to rest. Both rules are in
+`pool-engine.js` since the same day (`engine.mjs` sets the two engines side by side: 1,399 of 1,400 breaks alike).
 
 *`plans/rle-search.md` (29 Dec 2026; Tom: "yes, search for earlier relations-only engines").* Whether RLE's engine has been
 written before: the idea is old (Lagrange 1772, Heggie 1974, Barbour 2003) and has been computed for three points (Anderson

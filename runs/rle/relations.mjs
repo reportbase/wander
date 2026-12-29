@@ -71,7 +71,7 @@ export function play(S0, watch, peek) {
         log.push(['ball', name[i], name[j]].join(' ')); tell(i, [gi * Z[0], gi * Z[1]]); tell(j, [gj * Z[0], gj * Z[1]]);
         if (y[i] > 0 || gi * Z[2] > 0) up[i] += gi * Z[2]; if (y[j] > 0 || gj * Z[2] > 0) up[j] += gj * Z[2];   // the slate takes a push down
     }
-    const SLOW = (c.press || 0) * v0, near = (i, j) => live(i) && live(j) && !high(i) && !high(j) && Math.abs(len(z[i][j]) / (k[i] + k[j]) - 1 + c.sink) < c.sink + 1e-9;
+    const SLOW = (c.press || 0) * v0, near = (i, j) => live(i) && live(j) && !high(i) && !high(j) && (c.part ? len(z[i][j]) / (k[i] + k[j]) < 1 + 1e-9 : Math.abs(len(z[i][j]) / (k[i] + k[j]) - 1 + c.sink) < c.sink + 1e-9);   // c.part: as the pool engine has it, however far sunk
     const touchingPairs = () => { const P = []; for (let i = 1; i < n; i++) for (let j = i + 1; j < n; j++) if (near(i, j)) P.push([i, j]); return P; };
     function together(P) {   // every closing pair of a moment: pushes, none pulling, that together stop them, then eBall as far again; then each pair's grip
         // at a crawl, where contacts may last: nothing given back, and every touching pair settled as one
@@ -118,8 +118,11 @@ export function play(S0, watch, peek) {
         for (const a of H) for (const i of [a.i, a.j]) by[i] = { a: acc(i), q: on[i].q, drag: on[i].a, F: len([on[i].F[0] + on[i].g[0], on[i].F[1] + on[i].g[1]]) };
         return { H, by, pair: new Set(H.map(a => a.i * n + a.j)) };
     }
-    function mend(H) {   // a piece's end: the held put back to touching, and to neither closing nor parting
+    function partSunk(H) {
         for (let q = 0; q < 500; q++) { let d = 0; for (const { i, j } of H) { const Z = z[i][j], l = len(Z), x = k[i] + k[j] - l, fi = k[j] ** 3 / (k[i] ** 3 + k[j] ** 3); if (!q) off = Math.max(off, Math.abs(x) / (k[i] + k[j])); d = Math.max(d, Math.abs(x) / l); const o = [Z[0] / l * x, Z[1] / l * x]; shift(i, [-o[0] * fi, -o[1] * fi]); shift(j, [o[0] * (1 - fi), o[1] * (1 - fi)]); } if (d < 1e-14) break; }
+    }
+    function mend(H) {   // a piece's end: the held put back to touching, and to neither closing nor parting
+        partSunk(H);
         for (let q = 0; q < 500; q++) { let d = 0; for (const { i, j } of H) { const Z = z[i][j], x = dot(Z, w[i][j]) / dot(Z, Z), fi = k[j] ** 3 / (k[i] ** 3 + k[j] ** 3), go = (b, g) => { const r = b.ph !== 'slide'; tell(b.i, g); if (r && !high(b.i)) { e[b.i][0] = w[0][b.i][1]; e[b.i][2] = -w[0][b.i][0]; } };
             d = Math.max(d, Math.abs(x) * len(Z)); go({ i, ph: phase[i] }, [x * Z[0] * fi, x * Z[1] * fi]); go({ i: j, ph: phase[j] }, [-x * Z[0] * (1 - fi), -x * Z[1] * (1 - fi)]); } if (d < 1e-2 * EPS) break; }
     }
@@ -143,7 +146,7 @@ export function play(S0, watch, peek) {
         let best = Tm, found = []; const ask = (t, x) => { if (t < best - TOL) { best = t; found = [x]; } else if (t <= best + TOL) found.push(x); };
         const meets = (P, Q, A, r, x, ok, H) => { const p = quart(P, Q, A, r * r); if (H) { const h = quart([H[0], 0], [H[1], 0], [H[2], 0], 0); for (let q = 0; q < 5; q++) p[q] += h[q]; } if (p[0] <= 1e-12 * r * r) { 
                 if (c.press && x.ball) { if (p[1] < -2 * (c.last ? Math.max(EPS, 1e-6 * SLOW) : EPS) * r) return ask(0, x);   // touching: as the pool engine asks it
-                    const back = q => roots(q, 0, Math.min(best + TOL, Tm)).find(t => pev(pder(q), t) < 0), b = back(p), t = b !== undefined && pev(pder(p), b) < -2 * (c.last ? 1e-6 : 1) * SLOW * r ? b : back([p[0] + 2 * c.sink * r * r, ...p.slice(1)]);
+                    const back = q => roots(q, 0, Math.min(best + TOL, Tm)).find(t => pev(pder(q), t) < 0), b = back(p), t = b !== undefined && pev(pder(p), b) < -2 * (c.last ? 1e-6 : 1) * SLOW * r ? b : back([(c.part ? Math.max(0, p[0]) : p[0]) + 2 * c.sink * r * r, ...p.slice(1)]);
                     if (t !== undefined) ask(t, x); return; }
                 if (p[1] < 0 && (!ok || ok(0))) ask(0, x); return; }
             const tm = Math.min(best + TOL, Tm), reach = len(Q) * tm + len(A) * tm * tm; if (!H && len(P) - r > reach * 1.000001) return;
@@ -192,7 +195,7 @@ export function play(S0, watch, peek) {
         for (const f of found) if (f.hole && !out[f.i]) { out[f.i] = true; log.push('pot ' + name[f.i] + ' ' + f.hole.name); }
         const P = c.together ? found.filter(f => f.ball && !out[f.ball[0]] && !out[f.ball[1]]).map(f => f.ball) : [];
         if (peek && found.some(f => f.ball)) peek(z, w, e, 0);
-        if (c.together) together(P); else for (const f of found) if (f.ball && !out[f.ball[0]] && !out[f.ball[1]]) (y[f.ball[0]] > 0 || y[f.ball[1]] > 0 ? aloft : touch)(...f.ball);
+        if (c.together) { const crawl = c.part && P.length && P.some(([i, j]) => !high(i) && !high(j) && -dot(z[i][j], w[i][j]) / len(z[i][j]) < SLOW); together(P); if (crawl) partSunk(touchingPairs().map(([i, j]) => ({ i, j }))); } else for (const f of found) if (f.ball && !out[f.ball[0]] && !out[f.ball[1]]) (y[f.ball[0]] > 0 || y[f.ball[1]] > 0 ? aloft : touch)(...f.ball);
         if (peek && found.some(f => f.ball)) peek(z, w, e, 1);
         for (const f of found) if ((f.o || f.p) && !f.hole && !out[f.i]) { let o = f.o; if (!o) { const d = [f.p[0] - z[0][f.i][0], f.p[1] - z[0][f.i][1]], l = len(d); o = [d[0] / l, d[1] / l]; } if (dot(w[0][f.i], o) > 0) cushion(f.i, o); }
     }

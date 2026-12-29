@@ -1,6 +1,5 @@
-shots that stay on the cloth, bit for bit as before: 163 of 163
-  parted by 1 ball 0 2, ball 2 3, rail 3, pot 3 4, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, ball 0 2, pot 0 4
-shots that leave it, against the relations: alike 301 of 302, the middle one to 2.5e-15, the most 1.6e-11; parted where the engine parts from itself 0; otherwise 1. Most events in a shot 53; off the table 17; at rest outside it 0
+shots that stay on the cloth, bit for bit as before: 162 of 163
+shots that leave it, against the relations: alike 301 of 302, the middle one to 2.5e-15, the most 1.6e-11; parted where the engine parts from itself 1; otherwise 0. Most events in a shot 1138; off the table 17; at rest outside it 0
 four times the top, bit for bit: 75 of 75
-ms a shot in the air: 2.81, before 3.58
+ms a shot in the air: 3.36, before 4.53
 reference shots solved: all 15
