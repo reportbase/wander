@@ -3275,3 +3275,12 @@ is synchronous"; the four fills, the one total, the two rotations and the joinin
 §2, §7 and §9. The standpoint's one pole, relays, boosts, the two routes to the Cauchy, what the stage hosts and what
 data can do are as they were. Left out: that Euler's split gives the total right to sixteen digits at twenty-four
 terms of each series, in fractions, and Machin's 28561/28561. No verdict or ruling is changed.*
+
+*29 December 2026, the same day: nine faults a cold read of the front and §13 found, put right (Tom: "yes, make the
+nine fixes to the physics paper"). The abstract says what the pivot, the thumb, a look, the paint, the stage and the
+play are, and §2 what a bucket is. The ways of synthesis in §1.1 have their few words back. The world-of-cycles
+hypothesis is named as *Reads and Writes*', held apart. §9 is retitled, from "Two detectors, one ratio", and says what
+it holds. §2 tells the cycle and the handover. The abstract and §13.4 say when the two vantages have to agree and when
+they need not (R1710, R1928). §13.5 says that physical space does not set K, where it could be read otherwise. §13.3
+no longer calls the sweep the read's unit, which is the thumb. In §13.4 the octant's node count is told once, and what
+the DHV contributes stands apart from its flaws. No figure, verdict or ruling is changed.*

@@ -1642,6 +1642,10 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper read cold, nine faults put right (29 Dec 2026, Tom: "yes, make the nine fixes to the physics
+paper").* The abstract and §2 explain their words, §9 is "Ratios and slots, on data and in integers", §13.4 says when the
+vantages have to agree.
+
 *The physics paper's §2 shortened (29 Dec 2026, Tom: "yes").* The geometry in brief keeps the formulas and results the
 later sections use, and points to *Reads and Writes* for the rest.
 
