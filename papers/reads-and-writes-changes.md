@@ -2850,6 +2850,11 @@ line"). §3's "The Cauchy is the read's mechanism" no longer has the K places co
 thumb and map, one package" has the three come together in a write, a read having the thumb and the map. A clause each
 to match in §4, §5, §8 and the Closing; C3.5 and C3.25. The first page is as it was, and no number is changed.*
 
+*29 December 2026, the same day: §3, §4, §5 and §10 no longer give a read K places, slots or a capacity of its own;
+they are the write's, laid on the read (R1955, R1965; Tom: "yes, put right those passages in sections 3, 4, 5 and
+10"). §5's head says how its shorter "a read leaves a bit" is meant, as §2 has it for the first page's words. No
+ruling is made, and no claim or number is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
