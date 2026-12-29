@@ -2809,6 +2809,9 @@ The passage names the page. No ruling is made and no claim is changed.*
 *29 December 2026, the same day: `folded-card.html` for §15a's "A fall toward a sheet", C5.54 (Tom: "build the next
 demo"). The passage names the page. No ruling is made and no claim is changed.*
 
+*29 December 2026, the same day: `on-a-hilltop.html` for §15a's "A ridge", C5.29 (Tom: "build the next demo"). The
+passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

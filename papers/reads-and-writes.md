@@ -7164,6 +7164,7 @@ But it has to be set on the ridge more finely than the push is strong. Set off b
 way round, it goes right three times in four with two hollows, where chance gives one in two, and once in four with
 eight, where chance gives one in eight (exact, for a top that is round; `runs/section-15a-cold/check.py`). And the push
 has to be more than the knocks: it always falls some way, so a whole bit is always kept, and it need not be the thing's.
+*A ball on a hilltop* (`on-a-hilltop.html`) shows both, with a wind for the push.
 
 For another act a ridge must stand where it came to rest, as where a valley's floor forks; lifted back to the first
 ridge it has lost the place. And the push goes as what is left over, about half as much at each fork in two. On the
@@ -8148,7 +8149,7 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
 `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`,
 `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`, `breaks-in-half.html`,
-`folded-card.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
+`folded-card.html`, `on-a-hilltop.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
