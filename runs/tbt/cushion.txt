@@ -1,0 +1,22 @@
+1. 2000 BREAKS (seed 101): frozen 0, by the tick 0, most events 3178, most at one moment 21
+1. 2000 BREAKS (seed 202): frozen 0, by the tick 0, most events 2704, most at one moment 12
+1. 2000 BREAKS (seed 303): frozen 0, by the tick 0, most events 2298, most at one moment 19
+  parted 11 behind two on the cushion 3.3e-3
+  parted 38 behind two on the cushion 1.3e-2
+the white by itself: 60 shots; most events at one moment 6, before 1; from before, R, middle / most 2.6e+0 / 9.9e+1; 3. pieces half as long 0.0e+0 / 1.0e-2, press a tenth 0.0e+0 / 1.4e-2; 4. like the relations 60 (9.9e-15 / 2.7e-11), where a nudge parts it 0, otherwise 0; without the rule there, other in 35
+behind a ball on the cushion: 60 shots; most events at one moment 7, before 21; from before, R, middle / most 0.0e+0 / 5.6e-1; 3. pieces half as long 0.0e+0 / 3.6e-2, press a tenth 0.0e+0 / 3.7e-2; 4. like the relations 60 (6.4e-14 / 4.0e-9), where a nudge parts it 0, otherwise 0; without the rule there, other in 8
+behind two on the cushion: 60 shots; most events at one moment 4, before 13; from before, R, middle / most 5.2e-14 / 6.3e-1; 3. pieces half as long 1.4e-3 / 5.6e-2, press a tenth 1.4e-3 / 7.5e-2; 4. like the relations 58 (1.5e-11 / 1.1e-5), where a nudge parts it 0, otherwise 2; without the rule there, other in 22
+  parted 107 behind two on the cushion 2.4e-2
+  parted 113 behind two on the cushion 2.8e-3
+  parted 176 behind two on the cushion 8.2e-3
+the white by itself: 60 shots; most events at one moment 0, before 1; from before, R, middle / most 3.7e-1 / 9.9e+1; 3. pieces half as long 0.0e+0 / 5.4e-3, press a tenth 0.0e+0 / 1.5e-2; 4. like the relations 60 (7.0e-15 / 2.0e-13), where a nudge parts it 0, otherwise 0; without the rule there, other in 31
+behind a ball on the cushion: 60 shots; most events at one moment 6, before 25; from before, R, middle / most 0.0e+0 / 2.9e-1; 3. pieces half as long 0.0e+0 / 2.6e-2, press a tenth 0.0e+0 / 3.5e-2; 4. like the relations 60 (2.0e-14 / 1.4e-9), where a nudge parts it 0, otherwise 0; without the rule there, other in 8
+behind two on the cushion: 60 shots; most events at one moment 5, before 13; from before, R, middle / most 0.0e+0 / 8.1e-1; 3. pieces half as long 2.2e-3 / 4.6e-2, press a tenth 2.2e-3 / 8.8e-2; 4. like the relations 57 (2.8e-12 / 1.6e-4), where a nudge parts it 0, otherwise 3; without the rule there, other in 27
+  parted 50 behind two on the cushion 7.1e-3
+  parted 119 behind two on the cushion 2.1e-3
+  parted 131 behind two on the cushion 2.2e-3
+the white by itself: 60 shots; most events at one moment 0, before 1; from before, R, middle / most 0.0e+0 / 9.9e+1; 3. pieces half as long 0.0e+0 / 3.7e-3, press a tenth 0.0e+0 / 1.4e-2; 4. like the relations 60 (7.9e-15 / 3.5e-14), where a nudge parts it 0, otherwise 0; without the rule there, other in 24
+behind a ball on the cushion: 60 shots; most events at one moment 7, before 15; from before, R, middle / most 0.0e+0 / 9.7e-2; 3. pieces half as long 0.0e+0 / 3.1e-2, press a tenth 0.0e+0 / 2.0e-2; 4. like the relations 60 (2.0e-14 / 1.1e-9), where a nudge parts it 0, otherwise 0; without the rule there, other in 9
+behind two on the cushion: 60 shots; most events at one moment 6, before 11; from before, R, middle / most 3.6e-13 / 9.9e+1; 3. pieces half as long 1.9e-3 / 6.8e-2, press a tenth 1.3e-3 / 5.5e-2; 4. like the relations 56 (2.3e-10 / 2.9e-5), where a nudge parts it 0, otherwise 4; without the rule there, other in 23
+700 BREAKS (seed 101), the pool engine against the relations: alike to 0.001 R 700, the middle one to 5.6e-13 R; parted where a nudge of 1e-14 parts the engine from itself 0; otherwise 0 
+700 BREAKS (seed 202), the pool engine against the relations: alike to 0.001 R 700, the middle one to 6.6e-13 R; parted where a nudge of 1e-14 parts the engine from itself 0; otherwise 0 

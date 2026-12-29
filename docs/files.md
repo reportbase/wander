@@ -7,6 +7,7 @@ taken at once in RLE's `relations.mjs` (`c.together`, off by default; `c.press`,
 and a mirror is kept to rest; breaks with a ball held between two still do not end. Run 3 (`lasting.mjs`): contacts
 that last, a steady push while two balls stay together (`c.last`, the piece's length, off by default): 4,500 breaks of 4,500 come to rest. Both rules are in
 `pool-engine.js` since the same day (`engine.mjs` sets the two engines side by side: 1,399 of 1,400 breaks alike).
+Run 4 (`cushion.mjs`): a cushion is a contact that can last too; a ball hardly going, pushed at a cushion by its own spin, had gone through it.
 
 *`plans/rle-search.md` (29 Dec 2026; Tom: "yes, search for earlier relations-only engines").* Whether RLE's engine has been
 written before: the idea is old (Lagrange 1772, Heggie 1974, Barbour 2003) and has been computed for three points (Anderson

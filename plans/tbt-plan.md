@@ -247,3 +247,42 @@ output still comes out as it was.
 the grip between balls turned off: where balls close a ring their pushes can be shared out in more than one way, and the grip
 hangs on the shares. Not seen in a rack of like balls. And a ball pressed against a cushion by another can take some
 thousands of events in one moment before it settles; none came to the limit.
+
+# Run 4: a ball that stays against a cushion
+
+*29 December 2026, on Tom's "yes, work on the ball pressed against a cushion".*
+
+**The rule.** A cushion met slower than `press` gives nothing back, and the ball stays against it: a steady push square to the cushion, no pull,
+found together with the pushes between held balls, and Han's friction along it by that push. A cushion takes any push and does not
+move. It counts as a cushion met once, when the ball comes to it.
+
+**Predictions, before the rule was written.**
+
+1. Of 6,000 breaks none freezes and none goes to the tick, and no shot has more than 200 events at one moment (now some have thousands).
+2. At least 150 of the 163 cloth shots end with every ball within 0.01 R of where it does now, and all 15 challenges are solved.
+3. A ball driven into a cushion by its own follow, and a ball held on a cushion by one that leans on it: with pieces half as long, or
+   `press` a tenth, no ball ends more than 0.02 R elsewhere.
+4. The relations engine with the same rule: at least 1,390 of 1,400 breaks alike to 0.001 R.
+
+Script `runs/tbt/cushion.mjs`, output beside it.
+
+**What came out** (`cushion.txt`).
+
+1. **Passed.** 6,000 breaks: none froze, none went to the tick, at most 21 events at one moment.
+2. **Passed.** 162 of 163 cloth shots bit for bit; in the other, a break, a ball ends 0.18 R off. All 15 challenges solved.
+3. **Killed.** With pieces half as long a ball ends up to 0.068 R elsewhere (the middle shot by 0.002 R with three balls together, by nothing with one or
+   two). With `press` a tenth, up to 0.088 R, the middle shots about the same.
+4. **Passed.** 1,400 of 1,400 breaks alike, the middle one to 6·10⁻¹³ R. But breaks hardly ask for the rule: without it in the relations
+   engine they agree as well. So the made shots are the test.
+
+**The made shots.** 540 shots struck from afar never pressed a ball on a cushion. So the white was put close to a cushion as a head-on hit
+leaves it, hardly going and its follow kept: 540 again, by itself, behind a ball on the cushion, behind two. The engines agree to 0.001 R on 531. The
+other 9 are all behind two, by up to 0.024 R. There one engine finds a ball and the cushion met at one moment and the other finds them
+one after the other; why is not known. Without the rule in the relations engine 187 of the 540 come out otherwise.
+
+**A fault found and mended.** Until this run a ball touching a cushion, hardly going and pushed at it by its own spin, was not asked about
+again, and it went through the cushion: in 56 of 360 of these shots. No break did.
+
+**And another, in run 3's rule.** A touching pair that parted by a hair and came back was missed if a rounding had it sunk by 10⁻¹⁶, and then
+waited until it had sunk by `sink`. It is told now from where it is. With that, 0 of 1,200 clusters of mixed sizes hang on the listing (it was 3 or 4 in
+400), and the two engines, 1,399 of 1,400 before, agree on all. So what is written above of the grip and the ring was not the cause.

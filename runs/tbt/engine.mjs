@@ -1,5 +1,5 @@
 // TBT run 3 in the pool engine (29 Dec 2026): the engine against relations.mjs on whole breaks, both with contacts together and lasting, and
-// where a shot is not as it was. node runs/tbt/engine.mjs SEED N [the engine before it]
+// where a shot is not as it was. node runs/tbt/engine.mjs SEED N [off: without run 4's cushions]
 import fs from 'fs'; import vm from 'vm'; import { relationsOf, play } from '../rle/relations.mjs';
 const c = vm.createContext({ Math, console, Float32Array, Float64Array, Int8Array, Int32Array, performance: { now: () => 0 } }); vm.runInContext(fs.readFileSync(new URL('../../pool-engine.js', import.meta.url), 'utf8'), c); const E = s => vm.runInContext(s, c);
 const LX = E('LX'), LZ = E('LZ'), R = E('R'), G = E('G'), sim = E('simulate'), strike = E('strikeOf'), pd = E('pairOfDeg'), q = E('RATIO'), own = E('LAYOUTS').rack().B, h3 = Math.sqrt(3) / 2;
@@ -11,7 +11,7 @@ const scene = ({ B, st }, x, d = 0) => ({ G, ratio: { ...ratio, ...x }, ref: R, 
 const go = (s, x, d, peek) => { const S = relationsOf(scene(s, x, d)), r = play(S, null, peek); r.o = {}; S.name.forEach((n, i) => { if (i) r.o[n] = r.at[i]; }); r.pots = r.log.filter(l => l.startsWith('pot')).map(l => +l.split(' ')[1]).sort((a, b) => a - b).join(' ') || 'none'; return r; };
 const gap = (a, b) => Math.max(...Object.keys(a.o).map(k => !a.o[k] !== !b.o[k] ? 99 : a.o[k] ? Math.hypot(a.o[k][0] - b.o[k][0], a.o[k][1] - b.o[k][1]) * LX / R : 0));   // in R
 const moving = (S => (w, e) => { let s = 0; for (let i = 1; i < e.length; i++) s += w[0][i][0] ** 2 + w[0][i][1] ** 2 + .4 * (e[i][0] ** 2 + e[i][1] ** 2 + e[i][2] ** 2); return s; })();   // for balls of one size
-const last = { ...once, last: q.piece, part: true }; sd = +process.argv[2]; const N = +process.argv[3];
+const last = { ...once, last: q.piece, part: true, rest: process.argv[4] !== 'off' }; sd = +process.argv[2]; const N = +process.argv[3];
 const brk = () => strike(pd(-12 + 24 * rnd()), (rnd() - .5) * .8, (rnd() - .5) * .8, 10 + 50 * rnd()), hit = (S, st, d = 0) => S(own.map(b => ({ ...b, x: b.x + (b.cue ? d : 0) })), st.u, st.speed, st.w, st.vy);
 const ends = s => { const o = {}; s.final.forEach(b => { o[b.n] = b.sunk ? null : [b.x / LX + .5, b.z / LX]; }); return { o }; };
 let same = 0, self = 0, odd = [], d = []; for (let i = 0; i < N; i++) { const st = brk(), a = ends(hit(sim, st)), x = gap(a, go({ B: own, st }, last)); if (x < 1e-3) { same++; d.push(x); } else if (gap(a, ends(hit(sim, st, 1e-14 * R))) > 1e-3) self++; else odd.push([i, x]); }
