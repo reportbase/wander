@@ -2942,6 +2942,13 @@ right: what cannot follow is going to the middle of the place next door. One tha
 ring's count does, can (R1862). Essay 74 had the grooved card's places as not as wide as its step; put right there too.
 C5.94 stands.*
 
+*29 December 2026: §5's B3 and B2 made (Tom: "Apply and go on"; `plans/section-5-cuts.md`). "When the thing has gone
+a place" and "What a beat is for" put their lists in sentences and tighten "What it gives up" and "It is no better
+write", every figure, run and source kept: 97 lines to 82. "What the vantage has" and "From the single vantage" say the
+chain's inputs once and move the turn's picture into "The map", and the ring now closes where home and the horizon meet
+(R1938), its K places a write's (R1965): 52 lines to 49. B5 was dropped, as saving next to nothing. No ruling and no
+claim's kind changed; C5.19, C5.57 and C5.60 keep their headings.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
