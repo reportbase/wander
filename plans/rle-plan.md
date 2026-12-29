@@ -177,3 +177,34 @@ do not agree to rounding. What is asked is whether the pool engine comes to this
 3. *No trace.* Moved, set going, turned about the upright, resized and repaced, each shot has one state, to 10⁻¹², and
    one play, but where the relations part from themselves under a nudge of 10⁻¹⁵ of the table. Kill: one other.
 4. *What was there stays.* The shots of run 2 play as they did, to the last digit. Kill: one that does not.
+
+## Run 3: what was found, 29 December 2026
+
+`runs/rle/relations.mjs` now carries the height; `runs/rle/air.mjs` the checks, output beside it.
+
+1. *Killed, by two shots.* 31 of 62 were alike by the rule. On 29 the pool engine's last two did not settle, so nothing
+   was asked of them. Made shots 3 and 52 had the relations' order, but stood farther from them than three times what
+   the last two were from each other.
+2. *Killed.* The middle distance over the 31 fell by 6.4, 6.6, 5.2 and 2.6 at each 4 times as many steps, not by 3 to 5.
+3. *Held.* The states agreed to 2·10⁻¹⁴ and all 62 played the same.
+4. *Held.* Run 2's checks give the same output, to the letter, before and after.
+
+*After the fact* (`runs/rle/air-after.mjs`). The rule of 1 was a poor measure. A meeting in the air falls somewhere inside
+a step, and where in the step changes with every step size, so the pool engine comes in by jumps and not evenly, and two
+sizes can agree by luck. Made shot 3 is 0.012 of the table off at 700 steps, 0.0003 at 1500, 0.005 at 2048 and 0.0003 at
+3000. Over all 62 shots, asked at more and more steps:
+
+| Steps a frame | The relations' order | Within 0.01 of the table | The middle distance |
+| ---: | ---: | ---: | ---: |
+| 4 (the page's) | 19 of 62 | 6 | 1.9·10⁻² |
+| 64 | 46 | 38 | 2.9·10⁻³ |
+| 1024 | 60 | 56 | 3.2·10⁻⁴ |
+| 4096 | 61 | 60 | 6.8·10⁻⁵ |
+
+So the pool engine does come to the relations. Both kills stand as kills.
+
+**What it shows of the pool engine.** With a ball in the air, at the page's 4 steps a frame, it is not settled. The massé
+of the challenges pots the 2 at 4 and at 8 steps and does not at 16, at 4096, or by the relations: that reference shot
+goes in by the size of the step. The jump pots the 2 at every size. On the cloth this was put right when the events came
+in (EVT); the air was left to the step. It could be given its moments in `pool-engine.js` as here, and the massé's
+reference shot would then have to be found again. Not done: it is Tom's to say.

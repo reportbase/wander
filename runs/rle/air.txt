@@ -1,0 +1,37 @@
+1. the pool engine at smaller and smaller steps
+  shots 62  events 410  off the table 3
+  made 0: its last two part from each other {"d":0.0019096851430393102}, from the relations {"d":0.000505306097237816}, of 3
+  made 1: its last two part from each other {"d":0.010703317010568961}, from the relations {"d":0.0040275289070298955}, of 2
+  made 5: its last two part from each other {"d":0.003031531164842585}, from the relations {"d":0.00022061939748656934}, of 7
+  made 6: its last two part from each other {"d":0.0011323262374748886}, from the relations {"d":0.0004288243793808578}, of 4
+  made 8: its last two part from each other {"d":0.005043709512162101}, from the relations {"d":0.0003199616552501185}, of 11
+  made 9: its last two part from each other {"i":4}, from the relations {"d":0.00721176639320057}, of 9
+  made 13: its last two part from each other {"d":0.004150011571876875}, from the relations {"d":0.00023274279619737447}, of 8
+  made 14: its last two part from each other {"d":0.006538013418220892}, from the relations {"d":0.002567332908501272}, of 6
+  made 17: its last two part from each other {"d":0.002504248162814966}, from the relations {"d":0.003846975045747795}, of 6
+  made 18: its last two part from each other {"d":0.025153112949240542}, from the relations {"d":0.011898490071001078}, of 9
+  made 20: its last two part from each other {"d":0.011901035531705228}, from the relations {"d":0.0022051507443298112}, of 11
+  made 24: its last two part from each other {"i":10}, from the relations {"d":0.008099940836539891}, of 13
+  made 26: its last two part from each other {"d":0.011062211467671987}, from the relations {"i":9}, of 11
+  made 28: its last two part from each other {"d":0.024479069868721136}, from the relations {"d":0.007457798097117605}, of 8
+  made 30: its last two part from each other {"d":0.002920342437624993}, from the relations {"d":0.0004301084121985826}, of 5
+  made 31: its last two part from each other {"d":0.0019488525520329324}, from the relations {"d":0.000384616261824754}, of 4
+  made 33: its last two part from each other {"d":0.0903487699417617}, from the relations {"d":0.04361473728579461}, of 9
+  made 34: its last two part from each other {"i":8}, from the relations {"d":0.0019354697583443127}, of 10
+  made 37: its last two part from each other {"d":0.0016879455370431642}, from the relations {"d":0.0004751298533577377}, of 4
+  made 40: its last two part from each other {"d":0.00781885632512464}, from the relations {"d":0.0010392580460507567}, of 10
+  made 41: its last two part from each other {"d":0.004947954576183744}, from the relations {"d":0.0004771298160767117}, of 9
+  made 46: its last two part from each other {"d":0.030353158701526314}, from the relations {"d":0.0005792083134160596}, of 10
+  made 47: its last two part from each other {"i":7}, from the relations {"i":8}, of 20
+  made 48: its last two part from each other {"d":0.002672494360331037}, from the relations {"d":0.000924458270282803}, of 9
+  made 49: its last two part from each other {"d":0.01191001545539944}, from the relations {"d":0.0010958255783689581}, of 9
+  made 50: its last two part from each other {"i":3}, from the relations {"d":0.0038002661228555713}, of 8
+  made 51: its last two part from each other {"d":0.0018064704808225783}, from the relations {"d":0.000221161714133571}, of 10
+  made 55: its last two part from each other {"d":0.006565919863702903}, from the relations {"d":0.057971713456706875}, of 11
+  made 58: its last two part from each other {"d":0.0037658374770870046}, from the relations {"d":0.0008703645868725064}, of 4
+  alike 31, not settled 29, kills 2 made 3 {"d":0.011782853682243664} gap {"d":0.0002677927712960946}; made 52 {"d":0.0016048723649692003} gap {"d":0.000360135679623794}
+2. the middle distance at 4, 16, 64, 256, 1024 steps: 7.41e-2, 1.17e-2, 1.77e-3, 3.43e-4, 1.34e-4  falls by 6.35, 6.60, 5.16, 2.55
+  jump: ball 0 2, pot 2 5  from the page's own steps {"d":0.017978765525245865}  from the smallest {"d":0.0003594238594611444}
+  masse: ball 0 2, rail 2, ball 0 8  from the page's own steps {"i":1}  from the smallest {"d":0.00021796748136561277}
+3. nothing of the whole is kept
+  the state apart by 1.4e-14 at most; the same play 62, parted where the relations part from themselves 0, otherwise 0 
