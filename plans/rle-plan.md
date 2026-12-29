@@ -69,3 +69,77 @@ pieces are classical; the assembly was not searched for.
 **What would be next.** The cloth, as one more thing: a ball is then told against something it slides on, which brings
 in one number, a speed squared against the pull times the size. Then spin, as the ball's own turning told against its
 going, which is 1 to 1 when it rolls. With those it could be set beside `pool-engine.js` itself on the reference shots.
+
+## Run 2, the cloth and spin: plan
+
+*29 December 2026 (Tom: "yes, add the cloth and spin"). Written before the script.*
+
+The sketch is made to play the pool engine's own game: its table with jaws and pockets, its cloth, its cushions (Han
+2005) and the balls' grip on each other (Alciatore's fit). The state:
+
+- the table is one more thing, and its shape is ratios. The first link is between two of its marks, the ends of its
+  middle line. For every two things, z (how they stand) against that link, and w (how that changes) against how fast the
+  white is struck;
+- k = r/L, each ball's size against the link;
+- e = rω, how fast each ball's face turns, against the same rate as w. Rolling is e and w level, 1 to 1;
+- one number for the cloth, N = G·L/V²: its pull against the going. Every drag and grip is a pure number times N.
+
+**Predictions**
+
+1. *No trace again.* The balls and the table together moved, set going, turned by any amount, made larger, and the
+   pace changed (G as its square) give one starting state, to 10⁻¹², and the same play. Kill: a state or a play that
+   differs. Rounding is allowed for as in 2.
+2. *The same play as `pool-engine.js`*, on its reference shots that stay on the cloth (13 of 15; the jump and the massé
+   leave it) and on 60 made shots of 7 balls with spin: the same contacts, cushions and pots in the same order, and the
+   balls at rest within 10⁻⁶ of the table's length. Rounding grows at each contact, so the pool engine is also set
+   against itself with the white moved by 10⁻¹⁵ of the table's length. Kill: one shot on which the pool engine agrees
+   with itself and the relations do not agree with it.
+3. *The one number matters.* With N doubled and nothing else touched, every made shot parts. Kill: one that does not.
+4. *What the cloth keeps.* Through a slide w − (2/7)·slip is kept, and what is slipping only shrinks along its own line;
+   and what the ball has of energy is (7/10)·(the first)² + (1/7)·(slip)². To 10⁻¹². Kill: a slide that does not. An
+   identity (classical, Coriolis 1835).
+
+**To be worked out, not tested:** whether how a ball goes and how it turns are a relation pair by R1688 and R1692.
+
+**Put in:** the cloth's, the cushion's and the grip's laws are the pool engine's, and the table is taken not to turn.
+This checks one engine against another. It is no evidence about the world.
+
+## Run 2: what was found, 29 December 2026
+
+`runs/rle/relations.mjs` (the engine), `runs/rle/cloth.mjs` (the checks), output beside them.
+
+1. *Held.* Over 73 shots the starting states agreed to 2·10⁻¹⁴, and 72 played the same. The break parted, where the
+   pool engine parts from itself too.
+2. *Killed, by one shot.* 12 of the 13 reference shots and 59 of the 60 made ones were the same, event for event, with
+   the balls at rest within 3·10⁻¹² of the table's length. The break (85 events) parted, at the 25th event, where the
+   pool engine parts from itself at the 61st. Made shot 20 had the same events in the same order and one ball at rest
+   2·10⁻⁴ of the table away, where the pool engine agrees with itself: that is the kill.
+3. *Held.* With N doubled all 60 parted.
+4. *Held.* 743 slides, to 3·10⁻¹⁶.
+
+*After the fact, what the kill was* (`runs/rle/facings.mjs`). It is a slip in `pool-engine.js`, not in the relations.
+The facings of the pockets are given there as pairs of three digits, (0.788, 0.616) and (0.242, 0.970), whose squares
+add to 1.0004 and 0.99946 and not to 1, and its cushion (`han`) puts a ball's motion back together as if they added to
+1. So a ball off a facing leaves up to about 0.04% too fast or too slow in part of its motion. Given a length of 1 in
+both engines the shot agrees, 72 of 73 are alike and the break still parts. In the pool engine by itself that changes
+one of the 73 shots, by 10⁻⁴ of the table, and all 15 reference shots are still solved. `pool-engine.js` is not changed
+here: the games page carries it word for word, so a change goes to both.
+
+**What it says.** The pool engine's game, with its cloth, spin, grip, cushions and pockets, can be played with a state
+of relations only: how every two things stand and how that is changing, how each ball turns against the same rate, the
+sizes as shares, and one number for the cloth. Radii and masses never come in as amounts: a ball's size and its spin
+only come together, as how fast its face goes, and the masses only as a ratio of sizes.
+
+**What the cloth changes.** Run 1 had nothing under the balls, so how fast the whole turns had to be held to. Here the
+table is a thing that every ball is told against, and it is taken not to turn, which is the same thing put in at
+another place. And since every ball is told against the table, those pairs alone would do: the pairs between balls
+follow from them. That is the pool engine's own list of places, told in table's lengths. So with a table there the two
+engines differ by what is divided out and by nothing else.
+
+**How a ball goes and how it turns are not a relation pair** by R1688 and R1692 (argued). Each is had without the
+other: each is told against the cloth by itself, and a ball can go with no turning or turn where it stands. And what
+the cloth does to them is no turn: it trades one for the other along a straight line, 2 parts of the slip to the going
+and 5 to the turning, until they are level. They are two amounts, as two balls' sizes are at a contact, where
+a + b = 1 says when they touch.
+
+**Not done.** A ball off the cloth (the jump and the massé), a slope, a crowd.

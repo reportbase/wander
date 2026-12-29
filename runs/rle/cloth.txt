@@ -1,0 +1,11 @@
+1. nothing of the whole is kept
+  73 shots, each moved, set going, turned, resized and repaced: largest difference in the state 1.8e-14
+  the same play 72; parted where the pool engine parts from itself too 1; parted otherwise 0 
+2. against pool-engine.js
+  break: relations part {"i":24}, the pool engine from itself {"i":60}, of 85 events
+  reference shots: alike 12 of 13 (135 events); balls at rest apart by 7.8e-16 of the table in the middle shot, 5.4e-14 at most; both part 1; kills 0 
+  made shots: alike 59 of 60 (342 events); balls at rest apart by 1.3e-15 of the table in the middle shot, 2.7e-12 at most; both part 0; kills 1 made 20 {"d":0.00019188404908037512} self {"d":9.891337476587813e-12}
+3. the one number
+  N doubled: 60 of 60 part 
+4. what the cloth keeps
+  743 slides: kept to 1.2e-16, along its own line to 2.6e-16, the energy's two parts to 1.5e-16

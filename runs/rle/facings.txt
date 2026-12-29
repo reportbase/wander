@@ -1,0 +1,5 @@
+cDir (0.788,0.616): its square 1.000400
+sDir (0.242,0.97): its square 0.999464
+as written: alike 71 of 73, both part 1, relations alone 1 made 20; reference shots solved 15 of 15
+at length 1: alike 72 of 73, both part 1, relations alone 0 ; reference shots solved 15 of 15
+the pool engine's own shots changed by it: 1 of 73: made 20 9.8e-5
