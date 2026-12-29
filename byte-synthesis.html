@@ -22,14 +22,15 @@
   .bit.on { border-color: var(--gold); color: var(--gold) }
   .gold { color: var(--gold) } .blue { color: var(--blue) }
   #say { min-height: 3em; white-space: pre-wrap }
+  .about a { color: var(--dim) }
+  [hidden] { display: none !important }
+  canvas { margin: 10px 0 }
 </style>
 </head>
 <body>
 <main>
 <h1>A byte from eight reads</h1>
-<p>One read writes one bit: which side of the corner the paint lies. A byte is eight reads put together, as parallax
-puts reads from several pivots together. There are two ways to move between reads. Both land on the same byte, bit for
-bit: the slot among 256 equal-heat slots that a K = 256 read would name.</p>
+<p class="about"><a href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a></p>
 <div class="bar">
   <button id="draw">new slope</button>
   <label>s = <input id="s" inputmode="decimal"></label>
@@ -38,29 +39,24 @@ bit: the slot among 256 equal-heat slots that a K = 256 read would name.</p>
   <button id="reset">reset</button>
 </div>
 
-<h2><span class="gold">Parallax</span>: the pivot moves</h2>
-<p>The paint stays put. Each read is made from a new pivot whose corner is the middle, in heat, of the slot the bits so
-far have kept. The 255 corners are the stage's own, the same for every value, each had from its two neighbours by one
-square root.</p>
-<canvas id="cp"></canvas>
+<canvas id="cp" role="img" aria-label="The pivot moving: the slope stays and the slot kept narrows round it"></canvas>
 <div class="bits" id="bp"></div>
 
-<h2><span class="gold">Handover</span>: the paint moves</h2>
-<p>The corner stays at s = 1. After each read the write lays the kept half over the whole sweep again:
-s ↦ 2s/(1 − s²) below the corner, s ↦ ½(s − 1/s) above it. Rational: no root, nothing but arithmetic.</p>
-<canvas id="ch"></canvas>
+<canvas id="ch" role="img" aria-label="The handover: the edge stays and the slope is laid out again"></canvas>
 <div class="bits" id="bh"></div>
 
-<div id="say"></div>
-<p>Drawn on the chord, the read's own frame: home on the left (s = 0), the horizon on the right (s → ∞), the corner in
-the middle, each slope at v = s/(1 + s). The ticks are the equal-heat edges of the reads made so far, the faint curve the heat on the chord, 1/(h² + v²). The
-run behind this page, on LIGO and KiDS slopes, is BYS (<code>plans/bys-plan.md</code>).</p>
+<div hidden id="say"></div>
 </main>
 <script>
 // A BYTE FROM EIGHT READS (16 Dec 2026; Tom: "Can we show how to create a bytes as a synthesis of reads, similar to
 // parallax", then "Yes , both"). R1660: one sweep writes one bit; a byte is a synthesis of eight. Two routes, one byte
 // (BYS): parallax moves the pivot (corners by roots, a table fixed by the stage), the handover moves the paint (the
 // doubling map on slopes, R1649, rational). The drawing is on the chord, v = s/(1 + s): no angle anywhere (R1577).
+// The words left the page on 29 December 2026 (Tom: "update the old demos if needed"), since a demo carries no text and the
+// paper is the single source of truth (21 December). The code is as it was: the readouts are still written, into elements
+// that are not shown, and a canvas draws only its bits. The account is in Reads and Writes and docs/files.md.
+{ const say = CanvasRenderingContext2D.prototype.fillText;
+  CanvasRenderingContext2D.prototype.fillText = function (t, ...at) { if (/^[01]$/.test(t)) say.call(this, t, ...at); }; }
 const $ = id => document.getElementById(id);
 // the 255 corners, built level by level from their neighbours by roots: middle of (a, b) = (a·r_b + b·r_a)/(r_a + r_b),
 // of (a, ∞) = a + r_a, with r = √(1 + t²)

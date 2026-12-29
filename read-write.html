@@ -28,18 +28,15 @@
   th { color: var(--dim) }
   td.n { text-align: right; white-space: nowrap }
   #say { white-space: pre-wrap }
+  .about a { color: var(--dim) }
+  [hidden] { display: none !important }
+  canvas { margin: 10px 0 }
 </style>
 </head>
 <body>
 <main>
 <h1>The read–write cycle, running</h1>
-<p>A stream arrives one value at a time, with no end. The reader has a pivot and nothing else. Each value is read against
-the pivot as a share, r = x/p, on the stage: K equal-heat slots from home to the horizon, laid from K alone before any
-value arrives. Each read leaves a bit, which side of the corner; the handover lays the kept half over the whole sweep
-again, and log₂ K reads are synthesized into a write, one slot of K kept. The write does two things: it is the record,
-and it moves the pivot toward level by the slot it kept. The next value is read on the same stage, from the new pivot.
-No value is stored. (This page takes the stream as values, one a cycle, which counts it. The cycle as a browser of
-a continuous stream, the stream held whole each act, is <a href="browse-cycle.html" style="color:#e3c33b">browse-cycle.html</a>.)</p>
+<p class="about"><a href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a></p>
 <div class="bar">
   <label>paint <select id="paint">
     <option value="drift">drifting</option>
@@ -64,51 +61,19 @@ a continuous stream, the stream held whole each act, is <a href="browse-cycle.ht
   <button id="reset">reset</button>
 </div>
 
-<h2>The stream and four ways of holding its centre</h2>
-<p>Dots are the values (on a log scale), the dashed line the paint's median now. <span class="gold">The pivot</span> is the
-cycle's; <span class="blue">the carried mean</span>, <span class="green">the log filter</span> and
-<span class="rose">the exact median of everything</span> are the double vantage's routes, each carrying the stream's
-history in a different way.</p>
-<canvas id="cs"></canvas>
+<canvas id="cs" role="img" aria-label="The stream, and four ways of holding its centre"></canvas>
 
-<h2>The stage: where each value lands</h2>
-<p>Drawn on the chord, the read's own frame: home on the left (r = 0, the value nothing beside the pivot), the horizon on
-the right, the corner in the middle (the value equal to the pivot), each share at r/(1 + r). The ticks are the K slots'
-edges, equal in heat; the faint curve is the heat on the chord. The last value's slot is shaded.</p>
-<canvas id="cg"></canvas>
+<canvas id="cg" role="img" aria-label="Where each value lands among the K slots"></canvas>
 <div class="bits" id="bits"></div>
 
-<h2>The record: the last 2,048 writes, counted</h2>
-<p>How full each slot has been. With the pivot at the median, half land each side of the corner whatever the paint. Only
-the stage's own paint fills every slot alike; any other leans, and the lean is the paint's (ENS run 4: what the stage
-gives up on a leaning stream is balance, never place).</p>
-<canvas id="cf"></canvas>
+<canvas id="cf" role="img" aria-label="How full each slot has been"></canvas>
 
-<div class="wrap"><table>
+<div class="wrap" hidden><table>
   <thead><tr><th></th><th>holds</th><th>pays a value</th><th class="n">transcendental calls</th><th class="n">off the median now (ln, last 1,000)</th></tr></thead>
   <tbody id="ledger"></tbody>
 </table></div>
-<div id="say"></div>
+<div hidden id="say"></div>
 
-<h2>What to look for</h2>
-<p>When the stream moves (drifting, jumping), the pivot follows it at once, each write a step from where the last left
-it, about as close as the log filter, and closer after a jump. The carried mean and the exact median of everything carry the whole
-history, so they lag a moving stream for ever. When the paint has heavy tails, or is the stage's own, the carried mean
-never settles; the pivot is not moved far by any one value, because a value can only land in a slot. When the stream
-holds still, the double vantage wins plainly: the exact median of everything closes in on the median as N grows (its
-price is every value kept), and the log filter, paying a logarithm a value, sits closer than the pivot. The cycle's
-price is fixed from K whatever N: the same few reads, no value kept, no transcendental call. K = 2 reads one bit a value
-and moves by it; a larger K reads how far off the value lies and moves by that, quicker after a jump and jostled more by
-a stray value.</p>
-
-<p>What is classical here: holding a median by steps (Robbins and Monro, 1951; the "frugal" streaming median of Ma,
-Muthukrishnan and Sandler, 2013, one number of memory), a step that widens after a run and narrows on a flip (Jayant's
-adaptive step, as in CVSD), slots of equal probability carrying the most bits (the quantile quantizer), and the price of
-a code fitted to one law used on another (Cover and Thomas, §5.4). This page is a reproduction of those pieces; the
-reading, the read–write cycle on the stage, is ours. The paint here is made up, to show the cycle at work, and is no
-evidence: the runs on measured streams are BTL (the loop, its gear and its slots), ENS (an endless stream in K slots),
-BYS (a write synthesized from reads) and BIT (equal-heat slots on LIGO and KiDS). The page draws the paint with whatever
-functions it likes; the reader uses none.</p>
 </main>
 <script>
 // THE READ–WRITE CYCLE, RUNNING (18 Dec 2026; Tom: "let's create a proof of concept the shows the read write hypothesis
@@ -120,6 +85,11 @@ functions it likes; the reader uses none.</p>
 // it, the double vantage's routes (R1605: the mean is carried, the median present-tense): the carried mean, a log filter
 // (BTL's rival, a float and its logarithm a value) and the exact median of all N, which must keep every value.
 // R1696: the cycle is what is shown, on paints that are mostly not the stage's.
+// The words left the page on 29 December 2026 (Tom: "update the old demos if needed"), since a demo carries no text and the
+// paper is the single source of truth (21 December). The code is as it was: the readouts are still written, into elements
+// that are not shown, and a canvas draws only its bits. The account is in Reads and Writes and docs/files.md.
+{ const say = CanvasRenderingContext2D.prototype.fillText;
+  CanvasRenderingContext2D.prototype.fillText = function (t, ...at) { if (/^[01]$/.test(t)) say.call(this, t, ...at); }; }
 const $ = id => document.getElementById(id);
 const GAMMA_ROOTS = 5;              // the step a slot moves the pivot: the slot's middle share to the 1/32 (five roots)
 const GEAR_MAX = 6, GEAR_M = 3;     // the gear: up after 3 bits on one side (non-overlapping), down on a flip
@@ -312,12 +282,8 @@ function drawLedger() {
 }
 function drawBits() {
   const el = $('bits'); el.innerHTML = '';
-  const lab = document.createElement('span'); lab.style.color = 'var(--dim)'; lab.textContent = 'the last write: ';
-  el.appendChild(lab);
   for (let i = 0; i < k; i++) { const d = document.createElement('div'); d.className = 'bit' + (lastBits[i] ? ' on' : '');
     d.textContent = i < lastBits.length ? lastBits[i] : '·'; el.appendChild(d); }
-  const t = document.createElement('span'); t.style.color = 'var(--dim)';
-  t.textContent = lastSlot >= 0 ? ` slot ${lastSlot} of ${K}; gear ${gear}` : ''; el.appendChild(t);
 }
 function draw() { drawStream(); drawStage(); drawRecord(); drawLedger(); drawBits(); }
 
