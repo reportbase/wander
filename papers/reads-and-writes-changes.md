@@ -2872,6 +2872,16 @@ line is put back in §5 before "It is no better write". No claim or number is ch
 *29 December 2026, the same day: `leaning-stack.html` for §15a's "A step that grows", C5.48 (Tom: "build the next
 demo"). The passage names the page. No ruling is made and no claim is changed.*
 
+*Sections 12 to 15b, put right by later rulings* (29 Dec 2026; Tom, of a list of seven: "yes"). The sections were read
+in full. K slots are now laid on the map or the stage by a write, and are not the map's own (§12, §15, §15b; R1950,
+R1955, R1965). §15a has a sentence saying whose the places are, and two of its and §15b's phrases say "a write's". The
+world-of-cycles hypothesis said "a read holds a relation space whole, a write is what it leaves, the next read is of
+the writes accumulated"; it now says that a read presents how things stand, a write keeps one place, and the next read
+is of the place that was kept, as the first page has it. It stays a separate hypothesis (R1745). "Browse" is out of
+§15b (R1953), and stays in §15, where it names what a page or a run does to a stream. §14 says that the pool engine
+goes from event to event and points to its paper, and that a write, not a read, fills a law's empty place (R1955). A
+go-ahead quoted in §15a is out. No figure changed, and no claim's row.
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
