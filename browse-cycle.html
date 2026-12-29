@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The cycle, browsing a stream</title>
+<title>The read–write cycle, on a stream with no end</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap">
 <style>
@@ -23,55 +23,15 @@
   #record { font-size: 12px; color: var(--dim); white-space: pre; overflow-x: auto; max-height: 13.5em; overflow-y: auto;
             border-top: 1px solid var(--line); padding-top: 4px }
   #say { white-space: pre-wrap; margin: 6px 0 }
+  .about a { color: var(--dim) }
+  [hidden] { display: none !important }
+  canvas { margin: 10px 0 }
 </style>
 </head>
 <body>
 <main>
-<h1>The read–write cycle, browsing a stream</h1>
-<p>The stream is continuous and has no end. It has a value at every moment and structure at every scale, from a millionth
-of a thumb to a million thumbs. It is never cut into values and never counted. Each act of the read lays the whole of
-it, both ways out to the horizon, on the density map about the pivot, and holds it in K slots equal in heat: K shares of
-the paint, near moments finely and far ones broadly, the last slot on each side holding everything out to the horizon.
-The play picks one slot, which is the write. The kept slot's middle, in heat, becomes the next pivot, and the old
-pivot becomes the next read's picked point: their gap is the next thumb. A slot near home zooms in, a slot near a corner
-walks a thumb at the same scale, and a far slot jumps out and zooms out by just as much as its mirror near home zooms in
-(the exchange pairs them). Then the stream is held whole again, K at a time.
-What the act costs is fixed from K, wherever the browse has gone.</p>
-<p>The read is a dial. Its face is K ticks equal in heat, laid once from K and never changed: every act is the same
-face. What turns and scales is the stream painted around it. All of it is K geometry: the K ticks, a pivot, a thumb,
-and arithmetic on slopes. Nothing in the read or its dial takes an angle, calls a trigonometric function or uses π, and
-nothing counts the stream.</p>
-<p>And it runs by itself. Nothing in it decides, searches or remembers. The face is laid once. The paint lands in the K
-slots, each slot's share being the paint's own. The write is a balance: two spans of equal heat are a fair beam, and it
-tips toward the one holding more paint. It goes by either of two routes to the same slot. Held whole, the face is a tree of
-K − 1 such beams, all tipping at once, and the write is the path down them. Or read at K = 2 log₂ K times, the kept half
-handed over onto the whole face between reads by a rational map, s to ½(s − 1/s). The tips are the write's bits, first
-which side of home, then which side of the corner, and so on inward. Then the kept slot's middle becomes the pivot and the old pivot the picked point, and the next act
-holds the whole stream again on the same face. The read carries two numbers from act to act, a pivot and a thumb. An act
-takes sums, comparisons and one move. The page starts running as soon as it opens.</p>
-<p>And the cycle is closed: each write is written into the stream. The write takes the paint where it hands over: over
-the next read's slopes from −(√2 − 1) to √2 − 1 about its pivot, a quarter of that read's heat (the K = 8 face's two
-slots by home), leaving the stream at its level there, so the next read, laid there, holds a stream that carries the
-write. The
-read never looks at a record of writes; there is none for it to look at. The stream it holds is the record: the world's
-state is its writes. So the bright moment the balance tipped toward is gone when the next read is laid on it, the balance
-tips elsewhere, and the browse keeps going by itself, with nothing outside it changing. The stream grows back where it was
-taken, over about forty acts (the play's, not the read's). Writing the write into the stream is this page's rule, a
-play's: the read and its map say nothing of the paint, which in another play need not change at all. The rule is the
-classical one of inhibition of return (Posner and Cohen 1984; in scans of saliency, Itti, Koch and Niebur 1998), read as the cycle.</p>
-<p>Where the browse goes is the play's, not the read's. With the writes not written into the stream, the balance comes to
-rest: it is drawn in to a bright moment and holds it at the stream's finest grain, a millionth of a thumb, its two pans
-level, the write going back and forth between the two slots by home. Nothing tells it to stop; a level beam has nowhere
-to tip. A stream that changes on its own (every scale's phase turning at one rate) keeps it moving too, from outside.
-Measured on this page with the stream not changing (2,000 acts): with the writes not written, 1,981 to 1,991 acts rest
-at the finest grain at every K from 4 to 128; with them written, 1,200 rest at K = 8, 520 at K = 16, 128 at K = 32, 56 at
-K = 64 and 15 at K = 128, the browse ranging over up to twenty-three half-decades of thumb. At K = 4 writing frees nothing
-(1,980 rest): its two far slots reach the horizon, where the stream's mean is its level, so once the near paint is taken
-every pan is level and the beam has nowhere to tip. A write that takes only the slot it kept (the other choice above)
-darkens about 1/K of the next read, so past K = 16 the near field stays bright and the browse comes to rest again: 462 rest
-at K = 16, 1,057 at K = 64, 1,484 at K = 128. Over five streams and six shares (KSW, <code>plans/ksw-plan.md</code>), a quarter
-frees the browse most at every K; K = 8, with one finite slot a side past the corner, is never freed below half. The two
-routes kept the same slot in every one of these writes.</p>
+<h1>The read–write cycle, on a stream with no end</h1>
+<p class="about"><a href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a></p>
 <div class="bar">
   <label>K <select id="K">
     <option value="4">4 (2 bits a write)</option>
@@ -100,67 +60,21 @@ routes kept the same slot in every one of these writes.</p>
   <button id="home">home</button>
 </div>
 
-<div id="phase" class="gold"></div>
-<h2>The read, as a dial</h2>
-<p>A moment at slope s from the pivot (its distance in thumbs) stands on the dial at (2s, 1 − s²)/(1 + s²), a rational
-map with no angle in it: home, the pivot, at the bottom (s = 0), the corners at the sides (s = ±1, one thumb either way),
-and the horizon at the top, where the stream's two ends meet (s → ±∞). Slots equal in heat come out as equal arcs, which
-is why the K ticks are even round the face. The wedges are what one act holds, each slot's share of the paint
-(<span class="blue">blue</span> above the stream's level, <span style="color:var(--rose)">rose</span> below); the trace
-round the rim is the stream itself; the <span class="gold">needle</span> is the pivot; the ring on the rim is the last
-pivot, the read's picked point. When the play is yours, tap a wedge.</p>
-<canvas id="cd"></canvas>
-<div id="uses"></div>
-<h2>The same stream on the read's own frame</h2>
-<p>The dial opened out: the whole line on the read's own frame, s/(1 + ∣s∣): home (the pivot) in the middle, the corners (one thumb either way) at the quarter marks, the horizon at the
-ends. The trace is the paint at each pixel, its mean over the moments that pixel covers. The lines are the K slots'
-edges, equal in heat. <span class="gold">Gold</span> is the span of the stream the last write kept, followed as the next
-read is laid on it; the ring is the last pivot, which becomes the next read's picked point, on a corner.
-<span style="color:var(--rose)">Rose</span> under the trace marks the spans earlier writes took and the stream has not yet
-grown back, the last five of them, newest highest, fainter as they grow back: the writes, carried by the stream
-itself.</p>
-<canvas id="cs"></canvas>
+<div hidden id="phase" class="gold"></div>
+<canvas id="cd" role="img" aria-label="The stream round a ring of K even slots. In the mode where you pick, tap a slot"></canvas>
+<div hidden id="uses"></div>
+<canvas id="cs" role="img" aria-label="The same stream laid straight, home in the middle"></canvas>
 
-<h2>The read: K slots, equal in heat</h2>
-<p>What one act holds: the paint's share in each slot, side by side, each slot the same width because each holds the
-same heat. The two at the ends hold the stream out to the horizon. When the play is yours, tap one here, on the dial or on the frame.</p>
-<canvas id="ck"></canvas>
+<canvas id="ck" role="img" aria-label="The share of the paint in each of the K slots"></canvas>
 
-<h2>The write, route A: the beams tip at once</h2>
-<p>Every two neighbouring spans of equal heat are a fair beam: home splits the face, each corner splits a half, and so on
-inward, K − 1 beams in a tree. The read has already filled every pan (a pan's paint is the sum of its slots' shares), so
-all K − 1 beams tip at once, each down on the side holding more paint. The write is the path down the tipped beams, from
-the top: its bits (<span class="gold">gold</span>, left) are the tips met on the way, first which side of home, then which
-side of the corner, then inward. Nothing compares one slot with every other slot, and nothing is weighed by its place:
-the halves are fair because the face is equal in heat.</p>
-<canvas id="cb"></canvas>
+<canvas id="cb" role="img" aria-label="The write by beams that all tip at once"></canvas>
 
-<h2>The write, route B: reads at K = 2, handed over</h2>
-<p>The same write as log₂ K reads at K = 2. Each read splits the face only at home and weighs the paint left of home against
-the paint right of it; the side holding more (<span class="gold">gold</span>) is kept. Then the handover lays the kept
-half over the whole face again: every kept place s moves to ½(s − 1/s), a rational map (the slope doubled, read from the
-far side), and the next read weighs the face again at home. Each bar is a slot's share standing at its middle; down the
-rows the kept half's K/2 shares spread over the whole face, then K/4, until one is left. The handover carries the kept
-half's middles exactly onto the middles of a face of half as many slots equal in heat, which only the Cauchy's layout does,
-so this route keeps the same slot as the tree: read and handed over, or held and tipped at once. That is proved exactly
-for every K and every paint in HOV (<code>plans/hov-plan.md</code>), from this page's own construction of the face, with no angle;
-on another face that keeps the exchange, the chord's, the routes part. In UNQ (<code>plans/unq-plan.md</code>) the converse:
-the routes agree at every K only on the Cauchy's face.</p>
-<canvas id="cr"></canvas>
+<canvas id="cr" role="img" aria-label="The same write by handovers, a row for each"></canvas>
 
-<h2>Where the browse has gone</h2>
-<p>The thumb on a scale of powers of ten, with every write so far. <span class="blue">Blue</span> is the thumb now.</p>
-<canvas id="cw"></canvas>
-<div id="say"></div>
-<div id="record"></div>
+<canvas id="cw" role="img" aria-label="The size of the thumb at each act, on a scale of powers of ten"></canvas>
+<div hidden id="say"></div>
+<div hidden id="record"></div>
 
-<p>The pieces are known. Focus-plus-context browsing is Furnas's generalized fisheye (1986), Sarkar and Brown's graphical
-fisheye (1992) and Lamping and Rao's hyperbolic browser (1995). Equal-heat slots on the Cauchy are the quantile
-quantizer. The ring of games' toolbars and the calendar's dial (<code>dial-bridge.html</code>) are this browser over an
-array. The reading is ours: the read is the browser, of a continuous stream, set by the density map and K. The stream
-here is made up. Its sines, and each slot's mean (the paint's own integral over the slot's span, a closed form), are
-the paint's own; the read uses neither. The read's own work in an act is K edges, fixed from K by square roots before
-anything is browsed, each scaled by one thumb and moved by one pivot.</p>
 </main>
 <script>
 // THE READ–WRITE CYCLE, BROWSING A STREAM (18 Dec 2026; Tom: "the read is a browser of a continuous stream based on the
@@ -176,6 +90,11 @@ anything is browsed, each scaled by one thumb and moved by one pivot.</p>
 // made the kept slot's near half the next thumb; every pick then zoomed in and the browse fell to the smallest scale.)
 // The record of writes is the browse's address. The reader's work an act is fixed from K: K/2 edges a side, built once
 // by roots, scaled and moved.
+// The words left the page on 29 December 2026 (Tom: "update the old demos if needed"), since a demo carries no text and the
+// paper is the single source of truth (21 December). The code is as it was: the readouts are still written, into elements
+// that are not shown, and a canvas draws only its bits. The account is in Reads and Writes and docs/files.md.
+{ const say = CanvasRenderingContext2D.prototype.fillText;
+  CanvasRenderingContext2D.prototype.fillText = function (t, ...at) { if (/^[01]$/.test(t)) say.call(this, t, ...at); }; }
 const $ = id => document.getElementById(id);
 const H_MIN = 1e-6, H_MAX = 1e9, PICK_MS = 400, MOVE_MS = 550, ACT_MS = 1300;
 

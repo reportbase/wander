@@ -18,25 +18,24 @@
   #now { min-height: 4.4em; white-space: pre-wrap; margin: 8px 0 }
   .gold { color: var(--gold) } .blue { color: var(--blue) }
   #count { color: var(--dim) }
+  .about a { color: var(--dim) }
+  [hidden] { display: none !important }
+  canvas { margin: 10px 0 }
 </style>
 </head>
 <body>
 <main>
 <h1>The read–write cycle, on the pool table</h1>
-<p>Each contact is one cycle. The <span class="gold">read</span>: the two balls read each other, v = r/d each way, and
-touch when h + v = 1. The <span class="gold">write</span>: the change in motion that follows, an amount. Between cycles
-nothing is read; the balls roll on their curves. The strip below is the clock: a mark is a cycle, the gaps are only paint.</p>
+<p class="about"><a href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a></p>
 <div class="bar">
   <select id="shot"></select>
   <select id="mode"><option value="ev">events: one read a cycle</option><option value="tick">fixed tick: every pair, every substep</option></select>
   <button id="play">replay</button>
 </div>
-<canvas id="table"></canvas>
-<canvas id="strip"></canvas>
-<div id="now"></div>
-<div id="count"></div>
-<p>Named, as the engine names it: the step that finds when the next contact will come, solving every pair's motion at
-once, is the writer's (it knows every place). The read is only at the contact, from inside the pair.</p>
+<canvas id="table" role="img" aria-label="The table, each contact ringed as it happens"></canvas>
+<canvas id="strip" role="img" aria-label="The clock: a mark for each contact, between balls above and at a cushion below"></canvas>
+<div hidden id="now"></div>
+<div hidden id="count"></div>
 </main>
 <script src="pool-engine.js"></script>
 <script>
@@ -46,6 +45,11 @@ once, is the writer's (it knows every place). The read is only at the contact, f
 // read (a ball's take of the other, its direction and v = r_b/d, told h), `respond` in `meet` the write (the change in
 // motion), and the event integrator (EVT, on by default) carries the balls on their curves from one h + v = 1 to the next.
 // This page only listens: it wraps `meet` to count the pairs asked and to note each write, then replays the shot.
+// The words left the page on 29 December 2026 (Tom: "update the old demos if needed"), since a demo carries no text and the
+// paper is the single source of truth (21 December). The code is as it was: the readouts are still written, into elements
+// that are not shown, and a canvas draws only its bits. The account is in Reads and Writes and docs/files.md.
+{ const say = CanvasRenderingContext2D.prototype.fillText;
+  CanvasRenderingContext2D.prototype.fillText = function (t, ...at) { if (/^[01]$/.test(t)) say.call(this, t, ...at); }; }
 const $ = id => document.getElementById(id);
 const meet0 = meet;
 let asked = 0, writes = [];
