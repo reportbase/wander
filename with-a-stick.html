@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Measured with a stick</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 11, "One length
+   counted makes the rationals", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --wood: #c99a5b; --grain: #a87a3f; --stick: #2a5cff;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --wood: #a97f49; --grain: #7d5a2d; --stick: #2a5cff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --wood: #a97f49; --grain: #7d5a2d; --stick: #2a5cff; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#thing, #every { touch-action: none; cursor: grab; } #every { cursor: ew-resize; } #all { cursor: pointer; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 10px; } h1 { font-size: 25px; } .figure { padding: 6px; } .duo, .trio { gap: 10px; } .trio { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .trio .figure:last-child { grid-column: span 2; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Measured with a stick</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegT">Measure</span><div class="seg" id="segT" role="group" aria-labelledby="lsegT"><button type="button" data-v="plank">A plank</button><button type="button" data-v="gate">A gate’s brace</button><button type="button" data-v="wheel">A wheel, rolled once</button></div></div>
+      <div class="ctl"><span id="lsegW">With</span><div class="seg" id="segW" role="group" aria-labelledby="lsegW"><button type="button" data-v="one">One stick</button><button type="button" data-v="two">Two, set square</button><button type="button" data-v="on">Halves, on and on</button></div></div>
+      <div class="ctl"><span id="lc">Cut the stick</span><div class="seg" role="group" aria-labelledby="lc"><button type="button" id="bLess">Coarser</button><button type="button" id="bMore">Finer</button></div></div>
+    </div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="thing" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="The thing to measure, its length in black, and the stick under it. Drag its corner, or use the arrow keys, for another size."></svg></div>
+    <div class="figure"><svg id="measure" viewBox="0 0 360 360" role="img" aria-label="The same length, dashed at its ends, and what is laid against it: parts of a stick in blue, and in red a second count set square to them. The dot is green where the two come out the same, violet where they do not."></svg></div>
+  </div>
+  <div class="trio">
+    <div class="figure"><svg id="glass" viewBox="0 0 360 360" role="img" aria-label="The two ends looked at closer, each row ten times the row above. Violet is what is missed. Green all the way down is no miss."></svg></div>
+    <div class="figure"><svg id="every" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="Every cut of the stick, coarse to fine: the taller, the closer it comes, and the top is no miss at all, green. Press or drag across it."></svg></div>
+    <div class="figure"><svg id="all" viewBox="0 0 360 360" role="group" aria-label="The three things down against the three ways across: green where the way comes out, dashed green where it does so only without end, violet where it never does. Press one to go to it."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // MEASURED WITH A STICK (29 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 59).
+  // The paper's section 11, "One length counted makes the rationals; two lengths make square roots; a limit makes the
+  // transcendentals" (C11.8), classical: Wantzel 1837, Niven 1956, Lindemann 1882.
+  //
+  // Three things to measure, sizes in sticks: a plank P/12 long, the brace of a gate w by h, √(w² + h²), and a wheel
+  // rolled once, π times its width. Three ways: a stick cut into n parts and the parts counted, m/n; two such counts set
+  // square and the way across taken, √(p² + q²)/n; and halves of halves laid on for as long as you like, m/2ᵏ.
+  // Whether a way comes out exactly is told in whole numbers, never by how small the miss is.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(2), css = k => `var(--${k})`;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, M = 14, U = 332, u = U / 6, NS = 60, KS = 20, THINGS = ['plank', 'gate', 'wheel'], WAYS = ['one', 'two', 'on'];
+  const pick = (k, list, d) => list.includes(q.get(k)) ? q.get(k) : d, int = (k, lo, hi, d) => q.has(k) && isFinite(parseInt(q.get(k), 10)) ? clamp(parseInt(q.get(k), 10), lo, hi) : d, g = /^([1-4])x([1-3])$/.exec(q.get('gate') || '');
+  const state = { thing: pick('thing', THINGS, 'gate'), way: pick('way', WAYS, 'one'), P: int('plank', 12, 60, 32), w: g ? +g[1] : 2, h: g ? +g[2] : 2, W: int('wheel', 1, 3, 3), n: 1, k: 1 };
+  const most = () => state.way === 'on' ? KS : NS, count = () => state.way === 'on' ? state.k : state.n, setCount = v => { v = clamp(Math.round(v), 1, most()); if (state.way === 'on') state.k = v; else state.n = v; };
+  if (q.has('n')) setCount(+q.get('n') || 1); else setCount(state.way === 'on' ? 8 : 12);
+  const long = (t = state.thing) => t === 'plank' ? state.P / 12 : t === 'gate' ? Math.hypot(state.w, state.h) : Math.PI * state.W / 2;
+  // the length squared, times 144, a whole number, or 0 for the wheel, whose square is no fraction (Lindemann 1882)
+  const square = t => t === 'plank' ? state.P * state.P : t === 'gate' ? 144 * (state.w * state.w + state.h * state.h) : 0;
+  const root = v => { const r = Math.round(Math.sqrt(v)); return r * r === v ? r : -1; };
+  // the nearest a way comes at a count: { len, p, q, hit }
+  const kept = new Map();
+  function near(t = state.thing, way = state.way, c = count()) {
+    const key = [t, way, c, state.P, state.w, state.h, state.W].join(); if (kept.has(key)) return kept.get(key);
+    const n = way === 'on' ? 2 ** c : c, L = long(t), S = square(t), T = S * n * n; let r;   // T is (12·n·L)², whole
+    if (way !== 'two') { const x = S && T < 9e15 ? root(T) : -1, hit = x >= 0 && x % 12 === 0, m = hit ? x / 12 : way === 'on' ? Math.floor(L * n) : Math.round(L * n); r = { len: m / n, p: m, q: 0, n, hit }; }
+    else {
+      let best = 1e9, bp = 0, bq = 0, hit = false; const goal = S && T % 144 === 0 ? T / 144 : -1;
+      for (let p = Math.ceil(L * n + .5); p >= 0; p--) { const e = Math.round(Math.sqrt(Math.max(0, L * L * n * n - p * p))); if (e > p) break; const ok = p * p + e * e === goal, d = ok ? 0 : Math.abs(Math.hypot(p, e) / n - L); if (ok && !hit || ok === hit && (d < best || hit && e > bq)) { best = d; bp = p; bq = e; hit = ok; } }
+      r = { len: Math.hypot(bp, bq) / n, p: bp, q: bq, n, hit };
+    }
+    r.miss = r.hit ? 0 : Math.abs(r.len - L); if (kept.size > 5000) kept.clear(); kept.set(key, r); return r;
+  }
+  // whether a way ever comes out: 'yes' at some count, 'end' only without end, 'no' at none
+  function ever(t, way) { if (way === 'two') return t === 'wheel' ? 'no' : 'yes'; const x = square(t) ? root(square(t)) : -1; if (x < 0) return way === 'on' ? 'end' : 'no'; if (way === 'one') return 'yes'; return x % 3 === 0 ? 'yes' : 'end'; }
+  const stroke = (d, c, w, more = '') => `<path d="${d}" fill="none" stroke="${css(c)}" stroke-width="${w}" ${more}/>`;
+  function thing() {
+    const L = long(); let s = `<rect x="${M}" y="332" width="${f(u)}" height="12" rx="2" fill="${css('stick')}"/>`;
+    if (state.thing === 'plank') s += `<rect x="${M}" y="150" width="${f(L * u)}" height="40" rx="2" fill="${css('wood')}"/>` + stroke(`M${M + 10},162H${f(M + L * u - 10)}M${M + 24},176H${f(M + L * u - 26)}`, 'grain', 1.5) + stroke(`M${M},212H${f(M + L * u)}`, 'fg', 4) + knob(M + L * u, 170);
+    else if (state.thing === 'gate') { const w = state.w * u, h = state.h * u, y = 280; for (let i = 0; i <= state.w * 4; i++) s += stroke(`M${f(M + 8 + i * (w - 16) / (state.w * 4))},${y}v${f(-h)}`, 'wood', 7); s += stroke(`M${M},${f(y - 5)}h${f(w)}M${M},${f(y - h + 5)}h${f(w)}`, 'wood', 10) + stroke(`M${M},${y}L${f(M + w)},${f(y - h)}`, 'fg', 4) + knob(M + w, y - h); }
+    else { const R = state.W * u / 4, y = 250, x0 = M + R; s += stroke(`M${M},${y}H346`, 'line', 1.5) + stroke(`M${f(x0)},${y}h${f(L * u)}`, 'fg', 4); const c = (x, o) => `<g opacity="${o}"><circle cx="${f(x)}" cy="${f(y - R)}" r="${f(R - 3)}" fill="none" stroke="${css('wood')}" stroke-width="6"/>` + stroke(`M${f(x)},${f(y - R)}V${y}`, 'fg', 3) + '</g>'; s += c(x0 + L * u, .4) + c(x0, 1) + knob(x0, y - 2 * R + 3); }
+    $('thing').innerHTML = s;
+  }
+  const knob = (x, y) => `<circle cx="${f(x)}" cy="${f(y)}" r="8" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2.5"/>`;
+  function measure() {
+    const L = long(), r = near(), c = r.hit ? 'over' : 'off', y = 140, X = v => M + v * u; let s = stroke(`M${M},${y - 26}H${f(X(L))}`, 'fg', 4) + stroke(`M${M},${y - 36}v56M${f(X(L))},${y - 36}v56`, 'fg', 1.2, 'stroke-dasharray="3 4"');
+    // a run of parts, laid from (x, y) along (dx, dy); parts too fine to see are one bar
+    const run = (x, y0, dx, dy, m, col) => { const step = u / r.n; let t = `<path d="M${f(x)},${f(y0)}l${f(dx * m * step)},${f(dy * m * step)}" stroke="${css(col)}" stroke-width="12" fill="none"/>`; if (step > 3) { let d = ''; for (let i = 1; i < m; i++) d += `M${f(x + dx * i * step - dy * 6)},${f(y0 + dy * i * step + dx * 6)}l${f(dy * 12)},${f(-dx * 12)}`; t += stroke(d, 'panel', step > 8 ? 2 : 1); } return t; };
+    if (state.way === 'one') s += run(M, y, 1, 0, r.p, 'a');
+    else if (state.way === 'two') { const e = r.len, cx = r.p * r.p / r.n / r.n / e, cy = r.p * r.q / r.n / r.n / e, a = [cx, cy].map(v => v / (r.p / r.n)); s += stroke(`M${M},${y}H${f(X(e))}`, c, 5); s += run(M, y, a[0], a[1], r.p, 'a'); if (r.q) { s += run(X(cx), y + cy * u, a[1], -a[0], r.q, 'b'); } }
+    else { let x = 0, left = r.p, i = 0; const lay = v => { s += `<rect x="${f(X(x))}" y="${y - 6}" width="${f(Math.max(.4, v * u - 1))}" height="12" fill="${css('a')}" opacity="${i++ % 2 ? .6 : 1}"/>`; x += v; }; for (let k = 0; k <= state.k; k++) { const v = 2 ** (state.k - k); while (left >= v) { lay(v / r.n); left -= v; } } }
+    s += `<circle cx="${f(X(r.len))}" cy="${y}" r="6" fill="${css(c)}" stroke="${css('panel')}" stroke-width="2"/>`;
+    $('measure').innerHTML = s;
+  }
+  // the two ends looked at closer, each row ten times the last: the thing's end is the middle line
+  const ROWS = 7, RH = U / ROWS; function glass() {
+    const r = near(), d = r.hit ? 0 : r.len - long(); let s = '';
+    for (let j = 0; j < ROWS; j++) { const y = M + j * RH, x = clamp(180 + d * 10 ** j * U, M, M + U), gone = Math.abs(d) * 10 ** j > .5; s += `<rect x="${M}" y="${f(y + 1.5)}" width="${U}" height="${f(RH - 3)}" rx="4" fill="${css('faint')}"/>`; if (!r.hit && Math.abs(x - 180) > .3) s += `<rect x="${f(Math.min(x, 180))}" y="${f(y + 1.5)}" width="${f(Math.abs(x - 180))}" height="${f(RH - 3)}" fill="${css('off')}" opacity=".45"/>`; s += stroke(`M180,${f(y + 1.5)}v${f(RH - 3)}`, r.hit ? 'over' : 'fg', r.hit ? 5 : 2); if (!r.hit && !gone) s += stroke(`M${f(x)},${f(y + 1.5)}v${f(RH - 3)}`, 'off', 3); }
+    $('glass').innerHTML = s;
+  }
+  // every count: how close it comes, each quarter of the height or so a hundred times closer; the top is no miss at all
+  function every() {
+    const N = most(), cw = U / N, now = count(); let s = `<rect x="${M}" y="${M}" width="${U}" height="${U}" rx="4" fill="${css('faint')}"/>` + stroke(`M${M},${M + 1.5}H${M + U}`, 'over', 3, state.way === 'on' && ever(state.thing, 'on') === 'end' ? 'stroke-dasharray="7 5"' : '');
+    for (let c = 1; c <= N; c++) { const r = near(state.thing, state.way, c), h = r.hit ? U : clamp(Math.log10(1 / r.miss) / 7, .012, .985) * U, x = M + (c - 1) * cw; if (c === now) s += `<rect x="${f(x)}" y="${M}" width="${f(cw)}" height="${U}" fill="${css('fg')}" opacity=".16"/>`; s += `<rect x="${f(x + cw * .14)}" y="${f(M + U - h)}" width="${f(cw * .72)}" height="${f(h)}" fill="${css(r.hit ? 'over' : 'off')}" opacity="${c === now || r.hit ? 1 : .6}"/>`; }
+    $('every').innerHTML = s;
+  }
+  // the three things down against the three ways across
+  function all() {
+    let s = ''; const G = 60, C = (U - G) / 3, ic = (x, y, d, c, w) => `<path transform="translate(${f(x)},${f(y)})" d="${d}" fill="none" stroke="${css(c)}" stroke-width="${w}"/>`;
+    [['M-34,0H34', 'a', 10], ['M-22,20H22M22,20V-16', 'fg', 0], ['M-34,0H0M3,0H19M22,0H30M32,0H36', 'a', 10]].forEach(([d, c, w], i) => { const x = M + G + C * (i + .5), y = M + 26; s += i === 1 ? ic(x, y, 'M-24,18H24', 'a', 9) + ic(x, y, 'M20,22V-18', 'b', 9) + ic(x, y, 'M-24,18L20,-18', 'fg', 2.5) : ic(x, y, d, c, w) + (i ? '' : ic(x, y, 'M-17,-6v12M0,-6v12M17,-6v12', 'panel', 2)); });
+    THINGS.forEach((t, j) => { const y = M + G + C * (j + .5), x = M + 24; s += t === 'plank' ? ic(x, y, 'M-22,0H22', 'wood', 14) : t === 'gate' ? ic(x, y, 'M-18,-18H18V18H-18Z', 'wood', 6) + ic(x, y, 'M-18,18L18,-18', 'fg', 3) : ic(x, y, 'M-18,0a18,18 0 1 0 36,0a18,18 0 1 0 -36,0', 'wood', 6) + ic(x, y, 'M0,0V20', 'fg', 3);
+      WAYS.forEach((w, i) => { const e = ever(t, w), x0 = M + G + i * C, y0 = M + G + j * C, at = t === state.thing && w === state.way; s += `<rect x="${f(x0 + 3)}" y="${f(y0 + 3)}" width="${f(C - 6)}" height="${f(C - 6)}" rx="6" fill="${css('faint')}" ${at ? `stroke="${css('fg')}" stroke-width="3"` : ''}/>`; const z = 22; s += `<rect x="${f(x0 + z)}" y="${f(y0 + z)}" width="${f(C - 2 * z)}" height="${f(C - 2 * z)}" rx="4" ${e === 'end' ? `fill="none" stroke="${css('over')}" stroke-width="4" stroke-dasharray="7 5"` : `fill="${css(e === 'yes' ? 'over' : 'off')}"`}/>`; }); });
+    $('all').innerHTML = s;
+  }
+  function draw() { thing(); measure(); glass(); every(); all(); for (const [id, v] of [['segT', state.thing], ['segW', state.way]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); $('bLess').disabled = count() <= 1; $('bMore').disabled = count() >= most(); }
+  let timer = 0; const stop = () => { clearInterval(timer); timer = 0; };
+  // the count goes up by itself, until it comes out or there are no more here
+  function play(from) { stop(); setCount(from); draw(); timer = setInterval(() => { if (near().hit || count() >= Math.min(most(), 24)) { stop(); return; } setCount(count() + 1); draw(); }, state.way === 'on' ? 260 : 170); }
+  const go = () => calm ? (setCount(state.way === 'on' ? 12 : 12), draw()) : play(1);
+  $('segT').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.thing = b.dataset.v; go(); } }); $('segW').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.way = b.dataset.v; go(); } });
+  const by = d => { stop(); setCount(count() + d); draw(); }; $('bLess').addEventListener('click', () => by(-1)); $('bMore').addEventListener('click', () => by(1));
+  const spot = (id, e) => { const b = $(id).getBoundingClientRect(); return [(e.clientX - b.left) / b.width * 360, (e.clientY - b.top) / b.height * 360]; };
+  // the thing made longer or shorter: a plank by twelfths of a stick, a gate by whole sticks each way, a wheel by halves of one
+  function size([x, y]) { if (state.thing === 'plank') state.P = clamp(Math.round((x - M) / u * 12), 12, 60); else if (state.thing === 'gate') { state.w = clamp(Math.round((x - M) / u), 1, 4); state.h = clamp(Math.round((280 - y) / u), 1, 3); } else state.W = clamp(Math.round((250 - y) / u * 2), 1, 3); draw(); }
+  const drag = (id, fn) => { let on = false; const el = $(id); el.addEventListener('pointerdown', e => { stop(); on = true; try { el.setPointerCapture(e.pointerId); } catch (_) { } fn(spot(id, e)); }); el.addEventListener('pointermove', e => { if (on) fn(spot(id, e)); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { on = false; }); };
+  drag('thing', size); drag('every', ([x]) => { setCount(Math.floor((x - M) / (U / most())) + 1); draw(); });
+  $('thing').addEventListener('keydown', e => { const d = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, 1], ArrowDown: [0, -1] }[e.key]; if (!d) return; e.preventDefault(); stop(); if (state.thing === 'plank') state.P = clamp(state.P + d[0] + d[1], 12, 60); else if (state.thing === 'gate') { state.w = clamp(state.w + d[0], 1, 4); state.h = clamp(state.h + d[1], 1, 3); } else state.W = clamp(state.W + d[0] + d[1], 1, 3); draw(); });
+  $('every').addEventListener('keydown', e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) { e.preventDefault(); by(d); } });
+  $('all').addEventListener('click', e => { const [x, y] = spot('all', e), C = (U - 60) / 3, i = Math.floor((x - M - 60) / C), j = Math.floor((y - M - 60) / C); if (i < 0 || j < 0 || i > 2 || j > 2) return; state.thing = THINGS[j]; state.way = WAYS[i]; go(); });
+  window.__stick = { state, near, ever, long, draw, count }; if (q.get('go') !== '0' && !calm && !q.has('n')) play(1); else draw();
+})();
+</script>
+</body>
+</html>
