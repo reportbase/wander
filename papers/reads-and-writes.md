@@ -384,6 +384,15 @@ relation space still has no size and no whole of amounts. π stays where it was 
 1 − 1/3 + 1/5 − …, needs no geometry, and it is reached only as a total, at no K (R1607), and only at a = b, which is
 the dual vantage's (R1766, R1957). Never say a + b = 1 is physical space's.
 
+*π, the sum of the weights* (R1960; Tom: "pi happens when you declare a=b. pi/2 is the distance from a to b."; "sorry.
+no distance in relation space, that is physical space. pi/2 is the sum of the weights between a and b."; "rule and
+record"). π/2 is the sum of the weights between a and b: the Cauchy density, dt/(1 + t²), from all a to all b. The
+weights are the relation space's; the sum is reached only as a total, at no K (R1607), and the summing is physical
+space's (R1957). There is no distance in relation space (R1694): the quarter arc's length is the same number, π/2, but
+it is physical space's, once the 1 has a size. π comes with the declaration a = b: the thumb is the 1 that puts a = b at
+the nexus, t = 1, so a = b is already in the weights, and the sum splits evenly about it, π/4 on each side. Never call
+π/2 a distance in relation space.
+
 *The exchange.* Swapping a and b changes how the two ends are written: what was all a is now all b. It moves no home
 (§5; R1880), and it leaves the nexus where it is. Written as the **ratio** s = b/a, which runs from 0 at home without
 end toward the horizon, the exchange is s ↔ 1/s, and of all the ratios only the nexus, s = 1, is its own inverse.
