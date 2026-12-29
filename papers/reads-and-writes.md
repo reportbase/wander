@@ -3270,7 +3270,8 @@ only the place next door, J of 1, that is so for places as wide as the step, and
 two to a side will do, and a bell's moves then leave home 0.78 of their spread off after a read, against 0.32 with 64.
 By 0.625, a new ripple's part of the stroke (§15a), two are too few and three will do (computed). So keeping a place
 sharply, one next door at a time, and making places as wide as the step do not together follow a thing that moves: the
-far places have to be there as well, as a read's K are (`runs/side-by-side/check.py`, not searched for).
+far places have to be there as well, as a read's K are (`runs/side-by-side/check.py`, not searched for). *A ball under
+cups* (`ball-under-cups.html`) shows it, with 1 to 8 cups to a side.
 
 *The width by many steps* (R1856, R1857). The places can follow home's steps over many reads, as ripples in sand follow
 the water's strokes, which are not home's (§15a): at each read the square of their width goes a part 1/T of the way to
@@ -8197,8 +8198,8 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `apex.html` and `enlarged.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html`,
 `up-and-down.html` and `places-for-three.html` for §2; `compare.html` and `tipping.html` for §4 and §5a;
 `two-heaters.html` for §4; `join.html`, `sieve.html`, `reels.html`, `which-way-round.html` and `train-stops.html`,
-`two-trains.html`, `push-by-push.html`, `bakers-fold.html`, `how-heavy.html` and `same-tap.html` for §5;
-`any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
+`two-trains.html`, `push-by-push.html`, `bakers-fold.html`, `how-heavy.html`, `same-tap.html` and `ball-under-cups.html`
+for §5; `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
 `wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`,
 `arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`,
 `tune-by-order.html`, `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`,

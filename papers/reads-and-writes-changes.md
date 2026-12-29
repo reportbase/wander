@@ -2929,6 +2929,9 @@ two uses" takes in "The read's frame needs no angle", "The Cauchy as a number sy
 cycle as a system" its round table, tightened: 78 lines to 66. Every ruling, run, script and figure is kept, and so are
 C5.4 and C5.81, whose headings stand. No ruling and no claim's kind changed.*
 
+*29 December 2026, the same day: `ball-under-cups.html` for §5's "How many places to a side", C5.94 (Tom: "build the
+next demo"). The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
