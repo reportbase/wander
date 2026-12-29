@@ -3245,3 +3245,8 @@ they were but for the way in. The one-bit loop's results are told in §9.4 and p
 figure told only in §13.4 now in §9.4. Tom's words quoted in §13.3 and §13.4 are in SPN and are taken out here. §13.5
 has NFC run 4, by which the noise hypothesis failed as said on a simulated clock model. No figure, verdict or ruling
 is changed.*
+
+*29 December 2026, the same day: the other runs out of §13.1 (Tom: "yes, move the other data runs into section 9").
+Those on measured data (OBC, ZBW, AUG, CRS, XTL, EXM, CCV, FPK, DSV) are §9.6, those on primes and number fields (GPD,
+EIS, CLS, RQF, CUB, TRC) §9.7. Their words are as they were but for short leads, three openings that pointed to what
+stood before them, and GPD's one long paragraph cut in six. No figure, verdict or ruling is changed.*

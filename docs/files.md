@@ -1621,6 +1621,9 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's other runs moved (29 Dec 2026, Tom: "yes, move the other data runs into section 9").* From §13.1:
+those on measured data to §9.6, those on primes and number fields to §9.7, word for word but for leads and openings.
+
 *The physics paper's §13 tidied (29 Dec 2026, Tom: "yes").* The address and star-cluster runs (PBY, PIW, XMT, ENS, PLM, BLC, HYC,
 CPV) moved from §13.1 to a new §9.5, the one-bit loop told once in §9.4, and quoted messages out of §13.3 and §13.4.
 
