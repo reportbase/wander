@@ -2905,6 +2905,10 @@ closes where home and the horizon meet, by composition alone. C6.7's row, four r
 `CLAUDE.md`, and the `two-vantages.html` entry in `docs/files.md` changed to match. No new ruling, and no claim's kind
 changed.*
 
+*29 December 2026, the same day: `sticky-compass.html` for §15a's "A home that is drawn", C5.25 (Tom, offered a sticky
+compass needle for this passage: "Build compass demo"). The passage names the page. No ruling is made and no claim is
+changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

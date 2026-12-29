@@ -78,6 +78,7 @@ concepts of the papers."):
 | Read always toward one place across, the acts never place a direction; toward two in turn they do, each act with all of K (§10, C10.5, R1780, R1783) | `find-star.html` | yes: along only; up only; which was asked when lost |
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
 | A pull alike at any distance tells the side and not how far, and a body that loses a share of its speed at each passage closes in on what pulls it, at rest or going on evenly (§15a, C5.54, R1865) | `folded-card.html` | yes: no felt in the fold; a round bowl |
+| A home drawn to the thing closes in by one factor in each equal wait, and a hold stops it short in one of 2K places (§15a, C5.25, R1833) | `sticky-compass.html` | yes: nothing to slow it; the hold taken away, or put under the knocks |
 | One place of the K can be kept with a jump, once, by a ball set just on a ridge and pushed toward the thing (§15a, C5.29, R1835) | `on-a-hilltop.html` | yes: set down a little off the top; knocked |
 | An ideal stream that forks pictures the whole cycle: the kept half is the next whole (§15a, C5.30, R1835) | `leaf-stream.html` | yes: the water stirred; uneven forks told as even |
 | A home in a row of like hollows holds, gives way and goes one place, and its record is the same at any pace (§15a, C5.63, R1862) | `marble-elastic.html` | yes: the card shaken |
@@ -1718,3 +1719,45 @@ reads each, home was never farther from the shell than its last step while the h
 always ended within one. From hollows of 125 it takes 3 to 8 reads to be down to a grain. A drag of the stroke, a press on
 the scene, the keys, a touch, every button, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with
 no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 69. A compass that sticks (`sticky-compass.html`)
+
+29 December. Tom, offered a sticky compass needle for this passage: "Build compass demo". The passage is §15a's "A home
+that is drawn" (C5.25, R1833).
+
+**What it shows.** Home is where the needle stands, and it yields to the magnet's push. In oil, on a free pivot, what is
+left between them falls to a third in every second, whatever it was: a straight line on the figure that goes by
+halvings. The push fades as the needle comes near, so nothing has to place it finely. Only a needle dead across is not
+drawn.
+
+**What a hold costs.** Let the pivot stick, and the needle stops where the push is no more than the hold, a little
+short, on the side it came from. The rim is cut into the places the hold cannot tell apart, 16 of them right round for a
+little, 4 for a lot. A needle that starts in the one dead across never moves. Drag the magnet a little and nothing
+happens; far enough, and the needle goes after it.
+
+**What is taken away, first.** The hold. The needle then comes as near as you care to wait. But knock it about, and it
+is never still.
+
+**What is taken away, second.** What slows it. With nothing, a free needle swings through and out again for ever, since
+its motion is not passed on. A pivot that sticks passes it on too, and it comes to rest.
+
+**What a hold is for.** The knocks. The knocks are larger than the smaller hold and smaller than the larger one. So the
+needle that sticks a lot stays, and where it stays is coarse. One that sticks a little is let go again by some knocks.
+
+**Every case at once.** Forty starts right round, as time goes on, green where the needle in the end rests near the
+magnet.
+
+**What it does not show.** A cycle: no place of the K is kept at each read, home gets there with no jump, and once held
+for good there is no next read. That a needle reads or writes. A K found: the K here is only how fine the hold lets it
+be (R1811). That a hold is as large as the push has to be against it: its two sizes are picked so that the places come
+out whole. Knocks also help a needle in, since one with the push can start it where the push alone cannot, so with them
+it stops nearer than the rim's places say. The slope is that of half the needle's turn from the magnet, which is what
+falls so evenly. The mechanics is classical.
+
+**Checked.** In the page's own code: free and in oil the slope is multiplied by 0.332871 in every second, e to the −1.1,
+at every part of the run. From 3,000 starts right round, 0.750 end near and 0.250 stay dead across at K = 2, 0.937 and
+0.063 at K = 8, and none ends elsewhere, so where it stands tells 1.19 bits of 2 and 3.66 of 4, as the paper's run has.
+Knocked about in oil for 24 seconds, over ten runs of knocks and twenty starts, the free needle was at rest in none, the
+one that sticks a little in 0.30, and the one that sticks a lot in 0.945. The magnet and the needle dragged by mouse, a
+touch, the keys, every button, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with no errors and
+nothing off the side. `npm test` was not run, nor a real phone.

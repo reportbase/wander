@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A compass that sticks</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 15a, "A home that is drawn",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --dish: #dbe7f1; --rust: #b9652e; --mag: #5b6472; --mag2: #a3acb9;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --dish: #26313f; --rust: #c97a43; --mag: #7d8796; --mag2: #4a5361; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --dish: #26313f; --rust: #c97a43; --mag: #7d8796; --mag2: #4a5361; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#compass { touch-action: none; cursor: grab; } #every { cursor: pointer; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 12px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A compass that sticks</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegK">The pivot</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="0">Free</button><button type="button" data-v="8">Sticks a little</button><button type="button" data-v="2">Sticks a lot</button></div></div>
+      <div class="ctl"><span id="lsegO">What slows it</span><div class="seg" id="segO" role="group" aria-labelledby="lsegO"><button type="button" data-v="1">Oil</button><button type="button" data-v="0">Nothing</button></div></div>
+      <div class="ctl"><span id="lsegN">Knocks</span><div class="seg" id="segN" role="group" aria-labelledby="lsegN"><button type="button" data-v="0">None</button><button type="button" data-v="1">Knocked about</button></div></div>
+      <div class="ctl"><span id="lg">The needle</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bGo">Let go again</button></div></div>
+    </div>
+  </div>
+
+  <div class="duo">
+  <div class="figure"><svg id="compass" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="A compass needle and a magnet at its rim. Drag the magnet round, or press the arrow keys; or turn the needle and let it go. The rim is cut into the places a sticking pivot cannot tell apart: a needle in the green one stays, and so does one in the violet one, dead across."></svg></div>
+  <div class="figure"><svg id="left" viewBox="0 0 360 360" role="img" aria-label="How far off the needle still is, by halvings downward, as time goes across. A straight fall is the same factor in each equal wait. In the green the pivot holds it near the magnet, in the violet dead across."></svg></div>
+  </div>
+  <div class="figure"><svg id="every" viewBox="0 0 720 300" role="img" aria-label="Every start right round, as time goes across, with the magnet along the middle. Green comes to rest near it; violet does not. The black line is the needle above. Press to let it go from there."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A COMPASS THAT STICKS (29 Dec 2026, Tom: "Build compass demo"; plans/claim-demos.md, section 69).
+  // The paper's section 15a, "A home that is drawn" (C5.25, R1833); runs/next-home/check.py, parts 1, 7 and 8.
+  //
+  // Home is where a needle stands, and it yields to a push toward the magnet. The push goes as ab/(a^2 + b^2), a and b
+  // being how the magnet stands from it, which for a needle z round from the magnet is half the sine of z, and the slope
+  // b/a is that of half of z. In oil its pace goes with the push, and the slope falls by one factor in each equal wait,
+  // from any start but dead across. A pivot that sticks holds it where the push is no more than the hold: there it stops
+  // short, in one of 2K like places right round, or dead across is never moved. With nothing to slow it, it swings
+  // through and out again. Against knocks it takes a hold, and one larger than the knocks.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`, PI = Math.PI, near = v => v - 2 * PI * Math.round(v / (2 * PI));
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, still = calm || q.get('go') === '0', PACE = 1.1, KNOCK = .4, EACH = .6, DT = 1 / 240, SPAN = 9, N = 40, FROM = 2.1;
+  const HOLD = { 0: 0, 8: Math.sin(PI / 16) / 2, 2: Math.sin(PI / 4) / 2 };   // the hold that leaves 2K like places, as a push whose greatest is a half
+  const state = { K: HOLD[q.get('sticks')] !== undefined ? +q.get('sticks') : 8, oil: q.get('slows') !== 'nothing', knocks: q.get('knocks') === '1', magnet: 0, z: FROM, v: 0, t: 0, path: [], seed: 3 };
+  function knock(t) { const n = Math.floor(t / EACH) + state.seed * 7919, h = Math.sin(n * 12.9898) * 43758.5453; return (2 * (h - Math.floor(h)) - 1) * KNOCK / 2; }
+  // one small step of a needle z round from the magnet, turning at v
+  function step(z, v, t, s) {
+    const hold = HOLD[s.K], push = -Math.sin(z) / 2 + (s.knocks ? knock(t) : 0);
+    if (s.oil) { if (!hold && !s.knocks) return [2 * Math.atan2(Math.sin(z / 2) * Math.exp(-PACE * DT), Math.cos(z / 2)), 0]; return [near(z + (Math.abs(push) <= hold ? 0 : 2 * PACE * (push - Math.sign(push) * hold)) * DT), 0]; }
+    const G = 14; if (Math.abs(v) < 1e-9 && Math.abs(push) <= hold) return [z, 0]; const way = v || push; let u = v + G * (push - Math.sign(way) * hold) * DT; if (v && u * v < 0 && Math.abs(push) <= hold) u = 0; return [near(z + u * DT), u];
+  }
+  function run(z, s = state, span = SPAN, every = 12) { const o = [z]; let v = 0, last = z, moved = 0; const n = Math.round(span / DT); for (let i = 0; i < n; i++) { const was = z; [z, v] = step(z, v, i * DT, s); if (i >= n - 1.5 / DT) moved += Math.abs(near(z - was)); if (i % every === every - 1) o.push(z); last = z; } return { path: o, end: last, rests: moved < .02, met: moved < .02 && Math.abs(last) < PI / 2 }; }
+  const p = (r, a) => [180 + r * Math.sin(a), 180 - r * Math.cos(a)], arc = (r0, r1, a, b) => { const P = (r, v) => p(r, v).map(f).join(), big = b - a > PI ? 1 : 0; return `M${P(r0, a)}L${P(r1, a)}A${r1},${r1} 0 ${big} 1 ${P(r1, b)}L${P(r0, b)}A${r0},${r0} 0 ${big} 0 ${P(r0, a)}Z`; };
+  function compass() {
+    const s = state, m = s.magnet, n = m + s.z; let t = `<circle cx="180" cy="180" r="106" fill="${css('dish')}"/>`;
+    if (s.K) for (let i = 0; i < 2 * s.K; i++) { const w = PI / s.K, a = m + (i - .5) * w; t += `<path d="${arc(111, 125, a + .015, a + w - .015)}" fill="${css(i === 0 ? 'over' : i === s.K ? 'off' : 'faint')}"/>`; } else t += `<circle cx="180" cy="180" r="118" fill="none" stroke="${css('faint')}" stroke-width="14"/><path d="M${p(111, m).map(f)}L${p(125, m).map(f)}" stroke="${css('over')}" stroke-width="3"/><path d="M${p(111, m + PI).map(f)}L${p(125, m + PI).map(f)}" stroke="${css('off')}" stroke-width="3"/>`;
+    const P = (r, a) => p(r, a).map(f).join(); t += `<path d="M${P(94, n)}L${P(13, n + PI / 2)}L${P(94, n + PI)}L${P(13, n - PI / 2)}Z" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2.5" stroke-linejoin="round"/><path d="M${P(94, n)}L${P(13, n + PI / 2)}L${P(13, n - PI / 2)}Z" fill="${css('fg')}"/><circle cx="180" cy="180" r="${s.K === 2 ? 11 : s.K ? 8 : 4}" fill="${css(s.K ? 'rust' : 'panel')}" stroke="${css('fg')}" stroke-width="2"/>`;
+    const deg = f(m * 180 / PI); t += `<g transform="rotate(${deg} 180 180)"><rect x="153" y="14" width="27" height="34" rx="4" fill="${css('mag')}"/><rect x="180" y="14" width="27" height="34" rx="4" fill="${css('mag2')}"/></g>`; $('compass').innerHTML = t;
+  }
+  const X = (t, w) => 20 + clamp(t, 0, SPAN) / SPAN * w, U = z => 40 + (4 - clamp(Math.log2(Math.max(1e-9, Math.abs(Math.tan(z / 2)))), -13, 4)) / 17 * 300;
+  // the slope that is left, by halvings downward, as time goes on
+  function left() {
+    let t = ''; for (let k = 0; k <= 17; k++) t += `<path d="M20,${f(40 + k * 300 / 17)}H340" stroke="${css('faint')}" stroke-width="1.5"/>`; const b = state.K ? PI / 2 / state.K : 0;
+    if (b) t += `<rect x="20" y="${f(U(b))}" width="320" height="${f(340 - U(b))}" fill="${css('over')}" opacity=".28"/><rect x="20" y="40" width="320" height="${f(U(PI - b) - 40)}" fill="${css('off')}" opacity=".28"/>`;
+    let d = ''; state.path.forEach((z, i) => { d += (i ? 'L' : 'M') + f(X(i * .05, 320)) + ',' + f(U(z)); }); if (state.path.length) { const z = state.path[state.path.length - 1]; t += `<path d="${d}" fill="none" stroke="${css('fg')}" stroke-width="3" stroke-linejoin="round"/><circle cx="${f(X((state.path.length - 1) * .05, 320))}" cy="${f(U(z))}" r="6" fill="${css('fg')}"/>`; } $('left').innerHTML = t;
+  }
+  // every start right round, as time goes on, with the magnet level across the middle; green if in the end it rests near it
+  const Y = z => 150 - z / PI * 130, line = (path, w, y = Y) => { let d = '', was = null; path.forEach((z, i) => { d += (was === null || Math.abs(z - was) > PI ? 'M' : 'L') + f(X(i * .05, w)) + ',' + f(y(z)); was = z; }); return d; }; let fan = '', counts = null;
+  function every() { let t = `<path d="M20,150H700" stroke="${css('faint')}" stroke-width="3"/>`; const c = [0, 0]; for (let i = 0; i < N; i++) { const r = run((i + .5) / N * 2 * PI - PI, state, 24); c[r.met ? 0 : 1]++; t += `<path d="${line(r.path.slice(0, SPAN * 20 + 1), 680)}" fill="none" stroke="${css(r.met ? 'over' : 'off')}" stroke-width="1.8" stroke-linejoin="round"/>`; } fan = t; counts = c; }
+  const live = () => { compass(); left(); $('every').innerHTML = fan + `<path d="${line(state.path, 680)}" fill="none" stroke="${css('fg')}" stroke-width="4" stroke-linejoin="round"/>`; };
+  function buttons() { for (const [id, v] of [['segK', String(state.K)], ['segO', state.oil ? '1' : '0'], ['segN', state.knocks ? '1' : '0']]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  let raf = 0, was = 0, debt = 0, count = 0, grab = null;
+  function again() { state.t = 0; state.v = 0; state.path = [state.z]; count = 0; debt = 0; if (still) { const r = run(state.z); state.path = r.path; state.z = r.end; state.t = SPAN; } live(); }
+  function release(z) { state.z = near(z); again(); }
+  function tick(t) { const dt = clamp(t - was, 0, 60) / 1000; was = t; if (!grab && !(state.t > SPAN && !state.knocks && (state.oil || state.K))) { debt += dt; while (debt > DT) { debt -= DT; [state.z, state.v] = step(state.z, state.v, state.t, state); state.t += DT; if (++count % 12 === 0 && state.t <= SPAN) state.path.push(state.z); } live(); } raf = requestAnimationFrame(tick); }
+  for (const [id, go] of [['segK', v => { state.K = +v; }], ['segO', v => { state.oil = v === '1'; }], ['segN', v => { state.knocks = v === '1'; }]]) $(id).addEventListener('click', v => { const b = v.target.closest('button'); if (b) { go(b.dataset.v); every(); buttons(); release(FROM); } });
+  $('bGo').addEventListener('click', () => { state.seed++; if (state.knocks) every(); release(FROM); });
+  // the magnet dragged round the rim, or the needle turned by hand
+  const el = $('compass'), at = v => { const b = el.getBoundingClientRect(), x = (v.clientX - b.left) / b.width * 360 - 180, y = (v.clientY - b.top) / b.height * 360 - 180; return [Math.hypot(x, y), Math.atan2(x, -y)]; };
+  let off = 0; const drag = a => { if (grab === 'magnet') { const n = state.magnet + state.z; state.magnet = near(a - off); state.z = near(n - state.magnet); } else state.z = near(a - off - state.magnet); state.path = [state.z]; live(); };
+  el.addEventListener('pointerdown', v => { const [r, a] = at(v); grab = r > 108 ? 'magnet' : 'needle'; const to = grab === 'magnet' ? state.magnet : state.magnet + state.z; off = Math.abs(near(a - to)) < .35 ? near(a - to) : 0; try { el.setPointerCapture(v.pointerId); } catch (_) { } drag(a); });
+  el.addEventListener('pointermove', v => { if (grab) drag(at(v)[1]); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { if (grab) { grab = null; again(); } });
+  el.addEventListener('keydown', v => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[v.key]; if (d) { v.preventDefault(); const n = state.magnet + state.z; state.magnet = near(state.magnet + d * .1); state.z = near(n - state.magnet); again(); } });
+  $('every').addEventListener('click', v => { const b = $('every').getBoundingClientRect(); release(clamp((150 - (v.clientY - b.top) / b.height * 300) / 130, -1, 1) * PI); });
+  window.__compass = { state, step, run, release, HOLD, PACE, KNOCK, counts: () => counts };
+  every(); buttons(); release(q.has('from') ? (+q.get('from') || 0) * PI / 180 : FROM); if (!still) { was = performance.now(); raf = requestAnimationFrame(tick); }
+})();
+</script>
+</body>
+</html>

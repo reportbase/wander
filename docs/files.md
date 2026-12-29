@@ -1015,6 +1015,14 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`sticky-compass.html`, a compass that sticks (29 Dec 2026, Tom, offered a sticky compass needle for this passage:
+"Build compass demo").* `plans/claim-demos.md`, section 69; §15a's "A home that is drawn" (C5.25, R1833). A needle drawn
+to a magnet by a push that goes as ab/(a² + b²), its pivot free or sticking by a hold that leaves 4 or 16 like places
+right round, in oil or with nothing to slow it, knocked about or not. The compass, magnet and needle both to drag; the
+slope that is left, by halvings; and every start right round. `?sticks=` 0, 8 or 2, the K of the hold; `?slows=nothing`;
+`?knocks=1`; `?from=` degrees; `?go=0`. `window.__compass` (`state`, `step`, `run`, `release`, `HOLD`, `PACE`, `KNOCK`,
+`counts`). `runs/next-home/check.py` is the paper's own run. No text on it.
+
 *`sand-ripples.html`, ripples in sand (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section 68;
 §15a's "Ripples under a wave" (C5.44, R1855). Sand under a wave, its hollows as wide as a fixed part of the water's
 stroke, with a shell on it. The stroke is the wave's, or is home's last step, home going to the middle of the hollow the
