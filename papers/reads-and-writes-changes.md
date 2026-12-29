@@ -2858,6 +2858,13 @@ ruling is made, and no claim or number is changed.*
 *29 December 2026, the same day: `marble-elastic.html` for §15a's "What gives way", C5.63 (Tom: "build the next demo").
 The passage names the page. No ruling is made and no claim is changed.*
 
+*29 December 2026, the same day: the history of the rulings is taken out of §1 and §4 (Tom: "yes, clean the ruling
+history out of sections 1 and 4"): what was asked and answered, what each ruling reworded or retired, and the "Never
+say" lines, whose points are said plainly where the passage did not say them already. Every ruling's number stays
+except R1948 and R1951, which R1949 reworded and R1953 retired, and so do the words of Tom's that carry the idea. The
+rest of Tom's words are with the rulings in SPN, or were only a go-ahead ("add the why bother to the paper", "yes, add
+a moving thing", "yes, show the ends meeting", "yes, add the sentence"). No claim or number is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

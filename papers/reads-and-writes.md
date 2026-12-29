@@ -355,91 +355,81 @@ is reached before another (R1720). Earlier pages and quoted rulings call the rel
 corner, and write a, b, A and B as h, v, H and V (R1720, R1722, R1724). h and v are a and b with the thumb given a value
 by physical space, and their ratio returns a and b (R1961; "π, the sum of the weights" and the passage after it).
 
-*Relation space and physical space* (R1956; Tom: "all the pieces are well explored, we are just trying to put them back
-together again"; "physical space gives the whole, a read can't declare it"; "the relation space may seem not very
-important relative to the physical space, but it has one critical super power, you can know the relation of two anchored
-relations without knowing their size."; "no need to remove the ring or circle, they are part of the full picture, but
-not necessary for understanding K."; asked whether to rule and record it: "rule and record"). Relation space is how a
-and b stand. A read of it presents the Cauchy density in thumbs, home to the horizon, the thumb 1, with no backside and
-no concept of anything (R1955), and it has no size, no whole, no logic and no options. Physical space, which is physics
-named to stand against relation space (R1939), gives the rest: the two things and their sizes, the size of the whole
-they share (R1959), which of them is a, the thumb's value, K, and the write with its strategies, its history and every
-computation (R1801). The whole comes with the two things, so it is not fixed from outside in the sense of the test
-above. The read is in relations and the write in lengths. One number stands between them, the thumb's value: relation
-times it is length. The step rules, the handover and the two shares need no other length, and m alone is a second, from
-the thing. So the relation of two anchored relations can be known without their size, and a size never without a
-relation, a measured length being a relation to a standard. The knowing is physical space's, us included, never the
-read's. That is relation space's one power. The ring and the circle are part of the full picture and stay in it; they
-are not needed to understand K. That physical space gives K says whose it is, and not that it sets it: K comes out of
-its situation (§4, "The noise hypothesis"; R1958). Every piece is classical or on record, and the arrangement is the
-series'. Never say relation space has a size, a whole, a logic or an option, nor that the read knows anything.
+*Relation space and physical space* (R1956; Tom: "the relation space may seem not very important relative to the
+physical space, but it has one critical super power, you can know the relation of two anchored relations without
+knowing their size."). Relation space is how a and b stand. A read of it presents the Cauchy density in thumbs, home
+to the horizon, the thumb 1, with no backside and no concept of anything (R1955), and it has no size, no whole, no
+logic and no options. Physical space, which is physics named to stand against relation space (R1939), gives the rest:
+the two things and their sizes, the size of the whole they share (R1959), which of them is a, the thumb's value, K,
+and the write with its strategies, its history and every computation (R1801). The whole comes with the two things, so
+it is not fixed from outside in the sense of the test above. The read is in relations and the write in lengths. One
+number stands between them, the thumb's value: relation times it is length. The step rules, the handover and the two
+shares need no other length, and m alone is a second, from the thing. So the relation of two anchored relations can be
+known without their size, and a size never without a relation, a measured length being a relation to a standard. The
+knowing is physical space's, us included, never the read's. That is relation space's one power. The ring and the
+circle are part of the full picture and stay in it; they are not needed to understand K. That physical space gives K
+says whose it is, and not that it sets it: K comes out of its situation (§4, "The noise hypothesis"; R1958). Every
+piece is classical or on record, and the arrangement is the series'.
 
-*Every anchored pair, one relation space* (R1959; Tom: "the relation space is all the ways that a and b stand to
-other, such that a+b=1. does not matter what a and b are, as long as they are anchored to each other. this has nothing
-to do with physical space."; "rule and record"). The relation space is all the ways a and b stand to each other such
+*Every anchored pair, one relation space* (R1959). The relation space is all the ways a and b stand to each other such
 that a + b = 1. It is the same for every anchored pair, whatever a and b are (§1, "One relation space, and prior to
 geometry"; R1692, R1693). An anchored pair here is one that passes the whole test above, anchored, different and
 composed by the turn: an event's time and place are anchored too, but compose by the boost, and are not one ("Not
 relation spaces", below). It has nothing to do with physical space. Its 1 has no size, as the thumb's 1 has none: a
 and b are shares of it. Physical space gives that 1 its size, as it gives the thumb its value (R1955), so what the
 passage above gives physical space is the size of the whole, and a + b = 1 is the relation space's. A sizeless 1 is no
-size, so relation space still has no size and no whole of amounts. π stays where it was put: the weight from home to a
-= b, π/4 = 1 − 1/3 + 1/5 − …, needs no geometry, and it is reached only as a total, at no K (R1607). No read has the
-total. The dual vantage has it by declaring B = A, and adding up the weight along the chord has it too, with no length
-declared (R1766, R1957, R1964); a = b is only the place it is counted to. Never say a + b = 1 is physical space's.
+size, so relation space still has no size and no whole of amounts. The weight from home to a = b, π/4 = 1 − 1/3 + 1/5
+− …, needs no geometry, and is reached only as a total, at no K (R1607). No read has the total. The dual vantage has
+it by declaring B = A, and adding up the weight along the chord has it too, with no length declared (R1766, R1957,
+R1964); a = b is only the place it is counted to.
 
-*π, the sum of the weights* (R1960; Tom: "pi happens when you declare a=b. pi/2 is the distance from a to b."; "sorry.
-no distance in relation space, that is physical space. pi/2 is the sum of the weights between a and b."; "rule and
-record"). π/2 is the sum of the weights between a and b: the Cauchy density, dt/(1 + t²), from all a to all b. The
-weights are the relation space's; the sum is reached only as a total, at no K (R1607), and the summing is physical
-space's (R1957). There is no distance in relation space (R1694): the quarter arc's length is the same number, π/2, but
-it is physical space's, once the 1 has a size. π comes with a total. Declaring B = A is the dual vantage's way to have
-one; adding up the weight along the chord is another, and declares no length (R1964; §2, "The total is a completion").
-a = b is only a place, the nexus, and needs no declaring: the thumb is the 1 that puts it at t = 1, so it is already
-in the weights, and the sum splits evenly about it, π/4 on each side. Never call π/2 a distance in relation space.
+*π, the sum of the weights* (R1960; Tom: "no distance in relation space, that is physical space. pi/2 is the sum of
+the weights between a and b."). π/2 is the sum of the weights between a and b: the Cauchy density, dt/(1 + t²), from
+all a to all b. The weights are the relation space's; the sum is reached only as a total, at no K (R1607), and the
+summing is physical space's (R1957). There is no distance in relation space (R1694): the quarter arc's length is the
+same number, π/2, but it is physical space's, once the 1 has a size. π comes with a total. Declaring B = A is the dual
+vantage's way to have one; adding up the weight along the chord is another, and declares no length (R1964; §2, "The
+total is a completion"). a = b is only a place, the nexus, and needs no declaring: the thumb is the 1 that puts it at
+t = 1, so it is already in the weights, and the sum splits evenly about it, π/4 on each side.
 
-*h and v, the thumb valued* (R1961; Tom: "h and v are a and b, with one difference, the thumb has been assigned a value
-from physical space."; "you can divide out the thumbs physical space assignment by dividing h from v, which returns it
-to a and b, relation space."; "rule and record"). h and v are a and b with one difference: the thumb has a value,
-assigned by physical space (R1955). Dividing v by h divides that value out and returns a and b, the relation space: v/h
-= b/a = s, and from s the shares a = 1/(1 + s) and b = s/(1 + s), with a + b = 1, the relation space's sizeless 1
-(R1959). The dividing is physical space's (R1957); what it returns is the relation space's. So h or v alone, a length in
-thumbs, is physical space's, and only their ratio is the relation (R1960). H and V stay the two given lengths.
+*h and v, the thumb valued* (R1961; Tom: "h and v are a and b, with one difference, the thumb has been assigned a
+value from physical space."). h and v are a and b with one difference: the thumb has a value, assigned by physical
+space (R1955). Dividing v by h divides that value out and returns a and b, the relation space: v/h = b/a = s, and from
+s the shares a = 1/(1 + s) and b = s/(1 + s), with a + b = 1, the relation space's sizeless 1 (R1959). The dividing is
+physical space's (R1957); what it returns is the relation space's. So h or v alone, a length in thumbs, is physical
+space's, and only their ratio is the relation (R1960). H and V stay the two given lengths.
 
-*The sizes, and the declaration* (R1962; Tom: "there is no A and B in relational space. H and V are the total sizes of
-the two realtions, and that is a physical space concept."; "right, geometry makes a declaration about physical space,
-that A=B."; "right V=H, sorry"; "rule and record"). There is no A and B, nor H and V, in relation space: they are the
-total sizes of the two relations, a physical space concept (R1939, R1956). Geometry makes a declaration about physical
+*The sizes, and the declaration* (R1962). There is no A and B, nor H and V, in relation space: they are the total
+sizes of the two relations, a physical space concept (R1939, R1956). Geometry makes a declaration about physical
 space, that B = A, written V = H in the older letters (R1766). Relation space has a = b only as a place, the nexus,
 with no B = A (R1644). The circle and the angle are drawn once B = A is declared, and π is then the length of a half
-circle of radius 1 (§6; R1960, R1964). Never say A and B, or H and V, are in relation space or placed in it.
+circle of radius 1 (§6; R1960, R1964).
 
-*The thumb, assigned and unassigned* (R1963; Tom: "does the thumb divide out cleanly. we should be able to assign it and
-then un assign it cleanly."; "rule and record"). Assigning the thumb's value L is one multiplication, h = L·a and v =
+*The thumb, assigned and unassigned* (R1963). Assigning the thumb's value L is one multiplication, h = L·a and v =
 L·b, so it is undone by one division with nothing left over, in three ways, each exact: by L, if it is known, h/L = a
-and v/L = b; by v over h, v/h = b/a = t, L cancelling unknown (R1961); and by the whole, since h + v = L(a + b) = L, so
-h/(h + v) = a and v/(h + v) = b, L again unknown. Written in the chord's chart, h + v = L and (h + v)/L = 1 = a + b;
-written in the slope chart, the thumb laid from home, h = L and v = t·L, the thumb ending at the nexus where v = h
+and v/L = b; by v over h, v/h = b/a = t, L cancelling unknown (R1961); and by the whole, since h + v = L(a + b) = L,
+so h/(h + v) = a and v/(h + v) = b, L again unknown. Written in the chord's chart, h + v = L and (h + v)/L = 1 = a +
+b; written in the slope chart, the thumb laid from home, h = L and v = t·L, the thumb ending at the nexus where v = h
 (R1822). L is not the same stretch in the two. On the chord it is the whole the two make, and the nexus is half way
-along it, h = v = L/2; in the slope chart it is the thumb itself, and ends at the nexus. In each it is the chart's unit,
-one factor given to both, and it divides out the same way, v/h = t: one assignment in two charts. It is clean only where
-one value is given to both. Were a and b given different values, H·a and V·b, the ratio would carry V/H, which nothing
-in h and v removes, only a bridge (R1766, §6 "B = A and B*"); that one value serves both is what the declaration V = H
-says (R1962). The multiplying and dividing are physical space's (R1957). `enlarged.html` shows it, with a picture
-enlarged and brought back from the enlarged one alone.
+along it, h = v = L/2; in the slope chart it is the thumb itself, and ends at the nexus. In each it is the chart's
+unit, one factor given to both, and it divides out the same way, v/h = t: one assignment in two charts. It is clean
+only where one value is given to both. Were a and b given different values, H·a and V·b, the ratio would carry V/H,
+which nothing in h and v removes, only a bridge (R1766, §6 "B = A and B*"); that one value serves both is what the
+declaration V = H says (R1962). The multiplying and dividing are physical space's (R1957). `enlarged.html` shows it,
+with a picture enlarged and brought back from the enlarged one alone.
 
 *Why the two are kept apart* (Tom: "so the question is why bother separating relational space from physical space.
-it's because of the read itself is in relational space and the write is in physical space."; "add the why bother to
-the paper"). The read is in relation space and the write in physical space (R1939, R1956), and that is the reason to
-keep the two apart. The read asks no size, so it is the same for every anchored pair, whatever a and b are (R1959):
-kept in relation space, nothing about it changes from one thing to another. The write needs sizes: it lays K places in
-lengths, the thumb's value given (R1955), and K comes out of physical space's situation (R1958). The thumb's value is
-the hinge: assigned for the write and divided out for the read, cleanly, so neither side carries into the other
-(R1963). Taken together, sizes come into the read, and with them what belongs to physical space: a total and π
-(R1964), V = H (R1962), the circle and the angle, and an error B*/A that only a bridge removes (R1766). The pieces are
-classical; what classical physics leaves conflated is which side each belongs to (Tom: "these two things are known,
-but conflated and not clearly separated by classical physics."). A read is done from physical space (R1958), and what
-it presents is relation space's, the density in thumbs.
+it's because of the read itself is in relational space and the write is in physical space."). The read is in relation
+space and the write in physical space (R1939, R1956), and that is the reason to keep the two apart. The read asks no
+size, so it is the same for every anchored pair, whatever a and b are (R1959): kept in relation space, nothing about
+it changes from one thing to another. The write needs sizes: it lays K places in lengths, the thumb's value given
+(R1955), and K comes out of physical space's situation (R1958). The thumb's value is the hinge: assigned for the write
+and divided out for the read, cleanly, so neither side carries into the other (R1963). Taken together, sizes come into
+the read, and with them what belongs to physical space: a total and π (R1964), V = H (R1962), the circle and the
+angle, and an error B*/A that only a bridge removes (R1766). The pieces are classical; what classical physics leaves
+conflated is which side each belongs to (Tom: "these two things are known, but conflated and not clearly separated by
+classical physics."). A read is done from physical space (R1958), and what it presents is relation space's, the
+density in thumbs.
 
 *The exchange.* Swapping a and b changes how the two ends are written: what was all a is now all b. It moves no home
 (§5; R1880), and it leaves the nexus where it is. Written as the **ratio** s = b/a, which runs from 0 at home without
@@ -2555,21 +2545,17 @@ where physical space steps in: how many parts it has, how it aggregates. That mo
 is seen reads as continuous, is the world's if it is so, never the stage's; a thing of few parts, two outcomes and no
 more, has a small one.
 
-*The read does no logic and no computation* (R1957; Tom: "the read must have no logic or computation."; "any computation
-or logic is in physical space."; held at his word ("save it for later consideration"; "yes, fold it into the held
-draft"), then "rule and record R1957"; as R1801 has relation space calculate nothing). The read presents the density in
-thumbs, with no concept of anything (R1955), and a write of 64 slots is one act, not six halvings (R1780). Nothing in a
-read is worked out. Any computation or logic is physical space's (R1956): the edges' tangents and square roots, which we
-work out, we being in physical space; a root of degree k and a k-way choice, which are the write's (CBU run 6), the
-write being in lengths; the arctangent's total and π; and every comparison put in, "no wider than the step" (R1862) and
-"m at least the thing's most move" alike. That the edges at K = 2, 4, 8 … take only square roots, and other K higher
-roots, is a fact of that arithmetic and gives no K a place: every K is free alike (R1801). Never say a read finds,
-takes, works out, halves, chooses or computes anything, nor that anything worked out, compared or chosen is the relation
-space's.
+*The read does no logic and no computation* (R1957, R1801; Tom: "the read must have no logic or computation."). The
+read presents the density in thumbs, with no concept of anything (R1955), and a write of 64 slots is one act, not six
+halvings (R1780). Nothing in a read is found, worked out, halved, compared or chosen. Any computation or logic is
+physical space's (R1956): the edges' tangents and square roots, which we work out, we being in physical space; a root
+of degree k and a k-way choice, which are the write's (CBU run 6), the write being in lengths; the arctangent's total
+and π; and every comparison put in, "no wider than the step" (R1862) and "m at least the thing's most move" alike.
+That the edges at K = 2, 4, 8 … take only square roots, and other K higher roots, is a fact of that arithmetic and
+gives no K a place: every K is free alike (R1801).
 
-**Relation space is the read, physical space the write** (R1939; Tom: "use the term physical space not physics through
-ouy. what follows - relation space is the read, physical space is the write."; "I don't think the thumb has any thing
-to do with k."). The read presents every way a and b stand, with no size; what is kept, and every value, is physical
+**Relation space is the read, physical space the write** (R1939; Tom: "I don't think the thumb has any thing to do
+with k."). The read presents every way a and b stand, with no size; what is kept, and every value, is physical
 space's. Two settings come from physical space, neither tied to the other. One is the thumb's value: there relation
 space meets physical space, the thumb 1 to the read and a length to the write (§9; R1766). The other is the
 resolution, K, turned finer or coarser and never chosen. How a read behaves at each resolution is relation space's,
@@ -2582,14 +2568,14 @@ worked.
 
 **The noise hypothesis** (R1940, R1945; Tom: "hypothesis: physical space finds k indirectly, by aggregating at a
 resolution less than the systems noise, so that distortion of laying discrete blocks onto a continuous cauchy is small
-enough to not be noticed."; "record the first part as a hypothesis"; "fish eye is the distortion that noise is compared
-against"). Physical space finds K indirectly: things aggregate finely enough that the distortion of laying discrete
-places on the continuous Cauchy is under their own noise and goes unnoticed. That distortion is the fisheye in the place
-next to home (§3, "K is when the fisheye stops mattering"). So the noise is the paint's threshold, and K is the first
-count at which the fisheye there is no more than it (R1876). Said from physical space's side, it compares only its own
-situation, the distortion now against what it can absorb, and knows nothing of the Cauchy: K is not set but comes out of
-the comparison (R1958). It is a hypothesis, kept apart from what the paper claims, as the world-of-cycles hypothesis is
-(R1745): nothing rests on it, and it is no ruling that things find a K (R1809, R1854).
+enough to not be noticed."; "fish eye is the distortion that noise is compared against"). Physical space finds K
+indirectly: things aggregate finely enough that the distortion of laying discrete places on the continuous Cauchy is
+under their own noise and goes unnoticed. That distortion is the fisheye in the place next to home (§3, "K is when the
+fisheye stops mattering"). So the noise is the paint's threshold, and K is the first count at which the fisheye there
+is no more than it (R1876). Said from physical space's side, it compares only its own situation, the distortion now
+against what it can absorb, and knows nothing of the Cauchy: K is not set but comes out of the comparison (R1958). It
+is a hypothesis, kept apart from what the paper claims, as the world-of-cycles hypothesis is (R1745): nothing rests on
+it, and it does not say that things find a K (R1809, R1854).
 
 *Its number* is §3's. Let the noise be a share σ, as the fisheye is. Then K is about π/√(8σ), or 1.11/√σ: 4 at a
 tenth, 12 at a hundredth and 36 at a thousandth. Half the noise takes K up by √2, and where the noise is that of m
@@ -2663,37 +2649,25 @@ the fisheye is how unlike the two halves of one place are on a straight line. Th
 tangent and back by one arctangent; a pixel's slot is found by division, in physical space (R1957), with one tangent a
 layout, and no arctangent.
 
-*Alike in purpose* (R1949, rewording R1948; R1953; R1954; Tom: "they are similar in purpose, not function. both let you
-browse their relation space."; asked whether to rule and record it and split the figure: "rule and record, split the
-figure. that only supports this comparison. arctan has n relation space modifications to the more simple cauchy."). The
-arctangent and the Cauchy are alike in purpose, not in function. The Cauchy is the simpler. It reads by K places of
-equal weight, their edges laid by tangent addition and a slot found by division, which needs K only, with no arctangent
-and no π: the single vantage's way, the relation-space toolbar. The arctangent gives out a turn for each item of an
-array of N, and its modifications to the Cauchy are the N relation space's: N, the whole round, π, and the turn as the
-coordinate: the dual vantage's way, the array's toolbar. `two-toolbars.html` sets the two side by side, and only for
-this comparison. That arctan(t)/π + ½ is the Cauchy's weight out to t is classical arithmetic, and not their likeness.
-The relation space is the mathematical space of the relation pair a and b: it comes with them, and is not created, built
-or gone through (R1953, retiring R1951 and the browsing in R1949 and R1952; Tom: "if a or b changes than its a new
-relation space. browsing means browsing an already laid relation."; "maybe your right, you can't browse relation space,
-it is recreated whole."; "the k relation space just exists, it does not need to be created"; "it doesn't actually exist,
-it's before existence. it's free, costs nothing, is always there."; "forget the browsing metaphor. the relation space is
-created by two points. but it was not created, it's just the mathmatical space of two points."; "browsing is human
-activity, id say remove it."; as R1684 and R1679). a and b are a relation pair, not points: together they are a
-mathematical space (R1954, rewording R1953; Tom: "a and b are a relation pair, not points. they are a mathematiacal
-space. physical space gives them a facing, a size and a resolution."; asked whether to rule and record it: "rule and
-record"). The relation space has no facing, no size and no resolution of its own; physical space gives it all three: a
-facing, which way home looks; a size, the scale the thumb is laid at; and a resolution, K. What is built is the
-arctangent's array of N, from N and the whole round. "Browse" is a person's doing and is dropped from our prose, kept
-only in Tom's words (as "sweep", R1720). Never say they are one function, nor that the read takes an arctangent, nor
-that a relation space is browsed, created, built or rebuilt, nor call a and b points.
+*Alike in purpose* (R1949, R1953, R1954; Tom: "they are similar in purpose, not function."). The arctangent and the
+Cauchy are alike in purpose, not in function. The Cauchy is the simpler. It reads by K places of equal weight, their
+edges laid by tangent addition and a slot found by division, which needs K only, with no arctangent and no π: the
+single vantage's way, the relation-space toolbar. The arctangent gives out a turn for each item of an array of N, and
+its modifications to the Cauchy are the N relation space's: N, the whole round, π, and the turn as the coordinate: the
+dual vantage's way, the array's toolbar. `two-toolbars.html` sets the two side by side, and only for this comparison.
+That arctan(t)/π + ½ is the Cauchy's weight out to t is classical arithmetic, and not their likeness. The relation
+space is the mathematical space of the relation pair a and b: it comes with them, and is not created, built or gone
+through (R1953, R1684, R1679; Tom: "the k relation space just exists, it does not need to be created"). a and b are a
+relation pair, not points: together they are a mathematical space (R1954). The relation space has no facing, no size
+and no resolution of its own; physical space gives it all three: a facing, which way home looks; a size, the scale the
+thumb is laid at; and a resolution, K. What is built is the arctangent's array of N, from N and the whole round. To
+browse is a person's doing, and no part of a read. Nor does the read take an arctangent.
 
-*Told afresh, or already built* (R1952, its heading and wording put right by R1953; Tom: "with cautchy, the relation
-space continuously rebuilds around the nexus. there is no rebuilding of relational space with arctan, that space has all
-ready been built, you just browse a pre built structure."). This is where the two part. With the Cauchy nothing stands
-ready. A home is all it takes: from it the whole is laid out anew, home to the horizon, its nexus one thumb off and
-coming with it (R1894), the K edges the same numbers from every home. Nothing is brought over from the last home. When
-home moves, every thing's ratio to it changes, none is left as it was, and how any two things stand to each other stays
-(exact). So no thing has an address of its own, only how it stands from here.
+*Told afresh, or already built* (R1952, R1953). This is where the two part. With the Cauchy nothing stands ready. A
+home is all it takes: from it the whole is laid out anew, home to the horizon, its nexus one thumb off and coming with
+it (R1894), the K edges the same numbers from every home. Nothing is brought over from the last home. When home moves,
+every thing's ratio to it changes, none is left as it was, and how any two things stand to each other stays (exact).
+So no thing has an address of its own, only how it stands from here.
 
 With the arctangent the structure is there before anyone looks. Every item has its turn, given out once from N and the
 whole round, and a tap only brings another part of it under the middle of the bar. No item's number changes, and there
@@ -2705,68 +2679,61 @@ homes. The relation space is not made or changed by it: it is every way a and b 
 reads nothing is laid out (R1620). And classical arithmetic gets the same ratios from a table of turns by taking one
 from another, so this is a difference in what is needed and what is kept, and not in a number (`runs/rebuilt/check.py`).
 
-*The buttons' heights* (R1941; Tom: "in our toolbars, the button widths are the same, and around 40 buttons, the fish
-eye distortion is to small to notice."; "to be accurate, the toolbar buttons would need to vary in height not width.
-but we clip the buttons height to equal it's width, but this is just a physical space concern."; asked whether to rule
-and record it with the figure: "rule and record, add the figure"). The read's boxes are all one width and differ in
-height: each holds 1/K of the weight, and drawn as tall as the span of slopes it holds, home's the unit, it grows
-nearly as 1 + t², t the slope at its middle (`runs/button-heights/check.py`, checked against the page's own edges). On
-a bar of 41 the button next to home is 1.006 as tall as home's, the one half way out 1.9, the one three quarters out
-6.0 and the last before the end 85; the end buttons hold everything out to the horizon and have no top. A toolbar that
-draws them square has clipped them. The clipping is physical space's, the write's display, and it hides the swelling:
-next to home it is too small to notice from a few dozen buttons on, and toward the horizon no count makes it small
-(R1870). `two-toolbars.html` draws the same buttons unclipped under the bar. These boxes are equal in the read's
-weight, each 1/K of it; the box figures of "Relation space is the read, physical space the write" are for boxes equal
-in the ratio, a different layout. Never say the clipped buttons are the read.
+*The buttons' heights* (R1941; Tom: "to be accurate, the toolbar buttons would need to vary in height not width. but
+we clip the buttons height to equal it's width, but this is just a physical space concern."). The read's boxes are all
+one width and differ in height: each holds 1/K of the weight, and drawn as tall as the span of slopes it holds, home's
+the unit, it grows nearly as 1 + t², t the slope at its middle (`runs/button-heights/check.py`, checked against the
+page's own edges). On a bar of 41 the button next to home is 1.006 as tall as home's, the one half way out 1.9, the
+one three quarters out 6.0 and the last before the end 85; the end buttons hold everything out to the horizon and have
+no top. A toolbar that draws them square has clipped them. The clipping is physical space's, the write's display, and
+it hides the swelling: next to home it is too small to notice from a few dozen buttons on, and toward the horizon no
+count makes it small (R1870). `two-toolbars.html` draws the same buttons unclipped under the bar. These boxes are
+equal in the read's weight, each 1/K of it; the box figures of "Relation space is the read, physical space the write"
+are for boxes equal in the ratio, a different layout. The clipped buttons are not the read.
 
-*The toolbar as a picture of the cycle* (R1942; Tom: "the hypothesis is that our tool bar is a metaphor for the read
-write cycle. notice that the height is allowed to grow to match the relation space curve, but the width is fixed. the
-distortion is because discreteness is fixed at K and N grows the width, but our width is clamped at discrete k."; asked
-whether to rule and record: "rule and record"). The two bars carry one curve, 1 + t², in different places. The array's
-buttons keep one height, and their spacing grows as 1 + t² toward the bar's ends. The bar cuts at t = πK/2N, so the
-curve shows in the widths only as far as N puts the ends: 3.2 times the middle at N = 22 and 21 buttons, and past seeing
-by N = 1,000. The relation space's buttons are clamped at one width, 1/K of the bar, so the curve goes into their
-heights. Nothing is cut, and they grow out to the horizon. The height is the read, holding the curve as it is. The
-clamped width is the write's discreteness, physical space's setting, the same at every place (R1939). The distortion is
-the clamp's: K boxes of one width laid on a curve that does not have one width. Turning K finer narrows the clamp, and
-no K takes the curve out of the heights. A picture, an aid and never the thing (R1672). It shows one act, the read and
-the write's discreteness, and not the cycle's moves: where home goes after the write, and what the next read's places
-are. Never say a read has or needs N, nor that the toolbar is the cycle.
+*The toolbar as a picture of the cycle* (R1942; Tom: "the distortion is because discreteness is fixed at K and N grows
+the width, but our width is clamped at discrete k."). The two bars carry one curve, 1 + t², in different places. The
+array's buttons keep one height, and their spacing grows as 1 + t² toward the bar's ends. The bar cuts at t = πK/2N,
+so the curve shows in the widths only as far as N puts the ends: 3.2 times the middle at N = 22 and 21 buttons, and
+past seeing by N = 1,000. The relation space's buttons are clamped at one width, 1/K of the bar, so the curve goes
+into their heights. Nothing is cut, and they grow out to the horizon. The height is the read, holding the curve as it
+is. The clamped width is the write's discreteness, physical space's setting, the same at every place (R1939). The
+distortion is the clamp's: K boxes of one width laid on a curve that does not have one width. Turning K finer narrows
+the clamp, and no K takes the curve out of the heights. A picture, an aid and never the thing (R1672). It shows one
+act, the read and the write's discreteness, and not the cycle's moves: where home goes after the write, and what the
+next read's places are. The N is the array's, and no read has or needs one.
 
-*The toolbar's moves* (R1943; Tom, asked whether to picture the cycle's moves: "yes, picture the moves"; asked whether
-to rule and record it and build the panel: "rule and record, build the panel"). The bar also pictures the write's three
-ways (R1896), with its count clamped at K by the screen, on a bar of even buttons with home at the middle edge, as the
-paper's home is (`two-toolbars.html`, its third panel; `runs/toolbar-moves/check.py`, 2,000 still things drawn from the
-Cauchy). A tap that sends the focus to the kept button's middle, and lays the bar again at the same scale, is the move
-with K held: a still thing stops being told after a few reads, 0.00 bits a read from the tenth on at every count from 4
-to 40 (R1836). The same tap, with the next bar laid so the buttons next to home are as wide as the step just taken, is
-the first page's write. The count stays clamped, and the bar narrows by what each button holds, which stands in for K
-only near home. A still thing is then told one bit a read at every count, 0.98 to 1.02: with the count clamped, more
-buttons buy nothing per read (R1898). Its second read can be coarser than its first, by places as wide as a long first
-step, the more so the more buttons. Opening a stacked button, so its items are laid over the whole bar, is the handover:
-log₂ K bits a read (4.45 at 22), by a stretch that is put in. The moves need home at an edge: on a bar with a button
-centred at home, a thing in that button gives a step of nothing. On the same panel a thing can wander instead (Tom:
-"yes, add a moving thing"; "yes, add the sentence"): the first page's write follows it, the scale held stays at a level
-its own scale sets, and the handover loses it, as R1854, R1857 and R1845 have it; the figures
-(`runs/toolbar-moves/check.py`) are distances, not the quantization loss. A picture, never the thing (R1672). Never say
-a toolbar reads, nor that the scale is K.
+*The toolbar's moves* (R1943). The bar also pictures the write's three ways (R1896), with its count clamped at K by
+the screen, on a bar of even buttons with home at the middle edge, as the paper's home is (`two-toolbars.html`, its
+third panel; `runs/toolbar-moves/check.py`, 2,000 still things drawn from the Cauchy). A tap that sends the focus to
+the kept button's middle, and lays the bar again at the same scale, is the move with K held: a still thing stops being
+told after a few reads, 0.00 bits a read from the tenth on at every count from 4 to 40 (R1836). The same tap, with the
+next bar laid so the buttons next to home are as wide as the step just taken, is the first page's write. The count
+stays clamped, and the bar narrows by what each button holds, which stands in for K only near home. A still thing is
+then told one bit a read at every count, 0.98 to 1.02: with the count clamped, more buttons buy nothing per read
+(R1898). Its second read can be coarser than its first, by places as wide as a long first step, the more so the more
+buttons. Opening a stacked button, so its items are laid over the whole bar, is the handover: log₂ K bits a read (4.45
+at 22), by a stretch that is put in. The moves need home at an edge: on a bar with a button centred at home, a thing
+in that button gives a step of nothing. On the same panel a thing can wander instead: the first page's write follows
+it, the scale held stays at a level its own scale sets, and the handover loses it, as R1854, R1857 and R1845 have it;
+the figures (`runs/toolbar-moves/check.py`) are distances, not the quantization loss. A picture, never the thing
+(R1672). A toolbar does not read, and its scale is not K.
 
-*Where the toolbar picture breaks* (R1944; Tom: "knowing where the tool bar metaphor breaks down will be useful"; asked
-whether to rule and record it and fix the page: "rule and record, fix the page"). It holds for one act, the read in the
-heights and the write's discreteness in the clamped width (R1942), and for the write's three ways on a still thing
-(R1943). It broke in nine places. Two were the page's, and are taken out of it: it tied the scale to K, at 1/tan(π/K)
-items a thumb, where R1939 keeps the thumb's value and K apart, and its home was a button and not an edge. The page now
-sets the thumb on its own, 1 to 128 items, and lays an even bar with home at the middle edge, as the paper's home is; no
-item stands at home, and the button just past it holds the focus. On 40 even buttons the heights of "The buttons'
-heights" are 1.013 next to home's two and 81 the last before the end (`runs/button-heights/check.py`). One is the page's
-and stays: its list is counted, from 0, where what the read reads is continuous and has no N (R1843). Six are any
-toolbar's. The bar cuts the ring at the horizon, its two end buttons apart where the read's meet. `two-toolbars.html`
-bends its bar until the two end buttons meet, across from home (Tom: "yes, show the ends meeting"; "yes, add the
-sentence"); the bending is the drawing's, never the relation space's (R1711, R1731), the list's items are left off it,
-and a straight toolbar still cuts the ring. Its K is handed by the screen, never found (R1875). A tap is a choice, where
-nothing picks the place kept (R1701). The bar moves and its reads take time, where a read is one act and nothing in the
-relation space moves (R1644). It shows one pair, never a third member or reads crossing (R1844). Its handover has ends
-and no horizon. Say which part a figure from the toolbar rests on. Never take one of these for the read's.
+*Where the toolbar picture breaks* (R1944). It holds for one act, the read in the heights and the write's discreteness
+in the clamped width (R1942), and for the write's three ways on a still thing (R1943). The page sets the thumb on its
+own, 1 to 128 items, since the thumb's value and K are kept apart (R1939), and lays an even bar with home at the
+middle edge, as the paper's home is; no item stands at home, and the button just past it holds the focus. On 40 even
+buttons the heights of "The buttons' heights" are 1.013 next to home's two and 81 the last before the end
+(`runs/button-heights/check.py`). The picture breaks in seven places. One is this page's: its list is counted, from 0,
+where what the read reads is continuous and has no N (R1843). Six are any toolbar's. The bar cuts the ring at the
+horizon, its two end buttons apart where the read's meet. `two-toolbars.html` bends its bar until the two end buttons
+meet, across from home; the bending is the drawing's, never the relation space's (R1711, R1731), the list's items are
+left off it, and a straight toolbar still cuts the ring. Its K is handed by the screen, never found (R1875). A tap is
+a choice, where nothing picks the place kept (R1701). The bar moves and its reads take time, where a read is one act
+and nothing in the relation space moves (R1644). It shows one pair, never a third member or reads crossing (R1844).
+Its handover has ends and no horizon. None of the seven is the read's, so a figure from the toolbar has to say which
+part it rests on. A toolbar that ties its scale to K, at 1/tan(π/K) items a thumb, or has a button for its home,
+breaks in those two ways as well.
 
 *The loss in an aggregate.* Composed, lumped parts carry their errors with them, and the errors add: m lumped parts
 composed carry m times one part's loss (to 1% at K = 16 and 64, m to 64; `runs/which-k/aggregate.py`). So an aggregate
@@ -2942,35 +2909,35 @@ a word is not a spread, since a ring with no whole count is uneven too where few
 irregular with nothing shaking it. Known physics again, and no evidence for the stage.
 
 *If a thing is written in levels* (R1809). If a thing is written in levels, each level's kept values composed into the
-next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last write
-held by reading the thing again about the kept slot's middle, one bit finer than it wrote: the leftover lies in a slot
-by home exactly when the write held (exact; `runs/written-levels/leftover.py`). At the write's own K it cannot tell, and
-a cycle that reads only changes never can. Second, moving its K by that count alone, a step finer after a miss and a
-fraction of a step coarser after a hold, it finds the K its writes need: the parts' K about 1.2√m times the whole's with
-a fifth missed, about 2.4√m with a tenth (`runs/cfk/cfk.py`). The √m is the loss in an aggregate's, and the constant is
-the criterion's. Third, nested, K flows up and the criterion flows down. The parts' K bounds every level above them: no
-criterion holds a whole that the parts could not hold written flat (K₁ below 1.15√(m₁m₂)·K₃). Only the whole's criterion
-is put in, and each level below finds its own from the count of the level above (`runs/cfk/cfk2.py`), the criterion
-handed down being the whole setting its middles' K. In a nest of cycles of any depth, the whole's share put in, one
-criterion moved by the whole's own count holds the whole at that share; it is the one the composition gives, set by the
-share and the number of levels alone, and a nest so held needs its parts finer than scaling every level by one factor
-(`nested-levels.html`, `runs/fkp/check.mjs`). A shock that knocks every level coarse is undone top first, each level a
-steady time after the one above, where each finds its own limit; held by one criterion from the whole's count, the
-criterion carries the shock: pushed low while the whole misses, it lets the parts climb past where they settled, and
-they come back two to four times as late (`runs/shn/shn.py`). The whole's criterion can be the whole's own quantization
-loss, so that no number is chosen: the nest then holds its whole at the loss at K₃ (`runs/cfk/cfk3.py`), and the parts'
-K a whole needs grows as the cube of the whole's K, K₁ > 0.230 √(m₁m₂) K₃/loss(K₃); below that the whole misses at its
-parts' own lumping, about 0.230 √(m₁m₂) K₃/K₁ (`runs/cfk/cfk4.py`). That a write may miss as often as its read misses of
-the whole is a premise with no number in it. One count cannot set both the whole's K and its middles' criterion: handed
-by the count, the nest rests where its start leaves it (`runs/cfk/cfk5.py`, `cfk6.py`). Taking at each level the loss of
-the level above as its criterion determines the nest with no number chosen, the whole's K the fifth root of the parts'
-over two written levels and the eleventh over three (`runs/cfk/cfk6.py`, `cfk7.py`). The √m needs the writes' errors
-independent, not the parts: parts alike to within a slot write the same error, and K must then grow as m. Whether a
-thing's parts are so is physical space's. That a cycle settles at the coarsest K that holds is its rule's, an economy
-put in. Whether things are written in levels at all is not said here; it is held, not ruled (R1809), and how things
-aggregate stays open (R1671). The pieces are classical: the lumping variance (Bennett 1948; Widrow 1956), the up-down
-staircase (Levitt 1971; Robbins and Monro 1951), and an error budget, the levels' lumpings adding in quadrature. The
-assembly is not searched.
+next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last
+write held by reading the thing again about the kept slot's middle, one bit finer than it wrote: the leftover lies in
+a slot by home exactly when the write held (exact; `runs/written-levels/leftover.py`). At the write's own K it cannot
+tell, and a cycle that reads only changes never can. Second, moving its K by that count alone, a step finer after a
+miss and a fraction of a step coarser after a hold, it finds the K its writes need: the parts' K about 1.2√m times the
+whole's with a fifth missed, about 2.4√m with a tenth (`runs/cfk/cfk.py`). The √m is the loss in an aggregate's, and
+the constant is the criterion's. Third, nested, K flows up and the criterion flows down. The parts' K bounds every
+level above them: no criterion holds a whole that the parts could not hold written flat (K₁ below 1.15√(m₁m₂)·K₃).
+Only the whole's criterion is put in, and each level below finds its own from the count of the level above
+(`runs/cfk/cfk2.py`), the criterion handed down being the whole setting its middles' K. In a nest of cycles of any
+depth, the whole's share put in, one criterion moved by the whole's own count holds the whole at that share; it is the
+one the composition gives, set by the share and the number of levels alone, and a nest so held needs its parts finer
+than scaling every level by one factor (`nested-levels.html`, `runs/fkp/check.mjs`). A shock that knocks every level
+coarse is undone top first, each level a steady time after the one above, where each finds its own limit; held by one
+criterion from the whole's count, the criterion carries the shock: pushed low while the whole misses, it lets the
+parts climb past where they settled, and they come back two to four times as late (`runs/shn/shn.py`). The whole's
+criterion can be the whole's own quantization loss, so that no number is chosen: the nest then holds its whole at the
+loss at K₃ (`runs/cfk/cfk3.py`), and the parts' K a whole needs grows as the cube of the whole's K, K₁ > 0.230 √(m₁m₂)
+K₃/loss(K₃); below that the whole misses at its parts' own lumping, about 0.230 √(m₁m₂) K₃/K₁ (`runs/cfk/cfk4.py`).
+That a write may miss as often as its read misses of the whole is a premise with no number in it. One count cannot set
+both the whole's K and its middles' criterion: handed by the count, the nest rests where its start leaves it
+(`runs/cfk/cfk5.py`, `cfk6.py`). Taking at each level the loss of the level above as its criterion determines the nest
+with no number chosen, the whole's K the fifth root of the parts' over two written levels and the eleventh over three
+(`runs/cfk/cfk6.py`, `cfk7.py`). The √m needs the writes' errors independent, not the parts: parts alike to within a
+slot write the same error, and K must then grow as m. Whether a thing's parts are so is physical space's. That a cycle
+settles at the coarsest K that holds is its rule's, an economy put in. Whether things are written in levels at all is
+not said here; it is held and not shown (R1809), and how things aggregate stays open (R1671). The pieces are
+classical: the lumping variance (Bennett 1948; Widrow 1956), the up-down staircase (Levitt 1971; Robbins and Monro
+1951), and an error budget, the levels' lumpings adding in quadrature. The assembly is not searched.
 
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
 whose parts sum to no single direction (§13), or give one collective face. How they aggregate is physical space's and
