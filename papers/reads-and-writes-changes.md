@@ -2789,6 +2789,11 @@ stand on their own lines again. C4.56 and C4.60 reworded. No new ruling; the fir
 mended just before). Part III's opening has the primes as arithmetic and "no physics", as §15b does, and §3's last line
 has a look half of a write and as fine as that write. No ruling, no claim changed; the first page is as it was.*
 
+*29 December 2026: §2's line on where π enters (Tom: "yes, reword the π line in section 2"). It said that the total is
+the only place, and §1 that π comes with the declaration B = A. It now says that the total is what brings π in, and that
+declaring B = A is one way to have a total, summing the weight along the chord another, which declares no length. No new
+ruling, no number changed; the first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

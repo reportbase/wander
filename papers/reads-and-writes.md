@@ -721,14 +721,17 @@ classical (`runs/no-mean/check.py`). `spinner.html` shows it, with a spinner one
 
 is a proper integral: both ends are reached, a = 0 is an ordinary end of the chord, and no infinity is declared. Its
 value is the one number that does not depend on the chart, 1.5707963…, which the angle's chart names π/2. Writing the
-decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call, and that is where
-π enters a relation space, and the only place (R1633, R1639). The π in a read's quantization loss is this one, a place
-being the total over K. The read's own operations, the density, its ratios, the nexus and the composition of ratios
-("Where the weight comes from", below), stay rational. The total has two routes and one number: integrated on the chord,
-each point a fraction, float64 rounding is reached at 20 Gauss–Legendre points (12 when split at the nexus), exact
-Simpson error falling as m⁻⁶; by the round trip through a hemisphere's arc it is still off by 1.4 parts in a hundred at
-40 points, falling about as 1/n (SWD run 1). The result does not change, only the route. A pair's relation space, whole,
-totals this one number, whatever the two things are and whatever it points at (R1728).
+decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call. So it is the
+total that brings π in, and nothing else does (R1633, R1639). Declaring B = A is one way to have a total: the 1 is then
+a length, and π/2 is the length of the quarter arc (§1, "π, the sum of the weights"; R1960, R1962). Summing the weight
+along the chord, as here, is another, and declares no length. Either way the summing is physical space's and never the
+read's (R1957). The π in a read's quantization loss is this one, a place being the total over K. The read's own
+operations, the density, its ratios, the nexus and the composition of ratios ("Where the weight comes from", below),
+stay rational. The total has two routes and one number: integrated on the chord, each point a fraction, float64 rounding
+is reached at 20 Gauss–Legendre points (12 when split at the nexus), exact Simpson error falling as m⁻⁶; by the round
+trip through a hemisphere's arc it is still off by 1.4 parts in a hundred at 40 points, falling about as 1/n (SWD run
+1). The result does not change, only the route. A pair's relation space, whole, totals this one number, whatever the two
+things are and whatever it points at (R1728).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s, which is the log-odds of b's share, it is the hyperbolic secant, greatest at the nexus, and Jeffreys's prior,
