@@ -24,3 +24,18 @@ cloth goes into a cup as into any hole, as in the game.
 4. Beside the old hook at a fine tick, dropped or not agrees in 98 putts of 100 at least.
 5. Putts on a slope among posts all end: none frozen, none given to the tick, none left lying over the cup.
 6. The same putts on a table four times as large are bit for bit the same.
+
+### What came out
+
+`runs/cup/cup.txt`. All six held.
+
+1. 265 shots of 265 bit for bit.
+2. 8,000 balls, none wrong, 120 of them within 1 in 100 of the edge between dropping and not. The moment of dropping is within 4·10⁻¹² of the fall. The going on was asked of where the ball is in the frames after, to 1.3·10⁻⁷ R,
+   which is as fine as the frames are kept; a first script asked it of where 74 balls stopped, to 2·10⁻¹⁵ of the speed. That script also called 48 balls wrong that had rolled over, come back off a cushion
+   and dropped then; the check now asks of the first crossing by its moment.
+3. By three seeds, 1.1 to 1.7·10⁻² R at the tick, and 1.5 to 2.1·10⁻³ at one 8 times as fine, about half at each doubling.
+4. 890 of 900 (298, 297 and 295 of 300). In 9 of the 10 only the events drop the ball: the cloth slows it over the cup, and the hook judged by the speed it came with.
+5. 900 of 900 end: 258 dropped, 279 rolled over and did not drop, none frozen, stepped or left lying over the cup.
+6. 900 of 900 bit for bit.
+
+A ball at rest over the cup drops, by events and by the tick. Limits: while it is over the cup a ball goes on as on the cloth, its height untold; two balls over one cup do not know of each other but as they always do.
