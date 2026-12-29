@@ -1023,6 +1023,14 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`ball-under-cups.html`, a ball under cups (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section
+70; §5's "How many places to a side" (C5.94). The first page's write with J cups to each side of home and the next cups
+F times as wide as its step; a ball past the end cup is taken as under it. The table, the ball to drag; the last forty
+reads; how far off home is and how wide the cups are, by halvings; and J of 1 to 8 by fifteen widths, each run on 60
+balls of 400 moves. `?cups=` 1 to 8; `?wide=` 0.125 to 1.875; `?ball=still`; `?go=0`. `window.__cups` (`state`, `find`,
+`next`, `follow`, `once`, `again`, `cells`, `FIRST`). `runs/side-by-side/check.py` is the paper's own run. No text on
+it.
+
 *`sticky-compass.html`, a compass that sticks (29 Dec 2026, Tom, offered a sticky compass needle for this passage:
 "Build compass demo").* `plans/claim-demos.md`, section 69; §15a's "A home that is drawn" (C5.25, R1833). A needle drawn
 to a magnet by a push that goes as ab/(a² + b²), its pivot free or sticking by a hold that leaves 4 or 16 like places

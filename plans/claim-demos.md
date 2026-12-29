@@ -78,6 +78,7 @@ concepts of the papers."):
 | Read always toward one place across, the acts never place a direction; toward two in turn they do, each act with all of K (§10, C10.5, R1780, R1783) | `find-star.html` | yes: along only; up only; which was asked when lost |
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
 | A pull alike at any distance tells the side and not how far, and a body that loses a share of its speed at each passage closes in on what pulls it, at rest or going on evenly (§15a, C5.54, R1865) | `folded-card.html` | yes: no felt in the fold; a round bowl |
+| To follow a thing that moves, the longest step, by the part of it the next places are made, has to come to more than one place: the place next door is not enough (§5, C5.94) | `ball-under-cups.html` | yes: one cup to a side; two, by ⅝ of the step |
 | A home drawn to the thing closes in by one factor in each equal wait, and a hold stops it short in one of 2K places (§15a, C5.25, R1833) | `sticky-compass.html` | yes: nothing to slow it; the hold taken away, or put under the knocks |
 | One place of the K can be kept with a jump, once, by a ball set just on a ridge and pushed toward the thing (§15a, C5.29, R1835) | `on-a-hilltop.html` | yes: set down a little off the top; knocked |
 | An ideal stream that forks pictures the whole cycle: the kept half is the next whole (§15a, C5.30, R1835) | `leaf-stream.html` | yes: the water stirred; uneven forks told as even |
@@ -1761,3 +1762,43 @@ Knocked about in oil for 24 seconds, over ten runs of knocks and twenty starts, 
 one that sticks a little in 0.30, and the one that sticks a lot in 0.945. The magnet and the needle dragged by mouse, a
 touch, the keys, every button, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with no errors and
 nothing off the side. `npm test` was not run, nor a real phone.
+
+## 70. A ball under cups (`ball-under-cups.html`)
+
+29 December. Tom: "build the next demo". The passage is §5's "How many places to a side" (C5.94), added the same day
+from essay 74.
+
+**What it shows.** A ball rolls about on a table, and a mark goes after it. Cups are set down to each side of the mark.
+The cup the ball is under is kept, the mark goes to its middle, and the next cups are as wide as the step it took. That
+is the first page's write. A ball far off is under a far cup, so the step is long and the next cups are wide, and when
+the ball keeps near they come down small.
+
+**What is taken away, first.** All the cups but the two next to the mark. The step is then half a cup, so every row is
+half as wide as the last, whatever the ball does. The mark can go no farther in all than one of the first cups. Drag the
+ball away and it is lost, and the cups are soon too small to see.
+
+**What is taken away, second.** Some of the width. By ⅝ of the step, a new sand ripple's part of a stroke (§15a), two
+cups to a side make at best a cup 0.94 as wide as the last, and the ball is lost; three will do. By half of it two are
+too few as well.
+
+**A ball that holds still.** One cup to a side is enough, if the ball is within reach. The mark comes nearer by halves.
+So what the far cups are for is moves.
+
+**Every case at once.** One to eight cups to a side, by fifteen widths from an eighth of the step to fifteen eighths,
+each run on 60 balls of 400 moves. Violet is lost. The black line is where the longest step makes cups just as wide as
+the last. No width drawn there saves one cup to a side.
+
+**What it does not show.** That anything in the world sets out its places so. How it is known which cup the ball is
+under is put in. That a K of 2 cannot follow at all: what is shown is that it cannot by this rule, the next places a
+fixed part of the step under twice it (§5 has other rules, with the step grown by a share). A number of cups to pick:
+more is closer, and none is best. That the ball is lost for good on the page: its table has two ends, and it may roll
+back over the mark, which then stays there no better than before. Near the line a ball is followed only loosely, as the
+pale green says.
+
+**Checked.** In the page's own code: all 120 cases fall on the side of the line that (J − ½)F says. The mark is off by
+0.76 of a move's spread after a read with two cups to a side, 0.45 with three and 0.33 with eight, by the step; and 0.85
+with three by ⅝. The paper's longer run has 0.78, 0.45, 0.33 and 0.85. Always at the end cup, the mark goes 1.0 of the
+first cups in all with one to a side, and 6.0 with two by half the step, as the formula says. The ball dragged by mouse
+and followed, dragged with one cup and lost, a touch, the keys, the last figure, every button, reduced motion, light and
+dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run, nor a real
+phone.

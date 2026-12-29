@@ -2934,6 +2934,9 @@ write). It said that the ring's places and the crystal's are wider than home's s
 act (R1862). What those two miss is that home goes to the kept place's end and not its middle, and that a thing at
 rest brings no read. The second question now asks for the middle (C5.93). Search: `plans/moving-write.md`.*
 
+*29 December 2026, the same day: `ball-under-cups.html` for §5's "How many places to a side", C5.94 (Tom: "build the
+next demo"). The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
