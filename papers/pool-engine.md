@@ -209,6 +209,10 @@ A large heap is slow to work out: mostly a second or two, and once in 80 half a 
 **A post.** A ball that nothing moves is a ball whose share of every push and every rub is nothing: the other ball's mass over its own
 is 0. The laws are the same, and a post is met at its moment like any ball (FXB run 1).
 
+**A cup.** A pocket takes a ball at any speed; a golf cup does not. A ball whose centre comes over a cup begins to fall. If it is still over it when it has fallen its own radius, √(2r/G) later, it
+drops; if it leaves first, it meets the far rim, which takes part of its going outward and none of its going round. Coming over, falling far enough and leaving are three more moments, each a root, and nothing has to be
+foretold (CUP run 1; the simplest form of Holmes 1991).
+
 Steps are still used for crowds of more than 40 balls, and for a few games' own rules.
 
 ## 9. An engine that keeps relations only

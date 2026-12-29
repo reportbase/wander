@@ -1,3 +1,8 @@
+*`plans/cup-plan.md`, `runs/cup/` (29 Dec 2026; Tom: "yes", to pool golf's cup by events).* A table's spec may give its
+plain holes a `cup: { r, drop, lip }` in `pool-engine.js`: a ball over it falls, and drops if still over it after
+√(2·drop·r/G), or else meets the far rim (`fallOf`, `lipOut`, `cupTick`), by events and by the tick. `cup.mjs`: six
+predictions held.
+
 *`plans/fxb-plan.md`, `runs/fxb/` (29 Dec 2026; Tom: "yes", to fixed balls by events).* A ball marked `fixed` is a post in
 `pool-engine.js`, by events and by the tick: its share of every push and rub is nothing (`massOf`, `lightOf`), where the
 tick's rub used to set it going. `posts.mjs`: seven predictions held; a stall it showed in heaps on a slope, there since TLT

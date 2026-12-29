@@ -1,0 +1,14 @@
+$ level (the engine before the change), one 7/8, tick 7/8/9, hook 7/8/9, slope 7/8/9, rest
+1. a table with no cup, bit for bit as before: 265 of 265
+2. 4000 balls rolled at a cup (seed 7): dropped 2062, rolled over 1938, within 1 in 100 of the edge between 57; wrong 0; the moment it drops off by at most 1.3e-12 of its fall; where 1938 are in the frames after they leave, off by at most 1.3e-7 R (the frames hold single precision); came back off a cushion and dropped then 48
+2. 4000 balls rolled at a cup (seed 8): dropped 2003, rolled over 1997, within 1 in 100 of the edge between 63; wrong 0; the moment it drops off by at most 3.4e-12 of its fall; where 1997 are in the frames after they leave, off by at most 1.3e-7 R (the frames hold single precision); came back off a cushion and dropped then 47
+3. 60 putts that rolled over the cup (seed 7), 10 frames after: the tick from the events, R, middle: 1 times as fine 1.7e-2 (dropped instead 0), 2 times as fine 8.4e-3 (dropped instead 0), 4 times as fine 4.0e-3 (dropped instead 0), 8 times as fine 1.9e-3 (dropped instead 0)
+3. 60 putts that rolled over the cup (seed 8), 10 frames after: the tick from the events, R, middle: 1 times as fine 1.1e-2 (dropped instead 0), 2 times as fine 5.6e-3 (dropped instead 0), 4 times as fine 2.9e-3 (dropped instead 0), 8 times as fine 1.5e-3 (dropped instead 0)
+3. 60 putts that rolled over the cup (seed 9), 10 frames after: the tick from the events, R, middle: 1 times as fine 1.5e-2 (dropped instead 0), 2 times as fine 8.0e-3 (dropped instead 0), 4 times as fine 3.6e-3 (dropped instead 0), 8 times as fine 2.1e-3 (dropped instead 0)
+4. 300 putts that came over the cup (seed 7), beside the old hook at a tick 8 times as fine: dropped or not the same in 298; only the events drop it 2, only the hook 0
+4. 300 putts that came over the cup (seed 8), beside the old hook at a tick 8 times as fine: dropped or not the same in 297; only the events drop it 3, only the hook 0
+4. 300 putts that came over the cup (seed 9), beside the old hook at a tick 8 times as fine: dropped or not the same in 295; only the events drop it 4, only the hook 1
+5. 300 putts on slopes among 6 posts (seed 7): dropped 93, rolled over 87, frozen 0, given to the tick 0, left lying over the cup 0; events at most 945; ms a putt 5.8. 6. on a table four times as large the same bit for bit 300
+5. 300 putts on slopes among 6 posts (seed 8): dropped 82, rolled over 95, frozen 0, given to the tick 0, left lying over the cup 0; events at most 1628; ms a putt 5.6. 6. on a table four times as large the same bit for bit 300
+5. 300 putts on slopes among 6 posts (seed 9): dropped 83, rolled over 97, frozen 0, given to the tick 0, left lying over the cup 0; events at most 1382; ms a putt 5.3. 6. on a table four times as large the same bit for bit 300
+A ball set down at rest over the cup drops: events ball 1 at 0.0764; the tick ball 1 at 0.0833; its fall 0.0764

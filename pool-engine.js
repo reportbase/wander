@@ -127,7 +127,7 @@ function buildTable() {
                //   squeezed into a corner gets past one; and plain round holes (a ball drops when its centre is within POCK of one)
         RAIL_SEGS.push({ p: [-X0, -Z0], q: [X0, -Z0], o: [0, -1], whole: true }, { p: [-X0, Z0], q: [X0, Z0], o: [0, 1], whole: true },
                        { p: [-X0, -Z0], q: [-X0, Z0], o: [-1, 0], whole: true }, { p: [X0, -Z0], q: [X0, Z0], o: [1, 0], whole: true });
-        if (Array.isArray(TABLE.pockets)) TABLE.pockets.forEach((p, k) => { POCKETS.push([p[0], p[1]]); HOLES.push({ c: [p[0], p[1]], r: POCK, name: k }); });
+        if (Array.isArray(TABLE.pockets)) TABLE.pockets.forEach((p, k) => { POCKETS.push([p[0], p[1]]); HOLES.push({ c: [p[0], p[1]], r: POCK, name: k, ...(TABLE.cup || {}) }); });
     }
     CUSH_ALL = RAIL_SEGS.concat(NOSES);
     CUSH_BOX = [X0, Z0];   // every rail, facing and nose lies on or outside this box's edge (the noses tangent to it from outside)
@@ -344,6 +344,22 @@ function cloth(b, h) {
 // held on its rail: only its motion along the rail kept, and it put back on the rail's line (rp: its place across the rail)
 function railOn(b) { const t = b.rail, s = b.vx * t[0] + b.vz * t[1], q = b.z * t[0] - b.x * t[1];
     b.vx = s * t[0]; b.vz = s * t[1]; b.x -= (b.rp - q) * t[1]; b.z += (b.rp - q) * t[0]; b.y = 0; b.vy = 0; }
+/* A CUP (29 Dec 2026, CUP, plans/cup-plan.md; games' pool golf, Tom, 12 Dec: "if the ball is going to fast it should no fall in the hole."). A plain hole
+   of a table whose spec has `cup: { r, drop, lip }`: r its radius (a length of the game's), drop and lip ratios. A ball on the cloth whose centre comes over it falls: still over it when it
+   has fallen `drop` of its radius, `fallOf` later, it has dropped; leaving first it meets the far rim (`lipOut`): its going into the rim cut to `lip`, its going along
+   it kept, and it rolls on. While over it a ball goes on as on the cloth. A ball off the cloth goes in as into any hole. */
+const fallOf = (b, hl) => Math.sqrt(2 * hl.drop * b.r / G);
+function lipOut(b, hl) { const ex = b.x - hl.c[0], ez = b.z - hl.c[1], d = Math.sqrt(ex * ex + ez * ez), nx = ex / d, nz = ez / d, vn = b.vx * nx + b.vz * nz;
+    if (vn > 0) { b.vx -= (1 - hl.lip) * vn * nx; b.vz -= (1 - hl.lip) * vn * nz; b.wx = b.vz / b.r; b.wz = -b.vx / b.r; } }
+// the tick's: a ball at the tick's end, the moment it crossed the edge had by going back along its line; true when it has dropped (b.over: how long it has been over it)
+function cupTick(b, hl, h) {
+    const ex = b.x - hl.c[0], ez = b.z - hl.c[1], q = ex * ex + ez * ez - hl.r * hl.r, vv = b.vx * b.vx + b.vz * b.vz, ev = ex * b.vx + ez * b.vz, was = b.over !== undefined;
+    if (q >= 0 && !was) return false;
+    const root = Math.sqrt(Math.max(0, ev * ev - vv * q)), back = !(vv > 0) ? 0 : Math.min(h, Math.max(0, (ev + (q < 0 ? root : -root)) / vv));   // so long ago: it came in, or it went out
+    if (q < 0) { b.over = was ? b.over + h : back; if (b.over < fallOf(b, hl)) return false; delete b.over; return true; }
+    const T = b.over + h - back; delete b.over; if (T >= fallOf(b, hl)) return true;
+    b.x -= b.vx * back; b.z -= b.vz * back; lipOut(b, hl); b.x += b.vx * back; b.z += b.vz * back; return false;
+}
 function own(B, h, onSink, onRail) {
     for (const b of B) {
         if (b.sunk) continue;
@@ -357,6 +373,7 @@ function own(B, h, onSink, onRail) {
         if (b.rail) railOn(b);
         if (b.y < 0.3 * b.r) for (let k = 0; k < HOLES.length; k++) {
             const p = HOLES[k].c, ex = b.x - p[0], ez = b.z - p[1], rp = HOLES[k].r;
+            if (HOLES[k].drop && !airborne(b)) { if (!cupTick(b, HOLES[k], h)) continue; b.sunk = true; b.vx = b.vz = b.wx = b.wy = b.wz = 0; onSink && onSink(b, HOLES[k].name); break; }
             if (rp * rp > ex * ex + ez * ez) { b.sunk = true; b.vx = b.vz = b.wx = b.wy = b.wz = 0; onSink && onSink(b, HOLES[k].name); break; }   // over the hole: its centre within the hole's radius, squared
         }
         if (b.sunk) continue;
@@ -720,13 +737,15 @@ function simulateEvents(B0, ang, power, w, vy) {
     // when a pair already touching is next met: now if it closes faster than least, or when it comes back so, or when it has sunk by RATIO.sink more (of a way whose square, or itself, is unit)
     const least = -slowest(), later = (c, lim, unit, tm) => { if (c[1] < lim) return 0; const down = c => rootsIn(c, 0, tm, TU).find(r => pev(pder(c), r) < 0), from = d => [d, ...c.slice(1)], back = down(from(0));   // told from where it is: one sunk by a rounding never comes back to touching
         return back !== undefined && pev(pder(c), back) < lim ? back : down(from(RATIO.sink * unit)); };
+    const over = new Map();   // the balls over a cup: which, and when each will have fallen far enough (A CUP)
     let since = null;
     while (t < tEnd && events < EV_MAX) {
         if (sloped()) for (const b of B) if (!b.sunk && !airborne(b) && Math.hypot(b.vx, b.vz) <= EPS && Math.hypot(...slipOf(b)) <= EPS) b.vx = b.vz = b.wx = b.wz = 0;   // a going that is none: a heap held to 10⁻¹⁴ is at rest
         const M = B.map(motionOf);
         let Tm = Infinity; for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T);
         const K = holdOf(B, M, pushes);
-        if (K) { if (M.every(m => m.ph === 'still' || m.ph === 'none')) break; Tm = RATIO.piece * TU; for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T); }
+        if (K) { if (!over.size && M.every(m => m.ph === 'still' || m.ph === 'none')) break; Tm = RATIO.piece * TU; for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T); }
+        for (const o of over.values()) Tm = Math.min(Tm, Math.max(0, o.t - t));
         // a grip as slow as a heap's last creep is sized to end the slip in a piece, so it drags where it should hold, and a ball leaning on another went on at a
         // thousandth of R a second without end: on a slope a heap no ball of which has gone `rest` of R in `wait` of √(R/G), about a second, is at rest
         if (K && sloped()) { if (!since || B.some((b, i) => !b.sunk && Math.hypot(b.x - since.p[i][0], b.z - since.p[i][1]) > RATIO.rest * R)) since = { t, p: B.map(b => [b.x, b.z]) };
@@ -734,6 +753,7 @@ function simulateEvents(B0, ang, power, w, vy) {
         if (!isFinite(Tm)) break;
         let tBest = Tm, found = [];
         const consider = (tt, e) => { if (tt < tBest - TOL) { tBest = tt; found = [e]; } else if (tt <= tBest + TOL) found.push(e); };
+        for (const [i, o] of over) consider(Math.max(0, o.t - t), { k: 'drop', i, h: o.h });
         for (let i = 0; i < n; i++) {
             const b = B[i], m = M[i]; if (b.sunk) continue;
             const air = m.ph === 'air', mv = air || m.ph === 'slide' || m.ph === 'roll', Ab = [m.ax / 2, m.az / 2];
@@ -756,7 +776,9 @@ function simulateEvents(B0, ang, power, w, vy) {
                 }
                 for (const r of rootsIn(poly, 0, tm, TU)) if (pev(pder(poly), r) < 0) { consider(r, { k: 'ball', i, j }); break; }
             }
-            if (!mv) continue;
+            if (!mv) {   // set down over a cup and at rest: it falls
+                for (let k = 0; k < HOLES.length; k++) if (HOLES[k].drop && !b.fixed && !over.has(i) && Math.hypot(b.x - HOLES[k].c[0], b.z - HOLES[k].c[1]) < HOLES[k].r) consider(0, { k: 'hole', i, h: k });
+                continue; }
             const tm = Math.min(tBest + TOL, Tm), reach = Math.hypot(b.vx, b.vz) * tm + Math.hypot(Ab[0], Ab[1]) * tm * tm;
             const X = [b.x, b.z], V = [b.vx, b.vz];
             if (air) {   // down past the nose's height, or a hole's; and wholly past a cushion while over its nose
@@ -804,6 +826,12 @@ function simulateEvents(B0, ang, power, w, vy) {
                 const hl = HOLES[k], P = [X[0] - hl.c[0], X[1] - hl.c[1]];
                 if (Math.hypot(P[0], P[1]) - hl.r > reach + 1e-9 * R) continue;
                 const poly = quart(P, V, Ab, hl.r);
+                if (hl.drop && !air) {   // a cup: coming over it, or leaving it
+                    const o = over.get(i), on = o && o.h === k, edge = Math.abs(poly[0]) <= 1e-12 * hl.r * hl.r, k1 = on ? 'lip' : 'hole';
+                    if (edge ? (on ? poly[1] > 0 && poly[0] >= 0 : poly[1] < 0) : (on ? poly[0] > 0 : poly[0] < 0)) { consider(0, { k: k1, i, h: k }); continue; }
+                    for (const r of rootsIn(poly, 0, tm, TU)) { const s = pev(pder(poly), r); if (on ? s > 0 : s < 0) { consider(r, { k: k1, i, h: k }); break; } }
+                    continue;
+                }
                 if (poly[0] < 0) { if (deep(0)) consider(0, { k: 'hole', i, h: k }); continue; }
                 for (const r of rootsIn(poly, 0, tm, TU)) if (pev(pder(poly), r) < 0) { if (deep(r)) consider(r, { k: 'hole', i, h: k }); break; }
             }
@@ -820,7 +848,9 @@ function simulateEvents(B0, ang, power, w, vy) {
                 if (b.vx * hit.n[0] + b.vz * hit.n[1] > 0) { han(b, hit.n); onRail(b); } }
         }
         for (const e of found) if (e.k === 'off') { const b = B[e.i]; if (b.sunk) continue; b.sunk = true; b.off = true; b.vx = b.vz = b.vy = b.wx = b.wy = b.wz = 0; onSink(b, -1); }
-        for (const e of found) if (e.k === 'hole') { const b = B[e.i]; if (b.sunk) continue; b.sunk = true; b.vx = b.vz = b.wx = b.wy = b.wz = 0; onSink(b, HOLES[e.h].name); }
+        for (const e of found) if (e.k === 'hole' && HOLES[e.h].drop && !airborne(B[e.i])) over.set(e.i, { h: e.h, t: t + fallOf(B[e.i], HOLES[e.h]) });
+            else if (e.k === 'lip') { over.delete(e.i); lipOut(B[e.i], HOLES[e.h]); }
+        for (const e of found) if (e.k === 'drop' ? over.delete(e.i) : e.k === 'hole' && !over.has(e.i)) { const b = B[e.i]; if (b.sunk) continue; b.sunk = true; b.vx = b.vz = b.wx = b.wy = b.wz = 0; onSink(b, HOLES[e.h].name); }
         const c0 = contacts.length;
         { const P = found.filter(e => e.k === 'ball').map(e => [e.i, e.j]); if (P.length) meetAll(B, P, log); }
         fixLog(c0);
