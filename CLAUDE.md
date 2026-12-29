@@ -205,6 +205,7 @@ ruling stands. A new rule goes at the top of its group in both files: here in a 
 in full. The short lines use the current words; a line kept from before 20 Dec 2026 has h, v, H, V, "heat" and "sweep".
 
 ### The sweep, the read and Ω
+- No A and B, nor H and V, in relation space: they are the total sizes of the two relations, physical space's. Geometry declares about physical space that V = H (B = A). Relation space has a = b only as a place, the nexus. Never say A and B, or H and V, are in relation space or placed in it. (R1962)
 - h and v are a and b with the thumb given a value by physical space; dividing v by h divides it out and returns a and b, the relation space. The dividing is physical space's; the ratio is the relation space's. H and V stay the given lengths. (R1961)
 - π/2 is the sum of the weights between a and b, from all a to all b; no distance in relation space, distance is physical space's. The weights are relation space's, the summing physical space's; π comes with a = b, π/4 each side. Never call π/2 a distance in relation space. (R1960)
 - The relation space is all the ways a and b stand such that a + b = 1, the same for every anchored pair, whatever a and b are; nothing of physical space in it. Its 1 has no size, like the thumb's; physical space gives the 1 its size. Never say a + b = 1 is physical space's. π stays the dual vantage's. (R1959)
