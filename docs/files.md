@@ -2,7 +2,8 @@
 pool engine asks of two things and how: contact at a + b = 1 (when) and the cut (how it is shared, the one relation pair of
 the two), the cloth, the strike, the cushion, no angles, one size at the top, events against steps, the engine that keeps
 relations only (RLE), how it stands to measured shots (MPD), what is put in and what is open. Its numbers are the runs';
-change it when the engine changes.
+change it when the engine changes. Linked from `demos.html`, at the top and on the pool pages' cards ("add paper to
+wander.").
 
 *`runs/rebuilt/check.py` (28 Dec 2026; Tom: "with cautchy, the relation space continuously rebuilds around the nexus. there
 is no rebuilding of relational space with arctan, that space has all ready been built, you just browse a pre built
@@ -20,8 +21,10 @@ alike, the break parting where the pool engine parts from itself, and one a kill
 pocket facings' directions are not of length 1 (0.788, 0.616; 0.242, 0.970), put right the same day, there and in the games
 copy (`unit2`). Run 3 ("yes, add balls in the air."), a height and a rate of rising for each ball, each landing and meeting
 at its moment: the pool engine, which steps the air by the tick, comes to it as its steps shrink (61 of 62 shots in its
-order at 4096 steps a frame, 19 at the page's 4), two kills by a poor measure; the massé's reference shot pots only by the
-size of the step, not put right. A check, never evidence about the world.
+order at 4096 steps a frame, 19 at the page's 4), two kills by a poor measure; the massé's reference shot potted only by the
+size of the step. Put right the same day ("yes, make the fix in both and find a new massé shot."): `simulateEvents` gives
+the air its moments, 302 of 302 shots as the relations play them (`engine-air.mjs`), a new massé, and a ball 3 R past a
+cushion's line is off at any height. A check, never evidence about the world.
 
 *`runs/noise-fisheye/check.py` (28 Dec 2026; Tom: "fish eye is the distortion that noise is compared against"; R1945):* the
 first K at which the fisheye next to home is under a noise, the noise told as a share or as an amount. K goes as 1.11/√σ, or

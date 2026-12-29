@@ -208,3 +208,24 @@ of the challenges pots the 2 at 4 and at 8 steps and does not at 16, at 4096, or
 goes in by the size of the step. The jump pots the 2 at every size. On the cloth this was put right when the events came
 in (EVT); the air was left to the step. It could be given its moments in `pool-engine.js` as here, and the massé's
 reference shot would then have to be found again. Not done: it is Tom's to say.
+
+## The air by events in `pool-engine.js`, 29 December 2026
+
+Tom: "yes, make the fix in both and find a new massé shot." `simulateEvents` now gives a ball off the cloth its moments
+as `relations.mjs` does, and the games page's copy goes with it. `runs/rle/engine-air.mjs`, output beside it:
+
+- 163 of 163 shots that stay on the cloth play as they did, bit for bit;
+- 302 of 302 that leave it agree with the relations, the middle one to 3·10⁻¹⁵ and the farthest to 2·10⁻¹¹;
+- at four times the top 75 of 75 are the same bit for bit; a shot in the air takes 2.0 ms where it took 2.4.
+
+**A gap closed on the way.** A ball flown low over a side pocket's mouth, under the height of the nose, was neither
+potted nor off the table, and landed outside and rolled on (1 made shot in 2,000 by the events; the rule was the
+stepped engine's too). A ball more than 3 R past a cushion's line is now off the table at any height, by events and by steps
+(`RATIO.gone`; no pocket reaches so far).
+
+**The massé's reference shot** is found again: aim 17.6°, power 23.5, the cue raised 60°, struck 0.2 to the left (it was 23.15°,
+28, 66° and 0.3). The white is back on the cloth before the 1, goes round it 2.4 R off, middle to middle beside it, and pots the 2.
+It has room: aim −0.48° to +0.52°, power −0.6 to +0.7, the rise −0.85° to +0.65°. It goes in by steps as well. All 15 challenges are
+solved by both. At the old rise of 66° no setting tried had 0.3° of aim and 0.5 of power to spare on each side.
+
+Run 3's two scripts take the engine as it was then as their argument, since the one here no longer steps the air.

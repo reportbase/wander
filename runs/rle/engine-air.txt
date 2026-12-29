@@ -1,0 +1,5 @@
+shots that stay on the cloth, bit for bit as before: 163 of 163
+shots that leave it, against the relations: alike 302 of 302, the middle one to 2.5e-15, the most 1.6e-11; parted where the engine parts from itself 0; otherwise 0. Most events in a shot 48; off the table 17; at rest outside it 0
+four times the top, bit for bit: 75 of 75
+ms a shot in the air: 2.02, before 2.40
+reference shots solved: all 15
