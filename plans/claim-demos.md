@@ -81,6 +81,7 @@ concepts of the papers."):
 | One place of the K can be kept with a jump, once, by a ball set just on a ridge and pushed toward the thing (§15a, C5.29, R1835) | `on-a-hilltop.html` | yes: set down a little off the top; knocked |
 | An ideal stream that forks pictures the whole cycle: the kept half is the next whole (§15a, C5.30, R1835) | `leaf-stream.html` | yes: the water stirred; uneven forks told as even |
 | A home in a row of like hollows holds, gives way and goes one place, and its record is the same at any pace (§15a, C5.63, R1862) | `marble-elastic.html` | yes: the card shaken |
+| Places as wide as a part of a step are met in the world, the step not home's (§15a, C5.44, R1855) | `sand-ripples.html` | yes: the hollows always as wide; and the stroke made home's, which completes it |
 | A thing held by contacts of all strengths goes by steps that grow the same way and start small after a turn (§15a, C5.48, R1859) | `leaning-stack.html` | yes: nothing sticks; the weights taken off again |
 | Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
 | Tied and shaken, far things keep step in a block, and not in a row or a sheet, though none is at rest (§15a, C5.79, R1869) | `in-step.html` | yes: the ties to the sides cut, and all are rows; a tenth as strong, a block still does |
@@ -1682,3 +1683,38 @@ the last place holds it 0.556, 0.263 and 0.136 of the time. With the start not k
 0.078, and the last 0.001 or less. With one tap each the place stays a fourth, a sixth or a twelfth of a round. A drag
 by mouse, a press by touch, the keys, every button, reduced motion, light and dark, and windows of 320, 390, 700 and
 920, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 68. Ripples in sand (`sand-ripples.html`)
+
+29 December. Tom: "build the next demo". The passage is §15a's "Ripples under a wave" (C5.44, R1855).
+
+**What it shows.** Waves leave ripples in the sand at the bottom. How wide a hollow is goes with how far the water moves
+to and fro. Halve the stroke, and a new crest comes up in the middle of every hollow. Double it, and every other crest
+goes. In between the sand holds the width it has, while that is 0.565 to 0.725 of the stroke. So something in the world
+does make places as wide as a part of a step.
+
+**What is missing, and put in.** A shell lies in one of the hollows. Move it to another, and nothing about the next
+stroke changes: the stroke is the wave's. The other setting lets the shell's hollow set it. That hollow is kept, home
+goes to its middle, and the next stroke is as long as home's step. The hollows then close in on the shell, and when the
+shell is moved they widen and go after it. No sand does this, and the page puts it in to show which part of the cycle
+the sand has not got.
+
+**What is taken away.** The sand's own part, that a width follows a stroke. With the hollows always as wide, a new
+stroke changes nothing, and home, set by the shell's hollow, only goes to and fro across the shell and comes no nearer.
+
+**Every case at once.** Every stroke against every width, both by doublings. The band is straight and at 45 degrees,
+since it is a ratio and has no size. The dot is the sand now, violet where the two do not go together.
+
+**What it does not show.** That a new ripple takes many strokes to come up, some 700 in one tank: on the page the sand
+settles in about one, to be seen. How sand past the band finds its new width: the page cuts each hollow in two or three,
+or joins them, where that brings it inside, and else takes 0.625 of the stroke, which is its own rule; with the stroke
+home's it is 0.625, as in the paper's run. The band is one sand's. A strong wave, where the width no longer goes with
+the stroke. The loss for a moving thing, 0.036 to 0.039 of what the move takes, which is the run's. It is no cycle, and
+says nothing of whether the world is made of them (R1745). The hollows stop at a grain, five units on the page.
+
+**Checked.** In the page's own code: over 20,000 strokes by chance the width was inside the band after every one; 200 to
+100 takes the width from 125 to 62.5, and back again. With the stroke home's, over 4,000 places of the shell and 40
+reads each, home was never farther from the shell than its last step while the hollows were wider than a grain, and
+always ended within one. From hollows of 125 it takes 3 to 8 reads to be down to a grain. A drag of the stroke, a press on
+the scene, the keys, a touch, every button, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with
+no errors and nothing off the side. `npm test` was not run, nor a real phone.
