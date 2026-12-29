@@ -3262,6 +3262,16 @@ bell's moves are missed by 1.57 M before a read, and a thing that rests nine rea
 on each side home's longest step is a place and a half, so the next places are always narrower, and a thing that moves
 is lost (computed).
 
+*How many places to a side.* The same goes for any part. Let there be J places to each side of home, a thing past the
+last being taken as in it, and the next places f times as wide as home's step. The longest step is J − ½ places, so no
+next place is more than (J − ½)f times as wide as the last. Where that is under one the places only narrow, and home can
+go in all no farther than (J − ½)/(1 − (J − ½)f) of the first places, so a thing that goes farther is lost (exact). With
+only the place next door, J of 1, that is so for places as wide as the step, and for any f under 2. At one step wide,
+two to a side will do, and a bell's moves then leave home 0.78 of their spread off after a read, against 0.32 with 64.
+By 0.625, a new ripple's part of the stroke (§15a), two are too few and three will do (computed). So keeping a place
+sharply, one next door at a time, and making places as wide as the step do not together follow a thing that moves: the
+far places have to be there as well, as a read's K are (`runs/side-by-side/check.py`, not searched for).
+
 *The width by many steps* (R1856, R1857). The places can follow home's steps over many reads, as ripples in sand follow
 the water's strokes, which are not home's (§15a): at each read the square of their width goes a part 1/T of the way to
 the square of the last step. The width is then a mean over some T reads, with no more kept, and T = 1 is the ratio 1. A

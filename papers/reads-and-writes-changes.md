@@ -2915,6 +2915,11 @@ can be stepped as a read and a write in turn, that its write keeps no place of t
 §15 says that continuous laws are the limit of a write that adds an amount, which is not §5's, and that the hypothesis
 loses gravity as a case.*
 
+*29 December 2026, the same day: how many places to a side, a paragraph in §5 after "What the half costs", with claim
+C5.93 (Tom, asked whether to add essay 74's finding: "Add it to section 5"). That two to a side are too few by the half
+was there. New are any part f, the exact bound on how far home can go, and the figures at 1 and 0.625. No ruling is made
+and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

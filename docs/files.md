@@ -237,7 +237,8 @@ the demos essay").* `papers/essays/74-the-bicycles-in-the-shed.md`, on `essays.h
 of seven pages against the parts of the write's rule. Made for it, `runs/side-by-side/check.py`: with J places to each
 side of home and the next places f times as wide as its step, the longest step makes places (J − ½)f times as wide as
 the last, so a thing that moves is lost where that is under one: at one place to a side, and at two by sand's 0.625. The
-paper had this for the half (§5, "What the half costs"). No ruling; the paper is not changed.
+paper had this for the half (§5, "What the half costs"). No ruling; since the same day it is §5's "How many places to a
+side", C5.93 (Tom: "Add it to section 5").
 
 *Essay 73, The total at the foot (29 Dec 2026, Tom, asked whether to add three findings to the paper and write an essay
 on which slips show: "yes, add the three findings and write the essay").* `papers/essays/73-the-total-at-the-foot.md`,
