@@ -701,6 +701,13 @@ home between acts by a spin times the wait. Even waits give the fixed roll; wait
 the roll from outside (0.376); a quarter turn on the mean with jitter falls between. Records chance's under all. Five
 predictions in `plans/what-rolls.md`, all held; output in `spin.txt`, about eleven seconds.
 
+*`plans/nfc-plan.md`, the noise hypothesis against the clock model (29 Dec 2026; Tom: "plan the C4.47 test").* The first
+plan that could fail C4.47 as R1945 says it: the q-state clock model, whose q even places wash out under heat at about q
+= √(8πJ_R/T), one over the spread, where the hypothesis, its σ declared beforehand as the spread, gives one over its
+root. Run 1 checks the law of 1977 from its sources; run 2 (`runs/nfc/clock.py`, not yet written) makes the magnets and
+measures the border and the spread. The crystal hands q, so it tests the number and never that physical space finds K.
+Waiting on Tom; no R number.
+
 *`plans/k-layout.md` and `runs/k-layout/check.py`, which count follows from the noise (28 Dec 2026; Tom, of R1940: "look
 for data"; "plan the check"):* on the two Fermi GBM hours KMS read, the share of a bin's photons in its second half, and
 the box width at which consecutive bins keep one box half the time; worked out before the run, w½ = 2.0795 σ for normal
