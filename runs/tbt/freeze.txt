@@ -1,3 +1,6 @@
 the engine before, seed 7: 150 breaks: frozen 1, played by the tick 0, most events 200000, the farthest two balls sank into each other 6.7e-3 of the way between them, 82.2 ms a break
 the engine now, seed 7: 2000 breaks: frozen 0, played by the tick 1, most events 27758, the farthest two balls sank into each other 1.0e-5 of the way between them, 15.1 ms a break
 the engine now, seed 90210: 3000 breaks: frozen 0, played by the tick 4, most events 25518, the farthest two balls sank into each other 1.0e-5 of the way between them, 13.9 ms a break
+contacts together and lasting, seed 101: 2000 breaks: frozen 0, played by the tick 0, most events 3426, the farthest two balls sank into each other 8.0e-7 of the way between them, 10.2 ms a break
+contacts together and lasting, seed 202: 2000 breaks: frozen 0, played by the tick 0, most events 2858, the farthest two balls sank into each other 1.2e-6 of the way between them, 9.6 ms a break
+contacts together and lasting, seed 303: 2000 breaks: frozen 0, played by the tick 0, most events 2498, the farthest two balls sank into each other 4.3e-6 of the way between them, 8.1 ms a break

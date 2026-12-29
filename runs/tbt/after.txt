@@ -1,4 +1,20 @@
-ON THE TABLE, tight, 3.25° off: pots 13 (1555 contacts); other listings: other pots in 18 of 20, farthest ball moved by 9.9e+1 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 1.8e-3 R
-ON THE TABLE, tight, dead straight: pots none (83 contacts); other listings: other pots in 4 of 20, farthest ball moved by 9.9e+1 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 3.7e-10 R
-ON THE TABLE, the page's, 3.25° off: pots 13 (78 contacts); other listings: other pots in 0 of 20, farthest ball moved by 4.3e-9 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 4.1e-9 R
-ON THE TABLE, the page's, dead straight: pots none (45 contacts); other listings: other pots in 0 of 20, farthest ball moved by 1.4e+1 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 4.4e-11 R
+THE V. white, one, other
+  in turn (-0.125, 0.217) (0.750, -0.433) (0.375, 0.217) | listed the other way (-0.125, -0.217) (0.375, -0.217) (0.750, 0.433)
+  in turn, 0.96 back (-0.110, 0.208) (0.735, -0.424) (0.375, 0.216)
+  at once (-0.200, 0.000) (0.600, -0.346) (0.600, 0.346)
+  springs 1.5 (-0.200, 0.000) (0.600, -0.346) (0.600, 0.346)
+  springs 1 (-0.200, 0.000) (0.600, -0.346) (0.600, 0.346)
+WHITE AND 2 IN A LINE. in turn 0.000 0.000 1.000 (50 orders, apart by 0e+0) | at once 0.000 0.000 1.000 | springs 1.5 -0.071 0.076 0.995 | springs 1 -0.130 0.150 0.980
+WHITE AND 3 IN A LINE. in turn 0.000 0.000 0.000 1.000 (50 orders, apart by 0e+0) | at once 0.000 0.000 0.000 1.000 | springs 1.5 -0.071 -0.030 0.110 0.991 | springs 1 -0.132 -0.065 0.237 0.960
+WHITE AND 4 IN A LINE. in turn 0.000 0.000 0.000 0.000 1.000 (50 orders, apart by 0e+0) | at once 0.000 0.000 0.000 0.000 1.000 | springs 1.5 -0.071 -0.030 -0.014 0.127 0.989 | springs 1 -0.132 -0.075 -0.031 0.296 0.942
+THE TIGHT RACK, dead straight, 1 back. 200 orders: a ball's speed goes over a span of up to 0.701; mirror broken by 0.236 to 0.684; from the 3/2 springs, middle order 0.274, best 0.213, worst 0.421
+THE TIGHT RACK, dead straight, 0.96 back. 200 orders: a ball's speed goes over a span of up to 0.621; mirror broken by 0.227 to 0.621; from the 3/2 springs, middle order 0.261, best 0.207, worst 0.420
+  the engine's own listing from the springs 0.377, at once 0.070, its mirror 7e-16; springs' mirror 8e-17, energy kept 1.000 (at once 1.000); 3/2 against 1 0.148; half the step moves it 1e-9
+  speeds: at once 0.200 0.051 0.131 0.131 0.122 0.004 0.122 0.109 0.003 0.003 0.109 0.591 0.239 0.238 0.239 0.591
+          springs 0.179 0.120 0.157 0.157 0.142 0.012 0.142 0.131 0.025 0.025 0.131 0.560 0.257 0.263 0.257 0.560
+        springs 1 0.233 0.208 0.179 0.179 0.140 0.018 0.140 0.208 0.066 0.066 0.208 0.531 0.219 0.210 0.219 0.531
+ON THE TABLE, tight, 3.25° off: pots 13 (43 contacts); other listings: other pots in 0 of 20, farthest ball moved by 3.5e-11 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 1.2e-10 R
+ON THE TABLE, tight, dead straight: pots none (37 contacts); other listings: other pots in 0 of 20, farthest ball moved by 2.1e-11 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 7.3e-13 R
+ON THE TABLE, the page's, 3.25° off: pots 13 (37 contacts); other listings: other pots in 0 of 20, farthest ball moved by 2.1e-12 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 2.0e-12 R
+ON THE TABLE, the page's, dead straight: pots none (21 contacts); other listings: other pots in 0 of 20, farthest ball moved by 9.7e-14 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 1.1e-12 R
+REFERENCE SHOTS with two contacts sharing a ball at one moment: none

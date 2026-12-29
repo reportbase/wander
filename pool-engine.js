@@ -33,8 +33,9 @@ const RATIO = {
     // a ball this far past a cushion's line, in R, is off the table at any height: no pocket reaches so far (one flown low over
     // a pocket's mouth, under the nose's height, was neither potted nor off, and rolled on outside; 29 Dec 2026)
     gone: 3,
-    // two balls leaning on each other (TBT): a meeting slower than press waits until they have sunk by sink, a share of the distance between them
-    press: 1e-2 / V0, sink: 1e-5,
+    // contacts that last (TBT run 3): a meeting slower than press gives nothing back and the two stay together; while any pair is held the shot
+    // goes by pieces of `piece` of √(R/G); no pair sinks by more than sink, a share of the distance between them
+    press: 1e-2 / V0, sink: 1e-5, piece: 0.02,
     // Han's cushion (2005, as pooltool 0.6.0 carries it): restitution and friction, pure numbers
     eRail: 0.85, muRail: 0.2,
     // squirt (Alciatore TP A-31): the ball's mass over the cue's end mass
@@ -508,7 +509,93 @@ const dirOf = a => { if (Array.isArray(a)) { const l = Math.sqrt(a[0] * a[0] + a
 // the quartic |P + Q·t + A·t²|² − ρ², lowest power first
 const quart = (P, Q, A, rho) => [P[0] * P[0] + P[1] * P[1] - rho * rho, 2 * (P[0] * Q[0] + P[1] * Q[1]), Q[0] * Q[0] + Q[1] * Q[1] + 2 * (P[0] * A[0] + P[1] * A[1]),
     2 * (Q[0] * A[0] + Q[1] * A[1]), A[0] * A[0] + A[1] * A[1]];
-const EV_MAX = 40000;   // a shot not at rest by then (one ball leaning on two or more, 1 break in some thousands) is played by the tick instead, which cannot stall (TBT)
+const EV_MAX = 40000;   // a shot not at rest by then is played by the tick instead, which cannot stall (TBT; none of 4,500 breaks since run 3's rule)
+/* ══ CONTACTS TAKEN TOGETHER, AND CONTACTS THAT LAST (29 Dec 2026, Tom: "yes, put both rules in the pool engine and games"; TBT runs 2 and 3,
+   plans/tbt-plan.md, tried in runs/rle/relations.mjs first). Balls that touch at one moment were met one after another, in the order they
+   are listed, and in a tight rack the list told which went in. Now the pairs of a moment that share a ball are taken at once (Smith and
+   others 2012): the pushes, each along its own line, none pulling, that together stop them, then E_BALL as far again; and again while any
+   closes. A pair by itself is `meet`'s, bit for bit as before. A meeting slower than PRESS gives nothing back: the two stay together, and
+   have a steady push just large enough that they do not close, until they part of themselves (Moreau; Baraff 1994). Their path is no
+   quartic's root, so while any pair is held the shot goes by short pieces (RATIO.piece). A sliding ball takes the whole of a push, a
+   rolling one 5/7, one at rest does not stir under less than its drag. Balls in the air are not held, nor is one against a cushion. ══ */
+const lightOf = b => (R / b.r) ** 3, NEAR0 = 1e-6;   // one over its mass, by its size, as `respond` has it; a closing under NEAR0 of PRESS is none
+const nearTo = (a, b) => !a.sunk && !b.sunk && !airborne(a) && !airborne(b) && Math.hypot(b.x - a.x, b.z - a.z) < (a.r + b.r) * (1 + 1e-9);   // touching, or sunk into each other however far: the hold puts them back
+function touchingOf(B) { const P = []; for (let i = 0; i < B.length; i++) for (let j = i + 1; j < B.length; j++) if (nearTo(B[i], B[j])) P.push([i, j]); return P; }
+// how two faces slide where they touch, n from a to b: across the line, upright, and both
+function slideOf(a, b, n) { const s = (a.vx - b.vx) * n[1] - (a.vz - b.vz) * n[0] + a.r * a.wy + b.r * b.wy, sv = (a.vy - b.vy) + a.r * (a.wz * n[0] - a.wx * n[1]) + b.r * (b.wz * n[0] - b.wx * n[1]); return [s, sv, Math.hypot(s, sv)]; }
+const gripShare = (a, b, s, sv, ss, J) => Math.min((muB ?? gripOf(ss)) * J, ss / ((3.5 * s * s + 2.5 * sv * sv) / (ss * ss) * (1 / a.m + 1 / b.m)));
+function meetAll(B, P, log) {   // P: the pairs [i, j] found closing at one moment
+    const closing = ([i, j]) => { const a = B[i], b = B[j], x = b.x - a.x, z = b.z - a.z; return -(x * (b.vx - a.vx) + z * (b.vz - a.vz)) / Math.hypot(x, z); };
+    P = P.filter(([i, j]) => !B[i].sunk && !B[j].sunk);
+    const slow = P.filter(p => !airborne(B[p[0]]) && !airborne(B[p[1]]) && closing(p) < PRESS), fast = P.filter(p => !slow.includes(p));
+    // the fast ones that share a ball, one group after another; a slow one that shares a ball with a fast one goes with it
+    for (const left = fast.slice(); left.length;) { const g = [left.pop()], on = new Set(g[0]);
+        for (let more = true; more;) { more = false; for (const L of [left, slow]) for (let k = L.length - 1; k >= 0; k--) if (on.has(L[k][0]) || on.has(L[k][1])) { on.add(L[k][0]); on.add(L[k][1]); g.push(...L.splice(k, 1)); more = true; } }
+        if (g.length === 1) meet(B[g[0][0]], B[g[0][1]], log, true); else settleMeet(B, g, E_BALL, log); }
+    if (slow.length) { const T = touchingOf(B); settleMeet(B, [...slow.filter(([i, j]) => !nearTo(B[i], B[j])), ...T], 0, log); if (T.length) partSunk(T.map(([i, j]) => ({ a: B[i], b: B[j] }))); }
+}
+function settleMeet(B, P, e, log) {
+    const C = P.map(([i, j]) => { const a = B[i], b = B[j], air = a.y > 0 || b.y > 0, x = b.x - a.x, y = air ? b.y - a.y : 0, z = b.z - a.z, d = Math.hypot(x, y, z), n = [x / d, y / d, z / d];
+        return { i, j, a, b, air, d, n, cl: n[0] * (b.vx - a.vx) + (air ? n[1] * (b.vy - a.vy) : 0) + n[2] * (b.vz - a.vz), g: 0 }; }), D3 = new Map(), F = [];
+    for (const c of C) for (const i of [c.i, c.j]) D3.set(i, [0, 0, 0]);   // what the pushes change each ball's motion by
+    for (let q = 0; q < 100000; q++) { let most = 0;
+        for (const c of C) { const A = D3.get(c.i), Z = D3.get(c.j), la = lightOf(c.a), lb = lightOf(c.b), n = c.n, w = c.cl + n[0] * (Z[0] - A[0]) + n[1] * (Z[1] - A[1]) + n[2] * (Z[2] - A[2]), g = Math.max(0, c.g - w / (la + lb)), x = g - c.g;
+            c.g = g; most = Math.max(most, Math.abs(x)); for (let h = 0; h < 3; h++) { A[h] -= x * la * n[h]; Z[h] += x * lb * n[h]; } }
+        if (most < 1e-3 * EPS) break; }
+    for (const c of C) { if (!(c.g > 0)) continue; const { a, b, d } = c, l2 = Math.hypot(c.n[0], c.n[2]) || 1, n = [c.n[0] / l2, c.n[2] / l2], va = (1 + e) * c.g * lightOf(a);   // va: what this push gives a
+        if (log) log(a, b, { v: a.r / d }, { v: b.r / d }, { n, tau: 0, hvC: (a.r + b.r) / d });
+        if (a.brk) a.jolt = Math.max(a.jolt || 0, va); if (b.brk) b.jolt = Math.max(b.jolt || 0, (1 + e) * c.g * lightOf(b));
+        if (c.air) continue; const [s, sv, ss] = slideOf(a, b, n); if (ss > EPS) { const J = gripShare(a, b, s, sv, ss, a.m * va); F.push([a, b, n, J * s / ss, J * sv / ss]); } }
+    for (const [i, v] of D3) { const b = B[i], y = v[1] * (1 + e); b.vx += v[0] * (1 + e); b.vz += v[2] * (1 + e); if (b.y > 0 || y > 0) b.vy += y; }
+    for (const [a, b, n, Jt, Jv] of F) { a.vx -= Jt * n[1] / a.m; a.vz += Jt * n[0] / a.m; b.vx += Jt * n[1] / b.m; b.vz -= Jt * n[0] / b.m;
+        for (const q of [a, b]) { const k = 2.5 / (q.m * q.r); q.wy -= k * Jt; q.wx += k * Jv * n[1]; q.wz -= k * Jv * n[0]; } }
+}
+// the held pairs of this moment and how each of their balls goes, { H, by, pair }, or null if none is; a ball all but at rest, or all but rolling, is made so
+function holdOf(B, M) {
+    const len = v => Math.hypot(v[0], v[1]), C = [], on = new Map(), T1 = RATIO.piece * Math.sqrt(R / G);
+    for (const [i, j] of touchingOf(B)) { const a = B[i], b = B[j], x = b.x - a.x, z = b.z - a.z, l = Math.hypot(x, z), n = [x / l, z / l], W = [b.vx - a.vx, b.vz - a.vz], cl = n[0] * W[0] + n[1] * W[1];
+        if (Math.abs(cl) < NEAR0 * PRESS) C.push({ i, j, a, b, n, turn: Math.max(0, W[0] * W[0] + W[1] * W[1] - cl * cl) / l, f: 0 }); }
+    if (!C.length) return null;
+    for (const c of C) for (const i of [c.i, c.j]) { if (on.has(i)) continue; const b = B[i];
+        if (M[i].ph === 'slide') { const u = slipOf(b); if (len(u) < 3.5e-3 * MU_S * T1) { b.vx -= u[0] / 3.5; b.vz -= u[1] / 3.5; b.wx = b.vz / b.r; b.wz = -b.vx / b.r; M[i] = motionOf(b); if (M[i].ph === 'slide') { const s = Math.hypot(b.vx, b.vz); M[i] = { ph: 'roll', ax: -MU * b.vx / s, az: -MU * b.vz / s, T: s / MU }; } } }
+        if (M[i].ph === 'roll' && Math.hypot(b.vx, b.vz) < 1e-3 * MU * T1) { b.vx = b.vz = b.wx = b.wz = 0; M[i] = { ph: 'still', ax: 0, az: 0, T: Infinity }; }
+        on.set(i, { b, ph: M[i].ph, a: [M[i].ax, M[i].az], F: [0, 0], g: [0, 0], q: [0, 0, 0] }); }   // F the pushes, g the grips, q what the grips do to r·ω
+    const goes = o => { const F = [o.F[0] + o.g[0], o.F[1] + o.g[1]]; if (o.ph === 'slide') return [o.a[0] + F[0], o.a[1] + F[1]];
+        const r = [(5 * F[0] - 2 * o.q[2]) / 7, (5 * F[1] + 2 * o.q[0]) / 7]; if (o.ph === 'roll') return [o.a[0] + r[0], o.a[1] + r[1]];
+        const l = len(r); return l <= MU ? [0, 0] : [r[0] * (1 - MU / l), r[1] * (1 - MU / l)]; };
+    const settle = () => { for (let q = 0; q < 20000; q++) { let most = 0; for (const c of C) { const oa = on.get(c.i), ob = on.get(c.j), la = lightOf(c.a), lb = lightOf(c.b), A = goes(oa), Z = goes(ob), n = c.n;
+        const f = Math.max(0, c.f - (n[0] * (Z[0] - A[0]) + n[1] * (Z[1] - A[1]) + c.turn) / (la + lb)), x = f - c.f; c.f = f; most = Math.max(most, Math.abs(x)); for (const h of [0, 1]) { oa.F[h] -= x * la * n[h]; ob.F[h] += x * lb * n[h]; } } if (most < 1e-13 * G) return; } };
+    settle();
+    for (let r = 0; r < 3 && C.some(c => c.f > 0); r++) {   // the faces' grip, by the pushes just found; then the pushes again
+        for (const o of on.values()) { o.g = [0, 0]; o.q = [0, 0, 0]; }
+        for (const c of C) { if (!(c.f > 0)) continue; const { a, b, n } = c, [s, sv, ss] = slideOf(a, b, n); if (!(ss > EPS)) continue;
+            const J = gripShare(a, b, s, sv, ss, a.m * c.f * lightOf(a) * T1) / T1, Jt = J * s / ss, Jv = J * sv / ss, oa = on.get(c.i), ob = on.get(c.j);
+            oa.g[0] -= Jt * n[1] / a.m; oa.g[1] += Jt * n[0] / a.m; ob.g[0] += Jt * n[1] / b.m; ob.g[1] -= Jt * n[0] / b.m;
+            for (const o of [oa, ob]) { const k = 2.5 / o.b.m; o.q[1] -= k * Jt; o.q[0] += k * Jv * n[1]; o.q[2] -= k * Jv * n[0]; } }
+        settle(); }
+    const H = C.filter(c => c.f > 0); if (!H.length) return null; const by = new Map();
+    for (const c of H) for (const i of [c.i, c.j]) by.set(i, on.get(i));
+    for (const [i, o] of by) { const a = goes(o); M[i] = { ph: o.ph === 'still' && len(a) > 0 ? 'roll' : o.ph, ax: a[0], az: a[1], T: Infinity }; }
+    return { H, by, pair: new Set(H.map(c => c.i * B.length + c.j)) };
+}
+function advanceHeld(b, o, m, dt) {   // o: what holdOf found for it; m its motion then
+    if (dt === 0) return; const u0 = slipOf(b), v0 = [b.vx, b.vz];
+    b.x += b.vx * dt + 0.5 * m.ax * dt * dt; b.z += b.vz * dt + 0.5 * m.az * dt * dt; b.vx += m.ax * dt; b.vz += m.az * dt;
+    const d = MU_SP * dt / b.r; b.wy = (Math.abs(b.wy) <= d ? 0 : b.wy - Math.sign(b.wy) * d) + o.q[1] * dt / b.r;
+    if (m.ph === 'slide') { b.wx += (o.q[0] - 2.5 * o.a[1]) * dt / b.r; b.wz += (o.q[2] + 2.5 * o.a[0]) * dt / b.r; const u = slipOf(b);
+        if (u[0] * u0[0] + u[1] * u0[1] > 0) return; b.vx -= u[0] / 3.5; b.vz -= u[1] / 3.5; m.ph = 'roll'; }   // the slip ended in the piece
+    else if ((v0[0] || v0[1]) && b.vx * v0[0] + b.vz * v0[1] <= 0) b.vx = b.vz = 0;                               // it came to a stop in the piece
+    b.wx = b.vz / b.r; b.wz = -b.vx / b.r;
+}
+function partSunk(H) {   // pairs put back to just touching, each ball by the other's share of the mass
+    for (let q = 0; q < 500; q++) { let most = 0; for (const { a, b } of H) { const x = b.x - a.x, z = b.z - a.z, l = Math.hypot(x, z), o = (a.r + b.r - l) / l, fa = lightOf(a) / (lightOf(a) + lightOf(b)); most = Math.max(most, Math.abs(o));
+        a.x -= o * fa * x; a.z -= o * fa * z; b.x += o * (1 - fa) * x; b.z += o * (1 - fa) * z; } if (most < 1e-14) break; }
+}
+function mendHeld(B, H, M) {   // a piece's end: the held put back to touching, and to neither closing nor parting
+    partSunk(H);
+    for (let q = 0; q < 500; q++) { let most = 0; for (const { i, j, a, b } of H) { const x = b.x - a.x, z = b.z - a.z, l2 = x * x + z * z, c = (x * (b.vx - a.vx) + z * (b.vz - a.vz)) / l2, fa = lightOf(a) / (lightOf(a) + lightOf(b)); most = Math.max(most, Math.abs(c) * Math.sqrt(l2));
+        a.vx += c * fa * x; a.vz += c * fa * z; b.vx -= c * (1 - fa) * x; b.vz -= c * (1 - fa) * z; for (const [k, p] of [[i, a], [j, b]]) if (M[k].ph !== 'slide') { p.wx = p.vz / p.r; p.wz = -p.vx / p.r; } } if (most < 1e-2 * EPS) break; }
+}
 function simulateEvents(B0, ang, power, w, vy) {
     const B = B0.map(b => ({ y: 0, vy: 0, wx: 0, wy: 0, wz: 0, ...b })), n = B.length, cue = B.find(b => b.cue && !b.sunk);
     if (!cue) return null;
@@ -536,6 +623,8 @@ function simulateEvents(B0, ang, power, w, vy) {
     while (t < tEnd && events < EV_MAX) {
         const M = B.map(motionOf);
         let Tm = Infinity; for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T);
+        const K = holdOf(B, M);
+        if (K) { if (M.every(m => m.ph === 'still' || m.ph === 'none')) break; Tm = RATIO.piece * TU; for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T); }
         if (!isFinite(Tm)) break;
         let tBest = Tm, found = [];
         const consider = (tt, e) => { if (tt < tBest - TOL) { tBest = tt; found = [e]; } else if (tt <= tBest + TOL) found.push(e); };
@@ -545,20 +634,20 @@ function simulateEvents(B0, ang, power, w, vy) {
             const low = tt => !air || heightAt(b, tt) <= CUSH_H, deep = tt => !air || heightAt(b, tt) <= 0.3 * b.r;   // its foot under the cushion's nose; low enough to drop
             for (let j = i + 1; j < n; j++) {
                 const c = B[j], mc = M[j]; if (c.sunk) continue;
+                if (K && K.pair.has(i * n + j)) continue;
                 if (!mv && !(mc.ph === 'slide' || mc.ph === 'roll' || mc.ph === 'air')) continue;
                 const P = [c.x - b.x, c.z - b.z], Q = [c.vx - b.vx, c.vz - b.vz], A2 = [(mc.ax - m.ax) / 2, (mc.az - m.az) / 2], rr = b.r + c.r, tm = Math.min(tBest + TOL, Tm);
                 if (Math.hypot(P[0], P[1]) - rr > Math.hypot(Q[0], Q[1]) * tm + Math.hypot(A2[0], A2[1]) * tm * tm + 1e-9 * R) continue;
                 const poly = quart(P, Q, A2, rr);
                 if (air || mc.ph === 'air') { const y0 = c.y - b.y, y1 = c.vy - b.vy, y2 = (air ? G / 2 : 0) - (mc.ph === 'air' ? G / 2 : 0); poly[0] += y0 * y0; poly[1] += 2 * y0 * y1; poly[2] += y1 * y1 + 2 * y0 * y2; poly[3] += 2 * y1 * y2; poly[4] += y2 * y2; }   // the height in the distance
-                // TOUCHING (29 Dec 2026, Tom: "yes, put the freeze fix in both"; TBT): the shot froze on 10 of 352 breaks. Two balls grazing
-                // could close by rounding alone, 1e-19, a push too small to change either, and were asked again at the same moment to the end
-                // of the events: closing is faster than EPS. And a ball with follow leans on the one it struck, in hops that shrink past
-                // rounding; the pair was not asked again until something else happened, sank into each other by 0.3% of a ball and jammed
-                // their neighbours: it is asked when it comes back faster than PRESS, or else when it has sunk by SINK
+                // TOUCHING (29 Dec 2026, TBT): two balls grazing could close by rounding alone, 1e-19, a push too small to change either, and were
+                // asked again at the same moment to the end of the events: a closing under NEAR0 of PRESS is none. One that comes back is
+                // asked for then, and one that sinks slower than that, each time it has sunk by RATIO.sink more
                 if (poly[0] <= 1e-12 * rr * rr) {
-                    if (poly[1] < -2 * EPS * rr) { consider(0, { k: 'ball', i, j }); continue; }
+                    const least = -2 * Math.max(EPS, NEAR0 * PRESS) * rr;
+                    if (poly[1] < least) { consider(0, { k: 'ball', i, j }); continue; }
                     const down = c => rootsIn(c, 0, tm, TU).find(r => pev(pder(c), r) < 0), back = down(poly);
-                    const r = back !== undefined && pev(pder(poly), back) < -2 * PRESS * rr ? back : down([poly[0] + 2 * RATIO.sink * rr * rr, ...poly.slice(1)]);
+                    const r = back !== undefined && pev(pder(poly), back) < least ? back : down([Math.max(0, poly[0]) + 2 * RATIO.sink * rr * rr, ...poly.slice(1)]);
                     if (r !== undefined) consider(r, { k: 'ball', i, j });
                     continue;
                 }
@@ -613,7 +702,8 @@ function simulateEvents(B0, ang, power, w, vy) {
         }
         const dt = Math.min(tBest, tEnd - t);
         while (nextF <= t + dt && frames.length < 2701) { snapAt(M, nextF - t); nextF += FRAME; }
-        B.forEach((b, i) => advanceBall(b, M[i], dt, M[i].ph !== 'none' && M[i].ph !== 'still' && Math.abs(M[i].T - dt) <= TOL));
+        B.forEach((b, i) => K && K.by.has(i) ? advanceHeld(b, K.by.get(i), M[i], dt) : advanceBall(b, M[i], dt, M[i].ph !== 'none' && M[i].ph !== 'still' && Math.abs(M[i].T - dt) <= TOL));
+        if (K) mendHeld(B, K.H, M);
         t += dt; events++;
         if (!found.length) continue;   // a slip ended or a ball stopped
         for (const e of found) if (e.k === 'lev') {   // come down to the nose's height (or a hole's): over a cushion then, out to touching it and Han's impulse, as the tick does
@@ -624,7 +714,7 @@ function simulateEvents(B0, ang, power, w, vy) {
         for (const e of found) if (e.k === 'off') { const b = B[e.i]; if (b.sunk) continue; b.sunk = true; b.off = true; b.vx = b.vz = b.vy = b.wx = b.wy = b.wz = 0; onSink(b, -1); }
         for (const e of found) if (e.k === 'hole') { const b = B[e.i]; if (b.sunk) continue; b.sunk = true; b.vx = b.vz = b.wx = b.wy = b.wz = 0; onSink(b, HOLES[e.h].name); }
         const c0 = contacts.length;
-        for (const e of found) if (e.k === 'ball') meet(B[e.i], B[e.j], log, true);
+        { const P = found.filter(e => e.k === 'ball').map(e => [e.i, e.j]); if (P.length) meetAll(B, P, log); }
         fixLog(c0);
         for (const e of found) {
             if (e.k !== 'seg' && e.k !== 'pt') continue;

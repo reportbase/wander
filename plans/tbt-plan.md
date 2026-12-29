@@ -225,3 +225,25 @@ cures are thresholds taken as shares of `press` and of a piece, no new numbers b
 
 **Left out.** A ball pressed against a cushion still hops there. A rolling ball under a push is taken to go on rolling, though a hard enough push would
 make it slide. No push is held in the air. None of it is against anything measured.
+
+# Both rules in the pool engine and games
+
+*29 December 2026, on Tom's "yes, put both rules in the pool engine and games".* `simulateEvents` meets the balls of one moment
+through `meetAll` and holds touching pairs through `holdOf`. A pair by itself goes through `meet` as before.
+
+- **Set beside the relations engine** with the same rules (`runs/tbt/engine.mjs`): 1,399 of 1,400 breaks alike to 0.001 R, the middle one to
+  6·10⁻¹³ R; the other parts by 0.002 R.
+- **6,000 breaks** (`freeze.txt`): none froze, none went to the tick, 8 to 10 ms a break.
+- **The list:** tight or not, straight or not, no listing changes a pot (`after.txt`).
+- **What did not change:** 162 of 163 cloth shots bit for bit; the other is a break where a ball had leaned, and a ball ends 0.002 R off. The scale
+  test 75 of 75; all 15 challenges solved.
+
+**Found on the way.** In clusters of balls of mixed sizes, a pair sank 0.4% into each other: once past `sink` it was no longer taken as
+touching. It is now, and pairs that meet at a crawl are put back to touching. `relations.mjs` has this as `c.part`, so that run 3's
+output still comes out as it was.
+
+**Left.** In such clusters 3 of 400 still end elsewhere under another listing by more than a nudge of 10⁻¹⁴ moves them: two by up to 0.03 R, and one,
+  where a nudge grows as well, by 1.2 R. It was not seen with
+the grip between balls turned off: where balls close a ring their pushes can be shared out in more than one way, and the grip
+hangs on the shares. Not seen in a rack of like balls. And a ball pressed against a cushion by another can take some
+thousands of events in one moment before it settles; none came to the limit.

@@ -1,0 +1,2 @@
+700 BREAKS (seed 101), the pool engine against the relations: alike to 0.001 R 700, the middle one to 5.6e-13 R; parted where a nudge of 1e-14 parts the engine from itself 0; otherwise 0 
+700 BREAKS (seed 202), the pool engine against the relations: alike to 0.001 R 699, the middle one to 6.6e-13 R; parted where a nudge of 1e-14 parts the engine from itself 0; otherwise 1 360: 2.4e-3

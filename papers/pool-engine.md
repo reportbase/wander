@@ -186,12 +186,16 @@ How much the clock matters shows here, since the air was the last thing left to 
 own reference shots, a massé, potted its ball at 4 steps and at 8, and not at 16 or 4096 (RLE run 3). It went in by the size of
 the step.
 
-A ball can also lean on another: with follow, it comes back to the ball it struck in hops that never quite end. There the engine
-lets the two sink into each other by 1 part in 100,000 before it asks again. Until 29 December 2026 it lost track of such a pair, and about 3 breaks
-in 100 froze (TBT).
+Balls that touch at one moment are met all at once, by a rule of Smith and others (2012): the pushes that together stop them,
+none pulling, then a part of as much again. Taken one after another, as they were until 29 December 2026, the order the balls
+were listed in told which of a tight rack went in; now no listing does (TBT runs 1 to 3).
 
-Steps are still used for a sloping table, for crowds of more than 40 balls, for a few games' own rules, and for the 1 break in a
-thousand where one ball leans on two others for so long that the events run out.
+A ball can also lean on another: with follow, it comes back to the ball it struck in hops that never quite end. A meeting slower
+than a set small speed gives nothing back, and the two stay together, with a steady push that keeps them from closing until
+they part of themselves (Moreau; Baraff 1994). Such a path is no curve of the simple kind, so while two balls are held the shot
+goes by pieces of 0.02 of √(R/G). That is a step put in.
+
+Steps are still used for a sloping table, for crowds of more than 40 balls, and for a few games' own rules.
 
 ## 9. An engine that keeps relations only
 
@@ -217,7 +221,8 @@ larger, sent along and speeded up, a scene gives the same state to 2·10⁻¹⁴
 | --- | --- |
 | 13 reference shots that stay on the cloth | 12, to 10⁻¹³ of the table; the break parts |
 | 60 made shots of 7 balls | 60, to 3·10⁻¹² |
-| 302 shots with a ball in the air | 301, to 2·10⁻¹¹; in the other a ball leans on another, a rule only the pool engine has (§8) |
+| 302 shots with a ball in the air | 301, to 2·10⁻¹¹; in the other a ball leans on another |
+| 1,400 breaks, both with the rules of §8 for balls touching together | 1,399, to 10⁻³ R, the middle one to 6·10⁻¹³ R |
 
 The break parts because it doubles any error many times over: moved by 10⁻¹⁵ of a table the pool engine parts from itself
 as well. The 60 were 59 when first run. The one that parted led to a slip in the pool engine, whose pocket edges were given
@@ -279,14 +284,16 @@ The throw is Alciatore's fit to his own measurements, so agreement with those wo
   0.195 of G and its drag 0.0078; the chalk 0.6; the slate gives back half.
 - **Amounts:** R and G at the top, and how hard the white is struck.
 - **Taken as so:** balls perfectly round and of one stuff; contacts that take no time; a table that does not turn; no air;
-  contacts at the same moment taken one after another, in the balls' order; no grip between balls when one is in the air.
+  contacts at the same moment shared out by one rule, not by how the balls give; no grip between balls when one is in the air.
 
 ## 12. What is open
 
 - A sloping table by events. A rolling ball's path on a slope is no parabola, so its moments are harder to have.
 - A cushion that gives back less at speed, which would bring in a number with a speed in it: by §7 it has to be told
   against √(R·G), or against the cushion's own stuff.
-- Three balls touching at once, which the engine takes in an order. The laws put in do not say what happens.
+- How three balls touching at once share a push. The engine has a rule for it that asks no order, but springs of two kinds
+  part from it and from each other (TBT run 1): how the balls give would have to be put in.
+- A ball pressed against a cushion by another, which still hops there.
 - A deeper search for engines that keep only relations, above all for code with no paper (§9).
 
 ## Where it is kept
@@ -312,6 +319,7 @@ was opened for this draft: what §9 says of Lagrange, Albouy and Chenciner, Hegg
 - Buckingham, E. (1914). On physically similar systems; illustrations of the use of dimensional equations. *Physical
   Review* 4, 345–376.
 - Coriolis, G. (1835). *Théorie mathématique des effets du jeu de billard.* Carilian-Goeury, Paris.
+- Baraff, D. (1994). Fast contact force computation for nonpenetrating rigid bodies. *SIGGRAPH 94*, 23–34. Not opened.
 - Han, I. (2005). Dynamics in carom and three cushion billiards. *Journal of Mechanical Science and Technology* 19(4),
   976–984.
 - Heggie, D. C. (1974). A global regularisation of the gravitational N-body problem. *Celestial Mechanics* 10, 217–241.
@@ -328,3 +336,5 @@ was opened for this draft: what §9 says of Lagrange, Albouy and Chenciner, Hegg
 - Poincaré, H. (1902). *La Science et l'hypothèse.* Flammarion, Paris.
 - Rose, D. and Dullin, H. R. (2013). A symplectic integrator for the symmetry reduced and regularised planar 3-body problem
   with vanishing angular momentum. arXiv:1302.0912.
+- Smith, B., Kaufman, D. M., Vouga, E., Tamstorf, R. and Grinspun, E. (2012). Reflections on simultaneous impact. *ACM
+  Transactions on Graphics* 31(4), 106. Opened in part.
