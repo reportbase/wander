@@ -3325,6 +3325,6 @@ each. The slips in setting and code are in §11.3. No figure or verdict is chang
 *29 December 2026, the same day: §6.4.1's wording on the stepped pull is recorded as R1966, and its account of the
 world-of-cycles hypothesis no longer has the cycle played as dynamics.*
 
-*29 December 2026, the same day: §8.1 and §13.4 no longer call a measurement's outcome the read–write cycle's write
+*29 December 2026, the same day: §8.1 and §13.3 no longer call a measurement's outcome the read–write cycle's write
 outright. It is a write of the cycle's kind, and a cycle only in part, since the kept place does not say what is asked
 next (Tom: "Add table and fix lines").*
