@@ -85,7 +85,6 @@ under none of ten nudges of 10⁻¹⁵: it is the listing and not the rounding.
 
 ## Left
 
-- The freeze put right in `pool-engine.js` and the games copy, and the baked games checked.
 - Whether contacts at one moment should be taken at once. It would add no size and no list. Friction and the lost part would have
   to be settled for it (Smith and others have a rule for the lost part).
 
@@ -94,3 +93,23 @@ under none of ten nudges of 10⁻¹⁵: it is the listing and not the rounding.
 - Smith, B., Kaufman, D. M., Vouga, E., Tamstorf, R. and Grinspun, E. (2012). Reflections on simultaneous impact. *ACM
   Transactions on Graphics* 31(4), 106. Opened in part.
 - Hertz, H. (1882). Über die Berührung fester elastischer Körper. *Journal für die reine und angewandte Mathematik* 92, 156–171. Not opened.
+
+## The freeze put right, the same day
+
+Tom: "yes, put the freeze fix in both." The cure tried above was not enough: on 2,342 breaks more it still left 2 frozen. The grazing pair was one cause of two.
+
+**The second cause.** A ball with follow leans on the ball it has struck. It bounces off and comes back in hops that shrink until they are
+lost in rounding; the engine then did not ask the pair again until something else happened, and they sank into each other, by up
+to 0.007 of the way between them. Pushed apart again, they jammed their neighbours.
+
+**What `simulateEvents` does now.** Two touching balls meet if they close faster than its least speed. If not, they are asked for the moment
+they come back faster than `RATIO.press`, or else when they have sunk by `RATIO.sink`, 10⁻⁵ of the way between them. A shot not at rest
+in 40,000 events, one ball leaning on two or more for a long time, is played by the tick, which cannot stall.
+
+`runs/tbt/freeze.mjs`, output beside it: of 5,000 breaks none froze, 5 went to the tick, no two balls sank further than 10⁻⁵, and
+a break takes 14 ms where it took 82. Shots of the RLE runs that stay on the cloth are bit for bit as they were, 163 of 163; the scale test holds, 75 of
+75; all 15 challenges are solved. Against the relations engine 301 of 302 shots in the air agree, where it was 302: in the one
+the white leans on the 2, and `relations.mjs` was not given the new rule. `runs/tbt/after.txt` is played on the engine as it is
+now, and `check.txt` on the one before; `check.mjs` takes an engine as its argument.
+
+**Tried and left:** giving nothing back at a crawl. It made more shots freeze and not fewer, for the balls then stayed together and leaned.

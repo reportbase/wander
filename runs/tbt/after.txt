@@ -1,4 +1,4 @@
-ON THE TABLE, tight, 3.25° off: pots 13 (411 contacts); other listings: other pots in 18 of 20, farthest ball moved by 9.9e+1 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 3.3e-6 R
-ON THE TABLE, tight, dead straight: pots none (71 contacts); other listings: other pots in 4 of 20, farthest ball moved by 9.9e+1 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 3.8e-10 R
+ON THE TABLE, tight, 3.25° off: pots 13 (1555 contacts); other listings: other pots in 18 of 20, farthest ball moved by 9.9e+1 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 1.8e-3 R
+ON THE TABLE, tight, dead straight: pots none (83 contacts); other listings: other pots in 4 of 20, farthest ball moved by 9.9e+1 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 3.7e-10 R
 ON THE TABLE, the page's, 3.25° off: pots 13 (78 contacts); other listings: other pots in 0 of 20, farthest ball moved by 4.3e-9 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 4.1e-9 R
 ON THE TABLE, the page's, dead straight: pots none (45 contacts); other listings: other pots in 0 of 20, farthest ball moved by 1.4e+1 R (99: potted in one and not the other); nudged 1e-15: other pots in 0 of 10, 4.4e-11 R
