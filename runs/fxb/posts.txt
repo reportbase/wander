@@ -25,3 +25,4 @@
 6. 8 heaps of 5 to 12 balls let onto a slope with 5 posts (seed 45): frozen 0, given to the tick 0, balls past a cushion 0, deepest in another 4.4e-15 of a width, still going at the end 0, posts moved in 0; events, middle 5330, most 12649; ms, middle 1037, most 2128
 6. 8 heaps of 5 to 12 balls let onto a slope with 5 posts (seed 46): frozen 0, given to the tick 0, balls past a cushion 0, deepest in another 2.4e-15 of a width, still going at the end 0, posts moved in 0; events, middle 6225, most 9119; ms, middle 781, most 2117
 7. the scale test with 5 posts on each table: 15 of 15 the same, the furthest 0
+run 2. 3000 balls set down sunk into a post, one meeting, asked both ways round (seed 7): posts moved 0, still sunk after 0
