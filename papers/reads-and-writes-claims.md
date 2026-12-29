@@ -544,6 +544,7 @@ C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b, where th
 | C13.9 | A pull puts nothing in: bends add by tangent addition, the half-bend's slope GM/(bv²), and an orbit changes only the times round. No new number. | classical | `runs/pull/check.py`; `plans/pull.md` | | R1698, R1749 | §13 "What a pull does" |
 | C13.10 | Rutherford by the half-slope, flybys within 0.13% on four of five (Galileo's 0.62% killed the prediction), a drone's attitude with no trig, the rapidity plateau on the boost's law. | measured | RUT; DRN; RAP | | | §13 "Neighbouring cases" |
 | C13.11 | How one pure state of a spin stands to one other is one number at any phases; all its states together take two. From a home, a and b stand on many rings, one for each phase, sharing the home and the one place across. The sizes do not say which ring, so a turn cannot compose them: two ratios s and t give a third of size from \|s ⊖ t\| to \|s ⊕ t\|. Every superposition is all the rings together. In standard words: a great circle of the Bloch sphere against the whole of it. | exact | `runs/spin-one-number/check.py`, `plans/spin-one-number.md` | none | R1839, R1626, R1837 | §13 "Many rings" |
+| C13.12 | Motion under a pull can be stepped as a read and a write in turn, but its write adds an amount and keeps no place of the K, so it is not the read–write cycle, and its steps are put in. | def | `plans/rwc-plan.md` | none | R1966, R1865, R1899 | §13 "A pull" |
 
 ### §14. The engines
 
@@ -566,7 +567,7 @@ C6a.2 to C6a.11, C6a.13 to C6a.15 and C6a.17 to C6a.21 are under §15b, where th
 
 | ID | Claim | Kind | Check or source | Searched | Rulings | Where |
 | --- | --- | --- | --- | --- | --- | --- |
-| C15.1 | That the world is made of read–write cycles is a separate hypothesis, not a result; it fails where a write has no read behind it. | open | | | R1319, R1320, R1435, R1745 | §15 "The world-of-cycles hypothesis" |
+| C15.1 | That the world is made of read–write cycles is a separate hypothesis, not a result; it fails where a write has no read behind it, and motion under a pull is no case of it. | open | | | R1319, R1320, R1435, R1745, R1966 | §15 "The world-of-cycles hypothesis" |
 | C15.2 | A finite tick turns the periapsis back: at one error Mercury puts any tick under 2.4 s, the double pulsar under 0.05 s. Of the reads tried only the present one adds nothing to the pulsar's period, and by itself it gives none of the decay that is measured. A limit on any tick that a law of motion might be given; the framing has none (C4.38). | measured | TCK; RWC runs 3 and 4 | | R1503, R1506, R1877 | §15 "The tick's bound" |
 | C15.3 | The hypothesis's neighbours, the nearest Whitehead; Fredkin and Zuse not opened. | reading | `plans/references-check.md` | none | R1229 | §15 "The hypothesis's neighbours" |
 | C15.4 | A write that adds goes to a continuous law as the tick shrinks; a write that keeps goes to nothing happening (Zeno), and its rate is set by the tick except for an exponential. Two predictions killed. | exact | ZNO | none | R1664, R1695 | §15 "The tick on a write that keeps" |

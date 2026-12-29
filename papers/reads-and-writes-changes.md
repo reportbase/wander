@@ -2909,6 +2909,12 @@ changed.*
 compass needle for this passage: "Build compass demo"). The passage names the page. No ruling is made and no claim is
 changed.*
 
+*29 December 2026: motion under a pull is not the read–write cycle, R1966 (Tom, of the wording offered: "Record the
+ruling"). §13, "A pull", had one cycle played as dynamics or as faced observation. It now says that a pull's motion
+can be stepped as a read and a write in turn, that its write keeps no place of the K, and that its steps are put in.
+§15 says that continuous laws are the limit of a write that adds an amount, which is not §5's, and that the hypothesis
+loses gravity as a case.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -3311,3 +3317,6 @@ whatever its parts have. "Play" is kept for what is met on the stage. "The fine 
 places and mean being a write's (R1965). Overlapping Cauchys (SEP) are moved to §9.6, and blurs and pixels (CDW) to
 §9.3. The stage's form of a point's pull, what one place tells of a mass, and the shell's equal chords are told once
 each. The slips in setting and code are in §11.3. No figure or verdict is changed.*
+
+*29 December 2026, the same day: §6.4.1's wording on the stepped pull is recorded as R1966, and its account of the
+world-of-cycles hypothesis no longer has the cycle played as dynamics.*

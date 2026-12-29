@@ -1177,21 +1177,21 @@ leaves a write; the face goes and the write's own geometry stays; and orbits wit
 pull, written. [reading]
 
 Motion under a pull can be stepped as a read and a write in turn, but its write adds an amount and keeps no place of
-the K. So it is not the cycle of *Reads and Writes* §5 (R1865, R1899), and its steps are put in. It is called the
-*stepped pull* here, and the motion Newton gives is its limit (R1318). At each body's place the pull of the others'
-current writes is read, and only the body's velocity changes by it, along the lines to its sources. Then comes the
-write, the body put down a step along its own velocity, and the pull is read again. This is Hamiltonian splitting, a
-symplectic integrator's step, and each size of step makes a law of its own. At every step size it keeps momentum and
-angular momentum exactly, the kicks being equal and opposite along the lines between bodies. With an even tick h two
-things are left over. The energy stays in a band while the steps are fine, and the band shrinks as h, or as h² where
-each read stands between two half writes; that second stepping was run for 10⁴ orbits with no drift. And the ellipse
-turns, by an angle an orbit that goes as h², so it does not close. Newton's closed ellipse is the limit (R807, R1239,
-R1348), as e^(iπ) = −1 is the limit of (1 + iπ/n)ⁿ. For one oscillator of rate ω the stepped motion is an exact turn
-while ωh < 2, by an angle φ with cos φ = 1 − (ωh)²/2, a fraction where (ωh)² is one. Read-then-write and
-write-then-read are one stepping begun half a step apart, exactly, so no first term can be observed inside it. It
-keeps its form when the world is made larger and its times are not (lengths × k, masses × k³, velocities × k, the tick
-as it was). Not shown: that the world steps. Six predictions of these two runs failed, by how they had been set or
-coded (§11.3). [float64: RWC runs 1–2]
+the K. So it is not the read–write cycle, which is *Reads and Writes* §5's (R1865, R1899, R1966), and its steps are
+put in. It is called the *stepped pull* here, and the motion Newton gives is its limit (R1318). At each body's place
+the pull of the others' current writes is read, and only the body's velocity changes by it, along the lines to its
+sources. Then comes the write, the body put down a step along its own velocity, and the pull is read again. This is
+Hamiltonian splitting, a symplectic integrator's step, and each size of step makes a law of its own. At every step
+size it keeps momentum and angular momentum exactly, the kicks being equal and opposite along the lines between
+bodies. With an even tick h two things are left over. The energy stays in a band while the steps are fine, and the
+band shrinks as h, or as h² where each read stands between two half writes; that second stepping was run for 10⁴
+orbits with no drift. And the ellipse turns, by an angle an orbit that goes as h², so it does not close. Newton's
+closed ellipse is the limit (R807, R1239, R1348), as e^(iπ) = −1 is the limit of (1 + iπ/n)ⁿ. For one oscillator of
+rate ω the stepped motion is an exact turn while ωh < 2, by an angle φ with cos φ = 1 − (ωh)²/2, a fraction where
+(ωh)² is one. Read-then-write and write-then-read are one stepping begun half a step apart, exactly, so no first term
+can be observed inside it. It keeps its form when the world is made larger and its times are not (lengths × k, masses
+× k³, velocities × k, the tick as it was). Not shown: that the world steps. Six predictions of these two runs failed,
+by how they had been set or coded (§11.3). [float64: RWC runs 1–2]
 
 The ellipse can be kept short of the limit. Stepped by the orbit's own clock (the logarithmic Hamiltonian; Mikkola and
 Tanikawa 1999, Preto and Tremaine 1999), an orbit of eccentricity 0.88 keeps its shape to rounding, and its energy to
@@ -1200,15 +1200,14 @@ orbits, where an even tick of as many steps turns it back by 2.4·10⁻² rad ev
 drifts in energy. The orbit's clock parts from the seconds' by 1.8·10⁻⁵ of the time: the clock that keeps the shape is
 not the one that counts seconds. [float64: CLK]
 
-*Reads and Writes* keeps as a separate hypothesis that the world is read–write cycles (R1320, R1484, R1745): one
-read–write cycle on one stage, played two ways (dynamics with no single face, faced observation), continuous laws
-their limit for a write that adds an amount (a write that keeps a slot has another limit; ZNO, *Reads and Writes*
-§15). The cycle has no tick (R1877), so what data give is a limit on any even tick that a law of motion might be
-given. On measured orbits (TCK) a leapfrog's tick h turns the periapsis by C(e)·(2πh/P)² an orbit, P the period, e the
-eccentricity and C(e) = (π/8)(1/γ⁴ − 5/γ⁶), γ² = 1 − e², which is under nought at every e: backward. What is left of
-the measured advance beyond general relativity's, at one error, puts h under 3.1·10⁻⁷ of Mercury's orbit (2.4 s by the
-ephemeris INPOP10a, Fienga and others 2011; 4.5 s by INPOP15a, Fienga and others 2016) and under 0.051 s for the
-double pulsar (Kramer and others 2021).
+*Reads and Writes* keeps as a separate hypothesis that the world is read–write cycles (R1320, R1484, R1745). Motion
+under a pull is no case of it (R1966). Continuous laws are the limit of a write that adds an amount; one that keeps a
+slot has another limit (ZNO, *Reads and Writes* §15). The cycle has no tick (R1877), so what data give is a limit on
+any even tick that a law of motion might be given. On measured orbits (TCK) a leapfrog's tick h turns the periapsis by
+C(e)·(2πh/P)² an orbit, P the period, e the eccentricity and C(e) = (π/8)(1/γ⁴ − 5/γ⁶), γ² = 1 − e², which is under
+nought at every e: backward. What is left of the measured advance beyond general relativity's, at one error, puts h
+under 3.1·10⁻⁷ of Mercury's orbit (2.4 s by the ephemeris INPOP10a, Fienga and others 2011; 4.5 s by INPOP15a, Fienga
+and others 2016) and under 0.051 s for the double pulsar (Kramer and others 2021).
 
 Where the pull is read from is held by data too (RWC run 3; TCK runs 1 and 3; R1464, R1503, R1506). Read from the place
 the partner had a light-time ago, it adds 4π(μ/M)(v/c) of itself to the angular momentum every orbit near a circle, μ
