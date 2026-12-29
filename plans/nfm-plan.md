@@ -197,6 +197,10 @@ summaries only; no candidate's washing out and spread were written down together
 The one kind of system that would meet criterion 3 without a model, units seen one by one with q ≥ 5 places and both
 heats measured, has not been built, as far as this search could tell. Run 1 stays not told.
 
+**Closed** (the same day; Tom: "close"). The search ends here, not told, and run 2 is not run: no `runs/nfm/score.py`
+was written, since no system was chosen. A later session that finds a system meeting all four criteria starts from
+run 2 as planned, with its script committed before the two numbers are entered.
+
 **What it says.** The hypothesis is untested on measured data. No measured system was found where both the q places'
 washing out and the spread of the direction there are measured. Gao et al.'s polarimetry, the one lead left, measures
 the two heats and no spread. The paper's "No measured system has been tried" still holds, so nothing in the paper

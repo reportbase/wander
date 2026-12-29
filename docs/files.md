@@ -766,7 +766,8 @@ out only at T_C, its spread inferred from fits; monolayer NiPS₃'s two heats me
 no spread); nothing scored; Gao et al.'s polarimetry, the one lead left, given by Tom the same day: its two heats
 measured (141 K and 120 K), no spread of the direction, so the lead is closed. A second search the same day (Tom:
 "search further"), for units seen one by one and for other q ≥ 5 compounds, found none either: ions in a flat trap only
-proposed, imaged nanomagnets two- or four-fold, CoCl₂ in graphite and BaNi₂V₂O₈ with no measured spread.
+proposed, imaged nanomagnets two- or four-fold, CoCl₂ in graphite and BaNi₂V₂O₈ with no measured spread. The search was
+closed the same day (Tom: "close"), not told; run 2 was not run.
 
 *`plans/nfc-plan.md`, the noise hypothesis against the clock model (29 Dec 2026; Tom: "plan the C4.47 test").* The first
 plan that could fail C4.47 as R1945 says it: the q-state clock model, whose q even places wash out under heat at about q
