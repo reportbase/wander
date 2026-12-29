@@ -7390,7 +7390,8 @@ separate reads, and the read in the figures is a length of time put in. And home
 home of the first page's table (R1863). So the three parts are enough to follow a thing, and they are not a read or a
 write. What is not found is still something that does all of the write's rule for a thing that moves (R1895). This rests
 on eight searches and no paper read whole, which is thin. The mechanics is classical (`runs/two-parts/check.py`;
-`plans/two-parts.md`).
+`plans/two-parts.md`). *A marble in a folded card* (`folded-card.html`) shows the fall: a slope as steep all the way for
+the sheet's pull, and felt in the fold for what it takes.
 
 **The stretch in the world** (R1832). The handover stretches a kept place over the whole, and for a place that is held
 that is put in (§5, "What the next read is", "A turn gone through again"). So is there something in the world that
@@ -8146,8 +8147,8 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a; `wedges-round.html` for §6a;
 `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
 `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`,
-`two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`, `breaks-in-half.html` and
-`in-step.html` for §15a; `two-dials.html` for §15b.
+`two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`, `breaks-in-half.html`,
+`folded-card.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

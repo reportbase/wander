@@ -956,6 +956,16 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`folded-card.html`, a marble in a folded card (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`,
+section 62; §15a's "A fall toward a sheet" (C5.54, R1865). A marble on one of two slopes that are as steep all the way,
+so its pull tells the side of the fold and not how far, and felt in the fold that takes a share of its speed against the
+card. The card rests, goes on evenly or is shoved about, a new speed by chance at each beat; or it is a round bowl,
+whose pull grows with the distance. Under it the ways of the fold and of the marble, the first way down in four even
+waits as blocks, and every share the felt can leave. Each piece is worked out in one go from one passage to the next
+(`run`, `on`, `until`). `?left=` 0 to 100, the speed left, from 50; `?card=` rest, even or shoved; `?shape=bowl`;
+`?from=` −100 to 100; `?go=0`. `window.__fold` (`state`, `run`, `at`, `steps`, `draw`). `runs/folded-card/jumps.py`
+holds its shoved card against `runs/two-parts/check.py`'s. No text on it.
+
 *`up-and-down.html`, up by half, down by half (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`,
 section 61; §2's "Comparing is the ratio told from the nexus" (C2.39). An amount in blue goes to another in red, and the
 same change is made the other way, ten steps in all, green where it is home and violet where it is not. The change is
