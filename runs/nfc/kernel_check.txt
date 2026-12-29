@@ -1,0 +1,5 @@
+q=6 T=1.0 clusters=1: <cos qPhi> +0.0055  s 0.9204 ± 0.0002
+q=6 T=1.0 clusters=0: <cos qPhi> +0.0067  s 0.9197 ± 0.0002
+q=6 T=0.4 clusters=1: <cos qPhi> +0.9982  s 0.1945 ± 0.0001
+q=6 T=0.4 clusters=0: <cos qPhi> +0.9982  s 0.1944 ± 0.0001
+q=2 T=2.0: exact s 0.7923;  clusters 0.7921;  Metropolis alone 0.7924
