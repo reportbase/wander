@@ -7036,7 +7036,7 @@ force the Cauchy, since the chord's fold has a whole bit too (R1686).
 A place is kept, home goes to its middle and stays there, and the next read's places are no wider than that step. That
 is the rule of the write, and §5 works it out. As there, the places, the bits and what is kept are the write's, laid
 on a read's density, also where a read is said to have them (R1955). This section asks what in the world does any of
-it, and what does all of it.
+it, and what does all of it; "The cases sorted" has the answers in one table.
 
 It asks three things. What keeps one place of the K, act after act, and starts the next read from what is kept? "A
 grain of dust" does, by an answer that leans (§5, "An answer that leans", says what the lean costs), and "A layer that
@@ -7062,6 +7062,38 @@ places are just as wide as that step, act after act, until the pieces are too sh
 `runs/section-15a-cold/check.py`). For a thing that moves nothing was found that does all of it. A grain of dust keeps
 one of two at every arrival, by an answer that only leans. A home held in one of a row of like hollows goes on by one
 when the thing has gone a place, sharply, with K held and no beat. Neither has places that narrow with home's step.
+
+**The cases sorted.** Three things are asked of each, the three the write's rule asks: is one place of the K kept, is
+the next read taken from it, and are the next places no wider than home's step? One line does most of the sorting. A
+case that keeps a place *picks* one of the K. A case that takes in a whole *amount*, as a body does its pull, keeps
+none, and is no cycle (R1865, R1899, R1966). Only the layer meets all three.
+
+| case | one place of the K kept | the next read taken from it | places no wider than home's step |
+|---|---|---|---|
+| *All of the rule* | | | |
+| a layer of rock that breaks at its middle (R1849) | yes | yes | yes, until its pieces are too short to break |
+| *In part* | | | |
+| the count of a superconducting ring, which people built (R1862) | yes | yes, K held | no, the width is the wire's |
+| a point drawn over a crystal by a spring (R1862) | yes | yes, K held | no, the width is the crystal's |
+| a grain of dust in a plasma (R1846) | one of two, by an answer that leans | yes, one step at a time | no, the step is always the same |
+| a quantum measurement, made again (R1643, R1645) | yes, the outcome | in part: what is asked next is the setting's | no |
+| *One write, and no cycle* | | | |
+| a ball on a ridge (R1835) | yes, once | no | no |
+| lava's grains caught along the earth's field (R1869) | a direction, held for good | no flow sets the next | no |
+| a photon that meets an atom on two paths (DCH, §15; R1750) | in part | no | no |
+| *No cycle* | | | |
+| motion under a pull (§13; R1966) | no, an amount is added | | |
+| a star that falls through a disc of gas (R1865) | no, an amount is added | | |
+| a body that grows by what hits it (R1899) | no, an amount is added | | |
+| a needle drawn to a field (R1833) | no, it comes to the thing itself | | |
+| a grain in sand's ripples under a wave (R1855) | its hollow, which sets nothing | no, the stroke is the wave's | |
+| *Open* | | | |
+| a nucleus that decays (§15; R1435) | whether it is a write is not known | | |
+
+The grain of dust is the nearest call. What it gains is a charge, an amount; but each arrival is one of two kinds, so
+one of two is picked, and that this is a place kept is a reading ("A grain of dust"). The sorting is a reading
+throughout, from what the passages here and in §§13 and 15 say of each. It is no count of what the world does, since
+the cases are those that were looked for.
 
 **A grain of dust** (R1846). Something in the world does go one step toward a side, always the same (§5, "How much of
 the record is enough"). Take a grain of dust in a plasma, a gas whose electrons have come loose, and out of strong

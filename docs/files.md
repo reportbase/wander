@@ -238,7 +238,7 @@ of seven pages against the parts of the write's rule. Made for it, `runs/side-by
 side of home and the next places f times as wide as its step, the longest step makes places (J − ½)f times as wide as
 the last, so a thing that moves is lost where that is under one: at one place to a side, and at two by sand's 0.625. The
 paper had this for the half (§5, "What the half costs"). No ruling; since the same day it is §5's "How many places to a
-side", C5.93 (Tom: "Add it to section 5").
+side", C5.94 (Tom: "Add it to section 5").
 
 *Essay 73, The total at the foot (29 Dec 2026, Tom, asked whether to add three findings to the paper and write an essay
 on which slips show: "yes, add the three findings and write the essay").* `papers/essays/73-the-total-at-the-foot.md`,
@@ -1677,6 +1677,9 @@ paper, and the two lists put together. Forty-four repairs, made the same day, mo
 thing or without the condition it holds under (KAL's slots, Mercator's formula, the least error along a link, what a
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
+
+*The cases of the write in the world sorted (29 Dec 2026, Tom: "Add table and fix lines").* *Reads and Writes* §15a has a
+table of fourteen, "The cases sorted"; a new case found goes in it as well as in a passage of its own.
 
 *The physics paper's §6.4 read cold, seven changes (29 Dec 2026, Tom: "Make all seven changes").* Motion under a pull is
 the "stepped pull", not the read–write cycle; SEP is told in §9.6 and CDW's blurs in §9.3; "the fine read" is "K places

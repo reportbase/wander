@@ -2915,8 +2915,12 @@ can be stepped as a read and a write in turn, that its write keeps no place of t
 §15 says that continuous laws are the limit of a write that adds an amount, which is not §5's, and that the hypothesis
 loses gravity as a case.*
 
+*29 December 2026: §15a has its cases in one table (Tom: "Add table and fix lines"). Fourteen are sorted by the three
+things the write's rule asks. The layer of rock meets all three, four meet them in part, three are one write and no
+cycle, five are no cycle, and the decay is open. New: C5.93. No ruling is changed.*
+
 *29 December 2026, the same day: how many places to a side, a paragraph in §5 after "What the half costs", with claim
-C5.93 (Tom, asked whether to add essay 74's finding: "Add it to section 5"). That two to a side are too few by the half
+C5.94 (Tom, asked whether to add essay 74's finding: "Add it to section 5"). That two to a side are too few by the half
 was there. New are any part f, the exact bound on how far home can go, and the figures at 1 and 0.625. No ruling is made
 and no premise is moved.*
 
@@ -3325,3 +3329,7 @@ each. The slips in setting and code are in §11.3. No figure or verdict is chang
 
 *29 December 2026, the same day: §6.4.1's wording on the stepped pull is recorded as R1966, and its account of the
 world-of-cycles hypothesis no longer has the cycle played as dynamics.*
+
+*29 December 2026, the same day: §8.1 and §13.3 no longer call a measurement's outcome the read–write cycle's write
+outright. It is a write of the cycle's kind, and a cycle only in part, since the kept place does not say what is asked
+next (Tom: "Add table and fix lines").*
