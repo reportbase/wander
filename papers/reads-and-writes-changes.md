@@ -2797,6 +2797,9 @@ ruling, no number changed; the first page is as it was.*
 *29 December 2026: `enlarged.html` for §1's "The thumb, assigned and unassigned", C4.60 (Tom: "build the next demo").
 The passage names the page. No ruling is made and no claim is changed; the first page is as it was.*
 
+*29 December 2026, the same day: `with-a-stick.html` for §11's "One length counted makes the rationals", C11.8 (Tom:
+"build the next demo"). The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
