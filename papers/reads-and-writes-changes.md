@@ -2735,6 +2735,10 @@ that a + b = 1, the same for every anchored pair, with nothing of physical space
 In "Relation space and physical space" physical space now gives the size of the whole, not a + b = 1. C4.56 added. The
 first page is as it was.*
 
+*29 December 2026: R1960 (Tom: "pi/2 is the sum of the weights between a and b."; "rule and record"). §1 gains "π, the
+sum of the weights": π/2 is the sum of the weights from all a to all b, with no distance in relation space; the summing
+is physical space's, and π comes with a = b, π/4 on each side. C4.57 added. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

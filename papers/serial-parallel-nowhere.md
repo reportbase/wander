@@ -10645,6 +10645,13 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1960** (29 Dec 2026; Tom: "pi happens when you declare a=b. pi/2 is the distance from a to b."; "sorry. no distance
+  in relation space, that is physical space. pi/2 is the sum of the weights between a and b."; "rule and record"). **π/2
+  is the sum of the weights between a and b, the Cauchy density from all a to all b; there is no distance in relation
+  space, distance being physical space's.** The weights are the relation space's, the sum is reached only as a total at
+  no K (R1607), and the summing is physical space's (R1957). The quarter arc's length is the same number but physical
+  space's (R1694). π comes with the declaration a = b, which is in the weights through the thumb; the sum splits π/4 on
+  each side. Never call π/2 a distance in relation space. §1, "π, the sum of the weights"; C4.57.
 - **R1959** (29 Dec 2026; Tom: "the relation space is all the ways that a and b stand to other, such that a+b=1. does
   not matter what a and b are, as long as they are anchored to each other. this has nothing to do with physical space.";
   "rule and record"). **The relation space is all the ways a and b stand to each other such that a + b = 1, the same for
