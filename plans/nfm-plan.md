@@ -165,8 +165,13 @@ committed: its reporting summary (MOESM2, `0188bbf5…`) and the source data for
 signal against heat, its square root against 1 − T/T_N, the polar patterns at each heat with ρ, and the Monte Carlo's
 structure factors. None of them is a spread of the spin direction. ρ and the polar patterns carry the spin direction
 only through the fitted tensor model and averaged over domains in the spot, so a spread taken from them would need a
-model, which the plan bars. The Supplementary Information itself (MOESM1, with Supplementary Notes 4 to 7) was not among
-the files and was not checked. Run 1 stays not told.
+model, which the plan bars. Last, Tom gave the Supplementary Information (MOESM1, 41 pages, `2022247c…`), read whole as
+text and not committed. Its Supplementary Notes 4 to 7 work out where the signal comes from and how its patterns follow
+from symmetry. Supplementary Note 3 writes the model as the q-state clock model and gets K₆ only by matching the Monte
+Carlo's contrast between the two phases. From that it puts "the true effective six-fold anisotropy in the material" in
+"the hundreds of µeV range", and says the simulated sheet is about ten times smaller than the laser spot. No note
+measures a spread of the spin direction, at T_N or anywhere. Every file of the article has now been read, and run 1
+stays not told.
 
 **What it says.** The hypothesis is untested on measured data. No measured system was found where both the q places'
 washing out and the spread of the direction there are measured. Gao et al.'s polarimetry, the one lead left, measures
