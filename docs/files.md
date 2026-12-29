@@ -956,6 +956,16 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`on-a-hilltop.html`, a ball on a hilltop (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section
+63; §15a's "A ridge" (C5.29, R1835). A round hill from above with 2, 4 or 8 hollows evenly about it, a ridge between
+each two, and a wind the same all over it. The ball is let go just on top, a little off, or knocked, and is green where
+it ends in the hollow the wind blows to and violet where it does not. Under it every way the wind can blow by the hollow
+the ball ends in, and how often it is the right one for every way to miss the top, against chance. The hollows begin at
+`TOP`, inside which the hill is round and the knocks are given. `?hollows=` 2, 4 or 8, from 4; `?wind=` 0.0001, 0.001 or
+0.01; `?how=` top, off or knock; `?by=` 0.01 to 30, how far off against how far the wind would move it; `?to=` 0 to 359,
+the way it blows; `?go=0`. `window.__hill` (`state`, `fall`, `share`, `slot`, `draw`, `long`). `runs/ridge/check.py` is
+the paper's own run. No text on it.
+
 *`folded-card.html`, a marble in a folded card (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`,
 section 62; §15a's "A fall toward a sheet" (C5.54, R1865). A marble on one of two slopes that are as steep all the way,
 so its pull tells the side of the fold and not how far, and felt in the fold that takes a share of its speed against the

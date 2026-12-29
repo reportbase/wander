@@ -78,6 +78,7 @@ concepts of the papers."):
 | Read always toward one place across, the acts never place a direction; toward two in turn they do, each act with all of K (§10, C10.5, R1780, R1783) | `find-star.html` | yes: along only; up only; which was asked when lost |
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
 | A pull alike at any distance tells the side and not how far, and a body that loses a share of its speed at each passage closes in on what pulls it, at rest or going on evenly (§15a, C5.54, R1865) | `folded-card.html` | yes: no felt in the fold; a round bowl |
+| One place of the K can be kept with a jump, once, by a ball set just on a ridge and pushed toward the thing (§15a, C5.29, R1835) | `on-a-hilltop.html` | yes: set down a little off the top; knocked |
 | Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
 | Tied and shaken, far things keep step in a block, and not in a row or a sheet, though none is at rest (§15a, C5.79, R1869) | `in-step.html` | yes: the ties to the sides cut, and all are rows; a tenth as strong, a block still does |
 | A comparison, the difference over the total, is the ratio told with home at the nexus, and changing the two over changes its side alone (§2, C2.39) | `up-and-down.html` | yes: the change told against what was there, and there and back is not home |
@@ -1484,3 +1485,34 @@ with half taken it is 1.35 and 2.16 where the spread is 1 and 4 of the first ste
 marble follows closer for that reason (`runs/folded-card/jumps.py`). The marble dragged, the arrow keys, every button,
 played by itself, touch, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with no errors and
 nothing off the side. `npm test` was not run, nor a real phone.
+
+## 63. A ball on a hilltop (`on-a-hilltop.html`)
+
+29 December. Tom: "build the next demo". The passage is §15a's "A ridge" (C5.29, R1835).
+
+**What it shows.** A round hill with hollows evenly about it, two, four or eight, and a ridge between each two. A ball
+is let go just on top, and there is a wind. The ball ends in the hollow the wind blows to, however weak the wind: a
+weaker one only takes longer. On a ridge the wind is all that acts across, and it acts toward that hollow. Turn the wind
+a hair past a ridge and the ball ends in the next one. So where it ends jumps, though nothing in the wind does.
+
+**What goes in.** The way the wind blows, dragged round the hill, and how strong it is.
+
+**What is taken away.** The very top. Set down off it by as much as the wind would move it, any way round, the ball goes
+right three times in four with two hollows, once in two with four and once in four with eight. Or it is knocked on the
+way, by as much: 0.73, 0.52 and 0.31. Either way it still ends in one of the hollows, and nothing in how it lies there
+says whether it is the right one.
+
+**Every case at once.** Every way the wind can blow, by the hollow the ball ends in: steps from the very top, scattered
+dots from anywhere else. And every way to miss the top, from a hundredth of what the wind would move it to thirty times
+that, going from always right down to chance.
+
+**What it does not show.** A cycle: for another act there would have to be a ridge where the ball lies. Nor a read, nor
+what keeps a place in general. What is put in is the wind, the same all over the hill, land alike on both sides of every
+ridge, a ball that a push moves at once and that nothing carries on, and a top that is quite round, out to a third of
+the way. The knocks are given on that top alone. The mechanics is classical.
+
+**Checked.** In the page's own code, 13,500 falls from the very top, with every wind and 2, 4 and 8 hollows: all of them
+end in the hollow the wind blows to. Off the top or knocked, 45,000 more, the share that go right is the one the
+figure's curve gives, to within 0.03 at the worst (ten times as far off as the wind would move it) and 0.02 elsewhere.
+The wind dragged, the arrow keys, every button, played by itself, touch, reduced motion, light and dark, and windows of
+320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
