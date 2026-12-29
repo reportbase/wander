@@ -354,25 +354,35 @@ can stand, and all of them at once are the relation space. There is no index int
 none is reached before another (R1720). Earlier pages and quoted rulings call the relation space the sweep and the
 nexus the corner, and write a, b, A and B as h, v, H and V; they are the same things (R1720, R1722, R1724).
 
-*Relation space and physical space* (R1956; Tom: "all the pieces are well explored, we are just trying to put them
-back together again"; "physical space gives the whole, a read can't declare it"; "the relation space may seem not very
-important relative to the physical space, but it has one critical super power, you can know the relation of two
-anchored relations without knowing their size."; "no need to remove the ring or circle, they are part of the full
-picture, but not necessary for understanding K."; asked whether to rule and record it: "rule and record"). Relation
-space is how a and b stand. A read of it presents the Cauchy density in thumbs, home to the horizon, the thumb 1, with
-no backside and no concept of anything (R1955), and it has no size, no whole, no logic and no options. Physical space,
-which is physics named to stand against relation space (R1939), gives the rest: the two things and their sizes, the
-whole they share, a + b = 1, which of them is a, the thumb's value, K, and the write with its strategies, its history
-and every computation (R1801). The whole comes with the two things, so it is not fixed from outside in the sense of
-the test above. The read is in relations and the write in lengths. One number stands between them, the thumb's value:
-relation times it is length. The step rules, the handover and the two shares need no other length, and m alone is a
-second, from the thing. So the relation of two anchored relations can be known without their size, and a size never
-without a relation, a measured length being a relation to a standard. The knowing is physical space's, us included,
-never the read's. That is relation space's one power. The ring and the circle are part of the full picture and stay in
-it; they are not needed to understand K. That physical space gives K says whose it is, and not that it sets it: K
-comes out of its situation (§4, "The noise hypothesis"; R1958). Every piece is classical or on record, and the
-arrangement is the series'. Never say relation space has a size, a whole, a logic or an option, nor that the read
-knows anything.
+*Relation space and physical space* (R1956; Tom: "all the pieces are well explored, we are just trying to put them back
+together again"; "physical space gives the whole, a read can't declare it"; "the relation space may seem not very
+important relative to the physical space, but it has one critical super power, you can know the relation of two anchored
+relations without knowing their size."; "no need to remove the ring or circle, they are part of the full picture, but
+not necessary for understanding K."; asked whether to rule and record it: "rule and record"). Relation space is how a
+and b stand. A read of it presents the Cauchy density in thumbs, home to the horizon, the thumb 1, with no backside and
+no concept of anything (R1955), and it has no size, no whole, no logic and no options. Physical space, which is physics
+named to stand against relation space (R1939), gives the rest: the two things and their sizes, the size of the whole
+they share (R1959), which of them is a, the thumb's value, K, and the write with its strategies, its history and every
+computation (R1801). The whole comes with the two things, so it is not fixed from outside in the sense of the test
+above. The read is in relations and the write in lengths. One number stands between them, the thumb's value: relation
+times it is length. The step rules, the handover and the two shares need no other length, and m alone is a second, from
+the thing. So the relation of two anchored relations can be known without their size, and a size never without a
+relation, a measured length being a relation to a standard. The knowing is physical space's, us included, never the
+read's. That is relation space's one power. The ring and the circle are part of the full picture and stay in it; they
+are not needed to understand K. That physical space gives K says whose it is, and not that it sets it: K comes out of
+its situation (§4, "The noise hypothesis"; R1958). Every piece is classical or on record, and the arrangement is the
+series'. Never say relation space has a size, a whole, a logic or an option, nor that the read knows anything.
+
+*Every anchored pair, one relation space* (R1959; Tom: "the relation space is all the ways that a and b stand to other,
+such that a+b=1. does not matter what a and b are, as long as they are anchored to each other. this has nothing to do
+with physical space."; "rule and record"). The relation space is all the ways a and b stand to each other such that a +
+b = 1. It is the same for every anchored pair, whatever a and b are (§1, "One relation space, and prior to geometry";
+R1692, R1693), and it has nothing to do with physical space. Its 1 has no size, as the thumb's 1 has none: a and b are
+shares of it. Physical space gives that 1 its size, as it gives the thumb its value (R1955), so what the passage above
+gives physical space is the size of the whole, and a + b = 1 is the relation space's. A sizeless 1 is no size, so
+relation space still has no size and no whole of amounts. π stays where it was put: the weight from home to a = b, π/4 =
+1 − 1/3 + 1/5 − …, needs no geometry, and it is reached only as a total, at no K (R1607), and only at a = b, which is
+the dual vantage's (R1766, R1957). Never say a + b = 1 is physical space's.
 
 *The exchange.* Swapping a and b changes how the two ends are written: what was all a is now all b. It moves no home
 (§5; R1880), and it leaves the nexus where it is. Written as the **ratio** s = b/a, which runs from 0 at home without

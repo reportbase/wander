@@ -10645,6 +10645,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1959** (29 Dec 2026; Tom: "the relation space is all the ways that a and b stand to other, such that a+b=1. does
+  not matter what a and b are, as long as they are anchored to each other. this has nothing to do with physical space.";
+  "rule and record"). **The relation space is all the ways a and b stand to each other such that a + b = 1, the same for
+  every anchored pair, whatever a and b are; it has nothing to do with physical space. Its 1 has no size, as the thumb's
+  1 has none; physical space gives the 1 its size (R1955).** Rewords R1956's clause: physical space gives the size of
+  the whole, not a + b = 1. Relation space still has no size and no whole of amounts, a sizeless 1 being no size. π
+  stays the dual vantage's, reached as a total only at a = b (R1766, R1607, R1957). Never say a + b = 1 is physical
+  space's. §1, "Every anchored pair, one relation space"; C4.56.
 - **R1950** (28 Dec 2026; Tom, asked whether a read's places being alike could replace each place having a next: "we
   have k discrete slots thats it.   but a relation space creates the curviture.   we just overlay k on top."). **K is
   discrete slots, a finite number, each with a next, and nothing else. The relation space creates the curve, and K is
