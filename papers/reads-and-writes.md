@@ -2572,16 +2572,22 @@ against what it can absorb, and knows nothing of the Cauchy: K is not set but co
 is a hypothesis, kept apart from what the paper claims, as the world-of-cycles hypothesis is (R1745): nothing rests on
 it, and it does not say that things find a K (R1809, R1854).
 
-*Its number* is §3's. Let the noise be a share σ, as the fisheye is. Then K is about π/√(8σ), or 1.11/√σ: 4 at a
-tenth, 12 at a hundredth and 36 at a thousandth. Half the noise takes K up by √2, and where the noise is that of m
-independent parts, going as 1/√m, K grows as the fourth root of m. Where the noise is an amount, home's scale comes
-in, and K goes as the cube root of how many times the noise that scale is: 10 at a thousand times, growing as the
-sixth root of m (computed, `runs/noise-fisheye/check.py`). Which of the two a system's noise is has to be said first.
-The places themselves can be far wider than the noise; what is under it is the fisheye. And it is so next to home
-only, since toward the horizon no K makes the fisheye small (R1870). The box figures above are of another layout, and
-give no count here. It is a claim a measurement could fail, by a system whose K, found some other way, is far from
-this. The one run made, on photons, held the noise against the width of a place and not against the fisheye, so it
-does not test this (`plans/k-layout.md`).
+*Its number* is §3's. Let the noise be a share σ, as the fisheye is. Then K is about π/√(8σ), or 1.11/√σ: 4 at a tenth,
+12 at a hundredth and 36 at a thousandth. Half the noise takes K up by √2, and where the noise is that of m independent
+parts, going as 1/√m, K grows as the fourth root of m. Where the noise is an amount, home's scale comes in, and K goes
+as the cube root of how many times the noise that scale is: 10 at a thousand times, growing as the sixth root of m
+(computed, `runs/noise-fisheye/check.py`). Which of the two a system's noise is has to be said first. The places
+themselves can be far wider than the noise; what is under it is the fisheye. And it is so next to home only, since
+toward the horizon no K makes the fisheye small (R1870). The box figures above are of another layout, and give no count
+here. It is a claim a measurement could fail, by a system whose K, found some other way, is far from this. It has failed
+on one system, a made one. In the q-state clock model, a sheet of magnets each held to q even directions, jostled by
+heat, the q places pass for continuous once the spread of neighbouring directions is about 3.7 to 4.0 divided by q: one
+over the noise, the width of a place against the spread, as classical physics has it (José, Kadanoff, Kirkpatrick and
+Nelson 1977). There the hypothesis, its σ declared beforehand as that spread, gives a count of 1.4 to 2.0 where 6 to 12
+places wash out, and as an amount 1.1 to 1.5 (`plans/nfc-plan.md`, run 4). It is a simulation, no evidence about the
+world; the crystal hands the magnets their count, so it says nothing of whether physical space finds one. No measured
+system has been tried. The one run on photons held the noise against the width of a place, so it does not test this
+(`plans/k-layout.md`).
 
 **K is a setting from physical space.** It is not where relation space meets physical space: that is where the thumb
 is given a value, and K, the resolution, is a second setting, not tied to it (R1939). It is the write's, and the read
