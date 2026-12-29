@@ -39,3 +39,24 @@ On 20 heaps with pieces of 0.04 √(R/G) the slowest took a quarter of what it d
 
 8. The places of rest are within 0.01 R in the middle, and three in four within 0.05 R, of those by pieces of 0.005.
 9. Predictions 3, 5, 6 and 7 hold with it.
+
+### What came out
+
+`runs/fhp/heaps.txt`. 80 heaps, one engine at a time on the machine:
+
+| | middle | nine in ten under | slowest | all |
+| --- | --- | --- | --- | --- |
+| before | 0.38 s | 1.5 s | 2.7 s | 49 s |
+| run 1 | 0.21 s | 0.78 s | 1.4 s | 25 s |
+| run 2 | 0.14 s | 0.55 s | 1.4 s | 18 s |
+
+1. Killed: 58 heaps of 60. In two a step's length was asked after the hold had ended a ball's slip, not before; asked before, 40 of 40 on the same seeds. On a level table it is asked before, as it was; on a slope after, which goes by how the ball then is.
+2. Killed: about half the time, not a fifth.
+3. Held: 265 of 265, and the scale test.
+4. Held: 0.0019 R in the middle against 0.0020 for the engine before, 388 balls; three in four within 0.019 for both.
+5. Held: 80 heaps of TLT's seeds and 96 with posts, all at rest, deepest 8·10⁻¹⁵ of a width.
+6. Killed: the slowest takes half of what it did, and all of them together 0.37.
+7. Held: 15 of 15, and 200 putts of 200 on slopes.
+8. Held (0.0045 R, and 0.029 for three in four), and not taken up, since 4 held: the pieces stay as short as they were. They would save another third.
+
+What is left is spread evenly: no one part of the work is a quarter of it. Solving less finely saved nothing.

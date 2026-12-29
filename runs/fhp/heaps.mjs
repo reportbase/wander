@@ -1,8 +1,8 @@
 // FHP (29 Dec 2026, plans/fhp-plan.md): heaps on a slope, faster. The engine is loaded as a page loads it, not in Node's vm, which looks each global up afresh.
-// node runs/fhp/heaps.mjs same OLD SEED N | rest SEED N OLD [piece …] | level OLD | down | scale
+// node runs/fhp/heaps.mjs rest SEED N OLD [piece …] | time ENGINE SEED N | same A B SEED N | down (level tables and scaling: runs/fxb/posts.mjs, runs/cup/cup.mjs, runs/tlt/table.mjs)
 import fs from 'fs';
-const NEW = new URL('../../pool-engine.js', import.meta.url), load = f => (0, eval)('(()=>{' + fs.readFileSync(f, 'utf8') + '\n;return s=>eval(s)})()'), [, , part, ...arg] = process.argv, E = load(NEW), R = E('R'), LX = E('LX'), LZ = E('LZ'), MUR = E('MU');
-let sd = 7; const rnd = () => (sd = sd * 48271 % 2147483647) / 2147483647, mid = a => [...a].sort((x, y) => x - y)[a.length >> 1], q = a => a.reduce((x, y) => x + y, 0), g = x => x.toPrecision(2);
+const NEW = new URL('../../pool-engine.js', import.meta.url), load = f => (0, eval)('(()=>{' + fs.readFileSync(f, 'utf8') + '\n;return s=>eval(s)})()'), [, , part, ...arg] = process.argv, E = load(NEW), R = E('R'), LX = E('LX'), LZ = E('LZ');
+let sd = 7; const rnd = () => (sd = sd * 48271 % 2147483647) / 2147483647, mid = a => [...a].sort((x, y) => x - y)[a.length >> 1], g = x => x.toPrecision(2);
 const way = () => { for (;;) { const p = [2 * rnd() - 1, 2 * rnd() - 1], l = Math.hypot(...p); if (l > .1 && l < 1) return [p[0] / l, p[1] / l]; } };
 // 5 to 15 balls, a slope the drag does not hold, one of them pushed
 const heap = () => { const n = 5 + Math.floor(11 * rnd()), sl = way().map(x => x * (.015 + .02 * rnd())), B = []; while (B.length < n) { const x = (rnd() - .5) * (LX - 3 * R), z = (rnd() - .5) * (LZ - 3 * R); if (B.every(b => Math.hypot(b.x - x, b.z - z) > 2.04 * R)) B.push(E('ballOf')(B.length, x, z)); } return { B, sl, u: way() }; };
@@ -11,3 +11,9 @@ const key = r => JSON.stringify([r.final, r.contacts, r.sunk, r.cushions, r.even
 if (part === 'rest') { sd = +arg[0]; const N = +arg[1], O = load(arg[2]), P = arg.slice(3).map(Number), who = [['before', O, 0], ['now', E, 0], ...P.map(p => [`pieces of ${p}`, E, p])], off = who.map(() => []), ms = who.map(() => []), ev = who.map(() => []), bad = who.map(() => 0);
     for (let i = 0; i < N; i++) { const h = heap(), ref = play(O, h, .005).r.final; who.forEach(([, F, p], k) => { const { r, ms: m } = play(F, h, p); ms[k].push(m); ev[k].push(r.events ?? NaN); if (r.events === undefined || r.spent || r.final.some(b => b.vx || b.vz)) bad[k]++; r.final.forEach((b, j) => off[k].push(Math.hypot(b.x - ref[j].x, b.z - ref[j].z) / R)); }); }
     who.forEach(([w], k) => console.log(JSON.stringify({ seed: +arg[0], w, off: off[k].map(x => +x.toPrecision(3)), ms: ms[k].map(Math.round), ev: ev[k], bad: bad[k] }))); }
+// the first change alone (the same sums on plain numbers) or any two engines: heaps, every other one with 5 posts, the same bit for bit
+if (part === 'same') { const O = load(arg[0]), N2 = load(arg[1]); sd = +arg[2]; const N = +arg[3]; let same = 0; for (let i = 0; i < N; i++) { const h = heap(); if (i % 2) for (let k = 0; k < 5;) { const r = R * (.5 + .75 * rnd()), x = (rnd() - .5) * (LX - 4 * R), z = (rnd() - .5) * (LZ - 4 * R); if (h.B.every(b => Math.hypot(b.x - x, b.z - z) > 1.02 * (b.r + r))) h.B.push({ ...E('ballOf')(100 + k++, x, z), r, fixed: true }); }
+        if (key(play(O, h).r) === key(play(N2, h).r)) same++; } console.log(`1. ${N} heaps, half with posts, on two engines (seed ${arg[2]}): the same bit for bit ${same}`); }
+if (part === 'down') for (const [sl, u, v] of [[[.03, 0], [1, 0], 1], [[.03, 0], [1, 0], 0], [[0, .03], [0, 1], 2]]) { const b = play(E, { sl, u: u, B: [E('ballOf')(0, -3, 0)] }).r, w = b.final[0]; console.log(`one ball on a slope of ${sl}, straight down: ends at ${g(w.x)}, ${g(w.z)}, going ${Math.hypot(w.vx, w.vz)}, after ${b.frames.length} frames`); }
+// times, one engine alone, as a page has it: the slowest and the sum of N heaps
+if (part === 'time') { const O = load(arg[0]); sd = +arg[1]; const ms = []; for (let i = 0; i < +arg[2]; i++) ms.push(play(O, heap()).ms); console.log(JSON.stringify(ms.map(Math.round))); }

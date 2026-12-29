@@ -793,9 +793,9 @@ function simulateEvents(B0, ang, power, w, vy) {
     let since = null;
     while (t < tEnd && events < EV_MAX) {
         if (sloped()) for (const b of B) if (!b.sunk && !airborne(b) && Math.hypot(b.vx, b.vz) <= EPS && Math.hypot(...slipOf(b)) <= EPS) b.vx = b.vz = b.wx = b.wz = 0;   // a going that is none: a heap held to 10⁻¹⁴ is at rest
-        const M = B.map(sloped() ? phaseOf : motionOf), K = holdOf(B, M, pushes);
-        if (sloped()) for (let i = 0; i < n; i++) if (M[i].bare) M[i] = motionOf(B[i]);
-        let Tm = Infinity; for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T);
+        const M = B.map(sloped() ? phaseOf : motionOf); let Tm = Infinity; if (!sloped()) for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T);
+        const K = holdOf(B, M, pushes);
+        if (sloped()) for (let i = 0; i < n; i++) { if (M[i].bare) M[i] = motionOf(B[i]); if (M[i].ph !== 'none') Tm = Math.min(Tm, M[i].T); }   // (after the hold, which may have ended a slip)
         if (K) { if (!over.size && M.every(m => m.ph === 'still' || m.ph === 'none')) break; Tm = sloped() ? longer(K) : short; for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T); }
         for (const o of over.values()) Tm = Math.min(Tm, Math.max(0, o.t - t));
         // a grip as slow as a heap's last creep is sized to end the slip in a piece, so it drags where it should hold, and a ball leaning on another went on at a
