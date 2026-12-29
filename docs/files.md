@@ -1695,6 +1695,10 @@ two wordings ruled as R1896 and R1897 (Tom: "yes"): there are three ways to take
 free, and by the handover, and one of them is put in; and an orientation says which place is home, which a write moves,
 and which way round the ring runs, which it does not.*
 
+*`runs/r1958-hold/check.py` (29 Dec 2026, Tom: "check the 15a case"; "Record it"): §15a's "What a hold costs" as R1958's
+case, written after the reading. The places a hold cannot tell apart are 2K with K about π/2 times the greatest push
+over the hold, and each is an equal share of the Cauchy wherever home stands; standard library only. C5.92.*
+
 *`plans/section-15a-cold.md`, `runs/section-15a-cold/check.py` (27 Dec 2026, Tom: "Read section 15a cold"): the write
 in the world, with the five passages that came into it from §5 the day before, read straight through by a Claude new to
 it and by the one that keeps the paper, and its cited papers looked up by a third. One point for Tom, with a wording

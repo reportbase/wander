@@ -2708,6 +2708,11 @@ space, which does not set K and knows only its situation, the distortion now aga
 of that. "The noise hypothesis" gains the same said from physical space's side. C4.55 added. The first page stays as it
 is.*
 
+*29 December 2026: §15a's "What a hold costs" is R1958's case (Tom: "check the 15a case"; "Record it"): only the
+greatest push and the hold go in, no Cauchy, and the places the hold cannot tell apart are each an equal share of the
+Cauchy wherever home stands; what is compared is push against hold, not fisheye against noise, so this K is a ceiling.
+`runs/r1958-hold/check.py`, written after the reading; C5.92. No new ruling.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
