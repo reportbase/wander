@@ -7181,7 +7181,8 @@ on flat ground before each fork, four times as long as before the last.
 at each fork, and its branch is the next stream, so its share of the flow is doubled, less one if it went past the tip:
 the kept half is taken as the whole. That is the handover's doubling on another law. Apart from the nexus its edges are
 not the read's, and two flows are two lots of one stuff (R1688). So it is not a read. The stream was not found so read
-in one search, and the rest was not searched for (`runs/ridge/check.py`; `plans/ridge.md`).
+in one search, and the rest was not searched for (`runs/ridge/check.py`; `plans/ridge.md`). *A leaf on a stream that
+forks* (`leaf-stream.html`) shows it, and what stirring the water does to it.
 
 **What gives way** (R1862). Is there something in the world that holds while a thing goes on, and gives way when it has
 gone one place (§5, "When the thing has gone a place")? Yes: a home held in one of a row of like hollows and tied to the
@@ -8162,7 +8163,7 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
 `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`,
 `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`, `breaks-in-half.html`,
-`folded-card.html`, `on-a-hilltop.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
+`folded-card.html`, `on-a-hilltop.html`, `leaf-stream.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

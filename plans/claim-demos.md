@@ -79,6 +79,7 @@ concepts of the papers."):
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
 | A pull alike at any distance tells the side and not how far, and a body that loses a share of its speed at each passage closes in on what pulls it, at rest or going on evenly (§15a, C5.54, R1865) | `folded-card.html` | yes: no felt in the fold; a round bowl |
 | One place of the K can be kept with a jump, once, by a ball set just on a ridge and pushed toward the thing (§15a, C5.29, R1835) | `on-a-hilltop.html` | yes: set down a little off the top; knocked |
+| An ideal stream that forks pictures the whole cycle: the kept half is the next whole (§15a, C5.30, R1835) | `leaf-stream.html` | yes: the water stirred; uneven forks told as even |
 | Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
 | Tied and shaken, far things keep step in a block, and not in a row or a sheet, though none is at rest (§15a, C5.79, R1869) | `in-step.html` | yes: the ties to the sides cut, and all are rows; a tenth as strong, a block still does |
 | A comparison, the difference over the total, is the ratio told with home at the nexus, and changing the two over changes its side alone (§2, C2.39) | `up-and-down.html` | yes: the change told against what was there, and there and back is not home |
@@ -1516,3 +1517,43 @@ end in the hollow the wind blows to. Off the top or knocked, 45,000 more, the sh
 figure's curve gives, to within 0.03 at the worst (ten times as far off as the wind would move it) and 0.02 elsewhere.
 The wind dragged, the arrow keys, every button, played by itself, touch, reduced motion, light and dark, and windows of
 320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 64. A leaf on a stream that forks (`leaf-stream.html`)
+
+29 December. Tom: "build the next demo". The passage is the picture of a whole cycle in §15a's "A ridge" (C5.30, R1835).
+
+**What it shows.** A leaf is let go on a stream, and the stream forks, and forks again. At each tip the leaf goes left
+or right, and the branch it is in is the next stream. So the half that was kept is the whole the next time. A list of
+the turns, and nothing else, tells where across the first stream the leaf began: each turn cuts the piece it can have
+begun in, and after five it is a thirty-second of the stream.
+
+**What goes in.** Where the leaf is let go, dragged across the stream or on any of three figures.
+
+**What the figures say.** Each branch is drawn again as wide as the first stream, with the side that is taken fanned out
+to the next. Beside it is the first stream, with the piece the turns tell. No water is lost, so the leaf keeps as much
+of the flow between it and its bank as it had, and only the whole it is told against is less.
+
+**What is taken away, first.** The smooth water. Stirred by a hundredth of the branch's width before each fork, the
+piece told still holds the start in 72 leaves of 100 after five forks, and in 3 after ten. Stirred by a tenth it is 12
+after five. The leaf still goes one way of two at every fork, half of them each way, and lies in a mouth like any other.
+The later turns tell the knocks, and nothing in them says so.
+
+**What is taken away, second.** The even forks. With a third of the flow going left every time the turns tell the start
+as well, if it is known how they fork. Told as if the forks were even, the piece holds the start in 4 of 100 after five
+forks, and the place told is off by up to 0.24 of the stream. The curve it goes by is de Rham's, classical.
+
+**Every case at once.** Every place to begin, across, with ten forks under it, green as long as the piece told holds the
+start. And every place to begin against the place ten turns tell. The heavy line in the first is where the drawing above
+stops.
+
+**What it does not show.** A read: the leaf is what is told, and it is carried. Its edges are not the read's, but for
+the nexus, and two flows are two lots of one stuff and no relation space (R1688). Nor a river, which stirs, forks
+unevenly and joins again; none was measured. That no water is lost, the smooth water and the even forks are put in, and
+the stirring is by a bell, turned back at the banks.
+
+**Checked.** In the page's own code: 40,000 leaves over ten forks in smooth water, the forks even or a third, with every
+piece holding the start, and the start had back from the turns and the last place to 10⁻⁹. Stirred, 40,000 for each, the
+place told is off by 0.0116 and 0.110 of the stream's width, against 0.0115 and 0.115 worked out in
+`runs/ridge/check.py`, and half the leaves go right at every fork. The leaf dragged, the figures pressed, an arrow key,
+every button, played by itself, touch, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with no
+errors and nothing off the side. `npm test` was not run, nor a real phone.
