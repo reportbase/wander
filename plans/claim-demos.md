@@ -79,6 +79,7 @@ concepts of the papers."):
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
 | Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
 | Tied and shaken, far things keep step in a block, and not in a row or a sheet, though none is at rest (§15a, C5.79, R1869) | `in-step.html` | yes: the ties to the sides cut, and all are rows; a tenth as strong, a block still does |
+| A comparison, the difference over the total, is the ratio told with home at the nexus, and changing the two over changes its side alone (§2, C2.39) | `up-and-down.html` | yes: the change told against what was there, and there and back is not home |
 | Telling a thing with no range given has a price, least where the known thing is as large, and a bad guess costs little (§5, C5.33) | `how-heavy.html` | yes: a scale that ends, and what is past it is never told; the known weight far off |
 | What the handover drops a second ratio can hold, and a keeper of K places holds the last log₂ K (§5, C5.73) | `bakers-fold.html` | yes: the layers, told apart only so far or not at all |
 | A record can be weighed without being kept: home and its last step do as well for a still thing (§15a, C5.83, R1899) | `running-guess.html` | yes: half the last step; the same step; the stick grows; the guess is jolted |
@@ -1413,3 +1414,36 @@ more than its side.
 `runs/no-range/check.py`'s. Played by itself, once more, dragged, by keys, every button, touch, reduced motion, light
 and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run, nor a
 real phone.
+
+## 61. Up by half, down by half (`up-and-down.html`)
+
+29 December. Tom: "build the next demo". The passage is §2's "Comparing is the ratio told from the nexus" (C2.39).
+
+**What it shows.** 100 goes up by half, to 150, and down by half, to 75. Do it five times and under a quarter is left.
+The two halves are not the same change, since each is told against what was there. Tell the change against the two
+together instead, the difference over the total, 50 of 250, a fifth. A fifth the other way from 150 is 100, whatever the
+amounts were.
+
+**What goes in.** The second amount, by a button or dragged.
+
+**What is taken away.** The nexus as home. With the change told from one of the two, there and back always falls short,
+and a change of twice what was there, made the other way, asks for more than there is.
+
+**What the figures say.** The two amounts are one whole, cut. How large the change is, told against the two together, is
+just the gap from the gold to the cut. Changed over, the gap is as wide on the other side. Told against what was there,
+the two are of different lengths, and one of them can run off the figure.
+
+**Every case at once.** Every change from a tenth of what was there to ten times it. One line is level. The other
+touches it only where nothing changed.
+
+**What it does not show.** That a percentage is wrong: it answers another question, how much against what was there. Nor
+that anything in the relation space goes up or down; the amounts do, and they are physical space's. Nor the second half
+of the claim, that of the laws that recombine a and b this holds for the turn alone: that is
+`runs/nexus-facts/check.py`'s. A change told by ratios, half as much again and then a third off, comes home too, and is
+the same thing with home at a member. The comparison is classical.
+
+**Checked.** In the page's own code, 5,000 changes: told against the two together every second amount is the first, to 9
+in 10¹⁶, over ten steps; told against what was there it is (1 − p²) to the power of the times there and back, and never
+as much as the first. The second amount dragged, the arrow keys, every button, played by itself, touch, reduced motion,
+light and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run,
+nor a real phone.

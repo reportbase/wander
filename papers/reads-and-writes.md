@@ -756,6 +756,7 @@ ratio s = b/a is (s − 1)/(1 + s), which is (b − a)/(a + b): the difference o
 often compared, as in the contrast of a pattern or a beam's reading (§5a). From there 3 is ½, and ⅓ is −½. So a ratio
 and a comparison are one relation space, told with home at a member or with home where the members are equal. Nothing in
 it is added or taken away. The total and the difference are only how the number is had from two amounts.
+`up-and-down.html` shows it, by a change made one way and then the same change the other way.
 
 It is also why the chord favours neither end. A share of b, less a half and doubled, is that same number, x, and the
 density per unit of share is 2/(1 + x²): the one law again, its home at the nexus and the two members a thumb off on
@@ -8138,15 +8139,15 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
-`apex.html` and `enlarged.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html` and
-`places-for-three.html` for §2; `compare.html` and `tipping.html` for §4 and §5a; `two-heaters.html` for §4;
-`join.html`, `sieve.html`, `reels.html`, `which-way-round.html` and `train-stops.html`, `two-trains.html`,
-`push-by-push.html`, `bakers-fold.html` and `how-heavy.html` for §5; `any-centre.html`, `lamp-post.html` and
-`city-blocks.html` for §3; `plank.html` and `plate.html` for §5a; `wedges-round.html` for §6a; `tree-sights.html`,
-`round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html`,
-`sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`, `two-taps.html`,
-`round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`, `breaks-in-half.html` and `in-step.html` for
-§15a; `two-dials.html` for §15b.
+`apex.html` and `enlarged.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html`,
+`up-and-down.html` and `places-for-three.html` for §2; `compare.html` and `tipping.html` for §4 and §5a;
+`two-heaters.html` for §4; `join.html`, `sieve.html`, `reels.html`, `which-way-round.html` and `train-stops.html`,
+`two-trains.html`, `push-by-push.html`, `bakers-fold.html` and `how-heavy.html` for §5; `any-centre.html`,
+`lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a; `wedges-round.html` for §6a;
+`tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
+`globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`,
+`two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`, `breaks-in-half.html` and
+`in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

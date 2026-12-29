@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Up by half, down by half</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 2, "Comparing is
+   the ratio told from the nexus", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --gold: #e8a500;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --gold: #e8a500; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --gold: #e8a500; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#steps { touch-action: pan-x; cursor: ns-resize; } #every { touch-action: pan-y; cursor: ew-resize; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 12px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Up by half, down by half</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegS">From 100 to</span><div class="seg" id="segS" role="group" aria-labelledby="lsegS"><button type="button" data-v="50">50</button><button type="button" data-v="110">110</button><button type="button" data-v="150">150</button><button type="button" data-v="200">200</button><button type="button" data-v="300">300</button></div></div>
+      <div class="ctl"><span id="lsegB">The change told against</span><div class="seg" id="segB" role="group" aria-labelledby="lsegB"><button type="button" data-v="first">What was there</button><button type="button" data-v="both">The two together</button></div></div>
+      <div class="ctl"><span id="lp">There and back</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bPlay">Play</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="steps"  role="group" tabindex="0" aria-label="An amount in blue, changed to the red, then the same change made the other way, again and again. Green is back where it began, at the dashed line; violet is not. Drag the second one up or down, or use the arrow keys."></svg></div>
+  <div class="duo">
+  <div class="figure"><svg id="two" viewBox="0 0 360 360" role="img" aria-label="The two amounts side by side as one whole, and under them how large the change is told to be. Below, the two changed over, the change back. Gold is where they are equal."></svg></div>
+  <div class="figure"><svg id="every" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="Every change, from a tenth of what was there to ten times it, and what there and back leaves: a straight green line for the two together, a violet one that falls away for what was there. Press or drag across it, or use the arrow keys."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // UP BY HALF, DOWN BY HALF (29 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 61).
+  // The paper's section 2, "Comparing is the ratio told from the nexus" (C2.39); runs/nexus-facts/check.py.
+  //
+  // An amount a goes to b, and the change is told in one of two ways: against what was there, (b − a)/a, or against the
+  // two together, x = (b − a)/(a + b), which is the ratio b/a told with home at the nexus, where the two are equal. Then
+  // the same change is made the other way, on what there is now. Told against what was there, a goes to a(1 + p)(1 − p),
+  // never a. Told against the two together b/a = (1 + x)/(1 − x), and x the other way is a/b, so it is a again.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, M = 14, U = 332, MOST = 10, RLO = -1, RHI = 1;
+  const state = { s: q.has('to') && +q.get('to') > 0 ? clamp(+q.get('to') / 100, .1, 10) : 1.5, by: q.get('by') === 'both' ? 'both' : 'first', n: q.has('n') ? clamp(Math.round(+q.get('n')) || 0, 0, MOST) : MOST, g: 1 };
+  // the amounts, one after another, from 1: there, the same back, there again
+  function run(s = state.s, by = state.by, n = MOST) { const out = [1]; let v = 1; const p = s - 1, x = (s - 1) / (s + 1); for (let i = 0; i < n; i++) { const d = i % 2 ? -1 : 1; v = by === 'first' ? Math.max(0, v * (1 + d * p)) : v * (1 + d * x) / (1 - d * x); out.push(v); } return out; }
+  const back = (s = state.s, by = state.by) => by === 'first' ? Math.max(0, s * (2 - s)) : 1, home = v => Math.abs(v - 1) < 1e-9;
+  const geo = {};
+  function steps() {
+    const el = $('steps'), w = Math.max(300, Math.min(832, el.clientWidth || 832)), small = w < 520, H = small ? 220 : 270, y0 = H - 14, r = run(), hi = Math.max(1.25, ...r) * 1.06, N = MOST + 1, cw = (w - 2 * M) / N, Y = v => y0 - v / hi * (H - 34); el.setAttribute('viewBox', `0 0 ${w} ${H}`); geo.w = w; geo.H = H; geo.hi = geo.held ? geo.hi : hi; geo.cw = cw; let s = '';
+    r.slice(0, state.n + 1).forEach((v, i) => { const x = M + i * cw, grow = i === state.n && i ? state.g : 1, u = i ? r[i - 1] + (v - r[i - 1]) * grow : v, c = i === 0 ? 'a' : i % 2 ? 'b' : home(v) ? 'over' : 'off', top = Y(u); s += `<rect x="${f(x + cw * .1)}" y="${f(Math.min(top, y0 - 1.5))}" width="${f(cw * .8)}" height="${f(Math.max(1.5, y0 - top))}" rx="3" fill="${css(c)}"/>`; });
+    s += `<path d="M${M},${f(Y(1))}H${w - M}" stroke="${css('fg')}" stroke-width="1.5" stroke-dasharray="5 5"/><path d="M${M},${y0}H${w - M}" stroke="${css('line')}" stroke-width="1.5"/>`;
+    if (state.n) s += `<circle cx="${f(M + cw * 1.5)}" cy="${f(Y(state.n === 1 ? 1 + (r[1] - 1) * state.g : r[1]))}" r="8" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2.5"/>`;
+    el.innerHTML = s;
+  }
+  // the pair and the pair with its names changed over, cut on a + b = 1; and under each how far the change is told to be, there and back
+  function two() {
+    const s0 = state.s, rows = [[s0, 40], [1 / s0, 200]], mid = M + U / 2; let s = '';
+    for (const [s1, y] of rows) {
+      const cut = 1 / (1 + s1), first = s1 === s0; s += `<rect x="${M}" y="${y}" width="${f(cut * U)}" height="34" fill="${css('a')}"/><rect x="${f(M + cut * U)}" y="${y}" width="${f((1 - cut) * U)}" height="34" fill="${css('b')}"/><path d="M${mid},${y - 10}v54" stroke="${css('gold')}" stroke-width="3"/>`;
+      // the change told: from the gold, a half of the figure to the whole. Against the first it may be more than the whole
+      const t = state.by === 'first' ? s1 - 1 : (s1 - 1) / (s1 + 1), len = clamp(t, -1, 1) * U / 2, over = t > 1, c = state.by === 'both' ? 'over' : 'off', yy = y + 74, e = mid + len, d = Math.sign(t) || 1; s += `<path d="M${M},${yy}H${M + U}" stroke="${css('faint')}" stroke-width="14"/><path d="M${mid},${yy}H${f(e)}" stroke="${css(c)}" stroke-width="14"/><path d="M${mid},${yy - 14}v28" stroke="${css('gold')}" stroke-width="3"/>`;
+      if (over) s += `<path d="M${M + U - 22},${yy - 7}l10,7l-10,7M${M + U - 11},${yy - 7}l10,7l-10,7" fill="none" stroke="${css('panel')}" stroke-width="2.5"/>`;
+      if (!first && t0 !== null) s += `<path d="M${f(mid - clamp(t0, -1, 1) * U / 2)},${yy - 15}v30" stroke="${css('fg')}" stroke-width="2" stroke-dasharray="3 3"/>`; t0 = first ? t : null;
+    }
+    $('two').innerHTML = s;
+  }
+  let t0 = null;
+  // every amount to go to, from a tenth of what was there to ten times it: what there and back leaves
+  const X = s => M + (Math.log10(s) - RLO) / (RHI - RLO) * U, BY = 330, Y = v => BY - v / 1.3 * (BY - M);
+  function every() {
+    let s = `<rect x="${M}" y="${M}" width="${U}" height="${BY - M}" fill="${css('faint')}" rx="4"/><path d="M${f(X(1))},${M}V${BY}" stroke="${css('gold')}" stroke-width="2.5"/>`, d = '';
+    for (let i = 0; i <= 200; i++) { const r = 10 ** (RLO + i / 200 * (RHI - RLO)); d += (i ? 'L' : 'M') + f(X(r)) + ',' + f(Y(back(r, 'first'))); }
+    const on = state.by, line = (k, dd, c) => `<path d="${dd}" fill="none" stroke="${css(c)}" stroke-width="${on === k ? 5 : 2}" ${on === k ? '' : 'stroke-dasharray="4 5"'}/>`;
+    s += line('first', d, 'off') + line('both', `M${M},${f(Y(1))}H${M + U}`, 'over'); const b = back(); s += `<path d="M${f(X(state.s))},${f(Y(b))}V${BY}" stroke="${css('fg')}" stroke-width="1.5" stroke-dasharray="3 4"/><circle cx="${f(X(state.s))}" cy="${f(Y(b))}" r="8" fill="${css(home(b) ? 'over' : 'off')}" stroke="${css('panel')}" stroke-width="2.5"/>`;
+    // under it the first amount and the second, at a tenth, at the same and at ten times
+    for (const r of [.1, 1 / 3, 1, 3, 10]) { const x = clamp(X(r), M + 9, M + U - 9), k = 20 / Math.max(1, r); s += `<rect x="${f(x - 7)}" y="${f(357 - k)}" width="6" height="${f(k)}" fill="${css('a')}"/><rect x="${f(x + 1)}" y="${f(357 - r * k)}" width="6" height="${f(Math.max(1.5, r * k))}" fill="${css('b')}"/>`; }
+    $('every').innerHTML = s;
+  }
+  function buttons() { for (const b of $('segB').children) b.setAttribute('aria-pressed', b.dataset.v === state.by); for (const b of $('segS').children) b.setAttribute('aria-pressed', Math.abs(+b.dataset.v / 100 - state.s) < 1e-9); }
+  function draw() { steps(); t0 = null; two(); every(); buttons(); }
+  let raf = 0, was = 0; const stop = () => { if (raf) cancelAnimationFrame(raf); raf = 0; state.g = 1; };
+  function tick(t) { const dt = clamp(t - was, 0, 60) / 1000; was = t; state.g += dt * (state.n < 3 ? 1.5 : 3.2); if (state.g >= 1.35) { if (state.n >= MOST) { raf = 0; state.g = 1; steps(); return; } state.n++; state.g = 0; } const g = state.g; state.g = Math.min(1, g); steps(); state.g = g; raf = requestAnimationFrame(tick); }
+  function play() { stop(); if (calm) { state.n = MOST; draw(); return; } state.n = 1; state.g = 0; draw(); was = performance.now(); raf = requestAnimationFrame(tick); }
+  $('segB').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.by = b.dataset.v; play(); } }); $('segS').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.s = +b.dataset.v / 100; play(); } }); $('bPlay').addEventListener('click', play);
+  const set = s => { s = clamp(s, .1, 10); for (const k of [.5, 1, 1.5, 2, 3]) if (Math.abs(Math.log(s / k)) < .02) s = k; state.s = s; state.n = MOST; draw(); };
+  const drag = (id, fn) => { let on = false; const el = $(id), go = e => { const b = el.getBoundingClientRect(); fn((e.clientX - b.left) / b.width, (e.clientY - b.top) / b.height); }; el.addEventListener('pointerdown', e => { stop(); on = true; geo.held = true; try { el.setPointerCapture(e.pointerId); } catch (_) { } go(e); }); el.addEventListener('pointermove', e => { if (on) go(e); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { on = false; geo.held = false; }); el.addEventListener('keydown', e => { const d = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); stop(); set(state.s * 1.05 ** d); } }); };
+  drag('steps', (x, y) => set((geo.H - 14 - y * geo.H) / (geo.H - 34) * geo.hi)); drag('every', x => set(10 ** (RLO + (x * 360 - M) / U * (RHI - RLO))));
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__updown = { state, run, back, draw }; if (q.get('go') === '0' || calm || q.has('n')) draw(); else play();
+})();
+</script>
+</body>
+</html>

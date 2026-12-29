@@ -2803,6 +2803,9 @@ The passage names the page. No ruling is made and no claim is changed; the first
 *29 December 2026, the same day: `how-heavy.html` for §5's "What no range costs", C5.33 (Tom: "build the next demo").
 The passage names the page. No ruling is made and no claim is changed.*
 
+*29 December 2026, the same day: `up-and-down.html` for §2's "Comparing is the ratio told from the nexus", C2.39 (Tom:
+"build the next demo"). The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
