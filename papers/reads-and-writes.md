@@ -7240,10 +7240,11 @@ home alone. As with the grain of dust, the sides are not kept one by one.
 *What it does not show.* The size of a place is the wire's or the crystal's, so it is put in by the thing and is no
 ratio of the read's. The flux and the spring are lines, with no place across; only the magnet's ring has one. Knocks
 spoil the sameness at any pace: a home that is shaken gives way early if it is left long enough, so a rest does leave
-something, and home goes to the nearest hollow and no nearer. The rings are built. It is a case for a thing that
-moves, and it gives no beat. Jumps at a set reach are well known (play, or hysteresis), and the ring's and the
-spring's laws are the authors' and textbook. Whether what is said of G = 1 is stated somewhere was looked for once and
-not found, which is thin (R1806; `runs/gives-way/check.py`; `plans/gives-way.md`).
+something, and home goes to the nearest hollow and no nearer. The rings are built. It is a case for a thing that moves,
+and it gives no beat. Jumps at a set reach are well known (play, or hysteresis), and the ring's and the spring's laws
+are the authors' and textbook. Whether what is said of G = 1 is stated somewhere was looked for once and not found,
+which is thin (R1806; `runs/gives-way/check.py`; `plans/gives-way.md`). *A marble on an elastic* (`marble-elastic.html`)
+shows it, at any reach, and what shaking does to it.
 
 **A size from the thing** (R1852). In §5's "What could fit the step" the size of home's step is told by two kept places
 in a row, and changes by shares of itself. It can come from the thing instead, in two ways.
@@ -8175,7 +8176,8 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
 `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`,
 `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`, `breaks-in-half.html`,
-`folded-card.html`, `on-a-hilltop.html`, `leaf-stream.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
+`folded-card.html`, `on-a-hilltop.html`, `leaf-stream.html`, `marble-elastic.html` and `in-step.html` for §15a;
+`two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
