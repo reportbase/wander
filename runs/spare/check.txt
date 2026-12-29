@@ -1,0 +1,13 @@
+1. A receipt: the prices, their total, and the total of each price times its line
+   2000 receipts, one price wrong: the first total says by how much, the two together say which line; wrong in 0
+2. A shape walked round, all its corners' pairs kept, one of them misread
+   1000 shapes of 4 to 14 corners: the first side does not come back as it was in 1000; the walk ends off its start in 888, the rest being slips at the start itself
+   and by the two together, taking it that one corner slipped, which corner and by how much are told, and it is put right, in 1000
+   with the last two corners' pairs left out, one of the rest misread: what is had closes all the same, in 1000 of 1000
+3. A photo of a table, a known thing held a share u of the way up
+   one of two known things held up: they do not agree in 1000 of 1000, and nothing says which; one of three: the odd one is it in 1000
+   all three held up alike: they agree, on the wrong size, in 1000
+4. A ball set down off a round hilltop by as much as the push would move it, eight hollows, and a second the same (the turn even out to a quarter either way)
+   right 0.250 (1/4); two end alike 0.229 (11/48 = 0.229); alike, and right 0.274 (3/11 = 0.273)
+5. Two corners misread, and three
+   1000 shapes with two corners misread: one number or the other shows it in 1000; with three matched ones nothing shows in 1000

@@ -199,6 +199,14 @@ more than one at a, and only puts the names in one bit; and two reads kept, the 
 twice the way from home to the nexus, whatever the two are, with no size known (Gauss's double weighing). Both went into
 the paper the same day (above). No ruling.
 
+*Essay 73, The total at the foot (29 Dec 2026, Tom, asked whether to add three findings to the paper and write an essay
+on which slips show: "yes, add the three findings and write the essay").* `papers/essays/73-the-total-at-the-foot.md`,
+on `essays.html` and in the essays' README. A slip shows from inside only where a record holds more than it needs: one
+spare tells that something slipped, a second which, and a slip that takes everything alike goes through however much is
+spare. Made for it, `runs/spare/check.py`: round a shape, the gap together with how the first side lies when it comes
+round again tells which corner was misread and by how much, if only one was. The findings, in §15a (C5.54, C5.29), are
+`runs/two-parts/drawn.py` and `runs/ridge/miss.py`. No ruling.
+
 *`plans/why-one-read.md`, `runs/why-one-read/check.py` (27 Dec 2026, Tom, asked whether to look for a reason why any two
 places should have a read between them: "yes, look for a reason for the read between them"):* because how b and c stand does
 not hang on how much of a there is. Hold b : c and let a run, and that is a read out of a; every other place has one b : c,
