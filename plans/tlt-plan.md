@@ -79,5 +79,8 @@ What the heaps showed first:
 - A leaning ball crept on at about 10⁻³ R a second. That is no motion of the balls: a grip is sized to end its slip within a piece, so when slow it drags where it should hold.
   A heap no ball of which has gone 0.02 R in about a second is now at rest. This is a rule put in, and the resting place is uncertain by about that much.
 
+*Later the same day:* a fifth fault, which these 80 heaps had not met, was found with posts on the slope and mended (FXB, `plans/fxb-plan.md`); 80 further heaps without posts,
+on fresh seeds, come to rest (`heaps-again.txt`).
+
 Limits. A big heap is slow: of the 80 heaps on seeds 31 to 48 the middle one took about a second, one 15 and one 37. The balls'
 places in heaps were not set beside another engine; only the two-ball shots were, and those against the tick. The easing and the rest are used on a slope only.

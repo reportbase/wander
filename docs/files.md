@@ -1,3 +1,8 @@
+*`plans/fxb-plan.md`, `runs/fxb/` (29 Dec 2026; Tom: "yes", to fixed balls by events).* A ball marked `fixed` is a post in
+`pool-engine.js`, by events and by the tick: its share of every push and rub is nothing (`massOf`, `lightOf`), where the
+tick's rub used to set it going. `posts.mjs`: seven predictions held; a stall it showed in heaps on a slope, there since TLT
+and not the posts', was mended.
+
 *`plans/tlt-plan.md`, `runs/tlt/` (29 Dec 2026; Tom: "yes, start on the sloping table").* A sloping table by events in
 `pool-engine.js`. When a slip ends and a ball stops is known exactly, K|q| + A·q falling at a steady rate; the way between
 goes by pieces (`one.mjs`: three of four predictions held, the rule for a piece's length killed and replaced). `table.mjs`:

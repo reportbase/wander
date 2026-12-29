@@ -206,6 +206,9 @@ A heap let onto a slope runs down to the low cushion and rests there. Two rules 
 its grips eased when they turn it back and forth, and a heap none of whose balls has gone a fiftieth of R in about a second is at rest.
 A large heap is slow to work out: mostly a second or two, and once in 80 half a minute.
 
+**A post.** A ball that nothing moves is a ball whose share of every push and every rub is nothing: the other ball's mass over its own
+is 0. The laws are the same, and a post is met at its moment like any ball (FXB run 1).
+
 Steps are still used for crowds of more than 40 balls, and for a few games' own rules.
 
 ## 9. An engine that keeps relations only
