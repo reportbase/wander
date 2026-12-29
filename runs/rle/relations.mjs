@@ -218,7 +218,7 @@ export function play(S0, watch, peek) {
         for (const f of found) if (f.hole && !out[f.i]) { out[f.i] = true; log.push('pot ' + name[f.i] + ' ' + f.hole.name); }
         const P = c.together ? found.filter(f => f.ball && !out[f.ball[0]] && !out[f.ball[1]]).map(f => f.ball) : [];
         if (peek && found.some(f => f.ball)) peek(z, w, e, 0);
-        if (c.together) { const crawl = c.part && P.length && P.some(([i, j]) => !high(i) && !high(j) && -dot(z[i][j], w[i][j]) / len(z[i][j]) < SLOW); together(P); if (crawl) partSunk(touchingPairs().map(([i, j]) => ({ i, j }))); } else for (const f of found) if (f.ball && !out[f.ball[0]] && !out[f.ball[1]]) (y[f.ball[0]] > 0 || y[f.ball[1]] > 0 ? aloft : touch)(...f.ball);
+        if (c.together) { const crawl = c.part && P.length && P.some(([i, j]) => !high(i) && !high(j) && -dot(z[i][j], w[i][j]) / len(z[i][j]) < SLOW); together(P); if (crawl) partSunk([...touchingPairs().map(([i, j]) => ({ i, j })), ...walls()]); } else for (const f of found) if (f.ball && !out[f.ball[0]] && !out[f.ball[1]]) (y[f.ball[0]] > 0 || y[f.ball[1]] > 0 ? aloft : touch)(...f.ball);
         if (peek && found.some(f => f.ball)) peek(z, w, e, 1);
         let slowly = false;
         for (const f of found) if ((f.o || f.p) && !f.hole && !out[f.i]) { let o = f.o; if (!o) { const d = [f.p[0] - z[0][f.i][0], f.p[1] - z[0][f.i][1]], l = len(d); o = [d[0] / l, d[1] / l]; } const cl = dot(w[0][f.i], o); if (cl > 0 && c.rest && cl < SLOW && !high(f.i)) slowly = true; else if (cl > 0) cushion(f.i, o); }

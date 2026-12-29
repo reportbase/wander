@@ -286,3 +286,20 @@ again, and it went through the cushion: in 56 of 360 of these shots. No break di
 **And another, in run 3's rule.** A touching pair that parted by a hair and came back was missed if a rounding had it sunk by 10⁻¹⁶, and then
 waited until it had sunk by `sink`. It is told now from where it is. With that, 0 of 1,200 clusters of mixed sizes hang on the listing (it was 3 or 4 in
 400), and the two engines, 1,399 of 1,400 before, agree on all. So what is written above of the grip and the ring was not the cause.
+
+**The nine** (29 December 2026, on Tom's "yes" to looking into them; `nine.txt`). No prediction was written: a fault was looked for, by
+following the two engines event by event. It is not that these shots are touchy: moved by 10⁻⁸ R at the start each engine moves by up
+to 0.02 R in two of the eight traced and by under 10⁻⁴ R in the other six; and nudged by 10⁻¹⁰ R none comes near the other engine's end. There were two causes.
+
+1. *In the pool engine.* When two balls meet, `respond` slides them back to where they touched, along their present going. The tick needs it,
+   since it finds a meeting late. By events the pair is found on time, and what gap there is, 10⁻⁹ R, is what `mendHeld` leaves. The slide
+   opened the next pair by as much, so that two meetings of one moment came one after the other. And where a held pair had crept into each
+   other by `sink`, its line was turned back by about a thousandth, which in one shot changed the push by a tenth. By events a meeting is
+   now taken as it stands (`now` in `respond`).
+2. *In the relations engine.* After a slow meeting the pool engine puts the balls back against the cushions as well as each other;
+   `relations.mjs` did so only for the balls. It does both now.
+
+With both, 540 of 540 agree, the furthest to 8·10⁻⁸ R, and 360 of 360 fresh ones, to 5·10⁻⁷ R. Ordinary play is as it was: 750 shots
+and 750 breaks against the engine before, all within 4·10⁻⁵ R. The scale test is bit for bit, and so is
+the engine's crowd against EVD's scheduler. The crowds themselves, which double any error, go another way: over 20 seeds at η 0.3 they
+have 9,221 contacts on the mean (±34) where they had 9,225 (±35).

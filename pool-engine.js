@@ -152,7 +152,7 @@ function image(a, b) { const dx = b.x - a.x, dz = b.z - a.z, d = Math.hypot(dx, 
 // in its own frame, and where it lies at the tick's edge (τ = tick) the two roundings can fall either side: one ball met
 // exactly, the other as an overlap, pushed along two lines, and the pair lost energy and momentum (one contact in 2.7 million at
 // area fraction 0.64). The second ball takes the first's path only where its own disagrees, so every other contact is unchanged.
-function respond(a, ia, ib, ub, e, tick, want) {
+function respond(a, ia, ib, ub, e, tick, want, now) {   // now: at the moment itself (the event engine), nothing to go back to
     const v = ia.v, h = ib.v, n = ia.n, ua = [a.vx / a.r, a.vz / a.r];
     const over = (h + v - 1) / (2 * h), ubA = [ub[0] * v / h, ub[1] * v / h];
     const w = [ubA[0] - ua[0], ubA[1] - ua[1]], vr = w[0] * n[0] + w[1] * n[1];
@@ -165,7 +165,9 @@ function respond(a, ia, ib, ub, e, tick, want) {
     const p = [n[0] / h, n[1] / h], c = 1 + v / h, ww = w[0] * w[0] + w[1] * w[1], pw = p[0] * w[0] + p[1] * w[1];
     let tau = ww > 0 ? (pw + Math.sqrt(Math.max(0, pw * pw - ww * (p[0] * p[0] + p[1] * p[1] - c * c)))) / ww : NaN;
     let m = n, step;
-    if (want && want.exact !== (tau >= 0 && tau <= (tick || 0))) tau = want.exact ? want.tau : NaN;
+    // (29 Dec 2026: a held pair creeping into each other was gone back along its present going, faster than it had crept, which turned its line)
+    if (now) tau = 0;
+    else if (want && want.exact !== (tau >= 0 && tau <= (tick || 0))) tau = want.exact ? want.tau : NaN;
     if (tau >= 0 && tau <= (tick || 0)) {   // the line of centres then; respond along it; since then it has moved with the new motion
         const pc = [p[0] - w[0] * tau, p[1] - w[1] * tau], l = Math.hypot(...pc); m = [pc[0] / l, pc[1] / l];
     } else tau = NaN;                        // overlapping from before this tick (a ball set down too close): the old push
@@ -209,7 +211,7 @@ function meet(A, Bb, log, touch) {   // touch: the event integrator (EVT) calls 
         const ia = image(A, Bb), ib = image(Bb, A);
         if (!touch && !(ib.v + ia.v > 1)) return;       // contact is h + v = 1
         const uA = [A.vx / A.r, A.vz / A.r], uB = [Bb.vx / Bb.r, Bb.vz / Bb.r];
-        const ra = respond(A, ia, ib, uB, E_BALL, FRAME / SUB), rb = respond(Bb, ib, ia, uA, E_BALL, FRAME / SUB, ra.hit ? ra : null);
+        const ra = respond(A, ia, ib, uB, E_BALL, FRAME / SUB, null, touch), rb = respond(Bb, ib, ia, uA, E_BALL, FRAME / SUB, ra.hit ? ra : null, touch);
         // the grip between them (throw, spin passed on): where they touch, their surfaces slide across each other at
         // s, along the horizontal t = ŷ × n, from the motions across the line of centres and both side spins (each tells
         // the other its side spin with its motion). Friction pulls against s, up to the grip (gripOf, at their sliding speed) times the push, and stops the

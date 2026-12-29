@@ -1,0 +1,11 @@
+// TBT (29 Dec 2026): what taking a meeting at its moment changes in ordinary shots. node runs/tbt/now.mjs OLD_ENGINE SEED N
+import fs from 'fs'; import vm from 'vm';
+const load = f => { const c = vm.createContext({ Math, console, Float32Array, Float64Array, Int8Array, Int32Array, performance: { now: () => 0 } }); vm.runInContext(fs.readFileSync(f, 'utf8'), c); return s => vm.runInContext(s, c); };
+const E = load(new URL('../../pool-engine.js', import.meta.url)), O = load(process.argv[2]), LX = E('LX'), LZ = E('LZ'), R = E('R'), strike = E('strikeOf'), pd = E('pairOfDeg'), rack = E('LAYOUTS').rack().B, N = +process.argv[4];
+let sd = +process.argv[3]; const rnd = () => (sd = sd * 48271 % 2147483647) / 2147483647;
+const table = () => { const B = []; for (let n = 0; n < 7;) { const x = (rnd() - .5) * (LX - 3 * R), z = (rnd() - .5) * (LZ - 3 * R); if (B.every(b => Math.hypot(b.x - x, b.z - z) > 2.05 * R)) B.push(E('ballOf')(n++, x, z)); } return B; };
+const open = () => { const B = table(), o = B[1 + Math.floor(rnd() * 6)]; return { B, st: strike([o.x - B[0].x + (rnd() - .5) * R, o.z - B[0].z + (rnd() - .5) * R], (rnd() - .5) * .6, (rnd() - .5) * .6, 15 + 45 * rnd()) }; };
+const brk = () => ({ B: rack, st: strike(pd(-12 + 24 * rnd()), (rnd() - .5) * .8, (rnd() - .5) * .8, 10 + 50 * rnd()) });
+const go = (F, s, d = 0) => F('simulate')(s.B.map(b => ({ ...b, x: b.x + (b.cue ? d : 0) })), s.st.u, s.st.speed, s.st.w, s.st.vy).final, gap = (a, b) => Math.max(...a.map((p, i) => p.sunk !== b[i].sunk ? 99 : p.sunk ? 0 : Math.hypot(p.x - b[i].x, p.z - b[i].z) / R));
+for (const [name, make] of [['shots at one of six balls', open], ['breaks', brk]]) { const d = []; let same = 0, self = 0, other = 0; for (let i = 0; i < N; i++) { const s = make(), a = go(E, s), g = gap(a, go(O, s)); if (g < 1e-3) { same++; d.push(g); } else if (gap(a, go(E, s, 1e-14)) > 1e-3 || gap(a, go(E, s, 1e-12)) > 1e-3) self++; else { other++; console.log('  other', i, g); } }
+    d.sort((x, y) => x - y); console.log(`${N} ${name} (seed ${process.argv[3]}), against the engine before: within 0.001 R ${same}, the middle ${d[d.length >> 1]?.toExponential(1)} and the most ${d.at(-1)?.toExponential(1)} R; parted where a nudge of 1e-12 parts it too ${self}; otherwise ${other}`); }
