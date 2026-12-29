@@ -69,3 +69,37 @@ pieces are classical; the assembly was not searched for.
 **What would be next.** The cloth, as one more thing: a ball is then told against something it slides on, which brings
 in one number, a speed squared against the pull times the size. Then spin, as the ball's own turning told against its
 going, which is 1 to 1 when it rolls. With those it could be set beside `pool-engine.js` itself on the reference shots.
+
+## Run 2, the cloth and spin: plan
+
+*29 December 2026 (Tom: "yes, add the cloth and spin"). Written before the script.*
+
+The sketch is made to play the pool engine's own game: its table with jaws and pockets, its cloth, its cushions (Han
+2005) and the balls' grip on each other (Alciatore's fit). The state:
+
+- the table is one more thing, and its shape is ratios. The first link is between two of its marks, the ends of its
+  middle line. For every two things, z (how they stand) against that link, and w (how that changes) against how fast the
+  white is struck;
+- k = r/L, each ball's size against the link;
+- e = rω, how fast each ball's face turns, against the same rate as w. Rolling is e and w level, 1 to 1;
+- one number for the cloth, N = G·L/V²: its pull against the going. Every drag and grip is a pure number times N.
+
+**Predictions**
+
+1. *No trace again.* The balls and the table together moved, set going, turned by any amount, made larger, and the
+   pace changed (G as its square) give one starting state, to 10⁻¹², and the same play. Kill: a state or a play that
+   differs. Rounding is allowed for as in 2.
+2. *The same play as `pool-engine.js`*, on its reference shots that stay on the cloth (13 of 15; the jump and the massé
+   leave it) and on 60 made shots of 7 balls with spin: the same contacts, cushions and pots in the same order, and the
+   balls at rest within 10⁻⁶ of the table's length. Rounding grows at each contact, so the pool engine is also set
+   against itself with the white moved by 10⁻¹⁵ of the table's length. Kill: one shot on which the pool engine agrees
+   with itself and the relations do not agree with it.
+3. *The one number matters.* With N doubled and nothing else touched, every made shot parts. Kill: one that does not.
+4. *What the cloth keeps.* Through a slide w − (2/7)·slip is kept, and what is slipping only shrinks along its own line;
+   and what the ball has of energy is (7/10)·(the first)² + (1/7)·(slip)². To 10⁻¹². Kill: a slide that does not. An
+   identity (classical, Coriolis 1835).
+
+**To be worked out, not tested:** whether how a ball goes and how it turns are a relation pair by R1688 and R1692.
+
+**Put in:** the cloth's, the cushion's and the grip's laws are the pool engine's, and the table is taken not to turn.
+This checks one engine against another. It is no evidence about the world.
