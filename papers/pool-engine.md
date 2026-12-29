@@ -192,8 +192,8 @@ were listed in told which of a tight rack went in; now no listing does (TBT runs
 
 A ball can also lean on another: with follow, it comes back to the ball it struck in hops that never quite end. A meeting slower
 than a set small speed gives nothing back, and the two stay together, with a steady push that keeps them from closing until
-they part of themselves (Moreau; Baraff 1994). Such a path is no curve of the simple kind, so while two balls are held the shot
-goes by pieces of 0.02 of √(R/G). That is a step put in.
+they part of themselves (Moreau; Baraff 1994). A cushion is a contact of the same kind, one that does not move. Such a path is no curve of the simple kind, so while two balls are held the shot
+goes by pieces of 0.02 of √(R/G). That is a step put in, and it can be seen: with pieces half as long, a ball squeezed on a cushion by others ends up to 0.07 R elsewhere (TBT run 4).
 
 Steps are still used for a sloping table, for crowds of more than 40 balls, and for a few games' own rules.
 
@@ -222,7 +222,8 @@ larger, sent along and speeded up, a scene gives the same state to 2·10⁻¹⁴
 | 13 reference shots that stay on the cloth | 12, to 10⁻¹³ of the table; the break parts |
 | 60 made shots of 7 balls | 60, to 3·10⁻¹² |
 | 302 shots with a ball in the air | 301, to 2·10⁻¹¹; in the other a ball leans on another |
-| 1,400 breaks, both with the rules of §8 for balls touching together | 1,399, to 10⁻³ R, the middle one to 6·10⁻¹³ R |
+| 1,400 breaks, both with the rules of §8 for balls touching together | 1,400, to 10⁻³ R, the middle one to 6·10⁻¹³ R |
+| 540 made shots that press balls against a cushion | 531, to 10⁻³ R; the other 9, three balls together, by up to 0.024 R |
 
 The break parts because it doubles any error many times over: moved by 10⁻¹⁵ of a table the pool engine parts from itself
 as well. The 60 were 59 when first run. The one that parted led to a slip in the pool engine, whose pocket edges were given
@@ -293,7 +294,6 @@ The throw is Alciatore's fit to his own measurements, so agreement with those wo
   against √(R·G), or against the cushion's own stuff.
 - How three balls touching at once share a push. The engine has a rule for it that asks no order, but springs of two kinds
   part from it and from each other (TBT run 1): how the balls give would have to be put in.
-- A ball pressed against a cushion by another, which still hops there.
 - A deeper search for engines that keep only relations, above all for code with no paper (§9).
 
 ## Where it is kept
