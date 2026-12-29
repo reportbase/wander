@@ -4,6 +4,13 @@ structure." R1952):* a home moved to 300 places leaves no thing's ratio as it wa
 K edges each time; a list of N items keeps every number by construction, and one item more changes every turn but the first.
 C4.53.
 
+*`plans/rle-plan.md`, `runs/rle/` (29 Dec 2026; Tom: "why don't you focus on the pool engine. a physics engine that lives in
+relation space is possible.").* A sketch of an engine whose state is relations only: every pair's z = p_ij/p_12 and its rate
+up to one scale, the sizes as ratios, contact at a + b = 1, the push along z with no root. It plays the same 80 contacts as
+places do on 20 of 20 scenes, has no place, turn, size or pace of the whole, and is no more exact than places told from near
+by; how fast the whole turns has to be kept. Straight motion, no spin, no cloth; `pool-engine.js` is not changed. A check,
+never evidence about the world.
+
 *`runs/noise-fisheye/check.py` (28 Dec 2026; Tom: "fish eye is the distortion that noise is compared against"; R1945):* the
 first K at which the fisheye next to home is under a noise, the noise told as a share or as an amount. K goes as 1.11/√σ, or
 as the cube root of home's scale over the noise. It changes the noise hypothesis's number in §4, C4.47.

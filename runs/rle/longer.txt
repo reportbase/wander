@@ -1,0 +1,4 @@
+contacts in the right order, of 300
+  relations             middle 108.0  least 86  most 141
+  places, rail's centre middle 107.5  least 86  most 138
+  relations longer on 10 scenes, places on 6 , level 4

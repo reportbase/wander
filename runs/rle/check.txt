@@ -1,0 +1,12 @@
+1. seven numbers leave no trace (fractions)
+  20 scenes, five changes of seven numbers: 0 differ
+2. the same play, 200 digits
+  scenes alike: 20 of 20; largest difference in z 8.1e-188
+  contacts between balls, of 80: 33.0 in the middle scene
+3. ordinary floating point: contacts in the right order
+  relations                      middle  80.0  least 80  most 80
+  places, rail's centre          middle  80.0  least 80  most 80
+  places, a million rails off    middle  61.5  least 44  most 76
+  relations, from those          middle  63.5  least 50  most 80
+4. what cannot be dropped: the turning
+  every distance and its rate alike (exact): 20 of 20; scenes that part: 20 of 20, first at contact 2.0 in the middle scene
