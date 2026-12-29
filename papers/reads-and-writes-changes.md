@@ -2929,6 +2929,11 @@ two uses" takes in "The read's frame needs no angle", "The Cauchy as a number sy
 cycle as a system" its round table, tightened: 78 lines to 66. Every ruling, run, script and figure is kept, and so are
 C5.4 and C5.81, whose headings stand. No ruling and no claim's kind changed.*
 
+*29 December 2026: the table of §15a's cases put right (found while looking for a moving thing that does all of the
+write). It said that the ring's places and the crystal's are wider than home's step. §5 has them just as wide at every
+act (R1862). What those two miss is that home goes to the kept place's end and not its middle, and that a thing at
+rest brings no read. The second question now asks for the middle (C5.93). Search: `plans/moving-write.md`.*
+
 *29 December 2026, the same day: `ball-under-cups.html` for §5's "How many places to a side", C5.94 (Tom: "build the
 next demo"). The passage names the page. No ruling is made and no claim is changed.*
 
