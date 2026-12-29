@@ -86,6 +86,7 @@ concepts of the papers."):
 | Tied and shaken, far things keep step in a block, and not in a row or a sheet, though none is at rest (§15a, C5.79, R1869) | `in-step.html` | yes: the ties to the sides cut, and all are rows; a tenth as strong, a block still does |
 | A comparison, the difference over the total, is the ratio told with home at the nexus, and changing the two over changes its side alone (§2, C2.39) | `up-and-down.html` | yes: the change told against what was there, and there and back is not home |
 | Telling a thing with no range given has a price, least where the known thing is as large, and a bad guess costs little (§5, C5.33) | `how-heavy.html` | yes: a scale that ends, and what is past it is never told; the known weight far off |
+| A turn alike at every go is told ever finer with no place stretched, by looks after 1, K, K² … goes (§5, C5.23, R1832) | `same-tap.html` | yes: the waits all one; the taps a little off; the start not known |
 | What the handover drops a second ratio can hold, and a keeper of K places holds the last log₂ K (§5, C5.73) | `bakers-fold.html` | yes: the layers, told apart only so far or not at all |
 | A record can be weighed without being kept: home and its last step do as well for a still thing (§15a, C5.83, R1899) | `running-guess.html` | yes: half the last step; the same step; the stick grows; the guess is jolted |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
@@ -1642,3 +1643,42 @@ is 2.42, 1.83, 2.08, 2.87 and 4.26 spreads at 1, 4, 16, 64 and 256, against the 
 and for the step always the same 1.27, 2.85, 10.4, 25 and 32 against 1.26, 2.98, 12.2, 27 and 33, which wander more from
 run to run. A drag by mouse and by touch, the keys, every button, reduced motion, light and dark, and windows of 320,
 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 67. The same tap again (`same-tap.html`)
+
+29 December. Tom, after the leaning stack: "proceed". The passage is §5's "A turn gone through again" (C5.23, R1832).
+
+**What it shows.** A tap turns a wheel, by the same amount every time. The rim is marked in a few like parts, and a look
+keeps only which part the wheel's mark is in. After one tap that is little to know. So the wheel is put back to its
+start, tapped twice and looked at, put back and tapped four times, and so on. After two taps a place on the rim leaves
+two for one tap, half as wide, on opposite sides, and only one of them lies in the place left before. With 4 parts and
+eight looks, the last after 128 taps, one tap is told to a 512th of a round. No look was any finer than the first.
+
+**What goes in.** How far one tap turns the wheel, dragged on the wheel or on the last figure; and how many parts the
+rim has, 4, 6 or 12, for K of 2, 3 and 6.
+
+**What is taken away, first.** The longer waits. Looked at after one tap each time, every look leaves the same part, and
+eight tell no more than one.
+
+**What is taken away, second.** That the taps are alike. With each a little off, by a bell of 0.012 of a round, the
+slips add up over a long run of taps. The first looks are nearly always right. After the eighth the place holds one tap
+56 times in 100. The looks may then not agree, and then a look points out of the place before it, but by the page's rule
+the nearest is taken and it goes on.
+
+**What is taken away, third.** The start. Put back anywhere at all and not known, the first look is right one time in
+four, as a guess is, and the last almost never.
+
+**Every case at once.** Every turn a tap could make, across, with the looks under it. Green holds it and violet does
+not, and the deeper the colour the narrower the place.
+
+**What it does not show.** A handover of a place only held: here something goes through its turn again (R1832). That a
+record tells the taps are alike, which is declared (R1788). How many whole rounds a tap makes: only what is over is
+told. What a kept place saves when it sets the next home, which would take 7 looks of one tap each for 8 bits where the
+waits take 127 taps. The reads are sharp, which is put in. Finding a period by waiting longer is classical.
+
+**Checked.** In the page's own code, 4,000 taps by chance for each K: with all three in place, every place lies in the
+one before and holds the tap, at 512, 1,458 and 2,592 parts to a round after 8, 6 and 4 looks. With taps a little off
+the last place holds it 0.556, 0.263 and 0.136 of the time. With the start not known the first does 0.248, 0.171 and
+0.078, and the last 0.001 or less. With one tap each the place stays a fourth, a sixth or a twelfth of a round. A drag
+by mouse, a press by touch, the keys, every button, reduced motion, light and dark, and windows of 320, 390, 700 and
+920, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

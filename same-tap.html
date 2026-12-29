@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The same tap again</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 5, "A turn gone through again",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --wheel: #8fb3d9;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --wheel: #3d5f86; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --wheel: #3d5f86; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#wheel { touch-action: none; cursor: grab; } #every { touch-action: pan-y; cursor: ew-resize; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 12px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>The same tap again</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegW">Each look</span><div class="seg" id="segW" role="group" aria-labelledby="lsegW"><button type="button" data-v="1">After more taps</button><button type="button" data-v="0">After one tap</button></div></div>
+      <div class="ctl"><span id="lsegA">The taps</span><div class="seg" id="segA" role="group" aria-labelledby="lsegA"><button type="button" data-v="1">All alike</button><button type="button" data-v="0">A little off</button></div></div>
+      <div class="ctl"><span id="lsegS">The start</span><div class="seg" id="segS" role="group" aria-labelledby="lsegS"><button type="button" data-v="1">Known</button><button type="button" data-v="0">Not known</button></div></div>
+      <div class="ctl"><span id="lsegK">Parts round the rim</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="2">4</button><button type="button" data-v="3">6</button><button type="button" data-v="6">12</button></div></div>
+      <div class="ctl"><span id="lp">The looks</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bPlay">Again</button></div></div>
+    </div>
+  </div>
+
+  <div class="duo">
+  <div class="figure"><svg id="wheel" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="A wheel with a mark, and a rim in a few like parts. A tap turns the wheel by the same amount every time. The dashed ring is where one tap takes the mark: drag it, or use the arrow keys. Round the outside is the place that the looks so far leave for it."></svg></div>
+  <div class="figure"><svg id="each" viewBox="0 0 360 360" role="img" aria-label="Every look by itself. All that is kept is which part of the rim the mark was in, in black. The dots are the taps before that look."></svg></div>
+  </div>
+  <div class="duo">
+  <div class="figure"><svg id="place" viewBox="0 0 360 360" role="img" aria-label="The place each look leaves, inside the place left before it, which is drawn as wide as all. Green holds where one tap takes the mark, the black line, and violet does not."></svg></div>
+  <div class="figure"><svg id="every" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="Every amount a tap could turn the wheel, across, and look after look under it. Green is where the place left holds it, violet where it does not, and the deeper the colour the narrower the place. Press or drag to pick one."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // THE SAME TAP AGAIN (29 Dec 2026, Tom: "proceed"; plans/claim-demos.md, section 67).
+  // The paper's section 5, "A turn gone through again" (C5.23, R1832); runs/stretch/check.py, parts 1, 2 and 4.
+  //
+  // A tap turns a wheel by t of a round, the same t every time. The rim is marked in 2K like parts, and all that is
+  // kept of a look is which part the wheel's mark is in. Each look is from the start again, after 1, K, K^2 ... taps.
+  // After g taps the mark stands g t round, so the part it is in leaves g like places for t, each 1/(2K g) wide, and
+  // only one of them lies in the place the looks before left. So the place is K times narrower at every look, and
+  // nothing is looked at more closely. The start, that the taps are alike, and the waits are put in. A tap of more
+  // than a round tells only what is over.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`, mod = v => ((v % 1) + 1) % 1, TAU = 2 * Math.PI;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, LOOKS = { 2: 8, 3: 6, 6: 4 }, SLIP = .012, M = 14, IN = 332;
+  const state = { t: q.has('t') ? mod(+q.get('t') || 0) : .2137, K: LOOKS[q.get('k')] ? +q.get('k') : 2, waits: q.get('waits') !== 'same', alike: q.get('alike') !== '0', start: q.get('start') !== '0', seed: 142, now: Infinity };
+  function rand(seed) { let a = (seed * 2654435761) >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  const bell = g => Math.sqrt(-2 * Math.log(1 - g())) * Math.cos(TAU * g());
+  // every look: how many taps, where the mark began and stands, the part it is in, and the place for t that is left
+  function looks(t, o = state, seed = o.seed) {
+    const n = LOOKS[o.K], N = 2 * o.K, r = rand(seed), all = []; let lo = 0, w = 1;
+    for (let j = 0; j < n; j++) {
+      const g = o.waits ? o.K ** j : 1, from = o.start ? 0 : r(), slip = o.alike ? 0 : SLIP * Math.sqrt(g) * bell(r), at = mod(from + g * t + slip), d = Math.min(N - 1, Math.floor(at * N)), nw = 1 / (N * g);
+      // of the g places this look leaves, the one nearest to the place before; and whether it lies in it
+      const base = (d / N) / g, mid = lo + w / 2, m = Math.round((mid - base - nw / 2) * g), a = j ? base + m / g : d / N, inside = !j || (a >= lo - 1e-9 && a + nw <= lo + w + 1e-9), was = [lo, w]; lo = a; w = nw;
+      const x = mod(t - lo); all.push({ g, from, at, d, lo, w, was, inside, holds: x < w || x > 1 - 1e-12 });
+    } return all;
+  }
+  let L = []; const arc = (cx, cy, r0, r1, a, b) => { const p = (r, v) => `${f(cx + r * Math.sin(v * TAU))},${f(cy - r * Math.cos(v * TAU))}`, big = b - a > .5 ? 1 : 0; return `M${p(r0, a)}L${p(r1, a)}A${r1},${r1} 0 ${big} 1 ${p(r1, b)}L${p(r0, b)}A${r0},${r0} 0 ${big} 0 ${p(r0, a)}Z`; }, hue = l => css(l.holds ? 'over' : 'off');
+  const now = () => { const n = L.length, t = Math.min(state.now, n); return state.now === Infinity ? [n, 0] : [Math.floor(t), t % 1]; };
+  // the wheel: the mark tap by tap, a ring where one tap takes it, and round the rim the place that is left for that
+  function wheel() {
+    const [k, u] = now(), C = 180, N = 2 * state.K, l = L[k], done = k ? L[k - 1] : null; let s = `<circle cx="${C}" cy="${C}" r="118" fill="${css('wheel')}"/>`;
+    for (let i = 0; i < N; i++) s += `<path d="${arc(C, C, 122, 136, i / N + .002, (i + 1) / N - .002)}" fill="${css('faint')}"/>`;
+    if (done) { const w = Math.max(done.w, .006), m = done.lo + done.w / 2; s += `<path d="${arc(C, C, 140, 160, m - w / 2, m + w / 2)}" fill="${hue(done)}"/>`; }
+    const p = (r, v) => [C + r * Math.sin(v * TAU), C - r * Math.cos(v * TAU)], [tx, ty] = p(96, state.t); s += `<path d="M${C},${C - 122}v-22" stroke="${css('fg')}" stroke-width="3"/>`;
+    let a = 0, on = null; if (l) { const go = clamp(u / .62, 0, 1) * l.g, i = Math.floor(go), e = clamp((go - i) * 1.6, 0, 1); a = l.from + (l.at - l.from - l.g * state.t - Math.round(l.at - l.from - l.g * state.t)) * go / l.g + state.t * (i + (i < l.g ? e * e * (3 - 2 * e) : 0)); if (u > .66) on = l.d; } else { a = L[L.length - 1].at; on = L[L.length - 1].d; }
+    if (on !== null) s += `<path d="${arc(C, C, 122, 136, on / N + .002, (on + 1) / N - .002)}" fill="${css('fg')}"/>`;
+    const [mx, my] = p(96, a); for (let i = 0; i < 6; i++) { const [x0, y0] = p(22, a + i / 6), [x1, y1] = p(74, a + i / 6); s += `<path d="M${f(x0)},${f(y0)}L${f(x1)},${f(y1)}" stroke="${css('panel')}" stroke-width="5" stroke-linecap="round"/>`; }
+    s += `<circle cx="${f(tx)}" cy="${f(ty)}" r="14" fill="none" stroke="${css('fg')}" stroke-width="2.5" stroke-dasharray="4 4"/><circle cx="${f(mx)}" cy="${f(my)}" r="10" fill="${css('fg')}" stroke="${css('panel')}" stroke-width="2.5"/>`; $('wheel').innerHTML = s;
+  }
+  // every look by itself: the part of the rim the mark was in, which is all that is kept, and a dot for each tap up to 16
+  function each() { const [k] = now(), n = L.length, cols = n > 4 ? n / 2 : 2, rows = 2, cw = IN / cols, r = Math.min(cw * .38, 62), N = 2 * state.K; let s = ''; L.forEach((l, j) => { const x = M + (j % cols + .5) * cw, y = 100 + Math.floor(j / cols) * 170; for (let i = 0; i < N; i++) s += `<path d="${arc(x, y, r * .62, r, i / N + .004, (i + 1) / N - .004)}" fill="${css(j < k && i === l.d ? 'fg' : 'faint')}"/>`; if (j < k) { const m = l.g, c = Math.min(8, m), h = Math.min(7, cw / 11); for (let i = 0; i < Math.min(m, 32); i++) s += `<circle cx="${f(x + (i % 8 - (Math.min(c, m - Math.floor(i / 8) * 8) - 1) / 2) * h)}" cy="${f(y + r + 14 + Math.floor(i / 8) * h)}" r="${f(h * .34)}" fill="${css('fg')}"/>`; if (m > 32) s += `<rect x="${f(x - 4 * h)}" y="${f(y + r + 11)}" width="${f(8 * h)}" height="${f(Math.min(4 * h, 28))}" rx="3" fill="${css('fg')}"/>`; } }); $('each').innerHTML = s; }
+  // the place left by each look, inside the place before it, which is drawn as wide as all
+  function place() {
+    const [k] = now(), n = L.length, h = 324 / n, bar = h * .52, x = v => M + v * IN; let s = '';
+    L.forEach((l, j) => { const y = 18 + j * h, [a, w] = l.was; s += `<rect x="${M}" y="${f(y)}" width="${IN}" height="${f(bar)}" rx="3" fill="${css('faint')}"/>`; const parts = j ? Math.round(w / l.w) : 2 * state.K; for (let i = 1; i < parts; i++) s += `<path d="M${f(x(i / parts))},${f(y)}v${f(bar)}" stroke="${css('panel')}" stroke-width="2"/>`; if (j >= k) return;
+      const p0 = clamp((l.lo - a) / w, 0, 1), p1 = clamp((l.lo + l.w - a) / w, 0, 1); if (l.inside) s += `<rect x="${f(x(p0))}" y="${f(y)}" width="${f((p1 - p0) * IN)}" height="${f(bar)}" rx="3" fill="${hue(l)}"/>` + (j + 1 < n && j + 1 <= k ? `<path d="M${f(x(p0))},${f(y + bar)}L${M},${f(y + h)}H${M + IN}L${f(x(p1))},${f(y + bar)}Z" fill="${hue(l)}" opacity=".22"/>` : ''); else s += `<path d="M${l.lo < a ? `${M + 14},${f(y + bar * .2)}l-12,${f(bar * .3)} 12,${f(bar * .3)}z` : `${M + IN - 14},${f(y + bar * .2)}l12,${f(bar * .3)} -12,${f(bar * .3)}z`}" fill="${css('off')}"/>`;
+      let z = (state.t - a) / w; if (j === 0) z = state.t; if (z > 1 || z < 0) { const c = (mod(state.t - a + .5) - .5) / w; z = c; } if (z >= 0 && z <= 1) s += `<path d="M${f(x(z))},${f(y - 3)}v${f(bar + 6)}" stroke="${css('fg')}" stroke-width="3"/>`; }); $('place').innerHTML = s;
+  }
+  // every turn a tap could be, across, and look after look under it: green where the place left holds it, and the deeper the narrower that place is
+  function every() { const n = L.length, h = 324 / n, C = 166; let s = ''; const rows = Array.from({ length: n }, () => ['', '']); for (let i = 0; i < C; i++) looks((i + .5) / C, state, state.seed * 1000 + i).forEach((l, j) => { rows[j][l.holds ? 0 : 1] += `M${M + i * 2},${f(18 + j * h)}h2v${f(h - 3)}h-2z`; }); rows.forEach(([a, b], j) => { const o = (.2 + .8 * Math.log(1 / L[j].w) / Math.log(2 * state.K ** n)).toFixed(3); s += `<g opacity="${o}"><path d="${a}" fill="${css('over')}"/><path d="${b}" fill="${css('off')}"/></g>`; }); const x = M + state.t * IN; $('every').innerHTML = s + `<path d="M${f(x)},12V346" stroke="${css('panel')}" stroke-width="5"/><path d="M${f(x)},12V346" stroke="${css('fg')}" stroke-width="2"/>`; }
+  function buttons() { for (const [id, v] of [['segK', String(state.K)], ['segW', state.waits ? '1' : '0'], ['segA', state.alike ? '1' : '0'], ['segS', state.start ? '1' : '0']]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  const live = () => { wheel(); each(); place(); }; function draw() { L = looks(state.t); live(); every(); buttons(); }
+  let raf = 0, was = 0; const stop = () => { if (raf) cancelAnimationFrame(raf); raf = 0; };
+  function tick(t) { const dt = clamp(t - was, 0, 60) / 1000, k0 = now()[0]; was = t; state.now += dt / 1.5; const on = state.now < L.length; if (!on) state.now = Infinity; wheel(); if (now()[0] !== k0) { each(); place(); } raf = on ? requestAnimationFrame(tick) : 0; }
+  function play() { stop(); state.now = calm ? Infinity : 0; draw(); if (!calm) { was = performance.now(); raf = requestAnimationFrame(tick); } }
+  for (const [id, go] of [['segK', v => { state.K = +v; }], ['segW', v => { state.waits = v === '1'; }], ['segA', v => { state.alike = v === '1'; }], ['segS', v => { state.start = v === '1'; }]]) $(id).addEventListener('click', v => { const b = v.target.closest('button'); if (b) { go(b.dataset.v); play(); } });
+  $('bPlay').addEventListener('click', () => { state.seed++; play(); });
+  // where one tap takes the mark: on the wheel, or on the figure of every tap
+  const pull = (id, at) => { let on = false; const el = $(id), go = v => { const b = el.getBoundingClientRect(); state.t = at((v.clientX - b.left) / b.width * 360, (v.clientY - b.top) / b.height * 360); stop(); state.now = Infinity; draw(); }; el.addEventListener('pointerdown', v => { on = true; try { el.setPointerCapture(v.pointerId); } catch (_) { } go(v); }); el.addEventListener('pointermove', v => { if (on) go(v); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { if (on) { on = false; if (n === 'pointerup' && id === 'wheel') play(); } }); el.addEventListener('keydown', v => { const d = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 }[v.key]; if (d) { v.preventDefault(); stop(); state.t = mod(state.t + d * .003); state.now = Infinity; draw(); } }); };
+  pull('wheel', (x, y) => mod(Math.atan2(x - 180, 180 - y) / TAU)); pull('every', x => clamp((x - M) / IN, 0, .9999));
+  window.__tap = { state, looks, draw, LOOKS, SLIP }; if (q.get('go') === '0' || calm) draw(); else play();
+})();
+</script>
+</body>
+</html>
