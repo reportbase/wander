@@ -45,3 +45,52 @@ White straight into two that touch each other (the V), nothing lost, speeds as s
 7. Of the fifteen reference shots none has two contacts sharing a ball at one moment.
 
 A prediction is killed if its number falls outside what is said. Script `runs/tbt/check.mjs`, output beside it.
+
+## Results, the same day
+
+Output `runs/tbt/check.txt`. Six of the seven held.
+
+| | Said | Found | |
+| --- | --- | --- | --- |
+| 1 | the V in turn 0.866 and 0.433, white aside; at once and springs 0.693 each, white back at 0.2 | the same, all three | held |
+| 2 | in a line no order matters; 3/2 springs give the last of three 0.95 to 0.995 | 50 orders alike to the bit; 0.9945 | held |
+| 3 | tight rack: a ball's speed spans 0.2 or more over 200 orders; at once nearer the springs than the middle order, and off by 0.05 or more | 0.70; at once off by 0.070, the middle order by 0.27, the best of the 200 by 0.21, the engine's own listing by 0.38 | held |
+| 4 | powers 3/2 and 1 part by 0.02 or more | 0.15 | held |
+| 5 | tight rack on the table, 3.25° off: other pots in at least half of 20 listings | 8 of 20 | **killed**, by a fault found below |
+| 6 | the page's rack has an order of its own, but for dead straight | off line, listings move a ball 4·10⁻⁹ R, a nudge 3·10⁻⁹; dead straight, 22 R | held |
+| 7 | no reference shot has two contacts sharing a ball at one moment | none | held |
+
+**What it comes to.**
+
+- Taken in turn, a scene that is its own mirror comes out lopsided: every one of the 200 orders does so, by 0.24 to 0.68 of the white's
+  speed. Nothing in the scene asks for it. It is the list that shows.
+- *At once* needs no list and keeps the mirror, and here its miss is a third of the best order's.
+- No rule of that kind is the answer by itself. The two springs part by 0.15, twice what *at once* is off by. So what has to be put in, beyond the pairs,
+  is how the stuff gives when it is pressed: the power, a number with no size. How hard it is drops out.
+- That a relation says when and which way but not how it is shared among three is a reading of this, not a finding.
+- For the page's games it hardly matters: their balls stand a little apart, so one contact comes first. It matters for a rack
+  set tight, and for a dead straight hit.
+
+## A fault found on the way: shots that freeze
+
+The tight rack's shot in prediction 5 made 199,234 contacts, all but some 400 of them between the 5 and the 15 at one
+moment. They were grazing: by rounding they closed at about 10⁻¹⁹, the push was too small to change either ball's motion, and
+the engine asked again until it gave up (200,000 events), with other balls still moving. **It is not only the tight rack's.** Of 352
+breaks of the page's own rack, aim within 12°, power 20 to 60, any tip within 0.4, 10 froze so.
+
+Tried in a copy, not in the engine: two touching balls count as closing only when they close faster than the engine's own
+least speed (`poly[1] < -2 * EPS * rr` in `simulateEvents`). Then none of the 352 freezes, no two balls overlap more than
+before, and 298 of the 342 that had not frozen are the same bit for bit. With that copy (`runs/tbt/after.txt`, after the fact) the tight rack has other pots under 18 of 20 listings, and
+under none of ten nudges of 10⁻¹⁵: it is the listing and not the rounding.
+
+## Left
+
+- The freeze put right in `pool-engine.js` and the games copy, and the baked games checked.
+- Whether contacts at one moment should be taken at once. It would add no size and no list. Friction and the lost part would have
+  to be settled for it (Smith and others have a rule for the lost part).
+
+## Sources
+
+- Smith, B., Kaufman, D. M., Vouga, E., Tamstorf, R. and Grinspun, E. (2012). Reflections on simultaneous impact. *ACM
+  Transactions on Graphics* 31(4), 106. Opened in part.
+- Hertz, H. (1882). Über die Berührung fester elastischer Körper. *Journal für die reine und angewandte Mathematik* 92, 156–171. Not opened.
