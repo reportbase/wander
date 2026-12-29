@@ -1662,6 +1662,10 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §6.4 read cold, seven changes (29 Dec 2026, Tom: "Make all seven changes").* Motion under a pull is
+the "stepped pull", not the read–write cycle; SEP is told in §9.6 and CDW's blurs in §9.3; "the fine read" is "K places
+laid on a row".
+
 *The physics paper's §12 read against §13, six faults put right (29 Dec 2026, Tom: "yes").* "Exact on integer turns" has
 its limit, the constants' sort (CST) is in §12.4, and the total in space (OCT) is told in full there only.
 
