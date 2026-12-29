@@ -7051,19 +7051,21 @@ places are just as wide as that step, act after act, until the pieces are too sh
 one of two at every arrival, by an answer that only leans. A home held in one of a row of like hollows goes on by one
 when the thing has gone a place, sharply, with K held and no beat. Neither has places that narrow with home's step.
 
-**The cases sorted.** Three things are asked of each, the three the write's rule asks: is one place of the K kept, is
-the next read taken from it, and are the next places no wider than home's step? One line does most of the sorting. A
-case that keeps a place *picks* one of the K. A case that takes in a whole *amount*, as a body does its pull, keeps
-none, and is no cycle (R1865, R1899, R1966). Only the layer meets all three.
+**The cases sorted.** Three things are asked of each, the three the write's rule asks: is one place of the K kept,
+does home go to its middle for the next read, and are the next places no wider than home's step? One line does most of
+the sorting. A case that keeps a place *picks* one of the K. A case that takes in a whole *amount*, as a body does its
+pull, keeps none, and is no cycle (R1865, R1899, R1966). Only the layer meets all three. The ring and the point miss
+by the second alone: home goes to the kept place's end, and nothing brings a read while the thing holds still (§5,
+"When the thing has gone a place").
 
-| case | one place of the K kept | the next read taken from it | places no wider than home's step |
+| case | one place of the K kept | home goes to its middle for the next read | places no wider than home's step |
 |---|---|---|---|
 | *All of the rule* | | | |
 | a layer of rock that breaks at its middle (R1849) | yes | yes | yes, until its pieces are too short to break |
 | *In part* | | | |
-| the count of a superconducting ring, which people built (R1862) | yes | yes, K held | no, the width is the wire's |
-| a point drawn over a crystal by a spring (R1862) | yes | yes, K held | no, the width is the crystal's |
-| a grain of dust in a plasma (R1846) | one of two, by an answer that leans | yes, one step at a time | no, the step is always the same |
+| the count of a superconducting ring, which people built (R1862) | yes | no, to its end | yes, just as wide, K held |
+| a point drawn over a crystal by a spring (R1862) | yes | no, to its end | yes, just as wide, K held |
+| a grain of dust in a plasma (R1846) | one of two, by an answer that leans | no, one step toward its side | no, the step is always the same |
 | a quantum measurement, made again (R1643, R1645) | yes, the outcome | in part: what is asked next is the setting's | no |
 | *One write, and no cycle* | | | |
 | a ball on a ridge (R1835) | yes, once | no | no |
