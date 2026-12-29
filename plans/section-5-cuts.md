@@ -127,4 +127,6 @@ Of the list there remain B2 to B5, C and D, about 170 lines by the estimates abo
 *29 December 2026 (Tom: "Section 5 cuts"; "Apply and continue").* Section 5 had grown again, to 1,305 lines. B4 was
 made: "The read's frame needs no angle" joined to "One pair, two uses", "The Cauchy as a number system" and "The cycle
 as a system" tightened, with the round table added on 28 December kept; 78 lines to 66, every ruling, run and figure
-kept. B2, B3 and B5 were drafted and shown.
+kept. B2, B3 and B5 were drafted and shown. Then (Tom: "Apply and go on") B3 was made, 97 lines to 82, and B2, 52 to 49, which also took out a
+"closed into a ring by the join" the join sweep had missed. B5 was dropped: it saved a line. B came to far less than
+estimated, since what looked said twice was mostly arguments and figures. C is next.
