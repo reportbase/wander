@@ -1,0 +1,299 @@
+# The Pool Engine
+
+*How a game of pool is worked out from how things stand to each other. First draft, 29 December 2026. A working paper:
+the engine is `pool-engine.js`, and each number here is from a run named beside it, whose record is in `plans/`.*
+
+## Abstract
+
+The pool engine plays pool: a white struck by a cue, balls that slide, roll, spin, meet, bounce off cushions, jump and
+drop. Its mechanics is classical. What is its own is how it is written. Every question it asks of two things is asked of
+how they stand to each other, with no unit: two balls touch when their sizes, as shares of the distance between them,
+add to 1. A direction is held as a pair of numbers and never as an angle. Every constant is a pure number, and the engine
+has one size and one pull at its top, so a table four times as large plays the same game to the last digit. A second
+engine, which keeps no place, size or speed at all but only how each two things stand and how that is changing, plays the
+same game.
+
+Against five measured shots the struck ball's speed is right to within 4%, and the white's to within 3% on four of the
+five. Its cushion is wrong in one way that is known (§10).
+
+## 1. What it is, and what it is not
+
+The engine takes a table, the balls on it and a strike, and gives back everything that happens until the balls are at
+rest: each contact, each cushion, each pot, and where each ball stands sixty times a second. The games page's pool games
+and trick shots run on it.
+
+It is a simulation by known laws. The push between balls is Newton's, with a part of the closing rate lost; the cloth is
+Coriolis's (1835); the cushion is Han's (2005); the throw is Alciatore's fit; and playing from one event to the next is
+the way of Alder and Wainwright (1959), used for pool by Leckie and Greenspan (2006) and by Kiefl's *pooltool* (2024). So no
+number it gives is new, and none is evidence about anything but the engine.
+
+What it is for, here, is to show that a whole working piece of physics can be written in relations, and to show just
+where sizes, speeds and time have to be brought in.
+
+**Words and letters.**
+
+| Written | What it is |
+| --- | --- |
+| r, d | a ball's radius; the distance between two balls' middles |
+| a, b | two shares, a + b = 1 where the two touch or make up a whole |
+| R, G | the one length and the one pull at the engine's top: the pool ball's radius and gravity |
+| e | how much of the closing rate comes back from a meeting, 0.96 between balls |
+| n | the way from one middle to the other |
+| slip | how fast a ball's lowest point goes over the cloth |
+| z, w | how two things stand, and how that is changing, against one link (§9) |
+
+A *relation* is how two things stand, which has no size. *Physical space* is where the sizes, the speeds and the time
+are, and where all the working out is done. The terms are those of *Reads and Writes*, which this paper can be read
+without.
+
+## 2. When two balls touch
+
+Take each ball's radius as a share of the distance between them:
+
+a = r₁/d and b = r₂/d.
+
+Far apart, a + b is less than 1. They touch when
+
+**a + b = 1**,
+
+and not before. The rule asks for no unit. It is the same for balls of any two sizes, and the same with a ball in the
+air, where the distance takes in the height. It needs no root either: multiplied out it is (r₁ + r₂)² = d², and d² is a
+sum of squares.
+
+The ratio b/a is the ratio of the sizes, r₂/r₁. With one material that gives the masses too, as its cube. So from how
+the two stand at the moment they touch the engine has when, which way, and how the push is to be divided.
+
+A cushion's nose, the rounded post at a pocket's jaw and the pocket itself are met in the same way: a reach set against
+a distance, and 1 where it is met.
+
+**This is not a relation pair.** Two balls' sizes are two amounts, each had without the other. They meet at 1; they are
+not two sides of one thing. The next section has one that is.
+
+## 3. The push, and the cut
+
+At a contact the part of the motion along n is turned back and the part across it is left alone (but for the grip,
+below). Let z be the way from the first ball to the second and w how that is changing, both of any length. If z·w is
+below nought they are closing, and each ball's motion changes along z itself, by
+
+(1 + e)·(z·w)/(z·z)
+
+times the other ball's share of the mass, and the second ball's the other way. The balls' way to each other never has to be made a length of 1.
+
+**The cut shot is a relation pair.** Take two equal balls, nothing lost and no spin. The white comes in with a part of
+its motion along n and a part across. Written as shares of its energy, a along and b across,
+
+a + b = 1,
+
+and these two are anchored: *across* has no meaning without *along*, and more of one is less of the other. The struck
+ball leaves along n with a of the energy, the white across it with b, and so at a right angle, which players call the 90°
+rule. A full hit is all a and the white stops dead. The thinnest graze is all b. In the middle, at the nexus, the energy
+is shared evenly, at a cut of slope 1; a half-ball hit is short of it, ¾ and ¼.
+
+So the same equation is met twice in one collision, and says two things. For the sizes it says *when*. For the cut it
+says *how it is shared*, and only the second is a relation pair.
+
+**The grip between balls.** Polished balls still catch a little as they slide over each other. The engine takes the
+slide where they touch, from both motions and both spins, and pulls against it by a share of the push, 0.00995 +
+0.108·e^(−1.088·v), v the sliding speed in metres a second (Alciatore's fit), or by as much as stops the slide if that is
+less. This throws a struck ball a few degrees off its line, and hands it some of the white's spin.
+
+## 4. The cloth: sliding, and rolling
+
+A ball's lowest point goes over the cloth at its slip: how the ball goes, together with how fast its face turns there.
+While there is a slip the cloth pulls against it with the same strength, whatever the slip's size.
+
+The pull slows or speeds the ball's going and turns it at once, and always in the same parts: 2/7 of the slip is made up by the
+going and 5/7 by the turning. When the slip is gone the ball rolls, the going and the turning level, 1 to 1. From there
+only the cloth's small drag slows it, and the two stay level until it stops.
+
+Two things follow, and both hold in the engine to 3·10⁻¹⁶ over 743 slides (RLE run 2):
+
+- the slip only shrinks, and always along its own line. So a sliding ball's path is a parabola, or a straight line, until it rolls, and that is
+  all there is to draw, follow and massé;
+- the motion less 2/7 of the slip is kept. That is how the ball will go when it rolls, and it is settled when the slide
+  begins.
+
+The energy falls into the same two: 7/10 of the square of what is kept and 1/7 of the square of the slip, for a ball of
+mass 1. The cloth takes the second and leaves the first.
+
+**Going and turning are not a relation pair** (argued). A ball can go with no turning, or turn where it stands. The cloth
+trades one for the other along a straight line, and not by a turn. They are two amounts, and rolling is where they are
+level.
+
+Spin about the upright, *side*, has no part in the slip. It wears off by itself, and matters only at a cushion or
+another ball.
+
+## 5. The strike and the cushion
+
+**The strike.** The cue meets the white at a point of its face, given as two shares of its half-width, across and up.
+While the chalk holds, the push goes along the cue, and what is off the middle becomes spin. Struck 2/5 of the way up, the
+white rolls at once. Past the chalk's grip (0.6) the tip slides and the shot is a miscue. Struck to a side, the white leaves
+a little off the cue's line, by the slope
+
+(5/2)·b·√(1 − b²) / (1 + m + (5/2)·(1 − b²)),
+
+b the share across and m how many times the cue's end the ball weighs, here 20 (Alciatore).
+
+**The cushion.** A cushion's nose is above the ball's middle, by 0.27 of its radius, so it pushes the ball down as well as
+back. Han's model takes that height as a share, and works out one push with a part given back (0.85) and a friction (0.2)
+that either stops the slide at the nose or does not. The engine's agrees with *pooltool*'s to 10⁻¹⁵ over 200 states (PEX
+run 1). A ball's radius and its spin only ever come in together, as how fast its face goes.
+
+## 6. No angles
+
+A direction in the engine is a pair of numbers, along and across, from the strike until the last ball stops. An angle comes
+in only where a person writes one, and is turned to a pair there, once. A whole shot then calls for no sine, cosine or
+arctangent (PSV). Two directions are put together, and one is taken from another, by adding and multiplying.
+
+This does not change the game. Before, each shot made about 13 such calls; without them 14 of the 15 reference shots come
+out alike to 3·10⁻¹⁵ of a table, and the break, with its 78 contacts, to 7·10⁻¹¹. What it shows is that no question a
+collision asks is about an angle.
+
+A few square roots are left: where a direction is made a length of 1, how fast a thing goes, and when a thing happens.
+
+## 7. One size at the top
+
+The engine is given two amounts, R and G. All else is a pure number: the table is so many R long, a tick is a part of
+√(R/G), the cloth's grip is 0.195 of G. So nothing in it can tell how large the table is.
+
+This can be tried. Make R four times as large and leave G; lengths go up 4 times, and speeds and times 2. On 35 shots, the
+fifteen reference shots and twenty breaks, the same game is played, bit for bit. With one number alone left in its old
+unit, the length of a tick, not one of the 35 is (PEX run 1).
+
+This is the old rule that a law of physics keeps its form when the units are changed (Buckingham 1914). It does not say
+that a real table four times as large would play alike. Cloth and cushions are made of stuff, which has sizes of its
+own.
+
+## 8. When
+
+Which way and how much are asked of two things at a time. *When* is not: the next thing to happen is the first over the
+whole table. This is where a clock comes in, and the engine has had two.
+
+**By steps.** At first every ball was moved a little, the same small time for all, and then each two were asked whether
+they had met. A meeting is then always found late, and what is found hangs on the size of the step.
+
+**By events.** Between one thing happening and the next, each ball's path on the cloth is known whole: a parabola while it
+slides, a line while it rolls. So the engine works out when each thing would happen and goes straight to the first. Two
+balls meet at a root of a quartic, which is a + b = 1 again with the time in it. As the steps are made smaller the old way
+comes to this one (EVT, PEB), and it has been the engine's way since December 2026.
+
+**A ball in the air is still moved by steps** in `pool-engine.js`, with everything else on the table. That matters. Over 62
+shots with the cue raised, the engine at its own 4 steps a frame has the order of events that very small steps lead to on
+only 19. One of its own reference shots, the massé, pots its ball at 4 steps and at 8, and not at 16 or 4096 (RLE run 3).
+The engine of §9 works out a flight's moments too, and does not have this fault.
+
+## 9. An engine that keeps relations only
+
+All this asks its questions in relations, and still keeps the answers as places: each ball's x and z on the table, and
+its speed. The second engine (`runs/rle/relations.mjs`) keeps none.
+
+**What it keeps.** Take one link, from one mark of the table to another. For every two things keep
+
+- z, how they stand, against the link (a pair of numbers), and
+- w, how that is changing, against how fast the white was struck.
+
+For each ball keep its size against the link, how fast its face turns against the same rate, and, for a ball off the
+cloth, its height and how fast it rises. For the whole keep one number, N, the cloth's pull against the going: G times
+the link over the square of the white's speed.
+
+**What is gone.** Where the table is, which way it is turned, how large it all is, whether the whole is moving along,
+and how fast it is all going. These are not hidden or set to nought. They are nowhere in the state. Moved, turned, made
+larger, sent along and speeded up, a scene gives the same state to 2·10⁻¹⁴, and the same shot.
+
+**What it plays.** The pool engine's own game, with its cloth, spin, grip, cushions and pockets.
+
+| Set beside `pool-engine.js` | Alike |
+| --- | --- |
+| 13 reference shots that stay on the cloth | 12, to 10⁻¹³ of the table; the break parts |
+| 60 made shots of 7 balls | 60, to 3·10⁻¹² |
+| 62 shots with a ball in the air | the pool engine comes to it as its steps shrink: 61 have its order at 4096 steps |
+
+The break parts because it doubles any error many times over: moved by 10⁻¹⁵ of a table the pool engine parts from itself
+as well. The 60 were 59 when first run. The one that parted led to a slip in the pool engine, whose pocket edges were given
+as directions not quite of length 1, and which has been put right (RLE run 2).
+
+**What it does not gain.** It is no more exact: over a long run of contacts the two ways of keeping lose the order at the
+same place (RLE run 1). And with a table there, every ball is told against the table, so those relations alone would do,
+and the ones between balls follow. That is the list of places again, with the units divided out. So the two engines differ
+in what is left out, and in nothing they foretell.
+
+**What it cannot leave out.** Take the table away. Two scenes can have every distance alike, and every distance changing
+alike, and still go on differently, when one of them is turning as a whole. How fast the whole is turning has to be put
+in. This is Newton's bucket (1687), and that the start needs just this much more than the distances is Poincaré's remark
+(1902); theories that do without it are Barbour and Bertotti's (1982). With a table it is put in by taking the table not
+to turn.
+
+**What is physical space's.** The relations are the state. Going on from one moment to the next, finding which event is
+first, and all the working out are done in physical space. The relation space does none of it.
+
+## 10. How it stands to measurement
+
+Mathavan, Jackson and Parkin (2014) filmed five snooker shots, a rolling white into a ball at rest. With no constant of
+the engine changed (MPD run 1):
+
+| Shot | Struck ball's speed | White's speed | White's direction |
+| ---: | ---: | ---: | ---: |
+| 1 | +3.8% | +11.6% | −3.0° |
+| 2 | −2.5% | −3.0% | +1.0° |
+| 3 | +0.2% | −1.5% | +0.4° |
+| 4 | +3.6% | +0.4% | +0.1° |
+| 5 | +1.3% | −0.2% | +1.8° |
+
+The bounds, written beforehand, were 5%, 10% and 3°. The first held on all five. The other two were broken by shot 1, where
+the authors' own model misses by about as much and the same way. Why is not known.
+
+**The cushion is wrong in shape.** Han's model gives back the same part of the speed at any speed: 0.81 here. A measured
+snooker cushion (Mathavan and others 2009) gives back about 0.95 near 1 metre a second and 0.80 at 3.5, and the engine is
+within 0.05 of it at only three of eight speeds. It is a snooker cushion and a pool engine. No open measurements of a
+pool cushion were found.
+
+The throw is Alciatore's fit to his own measurements, so agreement with those would say nothing.
+
+## 11. What is put in
+
+- **Laws:** Newton's push with a part lost; a cloth whose grip does not hang on the slip's speed; Han's cushion;
+  Alciatore's grip and squirt.
+- **Pure numbers:** between balls 0.96 given back; at a cushion 0.85 given back and 0.2 of friction; the cloth's grip
+  0.195 of G and its drag 0.0078; the chalk 0.6; the slate gives back half.
+- **Amounts:** R and G at the top, and how hard the white is struck.
+- **Taken as so:** balls perfectly round and of one stuff; contacts that take no time; a table that does not turn; no air;
+  contacts at the same moment taken one after another, in the balls' order; no grip between balls when one is in the air.
+
+## 12. What is open
+
+- Giving the air its moments in `pool-engine.js`, and finding the massé's reference shot again (§8).
+- A cushion that gives back less at speed, which would bring in a number with a speed in it: by §7 it has to be told
+  against √(R·G), or against the cushion's own stuff.
+- Three balls touching at once, which the engine takes in an order. The laws put in do not say what happens.
+- Whether an engine of relations only has been written before. That was not searched for.
+
+## Where it is kept
+
+`pool-engine.js` is the source; the games page carries it word for word. The runs: ENG, PEX, EVT, PEB, PSV, MPD and RLE,
+each `plans/<code>-plan.md` and `runs/<code>/`. *Reads and Writes* §14 has the engine's place in that paper.
+
+## References
+
+The two papers of Mathavan and others were read for MPD. None of the rest was opened for this draft.
+
+- Alciatore, D. G. Technical proofs TP A.14 (throw) and TP A.31 (squirt). *Billiards and Pool Principles, Techniques, and
+  Resources*, Colorado State University.
+- Alder, B. J. and Wainwright, T. E. (1959). Studies in molecular dynamics. I. General method. *Journal of Chemical
+  Physics* 31, 459–466.
+- Barbour, J. B. and Bertotti, B. (1982). Mach's principle and the structure of dynamical theories. *Proceedings of the
+  Royal Society of London A* 382, 295–306.
+- Buckingham, E. (1914). On physically similar systems; illustrations of the use of dimensional equations. *Physical
+  Review* 4, 345–376.
+- Coriolis, G. (1835). *Théorie mathématique des effets du jeu de billard.* Carilian-Goeury, Paris.
+- Han, I. (2005). Dynamics in carom and three cushion billiards. *Journal of Mechanical Science and Technology* 19(4),
+  976–984.
+- Kiefl, E. (2024). Pooltool: a Python package for realistic billiards simulation. *Journal of Open Source Software*
+  9(101), 7301.
+- Leckie, W. and Greenspan, M. (2006). An event-based pool physics simulator. *Advances in Computer Games*, Lecture Notes
+  in Computer Science 4250, 247–262.
+- Mathavan, S., Jackson, M. R. and Parkin, R. M. (2009). Application of high-speed imaging to determine the dynamics of
+  billiards. *American Journal of Physics* 77(9), 788–794.
+- Mathavan, S., Jackson, M. R. and Parkin, R. M. (2014). Numerical simulations of the frictional collisions of solid balls
+  on a rough surface. *Sports Engineering*. doi:10.1007/s12283-014-0158-y.
+- Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
+- Poincaré, H. (1902). *La Science et l'hypothèse.* Flammarion, Paris.

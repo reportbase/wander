@@ -150,3 +150,61 @@ Tom: "yes, fix the pocket directions in both places". In `pool-engine.js` each f
 (`unit2`), and the games page's copy is changed with it. After it the made shots agree on 60 of 60 and the break still
 parts; the 15 reference shots are solved by the events and by the tick, end where they did, and scale bit for bit
 (`runs/psv/check.mjs`). The outputs beside run 2 are of the engine as it was then, and are kept.
+
+## Run 3, a ball in the air: plan
+
+*29 December 2026 (Tom: "yes, add balls in the air."). Written before the script.*
+
+A ball gets a height above the table and a rate of rising, told against the same link and the same rate as the rest.
+Off the cloth nothing grips it and it falls at N, the one number the cloth had already brought in, so nothing new is
+put in the state but those two. The rules are the pool engine's: it comes back up from the slate with half its rate,
+or stays down under a small one; it meets another ball where a + b = 1 with the height counted in, pushed along z in
+three parts, with no grip; it meets a cushion only while its foot is no higher than the cushion's nose, goes over it
+otherwise, and is off the table once wholly past; and a pocket takes it only when it is low.
+
+The pool engine takes a ball in the air by small even steps of time, everything on the table with it, and finds what it
+meets late by up to a step. Here each landing and each meeting is worked out as a moment, as on the cloth. So the two
+do not agree to rounding. What is asked is whether the pool engine comes to this one as its steps are made smaller.
+
+**Predictions.** Shots: the jump, the massé, and 60 made ones of 7 balls with the cue raised by a slope between ⅓ and
+2. The pool engine is run at 4, 16, 64, 256 and 1024 steps a frame.
+
+1. *It comes to it.* Where the pool engine's last two agree with each other (the same order, places within 10⁻³ of the
+   table), it has the relations' order, and is no farther from the relations than three times what its last two are
+   from each other, or 10⁻⁹. Kill: one shot that does not.
+2. *As its step.* Over those shots the middle distance from the relations falls by about 4 with each 4 times as many
+   steps, between 3 and 5 each time from 16 on. Kill: one outside.
+3. *No trace.* Moved, set going, turned about the upright, resized and repaced, each shot has one state, to 10⁻¹², and
+   one play, but where the relations part from themselves under a nudge of 10⁻¹⁵ of the table. Kill: one other.
+4. *What was there stays.* The shots of run 2 play as they did, to the last digit. Kill: one that does not.
+
+## Run 3: what was found, 29 December 2026
+
+`runs/rle/relations.mjs` now carries the height; `runs/rle/air.mjs` the checks, output beside it.
+
+1. *Killed, by two shots.* 31 of 62 were alike by the rule. On 29 the pool engine's last two did not settle, so nothing
+   was asked of them. Made shots 3 and 52 had the relations' order, but stood farther from them than three times what
+   the last two were from each other.
+2. *Killed.* The middle distance over the 31 fell by 6.4, 6.6, 5.2 and 2.6 at each 4 times as many steps, not by 3 to 5.
+3. *Held.* The states agreed to 2·10⁻¹⁴ and all 62 played the same.
+4. *Held.* Run 2's checks give the same output, to the letter, before and after.
+
+*After the fact* (`runs/rle/air-after.mjs`). The rule of 1 was a poor measure. A meeting in the air falls somewhere inside
+a step, and where in the step changes with every step size, so the pool engine comes in by jumps and not evenly, and two
+sizes can agree by luck. Made shot 3 is 0.012 of the table off at 700 steps, 0.0003 at 1500, 0.005 at 2048 and 0.0003 at
+3000. Over all 62 shots, asked at more and more steps:
+
+| Steps a frame | The relations' order | Within 0.01 of the table | The middle distance |
+| ---: | ---: | ---: | ---: |
+| 4 (the page's) | 19 of 62 | 6 | 1.9·10⁻² |
+| 64 | 46 | 38 | 2.9·10⁻³ |
+| 1024 | 60 | 56 | 3.2·10⁻⁴ |
+| 4096 | 61 | 60 | 6.8·10⁻⁵ |
+
+So the pool engine does come to the relations. Both kills stand as kills.
+
+**What it shows of the pool engine.** With a ball in the air, at the page's 4 steps a frame, it is not settled. The massé
+of the challenges pots the 2 at 4 and at 8 steps and does not at 16, at 4096, or by the relations: that reference shot
+goes in by the size of the step. The jump pots the 2 at every size. On the cloth this was put right when the events came
+in (EVT); the air was left to the step. It could be given its moments in `pool-engine.js` as here, and the massé's
+reference shot would then have to be found again. Not done: it is Tom's to say.
