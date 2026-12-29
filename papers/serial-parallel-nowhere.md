@@ -10645,6 +10645,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1965** (29 Dec 2026; Tom, of the wording offered: "yes, record the ruling and bring section 3 into line").
+  **Capacity, thumb and map come together in a write, none first. A read has the thumb and the map and no capacity:
+  the density in thumbs, the same at every K and with none.** R1702 had the three as one package, and R1878 had the
+  K places come with the Cauchy among what the read is, where R1950 and R1955 have K the write's, laid on a curve
+  that is there with no K. The read has the thumb as a ratio, 1 because neither a nor b is preferred (R1761); that
+  a point is selected there is still forced by the capacity (R1701, R1703). Narrows R1702 and a clause of R1878.
+  The first page keeps its words, and nothing put in is saved. §3, "The Cauchy is the read's mechanism, said as a
+  weight" and "Capacity, thumb and map, one package"; C3.5, C3.25.
 - **R1964** (29 Dec 2026; Tom, asked whether to record this wording and bring section 1 into line with section 2:
   "yes, record the π wording and fix section 1"). **π comes with a total, however the total is had. Declaring B = A
   is the dual vantage's way to have one; adding up the weight along the chord is another, and declares no length.**
