@@ -2739,6 +2739,11 @@ first page is as it was.*
 sum of the weights": π/2 is the sum of the weights from all a to all b, with no distance in relation space; the summing
 is physical space's, and π comes with a = b, π/4 on each side. C4.57 added. The first page is as it was.*
 
+*29 December 2026: R1961 (Tom: "h and v are a and b, with one difference, the thumb has been assigned a value from
+physical space."; "rule and record"). §1's note on the older letters no longer says h and v are the same things as a and
+b, and gains "h and v, the thumb valued": dividing v by h divides the thumb's value out and returns a and b. The physics
+paper's front matter and "What is read" say the same. C4.58 added. The first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
