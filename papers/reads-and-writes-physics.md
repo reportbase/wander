@@ -259,18 +259,14 @@ vantages part, is the paper's finding: the seams between the two vantages, sorte
 
 What follows is *Reads and Writes*'s, stated only as far as this paper needs it.
 
-**What is read.** It is a *relation space*: relation a and relation b and every way they can stand, from all a to all b,
-given at once (*Reads and Writes* §1). a and b are unit relations, each from 0 to 1, with no length. This paper keeps
-the older letters (R1725): h and v for a and b with the thumb valued, their ratio a and b again (R1961), H and V for the
-same two given lengths, V\* for the true breadth, and the *corner* for the place where the two are equal, which *Reads
-and Writes* calls the nexus wherever no direction is drawn. The two must be anchored, neither to be had without the
-other; they must be different; and they must compose by the turn. So two detectors' values are two buckets, and energy
-with momentum is a pair composed by a boost, and neither is a relation space, though a formula of either may have the
-same form (R1692). Relation space comes before geometry, which is its completion by lengths (R1682, R1694). A read is
-one act, with no duration. It presents the relation space whole, as a density, with no concept of K (R1955). A write
-lays K places of equal weight on that, K the capacity, and the places close into a ring, the last next to the first
-(R1707). What the act costs goes by K and not by N, how many things there are. What is continuous is the map the places
-lie on.
+**What is read.** It is a *relation space*: relation a and relation b and every way they can stand, from all a to all
+b, given at once (*Reads and Writes* §1). a and b are unit relations, each from 0 to 1, with no length; h, v, H, V and
+V\* are as the note on letters at the front has them. The two must be anchored, neither to be had without the other;
+they must be different; and they must compose by the turn. So two detectors' values are two buckets, and energy with
+momentum is a pair composed by a boost, and neither is a relation space, though a formula of either may have the same
+form (R1692). Relation space comes before geometry, which is its completion by lengths (R1682, R1694). It is one whole
+and cannot be divided: a piece loses home or the horizon, and with them the exchange that fixes the corner (R1643).
+(The stretch between two picked points, the pivot locked, is of a second kind, with no horizon; R1670.)
 
 **The read.** A read is taken from one standpoint, a *pivot*. It has that pivot and a picked point, nothing more
 (R1633), the point forced by the single vantage, nothing picking it (R1701, R1703): the gap between them is the thumb,
@@ -293,32 +289,25 @@ of v and of v₂ counted, r thumbs off the look (the dual hemispherical vantage'
 tan α). The Cauchy is best read as a *heat*: a continuous weight over the directions, highest along the look per unit
 of slope, given whole before anything arrives.
 
-**The sweep, one whole** (R1643). The sweep is given whole and at once, not iterated, indexed or totalled as it goes
-(which is what the arctangent, written as a function of s, implies), and it cannot be divided: no part of it is a sweep,
-since a piece loses home or the horizon and with them the exchange that fixes the corner. (The stretch between two
-picked points, the pivot locked, is of a second kind, with no horizon; R1670.) What is laid on it in parts is an address
-or a slot, the play. So the sweep is one whole with no smaller one inside it: a density map over every value between 0
-and 1, whose own symmetry fixes the corner, the near field's border. Its ends are a bit's 0 and 1; the bit is the
-write's unit, the thumb the read's (*Reads and Writes* §3, §5). [reading]
+**A read is synchronous** (R1539–R1542, R1881; *Reads and Writes* §3). A read is one act, with no duration. It
+presents the whole at once, as a density, with no concept of K, and a write lays its K places of equal weight on that,
+closed into a ring, the last next to the first (R1707, R1955). Neither is one value on the map; arctan, which turns
+the map into one number accumulated from home, is the DHV's. What the act costs goes by K and not by N, how many
+things there are. In computing terms the read is one frame: the heat its fixed layout, the paint landing in every
+direction at once, with no order inside it, no stored state and no clock; state and order begin where a write latches
+it. For physics the one caution: the read is synchronous in arrival, not in the world's events. What lands together at
+a standpoint left its sources at different times, which is why a look points to where a moving mass was. (An evenly
+moving mass's pull points to where it is; §6.4.2, MVM.) These describe how a standpoint works, not what the world
+computes.
 
-**A read is laid on the heat map, and synchronous.** (R1539–R1542, R1881.) A read presents the whole at once, and a
-write lays its K places on it, the map being the weight they share (R1955); neither is one value on the map; arctan,
-which turns the map into one number accumulated from home, is the DHV's. The same heat looks different by what it is
-counted per: per unit of v/h it is highest at home, per unit of ln(v/h) it is hv = ½·sech(ln(v/h)), with the arc's h
-and v (below), highest at the corner (in space h·v·v₂, again with the arc's, highest on the thumbs' diagonal). In
-computing terms the read is one frame: the heat its fixed layout, the paint landing in every direction at once, with
-no order inside it, no stored state and no clock; state and order begin where a write latches it. For physics the one
-caution: the read is synchronous in arrival, not in the world's events. What lands together at a standpoint left its
-sources at different times, which is why a look points to where a moving mass was. (An evenly moving mass's pull
-points to where it is; §6.4.2, MVM.) These describe how a standpoint works, not what the world computes.
+The same heat looks different by what it is counted per: per unit of v/h it is highest at home, per unit of ln(v/h) it
+is hv = ½·sech(ln(v/h)), with the arc's h and v (below), highest at the corner (in space h·v·v₂, again with the arc's,
+highest on the thumbs' diagonal).
 
-**A point is the geometric index** (*Reads and Writes*, R1596). An array is points with an index on each, and a point
-is an index drawn. In physics the array is the instrument's: a detector's pixels, a spectrometer's channels, a
-telescope's grid on the sky. Each is an address, a slot where a count meets the map, and the paint is what the count
-records there. The read is laid on the map and holds the whole, not any one slot and not a pass through them; so a
-reading is never the pixel's index, and the grid is laid by the instrument, not by the read. A finite grid reaches the
-horizon only where its slots are laid by the map's weight, each with as much as the next (K, not N; *Reads and Writes*
-R1575).
+**The grid is the instrument's** (*Reads and Writes* §3, R1596). In physics the array is an instrument's: a detector's
+pixels, a spectrometer's channels, a telescope's grid on the sky. Each is an address, a slot where a count meets the
+map, and the paint is what the count records there. So a reading is never the pixel's index. A finite grid reaches the
+horizon only where its slots are laid by the map's weight, each with as much as the next (K, not N; R1575).
 
 **The paint.** What arrives along each direction is the *payload*, the paint met there: a colour, a flux, a spectrum, a
 count. Changing it moves no direction and no heat. That is the second test of §1.2, and the reason reads never conflict:
@@ -338,44 +327,37 @@ second lands follows one Cauchy law, and its point is the two points added: z₁
 turn, a change of thumb, the reciprocal) carries the Cauchy family into itself and moves only its point. So where such
 turns land, and the reciprocal of where one lands, stay in the Cauchy family.
 
-**h, v and 1: four ways to fill the 1** (R1617, R1618; FRM) [exact]. Two parts set against one whole are set four ways,
-and which is fixed by how the parts stand. End to end on one line they add, the **chord** h + v = 1 (two balls touching,
-the thin lens, parallel resistors, a centre of mass, R + T, the energy a head-on collision keeps and passes); h + v = 1
-is h and v in the chord's chart, the whole they make as the unit; in the slope chart the unit is h, and v/h = t either
-way (R1963). Square to each other, as one thing's legs, their squares add, the **arc** h² + v² = 1 (the thumb's legs,
-Born's two-state amplitudes, Lorentz's β² + 1/γ² = 1, energy–momentum, Fresnel's amplitudes weighted by the flux). The
-larger capped is the **square**, max(h, v) = 1, the corner's chart and no law's. A ratio against its inverse is the
-**exchange**, x · 1/x = 1 (the lever, Snell, and in Rutherford's scattering the half-slope of the deflection against
-that of the angle left to a half turn, §6.6). Malus holds one thing in two: amplitudes on the arc, intensities on the
-chord, since the heat 1/(1 + s²) is h² on the arc. FRM's census of seventeen rows found each where its parts put it, the
-form named first. The chord is the read's own frame: a direction held as shares of its sum, h = 1/(1 + s), v = s/(1 +
-s), needs no root and no V, and the turn's even weight sits on it as dh/(h² + v²) = dh/(1 − 2hv), rational, symmetric in
-h ↔ v, 1 at the ends and 2 at the corner, its median at the corner and its quartiles at 1/√2 and 1 − 1/√2; its total is
-a completion (below). The arc is the DHV's drawing of the same turn, a square root a direction, the 1 declared a length
-(V = H). The chord carries a second weight as well, dh by itself, under which a share is even from 0 to 1 and the
-ratio's quartiles are 1/3 and 3 (the *sum share's*): one frame, two laws told apart by the weight; FWD found both, as
-paint, in LIGO's samples (§9). A reading; the identities are textbook, the chord's weight a change of variable,
-barycentric coordinates its classical name (Möbius 1827). The four forms do not share one pair of numbers: h and v name
-the parts in the chart chosen, the chord's h = 1/(1 + s), the arc's 1/√(1 + s²), the square's 1/max(1, s), so one
-direction has a different h in each; what is the same across charts is the relation space, its weight and its total, and
-a value in h and v is carried between charts by putting one chart's h and v in terms of the other's, a density by the
-chain rule.
+**h, v and 1: four ways to fill the 1** (R1617, R1618; FRM; *Reads and Writes* §2) [exact]. Two parts set against one
+whole are set four ways, and how the parts stand decides which. End to end on one line they add, the **chord** h + v =
+1 (two balls touching, the thin lens, parallel resistors, a centre of mass, R + T, the energy a head-on collision
+keeps and passes). Square to each other, as one thing's legs, their squares add, the **arc** h² + v² = 1 (the thumb's
+legs, Born's two-state amplitudes, Lorentz's β² + 1/γ² = 1, energy–momentum, Fresnel's amplitudes weighted by the
+flux). The larger capped is the **square**, max(h, v) = 1, the corner's chart and no law's. A ratio against its
+inverse is the **exchange**, x · 1/x = 1 (the lever, Snell, and in Rutherford's scattering the half-slope of the
+deflection against that of the angle left to a half turn, §6.6). Malus holds one thing in two: amplitudes on the arc,
+intensities on the chord, since the heat 1/(1 + s²) is h² on the arc. FRM's census of seventeen rows found each where
+its parts put it, the form named first.
 
-**One weight, one total, and which chart pays a transcendental** (R1619, R1633, R1639; FRM part D) [exact]. The chain
-rule carries the turn's weight from chart to chart: 1/(1 + s²) per unit slope, 1/(h² + v²) on the chord, 2/(1 + t²) on
-the arc by half-slope, and 1 on the angle. The weight of every stretch is the same in every chart, and so is the
-integral from horizontal to vertical: 1.5707963…, a completion (the chord's ∫₀¹ dh/(h² + v²), a proper integral, the
-vertical reached at h = 0 and no ∞ declared; or, by the exchange and tangent addition, twice the rational series for the
-turns of slopes 1/2 and 1/3, Euler's split, right to sixteen digits at twenty-four terms of each, in fractions, a
-limit), named π/2 in the angle's chart; writing it as a decimal renames it and does not remove π (R1633, R1639). Of
-these four the angle is the only chart with a flat weight and the only one with a transcendental coordinate, θ = arctan
-s, an inverse-trigonometric function of the slope, transcendental at every rational slope but home, s = 0
-(Lindemann–Weierstrass), and there a rational multiple of π only at s = 1 (Niven): the DHV pays a transcendental at
-every rational slope but home, π itself only at a named total; the rational charts pay π once, at the total, a
-completion. The classical routes to π are these charts: Archimedes the arc's length (the half-slope weight),
-Madhava–Leibniz the heat over the near field, and Machin the exchange, tangent addition landing in integers on the
-corner (1/5 four times less 1/239 is 28561/28561). The pieces are classical and trivial, and the package is obscure;
-*Reads and Writes* holds it in its §2.
+The four do not share one pair of numbers. h is 1/(1 + s) on the chord, 1/√(1 + s²) on the arc and 1/max(1, s) on the
+square, and in the slope chart it is the unit, so that v/h = s in every one (R1963). What is the same across them is
+the relation space, its weight and its total. The chord is the read's own frame, needing no root and no V, and the
+turn's even weight sits on it as dh/(h² + v²), rational, 1 at the ends and 2 at the corner, its median at the corner
+and its quartiles at 1/√2 and 1 − 1/√2. The arc is the DHV's drawing of the same turn, a square root a direction, the
+1 declared a length (V = H). The chord carries a second weight as well, dh by itself, under which a share is even from
+0 to 1 and the ratio's quartiles are 1/3 and 3 (the *sum share's*): one frame, two laws told apart by the weight; FWD
+found both, as paint, in LIGO's samples (§9). A reading; the identities are textbook, and the chord's classical name
+is barycentric coordinates (Möbius 1827).
+
+**One weight, one total, and which chart pays a transcendental** (R1619, R1633, R1639; FRM part D; *Reads and Writes*
+§2) [exact]. The weight of every stretch is the same in every chart: 1/(1 + s²) per unit slope, 1/(h² + v²) on the
+chord, 2/(1 + t²) on the arc by half-slope t, and 1 on the angle. So is the integral from horizontal to vertical,
+1.5707963…, a completion on every route, named π/2 in the angle's chart. On the chord it is a proper integral, the
+vertical reached at h = 0 and no ∞ declared. Of the four the angle is the only chart with a flat weight, and the only
+one with a transcendental coordinate, transcendental at every rational slope but home (Lindemann–Weierstrass) and a
+rational multiple of π only at s = 0 and s = 1 (Niven). So the DHV pays a transcendental at every rational slope but
+home, and the rational charts pay π once, at the total. The classical routes to π are these charts: Archimedes the
+arc's length, Madhava–Leibniz the heat over the near field, and Euler's split and Machin tangent addition, landing in
+fractions on the corner (½ with ⅓; ⅕ four times less 1/239).
 
 **Boosts: the same package with no total** (HYP) [exact]. The likeness is in the form only (above, "What is read").
 Velocity addition, (a + b)/(1 + ab), is tangent addition with the sign beside the 1 flipped. Its weight, dβ/(1 − β²), is
@@ -388,15 +370,13 @@ sign; the boost's space stays open. On one chord, h² + v² (the turn's denomina
 parts of (h + v)² = 1, both weights 2 at the corner. Every piece is classical (Varićak 1910, Robb 1911, Bondi 1964,
 Dirac 1949); the side-by-side is not found stated.
 
-**Two rotations** (*Reads and Writes*, R1595). A turn is not the same motion for the two vantages. For the DHV a
-rotation adds an angle, θ ↦ θ + a, a shift of the even measure, and it needs the 1 declared a length (V = H). For the
-SHV a turn is tangent addition on slopes, a real Möbius map, and with both sides of home counted it leaves the even
-turn's map unmoved (the relation space by itself, from h to v, is carried past the horizon): z = i goes to (i + a)/(1 −
-i·a) = i for every a, so a turn does not show on the stage and moves only the paint across it. A pick's sweep off home
-is moved as its point z, centre and width together (a = 1 takes 1 + i to −1 + 2i). A plain shift of the map, s ↦ s + c,
-is the other motion: the pivot moved along the line, a new pivot, parallax. In physics the distinction is that between
-turning an instrument, which leaves an isotropic background's statistics unchanged and moves only what is laid on it,
-and translating it, which is parallax and needs a baseline.
+**Two rotations** (*Reads and Writes* §7, R1595). For the DHV a rotation adds an angle, a shift of the even measure,
+and it needs the 1 declared a length (V = H). For the SHV a turn is tangent addition on slopes, and with both sides of
+home counted it leaves the even turn's map unmoved: z = i goes to (i + a)/(1 − i·a) = i for every a. So a turn does
+not show on the stage and moves only the paint across it. (The relation space by itself, from h to v, is carried past
+the horizon.) A plain shift, s ↦ s + c, is the other motion: the pivot moved along the line, parallax. In physics the
+distinction is that between turning an instrument, which leaves an isotropic background's statistics unchanged and
+moves only what is laid on it, and translating it, which is parallax and needs a baseline.
 
 **Why the Cauchy: two routes** (R1573). Either of two properties forces the Cauchy, and neither names a paint, which is
 what makes it a stage: it is set by the standpoint, and whatever arrives is laid over it.
@@ -428,10 +408,11 @@ pull meets both:
 
 - *A look,* by turning: the even turn (above).
 - *A measurement,* by turning: Born's weight is the stage's heat at one slope (§8.1, §8.4).
-- *A pull,* by both. By turning: over a sheet, the vertical pull, read at a place, counts the sheet's mass evenly over the reader's directions, so laid on a line it has the stage's form; where the mass varies along one line only, at height a over X
-  it is 2G∫σ(X + as)·ds/(1 + s²), the weight the stage's and the mass the play (§6.4.1). By stacking: above the masses
-  the pull satisfies Laplace's equation, so the pull at a + b is the pull at a continued up by b (CRC), and Newton's law
-  has no length of its own. A pull is still not a look (§6.4).
+- *A pull,* by both. By turning: over a sheet, the vertical pull, read at a place, counts the sheet's mass evenly over
+  the reader's directions, so laid on a line it has the stage's form; where the mass varies along one line only, at
+  height a over X it is 2G∫σ(X + as)·ds/(1 + s²), the weight the stage's and the mass the play (§6.4.1). By stacking:
+  above the masses the pull satisfies Laplace's equation, so the pull at a + b is the pull at a continued up by b
+  (CRC), and Newton's law has no length of its own. A pull is still not a look (§6.4).
 - *A fading line,* by stacking in frequency: independent fadings multiply, so their rates add, and the line's half-width
   is the rate at which the amplitude fades, the height of the line's standpoint (§4.3).
 
@@ -452,19 +433,19 @@ Möbius maps, Knight (1976) and McCullagh (1996); the stable laws, Lévy (1925) 
 continuation, Blakely (1995). Reading the two routes as what makes the Cauchy a stage, the census by route and the sort
 of what is never the stage are **a reading**. [the proof above, not run; data: §4.3, §6.4.4, §8.4, §12.3]
 
-**Joining reads.** A read holds no time. Two standpoints held at once, a baseline apart, need nothing kept and nothing
-counted: the distance they give in the baseline's length, an *extent*, is a continuous number got from their two slopes,
-1/(d/B) = 1/s₁ + 1/s₂ with the slopes taken off the baseline (§7.1), and it is reading still. One standpoint moved, or
-two moments joined, needs the earlier look kept, in things, and the step or the tick taken; those are writes, things
-with a size, and a count laid over them, so many steps or so many ticks, is a description. An order, a rate in one's own
-ticks, a distance in the step, a duration in ticks are each unmoved by scaling and held by no single look. Each becomes
-an amount when the step or the tick is given in a unit carried in.
+**Joining reads** (*Reads and Writes* §9). A read holds no time. Two standpoints held at once, a baseline apart, need
+nothing kept and nothing counted: the distance they give in the baseline's length, an *extent*, is got from their two
+slopes, 1/(d/B) = 1/s₁ + 1/s₂ with the slopes taken off the baseline (§7.1), and it is reading still. One standpoint
+moved, or two moments joined, needs the earlier look kept, in things, and the step or the tick taken; those are
+writes, and a count laid over them is a description. An order, a rate in one's own ticks, a distance in the step, a
+duration in ticks are each unmoved by scaling and held by no single look. Each becomes an amount when the step or the
+tick is given in a unit carried in.
 
-**Two geometries.** *The read's geometry* has no V: directions from one standpoint, shares of one thumb, the corner, the
-horizon, the heat, order; joined, it gives extents, still unitless. A change of the units moves nothing in it. *Physical
-geometry* has V in a unit: lengths, the box with a number line on each axis, the circle stated as x² + y² = r². Every
-figure in it has a size, and a change of the units moves its number. Physics is written in the second. The bridge
-between them is a share of the thumb times a breadth carried in.
+**Two geometries.** *The read's geometry* has no V: directions from one standpoint, the corner, the horizon, the heat,
+order; joined, it gives extents, still unitless. A change of the units moves nothing in it. *Physical geometry* has V
+in a unit: lengths, a number line on each axis, the circle stated as x² + y² = r². Every figure in it has a size, and
+a change of the units moves its number. Physics is written in the second, and the bridge between them is a share of
+the thumb times a breadth carried in.
 
 ## 3. The dictionary
 

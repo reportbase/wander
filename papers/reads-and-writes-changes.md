@@ -3268,3 +3268,10 @@ plane, and to §13 for the vantages. In §1.1 the read, the chain of pivots and 
 or two each; the surveyor's traverse, the roll, the room swept and the ripple, which *Reads and Writes* does not tell
 so, stay. In §1.3 what each vantage stands on, and where π comes in, were told three times and are told once; the
 calculus and the gradients point to *Reads and Writes* §7 and to §6.4.4. No verdict or ruling is changed.*
+
+*29 December 2026, the same day: §2, the geometry in brief, shortened where it restated *Reads and Writes* (Tom, asked
+whether to: "yes"). The relation space given whole is told once, with what is read; the read's act once, under "A read
+is synchronous"; the four fills, the one total, the two rotations and the joining of reads point to *Reads and Writes*
+§2, §7 and §9. The standpoint's one pole, relays, boosts, the two routes to the Cauchy, what the stage hosts and what
+data can do are as they were. Left out: that Euler's split gives the total right to sixteen digits at twenty-four
+terms of each series, in fractions, and Machin's 28561/28561. No verdict or ruling is changed.*

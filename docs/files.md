@@ -1637,6 +1637,9 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §2 shortened (29 Dec 2026, Tom: "yes").* The geometry in brief keeps the formulas and results the
+later sections use, and points to *Reads and Writes* for the rest.
+
 *The physics paper's opening shortened (29 Dec 2026, Tom: "yes").* The abstract, §1.1 and §1.3 no longer restate *Reads
 and Writes* at length; what each vantage stands on before a bridge is told once, in §1.3.
 
