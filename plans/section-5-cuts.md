@@ -134,3 +134,6 @@ estimated, since what looked said twice was mostly arguments and figures. C is n
 *29 December 2026, C (Tom: "Apply and go on").* C1 to C5 were made, each passage giving its result and pointing to its
 plan, which keeps it word for word; C1's plan, `plans/no-range.md`, was made for it. About 47 lines. What is left of the
 list is D, which hangs on where §6a belongs.
+
+*29 December 2026 (Tom: "Stop here").* The cuts stop here. D is not made: it would move the whole numbers to §6a, saving
+nothing in Part I, and waits on where §6a belongs. Section 5 is 1,230 lines.

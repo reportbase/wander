@@ -196,7 +196,8 @@ Held, not ruled:
    and §5a's, which drives a thumb (R1756).
 5. What more to cut from §5. On 27 Dec 2026 its cases from the world went to §15a, the browse's runs to §15 and the sky
    word to §10, and one passage, "K from home's last step", took the place of the four on how wide the next places are.
-   The rest of the list is `plans/section-5-cuts.md`, B2 to B5, C and D.
+   On 29 Dec B2, B3, B4 and C were made, B5 dropped, and the cuts stopped (Tom: "Stop here"), §5 at 1,230 lines. Left:
+   D, the whole numbers to §6a, which waits on where §6a belongs (`plans/section-5-cuts.md`).
 6. The seam R1955 leaves, closed (28 Dec, Tom: "let's keep with the theme that any decisions are made in physical
    space."). The paper's lines that gave K to the read are reworded in §1, §3, §4, §5, §5a, §6, §15a and the Closing;
    §2, built on the first page's premise that every read has its K places (R1830, R1904), keeps its wording and says
