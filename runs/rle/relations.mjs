@@ -94,6 +94,8 @@ export function play(S0, watch) {
             if (air) { ask(down(i, nose), { lev: nose, i }); ask(down(i, 0.3 * k[i]), { lev: 0.3 * k[i], i });
                 for (const s of T.sides) { const g = [(s.p[0] - z[0][i][0]) * s.o[0] + (s.p[1] - z[0][i][1]) * s.o[1] + k[i], -dot(w[0][i], s.o)]; if (g[1] < 0) { const t = Math.max(0, -g[0] / g[1]); if (yAt(i, t) > nose) ask(t, { off: true, i }); } } }
             const X = z[0][i], v = w[0][i], A = [M[i].a[0] / 2, M[i].a[1] / 2];
+            for (const s of T.sides) { const g = [(s.p[0] - X[0]) * s.o[0] + (s.p[1] - X[1]) * s.o[1] + (c.gone || Infinity) * T.ref, -dot(v, s.o), -dot(A, s.o)]; if (!isFinite(g[0])) break;   // past any pocket: off at any height
+                if (g[0] <= 0) { if (g[1] < 0) ask(0, { off: true, i }); } else for (const t of roots(g, 0, Math.min(best + TOL, Tm))) if (pev(pder(g), t) < 0) { ask(t, { off: true, i }); break; } }
             for (const s of T.segs) { const o = s.o, d = [s.q[0] - s.p[0], s.q[1] - s.p[1]], g = [(s.p[0] - X[0]) * o[0] + (s.p[1] - X[1]) * o[1] - k[i], -dot(v, o), -dot(A, o)];
                 const on = t => { const a = ((X[0] + v[0] * t + A[0] * t * t - s.p[0]) * d[0] + (X[1] + v[1] * t + A[1] * t * t - s.p[1]) * d[1]) / dot(d, d); return s.whole || (a >= 0 && a <= 1); };
                 if (g[0] <= 1e-12 * T.ref) { if (g[1] < 0 && g[0] > -k[i] && on(0) && (!low || low(0))) ask(0, { i, o }); }

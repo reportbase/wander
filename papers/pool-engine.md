@@ -177,10 +177,16 @@ slides, a line while it rolls. So the engine works out when each thing would hap
 balls meet at a root of a quartic, which is a + b = 1 again with the time in it. As the steps are made smaller the old way
 comes to this one (EVT, PEB), and it has been the engine's way since December 2026.
 
-**A ball in the air is still moved by steps** in `pool-engine.js`, with everything else on the table. That matters. Over 62
-shots with the cue raised, the engine at its own 4 steps a frame has the order of events that very small steps lead to on
-only 19. One of its own reference shots, the massé, pots its ball at 4 steps and at 8, and not at 16 or 4096 (RLE run 3).
-The engine of §9 works out a flight's moments too, and does not have this fault.
+**In the air** a ball goes straight along the table and falls at G. Its landing is a root of a quadratic, and its meeting
+another ball is a quartic still, with the height in the distance. A cushion meets it only while its foot is no higher than the
+nose, and a pocket takes it only when it is low, so its coming down past either height is an event as well.
+
+How much the clock matters shows here, since the air was the last thing left to the steps. Over 62 shots with the cue raised,
+4 steps a frame gave the order of events that very small steps lead to on only 19, and 1024 steps on 60. One of the engine's
+own reference shots, a massé, potted its ball at 4 steps and at 8, and not at 16 or 4096 (RLE run 3). It went in by the size of
+the step.
+
+Steps are still used for a sloping table, for crowds of more than 40 balls, and for a few games' own rules.
 
 ## 9. An engine that keeps relations only
 
@@ -206,7 +212,7 @@ larger, sent along and speeded up, a scene gives the same state to 2·10⁻¹⁴
 | --- | --- |
 | 13 reference shots that stay on the cloth | 12, to 10⁻¹³ of the table; the break parts |
 | 60 made shots of 7 balls | 60, to 3·10⁻¹² |
-| 62 shots with a ball in the air | the pool engine comes to it as its steps shrink: 61 have its order at 4096 steps |
+| 302 shots with a ball in the air | 302, to 2·10⁻¹¹ |
 
 The break parts because it doubles any error many times over: moved by 10⁻¹⁵ of a table the pool engine parts from itself
 as well. The 60 were 59 when first run. The one that parted led to a slip in the pool engine, whose pocket edges were given
@@ -261,7 +267,7 @@ The throw is Alciatore's fit to his own measurements, so agreement with those wo
 
 ## 12. What is open
 
-- Giving the air its moments in `pool-engine.js`, and finding the massé's reference shot again (§8).
+- A sloping table by events. A rolling ball's path on a slope is no parabola, so its moments are harder to have.
 - A cushion that gives back less at speed, which would bring in a number with a speed in it: by §7 it has to be told
   against √(R·G), or against the cushion's own stuff.
 - Three balls touching at once, which the engine takes in an order. The laws put in do not say what happens.
