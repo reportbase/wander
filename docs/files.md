@@ -1,3 +1,7 @@
+*`plans/rle-search.md` (29 Dec 2026; Tom: "yes, search for earlier relations-only engines").* Whether RLE's engine has been
+written before: the idea is old (Lagrange 1772, Heggie 1974, Barbour 2003) and has been computed for three points (Anderson
+2008; Rose and Dullin 2013); none found for things that touch. Read it before calling §9 of the pool engine paper new.
+
 *`papers/pool-engine.md` (29 Dec 2026; Tom: "also start a paper that explains the pool engine."; a first draft).* What the
 pool engine asks of two things and how: contact at a + b = 1 (when) and the cut (how it is shared, the one relation pair of
 the two), the cloth, the strike, the cushion, no angles, one size at the top, events against steps, the engine that keeps
