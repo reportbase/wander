@@ -1558,7 +1558,7 @@ as well as the whole record: exactly in the worst case, and 1.260 m against 1.25
 the stretch (R1836) is the price of a thing that holds still. From half a slot a read on, no cycle gains anything.
 Ruled the same day (R1845), and the first page's write says it so. About twenty seconds; its output is beside it.
 
-*`runs/no-range/check.py` (25 Dec 2026, Tom: "yes, add it to section 5").* What it costs to tell a thing when no range
+*`runs/no-range/check.py` (25 Dec 2026, Tom: "yes, add it to section 5").* What it costs to tell a thing when no range Since 29 December 2026 the passage in §5 gives the result and its figures are in `plans/no-range.md`, which keeps the passage as it stood (Tom: "Apply and go on").
 is given, for *Reads and Writes* §5 "What no range costs": the bits left by the handover and by a move against the
 density's, the least at the nexus, a known size badly chosen, twice as far, and Elias's code for the doubling alone.
 About four seconds; its output is beside it.

@@ -205,3 +205,38 @@ Classical (Hurwitz 1919: the Hurwitz order, H/pH ≅ M₂(F_p) for odd p, right 
 Smith 2003: factoring unique up to unit migration once the order of the norms is fixed), cited from memory, not
 searched. The reading: the shares at p are how p splits at three parties; factoring in order is R1795's in order.
 Not shown: that a read tells a turn over p apart from others.
+
+## As it stood in *Reads and Writes* §5 until 29 December 2026
+
+*Kept here word for word when §5 was shortened (Tom: "Apply and go on"; `plans/section-5-cuts.md`, C). The paper now
+gives the result and points here for the figures.*
+
+**With three members the cycle is still a pair's.** A ratio composes with a ratio; a direction of three members does not
+compose with a direction. What composes there is a turn, a quadruple (a; v), and in slope vectors the law is the pair's
+with one term more, w ⊕ w′ = (w + w′ + w × w′)/(1 − w·w′) (Rodrigues 1840). A turn composed with itself keeps its
+direction v, and the turns about one direction are a relation space of their own, home to a far end, composing as pairs:
+in it two land together and no third, so the bit is a bit in every one. Over home lands every far end, one for each
+direction: a direction is a turn that composed with itself is home, and the which at home is which relation space.
+
+The weight is not kept. Composing leaves unchanged d³w/(1 + |w|²)², under which a turn's ratio t about its direction has
+weight t²/(1 + t²)², its nexus not its median (0.18169 inside it); the two that land together carry weights as t² to 1,
+and added they give exactly 1/(1 + t²). So one handover takes the three-member weight to the pair's density, its which
+telling 2 − 1/ln 2 = 0.55730 bits, and every later one is a whole bit on an unchanged stage. On directions, with a home
+named, the two carry weights as t to 1, and the even weight closes on the pair's density by a factor of 4 a pass (the
+which 0.79825, 0.99335, 0.99963 bits).
+
+So three members are held as a direction and a relation space about it; that relation space carries the cycle, and the
+direction is not had by a handover (§1, "More than two"; R1564). The edges of three equal slots, which cost a pair a
+square root (§6a), are whole numbers in the relation space about (1, 1, 1), whose norm, the sum of its squares, is 3,
+with that root. The turns of three members are the directions of four: quadruples compose, so four members compose with
+one another as two do, and still the handover does not keep their weight.
+
+For directions of n members the two that land together carry weights as t^(n − 2) to 1: t for three, as above, and t²
+for four, whose directions are the turns of three. Only at two is that 1 to 1. Of two, three and four members, two alone
+have both a composition and a handover that leaves the stage as it was. Checked in whole numbers and by quadrature
+(`plans/pair-three-parties.md`); each piece is classical (that an evenly drawn turn composed with itself falls evenly
+about its direction: Rains 2003), the reading the series'; the 0.55730 bits were searched for and not found stated.
+
+What the primes ask of three members and more is in §15b ("With three members and more"): the renaming of the members
+as a turn, where composition stops, and how a prime splits (R1791 to R1794, R1797). The sign of a relation, which no
+read sees, is in §6a (R1798).
