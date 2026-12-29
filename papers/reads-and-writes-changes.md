@@ -3253,3 +3253,11 @@ is changed.*
 Those on measured data (OBC, ZBW, AUG, CRS, XTL, EXM, CCV, FPK, DSV) are §9.6, those on primes and number fields (GPD,
 EIS, CLS, RQF, CUB, TRC) §9.7. Their words are as they were but for short leads, three openings that pointed to what
 stood before them, and GPD's one long paragraph cut in six. No figure, verdict or ruling is changed.*
+
+*29 December 2026, the same day: what §13.1 restated of *Reads and Writes* shortened (Tom, asked whether to: "yes").
+Ten passages, from "A thing is a write" to "A relation pair, and a bit", are five. What the seams need is kept: where
+sizes and N come in, what a corner carries, and the two kinds of sweep. Relation space first, the buckets, the river
+and the reservoir, the layouts and how things aggregate were each found told in *Reads and Writes* §1, §3 and §4
+before they were cut here. Two lines are not carried over, that words are writes put together and that human
+observation is a metaphor only, being outside the series' scope (R1747); they stand in SPN under R1670. No figure,
+verdict or ruling is changed.*
