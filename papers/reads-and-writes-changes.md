@@ -2755,6 +2755,12 @@ shares", §2's "h and v each a share of the thumb between 0 and 1" and "the chor
 and v a and b's sizeless shares: h and v are a and b with the thumb valued, and their ratio returns b/a. No new ruling;
 the first page is as it was.*
 
+*29 December 2026: R1963 (Tom: "does the thumb divide out cleanly. we should be able to assign it and then un assign it
+cleanly."; "rule and record"). §1 gains "The thumb, assigned and unassigned": h = L·a, v = L·b, undone exactly three
+ways, clean only with one value for both, which is what V = H declares. The physics paper's chord passage now says h + v
+= 1 is h and v with the thumb's value as the unit, which covers its other h + v = 1. C4.60 added. The first page is as
+it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -374,24 +374,26 @@ turns land, and the reciprocal of where one lands, stay in the Cauchy family.
 
 **h, v and 1: four ways to fill the 1** (R1617, R1618; FRM) [exact]. Two parts set against one whole are set four ways,
 and which is fixed by how the parts stand. End to end on one line they add, the **chord** h + v = 1 (two balls touching,
-the thin lens, parallel resistors, a centre of mass, R + T, the energy a head-on collision keeps and passes). Square to
-each other, as one thing's legs, their squares add, the **arc** h² + v² = 1 (the thumb's legs, Born's two-state
-amplitudes, Lorentz's β² + 1/γ² = 1, energy–momentum, Fresnel's amplitudes weighted by the flux). The larger capped is
-the **square**, max(h, v) = 1, the corner's chart and no law's. A ratio against its inverse is the **exchange**, x · 1/x
-= 1 (the lever, Snell, and in Rutherford's scattering the half-slope of the deflection against that of the angle left to
-a half turn, §6.6). Malus holds one thing in two: amplitudes on the arc, intensities on the chord, since the heat 1/(1 +
-s²) is h² on the arc. FRM's census of seventeen rows found each where its parts put it, the form named first. The chord
-is the read's own frame: a direction held as shares of its sum, h = 1/(1 + s), v = s/(1 + s), needs no root and no V,
-and the turn's even weight sits on it as dh/(h² + v²) = dh/(1 − 2hv), rational, symmetric in h ↔ v, 1 at the ends and 2
-at the corner, its median at the corner and its quartiles at 1/√2 and 1 − 1/√2; its total is a completion (below). The
-arc is the DHV's drawing of the same turn, a square root a direction, the 1 declared a length (V = H). The chord carries
-a second weight as well, dh by itself, under which a share is even from 0 to 1 and the ratio's quartiles are 1/3 and 3
-(the *sum share's*): one frame, two laws told apart by the weight; FWD found both, as paint, in LIGO's samples (§9). A
-reading; the identities are textbook, the chord's weight a change of variable, barycentric coordinates its classical
-name (Möbius 1827). The four forms do not share one pair of numbers: h and v name the parts in the chart chosen, the
-chord's h = 1/(1 + s), the arc's 1/√(1 + s²), the square's 1/max(1, s), so one direction has a different h in each; what
-is the same across charts is the relation space, its weight and its total, and a value in h and v is carried between
-charts by putting one chart's h and v in terms of the other's, a density by the chain rule.
+the thin lens, parallel resistors, a centre of mass, R + T, the energy a head-on collision keeps and passes); h + v = 1
+is h and v with the thumb's value as the unit, since h + v is that value, and divided by it they are a and b (R1963).
+Square to each other, as one thing's legs, their squares add, the **arc** h² + v² = 1 (the thumb's legs, Born's
+two-state amplitudes, Lorentz's β² + 1/γ² = 1, energy–momentum, Fresnel's amplitudes weighted by the flux). The larger
+capped is the **square**, max(h, v) = 1, the corner's chart and no law's. A ratio against its inverse is the
+**exchange**, x · 1/x = 1 (the lever, Snell, and in Rutherford's scattering the half-slope of the deflection against
+that of the angle left to a half turn, §6.6). Malus holds one thing in two: amplitudes on the arc, intensities on the
+chord, since the heat 1/(1 + s²) is h² on the arc. FRM's census of seventeen rows found each where its parts put it, the
+form named first. The chord is the read's own frame: a direction held as shares of its sum, h = 1/(1 + s), v = s/(1 +
+s), needs no root and no V, and the turn's even weight sits on it as dh/(h² + v²) = dh/(1 − 2hv), rational, symmetric in
+h ↔ v, 1 at the ends and 2 at the corner, its median at the corner and its quartiles at 1/√2 and 1 − 1/√2; its total is
+a completion (below). The arc is the DHV's drawing of the same turn, a square root a direction, the 1 declared a length
+(V = H). The chord carries a second weight as well, dh by itself, under which a share is even from 0 to 1 and the
+ratio's quartiles are 1/3 and 3 (the *sum share's*): one frame, two laws told apart by the weight; FWD found both, as
+paint, in LIGO's samples (§9). A reading; the identities are textbook, the chord's weight a change of variable,
+barycentric coordinates its classical name (Möbius 1827). The four forms do not share one pair of numbers: h and v name
+the parts in the chart chosen, the chord's h = 1/(1 + s), the arc's 1/√(1 + s²), the square's 1/max(1, s), so one
+direction has a different h in each; what is the same across charts is the relation space, its weight and its total, and
+a value in h and v is carried between charts by putting one chart's h and v in terms of the other's, a density by the
+chain rule.
 
 **One weight, one total, and which chart pays a transcendental** (R1619, R1633, R1639; FRM part D) [exact]. The chain
 rule carries the turn's weight from chart to chart: 1/(1 + s²) per unit slope, 1/(h² + v²) on the chord, 2/(1 + t²) on
