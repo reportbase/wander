@@ -2368,7 +2368,7 @@ meets it at the slope of its turn from straight ahead, which is the games toolba
 either way 2 of 2, 2 of 4, 6 of 8, 12 of 16, 24 of 32 and 48 of 64 slots fall. So on the page the whole takes two
 looks. The factor of two is the drawing's choice, the inner hemisphere holding the whole in a half turn and the turn
 needing a whole one. Two looks back to back lay 2K equal slots over the whole, as many as one write of 2K slots, so a
-look drawn at K is half of a write of 2K and as fine as that read is.
+look drawn at K is half of a write of 2K and as fine as that write is.
 
 ## 4. Things are writes
 
@@ -5732,7 +5732,7 @@ a stream, a cluster's members against its field.
 
 The part goes in seven sections: directions in data (§12); spin, light and a pull (§13); the engines (§14); the cycle
 put to work (§15); what in the world does part or all of the write (§15a); the primes, with a and b whole numbers, which
-is arithmetic and no physical space (§15b); and what it all comes to (§16). Each section names what plays a and b, what
+is arithmetic and no physics (§15b); and what it all comes to (§16). Each section names what plays a and b, what
 is the stage and what the paint, and what was checked, and points to *Reads and Writes in Physics*
 (`papers/reads-and-writes-physics.md`) and the runs file (`papers/reads-and-writes-runs.md`) for the run-by-run record.
 Every number is a reproduction of a known result (R1598) unless it says otherwise. "Write" is the working wording here
