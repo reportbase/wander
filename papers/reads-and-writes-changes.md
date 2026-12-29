@@ -2882,6 +2882,19 @@ is of the place that was kept, as the first page has it. It stays a separate hyp
 goes from event to event and points to its paper, and that a write, not a read, fills a law's empty place (R1955). A
 go-ahead quoted in §15a is out. No figure changed, and no claim's row.
 
+*29 December 2026: §4's "The noise hypothesis" says how it has done (Tom: "yes, put the paragraph into section 4"). In
+its one test, a simulated clock model with a handed count (NFC run 4), it failed as worded: the count went as one over
+the noise, with a place's width and not the fisheye next to home. The hypothesis is left as it was put. C4.47, the
+state page and R1945's rule say the same. R1876's definition of K stands, and no ruling is made.*
+
+*29 December 2026: the noise hypothesis's first test written in (Tom: "make those changes"). §4's "The noise hypothesis"
+says it has failed on one made system, the q-state clock model (NFC run 4), where the count at which q places pass for
+continuous goes as one over the noise and the hypothesis gives 3 to 6 times too few; a simulation, a handed count, no
+measured system tried. C4.47's claim says the same and stays open; the state page notes it. No ruling, no R number.*
+
+*29 December 2026, the same day: `same-tap.html` for §5's "A turn gone through again", C5.23 (Tom, after the leaning
+stack: "proceed"). The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
@@ -3225,3 +3238,10 @@ relation space is a relation pair's, not two points' (R1954). (4) π comes with 
 home and the paint's threshold, with the noise hypothesis named as one (R1870, R1876, R1945). (7) §10.1 says that the
 pool engine goes by events now. The five searches of §13.4 are in `plans/cauchy-searches.md` word for word, and what
 they found and did not find is told in their place. No figure and no verdict is changed, and no ruling is made.*
+
+*29 December 2026, the same day: §13 tidied (Tom, asked whether to move the star-cluster runs, tell the loop once and
+take the quotes out: "yes"). The runs on addresses and star clusters that stood inside §13.1 are §9.5, their words as
+they were but for the way in. The one-bit loop's results are told in §9.4 and pointed to from §13.2 to §13.4, one
+figure told only in §13.4 now in §9.4. Tom's words quoted in §13.3 and §13.4 are in SPN and are taken out here. §13.5
+has NFC run 4, by which the noise hypothesis failed as said on a simulated clock model. No figure, verdict or ruling
+is changed.*

@@ -982,6 +982,13 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`same-tap.html`, the same tap again (29 Dec 2026, Tom, after the leaning stack: "proceed").* `plans/claim-demos.md`,
+section 67; §5's "A turn gone through again" (C5.23, R1832). A wheel turned by the same tap, looked at from the start
+again after 1, K, K² … taps, each look keeping only which of 2K parts of the rim its mark is in. The wheel with the
+place that is left for one tap; each look; each place inside the one before; and every tap there could be. `?t=` one
+tap, in rounds; `?k=` 2, 3 or 6; `?waits=same`; `?alike=0`; `?start=0`; `?go=0`. `window.__tap` (`state`, `looks`,
+`draw`, `LOOKS`, `SLIP`). `runs/stretch/check.py` is the paper's own run. No text on it.
+
 *`leaning-stack.html`, a leaning stack (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section 66;
 §15a's "A step that grows" (C5.48, R1859). A stack of pads whose joints stick, weakly to strongly, pushed at its top by
 weights, one a turn moved to the side a ring is on. Under it the ring and the top turn by turn; every step; the top
@@ -1613,6 +1620,9 @@ paper, and the two lists put together. Forty-four repairs, made the same day, mo
 thing or without the condition it holds under (KAL's slots, Mercator's formula, the least error along a link, what a
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
+
+*The physics paper's §13 tidied (29 Dec 2026, Tom: "yes").* The address and star-cluster runs (PBY, PIW, XMT, ENS, PLM, BLC, HYC,
+CPV) moved from §13.1 to a new §9.5, the one-bit loop told once in §9.4, and quoted messages out of §13.3 and §13.4.
 
 *`plans/cauchy-searches.md` (29 Dec 2026, Tom, asked whether to fix the wording and move the searches: "yes").* The five
 searches of 10 and 11 December that stood in *Reads and Writes in Physics* §13.4, word for word, with the references only
