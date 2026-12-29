@@ -198,3 +198,30 @@ ball is still taken after it.
 6. No held pair is ever nearer or farther than touching by more than 10⁻⁵ of the way between them.
 
 Killed where a number falls outside. Script `runs/tbt/lasting.mjs`, output beside it.
+
+## Results of run 3, the same day
+
+Output `runs/tbt/lasting.txt`.
+
+| | Said | Found | |
+| --- | --- | --- | --- |
+| 1 | at least 7 of the 8 breaks that did not end come to rest | all 8, in 214 to 2,804 steps | held |
+| 2 | all of 300 ordinary breaks | all of 4,500, none in more than 3,280 steps; a pair is held at some time in 2,081 of them | held |
+| 3 | no listing matters, and the mirror is kept | other pots in 0 of 20, both ways; the mirror to 5·10⁻¹⁴ R | held |
+| 4 | at least 290 of 302 shots in the air as they were | 301; in the other a ball moves by 2·10⁻⁴ R | held |
+| 5 | within 0.05 R of where the hops leave them; pieces half as long or `press` a tenth move it less than 0.01 R | into a line of two the hops had not come to rest after 200,000 steps, so there was nothing to be near: 12 R from where they were stopped; pieces half as long, 0.001 R; `press` a tenth, 0.004 R. Into two that touch no pair is ever held | first part **killed**, second held |
+| 6 | no held pair off touching by more than 10⁻⁵ | 1.0002·10⁻⁵ at most, `sink` itself and a little over: a pair that had sunk so far before it was held | **killed**, by a hair |
+
+**What it comes to.** The fault that was left is gone from the relations engine: where a ball leans, or is held between two others, the shot goes
+on and comes to rest, with no list, and nothing handed to a tick. With `press` a tenth the balls hop ten times nearer to rest before they are held,
+and the end is the same to 0.004 R, which is what stands in for the comparison with the hops.
+
+**What it cost.** The pieces are a step, 0.02 of the thing's own pace, √(R/G); it has no size, and is there only while a pair is held. About
+half of ordinary breaks have a held pair at some time.
+
+**Three loops met on the way, each put right after the predictions.** All were rounding: a held ball going to and fro between sliding and
+rolling; a pair asked for again at a closing of 10⁻¹⁹; and a ball at rest but for 10⁻¹⁸. Before the last, 23 of the 4,500 did not end. The
+cures are thresholds taken as shares of `press` and of a piece, no new numbers beside them but a millionth and a thousandth.
+
+**Left out.** A ball pressed against a cushion still hops there. A rolling ball under a push is taken to go on rolling, though a hard enough push would
+make it slide. No push is held in the air. None of it is against anything measured.

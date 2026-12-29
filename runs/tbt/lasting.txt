@@ -1,0 +1,18 @@
+1. A BREAK THAT DID NOT END (seed 4242): steps 2804, at rest, 1764 of them with a pair held; 6. farthest from touching 2.7e-8
+1. A BREAK THAT DID NOT END (seed 4242): steps 305, at rest, 142 of them with a pair held; 6. farthest from touching 3.6e-10
+1. A BREAK THAT DID NOT END (seed 4242): steps 214, at rest, 65 of them with a pair held; 6. farthest from touching 1.5e-9
+1. A BREAK THAT DID NOT END (seed 7): steps 1784, at rest, 940 of them with a pair held; 6. farthest from touching 1.7e-8
+1. A BREAK THAT DID NOT END (seed 90210): steps 1256, at rest, 964 of them with a pair held; 6. farthest from touching 1.1e-6
+1. A BREAK THAT DID NOT END (seed 90210): steps 1254, at rest, 782 of them with a pair held; 6. farthest from touching 4.4e-6
+1. A BREAK THAT DID NOT END (seed 90210): steps 1652, at rest, 1002 of them with a pair held; 6. farthest from touching 1.2e-6
+1. A BREAK THAT DID NOT END (seed 90210): steps 1269, at rest, 513 of them with a pair held; 6. farthest from touching 8.6e-6
+2. 1500 BREAKS (seed 101): not at rest in 40000 steps 0, most steps 2902, with a pair held at some time 683; 6. farthest from touching 1.0e-5; 21 ms each
+2. 1500 BREAKS (seed 202): not at rest in 40000 steps 0, most steps 3280, with a pair held at some time 680; 6. farthest from touching 1.0e-5; 19 ms each
+2. 1500 BREAKS (seed 303): not at rest in 40000 steps 0, most steps 2778, with a pair held at some time 718; 6. farthest from touching 6.5e-7; 19 ms each
+3. THE TIGHT RACK, 3.25° off: pots 13, 83 steps, 0 held; other listings: other pots in 0 of 20, farthest ball 1.3e-11 R; 6. farthest from touching 0.0e+0
+3. THE TIGHT RACK, dead straight: pots none, 80 steps, 36 held; other listings: other pots in 0 of 20, farthest ball 2.2e-13 R; mirror at rest off by 4.5e-14 R; 6. farthest from touching 6.2e-10
+4. 302 SHOTS IN THE AIR: as with run 2's rule 301; with a pair held at some time 0; the others moved by 2.4e-4 R
+5. WHITE WITH FOLLOW (0.2) INTO two that touch: 0 of 10 steps held (the hops 10); from where the hops leave them 0.0e+0 R; pieces half as long 0.0e+0 R; press a tenth 0.0e+0 R
+5. WHITE WITH FOLLOW (0.4) INTO two that touch: 0 of 11 steps held (the hops 11); from where the hops leave them 0.0e+0 R; pieces half as long 0.0e+0 R; press a tenth 0.0e+0 R
+5. WHITE WITH FOLLOW (0.2) INTO a line of two: 258 of 271 steps held (the hops 200000, NOT at rest); from where the hops leave them 1.2e+1 R; pieces half as long 6.4e-4 R; press a tenth 3.5e-3 R
+5. WHITE WITH FOLLOW (0.4) INTO a line of two: 317 of 329 steps held (the hops 200000, NOT at rest); from where the hops leave them 8.8e+0 R; pieces half as long 1.0e-3 R; press a tenth 1.3e-3 R
