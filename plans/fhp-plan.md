@@ -27,3 +27,15 @@ Written before the change:
 5. Every heap comes to rest: TLT's 80, and 96 with posts, none frozen, none given to the tick, none in another by more than 2·10⁻⁵ of a width.
 6. The slowest of TLT's 80 takes a fifth or less of what it did.
 7. A slope scaled is the same bit for bit.
+
+Trying it: made longer whatever the grips do, the pieces had a heap creep and not come to rest, since a grip that ends a slide is sized to its piece. So a piece is long only while no slide is about to end, and has no end of its own while the whole heap stands.
+Two other things were found. Touching balls were met again and again at 10⁻⁸ of a unit a second, which is what the pushes are solved to: on a slope a closing under a thousandth of `PRESS` is now none.
+And a ball going straight down a slope too steep for the drag, which has no stop to come, was taken for one with nothing to come, and its shot ended in the first frame: a fault of TLT's, merged the same day, mended here. The pushes also step 1.3 times as far as each asks
+(over-relaxation, classical: Young 1954), to the same answer in fewer goes.
+
+## Run 3. A heap's piece twice as long
+
+On 20 heaps with pieces of 0.04 √(R/G) the slowest took a quarter of what it did and the balls came to rest within 0.003 R of the finer ones, in the middle. Written before running it on fresh heaps (seeds 211 to 218), on a slope only, in place of 4 if 4 fails:
+
+8. The places of rest are within 0.01 R in the middle, and three in four within 0.05 R, of those by pieces of 0.005.
+9. Predictions 3, 5, 6 and 7 hold with it.
