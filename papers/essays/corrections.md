@@ -11,6 +11,9 @@ put right; if one turns up again, the paper's side stands):
 - *A pull is one read* (33, 38, and any that say "a read of a payload"). Found after the sixty were read, and left
   in the bodies. A pull is the reads of two vantages at the place, back to back, taken together; the payload is as
   R1632 has it (R1774).
+- *Gravity is the read–write cycle at its limit* (38, and any that say so). Found on 29 December 2026 and left in the
+  bodies. Motion under a pull can be stepped as a read and a write in turn, but its write keeps no place of the K, so
+  it is not the cycle (R1966).
 - *The read declares its thumb the median, or that the nexus stands for where the thing lies* (2, 4, 14, 42; put right
   on 26 December). It declares nothing beside what the first page puts in. The median is a result, and the middle of the
   kept place stands for where the thing is (R1885).

@@ -5967,9 +5967,10 @@ together, with a payload whose parts' orientations cancel. It is reads and not o
 one place across, and one vantage has a ring of them (§10; R1772), which cover one hemisphere, where a pull takes in
 every direction. The sum and the move under scaling are the payload's, never the reads'.
 
-There is one read–write cycle, played as dynamics with no single face or as faced observation; gravity is a play on
-the reads, never a read itself (R1173). The weight per direction is the stage, the column along it the paint, and the
-body's mass the occupant, which cancels, so equal fall is a premise (R1229).
+Motion under a pull can be stepped as a read and a write in turn, but its write adds an amount and keeps no place of
+the K. So it is not the read–write cycle of §5, and its steps are put in (R1966). Gravity is a play on the reads,
+never a read itself (R1173). The weight per direction is the stage, the column along it the paint, and the body's mass
+the occupant, which cancels, so equal fall is a premise (R1229).
 
 Read geometry and write geometry meet only in what each direction carries; all the hard parts are on the write side
 (R1234). Say "a pull read at a place, laid on a plane, has the stage's form", never that gravity uses the Cauchy; ease
@@ -5978,11 +5979,12 @@ of derivation persuades and is not evidence (R1240, R1343). It is **a way to thi
 
 The passages sit in four homes (R1485; physics §6.4.1–6.4.4):
 
-- *Write geometry and the cycle.* A point mass laid on a plane is 2πGM × the 2D Cauchy of scale d: half the pull crosses
-  any plane, half of that within √3·d (GRV, FCL). Distance alone culls a pull round a bounded cluster, and over a sheet
-  only the part of it square to the sheet, never through evenly filled space (R1576, R1908; Seeliger 1895). A read's
-  halves add, a pull's subtract. Read, write, read is a symplectic splitting: momentum and angular momentum exact at
-  every step, energy in a band over 10⁴ orbits, Newton's ellipse the limit (RWC runs 1 and 2).
+- *Write geometry and the stepped pull.* A point mass laid on a plane is 2πGM × the 2D Cauchy of scale d: half the
+  pull crosses any plane, half of that within √3·d (GRV, FCL). Distance alone culls a pull round a bounded cluster,
+  and over a sheet only the part of it square to the sheet, never through evenly filled space (R1576, R1908; Seeliger
+  1895). A read's halves add, a pull's subtract. Motion stepped as read, write, read is a symplectic splitting:
+  momentum and angular momentum exact at every step, energy in a band over 10⁴ orbits, Newton's ellipse the limit (RWC
+  runs 1 and 2).
 - *Read geometry reading gravity.* Faced parts summed give Newton's field and Poisson's equation with no inverse square
   put in (GEQ, exact; TOY's flux −52.640 ± 0.077 against −4πM = −52.638), the 4π a declared total. Tensor paint gives
   linearized general relativity, the post-Newtonian γ = 1 and a bend of 4M/b, rational with no π, 0.9σ from Cassini's γ
@@ -6263,9 +6265,11 @@ as in QND, HND and SFT, that is the play's layout, and bears on nothing of the C
 **The world-of-cycles hypothesis** (R1320, R1745; Tom: "This is read write cycle is very elegant, so much so that it
 might be engine of reality. Just a hypothesis."). What happens in the world is reads and writes in turn: a read
 presents how things stand, a write keeps one place, and the next read is of the place that was kept; continuous laws
-are the cycle at its limit (R807, R1239). It is a separate hypothesis and not the paper's thesis: the read, the stage
-and the one cycle of §5 stand without it. Nor is it a result. It fails where a write has no read behind it (R1319); a
-nucleus decaying is the open case (R1435).
+are the limit of reads and writes in turn where the write adds an amount (R807, R1239), which is not §5's write, since
+that keeps a place. It is a separate hypothesis and not the paper's thesis: the read, the stage and the one cycle of
+§5 stand without it. Nor is it a result. It fails where a write has no read behind it (R1319); a nucleus decaying is
+the open case (R1435). And motion under a pull is no case of the cycle, since its write keeps no place (R1966):
+gravity does not speak for the hypothesis.
 
 **The tick's bound** (TCK). The cycle has no tick (§4; R1877), so this is a limit on any that a law of motion might be
 given. A finite tick h turns the periapsis by C(e)·(2πh/P)² an orbit, backward, P the period and e the eccentricity
@@ -6297,9 +6301,10 @@ continuous law as the tick shrinks. A write that keeps a slot goes to nothing ha
 gives is a rate the tick sets. Nothing measured finds a tick.
 
 TCK's write adds an amount, a kick; the write of §5 keeps a slot (R1664). The two go to different limits as the tick
-shrinks, so "continuous laws are the cycle at its limit" holds for the first and not for the second.
+shrinks, so a continuous law is the limit of the first and not of the second, and only the second is §5's cycle
+(R1966).
 
-**The smallest cases,** exactly. The cycle that reads a height and adds to its rate (the leapfrog on x″ = −x) keeps
+**The smallest cases,** exactly. The stepping that reads a height and adds to its rate (the leapfrog on x″ = −x) keeps
 x²(1 − h²/4) + v² at every tick h (a time here, TCK's letter) and its error falls by 4 a halving, the continuous turn
 at the limit; a turning pair composed 1,024 times with no write loses 0.7081 of home, the writer's cos² to 10⁻⁴¹, and
 with home kept at Born's weight 1/(1 + s²) every tick it loses 9.8·10⁻⁴, the loss halving with the tick: at the limit
@@ -8115,8 +8120,8 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   from one sky.
 - *Is the thing read put on the nexus?* At a scale chosen to suit it, it is; that is a "should", not a claim about any
   instrument.
-- *The cycle without a shared tick* (RWC runs 3 and 4): whether a read that carries more closes the momentum's budget,
-  as a shared tick does.
+- *The stepped pull without a shared tick* (RWC runs 3 and 4): whether a read that carries more closes the momentum's
+  budget, as a shared tick does.
 - *Which of physics' constants belong to a vantage* (physics §12.2). Sorted: 355 published ones, by a rule written
   first. Those whose number turns on the units are the dual vantage's to need, which is dimensional analysis; the pure
   numbers are the same in both, and neither gives them (§14, "One top"). That a 2π or a 4π marks the dual vantage's
