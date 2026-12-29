@@ -6968,12 +6968,13 @@ grain of dust" does, by an answer that leans (§5, "An answer that leans", says 
 breaks" does, sharply, of a thing that holds still (R1713, R1846, R1849). Two more come near it. "A home that is
 drawn" brings home to the thing with no jump, and keeps no place of the K, and "A ridge" keeps one with a jump, once.
 What holds while a thing goes on, and gives way when it has gone one place? "What gives way" finds one, a home held in
-a row of like hollows. And what makes the next read's places, or home's next step, as large as they should be? "A size
-from the thing", "Ripples under a wave", "Marks of its own making", "A step that grows" and "Home as a wall" each find
-a part, and "A fall toward a sheet" has the parts of a home that follows a thing, but keeps no place of the K. Last
-come three passages that serve other parts of §5: what stretches a kept place, as the handover would ("The stretch in
-the world"), what a record could be told from ("What a record is told from"), and what weighs one without keeping it
-("A body that grows").
+a row of like hollows, and "Hollows that are shaken" says what shaking them tells of a thing that holds still. And
+what makes the next read's places, or home's next step, as large as they should be? "A size from the thing", "Ripples
+under a wave", "Marks of its own making", "A step that grows" and "Home as a wall" each find a part, and "A fall
+toward a sheet" has the parts of a home that follows a thing, but keeps no place of the K. Last come three passages
+that serve other parts of §5: what stretches a kept place, as the handover would ("The stretch in the world"), what a
+record could be told from ("What a record is told from"), and what weighs one without keeping it ("A body that
+grows").
 
 Four things hold of every passage here, and are not said again in each. The law a case goes by is its own: it is paint,
 and no support for the stage (R1695). No case shows that the world is made of cycles (R1745), or that a thing finds its
@@ -7208,6 +7209,28 @@ and it gives no beat. Jumps at a set reach are well known (play, or hysteresis),
 are the authors' and textbook. Whether what is said of G = 1 is stated somewhere was looked for once and not found,
 which is thin (R1806; `runs/gives-way/check.py`; `plans/gives-way.md`). *A marble on an elastic* (`marble-elastic.html`)
 shows it, at any reach, and what shaking does to it.
+
+**Hollows that are shaken** (R1862, R1895). By "What gives way" a thing that holds still brings no read. Shake the
+hollows and it does. Say home sits in a row of like hollows a place apart, tied by a spring to a thing at x, and is
+shaken by T, so that it goes from a hollow n to a next one at the paces of a shaken thing (put in). Then each going is
+a read with an answer that leans: home goes up rather than down with the share 1/(1 + e^((n − x)/T)) (exact).
+
+*The record closes in, and needs no clock.* The paces cancel out of that share. So the order of the goings tells where
+the thing is, and how long home waited is not used, if T is the same throughout. At T = 0.2 the record is off by 0.067
+of a place after a hundred goings, 0.021 after a thousand and 0.0068 after ten thousand (computed, on 300 made runs
+each). That is half a bit for each doubling of the goings, where the layer of rock leaves a bit an act.
+
+*Home does not.* Taken by itself it does worse than unshaken: off by 0.20 of a place squared at T = 0.2, on the mean,
+where unshaken it is 1/12. So the goings have to be kept, or weighed. Of seven sizes of shaking tried, 0.2 asks for
+the fewest goings at the worst place of the thing, 61 for a tenth of a place. At 0.05 it is 5,507, since home hardly
+turns to the far side, and at 1 it is 503. The size has to be known: taken a tenth too large, a thing at 0.3 is told
+as 0.313.
+
+*What it does not give.* The places stay as wide as the hollows and home goes to no middle, so it is not all of the
+write. The record tells the thing from the row of hollows, and is no closer than the row stays put ("What a record is
+told from"). That noise lets a coarse scale tell less than one of its steps is dither, and old (Gray and Neuhoff
+1998), and the paces are textbook. That the order alone does it was not found stated on one search, which is thin
+(`runs/shaken-ring/check.py`; `plans/shaken-ring.md`).
 
 **A size from the thing** (R1852). In §5's "What could fit the step" the size of home's step is told by two kept places
 in a row, and changes by shares of itself. It can come from the thing instead, in two ways.
