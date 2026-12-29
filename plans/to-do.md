@@ -66,7 +66,7 @@ commit a paper or a book scan; give the file to a session instead.
   of the noise hypothesis: does its polarimetry give the spread of the spin direction near the lower of its two heats
   without a model (`plans/nfm-plan.md`, run 1)? Done 29 December 2026: Tom gave the article. It measures the two heats
   and no spread of the direction, so the lead is closed; its source data, given next, hold no spread either. Its
-  Supplementary Information PDF (MOESM1) was not among the files given and was not checked.
+  Supplementary Information (MOESM1), given last, holds no spread either: every file of the article read.
 - [ ] **Früh and Read 1997**, "Wave interactions and the transition to chaos of baroclinic waves in a thermally driven
   rotating annulus", *Phil. Trans. R. Soc. A* 355, 101–153. It has a ring that switches by itself
   between two counts (`plans/baf-plan.md`).
