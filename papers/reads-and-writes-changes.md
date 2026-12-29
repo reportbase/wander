@@ -2713,6 +2713,15 @@ greatest push and the hold go in, no Cauchy, and the places the hold cannot tell
 Cauchy wherever home stands; what is compared is push against hold, not fisheye against noise, so this K is a ceiling.
 `runs/r1958-hold/check.py`, written after the reading; C5.92. No new ruling.*
 
+*29 December 2026: the two searches R1957 left open (Tom: "Run the searches"; "yes"). Wordings giving the read or
+relation space a computation or choice, not beginning "a read": §4's "Two distortions" no longer has relation space find
+a pixel's slot by division (it is found in physical space) and calls the quantization loss the write's distortion; the
+Closing's "the read's mechanism" becomes "what the read presents"; in the physics paper "Each read that chooses a place"
+becomes "Each choice of a place". "Kept reads tell" is left: kept reads are a defined term, reads kept together, and
+their count is a record's. Of the paper's 156 "put in", all but the first page's premises (and R1935's as much of a at b
+as of b at a) name what physical space gives, sorted by keywords and so roughly; "What is put in, what is not known, and
+what is ours" now says the two kinds. No new ruling; the first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

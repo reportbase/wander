@@ -1769,15 +1769,17 @@ this measured it. The one place the count reaches into a pair is where a whole, 
 
 **What is put in, what is not known, and what is ours.** Two things are put in for the read, premises and not choices:
 that a third is possible, and that every read has K places of its own that hold it whole, K steps ending at what lies
-across and K more coming home, the steps taking what lies across along with the reads (R1819, R1830, R1850). Nothing
-more is put in for the weight, which is a count of those places (R1924). That each place on a read has one other
-across from it is said in the K places. That it changes without a jump and is, over all reads, one read comes out, and
-so does that no place is preferred, no member among them, with a, b and c named so that each lies across from the
-others. Said of a pair alone, the K places are that the K steps change nothing but the names, and a possible third
-then comes to the same as mixture, that a read is every mixture of a and b; together they say that a and b recombine
-by the turn (R1741, R1742, R1819). One thing is not known: why a shape held whole has the members it has. A read's
-orientation is not a second (§5; R1770, R1771). Why a shape has its members is no question a read can put (R1764), and
-its reason is not in the paint, which is the same under every count, nor in the total, which follows from the count.
+across and K more coming home, the steps taking what lies across along with the reads (R1819, R1830, R1850). What is put
+in is of two kinds: what physical space gives, laws, sizes, orientation and every comparison (R1956, R1957); and the
+first page's premises, which are said of relation space and are premises, not gifts (R1957). Nothing more is put in for
+the weight, which is a count of those places (R1924). That each place on a read has one other across from it is said in
+the K places. That it changes without a jump and is, over all reads, one read comes out, and so does that no place is
+preferred, no member among them, with a, b and c named so that each lies across from the others. Said of a pair alone,
+the K places are that the K steps change nothing but the names, and a possible third then comes to the same as mixture,
+that a read is every mixture of a and b; together they say that a and b recombine by the turn (R1741, R1742, R1819). One
+thing is not known: why a shape held whole has the members it has. A read's orientation is not a second (§5; R1770,
+R1771). Why a shape has its members is no question a read can put (R1764), and its reason is not in the paint, which is
+the same under every count, nor in the total, which follows from the count.
 
 a, b and c are three members standing relative to each other, the triangle's π/2 that configuration's total. Counted as
 facings, π/2 each and laid side by side, they are another configuration (R1733), and which count is meant is for the key
@@ -2564,12 +2566,12 @@ shown: the array cuts, and its quantization loss is 0. Its distortion is the cou
 + (πK/2N)² times the spacing at its middle, 3.2 times at N = 22 and K = 21, and past seeing by N = 1,000, so the bar is
 smooth because N is large beside K. A bar of K even slots over a relation space never asks N: it holds every item, the
 end slots out to the horizon, and lumps, so its loss is above 0 at every K and only K brings it down. A thing of few
-parts is distorted by its parts, never by the relation space, which has no N. So there are two distortions, the read's,
-by K, which is the quantization loss, and the count's, by N, and only the first is a relation space's. The fisheye next
-to home (§3) is not a third: it goes by K alone, as the loss does. The loss is what the K places miss, and the fisheye
-is how unlike the two halves of one place are on a straight line. The array lays an index to a pixel by one tangent and
-back by one arctangent; the relation space finds a pixel's slot by division and needs one tangent a layout, and no
-arctangent.
+parts is distorted by its parts, never by the relation space, which has no N. So there are two distortions, the write's,
+by K, which is the quantization loss (R1955), and the count's, by N, and only the first is a relation space's. The
+fisheye next to home (§3) is not a third: it goes by K alone, as the loss does. The loss is what the K places miss, and
+the fisheye is how unlike the two halves of one place are on a straight line. The array lays an index to a pixel by one
+tangent and back by one arctangent; a pixel's slot is found by division, in physical space (R1957), with one tangent a
+layout, and no arctangent.
 
 *Alike in purpose* (R1949, rewording R1948; R1953; R1954; Tom: "they are similar in purpose, not function. both let you
 browse their relation space."; asked whether to rule and record it and split the figure: "rule and record, split the
@@ -7903,10 +7905,10 @@ same under every configuration (§2; R1732, R1769).
 Then comes a chain from the single vantage and what the first page puts in (§5; R1716, R1719). The vantage's finite
 capacity closes into a ring by the join, from inside, with no total and no N (R1704, R1711). The ring rolled along a row
 gives the arithmetic of whole numbers (§5, §6a), and the Cauchy comes with its K places and their steps, all together
-and none first: it is the read's mechanism, said as a weight (§3; R1878). The order is the reverse of the classical one,
-which takes the circle as given or builds it from the whole numbers already had (R1717). The chain is not from nothing,
-and §5 names what it puts in, a third possible and K places on every read (R1819, R1830). Every piece is classical; as
-an assembly and a derivation it is new, on a thin search (R1806).
+and none first: it is what the read presents, said as a weight (R1955, R1957) (§3; R1878). The order is the reverse of
+the classical one, which takes the circle as given or builds it from the whole numbers already had (R1717). The chain is
+not from nothing, and §5 names what it puts in, a third possible and K places on every read (R1819, R1830). Every piece
+is classical; as an assembly and a derivation it is new, on a thin search (R1806).
 
 There is a mechanism besides, for driving the thumb (§5a; R1756): any a and b that something acts on alike, tied so
 that a + b = 1, a thumb driven by which way they tip to where they are level, and the ring of K counted in it, with no
