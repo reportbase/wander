@@ -301,4 +301,52 @@ K. A wording for §4 and C4.47's row would then go to Tom.
 
 ### Run 4 results
 
-*None yet. Run 4 waits on Tom's go-ahead.*
+*Run 29 December 2026 (Tom: "yes"), after its plan was merged. The kernel, driver and scorer were committed before any
+output (`runs/nfc/clock4.c`, `clock4.py`, `score4.py`); four processes, about 10 minutes; logs `clock4_q*.log`,
+output `clock4_q*.json` and `score4.txt`. The script exits 0.*
+
+**One change before the run, found by the kernel's own check.** `runs/nfc/kernel_check.py` (output
+`kernel_check.txt`) ran outside run 4's heats, before any run-4 output.
+
+- **What it found.** Flipping clusters until L² magnets had flipped, as the plan said, biased the spread. At q = 2,
+  the Ising model, at T = 2.0, s came out 0.786 where Onsager's energy gives 0.7923 and Metropolis alone gave 0.792.
+  The cause: a count of clusters that hangs on their sizes skews what is measured.
+- **The fix.** While settling the clusters still run until L² have flipped. From there on the count is fixed, so that
+  about L² flip a step.
+- **After it.** The kernel gives 0.7921 at q = 2, and agrees with Metropolis alone at q = 6 to within 0.0007 in s.
+  This keeps the plan's "about L²"; it is said here as a change made before the run.
+
+**R0 held.** q = 6's border is at 0.722, 3.0% above the literature's 0.701, within 5%. No point of 144 was flagged:
+the largest autocorrelation time was about 18 steps, against 200 allowed.
+
+**R1 held: a border is told for all four q.**
+
+| q | border | over 8π/q² | chains' sd | s* | q·s* | hypothesis K, σ = s* | as an amount | half of q |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 6 | 0.722 | 1.03 | 0.4% | 0.661 | 3.97 | 1.37 | 1.14 | 3 |
+| 8 | 0.420 | 1.07 | 0.8% | 0.468 | 3.75 | 1.62 | 1.27 | 4 |
+| 10 | 0.280 | 1.11 | 3.0% | 0.375 | 3.75 | 1.81 | 1.37 | 5 |
+| 12 | 0.196 | 1.13 | 0.4% | 0.311 | 3.73 | 1.99 | 1.46 | 6 |
+
+**R2 held.** The slope of ln q against ln s* is −0.92: within 0.15 of −1, and 0.42 and 0.59 from −½ and −⅓.
+
+**R3 held.** q·s* is between 3.73 and 3.97 at every q.
+
+**R4 held.** At every q the hypothesis's count is under half of q: 1.4 to 2.0 under the σ declared, and 1.1 to 1.5 as
+an amount, where the clock washes out 6 to 12 places.
+
+**What it says.**
+
+- **On this model C4.47 as said fails.** Under the σ declared beforehand and as an amount, the count at which q even
+  places pass for continuous goes as one over the noise, q·s* ≈ 3.7 to 4.0. That is the width of a place against the
+  spread, and not the fisheye next to home. Where the clock washes out 6 to 12 places, the hypothesis gives 1 to 2.
+- **The re-reading named beforehand.** With σ = s*², the exponent would be −1, with the hypothesis's count 1.6 to 3.3,
+  still under the clock's at every q. It does not change the verdict.
+- **Its limits.** It is one model, a simulation with a classical law (José et al. 1977) and a handed q. It is no
+  evidence about the world, and it says nothing of whether anything finds a K. Never say from it that a magnet finds
+  or sets K.
+- **The borders.** They sit 3% to 13% above 8π/q², higher at larger q. At these sizes the crossing of 32 and 64 is a
+  finite-size border, and the plan named this as no prediction.
+- **The earlier runs.** Runs 2 and 3 stay not told. Their readings agree with run 4.
+- **Next.** A wording for §4's "The noise hypothesis" and for C4.47's row goes to Tom. Nothing in the paper is changed
+  here, and no R number is taken.
