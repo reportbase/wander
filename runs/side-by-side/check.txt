@@ -1,0 +1,20 @@
+How far off home is after a read (root mean square), first half and second half of the count, and the middling width
+as wide as the step
+   places to each side   1: most a step can grow 0.50 times;  off   38.85 then   50.49;  width 1e-12
+   places to each side   2: most a step can grow 1.50 times;  off    0.78 then    0.78;  width 0.52
+   places to each side   3: most a step can grow 2.50 times;  off    0.45 then    0.45;  width 0.68
+   places to each side   4: most a step can grow 3.50 times;  off    0.38 then    0.38;  width 0.73
+   places to each side   8: most a step can grow 7.50 times;  off    0.33 then    0.33;  width 0.76
+   places to each side  64: most a step can grow 63.50 times;  off    0.32 then    0.32;  width 0.77
+sand's part, 0.625
+   places to each side   1: most a step can grow 0.31 times;  off   38.86 then   50.49;  width 1e-12
+   places to each side   2: most a step can grow 0.94 times;  off   38.70 then   50.37;  width 1e-12
+   places to each side   3: most a step can grow 1.56 times;  off    0.85 then    0.85;  width 0.28
+   places to each side   4: most a step can grow 2.19 times;  off    0.54 then    0.54;  width 0.35
+   places to each side   8: most a step can grow 4.69 times;  off    0.29 then    0.29;  width 0.4
+   places to each side  64: most a step can grow 39.69 times;  off    0.19 then    0.19;  width 0.42
+
+A thing that holds still, one place to each side: how far off after 5, 10 and 20 reads, from a third of a place, places as wide as the step
+   5 0.01
+   10 0.00033
+   20 3.2e-07
