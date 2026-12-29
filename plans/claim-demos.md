@@ -77,6 +77,7 @@ concepts of the papers."):
 | Two even turns, one after the other, do not spread directions evenly; a turn and a height do, or three amounts together (§10, C10.3, C10.1) | `globe-dots.html` | yes: two turns; three amounts each even |
 | Read always toward one place across, the acts never place a direction; toward two in turn they do, each act with all of K (§10, C10.5, R1780, R1783) | `find-star.html` | yes: along only; up only; which was asked when lost |
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
+| A pull alike at any distance tells the side and not how far, and a body that loses a share of its speed at each passage closes in on what pulls it, at rest or going on evenly (§15a, C5.54, R1865) | `folded-card.html` | yes: no felt in the fold; a round bowl |
 | Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
 | Tied and shaken, far things keep step in a block, and not in a row or a sheet, though none is at rest (§15a, C5.79, R1869) | `in-step.html` | yes: the ties to the sides cut, and all are rows; a tenth as strong, a block still does |
 | A comparison, the difference over the total, is the ratio told with home at the nexus, and changing the two over changes its side alone (§2, C2.39) | `up-and-down.html` | yes: the change told against what was there, and there and back is not home |
@@ -1447,3 +1448,39 @@ in 10¹⁶, over ten steps; told against what was there it is (1 − p²) to the
 as much as the first. The second amount dragged, the arrow keys, every button, played by itself, touch, reduced motion,
 light and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run,
 nor a real phone.
+
+## 62. A marble in a folded card (`folded-card.html`)
+
+29 December. Tom: "build the next demo". The passage is §15a's "A fall toward a sheet" (C5.54, R1865).
+
+**What it shows.** Two slopes that meet in a fold, each as steep all the way. Wherever the marble is, the slope pulls it
+toward the fold as hard, so the pull says which side the fold is on and not how far off it is. From rest it goes 1, 3, 5
+and 7 in four even waits. Once past the fold it is pulled back. Felt in the fold takes a share of its speed each time,
+and it goes up the other side a quarter as far, then a sixteenth, and comes to rest in the fold.
+
+**What goes in.** Where the marble is let go, dragged, and how much the felt takes.
+
+**What is taken away.** The felt: with none the marble goes from side to side without end. Or the slope as steep all the
+way: in a round bowl the pull grows with the distance, so it tells how far as well, and the steps are 1, 2.85, 4.26 and
+5.03. It still closes in there, but goes out q as far after each passage and not q², which is slower.
+
+**The card moved.** Going on evenly, with the marble let go along with it, all is as it was with the card at rest, since
+what the felt takes is of the speed against the card. Shoved about, a new speed by chance at each beat, the marble goes
+on following it.
+
+**Every case at once.** Every share of its speed the felt can leave, and how far out the marble goes after one, two,
+three and four passages. Only where all of it is left does it not close in.
+
+**What it does not show.** A read or a write, or a cycle. No place of the K is kept, the pull never stops, so there are
+no separate reads, and no width gets narrower. The felt is put in, and so is that the marble does not bounce at the
+fold. A real one does a little, and it also rolls, which is left out. The mechanics is classical.
+
+**Checked.** In the page's own code, 2,000 falls with any felt, let go from anywhere: after passage n the marble goes
+out q to the 2n as far, to 2 in 10¹⁵, and on a card going on evenly it stands to the fold just as on one at rest.
+Against a sum of steps of 1/50,000 it is out by no more than 0.0002 of the slope. Shoved about for 20,000 beats, over
+the later half, the marble is off by 1.0 of a shove's spread with half taken and by 1.7 with a quarter, and by about 40
+and growing with none. The page's shoves are drawn out over a beat. Made in one jump, as in `runs/two-parts/check.py`,
+with half taken it is 1.35 and 2.16 where the spread is 1 and 4 of the first step, that run's 1.4 and 2.2, so the page's
+marble follows closer for that reason (`runs/folded-card/jumps.py`). The marble dragged, the arrow keys, every button,
+played by itself, touch, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with no errors and
+nothing off the side. `npm test` was not run, nor a real phone.

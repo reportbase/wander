@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A marble in a folded card</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 15a, "A fall toward
+   a sheet", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#scene { touch-action: pan-y; cursor: ew-resize; } #every { touch-action: pan-y; cursor: ew-resize; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 12px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A marble in a folded card</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegQ">Speed taken at the fold</span><div class="seg" id="segQ" role="group" aria-labelledby="lsegQ"><button type="button" data-v="1">None</button><button type="button" data-v="0.75">A quarter</button><button type="button" data-v="0.5">Half</button></div></div>
+      <div class="ctl"><span id="lsegC">The card</span><div class="seg" id="segC" role="group" aria-labelledby="lsegC"><button type="button" data-v="rest">Rests</button><button type="button" data-v="even">Goes on evenly</button><button type="button" data-v="shoved">Is shoved about</button></div></div>
+      <div class="ctl"><span id="lsegS">Its shape</span><div class="seg" id="segS" role="group" aria-labelledby="lsegS"><button type="button" data-v="card">Folded card</button><button type="button" data-v="bowl">Round bowl</button></div></div>
+      <div class="ctl"><span id="lp">The marble</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bPlay">Let go</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="scene"  role="group" tabindex="0" aria-label="A folded card seen from its end, a marble on one of its two slopes and a strip of felt in the fold. Dashed, where the marble is on its first way down, at even waits. Drag the marble to where it is let go, or use the arrow keys."></svg></div>
+  <div class="figure"><svg id="path"  role="img" aria-label="The way of the marble in blue and of the fold in red, under where they are, time going down. Green when the marble has come to rest in the fold."></svg></div>
+  <div class="duo">
+  <div class="figure"><svg id="blocks" viewBox="0 0 360 310" role="img" aria-label="How far the marble goes in each of four even waits on its first way down, in blocks as long as the first. On the folded card 1, 3, 5 and 7 whole blocks. In a bowl the blocks do not come out whole."></svg></div>
+  <div class="figure"><svg id="every" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="Every share of the speed the felt can leave, none at the left and all at the right, and how far up the other side the marble goes after one passage, two, three and four. Only with all of it left does it never close in. Press or drag across it, or use the arrow keys."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A MARBLE IN A FOLDED CARD (29 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 62).
+  // The paper's section 15a, "A fall toward a sheet" (C5.54, R1865); runs/two-parts/check.py.
+  //
+  // On a slope that is as steep all the way the pull is alike at any distance: it says which side the fold is on and
+  // not how far. r is where the marble is, told from the fold, and v its speed against the card. Between passages
+  // r'' = −(its side), and at the fold v becomes q·v, which is put in: a strip of felt, and no bounce. Every piece is
+  // worked out in one go, from one passage to the next, so nothing here is a sum of small steps. In the bowl the pull
+  // grows with the distance, r'' = −w²r, w set so that the first way down takes as long from r = 1.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, FALL = Math.SQRT2, BEAT = FALL / 4, BEATS = 40, END = BEAT * BEATS, W = Math.PI / 2 / FALL, M = 14, SEED = 5;
+  const has = (k, l, d) => l.includes(q.get(k)) ? q.get(k) : d;
+  const state = { q: q.has('left') ? clamp(+q.get('left') / 100 || 0, 0, 1) : .5, card: has('card', ['rest', 'even', 'shoved'], 'rest'), shape: has('shape', ['card', 'bowl'], 'card'), x: q.has('from') ? clamp(+q.get('from') / 100 || 1, -1, 1) : -1, seed: SEED, t: END };
+  function chance(seed) { let s = seed * 7919 + 13; const u = () => { s = (s * 16807) % 2147483647; return s / 2147483647; }; for (let i = 0; i < 5; i++) u(); return () => Math.sqrt(-2 * Math.log(u())) * Math.cos(2 * Math.PI * u()); }
+  // how fast the card goes in each beat
+  function speeds(n = BEATS, o = state) { const g = chance(o.seed); return Array.from({ length: n }, () => o.card === 'even' ? 2.4 / END : o.card === 'shoved' ? .16 * g() / BEAT : 0); }
+  // where the marble is dt on, and how long until it next comes to the fold
+  const side = (r, v) => Math.sign(r) || Math.sign(v);
+  function on(r, v, dt, bowl) { if (!r && !v) return [0, 0]; if (bowl) { const c = Math.cos(W * dt), s = Math.sin(W * dt); return [r * c + v / W * s, v * c - r * W * s]; } const d = side(r, v); return [r + v * dt - d * dt * dt / 2, v - d * dt]; }
+  function until(r, v, bowl) { if (!r && !v) return Infinity; const d = side(r, v); r = Math.abs(r); v *= d; return bowl ? Math.atan2(r, -v / W) / W : v + Math.sqrt(v * v + 2 * r); }
+  // the whole of it, in pieces: from when, where from the fold, how fast, where the fold is and how fast it goes
+  function run(o = state, n = BEATS) {
+    const u = speeds(n, o), bowl = o.shape === 'bowl', out = [], outs = []; let t = 0, r = o.x, v = 0, c = 0;
+    for (let i = 0; i < n; i++) {
+      if (i) v += u[i - 1] - u[i]; let left = BEAT;
+      for (let guard = 0; guard < 400; guard++) {
+        out.push({ t, r, v, c, u: u[i] }); const d = until(r, v, bowl); if (d >= left) { [r, v] = on(r, v, left, bowl); t += left; c += u[i] * left; break; }
+        const w = on(r, v, d, bowl)[1] * o.q; t += d; c += u[i] * d; left -= d; r = 0; v = Math.abs(w) < 1e-5 ? 0 : w; if (v) outs.push(bowl ? Math.abs(v) / W : v * v / 2);
+      }
+      t = (i + 1) * BEAT;
+    }
+    return { out, outs };
+  }
+  function at(R, t) { const a = R.out; let i = 0, j = a.length - 1; while (i < j) { const k = (i + j + 1) >> 1; if (a[k].t <= t) i = k; else j = k - 1; } const p = a[i], d = t - p.t; return { r: on(p.r, p.v, d, state.shape === 'bowl')[0], c: p.c + p.u * d }; }
+  // the first way down, looked at four times at even waits: how far it goes in each, the first being one
+  function steps(shape = state.shape) { const p = i => shape === 'bowl' ? 1 - Math.cos(Math.PI / 8 * i) : i * i / 16; return [0, 1, 2, 3].map(i => (p(i + 1) - p(i)) / p(1)); }
+  let R, geo = {};
+  function lay() {
+    R = run(); const w = Math.max(300, Math.min(832, $('scene').clientWidth || 832)), P = []; for (let i = 0; i <= 600; i++) P.push(at(R, END * i / 600));
+    if (!geo.held) { const L = Math.max(1.12, ...P.map(p => Math.abs(p.r) * 1.04)), lo = Math.min(...P.map(p => p.c)) - L, hi = Math.max(...P.map(p => p.c)) + L; Object.assign(geo, { L, lo, k: (w - 2 * M) / (hi - lo) }); }
+    geo.w = w; geo.P = P; geo.H = w < 520 ? 190 : 250; geo.rise = Math.min(geo.H - 62, geo.L * geo.k * .55);
+  }
+  const X = x => M + (x - geo.lo) * geo.k, up = r => { const a = Math.abs(r) / geo.L; return (state.shape === 'bowl' ? a * a : a) * geo.rise; };
+  const done = () => state.card !== 'shoved' && state.t >= END - 1e-9 && Math.abs(at(R, END).r) < .004;
+  function scene() {
+    const { w, H, L, k } = geo, p = at(R, state.t), y0 = H - 22, rad = w < 520 ? 10 : 14, bowl = state.shape === 'bowl', x0 = X(p.c); let s = '';
+    // the marble's middle stands off the slope by its own radius
+    const spot = r => { const g = (up(r + .001 * (Math.sign(r) || 1)) - up(r)) / (.001 * k), n = Math.hypot(1, g), d = Math.sign(r); return Math.abs(r) * k < rad * .6 && !bowl ? [x0 + r * k, y0 - rad * Math.hypot(1, geo.rise / (L * k))] : [x0 + r * k - d * g / n * rad, y0 - up(r) - rad / n]; };
+    let d = ''; for (let i = 0; i <= 60; i++) { const r = -L + 2 * L * i / 60; d += (i ? 'L' : 'M') + f(x0 + r * k) + ',' + f(y0 - up(r)); }
+    if (state.q < 1) { let g = ''; const m = .035 + .1 * (1 - state.q); for (let i = 0; i <= 12; i++) { const r = -m + 2 * m * i / 12; g += (i ? 'L' : 'M') + f(x0 + r * k) + ',' + f(y0 + 5 - up(r)); } s += `<path d="${g}" fill="none" stroke="${css('b')}" stroke-width="16" stroke-linejoin="round"/>`; }
+    s = `<path d="M${M},${H - 4}H${w - M}" stroke="${css('line')}" stroke-width="1.5"/>` + s + `<path d="${d}" fill="none" stroke="${css('fg')}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>`;
+    const g = i => state.x * (bowl ? Math.cos(Math.PI / 8 * i) : 1 - i * i / 16); for (let i = 0; i < 4; i++) { const [x, y] = spot(g(i)); s += `<circle cx="${f(x)}" cy="${f(y)}" r="${rad - 1}" fill="none" stroke="${css('a')}" stroke-width="1.5" stroke-dasharray="3 3"/>`; }
+    const [x, y] = spot(p.r); s += `<circle cx="${f(x)}" cy="${f(y)}" r="${rad}" fill="${css(done() ? 'over' : 'a')}" stroke="${css('panel')}" stroke-width="2"/>`;
+    $('scene').setAttribute('viewBox', `0 0 ${w} ${H}`); $('scene').innerHTML = s;
+  }
+  // the way of the fold and of the marble, time going down, under where they are
+  function path() {
+    const { w, P } = geo, H = w < 520 ? 260 : 300, Y = t => 8 + t / END * (H - 16), n = Math.round(state.t / END * 600); let s = '', a = '', b = '';
+    for (let i = 0; i <= BEATS; i += 4) s += `<path d="M${M},${f(Y(i * BEAT))}H${w - M}" stroke="${css('faint')}" stroke-width="2"/>`;
+    for (let i = 0; i <= n; i++) { const p = P[i], y = f(Y(END * i / 600)); a += (i ? 'L' : 'M') + f(X(p.c + p.r)) + ',' + y; b += (i ? 'L' : 'M') + f(X(p.c)) + ',' + y; }
+    s += `<path d="${b}" fill="none" stroke="${css('b')}" stroke-width="3"/><path d="${a}" fill="none" stroke="${css('a')}" stroke-width="3" stroke-linejoin="round"/>`; const e = P[n]; s += `<circle cx="${f(X(e.c + e.r))}" cy="${f(Y(state.t))}" r="6" fill="${css(done() ? 'over' : 'a')}"/>`;
+    $('path').setAttribute('viewBox', `0 0 ${w} ${H}`); $('path').innerHTML = s;
+  }
+  function blocks() {
+    const u = 332 / 7.2; let s = ''; steps().forEach((n, i) => { const y = 26 + i * 70; for (let j = 0; j < n - 1e-9; j++) { const part = Math.min(1, n - j), whole = part > 1 - 1e-9; s += `<rect x="${f(M + j * u + 2)}" y="${y}" width="${f(u * part - (whole ? 4 : 2))}" height="${f(u - 4)}" rx="4" fill="${css(whole ? 'a' : 'off')}"/>`; if (!whole) s += `<rect x="${f(M + j * u + 2)}" y="${y}" width="${f(u - 4)}" height="${f(u - 4)}" rx="4" fill="none" stroke="${css('off')}" stroke-width="1.5" stroke-dasharray="4 4"/>`; } });
+    $('blocks').innerHTML = s;
+  }
+  // every share of the speed left: how far out it goes after the first, the second, the third passage and the fourth
+  const BY = 306, QX = v => M + v * 332, QY = v => BY - v * (BY - 18), far = (v, n) => v ** (n * (state.shape === 'bowl' ? 1 : 2));
+  function every() {
+    let s = `<rect x="${M}" y="18" width="332" height="${BY - 18}" rx="4" fill="${css('faint')}"/>`; for (let n = 1; n <= 4; n++) { let d = ''; for (let i = 0; i <= 80; i++) d += (i ? 'L' : 'M') + f(QX(i / 80)) + ',' + f(QY(far(i / 80, n))); s += `<path d="${d}" fill="none" stroke="${css('over')}" stroke-width="${5 - n}"/>`; }
+    s += `<path d="M${QX(1)},18V${BY}" stroke="${css('off')}" stroke-width="4"/><path d="M${f(QX(state.q))},18V${BY}" stroke="${css('fg')}" stroke-width="1.5" stroke-dasharray="3 4"/>`;
+    const c = css(state.q < 1 ? 'over' : 'off'); for (let n = 4; n; n--) s += `<circle cx="${f(QX(state.q))}" cy="${f(QY(far(state.q, n)))}" r="${10 - n * 1.4}" fill="${c}" stroke="${css('panel')}" stroke-width="2"/>`;
+    // under it the felt, all of the speed taken at the left and none at the right
+    s += `<path d="M${M},322H${M + 332}L${M},346Z" fill="${css('b')}"/>`; $('every').innerHTML = s;
+  }
+  function buttons() { for (const [id, v] of [['segQ', String(state.q)], ['segC', state.card], ['segS', state.shape]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  function moved() { scene(); path(); }
+  function draw() { lay(); moved(); blocks(); every(); buttons(); }
+  let raf = 0, was = 0; const stop = () => { if (raf) cancelAnimationFrame(raf); raf = 0; };
+  function tick(t) { const dt = clamp(t - was, 0, 60) / 1000; was = t; state.t = Math.min(END, state.t + dt * FALL * 1.25); raf = state.t < END ? requestAnimationFrame(tick) : 0; moved(); }
+  function play() { stop(); state.t = calm ? END : 0; draw(); if (!calm) { was = performance.now(); raf = requestAnimationFrame(tick); } }
+  const press = (id, fn) => $(id).addEventListener('click', e => { const b = e.target.closest('button'); if (b) { fn(b.dataset.v); play(); } });
+  press('segQ', v => { state.q = +v; }); press('segC', v => { state.card = v; }); press('segS', v => { state.shape = v; }); $('bPlay').addEventListener('click', () => { if (state.card === 'shoved') state.seed++; play(); });
+  const setX = x => { x = clamp(x, -1, 1); if (Math.abs(x) < .1) x = .1 * (Math.sign(x) || 1); state.x = x; };
+  const drag = (id, down, fn, lift, key) => { let held = false; const el = $(id), go = e => { const b = el.getBoundingClientRect(); fn((e.clientX - b.left) / b.width); }; el.addEventListener('pointerdown', e => { stop(); held = true; down(); try { el.setPointerCapture(e.pointerId); } catch (_) { } go(e); }); el.addEventListener('pointermove', e => { if (held) go(e); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { if (held) { held = false; lift(); } }); el.addEventListener('keydown', e => { const d = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 }[e.key]; if (d) { e.preventDefault(); key(d); } }); };
+  drag('scene', () => { state.t = 0; lay(); geo.held = true; }, x => { setX(geo.lo + (x * geo.w - M) / geo.k); draw(); }, () => { geo.held = false; play(); }, d => { let x = state.x + d * .05; if (Math.abs(x) < .1) x = .1 * d; setX(x); stop(); state.t = END; draw(); });
+  const setQ = v => { stop(); state.t = END; state.q = clamp(Math.round(v * 100) / 100, 0, 1); draw(); };
+  drag('every', () => { }, x => setQ((x * 360 - M) / 332), () => { }, d => setQ(state.q + d * .05));
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__fold = { state, run, at, steps, draw, END, BEAT, FALL }; if (q.get('go') === '0' || calm) draw(); else play();
+})();
+</script>
+</body>
+</html>
