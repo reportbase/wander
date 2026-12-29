@@ -10645,7 +10645,8 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
-- **R1963** (29 Dec 2026; Tom: "does the thumb divide out cleanly. we should be able to assign it and then un assign it
+- **R1963** (Read in two charts, 29 Dec 2026: h + v = L is the chord's chart; in the slope chart h = L, the thumb laid
+  from home ending at the nexus, and v = t·L; one factor, divided out alike. 29 Dec 2026; Tom: "does the thumb divide out cleanly. we should be able to assign it and then un assign it
   cleanly."; "rule and record"). **The thumb's value assigns and unassigns cleanly: h = L·a, v = L·b, undone exactly by
   L, by v/h = b/a, or by the whole, h + v = L; clean only where one value is given to both.** Given H·a and V·b, the
   ratio carries V/H, which only a bridge removes (R1766); one value for both is what V = H declares (R1962). The whole
