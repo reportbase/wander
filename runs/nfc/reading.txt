@@ -1,0 +1,5 @@
+q= 6 border 0.6541 halves 0.6469 0.6827 (apart 5.5%)  over 8pi/q^2 0.937  s* 0.5879  q*s* 3.527  hypothesis K: sigma=s* 1.45, amount 1.18, sigma=s*^2 1.89
+q= 8 border 0.3992 halves 0.4137 0.3963 (apart 4.4%)  over 8pi/q^2 1.016  s* 0.4447  q*s* 3.557  hypothesis K: sigma=s* 1.67, amount 1.30, sigma=s*^2 2.50
+q=10 border 0.2530 halves 0.2675 0.2491 (apart 7.3%)  over 8pi/q^2 1.007  s* 0.3403  q*s* 3.403  hypothesis K: sigma=s* 1.90, amount 1.42, sigma=s*^2 3.26
+q=12 border 0.1782 halves 0.1750 0.2018 (apart 15.1%)  over 8pi/q^2 1.021  s* 0.2836  q*s* 3.403  hypothesis K: sigma=s* 2.09, amount 1.51, sigma=s*^2 3.92
+slope of ln q against ln s*: -0.938

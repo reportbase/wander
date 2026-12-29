@@ -109,4 +109,51 @@ T₂ by more than 10%.
 
 ## Results
 
-*None yet. Run 1 and run 2 wait on Tom's go-ahead.*
+*Run 29 December 2026 (Tom: "run both", then "score it when done"), after the plan was merged. Run 1 from web
+search summaries, no paper read whole. Run 2: `runs/nfc/clock.py`, four processes, about 50 minutes; logs
+`clock_q*.log`, output `clock_q*.json`, scored by `runs/nfc/score.py` (written before the output was read) into
+`score.txt`.*
+
+**Naming.** The literature calls this border T₁, the lower of the two; T₂ is where the direction itself is lost. This
+plan's T₂ is the literature's T₁.
+
+**Run 1: P1 held, from summaries.**
+
+- **The border.** Tomita and Okabe's cluster study (cond-mat/0202161) confirms η = 4/q² at the lower border, which is
+  q²T/(8πJ_R) = 1 said another way.
+- **The stretch.** Ortiz, Cobanera and Nussinov (arXiv 1108.2276) prove a critical stretch for q ≥ 5.
+- **The numbers.** For q = 6 the border is at T = 0.70 (0.7014(11), Tomita and Okabe), where 8π/36 = 0.698. Two more
+  studies find the lower border going as 1/q² (J. Phys. A 52 (2019) 275002; arXiv 2407.17507).
+- **Not found.** José et al. (1977) itself was not reached, so `plans/own-k.md`'s law now rests on these, not on
+  memory.
+
+**Run 2: not told, by the plan's own rule.**
+
+- **What failed.** The border rule asked for the difference to stay negative at the next heat. Near the border the
+  curves are noisy (m_q near 0 with errors of a few hundredths), and that pushed the border found past the first
+  crossing.
+- **How it fell.** On q = 6, 10 and 12 the two halves then disagreed by more than 10%, or one half found none. Only q =
+  8 was told: border 0.399, 1.016 times 8π/q², s* = 0.445.
+- **The verdict.** Two or more q not told makes the run not told, so P2 to P4 are not scored. (`score.py` exits 2 on
+  this. Run through `tee`, the shell showed 0, which is the pipe's status and not the script's.)
+
+*Written after the run, a reading and no rescue* (`runs/nfc/reading.py`, output `reading.txt`). Here the border is the
+first crossing of the 32 and 64 curves, with no check of the next heat:
+
+| q | border | over 8π/q² | halves apart | s* | q·s* | hypothesis K, σ = s* | as an amount | σ = s*² |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 6 | 0.654 | 0.94 | 5.5% | 0.588 | 3.53 | 1.45 | 1.18 | 1.89 |
+| 8 | 0.399 | 1.02 | 4.4% | 0.445 | 3.56 | 1.67 | 1.30 | 2.50 |
+| 10 | 0.253 | 1.01 | 7.3% | 0.340 | 3.40 | 1.90 | 1.42 | 3.26 |
+| 12 | 0.178 | 1.02 | 15.1% | 0.284 | 3.40 | 2.09 | 1.51 | 3.92 |
+
+- **What the reading shows.** The slope of ln q against ln s* is −0.94. q·s* stays between 3.40 and 3.56, near the
+  √(4π) = 3.54 that the law gives for the neighbour spread. The border is within 6% of 8π/q² at every q.
+- **What it says, as a reading only.** On the made magnets the count at which q places wash out goes as one over the
+  noise, the width of a place against the spread. Where the clock washes out 6 to 12 places, the hypothesis, under the
+  σ declared, gives 1.5 to 2.1. As an amount it gives 1.2 to 1.5, and re-read with σ = s*² it gives 1.9 to 3.9.
+  - So on this model C4.47 as said is far off, by a factor of about 3 to 6 in the count, with a different exponent.
+  - The q = 12 halves are 15% apart, and the first-crossing rule was chosen after seeing the data. So this is a
+    reading, and the plan's verdict stands: not told.
+- **Unchanged.** Nothing in the paper is changed. C4.47 stays open. Any wording, and whether to run again with a rule
+  fixed beforehand (more sweeps, or a fit to the crossing instead of one heat), go to Tom.
