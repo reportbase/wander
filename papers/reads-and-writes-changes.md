@@ -2924,6 +2924,11 @@ C5.94 (Tom, asked whether to add essay 74's finding: "Add it to section 5"). Tha
 was there. New are any part f, the exact bound on how far home can go, and the figures at 1 and 0.625. No ruling is made
 and no premise is moved.*
 
+*29 December 2026: §5's B4 made (Tom: "Section 5 cuts"; "Apply and continue"; `plans/section-5-cuts.md`). "One pair,
+two uses" takes in "The read's frame needs no angle", "The Cauchy as a number system" its checks and its shape, and "The
+cycle as a system" its round table, tightened: 78 lines to 66. Every ruling, run, script and figure is kept, and so are
+C5.4 and C5.81, whose headings stand. No ruling and no claim's kind changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
