@@ -150,3 +150,30 @@ Tom: "yes, fix the pocket directions in both places". In `pool-engine.js` each f
 (`unit2`), and the games page's copy is changed with it. After it the made shots agree on 60 of 60 and the break still
 parts; the 15 reference shots are solved by the events and by the tick, end where they did, and scale bit for bit
 (`runs/psv/check.mjs`). The outputs beside run 2 are of the engine as it was then, and are kept.
+
+## Run 3, a ball in the air: plan
+
+*29 December 2026 (Tom: "yes, add balls in the air."). Written before the script.*
+
+A ball gets a height above the table and a rate of rising, told against the same link and the same rate as the rest.
+Off the cloth nothing grips it and it falls at N, the one number the cloth had already brought in, so nothing new is
+put in the state but those two. The rules are the pool engine's: it comes back up from the slate with half its rate,
+or stays down under a small one; it meets another ball where a + b = 1 with the height counted in, pushed along z in
+three parts, with no grip; it meets a cushion only while its foot is no higher than the cushion's nose, goes over it
+otherwise, and is off the table once wholly past; and a pocket takes it only when it is low.
+
+The pool engine takes a ball in the air by small even steps of time, everything on the table with it, and finds what it
+meets late by up to a step. Here each landing and each meeting is worked out as a moment, as on the cloth. So the two
+do not agree to rounding. What is asked is whether the pool engine comes to this one as its steps are made smaller.
+
+**Predictions.** Shots: the jump, the massé, and 60 made ones of 7 balls with the cue raised by a slope between ⅓ and
+2. The pool engine is run at 4, 16, 64, 256 and 1024 steps a frame.
+
+1. *It comes to it.* Where the pool engine's last two agree with each other (the same order, places within 10⁻³ of the
+   table), it has the relations' order, and is no farther from the relations than three times what its last two are
+   from each other, or 10⁻⁹. Kill: one shot that does not.
+2. *As its step.* Over those shots the middle distance from the relations falls by about 4 with each 4 times as many
+   steps, between 3 and 5 each time from 16 on. Kill: one outside.
+3. *No trace.* Moved, set going, turned about the upright, resized and repaced, each shot has one state, to 10⁻¹², and
+   one play, but where the relations part from themselves under a nudge of 10⁻¹⁵ of the table. Kill: one other.
+4. *What was there stays.* The shots of run 2 play as they did, to the last digit. Kill: one that does not.
