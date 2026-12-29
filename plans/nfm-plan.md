@@ -173,6 +173,30 @@ Carlo's contrast between the two phases. From that it puts "the true effective s
 measures a spread of the spin direction, at T_N or anywhere. Every file of the article has now been read, and run 1
 stays not told.
 
+**A second search** (the same day; Tom: "search further"), for a system whose units' directions are seen one by one,
+since only that gives the spread without a model, and for q ≥ 5 compounds not tried yet. Read from abstracts and search
+summaries only; no candidate's washing out and spread were written down together.
+
+- **Ions in a flat trap** (Podolsky, Shimshoni, Morigi and Fishman, PRX 6, 031025, 2016; arXiv 1511.08814, abstract):
+  the crystal buckling into three planes maps onto the six-state clock model, with two heats and a middle phase. A
+  proposal: the abstract discusses "experimental realizations" and no thermal measurement is reported. Criterion 2 is
+  not met.
+- **Nanomagnet arrays imaged one by one** (XMCD-PEEM on thermally active arrays; the artificial XY system of Leo et al.,
+  Nature Communications 9, 2850, 2018, from summaries): the imaged arrays found are Ising-like, two directions each,
+  and the XY array is square, four-fold, and read by muons. Criterion 1 is not met.
+- **Tilted hexatic smectic films** (Dolganov and coworkers; Brock and coworkers, from summaries): the director takes
+  discrete directions about 30° apart below the hexatic transition, and X-rays give the bond angles' Fourier
+  coefficients. No washing out of q places at a lower heat was found. Criterion 2 is not met.
+- **CoCl₂ in graphite** (stage 1, from summaries): two heats, about 9.9 K and 7.7 K, and a six-fold in-plane anisotropy
+  of about 10 Oe, from susceptibility. No measured spread. Criterion 3 is not met.
+- **BaNi₂V₂O₈** (summaries): a honeycomb XY magnet whose six-fold anisotropy is "anticipated", with ESR and NMR line
+  widths near the BKT heat. No second heat and no spread were found. Criteria 2 and 3 are not met.
+- **Others.** The search for macroscopic rotors, colloids and dusty plasmas held to q places turned up simulations
+  only.
+
+The one kind of system that would meet criterion 3 without a model, units seen one by one with q ≥ 5 places and both
+heats measured, has not been built, as far as this search could tell. Run 1 stays not told.
+
 **What it says.** The hypothesis is untested on measured data. No measured system was found where both the q places'
 washing out and the spread of the direction there are measured. Gao et al.'s polarimetry, the one lead left, measures
 the two heats and no spread. The paper's "No measured system has been tried" still holds, so nothing in the paper
