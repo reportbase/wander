@@ -140,3 +140,32 @@ rule for a ball leaning on another (`press`, `sink`) is taken in too, as an opti
    rule, and fewer do in turn.
 
 Killed where a number falls outside. Script `runs/tbt/together.mjs`, output beside it.
+
+## Results of run 2, the same day
+
+Output `runs/tbt/together.txt`. Five of the six held. The leaning rule goes with both ways, so that they differ only in how the contacts of a
+moment are taken.
+
+| | Said | Found | |
+| --- | --- | --- | --- |
+| 1 | 302 shots in the air alike with the rule and without | 302, to 2·10⁻⁸ R | held |
+| 2 | the V: 0.693 each, white back at 0.2 | 0.692820323 (2√3/5), 0.2, white straight | held |
+| 3 | tight rack 3.25° off: the same pots under 20 listings, no ball farther off than ten nudges' worth | none differs; 1.7·10⁻¹¹ R, a nudge 9·10⁻¹² (in turn 19 of 20 differ) | held |
+| 4 | tight rack dead straight: its own mirror to rest, to 0.01 R; the same pots under 20 listings | 5·10⁻¹⁴ R; none differs (in turn the mirror is off by 25 R, and 3 of 20 differ) | held |
+| 5 | no round adds to what is moving | none does; each takes some | held |
+| 6 | of the breaks given to the tick, half come to rest within 40,000 events | none of 8; in turn 1 of 8 | **killed** |
+
+**What it comes to.** With contacts at one moment taken at once the list is gone: how the shot goes is told by how the balls stand,
+and by nothing else that was looked at. It adds no size. It is less work too in a tight rack: 83 steps to rest where in turn takes
+2,297. The rule is Smith and others'; that it goes with this engine is what was tried.
+
+**Why the sixth failed.** Those breaks do not have three balls meeting at one moment. In four looked at, one ball is held between two
+others (the 6 between the 4 and the 13, say) and meets them by turns, first the one and then the other, a moment apart each time, for as
+long as it was watched. Taking one moment's contacts together does nothing for that. What it wants is a contact that lasts, a push that is held
+while two balls stay together, which neither engine has.
+
+**By the way:** given the pool engine's leaning rule, the relations engine agrees with it on all 302 shots in the air again.
+
+**Not settled.** It is right about the list, not about the world: run 1 found this rule 0.07 of the white's speed from springs of Hertz's power,
+and the two springs 0.15 from each other. How balls give is still to be put in. And a cushion met at the same moment as a
+ball is still taken after it.
