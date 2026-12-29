@@ -18,3 +18,9 @@ A thing that holds still, one place to each side: how far off after 5, 10 and 20
    5 0.01
    10 0.00033
    20 3.2e-07
+
+How far home can go in all where the longest step makes narrower places, in first places: (J - 1/2)/(1 - (J - 1/2) f)
+   J 1, f 1.000: added up 1.000000, by the formula 1.000000
+   J 1, f 0.625: added up 0.727273, by the formula 0.727273
+   J 2, f 0.500: added up 6.000000, by the formula 6.000000
+   J 2, f 0.625: added up 24.000000, by the formula 24.000000

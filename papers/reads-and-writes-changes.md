@@ -2919,6 +2919,11 @@ loses gravity as a case.*
 things the write's rule asks. The layer of rock meets all three, four meet them in part, three are one write and no
 cycle, five are no cycle, and the decay is open. New: C5.93. No ruling is changed.*
 
+*29 December 2026, the same day: how many places to a side, a paragraph in §5 after "What the half costs", with claim
+C5.94 (Tom, asked whether to add essay 74's finding: "Add it to section 5"). That two to a side are too few by the half
+was there. New are any part f, the exact bound on how far home can go, and the figures at 1 and 0.625. No ruling is made
+and no premise is moved.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
