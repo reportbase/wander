@@ -2572,22 +2572,33 @@ against what it can absorb, and knows nothing of the Cauchy: K is not set but co
 is a hypothesis, kept apart from what the paper claims, as the world-of-cycles hypothesis is (R1745): nothing rests on
 it, and it does not say that things find a K (R1809, R1854).
 
-*Its number* is §3's. Let the noise be a share σ, as the fisheye is. Then K is about π/√(8σ), or 1.11/√σ: 4 at a tenth,
-12 at a hundredth and 36 at a thousandth. Half the noise takes K up by √2, and where the noise is that of m independent
-parts, going as 1/√m, K grows as the fourth root of m. Where the noise is an amount, home's scale comes in, and K goes
-as the cube root of how many times the noise that scale is: 10 at a thousand times, growing as the sixth root of m
-(computed, `runs/noise-fisheye/check.py`). Which of the two a system's noise is has to be said first. The places
-themselves can be far wider than the noise; what is under it is the fisheye. And it is so next to home only, since
-toward the horizon no K makes the fisheye small (R1870). The box figures above are of another layout, and give no count
-here. It is a claim a measurement could fail, by a system whose K, found some other way, is far from this. It has failed
-on one system, a made one. In the q-state clock model, a sheet of magnets each held to q even directions, jostled by
-heat, the q places pass for continuous once the spread of neighbouring directions is about 3.7 to 4.0 divided by q: one
-over the noise, the width of a place against the spread, as classical physics has it (José, Kadanoff, Kirkpatrick and
-Nelson 1977). There the hypothesis, its σ declared beforehand as that spread, gives a count of 1.4 to 2.0 where 6 to 12
-places wash out, and as an amount 1.1 to 1.5 (`plans/nfc-plan.md`, run 4). It is a simulation, no evidence about the
-world; the crystal hands the magnets their count, so it says nothing of whether physical space finds one. No measured
-system has been tried. The one run on photons held the noise against the width of a place, so it does not test this
-(`plans/k-layout.md`).
+*Its number* is §3's. Let the noise be a share σ, as the fisheye is. Then K is about π/√(8σ), or 1.11/√σ: 4 at a
+tenth, 12 at a hundredth and 36 at a thousandth. Half the noise takes K up by √2, and where the noise is that of m
+independent parts, going as 1/√m, K grows as the fourth root of m. Where the noise is an amount, home's scale comes
+in, and K goes as the cube root of how many times the noise that scale is: 10 at a thousand times, growing as the
+sixth root of m (computed, `runs/noise-fisheye/check.py`). Which of the two a system's noise is has to be said first.
+The places themselves can be far wider than the noise; what is under it is the fisheye. And it is so next to home
+only, since toward the horizon no K makes the fisheye small (R1870). The box figures above are of another layout, and
+give no count here.
+
+*How it has done* (NFC run 4, `plans/nfc-plan.md`). It is a claim that a test could fail, and in the one test that
+bears on it, it failed as worded. The test was a simulated sheet of small magnets. Each favours one of q even
+directions, and heat jostles them. What stands for the noise, declared beforehand, is how far a magnet's direction
+strays from its neighbour's. With 6, 8, 10 and 12 directions the run found the heat at which they stop showing and
+pass for continuous. The noise there was 0.66, 0.47, 0.38 and 0.31, so the count goes as one over the noise. By the
+hypothesis it would go as one over its square root and be 1.4 to 2.0, or, with the noise taken as an amount, 1.1 to
+1.5.
+
+One part of it held on this model: under enough noise, discrete places do pass for continuous. What failed is what the
+noise is held against. Here that is the width of a place, which stops showing when it is about 1.6 to 1.7 times the
+noise, and not the fisheye next to home. So the places were not far wider than the noise, as the hypothesis allows.
+
+It is one model, a simulation of a known law (José, Kadanoff, Kirkpatrick and Nelson 1977), and its count is handed to
+it. So it is no evidence about the world, and it does not say how anything finds a K. No measured system has been
+tried. The hypothesis stands here as it was put, with this against it. To hold the noise against a place's width
+instead would be another hypothesis. It would need a prediction and a test of its own, since this result has been
+seen. (An earlier run, on photons, held the noise against a place's width too, so it did not test this;
+`plans/k-layout.md`.)
 
 **K is a setting from physical space.** It is not where relation space meets physical space: that is where the thumb
 is given a value, and K, the resolution, is a second setting, not tied to it (R1939). It is the write's, and the read
@@ -8164,6 +8175,8 @@ order, the map from the records and the checklist of what must survive are in `p
 - Aaronson, J. (1978). Ergodic theory for inner functions of the upper half plane. *Annales de l'Institut Henri Poincaré
   B*
   14(3), 233–253.
+- José, J. V., Kadanoff, L. P., Kirkpatrick, S. and Nelson, D. R. (1977). Renormalization, vortices, and
+  symmetry-breaking perturbations in the two-dimensional planar model. *Physical Review B* 16, 1217–1241. (Not read.)
 - Åström, K. J. and Bernhardsson, B. (2002). Comparison of Riemann and Lebesgue sampling for first order stochastic
   systems. *Proceedings of the 41st IEEE Conference on Decision and Control*. (A search's summary only.)
 - Aldajani, M. A. and Sayed, A. H. (2001). A stable adaptive structure for delta modulation with improved performance.
@@ -8666,7 +8679,6 @@ order, the map from the records and the checklist of what must survive are in `p
 - Zhilenko, D., Krivonosova, O., Gritsevich, M. and Read, P. (2018). Wave number selection in the presence of noise:
   experimental results. *Chaos* 28, 053110. The introduction and results read; the randomness is quoted there from
   their earlier work, not opened.
-
 The entries were checked against Crossref and library catalogues on 3 November 2026; Malmquist (1926) is given as it is
 usually cited, Lie (1880), added 10 November, as `plans/srb-plan.md` cites it, and Buffon (1777), Cauchy (1841) and
 Crofton (1868),
