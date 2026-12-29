@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enlarged, and brought back</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 1, "The thumb,
+   assigned and unassigned", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --gold: #e8a500; --paper: #f6f4ee;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --gold: #e8a500; --paper: #23252b; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --gold: #e8a500; --paper: #23252b; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#first, #big { touch-action: none; } #first { cursor: crosshair; } #big { cursor: move; } #all { cursor: pointer; } #first, #big, #back, #all { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 14px; } h1 { font-size: 25px; } .figure { padding: 6px; } .duo { gap: 10px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Enlarged, and brought back</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegW">Enlarge it by</span><div class="seg" id="segW" role="group" aria-labelledby="lsegW"><button type="button" data-v="one">One value for both</button><button type="button" data-v="each">One for each</button></div></div>
+      <div class="ctl"><span id="lsegS">The sun in it</span><div class="seg" id="segS" role="group" aria-labelledby="lsegS"><button type="button" data-v="any">May be any shape</button><button type="button" data-v="round">Is known to be round</button></div></div>
+      <div class="ctl"><span id="lr">The picture</span><div class="seg" role="group" aria-labelledby="lr"><button type="button" id="bClear">None</button><button type="button" id="bBoat">A boat</button></div></div>
+    </div>
+  </div>
+
+  <div class="duo">
+    <div class="figure"><svg id="first" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="The sheet, a wide in blue and b high in red, and its two edges laid end to end under it. Draw on it. Drag where the bar is cut, or use the arrow keys, for a sheet of another shape."></svg></div>
+    <div class="figure"><svg id="big" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="The sheet enlarged, with the first one dashed in its corner. Drag its far corner, or use the arrow keys."></svg></div>
+    <div class="figure"><svg id="back" viewBox="0 0 360 360" role="img" aria-label="What the enlarged sheet alone gives back, made to the first one’s size: framed green where it is the first sheet again, violet where it is not, the first one then dashed."></svg></div>
+    <div class="figure"><svg id="all" viewBox="0 0 360 360" role="group" aria-label="Every case: the value a is given across, 1 to 4, and the value b is given up, with the sheet each gives back, green where it is the first one. Press a square to go to it."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // ENLARGED, AND BROUGHT BACK (29 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 58).
+  // The paper's section 1, "The thumb, assigned and unassigned" (C4.60, R1963, R1961), and section 6, "B = A and B*".
+  //
+  // A sheet a wide and b high, a + b = 1. Give both one value L and it is enlarged, h = L·a and v = L·b. From the
+  // enlarged one alone, L not told, a is had back as h/(h + v), whatever L is. Give a one value and b another, H·a and
+  // V·b, and what is had back carries V/H, which nothing in h and v takes out. A thing in the picture known to be round
+  // does: it is as wide as it is high only on the sheet itself, so it tells V/H. That is the bridge.
+  // The multiplying is done to the sheet, the play's. Nothing in the relation space is enlarged.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, U = 332, M = 14, TOP = 4, u2 = U / (TOP * .8), SUN = [.075, .05], STEPS = [1, 1.5, 2, 2.5, 3, 3.5, 4];
+  // the drawing, in the sheet's own unit from its middle: a boat
+  const BOAT = [[[-.17, -.06], [.17, -.06], [.11, -.12], [-.11, -.12], [-.17, -.06]], [[0, -.06], [0, .15]], [[.012, .14], [.012, -.035], [.125, -.035], [.012, .14]], [[-.012, .1], [-.012, -.035], [-.09, -.035], [-.012, .1]], [[-.27, -.13], [-.22, -.145], [-.17, -.13], [-.12, -.145], [-.07, -.13], [-.02, -.145], [.03, -.13], [.08, -.145], [.13, -.13], [.18, -.145], [.23, -.13], [.27, -.145]]];
+  const num = (k, lo, hi, d) => q.has(k) && isFinite(+q.get(k)) && q.get(k) !== '' ? clamp(+q.get(k), lo, hi) : d;
+  const state = { share: num('cut', .2, .8, .6), way: q.get('way') === 'each' ? 'each' : 'one', H: num('wide', 1, TOP, 3), V: num('high', 1, TOP, 3), sun: q.get('sun') === 'round', put: BOAT, own: false };
+  if (state.way === 'one') state.V = state.H; else if (!q.has('high')) state.V = 1.5;
+  // what the enlarged sheet alone gives: h and v measured off it, and the sun's own width and height where it is known to be round
+  function had(H = state.H, V = state.V, round = state.sun) { const a = state.share, h = H * a, v = V * (1 - a), sw = H * 2 * SUN[1], sh = V * 2 * SUN[1], vv = round ? v * (sw / sh) : v; return h / (h + vv); }
+  const right = (x = had()) => Math.abs(x - state.share) < 1e-9 || Math.abs(x / (1 - x) / (state.share / (1 - state.share)) - 1) < .002;
+  // a sheet w by h from its bottom left corner, the picture stretched to it: sx and sy are the values the sheet's unit has each way
+  function sheet(x0, y0, sx, sy, a, id, frame, thick) {
+    const w = sx * a, h = sy * (1 - a), X = x => x0 + x * sx, Y = y => y0 - y * sy, cx = a / 2, cy = (1 - a) / 2; let s = `<clipPath id="${id}"><rect x="${f(x0)}" y="${f(y0 - h)}" width="${f(w)}" height="${f(h)}"/></clipPath><rect x="${f(x0)}" y="${f(y0 - h)}" width="${f(w)}" height="${f(h)}" fill="${css('paper')}" ${frame ? `stroke="${frame}" stroke-width="3"` : ''}/><g clip-path="url(#${id})" fill="none" stroke="${css('fg')}" stroke-width="${thick}" stroke-linejoin="round" stroke-linecap="round">`;
+    for (const p of state.put) if (p.length) s += `<path d="${p.map((r, i) => (i ? 'L' : 'M') + f(X(cx + r[0])) + ',' + f(Y(cy + r[1]))).join('')}${p.length === 1 ? 'l.1,0' : ''}"/>`;
+    s += `<ellipse cx="${f(X(SUN[0]))}" cy="${f(y0 - h + SUN[0] * sy)}" rx="${f(SUN[1] * sx)}" ry="${f(SUN[1] * sy)}" ${state.sun ? `stroke="${css('over')}" stroke-width="${thick + 1.5}"` : ''}/></g>`;
+    return s + `<path d="M${f(x0)},${f(y0)}h${f(w)}" stroke="${css('a')}" stroke-width="5"/><path d="M${f(x0)},${f(y0)}v${f(-h)}" stroke="${css('b')}" stroke-width="5"/>`;
+  }
+  // the sheet's two edges laid end to end, a + b = 1, with the place where they are equal in gold
+  const bar = (x, y) => `<rect x="${M}" y="${y}" width="${f(x * U)}" height="24" fill="${css('a')}"/><rect x="${f(M + x * U)}" y="${y}" width="${f((1 - x) * U)}" height="24" fill="${css('b')}"/><path d="M${M + U / 2},${y - 5}v34" stroke="${css('gold')}" stroke-width="2.5"/>`;
+  function first() { const x = state.share; $('first').innerHTML = sheet(M, 286, U, U, x, 'c1', '', 3) + bar(x, 314) + `<rect x="${f(M + x * U - 4)}" y="308" width="8" height="36" rx="4" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2"/>`; }
+  function big() {
+    const a = state.share, b = 1 - a, x0 = M, y0 = 360 - M, on = Math.abs(state.H - state.V) < 1e-9, X = x0 + state.H * a * u2, Y = y0 - state.V * b * u2, far = Math.min(U / a, U / b), c = css(on ? 'over' : 'off');
+    let s = sheet(x0, y0, state.H * u2, state.V * u2, a, 'c2', '', 3);
+    s += `<rect x="${x0}" y="${f(y0 - b * u2)}" width="${f(a * u2)}" height="${f(b * u2)}" fill="none" stroke="${css('fg')}" stroke-width="1.5" stroke-dasharray="4 4"/>`;
+    s += `<path d="M${x0},${y0}L${f(x0 + a * far)},${f(y0 - b * far)}" stroke="${css('over')}" stroke-width="1.5" ${on ? '' : 'stroke-dasharray="2 5"'}/>`;
+    if (!on) s += `<path d="M${x0},${y0}L${f(X)},${f(Y)}" stroke="${css('off')}" stroke-width="2"/>`;
+    $('big').innerHTML = s + `<circle cx="${f(X)}" cy="${f(Y)}" r="9" fill="${c}" stroke="${css('panel')}" stroke-width="2.5"/>`;
+  }
+  function back() {
+    const x = had(), ok = right(x), c = css(ok ? 'over' : 'off'), k = Math.min(1, .8 / Math.max(x, 1 - x)) * U;   // drawn a little smaller only where it would not fit
+    // what it is like: the enlarged picture, made to a + b = 1. The picture goes with the edges it is on, so its own stretch each way is x over a and 1 − x over b
+    const a = state.share; let s = `<svg x="0" y="0" width="360" height="300" viewBox="0 0 360 300">` + sheet(M, 286, k * x / a, k * (1 - x) / (1 - a), a, 'c3', c, 3) + '</svg>';
+    if (!ok) s += `<rect x="${M}" y="${f(286 - (1 - a) * k)}" width="${f(a * k)}" height="${f((1 - a) * k)}" fill="none" stroke="${css('fg')}" stroke-width="1.5" stroke-dasharray="4 4"/>`;
+    s += bar(x, 314); if (!ok) s += `<path d="M${f(M + a * U)},308v36" stroke="${css('fg')}" stroke-width="1.5" stroke-dasharray="4 4"/>`;
+    $('back').innerHTML = s;
+  }
+  // every value for a, across, against every value for b, up: the sheet each gives back
+  const C = U / STEPS.length; function all() {
+    let s = ''; STEPS.forEach((V, j) => STEPS.forEach((H, i) => { const x = M + i * C, y = M + (STEPS.length - 1 - j) * C, r = had(H, V), ok = right(r), k = (C - 16) / .8 * Math.min(1, .8 / Math.max(r, 1 - r)), w = r * k, h = (1 - r) * k, at = Math.abs(state.H - H) < .25 && Math.abs(state.V - V) < .25;
+      s += `<rect x="${f(x + 1.5)}" y="${f(y + 1.5)}" width="${f(C - 3)}" height="${f(C - 3)}" rx="4" fill="${css('faint')}" ${at ? `stroke="${css('fg')}" stroke-width="2.5"` : ''}/><rect x="${f(x + C / 2 - w / 2)}" y="${f(y + C / 2 - h / 2)}" width="${f(w)}" height="${f(h)}" fill="${css(ok ? 'over' : 'off')}" opacity="${ok ? 1 : .55}"/>`; }));
+    $('all').innerHTML = s;
+  }
+  function draw() { first(); big(); back(); all(); for (const [id, v] of [['segW', state.way], ['segS', state.sun ? 'round' : 'any']]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  // both edges by one value: the corner runs along the line from the corner they share. One each: it goes anywhere
+  function set(H, V) { if (state.way === 'one') { const L = clamp(H, 1, TOP); state.H = state.V = L; } else { state.H = clamp(H, 1, TOP); state.V = clamp(V, 1, TOP); } draw(); }
+  let raf = 0; const stop = () => { if (raf) cancelAnimationFrame(raf); raf = 0; };
+  function glide(H, V) { stop(); if (calm) { state.H = H; state.V = V; draw(); return; } const h0 = state.H, v0 = state.V, t0 = performance.now(); const step = t => { const e = clamp((t - t0) / 1100, 0, 1), k = e * e * (3 - 2 * e); state.H = e < 1 ? h0 + (H - h0) * k : H; state.V = e < 1 ? v0 + (V - v0) * k : V; draw(); raf = e < 1 ? requestAnimationFrame(step) : 0; }; raf = requestAnimationFrame(step); }
+  $('segW').addEventListener('click', e => { const b = e.target.closest('button'); if (!b || b.dataset.v === state.way) return; state.way = b.dataset.v; if (state.way === 'one') glide(state.H, state.H); else glide(state.H, state.H > 2.4 ? state.H / 2 : state.H * 1.7); });
+  $('segS').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.sun = b.dataset.v === 'round'; draw(); } });
+  $('bClear').addEventListener('click', () => { state.put = []; state.own = true; draw(); }); $('bBoat').addEventListener('click', () => { state.put = BOAT; state.own = false; draw(); });
+  const spot = (id, e) => { const b = $(id).getBoundingClientRect(); return [(e.clientX - b.left) / b.width * 360, (e.clientY - b.top) / b.height * 360]; };
+  const hold = (id, e) => { try { $(id).setPointerCapture(e.pointerId); } catch (_) { } };
+  // the sheet: draw on it, or drag where the bar under it is cut for another sheet
+  let pen = null, cut = false; const on = p => [(p[0] - M) / U - state.share / 2, (286 - p[1]) / U - (1 - state.share) / 2];
+  $('first').addEventListener('pointerdown', e => { const p = spot('first', e); stop(); hold('first', e); if (p[1] > 298) { cut = true; state.share = clamp((p[0] - M) / U, .2, .8); draw(); return; } const r = on(p); if (Math.abs(r[0]) > state.share / 2 || Math.abs(r[1]) > (1 - state.share) / 2) return; if (!state.own) { state.put = BOAT.slice(); state.own = true; } pen = [r]; state.put.push(pen); draw(); });
+  $('first').addEventListener('pointermove', e => { const p = spot('first', e); if (cut) { state.share = clamp((p[0] - M) / U, .2, .8); draw(); } else if (pen) { const r = on(p), l = pen[pen.length - 1]; if (Math.hypot(r[0] - l[0], r[1] - l[1]) > .006 && pen.length < 2000) { pen.push(r); draw(); } } });
+  for (const n of ['pointerup', 'pointercancel']) $('first').addEventListener(n, () => { pen = null; cut = false; });
+  $('first').addEventListener('keydown', e => { const d = { ArrowLeft: -.01, ArrowRight: .01 }[e.key]; if (d) { e.preventDefault(); state.share = clamp(state.share + d, .2, .8); draw(); } });
+  let drag = false; const pull = e => { const p = spot('big', e), a = state.share, b = 1 - a, h = (p[0] - M) / u2, v = (360 - M - p[1]) / u2; if (state.way === 'one') set((h * a + v * b) / (a * a + b * b)); else set(h / a, v / b); };
+  $('big').addEventListener('pointerdown', e => { stop(); drag = true; hold('big', e); pull(e); }); $('big').addEventListener('pointermove', e => { if (drag) pull(e); }); for (const n of ['pointerup', 'pointercancel']) $('big').addEventListener(n, () => { drag = false; });
+  $('big').addEventListener('keydown', e => { const d = { ArrowLeft: [-.1, 0], ArrowRight: [.1, 0], ArrowUp: [0, .1], ArrowDown: [0, -.1] }[e.key]; if (d) { e.preventDefault(); stop(); if (state.way === 'one') set(state.H + d[0] + d[1]); else set(state.H + d[0], state.V + d[1]); } });
+  $('all').addEventListener('click', e => { const p = spot('all', e), i = Math.floor((p[0] - M) / C), j = STEPS.length - 1 - Math.floor((p[1] - M) / C); if (i < 0 || j < 0 || i >= STEPS.length || j >= STEPS.length) return; state.way = i === j ? state.way : 'each'; glide(STEPS[i], STEPS[j]); });
+  window.__enl = { state, had, right, set, draw, STEPS };
+  if (q.get('go') !== '0' && !calm) { const H = state.H, V = state.V; state.H = state.V = 1; draw(); glide(H, V); } else draw();
+})();
+</script>
+</body>
+</html>

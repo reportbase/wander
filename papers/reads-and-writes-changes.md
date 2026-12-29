@@ -2794,6 +2794,9 @@ the only place, and §1 that π comes with the declaration B = A. It now says th
 declaring B = A is one way to have a total, summing the weight along the chord another, which declares no length. No new
 ruling, no number changed; the first page is as it was.*
 
+*29 December 2026: `enlarged.html` for §1's "The thumb, assigned and unassigned", C4.60 (Tom: "build the next demo").
+The passage names the page. No ruling is made and no claim is changed; the first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
