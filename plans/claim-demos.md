@@ -79,6 +79,7 @@ concepts of the papers."):
 | A beat is for rests alone: with none, or with one that rests when the thing does, a stop leaves nothing in the record (§5, C5.60, R1866) | `train-stops.html` | yes: no clock; a clock on the train's wheels |
 | Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
 | Tied and shaken, far things keep step in a block, and not in a row or a sheet, though none is at rest (§15a, C5.79, R1869) | `in-step.html` | yes: the ties to the sides cut, and all are rows; a tenth as strong, a block still does |
+| Telling a thing with no range given has a price, least where the known thing is as large, and a bad guess costs little (§5, C5.33) | `how-heavy.html` | yes: a scale that ends, and what is past it is never told; the known weight far off |
 | What the handover drops a second ratio can hold, and a keeper of K places holds the last log₂ K (§5, C5.73) | `bakers-fold.html` | yes: the layers, told apart only so far or not at all |
 | A record can be weighed without being kept: home and its last step do as well for a still thing (§15a, C5.83, R1899) | `running-guess.html` | yes: half the last step; the same step; the stick grows; the guess is jolted |
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
@@ -1376,5 +1377,39 @@ so the plank goes by twelfths, and the gate and wheel by whole and half sticks. 
 **Checked.** In the page's own code, every size of every thing by every way at every cut, 8,960 cases: each count called
 exact is so to 10⁻¹², none that is not is nearer than 1.9·10⁻⁷, and the nine squares agree with what the counts found, a
 wheel's by the theorem. Dragging, the arrow keys, every button, a cut and a square pressed, touch, reduced motion, light
+and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run, nor a
+real phone.
+
+## 60. How heavy is it? (`how-heavy.html`)
+
+29 December. Tom: "build the next demo". The passage is §5's "What no range costs" (C5.33). `no-end.html` has the slider
+with no largest amount; this has what that costs.
+
+**What it shows.** A known weight hangs at one end of a beam and a thing at the other. Set the pivot, and the beam tips
+one way or the other. Every weight, from nothing without end, balances somewhere along the beam, so nobody has to say
+beforehand how heavy the thing might be. The pivot goes each time to the middle of what is open, and in about eleven
+looks a barrel is told to a tenth against a brick.
+
+**What goes in.** The thing's weight, which weight is known, and how closely it is to be told.
+
+**What is taken away.** The open end. A scale that goes to 100 kg is halved evenly. For a suitcase it takes 6 looks
+where the brick takes 7. For a barrel it closes in on its own last mark for ever.
+
+**What a bad guess costs.** The fewest looks are where the known weight is as large as the thing, the gold line. Known
+weights far off cost more, too light and too heavy alike, and slowly: told by a car, a paper clip takes 25 looks, and
+told by a brick 16.
+
+**Every case at once.** Every weight from a third of a gram to 300 tonnes by the looks it takes, counted one by one,
+with the formula over them.
+
+**What it does not show.** That the read's law is the cheapest: two others are cheaper at one place or another (§5), and
+cheapness is no reason for it. Nor which weight to take as known. The beam is an aid: that each look brings its side
+only, and that the pivot goes to the read's middle and not the beam's, are put in. A beam that swings freely would say
+more than its side.
+
+**Checked.** In the page's own code, 4,000 weights by every known weight and scale, told to a tenth and a hundredth,
+48,000 cases: the looks are the formula's rounded up, from 0.06 under it to 1.00 over, half a look over on the mean; all
+38,854 told are inside what is left; and all 9,146 past a scale's end are never told. The formula itself is
+`runs/no-range/check.py`'s. Played by itself, once more, dragged, by keys, every button, touch, reduced motion, light
 and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run, nor a
 real phone.
