@@ -1,7 +1,7 @@
 *`plans/tlt-plan.md`, `runs/tlt/` (29 Dec 2026; Tom: "yes, start on the sloping table").* A sloping table by events in
 `pool-engine.js`. When a slip ends and a ball stops is known exactly, K|q| + A·q falling at a steady rate; the way between
 goes by pieces (`one.mjs`: three of four predictions held, the rule for a piece's length killed and replaced). `table.mjs`:
-a level table bit for bit as before, the tick coming to the events as it is made finer, 40 heaps of 40 at rest at the low
+a level table bit for bit as before, the tick coming to the events as it is made finer, 80 heaps of 80 at rest at the low
 cushion, the scale test bit for bit. Put in for heaps on a slope: grips eased, and a rest called after a second without 0.02
 R of motion. Big heaps are slow.
 

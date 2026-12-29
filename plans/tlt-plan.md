@@ -68,7 +68,7 @@ Predictions.
 
 5. **Held.** 265 shots of 265 bit for bit: the 15 reference shots, 150 on scattered balls and 100 breaks.
 6. **Held.** The tick from the events, in the middle of 40 shots, by three seeds: 1.0 to 1.3·10⁻² R; with a tick 2, 4 and 8 times as fine about 6.8, 3.0 and 1.6·10⁻³. It halves as the tick does, toward the events.
-7. **Held**, once four faults it showed had been mended: 40 heaps of 40, on seeds first used after the last change (41 to 48; seeds 31 to 38 the same before them). None frozen, none given to the tick, none past a cushion,
+7. **Held**, once four faults it showed had been mended: 80 heaps of 80, all on seeds first used after the last change (31 to 38, and 41 to 48, which `table.txt` keeps). None frozen, none given to the tick, none past a cushion,
    none in another by more than 10⁻¹⁴ of a width.
 8. **Held.** 15 of 15 bit for bit, on a slope.
 
