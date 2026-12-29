@@ -186,7 +186,12 @@ How much the clock matters shows here, since the air was the last thing left to 
 own reference shots, a massé, potted its ball at 4 steps and at 8, and not at 16 or 4096 (RLE run 3). It went in by the size of
 the step.
 
-Steps are still used for a sloping table, for crowds of more than 40 balls, and for a few games' own rules.
+A ball can also lean on another: with follow, it comes back to the ball it struck in hops that never quite end. There the engine
+lets the two sink into each other by 1 part in 100,000 before it asks again. Until 29 December 2026 it lost track of such a pair, and about 3 breaks
+in 100 froze (TBT).
+
+Steps are still used for a sloping table, for crowds of more than 40 balls, for a few games' own rules, and for the 1 break in a
+thousand where one ball leans on two others for so long that the events run out.
 
 ## 9. An engine that keeps relations only
 
@@ -212,7 +217,7 @@ larger, sent along and speeded up, a scene gives the same state to 2·10⁻¹⁴
 | --- | --- |
 | 13 reference shots that stay on the cloth | 12, to 10⁻¹³ of the table; the break parts |
 | 60 made shots of 7 balls | 60, to 3·10⁻¹² |
-| 302 shots with a ball in the air | 302, to 2·10⁻¹¹ |
+| 302 shots with a ball in the air | 301, to 2·10⁻¹¹; in the other a ball leans on another, a rule only the pool engine has (§8) |
 
 The break parts because it doubles any error many times over: moved by 10⁻¹⁵ of a table the pool engine parts from itself
 as well. The 60 were 59 when first run. The one that parted led to a slip in the pool engine, whose pocket edges were given

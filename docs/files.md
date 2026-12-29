@@ -1,7 +1,8 @@
 *`plans/tbt-plan.md`, `runs/tbt/` (29 Dec 2026; Tom: "yes, look into three balls touching at once").* Contacts at one moment,
 taken in turn (the engine), at once (Smith and others 2012) and by springs: in turn a tight rack's outcome hangs on how the
 balls are listed; what has to be put in is how the stuff gives, a power with no size. Six of seven predictions held. Found on the
-way: 10 of 352 breaks of the page's own rack freeze, two grazing balls asked about for ever; the cure tried in a copy.
+way: 10 of 352 breaks of the page's own rack freeze, two grazing balls asked about for ever, or one ball
+leaning on another and lost track of. Put right the same day ("yes, put the freeze fix in both"; `freeze.mjs`): 0 of 5,000.
 
 *`plans/rle-search.md` (29 Dec 2026; Tom: "yes, search for earlier relations-only engines").* Whether RLE's engine has been
 written before: the idea is old (Lagrange 1772, Heggie 1974, Barbour 2003) and has been computed for three points (Anderson

@@ -33,6 +33,8 @@ const RATIO = {
     // a ball this far past a cushion's line, in R, is off the table at any height: no pocket reaches so far (one flown low over
     // a pocket's mouth, under the nose's height, was neither potted nor off, and rolled on outside; 29 Dec 2026)
     gone: 3,
+    // two balls leaning on each other (TBT): a meeting slower than press waits until they have sunk by sink, a share of the distance between them
+    press: 1e-2 / V0, sink: 1e-5,
     // Han's cushion (2005, as pooltool 0.6.0 carries it): restitution and friction, pure numbers
     eRail: 0.85, muRail: 0.2,
     // squirt (Alciatore TP A-31): the ball's mass over the cue's end mass
@@ -47,7 +49,7 @@ const RATIO = {
     // `blastFlow` of the ring's speed (2/(γ + 1), γ = 1.4), no ball pushed faster than `blastMax` √(GR); the ring stops past `blastEnd` R
     breakV: 2.2, minFrag: 0.22, splitV: 0.35, blastA: 4, blastFlow: 0.833, blastMax: 7, blastEnd: 14,
 };
-let R, G, R_TIP, LX, LZ, FRAME, SUB, MU, MU_S, MU_SP, E_BALL, E_TABLE, MU_TIP, CUSH_H, EPS, BOUNCE, HEAD, E_RAIL, MU_RAIL, POCK;
+let R, G, R_TIP, LX, LZ, FRAME, SUB, MU, MU_S, MU_SP, E_BALL, E_TABLE, MU_TIP, CUSH_H, EPS, PRESS, BOUNCE, HEAD, E_RAIL, MU_RAIL, POCK;
 let ABS_SLIP = false;   // X1b: the slip threshold left an absolute amount (10⁻¹² units a second), for the scale test only
 let SLOPE = [0, 0];     // the cloth's slope, a share in x and z (PEX 4): downhill pull on a ball's centre G·σ
 const gripOf = slide => RATIO.gripA + RATIO.gripB * Math.exp(-RATIO.gripC * slide / Math.sqrt(G * R));
@@ -87,7 +89,7 @@ function setTop(Rv, Gv) {
     FRAME = RATIO.frame * T; SUB = RATIO.sub;
     MU = RATIO.roll * G; MU_S = RATIO.slide * G; MU_SP = RATIO.spin * G;
     E_BALL = RATIO.eBall; E_TABLE = RATIO.eTable; MU_TIP = RATIO.muTip; E_RAIL = RATIO.eRail; MU_RAIL = RATIO.muRail;
-    EPS = RATIO.eps * V; BOUNCE = RATIO.bounce * V; HEAD = [-LX / 4, 0]; POCK = RATIO.pock * R;
+    EPS = RATIO.eps * V; PRESS = RATIO.press * V; BOUNCE = RATIO.bounce * V; HEAD = [-LX / 4, 0]; POCK = RATIO.pock * R;
     buildTable();
 }
 function buildTable() {
@@ -506,6 +508,7 @@ const dirOf = a => { if (Array.isArray(a)) { const l = Math.sqrt(a[0] * a[0] + a
 // the quartic |P + Q·t + A·t²|² − ρ², lowest power first
 const quart = (P, Q, A, rho) => [P[0] * P[0] + P[1] * P[1] - rho * rho, 2 * (P[0] * Q[0] + P[1] * Q[1]), Q[0] * Q[0] + Q[1] * Q[1] + 2 * (P[0] * A[0] + P[1] * A[1]),
     2 * (Q[0] * A[0] + Q[1] * A[1]), A[0] * A[0] + A[1] * A[1]];
+const EV_MAX = 40000;   // a shot not at rest by then (one ball leaning on two or more, 1 break in some thousands) is played by the tick instead, which cannot stall (TBT)
 function simulateEvents(B0, ang, power, w, vy) {
     const B = B0.map(b => ({ y: 0, vy: 0, wx: 0, wy: 0, wz: 0, ...b })), n = B.length, cue = B.find(b => b.cue && !b.sunk);
     if (!cue) return null;
@@ -530,7 +533,7 @@ function simulateEvents(B0, ang, power, w, vy) {
     const fixLog = c0 => { for (let k = c0; k < contacts.length; k++) { const c = contacts[k]; if (!c.A) continue; c.va = [c.A.vx, c.A.vz]; c.vb = [c.Bb.vx, c.Bb.vz]; delete c.A; delete c.Bb; } };
     const onSink = (b, k) => sunk.push({ n: b.n, pocket: k, t });
     const onRail = b => { cushions.push({ n: b.n, t, w: Math.hypot(b.vx, b.vz) }); if (b.cue && !first) rails++; };
-    while (t < tEnd && events < 200000) {
+    while (t < tEnd && events < EV_MAX) {
         const M = B.map(motionOf);
         let Tm = Infinity; for (const m of M) if (m.ph !== 'none') Tm = Math.min(Tm, m.T);
         if (!isFinite(Tm)) break;
@@ -547,7 +550,18 @@ function simulateEvents(B0, ang, power, w, vy) {
                 if (Math.hypot(P[0], P[1]) - rr > Math.hypot(Q[0], Q[1]) * tm + Math.hypot(A2[0], A2[1]) * tm * tm + 1e-9 * R) continue;
                 const poly = quart(P, Q, A2, rr);
                 if (air || mc.ph === 'air') { const y0 = c.y - b.y, y1 = c.vy - b.vy, y2 = (air ? G / 2 : 0) - (mc.ph === 'air' ? G / 2 : 0); poly[0] += y0 * y0; poly[1] += 2 * y0 * y1; poly[2] += y1 * y1 + 2 * y0 * y2; poly[3] += 2 * y1 * y2; poly[4] += y2 * y2; }   // the height in the distance
-                if (poly[0] <= 1e-12 * rr * rr) { if (poly[1] < 0) consider(0, { k: 'ball', i, j }); continue; }
+                // TOUCHING (29 Dec 2026, Tom: "yes, put the freeze fix in both"; TBT): the shot froze on 10 of 352 breaks. Two balls grazing
+                // could close by rounding alone, 1e-19, a push too small to change either, and were asked again at the same moment to the end
+                // of the events: closing is faster than EPS. And a ball with follow leans on the one it struck, in hops that shrink past
+                // rounding; the pair was not asked again until something else happened, sank into each other by 0.3% of a ball and jammed
+                // their neighbours: it is asked when it comes back faster than PRESS, or else when it has sunk by SINK
+                if (poly[0] <= 1e-12 * rr * rr) {
+                    if (poly[1] < -2 * EPS * rr) { consider(0, { k: 'ball', i, j }); continue; }
+                    const down = c => rootsIn(c, 0, tm, TU).find(r => pev(pder(c), r) < 0), back = down(poly);
+                    const r = back !== undefined && pev(pder(poly), back) < -2 * PRESS * rr ? back : down([poly[0] + 2 * RATIO.sink * rr * rr, ...poly.slice(1)]);
+                    if (r !== undefined) consider(r, { k: 'ball', i, j });
+                    continue;
+                }
                 for (const r of rootsIn(poly, 0, tm, TU)) if (pev(pder(poly), r) < 0) { consider(r, { k: 'ball', i, j }); break; }
             }
             if (!mv) continue;
@@ -623,7 +637,7 @@ function simulateEvents(B0, ang, power, w, vy) {
     }
     const Mf = B.map(motionOf);
     while (frames.length < 2 || (nextF <= t + TOL && frames.length < 2701)) { snapAt(Mf.map(() => ({ ph: 'still' })), 0); nextF += FRAME; }
-    return { frames, heights, contacts, sunk, cushions, first, final: B, events };
+    return { frames, heights, contacts, sunk, cushions, first, final: B, events, spent: events >= EV_MAX };
 }
 /* ══ A CROWD ON EVENTS (12 Dec 2026, FLY; Tom: "let's continue to improve the shv game engine", after EVD put EOS's dense fluid on
    exact events with a scheduler of the run's own). `simulateEvents` holds at most CROWD_N balls and asks every pair at every event,
@@ -724,7 +738,7 @@ function firstStop(balls, c, a) {   // (the balls passed in: games keeps a table
 
 // ══ the whole shot, ahead of time: every frame, every contact, every pot, to rest ══
 function simulate(B0, ang, power, w, vy) {   // w: the white's spin from the strike (none: pushed without spin); vy: its leap
-    if (EVENTS && eventsFit(B0)) return simulateEvents(B0, ang, power, w, vy);
+    if (EVENTS && eventsFit(B0)) { const s = simulateEvents(B0, ang, power, w, vy); if (!s || !s.spent) return s; }
     const B = B0.map(b => ({ y: 0, vy: 0, wx: 0, wy: 0, wz: 0, ...b })), n = B.length, cue = B.find(b => b.cue && !b.sunk);
     if (!cue) return null;
     { const u = dirOf(ang); cue.vx = power * u[0]; cue.vz = power * u[1]; }
