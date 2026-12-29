@@ -2892,6 +2892,9 @@ says it has failed on one made system, the q-state clock model (NFC run 4), wher
 continuous goes as one over the noise and the hypothesis gives 3 to 6 times too few; a simulation, a handed count, no
 measured system tried. C4.47's claim says the same and stays open; the state page notes it. No ruling, no R number.*
 
+*29 December 2026, the same day: `same-tap.html` for §5's "A turn gone through again", C5.23 (Tom, after the leaning
+stack: "proceed"). The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

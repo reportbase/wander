@@ -3710,7 +3710,8 @@ record tells and which is declared (R1788), and the waits. With sharp reads the 
 nothing, so these are reads that stand alone, and they go deep since each waits longer than the last. The photon sent
 again and again through one plate is the case measured (§15, HND), though its one answer is not a sharp read, and there
 the digits kept do move its homes. A place that is only held has nothing that goes through a turn again, and for it the
-handover stays put in. A thing doubled at every cycle is §15a's ("The stretch in the world").
+handover stays put in. A thing doubled at every cycle is §15a's ("The stretch in the world"). *The same tap again*
+(`same-tap.html`) shows it, and what goes when the start, the likeness or the waits are taken away.
 
 *What a kept place saves.* After j goes a read has 2Kj edges right round, so reads with homes set beforehand, each from
 a fresh start, tell at most as many parts as 2K times all their goes together. At K = 2, sixteen reads of one go each
@@ -8157,13 +8158,13 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `apex.html` and `enlarged.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html`,
 `up-and-down.html` and `places-for-three.html` for §2; `compare.html` and `tipping.html` for §4 and §5a;
 `two-heaters.html` for §4; `join.html`, `sieve.html`, `reels.html`, `which-way-round.html` and `train-stops.html`,
-`two-trains.html`, `push-by-push.html`, `bakers-fold.html` and `how-heavy.html` for §5; `any-centre.html`,
-`lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a; `wedges-round.html` for §6a;
-`tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`,
-`globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`,
-`two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`, `breaks-in-half.html`,
-`folded-card.html`, `on-a-hilltop.html`, `leaf-stream.html`, `marble-elastic.html`, `leaning-stack.html` and
-`in-step.html` for §15a; `two-dials.html` for §15b.
+`two-trains.html`, `push-by-push.html`, `bakers-fold.html`, `how-heavy.html` and `same-tap.html` for §5;
+`any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
+`wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`,
+`arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`,
+`tune-by-order.html`, `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`,
+`breaks-in-half.html`, `folded-card.html`, `on-a-hilltop.html`, `leaf-stream.html`, `marble-elastic.html`,
+`leaning-stack.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
