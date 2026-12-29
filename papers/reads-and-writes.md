@@ -7278,6 +7278,8 @@ the steps their cracks went in by (Goehring and Morris 2008, the abstract), but 
 width that follows a step asks for little, since a stroke leaves a mark as long as itself where the stuff has no size of
 its own near that length. The loop is the hard part, as in "A size from the thing". And sand stops at its grain. It
 rests on eight searches, with one paper read and two read in part (`runs/step-wide/check.py`; `plans/step-wide.md`).
+*Ripples in sand* (`sand-ripples.html`) shows the hollows cut in two and joined, and what is missing: whose the stroke
+is.
 
 **Marks of its own making** (R1858). The ripples have a width that follows a step, and the step is not home's. Say
 home's own move makes the places, as each break does in the layer. It goes from one place to the next and leaves a
@@ -8164,7 +8166,7 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`,
 `tune-by-order.html`, `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`,
 `breaks-in-half.html`, `folded-card.html`, `on-a-hilltop.html`, `leaf-stream.html`, `marble-elastic.html`,
-`leaning-stack.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
+`sand-ripples.html`, `leaning-stack.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

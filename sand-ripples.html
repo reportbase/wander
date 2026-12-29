@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ripples in sand</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 15a, "Ripples under a wave",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --water: #a9cdea; --sand: #d9bd85; --stroke: #2f7fc1;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --water: #23425c; --sand: #8d7648; --stroke: #5fa8e0; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --water: #23425c; --sand: #8d7648; --stroke: #5fa8e0; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#scene, #every { touch-action: pan-y; cursor: ew-resize; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.seg button:disabled { opacity: .4; cursor: default; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 12px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Ripples in sand</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegA">The water's stroke</span><div class="seg" id="segA" role="group" aria-labelledby="lsegA"><button type="button" data-v="0.5">Half as long</button><button type="button" data-v="2">Twice as long</button></div></div>
+      <div class="ctl"><span id="lsegS">Set by</span><div class="seg" id="segS" role="group" aria-labelledby="lsegS"><button type="button" data-v="wave">The wave</button><button type="button" data-v="home">The hollow with the shell</button></div></div>
+      <div class="ctl"><span id="lsegW">The hollows</span><div class="seg" id="segW" role="group" aria-labelledby="lsegW"><button type="button" data-v="1">Follow the stroke</button><button type="button" data-v="0">Always as wide</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="scene" viewBox="0 0 720 320" role="group" tabindex="0" aria-label="Sand under a wave, in ripples, with a shell lying on it. The upper bar is how far the water goes at a stroke, and the bar under it how wide a hollow is. Drag the round handle, or press up and down, for the stroke; drag the shell, or press left and right, to move it. The hollow the shell is in is green."></svg></div>
+  <div class="duo">
+  <div class="figure"><svg id="every" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="Every stroke, across, and every width of a hollow, up, by doublings. The green band is where the sand holds its width. The dot is the sand now. Press or drag across for another stroke."></svg></div>
+  <div class="figure"><svg id="past" viewBox="0 0 360 360" role="img" aria-label="Stroke after stroke, downward: the hollow the shell was in, in green, and the shell, a black line. Where the hollow sets the next stroke, home is the black mark."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // RIPPLES IN SAND (29 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 68).
+  // The paper's section 15a, "Ripples under a wave" (C5.44, R1855); runs/step-wide/check.py.
+  //
+  // Under a wave the water at the bottom goes to and fro, and the hollows in the sand are a fixed part of its stroke
+  // wide. They hold while they are 0.565 to 0.725 of it, and past either end some are made or lost, a new width being
+  // 0.625 of it (Andersen and others 2002, one sand). So a width follows a step. But the step is the wave's: which hollow
+  // a shell lies in changes nothing about the next stroke. The other setting makes the step home's: the hollow the shell
+  // is in is kept, home goes to its middle, and the next stroke is as long as that step. No sand does that. Last, the
+  // sand's own part can be taken away, and the hollows then stay as wide as they were, whatever the stroke.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, still = calm || q.get('go') === '0', LO = .565, NEW = .625, HI = .725, L = 40, R = 680, GRAIN = 5, MIN = 24, MAX = 420, ROWS = 14, BEAT = 1.7, FIX = 125;
+  const state = { home: q.get('stroke') === 'home', follows: q.get('width') !== 'same', a: clamp(+q.get('a') || 200, MIN, MAX), w: FIX, c: 360, shell: clamp(+q.get('shell') || 447, L, R), past: [], reads: 0 };
+  const bed = new Float64Array(361), goal = x => { const s = state; return Math.min(.17 * s.w, 58) * (1 - Math.abs(Math.sin(Math.PI * (x - s.c) / s.w))); };
+  const settle = k => { for (let i = 0; i < 361; i++) bed[i] += (goal(i * 2) - bed[i]) * k; }, fits = (w, a) => w >= LO * a - 1e-9 && w <= HI * a + 1e-9;
+  // the hollow a place is in: its ends and its middle
+  const hollow = x => { const i = Math.floor((x - state.c) / state.w), lo = state.c + i * state.w; return [lo, lo + state.w]; };
+  // the wave's stroke set anew: the sand keeps its width inside the band, and past it makes or loses ripples, cutting
+  // each hollow in two or three, or joining them, where that will do
+  function wave(a) { const s = state; s.a = clamp(a, MIN, MAX); if (s.home || !s.follows || fits(s.w, s.a)) return; const c = Math.round((360 - s.c) / s.w) * s.w + s.c; s.c = c; for (const m of [2, 3]) { if (fits(s.w / m, s.a)) { s.w /= m; return; } if (fits(s.w * m, s.a)) { s.w *= m; return; } } s.w = NEW * s.a; }
+  // one read: the hollow the shell is in. With the stroke home's own, home goes to its middle, and that step is the next stroke
+  function read() {
+    const s = state, [lo, hi] = hollow(s.shell); s.past.push({ lo, hi, shell: s.shell, home: s.home ? s.c : null }); if (s.past.length > ROWS) s.past.shift(); s.reads++;
+    if (s.home) { const to = (lo + hi) / 2; s.a = Math.abs(to - s.c); s.c = to; if (s.follows && !fits(s.w, s.a)) s.w = Math.max(GRAIN, NEW * s.a); }
+  }
+  const hash = n => { const v = Math.sin(n * 12.9898) * 43758.5453; return v - Math.floor(v); }, specks = Array.from({ length: 48 }, (_, i) => [(i + hash(i + 1)) / 48 * 800, 84 + hash(i + 71) * 112]);
+  let clock = 0;
+  function scene() {
+    const s = state, off = Math.sin(clock / BEAT * 2 * Math.PI) * s.a / 2, [lo, hi] = hollow(s.shell), y = x => 256 - bed[clamp(Math.round(x / 2), 0, 360)], tone = fits(s.w, s.a) ? 'over' : 'off'; let t = '';
+    t += `<rect x="0" y="66" width="720" height="254" fill="${css('water')}"/>`; for (const [x, v] of specks) t += `<circle cx="${f(((x + off + 1600) % 800) - 40)}" cy="${f(v)}" r="2" fill="${css('panel')}" opacity=".8"/>`;
+    let d = `M0,320V${f(256 - bed[0])}`; for (let i = 1; i < 361; i++) d += `L${i * 2},${f(256 - bed[i])}`; t += `<path d="${d}V320Z" fill="${css('sand')}"/>`;
+    let g = `M${f(clamp(lo, 0, 720))},320`; const a = clamp(lo, 0, 720), b = clamp(hi, 0, 720); for (let k = 0; k <= 30; k++) { const x = a + (b - a) * k / 30; g += `L${f(x)},${f(y(x))}`; } t += `<path d="${g}V320Z" fill="${css('over')}"/>`;
+    if (s.home) t += `<path d="M${f(s.c)},${f(y(s.c) - 6)}l-7,-14h14z" fill="${css('fg')}"/>`;
+    const sy = y(s.shell); t += `<path d="M${f(s.shell - 13)},${f(sy - 1)}a13,13 0 0 1 26,0z" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2.5"/><path d="M${f(s.shell)},${f(sy - 13)}V${f(sy - 2)}M${f(s.shell - 6.5)},${f(sy - 11)}L${f(s.shell - 3)},${f(sy - 2)}M${f(s.shell + 6.5)},${f(sy - 11)}L${f(s.shell + 3)},${f(sy - 2)}" stroke="${css('fg')}" stroke-width="1.6"/>`;
+    // the stroke, with the part of it a hollow may be as wide as, and under it the hollow's width
+    t += `<rect x="${L}" y="14" width="${f(s.a)}" height="14" rx="3" fill="${css('stroke')}"/><rect x="${f(L + LO * s.a)}" y="14" width="${f((HI - LO) * s.a)}" height="32" fill="${css('fg')}" opacity=".2"/><rect x="${L}" y="32" width="${f(s.w)}" height="14" rx="3" fill="${css(tone)}"/>`;
+    if (!s.home) t += `<circle cx="${f(L + s.a)}" cy="21" r="11" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="3"/>`; $('scene').innerHTML = t;
+  }
+  // every stroke across and every width up, by doublings: the band, and where the sand is
+  const X = v => 20 + (Math.log2(clamp(v, 2, 512)) - 1) / 8 * 320, Y = v => 340 - (Math.log2(clamp(v, 2, 512)) - 1) / 8 * 320;
+  function every() {
+    const s = state; let t = ''; for (let k = 1; k <= 9; k++) t += `<path d="M${X(2 ** k)},20V340M20,${Y(2 ** k)}H340" stroke="${css('faint')}" stroke-width="1.5"/>`;
+    t += `<path d="M${f(X(2 / LO))},${Y(2)}L${f(X(2 / HI))},${Y(2)}L${f(X(512))},${f(Y(512 * HI))}V${f(Y(512 * LO))}Z" fill="${css('over')}" opacity=".45"/>`;
+    if (!s.follows) t += `<path d="M20,${f(Y(s.w))}H340" stroke="${css('off')}" stroke-width="4"/><path d="M${f(X(s.w / HI))},${f(Y(s.w))}H${f(X(s.w / LO))}" stroke="${css('over')}" stroke-width="6"/>`;
+    $('every').innerHTML = t + `<circle cx="${f(X(s.a))}" cy="${f(Y(s.w))}" r="9" fill="${css(fits(s.w, s.a) ? 'fg' : 'off')}" stroke="${css('panel')}" stroke-width="2.5"/>`;
+  }
+  // read after read, downward: the hollow the shell was in, the shell, and home where there is one
+  function past() { const s = state, h = 320 / ROWS, x = v => 20 + (clamp(v, 0, 720)) / 720 * 320; let t = ''; for (let i = 0; i < ROWS; i++) { const p = s.past[i], y = 20 + i * h; t += `<rect x="20" y="${f(y)}" width="320" height="${f(h - 4)}" rx="3" fill="${css('faint')}"/>`; if (!p) continue; const w = Math.max(x(p.hi) - x(p.lo), 2.5); t += `<rect x="${f((x(p.lo) + x(p.hi) - w) / 2)}" y="${f(y)}" width="${f(w)}" height="${f(h - 4)}" fill="${css('over')}"/><path d="M${f(x(p.shell))},${f(y - 1)}v${f(h - 2)}" stroke="${css('fg')}" stroke-width="2"/>`; if (p.home !== null) t += `<path d="M${f(x(p.home))},${f(y + h - 6)}l-5,-9h10z" fill="${css('fg')}"/>`; } $('past').innerHTML = t; }
+  function buttons() { for (const [id, v] of [['segS', state.home ? 'home' : 'wave'], ['segW', state.follows ? '1' : '0']]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); for (const b of $('segA').children) b.disabled = state.home; }
+  function draw() { scene(); every(); past(); buttons(); }
+  function start() { const s = state; s.past = []; s.reads = 0; clock = 0; if (s.home || !s.follows) s.w = FIX; s.c = 360; if (s.home) { s.a = 200; } else if (s.follows) { s.w = FIX; wave(s.a); } if (still) { for (let i = 0; i < 10; i++) read(); settle(1); } draw(); }
+  let raf = 0, was = 0;
+  function tick(t) { const dt = clamp(t - was, 0, 60) / 1000, k = Math.floor(clock / BEAT); was = t; clock += dt; if (Math.floor(clock / BEAT) !== k) { read(); past(); every(); } settle(1 - Math.exp(-dt * 3.2)); scene(); raf = requestAnimationFrame(tick); }
+  $('segS').addEventListener('click', v => { const b = v.target.closest('button'); if (b) { state.home = b.dataset.v === 'home'; if (!state.home) state.a = 200; start(); } });
+  $('segW').addEventListener('click', v => { const b = v.target.closest('button'); if (b) { state.follows = b.dataset.v === '1'; start(); } });
+  const set = a => { wave(a); if (still) settle(1); draw(); }, lay = x => { state.shell = clamp(x, L, R); if (still) { read(); settle(1); } draw(); };
+  $('segA').addEventListener('click', v => { const b = v.target.closest('button'); if (b && !b.disabled) set(state.a * +b.dataset.v); });
+  let grab = null; const el = $('scene'), at = v => { const b = el.getBoundingClientRect(); return [(v.clientX - b.left) / b.width * 720, (v.clientY - b.top) / b.height * 320]; };
+  el.addEventListener('pointerdown', v => { const [x, y] = at(v); grab = y < 62 ? (state.home ? null : 'a') : 'shell'; if (!grab) return; try { el.setPointerCapture(v.pointerId); } catch (_) { } grab === 'a' ? set(x - L) : lay(x); });
+  el.addEventListener('pointermove', v => { if (grab) { const [x] = at(v); grab === 'a' ? set(x - L) : lay(x); } }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { grab = null; });
+  el.addEventListener('keydown', v => { const d = { ArrowRight: 1, ArrowLeft: -1 }[v.key], u = { ArrowUp: 1.06, ArrowDown: 1 / 1.06 }[v.key]; if (d) { v.preventDefault(); lay(state.shell + d * 8); } else if (u && !state.home) { v.preventDefault(); set(state.a * u); } });
+  let on = false; const ev = $('every'), pick = v => { const b = ev.getBoundingClientRect(); set(2 ** (1 + ((v.clientX - b.left) / b.width * 360 - 20) / 40)); }; ev.addEventListener('pointerdown', v => { if (state.home) return; on = true; try { ev.setPointerCapture(v.pointerId); } catch (_) { } pick(v); }); ev.addEventListener('pointermove', v => { if (on) pick(v); }); for (const n of ['pointerup', 'pointercancel']) ev.addEventListener(n, () => { on = false; });
+  window.__sand = { state, read, wave, start, draw, fits, LO, NEW, HI, GRAIN };
+  settle(1); start(); settle(1); draw(); if (!still) { was = performance.now(); raf = requestAnimationFrame(tick); }
+})();
+</script>
+</body>
+</html>

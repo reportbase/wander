@@ -2895,6 +2895,9 @@ measured system tried. C4.47's claim says the same and stays open; the state pag
 *29 December 2026, the same day: `same-tap.html` for §5's "A turn gone through again", C5.23 (Tom, after the leaning
 stack: "proceed"). The passage names the page. No ruling is made and no claim is changed.*
 
+*29 December 2026, the same day: `sand-ripples.html` for §15a's "Ripples under a wave", C5.44 (Tom: "build the next
+demo"). The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

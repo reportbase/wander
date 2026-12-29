@@ -990,6 +990,14 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`sand-ripples.html`, ripples in sand (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section 68;
+§15a's "Ripples under a wave" (C5.44, R1855). Sand under a wave, its hollows as wide as a fixed part of the water's
+stroke, with a shell on it. The stroke is the wave's, or is home's last step, home going to the middle of the hollow the
+shell is in; and the hollows follow the stroke or stay as wide. The scene; every stroke against every width, by
+doublings, with the band the sand holds in; and stroke after stroke, the shell's hollow. `?a=` the stroke, 24 to 420;
+`?shell=` 40 to 680; `?stroke=home`; `?width=same`; `?go=0`. `window.__sand` (`state`, `read`, `wave`, `start`, `draw`,
+`fits`, `LO`, `NEW`, `HI`, `GRAIN`). `runs/step-wide/check.py` is the paper's own run. No text on it.
+
 *`same-tap.html`, the same tap again (29 Dec 2026, Tom, after the leaning stack: "proceed").* `plans/claim-demos.md`,
 section 67; §5's "A turn gone through again" (C5.23, R1832). A wheel turned by the same tap, looked at from the start
 again after 1, K, K² … taps, each look keeping only which of 2K parts of the rim its mark is in. The wheel with the
