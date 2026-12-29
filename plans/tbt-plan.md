@@ -169,3 +169,59 @@ while two balls stay together, which neither engine has.
 **Not settled.** It is right about the list, not about the world: run 1 found this rule 0.07 of the white's speed from springs of Hertz's power,
 and the two springs 0.15 from each other. How balls give is still to be put in. And a cushion met at the same moment as a
 ball is still taken after it.
+
+# Run 3: contacts that last, in the relations engine
+
+*29 December 2026, on Tom's "yes, try contacts that last". The pool engine is left as it is.*
+
+**The rule, `c.last` in `runs/rle/relations.mjs`, off unless asked for.** It goes with run 2's.
+
+- A meeting slower than `press` gives nothing back, and the balls stay together. All the touching pairs are then settled as one.
+- While they stay together each pair has a steady push, never a pull, just large enough that the two do not come closer. Where a pair
+  would part by itself its push is nothing and it is let go. All the pushes of a moment are found together. This is the
+  classical way with touching bodies (Moreau; Baraff 1994), not ours.
+- A ball that slides takes the whole of a push, a rolling one 5/7 of it, the cloth holding the rest; one at rest does not stir under less
+  than its rolling drag. The two faces grip as in a meeting.
+- A held ball's path has no quartic, so while any pair is held the shot goes by short pieces of time, `c.last` of the thing's own
+  pace each, and the held are put back to touching after each. Everything else is still found at its moment. **This is a step put
+  in**, where the rest of the engine has none.
+
+**Predictions, before the rule was written.**
+
+1. Of the 8 breaks of run 2 that did not end, at least 7 come to rest within 40,000 steps.
+2. Of 300 breaks of the page's own rack all do.
+3. The list stays gone: the tight rack, 3.25° off and dead straight, has the same pots under all 20 listings, and dead straight it keeps its mirror
+   to rest to 0.01 R.
+4. Of the 302 shots in the air at least 290 are as they were, to 10⁻⁶ of the table.
+5. It is what the hops come to. The white with follow into two that touch, and into a line of two: at rest no ball is more than 0.05 R from where the
+   hops leave it (run 2's rule), and pieces half as long, or `press` a tenth, move it by less than 0.01 R.
+6. No held pair is ever nearer or farther than touching by more than 10⁻⁵ of the way between them.
+
+Killed where a number falls outside. Script `runs/tbt/lasting.mjs`, output beside it.
+
+## Results of run 3, the same day
+
+Output `runs/tbt/lasting.txt`.
+
+| | Said | Found | |
+| --- | --- | --- | --- |
+| 1 | at least 7 of the 8 breaks that did not end come to rest | all 8, in 214 to 2,804 steps | held |
+| 2 | all of 300 ordinary breaks | all of 4,500, none in more than 3,280 steps; a pair is held at some time in 2,081 of them | held |
+| 3 | no listing matters, and the mirror is kept | other pots in 0 of 20, both ways; the mirror to 5·10⁻¹⁴ R | held |
+| 4 | at least 290 of 302 shots in the air as they were | 301; in the other a ball moves by 2·10⁻⁴ R | held |
+| 5 | within 0.05 R of where the hops leave them; pieces half as long or `press` a tenth move it less than 0.01 R | into a line of two the hops had not come to rest after 200,000 steps, so there was nothing to be near: 12 R from where they were stopped; pieces half as long, 0.001 R; `press` a tenth, 0.004 R. Into two that touch no pair is ever held | first part **killed**, second held |
+| 6 | no held pair off touching by more than 10⁻⁵ | 1.0002·10⁻⁵ at most, `sink` itself and a little over: a pair that had sunk so far before it was held | **killed**, by a hair |
+
+**What it comes to.** The fault that was left is gone from the relations engine: where a ball leans, or is held between two others, the shot goes
+on and comes to rest, with no list, and nothing handed to a tick. With `press` a tenth the balls hop ten times nearer to rest before they are held,
+and the end is the same to 0.004 R, which is what stands in for the comparison with the hops.
+
+**What it cost.** The pieces are a step, 0.02 of the thing's own pace, √(R/G); it has no size, and is there only while a pair is held. About
+half of ordinary breaks have a held pair at some time.
+
+**Three loops met on the way, each put right after the predictions.** All were rounding: a held ball going to and fro between sliding and
+rolling; a pair asked for again at a closing of 10⁻¹⁹; and a ball at rest but for 10⁻¹⁸. Before the last, 23 of the 4,500 did not end. The
+cures are thresholds taken as shares of `press` and of a piece, no new numbers beside them but a millionth and a thousandth.
+
+**Left out.** A ball pressed against a cushion still hops there. A rolling ball under a push is taken to go on rolling, though a hard enough push would
+make it slide. No push is held in the air. None of it is against anything measured.
