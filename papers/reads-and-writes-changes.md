@@ -2820,6 +2820,12 @@ the other way for wide moves with all of it taken. "A ridge", C5.29: how often t
 top or farther off, and knocked (`runs/ridge/miss.py`); and that nothing in the place kept says whether it is the right
 one. Essay 73 goes on from the last. No ruling is made.*
 
+*29 December 2026, the same day: §11's "The Tangent Bridge" cites draw's `tb_algebra.md` and `tb_spectral.md`, and no
+longer `tb_classical.md`, the theorem's earlier presentation, all of which `tb_algebra.md` carries (Tom, of draw's papers:
+"yes, archive tb_classical and fix the other papers"). Draw's papers had called the halving by two forced; it comes with
+a first cut at the corner and any other factor tiles from a cut of its own, as R1803 has it for K, and essay 34 says so.
+No ruling is made, and no claim or number is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
