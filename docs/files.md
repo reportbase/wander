@@ -764,7 +764,9 @@ it tests the hypothesis's number, never that physical space finds K. Run 1 (the 
 no candidate met all four criteria, none with a measured spread of the direction at the washing out (YMnO₃'s places wash
 out only at T_C, its spread inferred from fits; monolayer NiPS₃'s two heats measured by transport, 124 K and 60 K, with
 no spread); nothing scored; Gao et al.'s polarimetry, the one lead left, given by Tom the same day: its two heats
-measured (141 K and 120 K), no spread of the direction, so the lead is closed.
+measured (141 K and 120 K), no spread of the direction, so the lead is closed. A second search the same day (Tom:
+"search further"), for units seen one by one and for other q ≥ 5 compounds, found none either: ions in a flat trap only
+proposed, imaged nanomagnets two- or four-fold, CoCl₂ in graphite and BaNi₂V₂O₈ with no measured spread.
 
 *`plans/nfc-plan.md`, the noise hypothesis against the clock model (29 Dec 2026; Tom: "plan the C4.47 test").* The first
 plan that could fail C4.47 as R1945 says it: the q-state clock model, whose q even places wash out under heat at about q
@@ -1648,6 +1650,10 @@ paper, and the two lists put together. Forty-four repairs, made the same day, mo
 thing or without the condition it holds under (KAL's slots, Mercator's formula, the least error along a link, what a
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
+
+*The physics paper read cold, nine faults put right (29 Dec 2026, Tom: "yes, make the nine fixes to the physics
+paper").* The abstract and §2 explain their words, §9 is "Ratios and slots, on data and in integers", §13.4 says when the
+vantages have to agree.
 
 *The physics paper's §2 shortened (29 Dec 2026, Tom: "yes").* The geometry in brief keeps the formulas and results the
 later sections use, and points to *Reads and Writes* for the rest.
