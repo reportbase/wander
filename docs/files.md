@@ -1613,6 +1613,9 @@ thing or without the condition it holds under (KAL's slots, Mercator's formula, 
 second vantage gives), and two points for Tom, ruled as R1889 and R1890 (Tom: "yes"): the picked point is the nexus and
 the density map is centred at home, and a link walked back has its pair turned over and its one slope's sign changed.*
 
+*The physics paper's §13 tidied (29 Dec 2026, Tom: "yes").* The address and star-cluster runs (PBY, PIW, XMT, ENS, PLM, BLC, HYC,
+CPV) moved from §13.1 to a new §9.5, the one-bit loop told once in §9.4, and quoted messages out of §13.3 and §13.4.
+
 *`plans/cauchy-searches.md` (29 Dec 2026, Tom, asked whether to fix the wording and move the searches: "yes").* The five
 searches of 10 and 11 December that stood in *Reads and Writes in Physics* §13.4, word for word, with the references only
 they used; the paper keeps what they found and did not find. In the same pass seven faults of wording against later rulings

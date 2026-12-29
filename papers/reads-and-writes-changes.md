@@ -3225,3 +3225,10 @@ relation space is a relation pair's, not two points' (R1954). (4) π comes with 
 home and the paint's threshold, with the noise hypothesis named as one (R1870, R1876, R1945). (7) §10.1 says that the
 pool engine goes by events now. The five searches of §13.4 are in `plans/cauchy-searches.md` word for word, and what
 they found and did not find is told in their place. No figure and no verdict is changed, and no ruling is made.*
+
+*29 December 2026, the same day: §13 tidied (Tom, asked whether to move the star-cluster runs, tell the loop once and
+take the quotes out: "yes"). The runs on addresses and star clusters that stood inside §13.1 are §9.5, their words as
+they were but for the way in. The one-bit loop's results are told in §9.4 and pointed to from §13.2 to §13.4, one
+figure told only in §13.4 now in §9.4. Tom's words quoted in §13.3 and §13.4 are in SPN and are taken out here. §13.5
+has NFC run 4, by which the noise hypothesis failed as said on a simulated clock model. No figure, verdict or ruling
+is changed.*
