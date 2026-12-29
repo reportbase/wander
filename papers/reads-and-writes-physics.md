@@ -2744,18 +2744,20 @@ script counted one transcendental call in 20,000 cycles where none was predicted
 starts, and none is made a cycle. The constant-gain filter, not a filter given its own memory, was the referee. A
 reproduction (adaptive delta modulation, Jayant 1970; continuously variable slope delta modulation; Kesten 1958).
 
-**The fairer race (run 4, `plans/btl4-plan.md`;** *The Unit Rule* §10, item 5). Calibrated on synthetic draws before the
-data. The log filter was given the same gear on its gain (γ₀·2^g, capped at 1), and memoryless reads the gear's state as
-levels (K = 64 and 128), all at the same steady error. Levels bought little slew: ten decades in 218.5 and 200.5 cycles
-on LIGO against the gear's 28 and the plain filter's 139.5. The geared filter crossed five and ten decades in 0.14 to
-0.42 of the plain filter's time, settled faster than the one-bit gearshift in every case (0.50 to 0.94 of its time) and
-overshot 0.57 to 0.91 in ln against the gearshift's 1.09 to 6.16. It was slower to its first arrival in some cases, and
-in one by more than the band of 1.5: five decades on LIGO at m = 4, 49.5 cycles against 27.5 (1.8 times, the kill). With
-half the frames dropped, every register held, the gearshift, the plain filter and K = 128 lost only the frames dropped
-(1.8 to 2.2 times); the geared filter's five-decade first arrival swung (1.1 to 4.4 times; killed). Recovery after a
-jump goes to the write's gear on either route. At equal memory the geared filter recovers better, but it also reads
-more, a float and its logarithm a cycle against one bit: matched in the write, not in the read. A reproduction (adaptive
-gain, Kesten 1958).
+**The fairer race (run 4, `plans/btl4-plan.md`;** *The Unit Rule* §10, item 5). Calibrated on synthetic draws before
+the data. The log filter was given the same gear on its gain (γ₀·2^g, capped at 1), and memoryless reads the gear's
+state as levels (K = 64 and 128), all at the same steady error. Levels bought little slew: ten decades in 218.5 and
+200.5 cycles on LIGO against the gear's 28 and the plain filter's 139.5. The geared filter crossed five and ten
+decades in 0.14 to 0.42 of the plain filter's time, settled faster than the one-bit gearshift in every case (0.50 to
+0.94 of its time) and overshot 0.57 to 0.91 in ln against the gearshift's 1.09 to 6.16. It was slower to its first
+arrival in some cases, and in one by more than the band of 1.5: five decades on LIGO at m = 4, 49.5 cycles against
+27.5 (1.8 times, the kill). With half the frames dropped, every register held, the gearshift, the plain filter and K =
+128 lost only the frames dropped (1.8 to 2.2 times); the geared filter's five-decade first arrival swung (1.1 to 4.4
+times; killed). The plain log filter recovers faster than any finite read whose write keeps no memory, levels
+included: 1.3 to 2 times as fast as the best at K = 16, and 1.1 to 1.6 times K = 64 and 128 (runs 1, 2 and 4).
+Recovery after a jump goes to the write's gear on either route. At equal memory the geared filter recovers better, but
+it also reads more, a float and its logarithm a cycle against one bit: matched in the write, not in the read. A
+reproduction (adaptive gain, Kesten 1958).
 
 **Matched in both halves (run 5, `plans/btl5-plan.md`).** Calibrated on synthetic draws before the data. A geared slot
 reader reads one of K Cauchy slots a cycle and moves the pivot by the slot's mean log-ratio times a gain the same gear
@@ -2771,6 +2773,99 @@ on KiDS the cap took most of the overshoot away and on LIGO none of it. Run 3's 
 And 128 slots, which were to overshoot less than one bit, did so on LIGO and not on KiDS (1.27 against 0.88: killed).
 Recovery after a jump is the write's on either route: its memory, a gear, and the slots it keeps among, whose layout is
 calibrated against the map whatever the paint (R1699, R1700). A reproduction (adaptive gain on a quantized read).
+
+### 9.5 Addresses from K alone, and clusters of stars [data]
+
+Slots laid by the weight from K alone, with no total and no count of what lies out there, are put to work here on
+measured data (§13.1 says why that parts the two vantages). First they give each thing an address. Then a read, a
+write that moves the pivot and a read again are used to find a cluster of stars. Each run is a reproduction.
+
+*Addresses with no data.* (PBY, PIW, XMT) Parallax carried on byte after byte gives every LIGO and KiDS slope its
+exact equal-heat address to 24 bits, in order, and LIGO's slots fill as evenly as chance allows (Miller's shortfall to
+the percent) with every edge fixed from K alone; two streams addressed apart merge by address and are looked up in
+each other exactly, while slot edges taken from one stream's data and sent to the other double the shortfall, the
+data's edges carrying their sample's chance and the stage's none; and on the sky the same index matches Hipparcos-2 to
+Gaia DR3 with the pairs of a k-d tree on the sphere held whole and Gaia's published best neighbour for 99.73%. Each is
+a reproduction (a radix tree on the Cauchy CDF, bucket merging, a gnomonic grid match).
+
+*A stream with no end* (ENS run 3). There the index needs no N: 67 million LIGO slopes, 4.55 hours, fill its 65,536
+slots as evenly as chance allows at every N from a million to the whole, nothing rebuilt, while edges taken from the
+stream's first million level at that sample's chance and end 61 times as uneven. The stream stayed on the stage's
+corner throughout. Read so that it leans from the stage by a known amount (ENS run 4, FDD's ratios of totals, F(d,
+d)), the same stream puts the index's shortfall at the paint's relative entropy to the stage, the model's to 2.5%, at
+every N: the stage's edges beat a sample's below the sample's chance (d = 2, 0.032 bits, 1.28 times) and lose above it
+(d = 6, 0.217 bits, 5.3 times), every address exact. A reproduction (bucket sort with a known distribution; a code
+fitted to the wrong law, Cover and Thomas §5.4).
+
+*A cluster of stars.* The same route finds a physical object (PLM). Each Gaia DR3 star's proper motion near the
+Pleiades, read as a pair, parts as the vantages do: its bearing has no scale, and members share it whatever their
+distance; its speed carries the distance. Read from the field's median, the speed's mode was the cluster's, far out
+where the read is diffuse, and the field crowded in (run 2, killed: purity 65%; run 1, reading about the median
+itself, found no member at all). Moving the pivot to that speed and reading again held the cluster at the corner: 96%
+of Babusiaux et al.'s members at 83% purity, the field stars caught falling from 381 to 63. The members' tangential
+speed came out at 31.90 km/s against 32.02, their speed scaling with their parallax (slope 0.81), the classical
+moving-cluster method reproduced. A read, a write that moves the pivot, and a read again is one cycle, and so a cycle
+comes to hold a thing at its corner.
+
+A second cycle on the same cluster moves the pivot again, to the selection's median parallax, and reads the distance
+as the speed was read (PLM run 4): the cluster held at the corner of its distance, about ±12% kept, no member lost and
+no field star left (63 to none). What remained, 140 stars outside Babusiaux et al.'s list, was put to a second list
+made from DR3 by another method (Hunt and Reffert 2023): it holds 129, mostly at its lower probabilities, and 11 are
+in neither, so 99% of the selection are members by one list or the other. The leftover was where two catalogues' cuts
+disagree, not field the read let in. Two moved pivots, two corners, the motion's and the distance's; a reproduction
+(membership from proper motion and parallax).
+
+*Blind.* Frozen and run blind on two clusters it was never fitted to (BLC), the route found Praesepe unchanged, 99.6%
+of Hunt and Reffert's members at 99.0% purity, and failed on α Persei, near the Galactic plane, where the field fills
+every bearing slot with some 4,300 stars and the cluster adds at most 196: a count of one part is what a crowded field
+wins. Counting a word of two parts instead, the bearing's slot and the speed's together (run 2), the fullest cell is
+the cluster's in all three cones, the field spread in both parts and the cluster compact in both: 94% to 100% of the
+members, 97% to 99% purity, tangential speeds within 0.05 km/s, the rest of the route unchanged. Run 2 was set after
+run 1's look at α Persei, so it is checked, not blind, there. Run blind on four more (run 3), the same route found NGC
+2516 and lost IC 2602, IC 2391 and Coma Berenices, near and poor: the word's mode is a count, and there the field's
+fullest cell outnumbers the cluster's though the cluster's is compact and apart.
+
+Each choice of a place was then made a contrast (R1957), the cell weighed against the ring of cells about it by the
+balance beam's tilt times the root of the load, (n − m)/√(n + m), and each band set about a moved pivot, the corner's
+slots the same width in speed and parallax for every cluster (runs 4 and 5, set after seeing these clusters). Frozen
+so and run on six clusters it had never seen, its prediction written before their stars were fetched (run 6), it found
+the five predicted, Blanco 1, NGC 2547, NGC 3532, M67 and Ruprecht 147, at 94% to 100% recovery and 94% to 100%
+purity, tangential speeds within 0.1 km/s, and lost NGC 6633, whose 2.2 mas/yr lies inside the field's own slow stars,
+as written. In NGC 3532's cone, at b = +1.4°, the parallax's median was the field's and the contrast kept the
+cluster's slot, 2.087 against Hunt and Reffert's 2.088 mas. Ten of thirteen clusters are found by one route with
+nothing set per cluster; the three lost fail at the first read, where the cluster's cell does not stand above the
+field's chance. Hunt and Reffert find clusters by a density contrast too: two routes, one membership; a reproduction.
+
+*Where the route stops.* Six more runs looked for where the route stops (BLC runs 7 to 12, nineteen and then
+thirty-seven clusters, each blind set fetched after its prediction was written). Made a word of three parts, bearing,
+speed and parallax at once, the first read finds clusters but not always the one asked: a richer group in the same
+cone, NGC 2451B over NGC 2451A, M4's stars in HSC 2907's, wins the contrast. Held to the inner half of the cone, it
+keeps the asked cluster's cell or the one beside it in 33 of 37; the four it does not are lost to a stronger group or
+a chance cell in the cone, IC 2391 taking CWNU 1044's first read from a degree away. The band about the moved pivot
+was then read from the cluster's own rings of motion: with its edge where the rings taken together stand furthest
+above the field, (C − B)/√(C + B) on the running counts, the members are recovered, 90% or more in 28 of 31 clusters,
+all six blind ones among them, the tangential speeds within 1 km/s. Purity against Hunt and Reffert does not follow.
+Of the stars kept beyond their members in the eight cones under 90%, 653 of 655 belong to no cluster of theirs: field,
+taken in because the band runs three to four times wider than the members. Three ways of setting the band's edge (runs
+9, 11, 12) each mended what the last broke, and blind each left half the poor clusters impure. Hunt and Reffert weigh
+each star's membership against a model of the field's density; a band keeps or drops a whole ring of motion, and where
+a cluster thins into a field of like density no edge does both. That is a reading, not checked. The route reproduces
+their clusters and their members; it does not reproduce their edges.
+
+*Bearings alone.* The bearings carry a geometry of their own (HYC). The Hyades' members' great circles of motion, each
+a direction with no scale, meet at one convergent point, found from bearings alone at (97.29°, +6.97°); the DHV's
+route, every star placed by its parallax before the mean velocity is taken, points 0.15° from it. One bridge to
+amounts, each star's radial velocity, then gives every distance, ϖ = 4.74 μ / (v_r tan λ), tan λ a slope from the
+point: Gaia's parallaxes to 0.7% in the median and 2% star by star, the space speed 46.32 against 46.43 km/s, the
+cluster at 46.2 against 46.6 pc. The one trend left, the brightest stars about 1% far, is the size of the radial
+velocities' own shifts (gravitational redshift, convection): it sits in the bridge, not the geometry. One read has no
+scale, and scale enters by a named bridge (R1635); here the read holds the motion's whole shape and one measured speed
+carries it to distance. A reproduction (the convergent-point method, Boss 1908).
+
+Found by votes (CPV run 1), the same point needs no squares: each star gives one bit a step, which side of its great
+circle the candidate lies, and the candidate moves by the votes. That is the least-absolute point (Boscovich), 0.034°
+from the least-squares one. Against real field stars, whose circles crowd at their own centre on the sky, it holds at
+a tenth of the sample (0.74° against the least-squares point's 17.65°) and gives way at a quarter.
 
 ## 10. Many bodies [simulation, exact, data]
 
@@ -3515,80 +3610,8 @@ write, a large K keeping more, at roots and about 0.234 K² parts, K without bou
 space itself; one write of K slots keeps log₂ K bits, one bit at K = 2 (R1821), and it can be laid in one act or put
 together from log₂ K acts at K = 2 (R1664). The DHV is a synthesis of reads too, of the other kind: a write stops at K
 slots and stays the K relation space, the DHV joins every read into one sphere and makes the N relation space (R1667).
-Put to work, the axis shows in practice (PBY, PIW, XMT). Parallax carried on byte after byte gives every LIGO and KiDS
-slope its exact equal-heat address to 24 bits, in order, and LIGO's slots fill as evenly as chance allows (Miller's
-shortfall to the percent) with every edge fixed from K alone; two streams addressed apart merge by address and are
-looked up in each other exactly, while slot edges taken from one stream's data and sent to the other double the
-shortfall, the data's edges carrying their sample's chance and the stage's none; and on the sky the same index matches
-Hipparcos-2 to Gaia DR3 with the pairs of a k-d tree on the sphere held whole and Gaia's published best neighbour for
-99.73%. Each is a reproduction (a radix tree on the Cauchy CDF, bucket merging, a gnomonic grid match). On a stream
-with no end (ENS run 3) the index needs no N: 67 million LIGO slopes, 4.55 hours, fill its 65,536 slots as evenly as
-chance allows at every N from a million to the whole, nothing rebuilt, while edges taken from the stream's first
-million level at that sample's chance and end 61 times as uneven. The stream stayed on the stage's corner throughout.
-Read so that it leans from the stage by a known amount (ENS run 4, FDD's ratios of totals, F(d, d)), the same stream
-puts the index's shortfall at the paint's relative entropy to the stage, the model's to 2.5%, at every N: the stage's
-edges beat a sample's below the sample's chance (d = 2, 0.032 bits, 1.28 times) and lose above it (d = 6, 0.217 bits,
-5.3 times), every address exact. A reproduction (bucket sort with a known distribution; a code fitted to the wrong
-law, Cover and Thomas §5.4). The same route finds a physical object (PLM). Each Gaia DR3 star's proper motion near the
-Pleiades, read as a pair, parts as the vantages do: its bearing has no scale, and members share it whatever their
-distance; its speed carries the distance. Read from the field's median, the speed's mode was the cluster's, far out
-where the read is diffuse, and the field crowded in (run 2, killed: purity 65%; run 1, reading about the median
-itself, found no member at all). Moving the pivot to that speed and reading again held the cluster at the corner: 96%
-of Babusiaux et al.'s members at 83% purity, the field stars caught falling from 381 to 63. The members' tangential
-speed came out at 31.90 km/s against 32.02, their speed scaling with their parallax (slope 0.81), the classical
-moving-cluster method reproduced. A read, a write that moves the pivot, and a read again is one cycle, and so a cycle
-comes to hold a thing at its corner. A second cycle on the same cluster moves the pivot again, to the selection's
-median parallax, and reads the distance as the speed was read (PLM run 4): the cluster held at the corner of its
-distance, about ±12% kept, no member lost and no field star left (63 to none). What remained, 140 stars outside
-Babusiaux et al.'s list, was put to a second list made from DR3 by another method (Hunt and Reffert 2023): it holds
-129, mostly at its lower probabilities, and 11 are in neither, so 99% of the selection are members by one list or the
-other. The leftover was where two catalogues' cuts disagree, not field the read let in. Two moved pivots, two corners,
-the motion's and the distance's; a reproduction (membership from proper motion and parallax). Frozen and run blind on
-two clusters it was never fitted to (BLC), the route found Praesepe unchanged, 99.6% of Hunt and Reffert's members at
-99.0% purity, and failed on α Persei, near the Galactic plane, where the field fills every bearing slot with some
-4,300 stars and the cluster adds at most 196: a count of one part is what a crowded field wins. Counting a word of two
-parts instead, the bearing's slot and the speed's together (run 2), the fullest cell is the cluster's in all three
-cones, the field spread in both parts and the cluster compact in both: 94% to 100% of the members, 97% to 99% purity,
-tangential speeds within 0.05 km/s, the rest of the route unchanged. Run 2 was set after run 1's look at α Persei, so
-it is checked, not blind, there. Run blind on four more (run 3), the same route found NGC 2516 and lost IC 2602, IC
-2391 and Coma Berenices, near and poor: the word's mode is a count, and there the field's fullest cell outnumbers the
-cluster's though the cluster's is compact and apart. Each choice of a place was then made a contrast (R1957), the cell
-weighed against the ring of cells about it by the balance beam's tilt times the root of the load, (n − m)/√(n + m),
-and each band set about a moved pivot, the corner's slots the same width in speed and parallax for every cluster (runs
-4 and 5, set after seeing these clusters). Frozen so and run on six clusters it had never seen, its prediction written
-before their stars were fetched (run 6), it found the five predicted, Blanco 1, NGC 2547, NGC 3532, M67 and Ruprecht
-147, at 94% to 100% recovery and 94% to 100% purity, tangential speeds within 0.1 km/s, and lost NGC 6633, whose 2.2
-mas/yr lies inside the field's own slow stars, as written. In NGC 3532's cone, at b = +1.4°, the parallax's median was
-the field's and the contrast kept the cluster's slot, 2.087 against Hunt and Reffert's 2.088 mas. Ten of thirteen
-clusters are found by one route with nothing set per cluster; the three lost fail at the first read, where the
-cluster's cell does not stand above the field's chance. Hunt and Reffert find clusters by a density contrast too: two
-routes, one membership; a reproduction. Six more runs looked for where the route stops (BLC runs 7 to 12, nineteen and
-then thirty-seven clusters, each blind set fetched after its prediction was written). Made a word of three parts,
-bearing, speed and parallax at once, the first read finds clusters but not always the one asked: a richer group in the
-same cone, NGC 2451B over NGC 2451A, M4's stars in HSC 2907's, wins the contrast. Held to the inner half of the cone,
-it keeps the asked cluster's cell or the one beside it in 33 of 37; the four it does not are lost to a stronger group
-or a chance cell in the cone, IC 2391 taking CWNU 1044's first read from a degree away. The band about the moved pivot
-was then read from the cluster's own rings of motion: with its edge where the rings taken together stand furthest
-above the field, (C − B)/√(C + B) on the running counts, the members are recovered, 90% or more in 28 of 31 clusters,
-all six blind ones among them, the tangential speeds within 1 km/s. Purity against Hunt and Reffert does not follow.
-Of the stars kept beyond their members in the eight cones under 90%, 653 of 655 belong to no cluster of theirs: field,
-taken in because the band runs three to four times wider than the members. Three ways of setting the band's edge (runs
-9, 11, 12) each mended what the last broke, and blind each left half the poor clusters impure. Hunt and Reffert weigh
-each star's membership against a model of the field's density; a band keeps or drops a whole ring of motion, and where
-a cluster thins into a field of like density no edge does both. That is a reading, not checked. The route reproduces
-their clusters and their members; it does not reproduce their edges. The bearings carry a geometry of their own (HYC).
-The Hyades' members' great circles of motion, each a direction with no scale, meet at one convergent point, found from
-bearings alone at (97.29°, +6.97°); the DHV's route, every star placed by its parallax before the mean velocity is
-taken, points 0.15° from it. One bridge to amounts, each star's radial velocity, then gives every distance, ϖ = 4.74 μ
-/ (v_r tan λ), tan λ a slope from the point: Gaia's parallaxes to 0.7% in the median and 2% star by star, the space
-speed 46.32 against 46.43 km/s, the cluster at 46.2 against 46.6 pc. The one trend left, the brightest stars about 1%
-far, is the size of the radial velocities' own shifts (gravitational redshift, convection): it sits in the bridge, not
-the geometry. One read has no scale, and scale enters by a named bridge (R1635); here the read holds the motion's
-whole shape and one measured speed carries it to distance. A reproduction (the convergent-point method, Boss 1908).
-Found by votes (CPV run 1), the same point needs no squares: each star gives one bit a step, which side of its great
-circle the candidate lies, and the candidate moves by the votes. That is the least-absolute point (Boscovich), 0.034°
-from the least-squares one. Against real field stars, whose circles crowd at their own centre on the sky, it holds at
-a tenth of the sample (0.74° against the least-squares point's 17.65°) and gives way at a quarter.
+What slots laid from K alone do on data is in §9.5: addresses, and clusters of stars found by a read, a moved pivot
+and a read again.
 
 A thing is a write; the relation space is what is read (R1679, R1684). A relation space is a relation pair, a and b,
 and every way they stand (R1954), continuous and read; a thing is a write, discrete, the smallest one bit, and the
@@ -3844,7 +3867,7 @@ The kinds are §13.1's: N for what each route needs, Q for two questions, # for 
 | The bits a write of K slots keeps | K slots of equal heat carry log₂ K by their equality, a ratio, no total; the Cauchy's slots fixed by K reach it on data (within 3·10⁻⁵ to 2.6·10⁻⁴ bits); the chord's rational slots cost 0.031 at most; for K = 2ⁿ the edges laid from the corner by half-angle steps, no π | the entropy of a normalized density, the total declared to normalize; equal-angle slots laid by jπ/2K, π at every edge | N | BIT, R1644 |
 | A write's slots, found bit by bit | the corner's bit, then 2s/(1 − s²) or ½(s − 1/s): rational, no root, no call, no table; every slot of 2.68 million LIGO and KiDS slopes off the corner's ties; depth 38 to 41 bits in 10⁵, set by the first steps' rounding; 3 to 4 bits deeper than the float64 arctangent | the index ⌊K·(2/π)·arctan s⌋, a transcendental call and π a slope; or edges laid beforehand | N | CBU, R1646 |
 | Arithmetic on slopes | eight cycles a byte; tangent addition adds mod 1 with carries, w ↦ ±wᵏ multiplies: rational, exact under every law; the Cauchy the one law it leaves unchanged, so the one carrying 8 bits a byte (rivals 7.50 to 7.97); every byte of LIGO and KiDS exact; halving and division need a root and a choice (CBU run 6); on a plane two slopes lean (0.0817 bits) and the word (face, ring by q against rational edges, bearing by the bit cycle) is equal-area with no root, every GBM burst's word exact (CBU run 7); against HEALPix on the same sky, both exact and equal-area, the word 0 calls a point from a vector to HEALPix's 2.34 and 50 bits deep at cells' edges to its 46, HEALPix 1.33 from the catalog's angles to the word's 4; the word's equal bearings made polar wedges (4.3 √Ω against HEALPix's 1.03, run 2), and with rings carrying 4·2^m bearings, edges still rational, its cells are level with HEALPix's (largest 1.022, median 0.750, against 1.031 and 0.758; HPX runs 3 and 4); the read's sum tends to the Cauchy as |c₁|ⁿ, the writer's to the normal as 1/√n, and the kept bit runs the cycle backwards in fractions (CNS) | angles added and multiplied, digits of the angle by the arctangent; π a slope | N | CBU run 5, R1649, HPX |
-| A scale held across a stream | one bit a cycle, the pivot stepped, the state a counter: no float read, no transcendental call; ties the log filter at equal response (1.013, 0.993); the turn's rational score 0.90 of it, no logarithm; after a jump slew-limited, linear in decades; K slots a cycle buy efficiency (K = 16 the rational score's) or slew (ten decades 478 → 259 cycles, LIGO), not both; a gear of a few bits in the write: ten decades in 29 cycles at the filter's steady error, overshooting 1.3 to 6 in ln; levels instead of a gear buy little (K = 128: 200 cycles); a gear and 128 slots: the geared filter's pace, no call | the log-domain Kalman filter: a float and one logarithm a cycle; after a jump it reads the error's size and recovers logarithmically, about as fast at one decade and nearly four times as fast at ten | N; after a jump the write's gear and the K slots it keeps among decide, on either route: matched in both, a gear and 128 slots recover at the geared filter's pace with no transcendental call | BTL |
+| A scale held across a stream (§9.4) | one bit a cycle and a counter, no float read and no transcendental call: ties the log filter at equal response; after a jump slower, unless the write has a gear | the log-domain filter: a float and one logarithm a cycle; reads the error's size, so recovers faster after a jump than any read whose write keeps no memory | N; after a jump the write's gear and the K slots it keeps among decide, on either route | BTL |
 | The read–write cycle's bits and bookkeeping | the handover 2s/(1 − s²) or ½(s − 1/s): every step rational, no call, no π; one bit a pass and ln 2 a pass held as identities under the heat (the stretch 2(1 + T²)/(1 + s²)) | the angle doubling φ ↦ 2φ mod π/2: one bit and ln 2 a pass pointwise, the chart flattening the weight; an arctangent a reading and π; the same bits on 6.4 million slopes but for 4 within an ulp of an edge, the same lean | N | VCY |
 | Setting the next pivot in real time | the beam: one comparison (two with a hold band) and a multiplication by a table built once a cycle, no call; settles on the median; a band and a gear settle below either and follow a jump in 40 to 66 cycles on LIGO and KiDS | a carried log mean or a float filter on ln x: a logarithm a cycle; the log mean within the law's spread of the median | N | RTD, TOB, BGR (BTL) |
 | Reading a stream's tail index in real time | the beam's hold band, widened, its steps one bit a cycle with no call; the pivots' variance, a writer's moment carried in six running sums (no sample stored), gave α within 0.89 to 1.01 of it on five LIGO readings (α ½ to 2), and true where the law's centre was off | an estimator over a stored sample (Hill's, from the largest order statistics): the record kept and sorted; raced in HLR, the six sums against Hill on a top k, two writer's records: the beam's error 0.059, Hill's 0.065 at k = 256, 0.035 at 1024 and 0.034 at 4096 (the beam's band set at 0.031 killed by 4096) | N | TIX, HLR |
@@ -3907,17 +3930,16 @@ from its neighbours' pairs with the noise drawn as a pair, make no trigonometric
 rounding (VSK's one step to 3.3·10⁻¹⁶; its order parameter within the seeds' scatter once sixteen seeds were run, V4b, after V4 at fewer was killed by its letter). What differs is what the routes
 need, not what they give. [simulation]
 
-*The total by two routes* (SWD, `plans/swd-plan.md`, `runs/swd/`; Tom: "it might be better to integrate the sweep
-directly, without the round trip into a full hemisphere", then "right, the result does not change just the route to
-it"). One rule, Gauss–Legendre, put to the two routes to the one total. The chord's integrand 1/(h² + (1 − h)²) is
-rational and smooth on [0, 1], its poles at h = (1 ± i)/2, so the error falls by (1 + √2)⁻² ≈ 0.172 a node (0.1719
-measured) and reaches float64 rounding at n = 20, at n = 12 split at the corner. The round trip's integrand
-1/√(1 − x²) blows up at both ends of the hemisphere, and the error is still 1.4·10⁻² at n = 40, falling as about 1/n.
-Exact Simpson on the chord converges as m⁻⁶ (7·10⁻¹⁹ at m = 1024), the integrand's third derivative vanishing at the
-chord's ends. Every route, the library's constants included, ends on the same float64, π/2's nearest: the number does
-not change, the route does, and the chord's needs no root, no transcendental call and no second hemisphere. The total is
-a completion on every route (R1639). Both kills (W4, W5) fell on the chord's side, faster than predicted; the
-substitution and the quadrature theory are classical. Kind N. [exact]
+*The total by two routes* (SWD, `plans/swd-plan.md`, `runs/swd/`). One rule, Gauss–Legendre, put to the two routes to
+the one total. The chord's integrand 1/(h² + (1 − h)²) is rational and smooth on [0, 1], its poles at h = (1 ± i)/2,
+so the error falls by (1 + √2)⁻² ≈ 0.172 a node (0.1719 measured) and reaches float64 rounding at n = 20, at n = 12
+split at the corner. The round trip's integrand 1/√(1 − x²) blows up at both ends of the hemisphere, and the error is
+still 1.4·10⁻² at n = 40, falling as about 1/n. Exact Simpson on the chord converges as m⁻⁶ (7·10⁻¹⁹ at m = 1024), the
+integrand's third derivative vanishing at the chord's ends. Every route, the library's constants included, ends on the
+same float64, π/2's nearest: the number does not change, the route does, and the chord's needs no root, no
+transcendental call and no second hemisphere. The total is a completion on every route (R1639). Both kills (W4, W5)
+fell on the chord's side, faster than predicted; the substitution and the quadrature theory are classical. Kind N.
+[exact]
 
 *The total in space* (OCT, `plans/oct-plan.md`, `runs/oct/`). The same question one dimension up, where SWD's win does not carry over whole. The chord's simplex in space pays a square root ((Σhᵢ²)^(−d/2), root-free only in even dimensions) and converges at the line's chord rate, 23 nodes a dimension; the half-slope chart and Archimedes' share are root-free and call-free and reach rounding at 13 and 12, the octant's total on both a rational 1 times the line's; but the sphere's own coordinates, whose integrand sin θ is entire, reach it at 7 with a transcendental call a node. In space the read's route wins on calls and the DHV's on nodes. A payload of odd degree in the direction's components comes out rational even on the simplex (over |x|^(3+k)), which the plan did not foresee (O4, killed): the directional element and the face flux, the odd objects of pull and flux integrals, are root-free there, and the root falls on totals and even payloads. The simplex weight itself is classical (the hyperplane element p·dA/r^d); the parity in dimension and in payload degree is the assembly. On measured sky directions, slots of equal solid angle laid with no transcendental call carry log₂ K. A reproduction; kind N. [exact, data]
 
@@ -3957,25 +3979,11 @@ geometrically, in a number of terms fixed in advance by one rational coefficient
 median thumb, 24 at a thumb 18.7 times off; the read's sum forgets its input faster, and the read's arithmetic is
 lossless between read and write, the kept bit undoing the doubling in fractions.
 
-*A scale held one bit a cycle* (BTL, `plans/btl-plan.md`, `runs/btl/`; R1644, R1645). The cycle closed into a loop: a
-read of K = 2, its write one step of the pivot, its state a counter. On the same two data sets, with the scale
-injected across ten decades, it held the scale to the log-domain filter's error at equal response (1.013 and 0.993 of
-it), with no float read and no transcendental call; the turn's own score, held rational, was 0.909 and 0.901 of the
-filter, its π²/8 (√8/π in RMS). The tie is the turn's weight: under it the median and the mean of ln s have the same
-efficiency, 8/π². Kind N for the steady error, what each needs: one bit and a counter against a float and a logarithm.
-After a jump the DHV's filter is the faster route, reading the error's size (about as fast at one decade, nearly four
-times at ten); the 1-bit loop's slew is linear in decades. The plan's claim that the 1-bit loop wins small jumps was
-killed (KBT). With K slots a cycle (BTL run 2, every prediction held) the score table reaches the rational score's
-error at K = 16 and the log table cuts the ten-decade recovery to 259 cycles, still twice the filter's: K buys
-efficiency or slew, and no finite read without memory in its write matched the filter after a jump. With a gear of a
-few bits in the write (BTL run 3, KB3 not killed) one bit a cycle held the filter's steady error and crossed ten
-decades in 29 cycles against its 142, overshooting more: memory in the write buys the slew. Given the same gear (BTL
-run 4, KB4 killed by one cell), the filter settled faster still and overshot a fifth to a tenth as far, and K = 64 and
-128 bought little slew: memory in the write buys slew on either route. Matched in both (BTL run 5), a gear and 128
-Cauchy slots recovered at the geared filter's pace with no transcendental call a cycle, the overshoot equal on LIGO
-and unresolved on KiDS: the filter's lead was how finely it tells each value. A reproduction of known estimators.
-[data]
-
+*A scale held one bit a cycle* (BTL, §9.4). At rest one bit and a counter tie the log filter, a float and a logarithm
+a cycle, since under the turn's weight the median and the mean of ln s have the same efficiency, 8/π²: kind N. After a
+jump the size of the error counts, and past one decade the filter is the faster, until the write is given a gear. That
+the one-bit loop would win small jumps was killed. Matched in both, a gear and 128 slots, the two recover at one pace,
+so what decides is the write's memory and its slots and not the vantage. A reproduction of known estimators. [data]
 
 *The present and the carried* (VSK, R1597, R1605, R1609). A flock's order, a potential and a mean are carried
 quantities: each needs a record or a far end, which a read, present-tense, does not hold. The read has the step, the
@@ -3998,26 +4006,25 @@ for the per-star distance. Star by star (SPX) the read's interval, reaching ∞ 
 nominal rate at every f from 0.2 up in both clusters; the prior's finite interval holds it for 25–52% of members at f ≥
 1, missing toward the prior. [data]
 
-*What quantum mechanics calls weird* (Tom: "let's point this mechanism at quantum", "quantum calls the read'sv cauchy
-weird", then "yes, record it"). A reading, not a result. Held against the rulings, much of what quantum mechanics
-calls weird is the read's Cauchy met by a vantage that expects a held whole. Born's rule, probability as amplitude
-squared, is the stage's heat at one slope, 1/(1 + t²) with t = |β/α| (R1557, R1626), the even turn's weight; the rule
-is moved to the stage's premise, not removed (R1686). Superposition, a state "in two places", is, with the phase held,
-the whole sweep with its density map on it, never a point (R1590, R1889), and two outcomes named imply every
-superposition between them as a bit implies its sweep (R1645), at every phase many sweeps and not one (R1839); asking
-which point reads a sweep as a value (R1540). No definite value before measurement is the read having a median and no
-mean (R1605): a value is had by carrying a total, which needs a V. Collapse is the read–write cycle's write (the
-working wording, R1713): the read one discrete act, the outcome what is written after it (R1620). Where the play names
-the sweep's ends, the outcome is a bit: the write's unit, met on the read's, the sweep (R1643; §8.1). Complementarity
-is the pivot a choice (R1626): another axis, another stage. Contextuality proper (Kochen and Specker 1967), one
-outcome shared by several measurements in three dimensions or more, is not reached here. And the state's freedom, a
-ray fixed only up to one complex factor, is R1631's figure exact up to one factor: normalizing declares a total, the
-global phase is the unit's free choice, every measurable quantity got from a ratio, a complex one and so two numbers;
-the factor carried along a path is Weyl's gauge become a phase (1929), and where the carrying depends on the path it
-is measured (Aharonov–Bohm; Berry's phase, BWL); with no frame carried, the join fails and the relational part is lost
-(Bartlett, Rudolph and Spekkens 2007). Where the reading stops: entanglement's correlations break every local
-hidden-variable model, and no framing moves those numbers; TSR and BNT reproduced them on the stage, which makes them
-plainer to state, not less so. R1615 holds (no chart-free number changes) and R1627 holds (the SHV is not called
+*What quantum mechanics calls weird.* A reading, not a result. Held against the rulings, much of what quantum
+mechanics calls weird is the read's Cauchy met by a vantage that expects a held whole. Born's rule, probability as
+amplitude squared, is the stage's heat at one slope, 1/(1 + t²) with t = |β/α| (R1557, R1626), the even turn's weight;
+the rule is moved to the stage's premise, not removed (R1686). Superposition, a state "in two places", is, with the
+phase held, the whole sweep with its density map on it, never a point (R1590, R1889), and two outcomes named imply
+every superposition between them as a bit implies its sweep (R1645), at every phase many sweeps and not one (R1839);
+asking which point reads a sweep as a value (R1540). No definite value before measurement is the read having a median
+and no mean (R1605): a value is had by carrying a total, which needs a V. Collapse is the read–write cycle's write
+(the working wording, R1713): the read one discrete act, the outcome what is written after it (R1620). Where the play
+names the sweep's ends, the outcome is a bit: the write's unit, met on the read's, the sweep (R1643; §8.1).
+Complementarity is the pivot a choice (R1626): another axis, another stage. Contextuality proper (Kochen and Specker
+1967), one outcome shared by several measurements in three dimensions or more, is not reached here. And the state's
+freedom, a ray fixed only up to one complex factor, is R1631's figure exact up to one factor: normalizing declares a
+total, the global phase is the unit's free choice, every measurable quantity got from a ratio, a complex one and so
+two numbers; the factor carried along a path is Weyl's gauge become a phase (1929), and where the carrying depends on
+the path it is measured (Aharonov–Bohm; Berry's phase, BWL); with no frame carried, the join fails and the relational
+part is lost (Bartlett, Rudolph and Spekkens 2007). Where the reading stops: entanglement's correlations break every
+local hidden-variable model, and no framing moves those numbers; TSR and BNT reproduced them on the stage, which makes
+them plainer to state, not less so. R1615 holds (no chart-free number changes) and R1627 holds (the SHV is not called
 preferred in quantum mechanics until measured there). Checked on a fixed list (QCL, `plans/qcl-plan.md`): Wikipedia's
 sixteen quantum paradoxes, bins and rule fixed first, classed by Claude and by a blind second classifier. Both put
 seven in a demand the read cannot meet or the stage (the double slit, EPR, Mott, Schrödinger's cat, the quantum
@@ -4029,10 +4036,10 @@ put in the first two bins and the blind classifier among the numbers. The test's
 ### 13.4 What the seams show, and the DHV's flaws
 
 No seam so far is of kind #: where both vantages answer the same question the numbers agree, and none is a new result
-(R1598). What is new is not a number but the axis under the kinds, the separation of the K relation space from the N relation space (R1666,
-§13.1). Each kind-N row is a reproduction and each kind-Q row a difference in the question. What the seams also show,
-stated plainly (R1625; Tom: "Withdraw r1616. Dhv has many flaws, let's not pretend that it does not", then "Yes, revise
-13.4"), is where the DHV's default tools do worse or cost more. None of these is a wrong number for the same question.
+(R1598). What is new is not a number but the axis under the kinds, the separation of the K relation space from the N
+relation space (R1666, §13.1). Each kind-N row is a reproduction and each kind-Q row a difference in the question.
+What the seams also show, stated plainly (R1625), is where the DHV's default tools do worse or cost more. None of
+these is a wrong number for the same question.
 
 - **Its middle misses.** The DHV's default middle is the mean. On the sphere the mean polar angle is 1 radian, slope
   1.557, 10% off the even split at slope √3 (SHS). With no finite first moment the mean never settles; the median stays
@@ -4079,8 +4086,7 @@ Not counted against it: VSK's fitted exponents were killed on both routes alike,
 The structural items cost the DHV steps and declarations, not correctness. Where the next seam might be of kind #, a
 prediction is written first and the literature searched before it is called new.
 
-*Why they agree, and why they part* (R1615; Tom: "Shv and dhv are very different, the fact that they largely
-accomplish the same thing is remarkable."). The two vantages are very different: one holds the whole from no
+*Why they agree, and why they part* (R1615). The two vantages are very different: one holds the whole from no
 standpoint with V declared, angles, π, totals and means; the other has one standpoint, no length, slopes and the
 median, and completes nothing. They are fundamentally different and need not agree; where they do it is found, case by
 case (R1710). In the cases found both describe one turn in two charts, the angle and the slope, with one even weight
@@ -4091,13 +4097,12 @@ numbers. The agreement is the expected baseline, and a statement about the mathe
 are shared and put in, and what the two offer differently is the conception, the sphere held whole against one
 hemisphere at a time in slopes, not the number (R1652). [reading]
 
-*That the numbers agree is a result* (R1928; Tom: "not finding a new number in itself is a result, finding a different
-number from the two vantages would itself put in question the methodology."). The two vantages start from the same
-physics and the same premises, so on the same question they have to give the same number. Each run where they could have
-parted and did not is a check passed, that the method keeps the physics it started from. A different number for the same
-question would put the method in question first, and not the physics. Where they differ because they ask different
-things, as a median and a mean do, nothing is in question, and what each asks is said (kind Q). Agreement is never
-evidence about the world: the physics was put in on both sides.
+*That the numbers agree is a result* (R1928). The two vantages start from the same physics and the same premises, so
+on the same question they have to give the same number. Each run where they could have parted and did not is a check
+passed, that the method keeps the physics it started from. A different number for the same question would put the
+method in question first, and not the physics. Where they differ because they ask different things, as a median and a
+mean do, nothing is in question, and what each asks is said (kind Q). Agreement is never evidence about the world: the
+physics was put in on both sides.
 
 *Gravity, reproduced* (R1622). Across GEQ, TNS, SHF and QFC every gravitational number came out as the DHV has it:
 Newton's field, Gauss and Poisson, light's full bend and the Shapiro delay, the moving lens, and which sets of faces
@@ -4137,22 +4142,13 @@ against one hemisphere at a time in slopes. The agreement says the read's mathem
 something new about the universe (R1652). [exact: GEQ, TNS, SHF, QFC, PRH, TWB, PSL, GWR, TWP; data: the ephemerides,
 the double pulsar, B1913+16; the assessment R1622's]
 
-*Where the SHV is the preferred path* (R1627; Tom: "seems that the latest results already show that shv is preferred
-derivation path for some things,", then "Yes, record it"). The series' assessment, each part measured. The SHV is the
-preferred path wherever directions are computed, estimated from data, or given their even weight; elsewhere it ties,
-or loses where the errors are honest and the sample clean (§13.5); and of the numbers both compute one favours the
-DHV, paid in calls: the octant's smooth total and payloads reach float64 in 7 nodes a dimension in spherical
-coordinates against 12 and 13 in the root-free charts, paying one to four transcendental calls a node for the fewer
-nodes (OCT). Recovery after a jump in scale, which looked like a second, goes to the write's gear and the K slots it
-keeps among (R1628, R1700), on either route. The DHV's constant-gain log filter recovers faster than any finite read
-whose write keeps no memory, levels included (1.3 to 2 times as fast as the best at K = 16, 1.1 to 1.6 times K = 64
-and 128; BTL runs 1, 2 and 4); a one-bit read whose write keeps a gear of a few bits recovers in a fifth to a quarter
-of its time, overshooting more, on KiDS mostly by the gear's step cap and on LIGO not (BTL runs 3 and 5); the filter
-given that same gear settles faster than the one-bit read and overshoots less, reading a float and its logarithm a
-cycle to the bit (BTL run 4); and matched in both, a gear and 128 Cauchy slots in the write, with no transcendental
-call a cycle, the slot reader recovers at the geared filter's pace (settle 1.03 to 1.28 of it) and overshoots as far
-on LIGO (0.67 against 0.61), with KiDS's overshoot unresolved (1.27 against 0.67, the twelve jumps behind each median
-spread 0.4 to 2.9; BTL run 5, killed there by its bands).
+*Where the SHV is the preferred path* (R1627). The series' assessment, each part measured. The SHV is the preferred
+path wherever directions are computed, estimated from data, or given their even weight; elsewhere it ties, or loses
+where the errors are honest and the sample clean (§13.5); and of the numbers both compute one favours the DHV, paid in
+calls: the octant's smooth total and payloads reach float64 in 7 nodes a dimension in spherical coordinates against 12
+and 13 in the root-free charts, paying one to four transcendental calls a node for the fewer nodes (OCT). Recovery
+after a jump in scale, which looked like a second, goes to the write's gear and the K slots it keeps among (R1628,
+R1700), on either route (§9.4).
 - **Computing with directions.** Pairs and tangent addition in place of angles: fewer transcendental calls and better
   float accuracy, exact on integer turns (SHX, SHS, PSV, VSK, the drone); the pool and swarm engines are built on it
   (R1604). Preferred in practice. For a smooth total over the octant the angle's chart needs fewer nodes, 7 a
@@ -4178,17 +4174,13 @@ gets a number wrong.
 
 *Where the DHV is the route used.* One number both compute came out better by its route, the node count of a smooth
 integral in space (OCT); its estimates matched or won where the errors were honest and the sample clean (§13.5); and
-recovery after a jump went to the write's gear and the K slots it keeps among, on either route (BTL runs 1 to 5). It
-is also the route taken wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the
-whole-sphere Green's function, both hemispheres summed; PSL reached PRH's static order and TWP TWB's two-body terms by
-two pivots' reads, both needed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's
-order parameter, a mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641).
-It is also the faster route where a read of fewer bits pays in slew: after a jump in scale the log-domain filter,
-reading the error's size, recovers as fast as a one-bit loop at one decade and nearly four times as fast at ten,
-faster than the turn's rational score, and twice as fast as a read of 16 slots spending them on slew (BTL run 2),
-while at rest the one-bit loop ties it and the rational score is 10% tighter (BTL); a one-bit read with a gear in its
-write is four to five times faster than the filter, overshooting more (BTL run 3). Those are where a run can most
-usefully test the SHV against it, rather than where the two already tie.
+recovery after a jump went to the write's gear and the K slots it keeps among, on either route (§9.4). It is also the
+route taken wherever a figure must be held whole: nonlinear gravity (PRH and TWB worked with the whole-sphere Green's
+function, both hemispheres summed; PSL reached PRH's static order and TWP TWB's two-body terms by two pivots' reads,
+both needed); a share of a declared whole (E/(2π), a fraction of π/2); a carried average (VSK's order parameter, a
+mean over thousands of steps); and mass, which needs both hemispheres and a scale (R1640, R1641). It is also the
+faster route after a jump in scale of more than about one decade, wherever the write keeps no memory (§9.4). Those are
+where a run can most usefully test the SHV against it, rather than where the two already tie.
 
 *What was looked for, and what was found* (R1619, R1628, R1631). Five searches, made on 10 and 11 December 2026, asked
 whether what this framing puts together is already in print. They are told in full in `plans/cauchy-searches.md`.
@@ -4270,11 +4262,11 @@ usual physics (stock-take 2). None could; each is held as a reading, named here 
 - **What K a thing has** (R1659, R1870). Relation space does not give it. K is the first count at which the fisheye in
   the place next to home is below the paint's threshold (R1876), and it comes out of the thing's situation, which
   physical space does not set (R1958). That the threshold is the thing's own noise, K about 1.11/√σ for a noise told
-  as a share σ, is a hypothesis (R1945), and its first test, on a clock model, is not told by its own rules so far
-  (NFC, `plans/nfc-plan.md`). Two routes to a thing's K were tried before that: a thing's parts, its faces summed,
-  keep the binomial's bits (KMS, shot noise reproduced); a cavity's finesse is K, step and reach tied by 1 + (2𝓕/π)²
-  exactly (FPK), but the measured cavity was a wedge and the routes parted. Any data test found reproduces the play's
-  physics.
+  as a share σ, is a hypothesis (R1945), and it failed as said in its first test, a simulated clock model with a
+  handed count, where the count went as one over the noise and the hypothesis's was 3 to 6 times too small (NFC run 4,
+  `plans/nfc-plan.md`). Two routes to a thing's K were tried before that: a thing's parts, its faces summed, keep the
+  binomial's bits (KMS, shot noise reproduced); a cavity's finesse is K, step and reach tied by 1 + (2𝓕/π)² exactly
+  (FPK), but the measured cavity was a wedge and the routes parted. Any data test found reproduces the play's physics.
 - **Energy not at a point** (R1607): a reading inside the quasi-local debate of general relativity; no measurement
   separates its readings.
 - **How much of V is counted** (R1608): the read's ln V, the holographic bound's area, ordinary matter's volume, kept
@@ -4354,18 +4346,20 @@ record. By section:
   `runs/fwd/`; h and v in a tide and in the pole, `plans/kdt-plan.md`, `plans/kdt2-plan.md`, `runs/kdt/`; buckets and
   one turn seen twice, `plans/bkt-plan.md`, `runs/bkt/`; ground motion, `plans/smn-plan.md`, `runs/smn/`; isotropy or
   normality, `plans/iso-plan.md`, `runs/iso/`; polarized radio sources, `plans/pqu-plan.md`, `runs/pqu/`; the bursts'
-  sky, `plans/exp-plan.md`, `runs/exp/`, and BATSE's, `plans/bxp-plan.md`, `runs/bxp/`; Gaia's sky, `plans/gsc-plan.md`,
-  `runs/gsc/`; a read in bits, `plans/bit-plan.md`, `runs/bit/`; one bit a cycle in a loop, `plans/btl-plan.md`,
-  `runs/btl/`; K slots a cycle, `plans/btl2-plan.md`, `runs/btl2/`; a gear in the write, `plans/btl3-plan.md`,
-  `runs/btl3/`; the fairer race, `plans/btl4-plan.md`, `runs/btl4/`; K and memory matched, `plans/btl5-plan.md`,
-  `runs/btl5/`. The bit's own cycle: `plans/cbu-plan.md`, `runs/cbu/`; uniqueness and the tie, `plans/cbu2-plan.md`,
-  `runs/cbu2/`; the corner's turn and the reader's depth, `plans/cbu3-plan.md`, `runs/cbu3/`; the next read and the last
-  write, `plans/cbu4-plan.md`, `runs/cbu4/`; bytes and the arithmetic of slopes, `plans/cbu5-plan.md`, `runs/cbu5/`; the
-  number system's shape and what needs a root, `plans/cbu6-plan.md`, `runs/cbu6/`; a word on the plane,
-  `plans/cbu7-plan.md`, `runs/cbu7/`; the Cauchy as a number system, `plans/cns-plan.md`, `runs/cns/`. The data are
-  LIGO's open strain (GWOSC), NOAA's hourly tide gauges, the IERS's EOP 20 C04, EarthScope's seismic stations, SDSS
-  DR17, KiDS-450's shear catalogue, the NVSS catalogue, the burst catalogues of GBM and BATSE with BATSE's published
-  exposure, and Gaia DR3.
+  sky, `plans/exp-plan.md`, `runs/exp/`, and BATSE's, `plans/bxp-plan.md`, `runs/bxp/`; Gaia's sky,
+  `plans/gsc-plan.md`, `runs/gsc/`; a read in bits, `plans/bit-plan.md`, `runs/bit/`; one bit a cycle in a loop,
+  `plans/btl-plan.md`, `runs/btl/`; K slots a cycle, `plans/btl2-plan.md`, `runs/btl2/`; a gear in the write,
+  `plans/btl3-plan.md`, `runs/btl3/`; the fairer race, `plans/btl4-plan.md`, `runs/btl4/`; K and memory matched,
+  `plans/btl5-plan.md`, `runs/btl5/`. The bit's own cycle: `plans/cbu-plan.md`, `runs/cbu/`; uniqueness and the tie,
+  `plans/cbu2-plan.md`, `runs/cbu2/`; the corner's turn and the reader's depth, `plans/cbu3-plan.md`, `runs/cbu3/`;
+  the next read and the last write, `plans/cbu4-plan.md`, `runs/cbu4/`; bytes and the arithmetic of slopes,
+  `plans/cbu5-plan.md`, `runs/cbu5/`; the number system's shape and what needs a root, `plans/cbu6-plan.md`,
+  `runs/cbu6/`; a word on the plane, `plans/cbu7-plan.md`, `runs/cbu7/`; the Cauchy as a number system,
+  `plans/cns-plan.md`, `runs/cns/`. Addresses and clusters: `plans/pby-plan.md`, `plans/piw-plan.md`,
+  `plans/xmt-plan.md`, `plans/ens-plan.md`, `plans/plm-plan.md`, `plans/blc-plan.md`, `plans/hyc-plan.md`,
+  `plans/cpv-plan.md`, with their `runs/`. The data are LIGO's open strain (GWOSC), NOAA's hourly tide gauges, the
+  IERS's EOP 20 C04, EarthScope's seismic stations, SDSS DR17, KiDS-450's shear catalogue, the NVSS catalogue, the
+  burst catalogues of GBM and BATSE with BATSE's published exposure, and Gaia DR3.
 - §10: pool from inside, `plans/pol-plan.md`, `plans/pol/`, `plans/por-plan.md`, `runs/por/`; the engine sorted,
   `plans/eng-plan.md`, `runs/eng/`; the engines' tower, `plans/pex-plan.md`, `runs/pex/`, `plans/pta-plan.md`,
   `runs/pta/`, `plans/mja-plan.md`, `runs/mja/`, the engine `pool-engine.js`; the flight, `plans/cnb-plan.md`,
@@ -4878,7 +4872,6 @@ Mathématique de France* 67, 1–41. (Not opened.)
 Lindegren, L. et al. (2021). Gaia Early Data Release 3: parallax bias versus magnitude, colour, and position.
 *Astronomy and Astrophysics* 649, A4.
 
-
 Liouville, J. (1850). Extension au cas des trois dimensions de la question du tracé géographique. Note VI in G. Monge,
 *Application de l'analyse à la géométrie*, 5th ed., Paris, 609–616.
 
@@ -4893,7 +4886,6 @@ Lundeen, S. R. and Pipkin, F. M. (1981). Measurement of the Lamb shift in hydrog
 232–235.
 
 Luri, X. et al. (2018). Gaia Data Release 2: using Gaia parallaxes. *Astronomy and Astrophysics* 616, A9.
-
 
 Lutz, T. E. and Kelker, D. H. (1973). On the use of trigonometric parallaxes for the calibration of luminosity systems:
 theory. *Publications of the Astronomical Society of the Pacific* 85, 573.
@@ -5093,7 +5085,6 @@ Varićak, V. (1910). Anwendung der Lobatschefskijschen Geometrie in der Relativt
 
 Vasiliev, E. and Baumgardt, H. (2021). Gaia EDR3 view on galactic globular clusters. *Monthly Notices of the Royal
 Astronomical Society* 505, 5978–6002.
-
 
 Van Oosterom, A. and Strackee, J. (1983). The solid angle of a plane triangle. *IEEE Transactions on Biomedical
 Engineering* BME-30, 125–126.
