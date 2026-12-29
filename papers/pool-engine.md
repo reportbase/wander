@@ -204,7 +204,7 @@ way by much more than a millionth of R (TLT runs 1 and 2). A level table asks no
 
 A heap let onto a slope runs down to the low cushion and rests there. Two rules are put in for that. A ball gripped at several places at once has
 its grips eased when they turn it back and forth, and a heap none of whose balls has gone a fiftieth of R in about a second is at rest.
-A large heap is slow to work out: mostly a second or two, and once in 80 half a minute.
+A large heap is still slow to work out: a tenth to a half of a second as a rule, and 1.4 seconds at worst in 80 (FHP).
 
 **A post.** A ball that nothing moves is a ball whose share of every push and every rub is nothing: the other ball's mass over its own
 is 0. The laws are the same, and a post is met at its moment like any ball (FXB run 1).

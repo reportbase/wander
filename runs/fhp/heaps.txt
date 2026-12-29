@@ -1,0 +1,13 @@
+times, ms, one engine alone on the machine, 40 heaps from each of seeds 61 and 71 (before: the engine as of CUP; then run 1; then now)
+before8.js 80 heaps, ms: sum 48977 middle 376 nine in ten 1538 most 2701
+fhp2b.js 80 heaps, ms: sum 25202 middle 206 nine in ten 782 most 1414
+pool-engine.js 80 heaps, ms: sum 18056 middle 138 nine in ten 547 most 1399
+
+places of rest against pieces of 0.005, in R, 40 heaps, seeds 211 to 218, four at a time
+before balls 388 off middle 0.00203 quarters 1.01e-05 0.0189 | ms sum 32786 most 6216 | events 245855 13894 | not at rest 0
+now balls 388 off middle 0.00194 quarters 7.01e-06 0.0186 | ms sum 15918 most 1959 | events 146067 8367 | not at rest 0
+pieces of 0.04 balls 388 off middle 0.00454 quarters 6.85e-06 0.029 | ms sum 9793 most 1792 | events 100337 6721 | not at rest 0
+
+one ball on a slope of 0.03,0, straight down: ends at 9.5, 0.0, going 0, after 474 frames
+one ball on a slope of 0.03,0, straight down: ends at 9.5, 0.0, going 0, after 474 frames
+one ball on a slope of 0,0.03, straight down: ends at -3.0, 4.5, going 0, after 305 frames

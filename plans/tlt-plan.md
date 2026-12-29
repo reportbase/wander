@@ -82,5 +82,8 @@ What the heaps showed first:
 *Later the same day:* a fifth fault, which these 80 heaps had not met, was found with posts on the slope and mended (FXB, `plans/fxb-plan.md`); 80 further heaps without posts,
 on fresh seeds, come to rest (`heaps-again.txt`).
 
+*And again:* a ball going straight down a slope too steep for the drag had its shot ended in the first frame, since it has no stop to come; mended in FHP (`plans/fhp-plan.md`), which also made heaps about three times as fast
+and found that the times given here, taken in Node's `vm`, are two to three times what a page takes.
+
 Limits. A big heap is slow: of the 80 heaps on seeds 31 to 48 the middle one took about a second, one 15 and one 37. The balls'
 places in heaps were not set beside another engine; only the two-ball shots were, and those against the tick. The easing and the rest are used on a slope only.

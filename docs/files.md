@@ -1,3 +1,9 @@
+*`plans/fhp-plan.md`, `runs/fhp/` (29 Dec 2026; Tom: "Speed up the heaps").* Heaps on a slope in `pool-engine.js` take about
+a third of the time (0.14 s in the middle, 1.4 s at worst): the solves on plain numbers (`room`), longer pieces while
+nothing changes (`longer`, `RATIO.long`), no meetings at the speed of rounding (`NEAR1`), over-relaxation (`PAST`). Three of
+eight predictions killed, two of them on speed. A ball straight down a steep slope no longer ends its shot at once. Time the
+engine loaded as a page loads it, never in Node's `vm`.
+
 *`plans/cup-plan.md`, `runs/cup/` (29 Dec 2026; Tom: "yes", to pool golf's cup by events).* A table's spec may give its
 plain holes a `cup: { r, drop, lip }` in `pool-engine.js`: a ball over it falls, and drops if still over it after
 √(2·drop·r/G), or else meets the far rim (`fallOf`, `lipOut`, `cupTick`), by events and by the tick. `cup.mjs`: six
