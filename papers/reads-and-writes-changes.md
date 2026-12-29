@@ -2761,6 +2761,10 @@ ways, clean only with one value for both, which is what V = H declares. The phys
 = 1 is h and v with the thumb's value as the unit, which covers its other h + v = 1. C4.60 added. The first page is as
 it was.*
 
+*29 December 2026: §1 gains "Why the two are kept apart" (Tom: "add the why bother to the paper"): the read is in
+relation space and asks no size, the write is in physical space and needs sizes, the thumb's value is the hinge, and
+taken together sizes come into the read. No new ruling (R1939, R1956); the first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
