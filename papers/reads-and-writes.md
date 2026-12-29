@@ -1084,18 +1084,20 @@ and that each is across from the other are said in that. That it changes without
 This is what the first page puts in, and the rest of the ordinary relation space comes out of it.
 
 The argument, in short. Reads close, so any two cross. Going once round a read, K steps and K more, leaves each of its
-places and is still a move of the whole, with that read as its axis and a centre off it. It is a reflection. If going
-round twice still changed something, it would draw the other places all toward the centre or all toward the axis. But
-a read through the centre has two places kept on it, the centre and its place on the axis. That read's own K steps
-change the two over and yet leave the move as it was, so it would have to draw both ways. So each read has one centre,
-and what lies across from that centre is that read. Take two reads through any place. The read through their two
+places and is still a move of the whole, with that read as its axis and a centre off it. It is not the identity: were
+it, K steps would be an involution moving every place of the read, and in a compact plane of two dimensions an
+involution is a reflection, whose axis meets the read in a place it keeps (as the K note proves). So it is a reflection.
+If going round twice still changed something, it would draw the other places all toward the centre or all toward the
+axis. But a read through the centre has two places kept on it, the centre and its place on the axis. That read's own K
+steps change the two over and yet leave the move as it was, so it would have to draw both ways. So each read has one
+centre, and what lies across from that centre is that read. Take two reads through any place. The read through their two
 centres has a centre of its own, and it has to lie on both, so it is the place begun with. So every place is a centre,
 and what lies across from it, over all reads, is one read. From there a count does the rest. Two reflections near each
 other are carried to one another by a small move, so small moves sort the places into lots that can be counted off. A
-lot cannot be one place, since there would then be one on every read through it, too many to count. Nor can it be a
-line of places, since it would have to lie on two reads at once. So each lot has room round it, and there is only one:
-every place can be carried to every other. By Salzmann's theorem crossing then names the ratios, and the moves are all
-the turns.
+lot cannot be one place, since there would then be one on every read through it, too many to count. Nor can it be a line
+of places, since it would have to lie on two reads at once. So each lot has room round it, and there is only one: every
+place can be carried to every other. By Salzmann's theorem crossing then names the ratios, and the moves are all the
+turns.
 
 *That no member is preferred comes out too.* Name a, b and c so that each lies across from the others, as a home and
 where its K steps end are. Three such always exist, any three such are alike, and turns carry them to one another in
@@ -2273,13 +2275,13 @@ which depends on its window (`plans/information-theory.md` Part D).
 **A fine read misses least at the Cauchy.** Lay K places of equal weight on any law, and take the share missed of what
 the whole holds about where the nexus sits, as above. As K grows, K² times that share tends to (1/12)∫h″²/∫h′², where
 h(x) is the density per unit of ln s at the place with a share x of the weight below it, 0 at both ends. In sines, h = Σ
-cₙ sin nπx, that is (π²/12)Σn⁴cₙ²/Σn²cₙ². So it is never below π²/12, and is π²/12 only for h = c sin πx, which is s =
-t·tan(πx/2)^k: the Cauchy, up to a thumb t, 1 where neither is preferred, and the power k that §2 also leaves over. Two
-buckets have 1 in place of 0.822. This asks nothing of mixture or of a ring. It holds for a fine read and not for few
-places, where a law with its corners at the edges can lose nothing. It is a property of the stage, not a reason for it,
-since nothing in relation space tests how much is missed or brings the least about (R1810, R1818). The inequality is
-classical; that it singles out this law was not found in three searches, so it is new as a small result on that thin
-search (R1806; `plans/between-laws.md`).
+cₙ sin nπx, that is (π²/12)Σn⁴cₙ²/Σn²cₙ². So it is never below π²/12, which is Wirtinger's inequality (classical), and
+is π²/12 only for h = c sin πx, which is s = t·tan(πx/2)^k: the Cauchy, up to a thumb t, 1 where neither is preferred,
+and the power k that §2 also leaves over. Two buckets have 1 in place of 0.822. This asks nothing of mixture or of a
+ring. It holds for a fine read and not for few places, where a law with its corners at the edges can lose nothing. It is
+a property of the stage, not a reason for it, since nothing in relation space tests how much is missed or brings the
+least about (R1810, R1818). The inequality is classical; that it singles out this law was not found in three searches,
+so it is new as a small result on that thin search (R1806; `plans/between-laws.md`).
 
 **Calibrated against the map.** The Cauchy is a density map, and what it gives is something to calibrate a capacity
 against (R1700): K slots, each 1/K of the weight, their edges laid from the map and K alone. Which slot a ratio is in
@@ -2761,8 +2763,9 @@ root of counting by parts (R1659), and nothing has to decide it: one whose K gro
 Schrödinger's √n law (1944), the laws of n cooperating parts true only to about 1/√n, said of a read. It assumes the
 parts are composed as lumped values with their errors independent, which is physical space's question; reads taken one
 inside another lose nothing (R1795). That 0.193 lies near the loss at K = 2, 0.189, is not taken as anything. The pieces
-are classical (Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the assembly is new, not found in
-repeated searches (R1806); the reading is the series'.
+are classical (Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the assembly is classical too, error
+budgeting for independent quantizers, whose losses add so that each step must go as 1/√m (an outside reading, 29
+December 2026, found it so); the reading is the series'.
 
 *The loss and the count of facings* (R1808). Kept reads from one home are not an aggregate in this sense. A further read
 is a mix of the kept reads whose weights' squares sum to 1, so their lumping averages and does not pile up: a complete
@@ -7993,8 +7996,10 @@ search. Neither the chain nor the mechanism gives a new number (R1698).
 at which a row of N rods, seen end on, parts from its smear, 4.807·N for the layout tried first (ACT); that a source's
 light pairs at two distances where the law of ln ρ is symmetric about ln c, ρ its outline's distance from the foot (PRX,
 §13); the linear term ln(1 + 1/√2)·k in the Grassmannian corner probability (GRS); the orbit as a wrapped-Cauchy stage
-times the payload r/a (ORB); the Cauchy as the only law on slopes unchanged by tangent addition of one fixed rational
-slope other than 0 and ±1 (Niven; Weyl and Kronecker's unique ergodicity; the Cayley map; four searches, 17 December).
+times the payload r/a (ORB). That the Cauchy is the only law on slopes unchanged by tangent addition of one fixed
+rational slope other than 0 and ±1 is not among them: it is a corollary of Niven's theorem and the unique ergodicity of
+an irrational turn (Weyl, Kronecker), pulled back by the tangent, and so classical (an outside reading, 29 December
+2026).
 
 **Searched for.** On 10 and 11 December 2026, on the web, read as the searches' summaries and no paper read whole
 (physics §13.4), so thin. The assembly was not found stated for: the π-free path, in eleven searches (Wildberger,
