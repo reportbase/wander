@@ -374,25 +374,28 @@ are not needed to understand K. That physical space gives K says whose it is, an
 its situation (§4, "The noise hypothesis"; R1958). Every piece is classical or on record, and the arrangement is the
 series'. Never say relation space has a size, a whole, a logic or an option, nor that the read knows anything.
 
-*Every anchored pair, one relation space* (R1959; Tom: "the relation space is all the ways that a and b stand to other,
-such that a+b=1. does not matter what a and b are, as long as they are anchored to each other. this has nothing to do
-with physical space."; "rule and record"). The relation space is all the ways a and b stand to each other such that a +
-b = 1. It is the same for every anchored pair, whatever a and b are (§1, "One relation space, and prior to geometry";
-R1692, R1693), and it has nothing to do with physical space. Its 1 has no size, as the thumb's 1 has none: a and b are
-shares of it. Physical space gives that 1 its size, as it gives the thumb its value (R1955), so what the passage above
-gives physical space is the size of the whole, and a + b = 1 is the relation space's. A sizeless 1 is no size, so
-relation space still has no size and no whole of amounts. π stays where it was put: the weight from home to a = b, π/4 =
-1 − 1/3 + 1/5 − …, needs no geometry, and it is reached only as a total, at no K (R1607), and only at a = b, which is
-the dual vantage's (R1766, R1957). Never say a + b = 1 is physical space's.
+*Every anchored pair, one relation space* (R1959; Tom: "the relation space is all the ways that a and b stand to
+other, such that a+b=1. does not matter what a and b are, as long as they are anchored to each other. this has nothing
+to do with physical space."; "rule and record"). The relation space is all the ways a and b stand to each other such
+that a + b = 1. It is the same for every anchored pair, whatever a and b are (§1, "One relation space, and prior to
+geometry"; R1692, R1693). An anchored pair here is one that passes the whole test above, anchored, different and
+composed by the turn: an event's time and place are anchored too, but compose by the boost, and are not one ("Not
+relation spaces", below). It has nothing to do with physical space. Its 1 has no size, as the thumb's 1 has none: a
+and b are shares of it. Physical space gives that 1 its size, as it gives the thumb its value (R1955), so what the
+passage above gives physical space is the size of the whole, and a + b = 1 is the relation space's. A sizeless 1 is no
+size, so relation space still has no size and no whole of amounts. π stays where it was put: the weight from home to a
+= b, π/4 = 1 − 1/3 + 1/5 − …, needs no geometry, and it is reached only as a total, at no K (R1607). The total is the
+dual vantage's, which declares B = A; a = b is only the place it is counted to (R1766, R1957, R1962). Never say a + b
+= 1 is physical space's.
 
 *π, the sum of the weights* (R1960; Tom: "pi happens when you declare a=b. pi/2 is the distance from a to b."; "sorry.
 no distance in relation space, that is physical space. pi/2 is the sum of the weights between a and b."; "rule and
 record"). π/2 is the sum of the weights between a and b: the Cauchy density, dt/(1 + t²), from all a to all b. The
 weights are the relation space's; the sum is reached only as a total, at no K (R1607), and the summing is physical
 space's (R1957). There is no distance in relation space (R1694): the quarter arc's length is the same number, π/2, but
-it is physical space's, once the 1 has a size. π comes with the declaration a = b: the thumb is the 1 that puts a = b at
-the nexus, t = 1, so a = b is already in the weights, and the sum splits evenly about it, π/4 on each side. Never call
-π/2 a distance in relation space.
+it is physical space's, once the 1 has a size. π comes with the declaration, which is B = A (R1962, below). a = b is
+only a place, the nexus, and needs no declaring: the thumb is the 1 that puts it at t = 1, so it is already in the
+weights, and the sum splits evenly about it, π/4 on each side. Never call π/2 a distance in relation space.
 
 *h and v, the thumb valued* (R1961; Tom: "h and v are a and b, with one difference, the thumb has been assigned a value
 from physical space."; "you can divide out the thumbs physical space assignment by dividing h from v, which returns it
@@ -410,15 +413,17 @@ space, that B = A, written V = H in the older letters (R1766). Relation space ha
 no B = A (R1644). The circle, the angle and π are drawn once B = A is declared (§6; R1960). Never say A and B, or H and
 V, are in relation space or placed in it.
 
-*The thumb, assigned and unassigned* (R1963; Tom: "does the thumb divide out cleanly. we should be able to assign it and
-then un assign it cleanly."; "rule and record"). Assigning the thumb's value L is one multiplication, h = L·a and v =
-L·b, so it is undone by one division with nothing left over, in three ways, each exact: by L, if it is known, h/L = a
-and v/L = b; by v over h, v/h = b/a = t, L cancelling unknown (R1961); and by the whole, since h + v = L(a + b) = L, so
-h/(h + v) = a and v/(h + v) = b, L again unknown. Written in the chord's chart, h + v = L and (h + v)/L = 1 = a + b;
-written in the slope chart, the thumb laid from home, h = L and v = t·L, the thumb ending at the nexus where v = h
-(R1822). L is one factor either way and divides out the same way, v/h = t: the two are one assignment in two charts. It
-is clean only where one value is given to both. Were a and b given different values, H·a and V·b, the ratio would carry
-V/H, which nothing in h and v removes, only a bridge (R1766, §6 "B = A and B*"); that one value serves both is what the
+*The thumb, assigned and unassigned* (R1963; Tom: "does the thumb divide out cleanly. we should be able to assign it
+and then un assign it cleanly."; "rule and record"). Assigning the thumb's value L is one multiplication, h = L·a and
+v = L·b, so it is undone by one division with nothing left over, in three ways, each exact: by L, if it is known, h/L
+= a and v/L = b; by v over h, v/h = b/a = t, L cancelling unknown (R1961); and by the whole, since h + v = L(a + b) =
+L, so h/(h + v) = a and v/(h + v) = b, L again unknown. Written in the chord's chart, h + v = L and (h + v)/L = 1 =
+a + b; written in the slope chart, the thumb laid from home, h = L and v = t·L, the thumb ending at the nexus where v =
+h (R1822). L is not the same stretch in the two. On the chord it is the whole the two make, and the nexus is half way
+along it, h = v = L/2; in the slope chart it is the thumb itself, and ends at the nexus. In each it is the chart's
+unit, one factor given to both, and it divides out the same way, v/h = t: one assignment in two charts. It is clean
+only where one value is given to both. Were a and b given different values, H·a and V·b, the ratio would carry V/H,
+which nothing in h and v removes, only a bridge (R1766, §6 "B = A and B*"); that one value serves both is what the
 declaration V = H says (R1962). The multiplying and dividing are physical space's (R1957).
 
 *Why the two are kept apart* (Tom: "so the question is why bother separating relational space from physical space. it's
@@ -468,17 +473,18 @@ is comes with the orientation (R1744, R1815).
 
 **What it is not.** Three pictures have been tried and each fails in a way that teaches.
 
-- *Lengths.* A and B, the total sizes of the two relations, are physical space's; relation space has none (R1962). Taken
-  for it, they bring in scale, a second size and an error B*/A, B* being b's true size, that only a bridge, an amount
-  known from outside, removes (§6). The relation is the same whatever sizes physical space gives the two (R1673, R1962).
-  - *Containers.* A bucket, a tank, an account: each holds its own amount and changes without the other noticing. Two
+- *Lengths.* A and B, the total sizes of the two relations, are physical space's; relation space has none (R1962).
+  Taken for it, they bring in scale, a second size and an error B*/A, B* being b's true size, that only a bridge, an
+  amount known from outside, removes (§6). The relation is the same whatever sizes physical space gives the two
+  (R1673, R1962).
+- *Containers.* A bucket, a tank, an account: each holds its own amount and changes without the other noticing. Two
   containers are two things, and "filling one empties the other" has to be imposed by fixing a total. A container is a
-  fair picture of a thing with an amount, a write (§4), and never of a relation (R1681). - *Facings.* A relation space
-  is every way relation a and relation b stand relative to each other, and it is not put together out of facings. A
-  facing is bookkeeping: a member, a or b, as kept reads count it, all there or not there at all ("full or empty";
-  R1817, R1733). Counted alone it measures a quarter turn, π/2, the dual vantage's name for it (R1637, R1679; §2, "The
-  shape, member by member"). The direction faced is another thing, the **orientation**, and it is the orientation that
-  gives home (R1624, R1744).
+  fair picture of a thing with an amount, a write (§4), and never of a relation (R1681).
+- *Facings.* A relation space is every way relation a and relation b stand relative to each other, and it is not put
+  together out of facings. A facing is bookkeeping: a member, a or b, as kept reads count it, all there or not there
+  at all ("full or empty"; R1817, R1733). Counted alone it measures a quarter turn, π/2, the dual vantage's name for
+  it (R1637, R1679; §2, "The shape, member by member"). The direction faced is another thing, the **orientation**, and
+  it is the orientation that gives home (R1624, R1744).
 
 **The relation space is what is read.** It is the set of all possible ways relation a and relation b stand relative to
 each other (R1684). A thing with a size is itself a write (§4). A write keeps which of the K places it laid, at K = 2
@@ -715,14 +721,17 @@ classical (`runs/no-mean/check.py`). `spinner.html` shows it, with a spinner one
 
 is a proper integral: both ends are reached, a = 0 is an ordinary end of the chord, and no infinity is declared. Its
 value is the one number that does not depend on the chart, 1.5707963…, which the angle's chart names π/2. Writing the
-decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call, and that is where
-π enters a relation space, and the only place (R1633, R1639). The π in a read's quantization loss is this one, a place
-being the total over K. The read's own operations, the density, its ratios, the nexus and the composition of ratios
-("Where the weight comes from", below), stay rational. The total has two routes and one number: integrated on the chord,
-each point a fraction, float64 rounding is reached at 20 Gauss–Legendre points (12 when split at the nexus), exact
-Simpson error falling as m⁻⁶; by the round trip through a hemisphere's arc it is still off by 1.4 parts in a hundred at
-40 points, falling about as 1/n (SWD run 1). The result does not change, only the route. A pair's relation space, whole,
-totals this one number, whatever the two things are and whatever it points at (R1728).
+decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call. So it is the
+total that brings π in, and nothing else does (R1633, R1639). Declaring B = A is one way to have a total: the 1 is then
+a length, and π/2 is the length of the quarter arc (§1, "π, the sum of the weights"; R1960, R1962). Summing the weight
+along the chord, as here, is another, and declares no length. Either way the summing is physical space's and never the
+read's (R1957). The π in a read's quantization loss is this one, a place being the total over K. The read's own
+operations, the density, its ratios, the nexus and the composition of ratios ("Where the weight comes from", below),
+stay rational. The total has two routes and one number: integrated on the chord, each point a fraction, float64 rounding
+is reached at 20 Gauss–Legendre points (12 when split at the nexus), exact Simpson error falling as m⁻⁶; by the round
+trip through a hemisphere's arc it is still off by 1.4 parts in a hundred at 40 points, falling about as 1/n (SWD run
+1). The result does not change, only the route. A pair's relation space, whole, totals this one number, whatever the two
+things are and whatever it points at (R1728).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s, which is the log-odds of b's share, it is the hyperbolic secant, greatest at the nexus, and Jeffreys's prior,
@@ -2362,7 +2371,7 @@ meets it at the slope of its turn from straight ahead, which is the games toolba
 either way 2 of 2, 2 of 4, 6 of 8, 12 of 16, 24 of 32 and 48 of 64 slots fall. So on the page the whole takes two
 looks. The factor of two is the drawing's choice, the inner hemisphere holding the whole in a half turn and the turn
 needing a whole one. Two looks back to back lay 2K equal slots over the whole, as many as one write of 2K slots, so a
-look drawn at K is half of a write of 2K and as fine as that read is.
+look drawn at K is half of a write of 2K and as fine as that write is.
 
 ## 4. Things are writes
 
@@ -4430,11 +4439,11 @@ readings from the pages.
 How a and b stand never asks a size, so B = A enters only where the relation is turned into amounts. The line falls at
 the change of case. The single vantage reads relation space: a and b, unit relations, ratios with no size, and no A or
 B, with the π-free part of geometry (a pivot and a picked point, slopes, the chord, tangent addition; R1600). The dual
-vantage completes it into geometry held whole: A and B, sizes placed on a and b, the 1 between them made a length, with
-the circle, angles, a total and π (R1633, R1694). Neither is the thing it holds (R1642). Neither vantage is clean. The
-single rests on what is put in, for the read and for the write, and the dual on B = A besides. Two wholes declare no
-size: a completed shape held whole, both sizes and N known (R1578), and one counted round, find by find, by a record
-("One look, and once round" below; R1607).
+vantage completes it into geometry held whole: A and B, the total sizes of the two in physical space (R1962), the 1
+between them made a length, with the circle, angles, a total and π (R1633, R1694). Neither is the thing it holds
+(R1642). Neither vantage is clean. The single rests on what is put in, for the read and for the write, and the dual on
+B = A besides. Two wholes declare no size: a completed shape held whole, both sizes and N known (R1578), and one
+counted round, find by find, by a record ("One look, and once round" below; R1607).
 
 **The nexus, to each vantage** (R1894). The relation space is uniform: no place in it is preferred, and any place can be
 home, a write's K places alike from it (§2; R1824; R1955). Uniform is said of that, and not of how its weight lies along
@@ -5726,7 +5735,7 @@ a stream, a cluster's members against its field.
 
 The part goes in seven sections: directions in data (§12); spin, light and a pull (§13); the engines (§14); the cycle
 put to work (§15); what in the world does part or all of the write (§15a); the primes, with a and b whole numbers, which
-is arithmetic and no physical space (§15b); and what it all comes to (§16). Each section names what plays a and b, what
+is arithmetic and no physics (§15b); and what it all comes to (§16). Each section names what plays a and b, what
 is the stage and what the paint, and what was checked, and points to *Reads and Writes in Physics*
 (`papers/reads-and-writes-physics.md`) and the runs file (`papers/reads-and-writes-runs.md`) for the run-by-run record.
 Every number is a reproduction of a known result (R1598) unless it says otherwise. "Write" is the working wording here
@@ -8034,33 +8043,34 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   that moves nothing in the world was found that is all of it (§15a; R1859, R1861, R1865). A sharp answer is not
   wanted there (R1848). A cycle needs such a step as much as the keeping. One thing can do both, a home that is drawn
   to the thing (§15a; R1833), but only as deep as one read, and with no place of the K kept at each act. Something
-  falling from a ridge keeps one of the K, but once, and it has to be set there finely (§15a; R1835). - *What K comes
-  out of, for a thing* (R1659). Physical space does not set it (R1958). Until this is named, by routes physics does
-  not already tie and whose tie hangs on no criterion (R1802, R1805), the cycle predicts nothing of its own.
+  falling from a ridge keeps one of the K, but once, and it has to be set there finely (§15a; R1835).
+- *What K comes out of, for a thing* (R1659). Physical space does not set it (R1958). Until this is named, by routes
+  physics does not already tie and whose tie hangs on no criterion (R1802, R1805), the cycle predicts nothing of its
+  own.
 - *What gives the beat.* The cycle has no tick (§4; R1877) and the write asks for none: a beat is wanted for rests
   alone, and need not be even (§5, "What a beat is for"; R1866). What in the world would be that beat is not known. In
   the framing it can be another cycle at the same vantage, whose leavings bring the first's reads (§5; R1925, R1933).
-  What makes acts even, where they are, is a part that comes back or many meetings counted, and nothing in a cycle (§11;
-  R1788).
+  What makes acts even, where they are, is a part that comes back or many meetings counted, and nothing in a cycle
+  (§11; R1788).
 - *What sets which place lies across* from one act to the next, for a thing in the world. It is not in the relation
-  space, and for a thing that moves not in the record either; for one that holds still, read by the first page's write,
-  kept places tell most of it (§10; R1739, R1783, R1919). Within the framing, where two cycles at one vantage, one
-  reading a moving thing and one a still one, are tied by one rule that rolls the place across for both, the still one's
-  kept places tell most of it for both (§10; R1931, R1933).
+  space, and for a thing that moves not in the record either; for one that holds still, read by the first page's
+  write, kept places tell most of it (§10; R1739, R1783, R1919). Within the framing, where two cycles at one vantage,
+  one reading a moving thing and one a still one, are tied by one rule that rolls the place across for both, the still
+  one's kept places tell most of it for both (§10; R1931, R1933).
 - *Which laws of the world are not the same in a mirror.* Two reads are told how they face by a paint, or a law of
-  paint, that is not the same in a mirror, and by nothing in a cycle (§5; R1744, R1770, R1771, R1773). Which laws are so
-  is physical space's question, and is not worked.
+  paint, that is not the same in a mirror, and by nothing in a cycle (§5; R1744, R1770, R1771, R1773). Which laws are
+  so is physical space's question, and is not worked.
 - *Why a shape held whole has the members it has.* No read can put the question (§2; R1732, R1764).
-- *Whether a third has to be possible* (§2; R1742, R1906). A pair is the same pair with or without a third, since every
-  pair with its places alike has the same ring, and crossing names the places alike whichever third it is (§2, "Why a
-  third should be possible"). With a third possible and K places on every read, linear recombination, and so the Cauchy,
-  comes out (R1819, R1829, R1830), and every read has its K places because no place is preferred and reads close (§2,
-  "Why every read has its K places"; R1904), the K places being a write's, laid in physical space (R1955), where that no
-  place is preferred is held and not shown (§2, "Why these things are worth putting in"; R1918). That a third is
-  possible has a reason too, that a and b have no size, and no proof: a pair alone could count its steps, and does not
-  force the rule. No read holds a third (R1817).
-- *How things aggregate*, faces cancelling or giving a collective face: physical space's, no mechanism proposed (R1671).
-  With it goes what makes some things count as one (§2; R1763, R1764).
+- *Whether a third has to be possible* (§2; R1742, R1906). A pair is the same pair with or without a third, since
+  every pair with its places alike has the same ring, and crossing names the places alike whichever third it is (§2,
+  "Why a third should be possible"). With a third possible and K places on every read, linear recombination, and so
+  the Cauchy, comes out (R1819, R1829, R1830), and every read has its K places because no place is preferred and reads
+  close (§2, "Why every read has its K places"; R1904), the K places being a write's, laid in physical space (R1955),
+  where that no place is preferred is held and not shown (§2, "Why these things are worth putting in"; R1918). That a
+  third is possible has a reason too, that a and b have no size, and no proof: a pair alone could count its steps, and
+  does not force the rule. No read holds a third (R1817).
+- *How things aggregate*, faces cancelling or giving a collective face: physical space's, no mechanism proposed
+  (R1671). With it goes what makes some things count as one (§2; R1763, R1764).
 - *A different number for the same question*, the data choosing: the last kind of seam in §16, and none yet.
 - *Joinings with no gap.* Orders (R792) and maps between reads (R825, R826) are different structures: an order has no
   cycle, a map has an inverse and can cycle, and two quarter turns of space joined in the two orders land 120° apart.
@@ -8087,9 +8097,9 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   first. Those whose number turns on the units are the dual vantage's to need, which is dimensional analysis; the pure
   numbers are the same in both, and neither gives them (§14, "One top"). That a 2π or a 4π marks the dual vantage's
   declared whole is broken: some are of another total, and most come and go with writing ħ for h.
-- *Small ones in physics* (physics §12.2): why the counts by light give 1.2; one factor on every distance, from an error
-  in the length carried in, against a parallax zero-point, which is added to every parallax; the duality relation with
-  photons at unequal shares; and the change of units generalised as a test for convention.
+- *Small ones in physics* (physics §12.2): why the counts by light give 1.2; one factor on every distance, from an
+  error in the length carried in, against a parallax zero-point, which is added to every parallax; the duality
+  relation with photons at unequal shares; and the change of units generalised as a test for convention.
 - *Left by single runs:* posits and Schwartz's map against the slots; the gravitational energy reading; why cluster
   edges are not reproduced (BLC); where the primes' switch to chance lies (GPD); a clean single-mode cavity for FPK; a
   carried interval widened to match the read's (CCV).

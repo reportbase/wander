@@ -3603,15 +3603,16 @@ a and relation b, the chord a + b = 1 (in h and v, v/h = b/a; R1961), home and h
 where a = b (R1681).
 
 Relation a and relation b, not buckets (R1681). A relation space is relation a and relation b, the two parts of one
-relation, so the more of a, the less of b, with nothing added; buckets are containers, two things that never relate, and
-picture a thing, not a relation. The SHV reads how a and b stand and sizes neither; the DHV gives a and b sizes, H and
-V, declares them equal, and only there does the relation become the amounts this paper's bridges carry.
+relation, so the more of a, the less of b, with nothing added; buckets are containers, two things that never relate,
+and picture a thing, not a relation. The SHV reads how a and b stand and sizes neither; the DHV gives a and b sizes, H
+and V, and declares that the 1 is a length, V = H (R1766), and only there does the relation become the amounts this
+paper's bridges carry.
 
-The two vantages on a and b (R1674, R1681). With N unknown, the SHV sizes neither relation and reads how a and b stand,
-the chord's a = 1/(1 + s), every value held in K slots, half the heat each side of the corner whatever N; the DHV gives
-a and b sizes and declares them equal, V = H, to get a whole: a total, scale, a mean and π, every length off by V*/H
-until a bridge. That is the K and N relation spaces of §13.1 in one picture, and it says where V = H enters: only where
-the relation is turned into amounts, which is where this paper's bridges are needed.
+The two vantages on a and b (R1674, R1681). With N unknown, the SHV sizes neither relation and reads how a and b
+stand, the chord's a = 1/(1 + s), every value held in K slots, half the heat each side of the corner whatever N; the
+DHV gives a and b sizes and declares that the 1 is a length, V = H (R1766), to get a whole: a total, scale, a mean and
+π, every length off by V*/H until a bridge. That is the K and N relation spaces of §13.1 in one picture, and it says
+where V = H enters: only where the relation is turned into amounts, which is where this paper's bridges are needed.
 
 The thumb ends at the corner (R1677, R1822). In the SHV neither relation has a size, and the thumb is the gap from the
 pivot to the picked point, the read's unit. Laid from home it ends at the corner a = b, s = 1, the stage's median: no
@@ -4092,34 +4093,37 @@ the double pulsar, B1913+16; the assessment R1622's]
 
 *Where the SHV is the preferred path* (R1627; Tom: "seems that the latest results already show that shv is preferred
 derivation path for some things,", then "Yes, record it"). The series' assessment, each part measured. The SHV is the
-preferred path wherever directions are computed, estimated from data, or given their even weight; elsewhere it ties, or
-loses where the errors are honest and the sample clean (§13.5); and of the numbers both compute one favours the DHV,
-paid in calls: the octant's smooth total and payloads reach float64 in 7 nodes a dimension in spherical coordinates
-against 12 and 13 in the root-free charts, paying one to four transcendental calls a node for the fewer nodes (OCT).
-Recovery after a jump in scale, which looked like a second, goes to the write's gear and the K slots it keeps among
-(R1628, R1700), on either route. The DHV's constant-gain log filter recovers faster than any finite read whose write
-keeps no memory, levels included (1.3 to 2 times as fast as the best at K = 16, 1.1 to 1.6 times K = 64 and 128; BTL
-runs 1, 2 and 4); a one-bit read whose write keeps a gear of a few bits recovers in a fifth to a quarter of its time,
-overshooting more, on KiDS mostly by the gear's step cap and on LIGO not (BTL runs 3 and 5); the filter given that same
-gear settles faster than the one-bit read and overshoots less, reading a float and its logarithm a cycle to the bit (BTL
-run 4); and matched in both, a gear in the write and 128 Cauchy slots in the read, with no transcendental call a cycle,
-the slot reader recovers at the geared filter's pace (settle 1.03 to 1.28 of it) and overshoots as far on LIGO (0.67
-against 0.61), with KiDS's overshoot unresolved (1.27 against 0.67, the twelve jumps behind each median spread 0.4 to
-2.9; BTL run 5, killed there by its bands). - **Computing with directions.** Pairs and tangent addition in place of
-angles: fewer transcendental calls and better   float accuracy, exact on integer turns (SHX, SHS, PSV, VSK, the drone);
-the pool and swarm engines are built on it   (R1604). Preferred in practice. For a smooth total over the octant the
-angle's chart needs fewer nodes, 7 a dimension   against 13 in the half-slope chart, which needs no call (OCT): calls
-against nodes, a trade. [simulation, exact] - **Estimating from heavy-tailed or directional data.** The median at the
-corner holds where the carried mean fails   (SHS, PLX, R1609); where a play paints the stage evenly (KiDS's shapes,
-ground motion, tides and the pole: ISO, SMN,   KDT), the read's median and slots meet it closely (KiDS's quartiles
-within 0.6%, the tides and the pole inside bands set beforehand); those runs are about the paint, not evidence for the
-stage (R1695). The right estimator, not only an equivalent one; where it wins on data, and only there, is in §13.5.
-[exact, data] - **Deriving the even weight on directions.** Granted that the two relations recombine linearly (R1686;
-for three   members it comes out of two smaller conditions, and for a pair that is the same pair beside a third, R1741,
-R1742),   tangent addition and its small turn give the heat with no constant; π enters only when a total is declared
-(RCP,   R1601, R1602). A preferred derivation path in the strict sense: it shows where π comes from, which the angle's
-route   hides. [exact] - **Naming what is assumed.** Each declaration (V = H, a total, the vertical) is named where the
-DHV leaves it unsaid   (R1577, R1580). Preferred for clarity, not for a number. [reading]
+preferred path wherever directions are computed, estimated from data, or given their even weight; elsewhere it ties,
+or loses where the errors are honest and the sample clean (§13.5); and of the numbers both compute one favours the
+DHV, paid in calls: the octant's smooth total and payloads reach float64 in 7 nodes a dimension in spherical
+coordinates against 12 and 13 in the root-free charts, paying one to four transcendental calls a node for the fewer
+nodes (OCT). Recovery after a jump in scale, which looked like a second, goes to the write's gear and the K slots it
+keeps among (R1628, R1700), on either route. The DHV's constant-gain log filter recovers faster than any finite read
+whose write keeps no memory, levels included (1.3 to 2 times as fast as the best at K = 16, 1.1 to 1.6 times K = 64
+and 128; BTL runs 1, 2 and 4); a one-bit read whose write keeps a gear of a few bits recovers in a fifth to a quarter
+of its time, overshooting more, on KiDS mostly by the gear's step cap and on LIGO not (BTL runs 3 and 5); the filter
+given that same gear settles faster than the one-bit read and overshoots less, reading a float and its logarithm a
+cycle to the bit (BTL run 4); and matched in both, a gear in the write and 128 Cauchy slots in the read, with no
+transcendental call a cycle, the slot reader recovers at the geared filter's pace (settle 1.03 to 1.28 of it) and
+overshoots as far on LIGO (0.67 against 0.61), with KiDS's overshoot unresolved (1.27 against 0.67, the twelve jumps
+behind each median spread 0.4 to 2.9; BTL run 5, killed there by its bands).
+- **Computing with directions.** Pairs and tangent addition in place of angles: fewer transcendental calls and better
+  float accuracy, exact on integer turns (SHX, SHS, PSV, VSK, the drone); the pool and swarm engines are built on it
+  (R1604). Preferred in practice. For a smooth total over the octant the angle's chart needs fewer nodes, 7 a
+  dimension against 13 in the half-slope chart, which needs no call (OCT): calls against nodes, a trade. [simulation,
+  exact]
+- **Estimating from heavy-tailed or directional data.** The median at the corner holds where the carried mean fails
+  (SHS, PLX, R1609); where a play paints the stage evenly (KiDS's shapes, ground motion, tides and the pole: ISO, SMN,
+  KDT), the read's median and slots meet it closely (KiDS's quartiles within 0.6%, the tides and the pole inside bands
+  set beforehand); those runs are about the paint, not evidence for the stage (R1695). The right estimator, not only
+  an equivalent one; where it wins on data, and only there, is in §13.5. [exact, data]
+- **Deriving the even weight on directions.** Granted that the two relations recombine linearly (R1686; for three
+  members it comes out of two smaller conditions, and for a pair that is the same pair beside a third, R1741, R1742),
+  tangent addition and its small turn give the heat with no constant; π enters only when a total is declared (RCP,
+  R1601, R1602). A preferred derivation path in the strict sense: it shows where π comes from, which the angle's route
+  hides. [exact]
+- **Naming what is assumed.** Each declaration (V = H, a total, the vertical) is named where the DHV leaves it unsaid
+  (R1577, R1580). Preferred for clarity, not for a number. [reading]
 
 Where it is not yet preferred: in quantum mechanics and linear gravity it reproduces with fewer declarations, not
 measured to be easier to work; in nonlinear gravity its method has reached the static field's first order (PSL: β = 1 and Mercury by two pivots' reads) and the two-body terms (TWP: the EIH equations and the double pulsar). No number differs (kind #
@@ -4311,38 +4315,40 @@ value or receptor density in levels against the heat's sech u.
 
 *Searched a fifth time, 11 December: the thumb as the synthesis bridge* (Tom: "the question is how does a shape form,
 who synthesized it.", "it's the synthesis bridge how do multiple shv reads combine into shapes that can be held by the
-dhv", "right, but for the dhv to hold a shape, it must assume v = h. and for the shv to do anything, it must assign his
-thumb to h. you see the connection?", "has any said this so cleanly. the pieces, sure, but together as a mechanism",
-then "yes, run the search"). The reading searched for, ruled the same day as the central premise of the papers (R1631):
-one declaration does three jobs (since revised: the single vantage forces the point and declares nothing of it, and only
-the DHV declares, that the 1 is a length; R1703, R1766, R1885). A read's thumb, the gap from its pivot to the point
-picked (written H only by a writer, R1633), starts it (the median at the thumb, the corner, the cull); the thumb carried
-from pivot to pivot lets the pivots' sweeps set into one figure; and V = H, by which the DHV holds a figure, is the same
-declaration made for the other party and every pivot at once. The figure is then exact in thumbs, off from amounts by
-one factor, V*/H (R1613). Six searches, read as their summaries give them. - **Weyl's gauge of length (1918).** The
-nearest mechanism. In a purely infinitesimal geometry a unit of length must be chosen at each point before any length is
-had; only ratios at a point carry content; a length connection carries the unit to the neighbouring point, and lengths
-at distant points compare only along a path, path-independently only when the length curvature vanishes; physics must
-not depend on the local choice, as a gauge system is as necessary as a coordinate system. The local unit, its being
-chosen, its transport and the comparison along a chain are all there. Not there: a reader, the unit as the median of
-what is read, the Cauchy, a corner, and the holding of a figure as the same declaration. Weyl's purpose was a unified
-field; the scale gauge was set aside after 1929 for the phase. - **Free mobility (Helmholtz; the Helmholtz–Lie
-problem).** A geometry with figures that can be compared needs a rigid body carried anywhere unchanged, read as a fact,
-a convention or a precondition of measurement: the thumb carried, as the condition of holding a figure. No reader, no
-median, no Cauchy. - **Coordinative definitions (Reichenbach; Poincaré).** The unit of length is fixed by convention,
-which is what makes an empirical choice of geometry possible; the unit is any observer's choice, made common for
-comparison. The declaration without its mechanism: nothing on what the choice does for one reader or how views join. -
-**Monocular mapping (SLAM).** From directions alone a map is had only up to a similarity: seven freedoms, the rigid six
-and one scale (Sim(3)); the scale is unobservable, must be carried from keyframe to keyframe, and drifts, so a loop can
-come home at another scale (Strasdat, Montiel and Davison 2010; Engel, Schöps and Cremers 2014); it is fixed by
-anchoring one distance. The carrying and the single factor, in engineering: the join of many views up to one factor, its
-error, its fix. No unit tied to the reader's median, no Cauchy. - **Eye height as the unit (Sedgwick's horizon ratio;
-body-scaled perception).** The observer's own height is the unit in which the ground's objects are sized: an object's
-height over eye height is read from where the horizon cuts it, at any distance (Sedgwick 1973), and body-scaled work
-takes eye height, arm and hand as the units of perceived space. The thumb as the reader's unit, in perception. No
-carrying between standpoints into one figure, no Cauchy. - **A unit at the median of a Cauchy.** Statistics has the
-median as the robust estimate of a Cauchy's location and median-based scale estimates equivariant to units; no source
-ties an observer's unit to the median of what it reads.
+dhv", "right, but for the dhv to hold a shape, it must assume v = h. and for the shv to do anything, it must assign
+his thumb to h. you see the connection?", "has any said this so cleanly. the pieces, sure, but together as a
+mechanism", then "yes, run the search"). The reading searched for, ruled the same day as the central premise of the
+papers (R1631): one declaration does three jobs (since revised: the single vantage forces the point and declares
+nothing of it, and only the DHV declares, that the 1 is a length; R1703, R1766, R1885). A read's thumb, the gap from
+its pivot to the point picked (written H only by a writer, R1633), starts it (the median at the thumb, the corner, the
+cull); the thumb carried from pivot to pivot lets the pivots' sweeps set into one figure; and V = H, by which the DHV
+holds a figure, is the same declaration made for the other party and every pivot at once. The figure is then exact in
+thumbs, off from amounts by one factor, V*/H (R1613). Six searches, read as their summaries give them.
+- **Weyl's gauge of length (1918).** The nearest mechanism. In a purely infinitesimal geometry a unit of length must
+  be chosen at each point before any length is had; only ratios at a point carry content; a length connection carries
+  the unit to the neighbouring point, and lengths at distant points compare only along a path, path-independently only
+  when the length curvature vanishes; physics must not depend on the local choice, as a gauge system is as necessary
+  as a coordinate system. The local unit, its being chosen, its transport and the comparison along a chain are all
+  there. Not there: a reader, the unit as the median of what is read, the Cauchy, a corner, and the holding of a
+  figure as the same declaration. Weyl's purpose was a unified field; the scale gauge was set aside after 1929 for the
+  phase.
+- **Free mobility (Helmholtz; the Helmholtz–Lie problem).** A geometry with figures that can be compared needs a rigid
+  body carried anywhere unchanged, read as a fact, a convention or a precondition of measurement: the thumb carried,
+  as the condition of holding a figure. No reader, no median, no Cauchy.
+- **Coordinative definitions (Reichenbach; Poincaré).** The unit of length is fixed by convention, which is what makes
+  an empirical choice of geometry possible; the unit is any observer's choice, made common for comparison. The
+  declaration without its mechanism: nothing on what the choice does for one reader or how views join.
+- **Monocular mapping (SLAM).** From directions alone a map is had only up to a similarity: seven freedoms, the rigid
+  six and one scale (Sim(3)); the scale is unobservable, must be carried from keyframe to keyframe, and drifts, so a
+  loop can come home at another scale (Strasdat, Montiel and Davison 2010; Engel, Schöps and Cremers 2014); it is
+  fixed by anchoring one distance. The carrying and the single factor, in engineering: the join of many views up to
+  one factor, its error, its fix. No unit tied to the reader's median, no Cauchy.
+- **Eye height as the unit (Sedgwick's horizon ratio; body-scaled perception).** The observer's own height is the unit
+  in which the ground's objects are sized: an object's height over eye height is read from where the horizon cuts it,
+  at any distance (Sedgwick 1973), and body-scaled work takes eye height, arm and hand as the units of perceived
+  space. The thumb as the reader's unit, in perception. No carrying between standpoints into one figure, no Cauchy.
+- **A unit at the median of a Cauchy.** Statistics has the median as the robust estimate of a Cauchy's location and
+  median-based scale estimates equivariant to units; no source ties an observer's unit to the median of what it reads.
 
 What the fifth search shows: each piece is stated, several well known. The local unit chosen and carried is Weyl's;
 the carried rigid unit as the condition of figures is Helmholtz's; the unit as convention is Poincaré's and

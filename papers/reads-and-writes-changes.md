@@ -2778,6 +2778,22 @@ tangent addition of a fixed rational slope leaves the small results not in print
 bound is named as Wirtinger's inequality. §2's short argument for C2.27 now rules out going round giving the identity.
 The first page is as it was; its tension with R1955, which the evaluation names, is left for Tom.*
 
+*29 December 2026: five lines brought in line with R1959 to R1963, and lists mended (Tom: "yes, fix the five lines and
+the broken lists"). §1: π comes with the declaration B = A, a = b being only a place; an anchored pair is one that is
+also different and composed by the turn; the thumb's value L is the whole on the chord and the thumb itself in the
+slope chart. §6 has A and B as total sizes in physical space, not placed on a and b. The physics paper's §13 no longer
+has the dual vantage declare the two equal (R1766). List items run together in §1, the Closing and the physics paper
+stand on their own lines again. C4.56 and C4.60 reworded. No new ruling; the first page is as it was.*
+
+*29 December 2026: two slips of the text (Tom: "yes, fix the four text slips"; the other two, the broken lists, were
+mended just before). Part III's opening has the primes as arithmetic and "no physics", as §15b does, and §3's last line
+has a look half of a write and as fine as that write. No ruling, no claim changed; the first page is as it was.*
+
+*29 December 2026: §2's line on where π enters (Tom: "yes, reword the π line in section 2"). It said that the total is
+the only place, and §1 that π comes with the declaration B = A. It now says that the total is what brings π in, and that
+declaring B = A is one way to have a total, summing the weight along the chord another, which declares no length. No new
+ruling, no number changed; the first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
