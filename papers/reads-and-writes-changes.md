@@ -2949,6 +2949,14 @@ chain's inputs once and move the turn's picture into "The map", and the ring now
 (R1938), its K places a write's (R1965): 52 lines to 49. B5 was dropped, as saving next to nothing. No ruling and no
 claim's kind changed; C5.19, C5.57 and C5.60 keep their headings.*
 
+*29 December 2026: §5's C made (Tom: "Apply and go on"; `plans/section-5-cuts.md`). Five side results give their result
+and point to their plan for the figures, each plan keeping the passage word for word: "What no range costs" (a new
+`plans/no-range.md`), "A second ratio, to hold the crossing" (`plans/keeper.md`), "Where it was given" and "What the
+world gives two reads" (`plans/orientation.md`), "With three members the cycle is still a pair's"
+(`plans/pair-three-parties.md`), and in "How much of the record is enough" the two paragraphs before "One rule for the
+step" (`plans/moving-record.md`). About 47 lines off §5. Every ruling, classical source and script the passages cited
+is still cited; no ruling and no claim's kind changed, and the claims keep their headings.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -82,3 +82,21 @@ statement that one fixed step equals the whole record; that is thin, and it may 
 > or the stretch is the price of a thing that holds still, where the step has to halve at every act. The step's size is
 > the stream's, and is put in. Where the thing moves half a slot or more between reads, a cycle gains nothing over
 > reads that stand alone.
+
+## As it stood in *Reads and Writes* §5 until 29 December 2026
+
+*Kept here word for word when §5 was shortened (Tom: "Apply and go on"; `plans/section-5-cuts.md`, C). The paper now
+gives the result and points here for the figures.*
+
+*No one step is best both ways.* Let a thing move evenly by up to m either way, so that σ is 0.577 m. Just after a read
+a step of m leaves home 0.577 m from it (root mean square) and never more than m, as the middle of all the record allows
+does. A step of σ leaves it 0.394 m, as the record's best guess does, but now and then far more than m, and no bound is
+had (computed, `runs/section-5-cold/check.py`, `third.py`).
+
+*With no step chosen.* Put home at the middle of the last kept place, and the step is half a slot. That tells the thing
+to 1/2 + m, within twice the best once m is a sixth of a slot or more. From half a slot on, no rule for homes narrows
+the widest the thing can be out, half a slot either way, below what leaving home where it is gives. On the mean a cycle
+still gains there: for a thing that moves up to half a slot either way, evenly, the distance after a read is 0.197 of a
+slot by the record's best guess and by one step of σ alike, and 0.289 by reads that stand alone (root mean square,
+computed, `runs/moving-record/average.py`). So what a cycle gains is most from what is slow against the slots: without
+end from a thing that holds still, and down to 2m, at the widest, from one that moves.

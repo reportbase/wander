@@ -130,3 +130,7 @@ as a system" tightened, with the round table added on 28 December kept; 78 lines
 kept. B2, B3 and B5 were drafted and shown. Then (Tom: "Apply and go on") B3 was made, 97 lines to 82, and B2, 52 to 49, which also took out a
 "closed into a ring by the join" the join sweep had missed. B5 was dropped: it saved a line. B came to far less than
 estimated, since what looked said twice was mostly arguments and figures. C is next.
+
+*29 December 2026, C (Tom: "Apply and go on").* C1 to C5 were made, each passage giving its result and pointing to its
+plan, which keeps it word for word; C1's plan, `plans/no-range.md`, was made for it. About 47 lines. What is left of the
+list is D, which hangs on where §6a belongs.
