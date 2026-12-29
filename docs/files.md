@@ -953,6 +953,15 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`up-and-down.html`, up by half, down by half (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`,
+section 61; §2's "Comparing is the ratio told from the nexus" (C2.39). An amount in blue goes to another in red, and the
+same change is made the other way, ten steps in all, green where it is home and violet where it is not. The change is
+told against what was there, (b − a)/a, or against the two together, (b − a)/(a + b), which is the ratio told with home
+at the nexus. Under it the two as one whole, and the two changed over, with how large the change is told to be from the
+gold, and every change from a tenth to ten times by what there and back leaves. `?to=` 10 to 1000, from 100; `?by=both`;
+`?n=` 0 to 10 steps; `?go=0`. `window.__updown` (`state`, `run`, `back`, `draw`). `nexus-home.html` is the read with
+that home. No text on it.
+
 *`how-heavy.html`, how heavy is it (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section 60; §5's
 "What no range costs" (C5.33). A beam with a known weight at one end, blue, and a thing at the other, red. At each look
 the pivot is set at the middle of the places still open, by the read's weight, and the beam tips one way; gold is where
