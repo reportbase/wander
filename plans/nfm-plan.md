@@ -159,8 +159,14 @@ difference down to the devices and their gating. Criterion 3 is still not met. T
 order parameter's size, and ρ measures only how two-fold the pattern is (equation (4)); neither is a spread of the spin
 direction. Between the two heats the six lobes come from "spatial and temporal averaging over multiple fluctuating
 domains", with no spread given. The six-fold anisotropy K₆ = 2 meV is a setting of their Monte Carlo, not a measurement,
-and a spread from it would come from a model, which the plan bars. Whether the supplementary information holds a spread
-was not checked. Run 1 stays not told.
+and a spread from it would come from a model, which the plan bars. Tom then gave the article's other files, read and not
+committed: its reporting summary (MOESM2, `0188bbf5…`) and the source data for Figs. 2, 3, 4 and Extended Data Fig. 1
+(MOESM3 to MOESM6, `c9e4c8e6…`, `6128da5f…`, `ca841d55…`, `b64a4e0f…`). The source data hold the Raman spectra, the
+signal against heat, its square root against 1 − T/T_N, the polar patterns at each heat with ρ, and the Monte Carlo's
+structure factors. None of them is a spread of the spin direction. ρ and the polar patterns carry the spin direction
+only through the fitted tensor model and averaged over domains in the spot, so a spread taken from them would need a
+model, which the plan bars. The Supplementary Information itself (MOESM1, with Supplementary Notes 4 to 7) was not among
+the files and was not checked. Run 1 stays not told.
 
 **What it says.** The hypothesis is untested on measured data. No measured system was found where both the q places'
 washing out and the spread of the direction there are measured. Gao et al.'s polarimetry, the one lead left, measures
