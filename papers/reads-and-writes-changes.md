@@ -2729,6 +2729,12 @@ write's K places are a ring of K pointers" (§3) and "Which K it is" (§4). §3 
 the write". C3.1, C3.2, C3.22 and C4.7 follow. In Part III "read" is left where it means the act of measuring. No new
 ruling; the first page is as it was.*
 
+*29 December 2026: R1959 (Tom: "the relation space is all the ways that a and b stand to other, such that a+b=1."; "rule
+and record"). §1 gains "Every anchored pair, one relation space": the relation space is all the ways a and b stand such
+that a + b = 1, the same for every anchored pair, with nothing of physical space in it, its 1 sizeless like the thumb's.
+In "Relation space and physical space" physical space now gives the size of the whole, not a + b = 1. C4.56 added. The
+first page is as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
