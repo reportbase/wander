@@ -265,3 +265,24 @@ move. It counts as a cushion met once, when the ball comes to it.
 4. The relations engine with the same rule: at least 1,390 of 1,400 breaks alike to 0.001 R.
 
 Script `runs/tbt/cushion.mjs`, output beside it.
+
+**What came out** (`cushion.txt`).
+
+1. **Passed.** 6,000 breaks: none froze, none went to the tick, at most 21 events at one moment.
+2. **Passed.** 162 of 163 cloth shots bit for bit; in the other, a break, a ball ends 0.18 R off. All 15 challenges solved.
+3. **Killed.** With pieces half as long a ball ends up to 0.068 R elsewhere (the middle shot by 0.002 R with three balls together, by nothing with one or
+   two). With `press` a tenth, up to 0.088 R, the middle shots about the same.
+4. **Passed.** 1,400 of 1,400 breaks alike, the middle one to 6·10⁻¹³ R. But breaks hardly ask for the rule: without it in the relations
+   engine they agree as well. So the made shots are the test.
+
+**The made shots.** 540 shots struck from afar never pressed a ball on a cushion. So the white was put close to a cushion as a head-on hit
+leaves it, hardly going and its follow kept: 540 again, by itself, behind a ball on the cushion, behind two. The engines agree to 0.001 R on 531. The
+other 9 are all behind two, by up to 0.024 R. There one engine finds a ball and the cushion met at one moment and the other finds them
+one after the other; why is not known. Without the rule in the relations engine 187 of the 540 come out otherwise.
+
+**A fault found and mended.** Until this run a ball touching a cushion, hardly going and pushed at it by its own spin, was not asked about
+again, and it went through the cushion: in 56 of 360 of these shots. No break did.
+
+**And another, in run 3's rule.** A touching pair that parted by a hair and came back was missed if a rounding had it sunk by 10⁻¹⁶, and then
+waited until it had sunk by `sink`. It is told now from where it is. With that, 0 of 1,200 clusters of mixed sizes hang on the listing (it was 3 or 4 in
+400), and the two engines, 1,399 of 1,400 before, agree on all. So what is written above of the grip and the ring was not the cause.
