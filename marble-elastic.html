@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A marble on an elastic</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 15a, "What gives way",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --card: #e9d9bd; --ridge: #b08d57; --onward: #6fa8dc; --back: #d9935c; --soft: #7b8290;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --card: #4b3f2c; --ridge: #96794a; --onward: #3f729f; --back: #9c6237; --soft: #9aa1ae; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --card: #4b3f2c; --ridge: #96794a; --onward: #3f729f; --back: #9c6237; --soft: #9aa1ae; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#card { touch-action: pan-y; cursor: grab; } #price, #undo { touch-action: pan-y; cursor: ew-resize; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 12px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A marble on an elastic</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegG">The grooves</span><div class="seg" id="segG" role="group" aria-labelledby="lsegG"><button type="button" data-v="0.6">Shallow</button><button type="button" data-v="1">Middling</button><button type="button" data-v="1.6">Deep</button></div></div>
+      <div class="ctl"><span id="lsegS">The card</span><div class="seg" id="segS" role="group" aria-labelledby="lsegS"><button type="button" data-v="0">Still</button><button type="button" data-v="1">Shaken</button></div></div>
+      <div class="ctl"><span id="lp">The hand</span><div class="seg" role="group" aria-labelledby="lp"><button type="button" id="bPlay">Go again</button><button type="button" id="bOurs">The first way</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="card"  role="group" tabindex="0" aria-label="A card with grooves across it. A green marble lies in one, tied by a red elastic to a ring that is the hand. Drag the ring along, fast or slowly, with stops, or use the arrow keys. The bar over the card is how far the hand can be from this groove before the marble gives way and goes to the next."></svg></div>
+  <div class="duo">
+  <div class="figure"><svg id="gone" viewBox="0 0 360 300" role="img" aria-label="The way the hand went, in time, and the marble going after it by stairs. Under them is what is kept, an arrow for each groove gone, to the right or to the left. Green is what the two lists share, violet what one of them has alone."></svg></div>
+  <div class="figure"><svg id="even" viewBox="0 0 360 300" role="img" aria-label="The same way at one pace, its stops left out, with the marble and what is kept."></svg></div>
+  </div>
+  <div class="duo">
+  <div class="figure"><svg id="price" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="For every reach, from half a groove to two: what it costs, how far off the marble is times how often it goes, for a hand that goes by chance. It is least at just one groove. The dotted line is a hand that goes steadily. The rings are walks. Press or drag to set the reach."></svg></div>
+  <div class="figure"><svg id="undo" viewBox="0 0 360 360" role="group" tabindex="0" aria-label="For every reach, how many of the marble goings undo the one before, below, and how many go on, above. At one groove they are half and half. Press or drag to set the reach."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A MARBLE ON AN ELASTIC (29 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 65).
+  // The paper's section 15a, "What gives way" (C5.63, R1862); runs/gives-way/check.py, parts A and C.
+  //
+  // A marble lies in a groove of a ridged card, tied by an elastic to a hand. It holds until the hand is G grooves off,
+  // then goes to the next groove, one at a time, and stops there: nothing carries it on, which is put in. G is set by
+  // how deep the grooves are against the pull of the elastic (Prandtl and Tomlinson's law). The hand makes no jump. So
+  // what is kept, the grooves gone to, hangs on the way the hand went and not on how fast. Shaken, the marble gives way
+  // early by chance, a new chance every twentieth of a second, and then how long it is left does count.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, N = 8, TICK = .05, SHAKE = .17, LEAST = .51, MOST = 2, M = 14, IN = 332, TAU = 2 * Math.PI, LONG = 60;
+  const WAY = [[0, 0], [1.6, 2.9], [4.6, 2.9], [5.8, 1.1], [7.8, 1.1], [10.2, 5.4], [11, 4.2], [12.4, 4.2], [14, 7.3], [16.5, 3.05]];
+  const state = { reach: q.has('reach') ? clamp(+q.get('reach') || 1, LEAST, MOST) : 1, shaken: q.get('shaken') === '1', way: WAY, own: false, seed: 2, t: Infinity };
+  function rand(seed) { let a = (seed * 2654435761) >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  const long = w => w[w.length - 1][0];
+  function hand(w, t) { if (t >= long(w)) return w[w.length - 1][1]; let a = 0, b = w.length - 1; while (b - a > 1) { const m = a + b >> 1; if (w[m][0] <= t) a = m; else b = m; } const [t0, x0] = w[a], [t1, x1] = w[b]; return t1 > t0 ? x0 + (x1 - x0) * clamp((t - t0) / (t1 - t0), 0, 1) : x1; }
+  // the same way gone at one pace, its stops left out, in the same time
+  function evenly(w) { let s = 0; const o = [[0, w[0][1]]]; for (let i = 1; i < w.length; i++) { const d = Math.abs(w[i][1] - w[i - 1][1]); if (d) { s += d; o.push([s, w[i][1]]); } } const T = Math.max(1, long(w)); return s ? o.map(([d, x]) => [d / s * T, x]) : [[0, w[0][1]], [T, w[0][1]]]; }
+  // every time the marble gives way: when, and the groove it goes to. The hand's way is gone along whole, stretch by stretch
+  function run(w, o = state, seed = o.seed) {
+    const G = o.reach, e = 1e-9; let home = Math.round(w[0][1]); const from = home, acts = []; const go = (t, d) => { home += d; acts.push([t, home, d]); };
+    const settle = (t, x, r) => { let n = 0; while (x - home >= r - e && n++ < 20) go(t, 1); while (home - x >= r - e && n++ < 20) go(t, -1); };
+    for (let i = 1; i < w.length; i++) { const [t0, x0] = w[i - 1], [t1, x1] = w[i], d = Math.sign(x1 - x0);
+      const at = x => t0 + (t1 - t0) * clamp((x - x0) / (x1 - x0 || 1), 0, 1);
+      if (!o.shaken) { while (d && (x1 - home) * d >= G - e) go(at(home + d * G), d); }
+      else { const g = o.dice || (o.dice = rand(seed)); for (let k = Math.ceil(t0 / TICK - e); k * TICK < t1 - e; k++) { const t = k * TICK, x = x0 + (x1 - x0) * (t - t0) / (t1 - t0), n = SHAKE * Math.sqrt(-2 * Math.log(1 - g())) * Math.cos(TAU * g()); if (Math.abs(x - home + n) >= G) go(t, x - home + n > 0 ? 1 : -1); } settle(t1, x1, G); } }
+    return { from, acts };
+  }
+  // the entries the two lists share, in order: the longest such row
+  function shared(a, b) { const n = a.length, m = b.length, L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1)); for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = a[i][2] === b[j][2] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]); const A = [], B = []; let i = 0, j = 0; while (i < n && j < m) if (a[i][2] === b[j][2]) { A[i++] = 1; B[j++] = 1; } else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++; return [A, B]; }
+  // how deep the grooves are against the pull, for a reach of G; and where the marble lies in its groove, pulled u off it
+  const reachOf = e => (Math.sqrt(e * e - 1) + Math.acos(-1 / e)) / TAU; function deep(G) { let lo = 1, hi = 30; for (let i = 0; i < 50; i++) { const m = (lo + hi) / 2; if (reachOf(m) < G) lo = m; else hi = m; } return lo; }
+  function lies(u, e) { const s = Math.sign(u), v = Math.abs(u); let lo = 0, hi = Math.acos(-1 / e) / TAU; for (let i = 0; i < 30; i++) { const m = (lo + hi) / 2; if (m - v + e * Math.sin(TAU * m) / TAU < 0) lo = m; else hi = m; } return s * lo; }
+  // a hand that goes by chance, forty short steps to a groove: how many acts, how far off, and how many undo the last
+  const walks = {}; function walk(G, n = 2400000) { const k = 'g' + G.toFixed(3); if (walks[k]) return walks[k]; const g = rand(Math.round(G * 1000)), S = 40, r = Math.round(G * S); let x = 0, sq = 0, acts = 0, undo = 0, last = 0; for (let i = 0; i < n; i++) { x += g() < .5 ? 1 : -1; sq += x * x; if (Math.abs(x) >= r) { const d = Math.sign(x); x -= d * S; acts++; if (d === -last) undo++; last = d; } } return walks[k] = { cost: sq / n / S / S * acts / (n / S / S), undo: undo / Math.max(1, acts) }; }
+
+  let W = 800, H = 250, R = null, E = null, SA = [], SB = [], WE = null, e = 4.6; const X = v => 34 + v / N * (W - 68), now = () => Math.min(state.t, long(state.way));
+  const homeAt = (r, t) => { let h = r.from, last = null; for (const a of r.acts) { if (a[0] > t) break; last = a; h = a[1]; } return [h, last]; };
+  function card() {
+    W = Math.max(292, Math.min(832, $('card').clientWidth || 800)); $('card').setAttribute('viewBox', `0 0 ${W} ${H}`); const amp = 5 + e * 3.1, floor = 176, y = v => floor - amp * (1 - Math.cos(TAU * v)) / 2, t = now(), hx = hand(state.way, t), [home, last] = homeAt(R, t), r = clamp(W / 62, 7.5, 12);
+    let at = home + lies(clamp(hx - home, -state.reach, state.reach), e), hop = 0; if (last && t - last[0] < .16 && state.t < Infinity) { const u = (t - last[0]) / .16, was = home - last[2] * (1 - .28); at = was + (at - was) * u * u * (3 - 2 * u); hop = 1; } if (state.shaken && state.t < Infinity) at += .035 * Math.sin(t * 71);
+    let d = `M0,${H - 14}V${f(y(-.1))}`; for (let p = 0; p <= W; p += 3) d += `L${p},${f(y((p - 34) / (W - 68) * N))}`; d += `L${W},${H - 14}Z`; let s = '';
+    // how far off the hand may be before this groove gives way
+    const a = X(home - state.reach), b = X(home + state.reach), full = Math.abs(hx - home) / state.reach; s += `<rect x="${f(a)}" y="22" width="${f(b - a)}" height="34" rx="6" fill="${css('faint')}"/><path d="M${f(a)},16v46M${f(b)},16v46" stroke="${css('fg')}" stroke-width="2.5"/>`;
+    s += `<path d="${d}" fill="${css('card')}" stroke="${css('ridge')}" stroke-width="2"/><rect x="${f(X(home) - r * .9)}" y="${floor + 14}" width="${f(r * 1.8)}" height="8" rx="4" fill="${css('over')}"/>`;
+    const mx = X(at), my = y(at) - r - 1, hX = X(hx); s += `<path d="M${f(mx)},${f(my)}L${f(hX)},39" stroke="${css('b')}" stroke-width="${f(5 - 3 * clamp(full, 0, 1))}" stroke-linecap="round"/><circle cx="${f(mx)}" cy="${f(my)}" r="${f(r)}" fill="${css('over')}" stroke="${css('panel')}" stroke-width="2"/><circle cx="${f(hX)}" cy="39" r="14" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="5"/>`; $('card').innerHTML = s;
+  }
+  // a way against time, going up as the hand goes right, the marble's stairs beside it, and under them the list that was kept
+  function chart(id, w, r, S) {
+    const T = long(w), t = now(), tx = v => M + v / T * IN, vy = v => 228 - v / N * 200, all = r.acts.length; let s = `<rect x="${M}" y="18" width="${IN}" height="220" rx="4" fill="${css('faint')}"/>`, d = '', st = `M${M},${f(vy(r.from))}`, h = r.from, a = `M${M},${f(vy(w[0][1]))}`;
+    for (let g = 0; g <= N; g++) s += `<path d="M${M},${f(vy(g))}h${IN}" stroke="${css('panel')}" stroke-width="1.5"/>`;
+    for (const [k, x] of w) { if (k > t) break; a += `L${f(tx(k))},${f(vy(x))}`; } a += `L${f(tx(t))},${f(vy(hand(w, t)))}`; for (const [k, g] of r.acts) { if (k > t) break; st += `H${f(tx(k))}V${f(vy(g))}`; h = g; } st += `H${f(tx(t))}`;
+    s += `<path d="${st}" fill="none" stroke="${css('over')}" stroke-width="5" stroke-linejoin="round"/><path d="${a}" fill="none" stroke="${css('fg')}" stroke-width="2"/>`;
+    const per = Math.max(20, Math.ceil(all / 2)), c = IN / per, k = Math.min(c * .42, 7); r.acts.forEach((o, i) => { if (o[0] > t) return; const x = M + (i % per + .5) * c, y = 262 + Math.floor(i / per) * 24, z = o[2] * k; s += `<path d="M${f(x - z)},${f(y - k)}L${f(x + z)},${f(y)}L${f(x - z)},${f(y + k)}Z" fill="${css(S[i] ? 'over' : 'off')}"/>`; }); $(id).innerHTML = s;
+  }
+  const GX = G => M + (G - .5) / 1.5 * IN, GS = Array.from({ length: 15 }, (_, i) => .6 + i * .1), cost = G => (G * G + (1 - G) ** 2) / 6 / (2 * G - 1), steady = G => G * G - G + 1 / 3;
+  const curve = (fn, y, lo) => { let d = ''; for (let i = 0; i <= 150; i++) { const G = .5 + i * .01; if (G < lo) continue; const v = y(fn(G)); if (v < 18) { if (d && fn(G) > fn(G - .01)) break; continue; } d += (d ? 'L' : 'M') + f(GX(G)) + ',' + f(v); } return d; };
+  function price() {
+    const Y = v => 342 - v * 700, at = clamp(Y(cost(state.reach)), 18, 342); let s = `<rect x="${M}" y="18" width="${IN}" height="324" rx="4" fill="${css('faint')}"/><path d="M${f(GX(1))},18V342" stroke="${css('over')}" stroke-width="2" stroke-dasharray="5 5"/><path d="${curve(steady, Y, .5)}" fill="none" stroke="${css('soft')}" stroke-width="3" stroke-dasharray="2 6" stroke-linecap="round"/><path d="${curve(cost, Y, .52)}" fill="none" stroke="${css('over')}" stroke-width="4"/>`;
+    for (const G of GS) { const y = Y(walk(G).cost); if (y > 18) s += `<circle cx="${f(GX(G))}" cy="${f(y)}" r="4" fill="${css('panel')}" stroke="${css('over')}" stroke-width="2.5"/>`; } s += `<path d="M${f(GX(state.reach))},18V342" stroke="${css('fg')}" stroke-width="1.8" stroke-dasharray="3 4"/><circle cx="${f(GX(state.reach))}" cy="${f(at)}" r="8" fill="${css('over')}" stroke="${css('panel')}" stroke-width="2.5"/>`; $('price').innerHTML = s;
+  }
+  function undo() {
+    const Y = v => 342 - v * 324; let d = `M${M},342`; for (let i = 0; i <= 150; i++) { const G = .5 + i * .01; d += `L${f(GX(G))},${f(Y(1 / (2 * G)))}`; } let s = `<rect x="${M}" y="18" width="${IN}" height="324" fill="${css('onward')}"/><path d="${d}L${M + IN},342Z" fill="${css('back')}"/><path d="M${M},${Y(.5)}h${IN}M${f(GX(1))},18V342" stroke="${css('panel')}" stroke-width="2" stroke-dasharray="5 5"/>`;
+    for (const G of GS) s += `<circle cx="${f(GX(G))}" cy="${f(Y(walk(G).undo))}" r="4" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="2"/>`; const x = GX(state.reach), y = Y(1 / (2 * state.reach)); s += `<path d="M${f(x)},18V342" stroke="${css('fg')}" stroke-width="1.8" stroke-dasharray="3 4"/><circle cx="${f(x)}" cy="${f(y)}" r="8" fill="${css('fg')}" stroke="${css('panel')}" stroke-width="2.5"/>`;
+    for (const [z, Yc] of [[-1, 318], [1, 42]]) s += `<path d="M${336 - 9 * z},${Yc - 9}L${336 + 9 * z},${Yc}L${336 - 9 * z},${Yc + 9}Z" fill="${css('panel')}"/><path d="M${312 - 9},${Yc - 9}L${312 + 9},${Yc}L${312 - 9},${Yc + 9}Z" fill="${css('panel')}"/>`; $('undo').innerHTML = s;
+  }
+  function buttons() { for (const [id, v] of [['segG', String(state.reach)], ['segS', state.shaken ? '1' : '0']]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  const live = () => { card(); chart('gone', state.way, R, SA); chart('even', WE, E, SB); };
+  function work() { e = deep(state.reach); WE = evenly(state.way); R = run(state.way, { ...state }); E = run(WE, { ...state }, state.seed + 77); [SA, SB] = shared(R.acts, E.acts); }
+  function draw() { work(); live(); price(); undo(); buttons(); }
+  let raf = 0, was = 0, held = null; const stop = () => { if (raf) cancelAnimationFrame(raf); raf = 0; };
+  function tick(t) { const dt = clamp(t - was, 0, 60) / 1000; was = t; if (held) { const T = long(state.way), x = state.way[state.way.length - 1][1], m = 14 * dt; if (T < LONG && dt) { const to = x + clamp(held.x - x, -m, m); state.way.push([T + dt, to]); } state.t = long(state.way); work(); live(); raf = requestAnimationFrame(tick); return; } state.t += dt * 1.6; const on = state.t < long(state.way); if (!on) state.t = Infinity; raf = on ? requestAnimationFrame(tick) : 0; live(); }
+  const start = () => { stop(); was = performance.now(); raf = requestAnimationFrame(tick); };
+  function play() { stop(); state.t = calm ? Infinity : 0; draw(); if (!calm) start(); }
+  $('segG').addEventListener('click', v => { const b = v.target.closest('button'); if (b) { state.reach = +b.dataset.v; play(); } }); $('segS').addEventListener('click', v => { const b = v.target.closest('button'); if (b) { state.shaken = b.dataset.v === '1'; play(); } });
+  $('bPlay').addEventListener('click', () => { state.seed++; play(); }); $('bOurs').addEventListener('click', () => { state.way = WAY; state.own = false; play(); });
+  // the visitor's own way: from where the hand is, for as long as it is held
+  const place = v => { const b = $('card').getBoundingClientRect(); return clamp(((v.clientX - b.left) / b.width * W - 34) / (W - 68) * N, 0, N); }, begin = () => { const x = hand(state.way, now()); state.way = [[0, x]]; state.own = true; };
+  $('card').addEventListener('pointerdown', v => { begin(); held = { x: place(v) }; try { $('card').setPointerCapture(v.pointerId); } catch (_) { } start(); }); $('card').addEventListener('pointermove', v => { if (held) held.x = place(v); });
+  for (const n of ['pointerup', 'pointercancel']) $('card').addEventListener(n, () => { if (held) { held = null; stop(); if (long(state.way) < .2) state.way.push([.2, state.way[state.way.length - 1][1]]); state.t = Infinity; draw(); } });
+  $('card').addEventListener('keydown', v => { const d = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 }[v.key]; if (!d) return; v.preventDefault(); stop(); if (!state.own) begin(); const [T, x] = state.way[state.way.length - 1]; if (T < LONG) state.way.push([T + .2, clamp(x + d * .2, 0, N)]); state.t = Infinity; draw(); });
+  for (const id of ['price', 'undo']) { let on = false; const el = $(id), go = v => { const b = el.getBoundingClientRect(), G = clamp(.5 + ((v.clientX - b.left) / b.width * 360 - M) / IN * 1.5, LEAST, MOST); state.reach = Math.abs(G - 1) < .03 ? 1 : +G.toFixed(2); stop(); state.t = Infinity; draw(); }; el.addEventListener('pointerdown', v => { on = true; try { el.setPointerCapture(v.pointerId); } catch (_) { } go(v); }); el.addEventListener('pointermove', v => { if (on) go(v); }); for (const n of ['pointerup', 'pointercancel']) el.addEventListener(n, () => { on = false; }); el.addEventListener('keydown', v => { const d = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 }[v.key]; if (d) { v.preventDefault(); stop(); state.reach = clamp(+(state.reach + d * .05).toFixed(2), LEAST, MOST); state.t = Infinity; draw(); } }); }
+  let W0 = innerWidth; addEventListener('resize', () => { if (innerWidth !== W0) { W0 = innerWidth; draw(); } });
+  window.__elastic = { state, run, evenly, hand, shared, walk, deep, reachOf, lies, cost, draw, long: () => long(state.way) }; if (q.get('go') === '0' || calm) draw(); else play();
+})();
+</script>
+</body>
+</html>

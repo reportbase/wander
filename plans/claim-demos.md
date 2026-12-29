@@ -80,6 +80,7 @@ concepts of the papers."):
 | A pull alike at any distance tells the side and not how far, and a body that loses a share of its speed at each passage closes in on what pulls it, at rest or going on evenly (§15a, C5.54, R1865) | `folded-card.html` | yes: no felt in the fold; a round bowl |
 | One place of the K can be kept with a jump, once, by a ball set just on a ridge and pushed toward the thing (§15a, C5.29, R1835) | `on-a-hilltop.html` | yes: set down a little off the top; knocked |
 | An ideal stream that forks pictures the whole cycle: the kept half is the next whole (§15a, C5.30, R1835) | `leaf-stream.html` | yes: the water stirred; uneven forks told as even |
+| A home in a row of like hollows holds, gives way and goes one place, and its record is the same at any pace (§15a, C5.63, R1862) | `marble-elastic.html` | yes: the card shaken |
 | Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
 | Tied and shaken, far things keep step in a block, and not in a row or a sheet, though none is at rest (§15a, C5.79, R1869) | `in-step.html` | yes: the ties to the sides cut, and all are rows; a tenth as strong, a block still does |
 | A comparison, the difference over the total, is the ratio told with home at the nexus, and changing the two over changes its side alone (§2, C2.39) | `up-and-down.html` | yes: the change told against what was there, and there and back is not home |
@@ -1557,3 +1558,45 @@ place told is off by 0.0116 and 0.110 of the stream's width, against 0.0115 and 
 `runs/ridge/check.py`, and half the leaves go right at every fork. The leaf dragged, the figures pressed, an arrow key,
 every button, played by itself, touch, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with no
 errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 65. A marble on an elastic (`marble-elastic.html`)
+
+29 December. Tom: "build the next demo". The passage is §15a's "What gives way" (C5.63, R1862).
+
+**What it shows.** A marble lies in one of a row of like grooves, tied by an elastic to a hand. The hand goes on and the
+marble holds. When the hand is a set way off, the reach, the marble gives way and goes to the next groove, and it does
+the same coming back. The bar over the card is the reach to either side.
+
+**What is kept.** An arrow for each groove gone, right or left. Beside the way the hand went is the same way gone at one
+pace, its stops left out, and the two lists are the same. So nothing in the list says how fast the hand went, or that it
+stopped.
+
+**What goes in.** The hand, dragged as the visitor likes, with stops; and how deep the grooves are. Shallow gives way at
+0.6 of a groove, middling at 1 and deep at 1.6, by the published law of a point drawn over a row of hollows by a spring.
+The grooves are drawn deeper as that law has them.
+
+**What is taken away.** The stillness of the card. Shaken, the marble gives way early by chance, and the longer the hand
+rests near the edge the likelier. The two lists then part, in violet. Two goes of one way part too, which *Go again*
+shows.
+
+**Every case at once.** Every reach from half a groove to two, for a hand that goes by chance. On the left how far off
+the marble is times how often it goes: least at just one groove, and without end at a half, where the marble goes to and
+fro for ever. The dotted line is a hand that goes steadily, which is best served by a half. On the right the share of
+goings that undo the one before: half at one groove, so there each tells most, a whole bit. The rings are walks made in
+the page.
+
+**What it does not show.** That anything picks one groove as the reach: it is one setting among many. A read or a write:
+the grooves are the card's, so the size of a place is put in, and a line of them has no place across. A beat. A hand
+that is still told closer than a groove.
+
+**What is put in.** That the marble stops in each groove and is not carried on by its speed: a real marble would need
+felt or honey, and past a reach of one a freer one could go two. That the hand makes no jump. The shaking, by a bell of
+0.17 of a groove, a new chance every twentieth of a second.
+
+**Checked.** In the page's own code: 2,000 ways made by chance, with stops, for each of seven reaches from 0.51 to 2,
+leave one list with the same way at one pace all 2,000 times, and the hand is never more than the reach off. Shaken, 128
+of 400 do at a reach of one and none at 0.6. The depth for a reach of one is 4.603, the paper's figure, and a marble
+slid downhill in the page's own hollows gives way at 0.602, 1.002 and 1.602 for reaches of 0.6, 1 and 1.6, going one
+groove each time. The walks lie on the exact lines within their scatter. A drag, the keys, the figures pressed, every
+button, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side.
+`npm test` was not run, nor a real phone.

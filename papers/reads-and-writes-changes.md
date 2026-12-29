@@ -2855,6 +2855,9 @@ they are the write's, laid on the read (R1955, R1965; Tom: "yes, put right those
 10"). §5's head says how its shorter "a read leaves a bit" is meant, as §2 has it for the first page's words. No
 ruling is made, and no claim or number is changed.*
 
+*29 December 2026, the same day: `marble-elastic.html` for §15a's "What gives way", C5.63 (Tom: "build the next demo").
+The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
