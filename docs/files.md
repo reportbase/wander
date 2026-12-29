@@ -8,8 +8,11 @@ C4.53.
 relation space is possible.").* A sketch of an engine whose state is relations only: every pair's z = p_ij/p_12 and its rate
 up to one scale, the sizes as ratios, contact at a + b = 1, the push along z with no root. It plays the same 80 contacts as
 places do on 20 of 20 scenes, has no place, turn, size or pace of the whole, and is no more exact than places told from near
-by; how fast the whole turns has to be kept. Straight motion, no spin, no cloth; `pool-engine.js` is not changed. A check,
-never evidence about the world.
+by; how fast the whole turns has to be kept. Run 2 (the same day; "yes, add the cloth and spin"), `relations.mjs`: the pool
+engine's own table, cloth, spin, grip and cushions with one number more, the cloth's pull against the going; 71 of 73 shots
+alike, the break parting where the pool engine parts from itself, and one a kill, which was a slip in `pool-engine.js`: its
+pocket facings' directions are not of length 1 (0.788, 0.616; 0.242, 0.970), left as it is until the games copy is changed
+with it. No ball in the air. A check, never evidence about the world.
 
 *`runs/noise-fisheye/check.py` (28 Dec 2026; Tom: "fish eye is the distortion that noise is compared against"; R1945):* the
 first K at which the fisheye next to home is under a noise, the noise told as a share or as an amount. K goes as 1.11/√σ, or
