@@ -3767,21 +3767,16 @@ first or last year (essay 65). The Cauchy's own case, its 1.65 and what a bad gu
 fourteen web searches, nor by its name in four papers of Lindstrom's; it is his formula with the Cauchy put in.
 
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
-between any two members, the density over it, the nexus their equal share; written, the record keeps one of the two, 0
-or 1, and, by the handover, the old nexus becomes an end of the next read. Bits are read over a continuum and written
-as a choice, the continuum being the relation space's and its map's, and the ring of K places the write's, laid on the
-read (R1707, R1955). A bit is the record's and not the read's (R1644). By this handover, among laws with a density,
-only the Cauchy gives the next read the same structure again (CBU); two buckets have a handover of their own that
-keeps them.
-
-**The read's frame needs no angle.** A bit is two poles and the relation space between them: its frame is the chord, the
-weight da/(a² + b²), the nexus the chord's midpoint, the exchange s ↔ 1/s, with no plane, right angle or arc (R1646).
-The Thales semicircle on the two poles is the dual vantage's drawing. A read can be worked with no table and no
-transcendental call, a value on an edge going up. It gave every ratio of two measured records the very slot that edges
-laid by the tangent give it, and in float64 it goes 3 to 4 bits deeper than the arctangent does, its depth being the
-first steps' rounding carried (BIT run 1, CBU runs 1 to 3). A law can keep the exchange and not be the read's. Take the
-one by which a share is as likely anywhere, two buckets' (Bayes–Laplace; §2). The eighth turn takes it to the law of one
-kind of posit ("What no range costs", above). Of the four laws tried so, the Cauchy alone goes to itself (CBU run 3).
+between two members, and the nexus is their equal share; written, the record keeps one of the two, and by the handover
+the old nexus becomes an end of the next read. The continuum is the relation space's, the ring of K places the write's,
+laid on the read (R1707, R1955), and a bit is the record's, not the read's (R1644). The frame needs no angle: two poles
+and the chord between them, the weight da/(a² + b²), the exchange s ↔ 1/s, with no plane, right angle or arc (R1646);
+the Thales semicircle on the poles is the dual vantage's drawing. Worked with no table and no transcendental call, a
+read gave every ratio of two measured records the slot that edges laid by the tangent give it, and went 3 to 4 bits
+deeper in float64 than the arctangent (BIT run 1, CBU runs 1 to 3). By this handover, among laws with a density, only
+the Cauchy gives the next read the same structure again (CBU). Two buckets' law has a handover of its own, and the
+eighth turn takes it to the law of one kind of posit ("What no range costs", above); of the four laws tried, the Cauchy
+alone goes to itself (CBU run 3).
 
 **The ends and infinity.** With home written as 0, the ratio's chart gives home the greatest density and the horizon
 none, and by the handover, at K = 2, a write's old nexus lands on one of the two, on the horizon when the half next to
@@ -3852,38 +3847,31 @@ bit: the bits are fair and independent, which is the Cauchy. Exact on cases (`ru
 proof in `papers/cauchy-note.pdf` for the handover's other form, s ↦ 2s/(1 − s²), which is h followed by that change.
 Ten web searches did not find it stated, and it may well be known.
 
-**The Cauchy as a number system.** On ratios the cycle is arithmetic (R1649). Writing a ratio as w = (1 + is)/(1 −
-is), eight cycles read a byte, w ↦ ±w²⁵⁶; adding two ratios by tangent addition adds their positions mod 1 with
-carries; w ↦ ±wᵏ multiplies by k; radices mix. The arithmetic is exact under every law; the Cauchy is the one law it
-leaves unchanged, Haar measure through the Cayley map, and the same fact makes the bits fair and independent. So the
-premise moves, to the law that adding and doubling leave unchanged; it is not removed.
-
-**Checked** (CBU run 5): the arithmetic exact in fractions under every law; the half-Cauchy unchanged, to 5·10⁻³⁸, by
-adding a ratio, and rival laws moved by 0.13 to 0.46; rivals' bytes 7.50 to 7.97 bits, all leaning; every LIGO and KiDS
-byte exact, with no root or transcendental call.
-
-Its shape (CBU run 6), on the pair's ring, where w and −w are one place: home is zero, the exchange is negation, the
-nexus has order 2, the K slots are Z/K, and the only rational edges are home and the nexus; halving and division by k
-need a root of degree k and a k-way choice, a write; a product of two numbers is no continuous map; floating-point
-chains lose half a bit per doubling. On a plane (CBU run 7): two ratios as two bytes lean (0.0817 bits); a word made of
-a face, a ring and a bearing (§10, "The sky word, read by the closure") is equal-area with no root.
+**The Cauchy as a number system.** On ratios the cycle is arithmetic (R1649). With a ratio written w = (1 + is)/(1 −
+is), eight cycles read a byte, w ↦ ±w²⁵⁶; tangent addition adds positions mod 1 with carries; w ↦ ±wᵏ multiplies by k;
+radices mix. The arithmetic is exact under every law, and the Cauchy is the one law it leaves unchanged (Haar measure
+through the Cayley map), which also makes the bits fair and independent. So the premise moves, to the law that adding
+and doubling leave unchanged; it is not removed. Checked in fractions (CBU run 5): the half-Cauchy unchanged by adding a
+ratio, to 5·10⁻³⁸, rival laws moved by 0.13 to 0.46 and their bytes leaning, 7.50 to 7.97 bits; every LIGO and KiDS byte
+exact. On the pair's ring (CBU run 6), where w and −w are one place, home is zero, the exchange negation, the nexus of
+order 2 and the K slots Z/K, and the only rational edges are home and the nexus; halving and division by k need a root
+of degree k and a k-way choice, a write; a product of two numbers is no continuous map; floating-point chains lose half
+a bit per doubling. On a plane two ratios as two bytes lean, by 0.0817 bits, and a word of a face, a ring and a bearing
+(§10, "The sky word, read by the closure") is equal-area with no root (CBU run 7).
 
 **The cycle as a system.** (CNS runs 1 and 2.) The kept bit undoes the handover in fractions: with y the handover of a
-fraction, on either half, 1 + y² is a rational square, and 4,000 ratios were read and written back exactly. The read's
-sum, of n ratios drawn from one law and related one after another, tends to the Cauchy as the largest |c_k|ⁿ, k from 1
-up, c_k being the mean of w²ᵏ over that law, w as above (Lévy; Kawada–Itô). On the one record tried, the lengths of
-gamma-ray bursts, the largest was the first. A writer's sum, of a law with a mean and a spread, tends to the Gaussian as
-1/√n. The thumb sets the pace: four terms with the thumb at that record's median, and twenty-four with it 18.7 times
-off.
-
-*Push after push* shows it on a round table (`push-by-push.html`, `runs/push-by-push/push.py`). The table is pushed
-again and again, every push of one crooked kind and none told by the ones before, and its mark's place, as a ratio, is
-the tangent of half the turn; the side of home is counted, so c_k is the mean of wᵏ. Pushes all one way and never over
-three eighths of a round leave the marks 0.65 off even after one, 0.21 after eight and 0.0001 after 64, off even being
-the share that would have to be moved for 24 slots to hold alike. The fall is |c₁| = 0.871 a push, as the law has it.
-Two things break it. A table that stops only at four catches has |c₄| = 1, and stays 0.83 off for ever: every |c_k| has
-to be under 1. And a straight track has no even to go to: there the pushes only add, the middle goes on, the spread
-grows as √n, and the shape goes to a bell. The round is the play's, and where marks land is paint.
+fraction, on either half 1 + y² is a rational square, and 4,000 ratios were read and written back exactly. The read's
+sum, of n ratios drawn from one law and related one after another, tends to the Cauchy as the largest |c_k|ⁿ, c_k the
+mean of w²ᵏ over that law (Lévy; Kawada–Itô); a writer's sum, of a law with a mean and a spread, tends to the Gaussian
+as 1/√n. On the lengths of gamma-ray bursts, the one record tried, the largest was the first, and the thumb set the
+pace: four terms with it at the record's median, twenty-four with it 18.7 times off. *Push after push* shows it on a
+round table (`push-by-push.html`, `runs/push-by-push/push.py`), pushed again and again by one crooked kind of push, none
+told by the ones before; its mark's place, as a ratio, is the tangent of half the turn, and with the side of home
+counted c_k is the mean of wᵏ. Pushes one way, never over three eighths of a round, leave the marks 0.65 off even after
+one, 0.21 after eight and 0.0001 after 64, off even being the share that would have to move for 24 slots to hold alike,
+falling by |c₁| = 0.871 a push. A table with four catches has |c₄| = 1 and stays 0.83 off: every |c_k| has to be under
+1. A straight track has no even to go to: the pushes only add, the spread grows as √n and the shape goes to a bell. The
+round is the play's, and where marks land is paint.
 
 **The join.** K places are a ring when a step on from the last is the first. That one step is all that closes it, the
 same whether the ring has two places or the p + 1 of a prime (§15b), and it is there before anything is in the places

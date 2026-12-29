@@ -123,3 +123,8 @@ paper cited it still cites (compared by script, sentence by sentence outside the
   by that reader and hold.
 
 Of the list there remain B2 to B5, C and D, about 170 lines by the estimates above, which ran high for B1.
+
+*29 December 2026 (Tom: "Section 5 cuts"; "Apply and continue").* Section 5 had grown again, to 1,305 lines. B4 was
+made: "The read's frame needs no angle" joined to "One pair, two uses", "The Cauchy as a number system" and "The cycle
+as a system" tightened, with the round table added on 28 December kept; 78 lines to 66, every ruling, run and figure
+kept. B2, B3 and B5 were drafted and shown.
