@@ -2812,6 +2812,14 @@ demo"). The passage names the page. No ruling is made and no claim is changed.*
 *29 December 2026, the same day: `on-a-hilltop.html` for §15a's "A ridge", C5.29 (Tom: "build the next demo"). The
 passage names the page. No ruling is made and no claim is changed.*
 
+*29 December 2026: three things the demos turned up, put into §15a (Tom, asked whether to add the three findings to the
+paper and write the essay: "yes, add the three findings and write the essay"). "A fall toward a sheet", C5.54: its
+figures are for a sheet that moves in one jump, now said, with the same moves drawn out over the read beside them
+(`runs/two-parts/drawn.py`). Told to Tom as easier to follow; worked out further it is so with half the speed taken, and
+the other way for wide moves with all of it taken. "A ridge", C5.29: how often the ball goes right set down nearer the
+top or farther off, and knocked (`runs/ridge/miss.py`); and that nothing in the place kept says whether it is the right
+one. Essay 73 goes on from the last. No ruling is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

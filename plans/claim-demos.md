@@ -959,7 +959,7 @@ page is unchanged; its descriptions say so.
 
 **Every case at once.** Each corner misread in turn by the same amount, and the gap it leaves. The gap goes with how far that corner is from where the walk began.
 
-**What it does not show.** The outline held whole: the walk has one corner at a time. Which corner slipped: the gap says that one did, and not which. That the world is made of such chains, which is another hypothesis (R1745).
+**What it does not show.** The outline held whole: the walk has one corner at a time. Which corner slipped: the gap says that one did, and not which. (With how the first side lies when it comes round again it does tell, if only one slipped: `runs/spare/check.py`, 29 December, essay 73. The page does not draw that.) That the world is made of such chains, which is another hypothesis (R1745).
 
 **What is put in.** The first side, by hand; straight sides; the size of the slip.
 
