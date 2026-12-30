@@ -3076,6 +3076,14 @@ map gives something to calibrate a write's capacity against (§2; R1965); the ar
 the single vantage, not the read, computes (§10), and the geared slot filter keeps one of K slots, its writes cut to K
 (§9.4). The world-of-cycles hypothesis keeps "a write is what it leaves" (R1966). No ruling is made.*
 
+*30 December 2026: R1968's sort, §1 and §2 (Tom: "yes", to going on section by section). Twenty-six sentences that had
+the read have, hold, keep, leave, lay, take or tell are said of what does: a write lays K places on every read and keeps
+a place, not a point; the read presents home, horizon, nexus and density and a write lays K slots on it (§1, "Natural or
+made"); a read is one relation, home and what lies across; the density presents how unlike two are from the nexus;
+places across, fixed places of a move and limits of reads are said as lying on a read; K places, not a read, are held
+against finer ones; three members are read pair by pair. Lines under §2's license for the first page's "a read has its K
+places" are left. No ruling is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
