@@ -13,38 +13,39 @@ errors, is in `plans/relation-space-working.md`, the record and not in force.
 
 ## 1. What stands
 
-1. **a and b; A and B.** a and b are the two relations, the members, and carry no scale; A and B are the sizes of the
-   two hemispheres, front and back, and have scale (T4, T21). The relation space is a and b and every way they stand
-   (T1, T2).
-2. **Two places to read from.** A read is from outside the relation space or from inside it (T20, T21).
-3. **Outside, A = B: a circle.** The two hemispheres are the same size and form a circle, and both sides are seen in
-   one read (T21). To assign A = B says only that the two are equal at 1, and gives no scale (T17). Seen so, no
-   position is preferred, and there is no home, nexus or horizon (T15, T19). Stating A = B births the unit circle and
-   geometry (T14).
-4. **Outside, A ≠ B: an ellipse.** The two relations form an ellipse and are not a full relation (T21): there is no
+1. **a and b; A and B.** a and b carry no scale; A and B have scale (T4). A and B are the sizes of the two
+   hemispheres, front and back (T21). If a and b are known, the whole relation space is known, and that is to know A
+   and B (T2, T3).
+2. **Only where A = B.** In a relation space A and B are anchored, and to be anchored they are the same size (T8); if A
+   ≠ B there is no relation space (T9).
+3. **Two places to read from.** A read is from outside the relation space or from inside it (T20, T21).
+4. **Outside, A = B: a circle.** The two hemispheres are the same size and form a circle, and both sides are seen in
+   one read (T21). To assign A = B says only that the two are equal at 1, and gives no scale (T17). With A = B
+   assigned, no position is preferred, and there is no home, nexus or horizon (T15, T19). Stating A = B births the unit
+   circle and geometry (T14).
+5. **Outside, A ≠ B: an ellipse.** The two hemispheres form an ellipse and are not a full relation (T21): there is no
    relation space (T9).
-5. **Scale, from outside.** A scale is a further step: after A = B, geometry must inject one (T11). With a drawn shape
-   the scale is free (T12), and where A and B are in fact known it works wonderfully (T10, T14); the cost is in assuming
-   that A and B are known (T10).
-6. **Inside: the single vantage.** Read from inside, A = B is assumed, though neither A nor B is known; the read then
-   has a single vantage, and that brings the Cauchy mechanism (T21). A and B are in fact anchored and the same size
-   (T8); to the single vantage they are not in its vocabulary, neither known nor knowable, and not considered: it has a
-   and b only (T13). Inside, one stands on a particular a/b with no idea which a or which b (T23).
-7. **Inside: the nexus.** Inside, one position is preferred, the nexus, where a = b, and it is preferred because it is
-   the one position where a = b (T15, T16). Without knowing A and B, how a stands to b is said by their relation alone,
-   with no division (T16). The nexus is the median: half of the read's capacity lies on one side of it and half on the
-   other (T16).
-8. **The apple.** Think of it as an apple (T22): held from outside it is seen whole, round when its two halves are the
-   same size and lopsided when they are not; from inside one faces one half, does not see the skin's size, and assumes
-   the halves equal.
+6. **Scale.** A scale is a further step: after A = B, geometry must inject one (T11). With a drawn shape the scale is
+   free (T12), and where A and B are in fact known it works wonderfully (T10, T14); the cost is in assuming that A and
+   B are known (T10).
+7. **Inside: the single vantage.** Read from inside, A = B is assumed, though neither A nor B is known; the read then
+   has a single vantage, and that brings the Cauchy mechanism (T21). A and B are there, in the background, but are not
+   in its vocabulary, neither known nor knowable to it, and not considered: it has a and b only (T13). Inside, one
+   stands on a particular a/b with no idea which a or which b (T23).
+8. **Inside: the nexus.** When A = B is not assigned, one position is preferred, the nexus, where a = b, and it is
+   preferred because it is the one position where a = b (T15, T16). Without knowing A and B, how a stands to b is said
+   by their relation alone, with no division (T16). The nexus is the median: half of the read's capacity lies before
+   it and half after (T16).
+9. **The apple.** Tom: "think about it like an apple" (T22), said of outside and inside (T21). Claude's reading of the
+   picture is in §3.
 
-**R1982**, re-ruled from items 3 and 7 (`docs/rules.md`, "Re-ruled"): "Assigning A = B says only that the two are equal
+**R1982**, re-ruled from items 4 and 8 (`docs/rules.md`, "Re-ruled"): "Assigning A = B says only that the two are equal
 at 1, with no scale, and leaves no preferred position in relation space: every direction is like every other. Not
 assigning it, A = B being true all the same, leaves one, the nexus, preferred because it is the one position where a =
 b. Without knowing A and B, how a stands to b is said by their relation alone, with no division needed. The nexus is the
-median: half the read's capacity lies on the a side of it and half on the b side." In the terms of §1, "assigning" is
-the read from outside (item 3) and "not assigning, A = B being true all the same" is the read from inside, where A = B is
-assumed (item 6).
+median: half the read's capacity lies on the a side of it and half on the b side." Three parts of its wording are
+Claude's, not Tom's, and wait on Tom (§5): "every direction is like every other", "on the a side ... on the b side" (T16
+says "before" and "after"), and "in relation space" said of assigning, which §1 puts outside it.
 
 ## 2. Tom's words
 
@@ -88,42 +89,67 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
 - **T22.** "think about it like an apple."
 - **T23.** "yes. from inside the relation, you stand on a particular a/b but you have no idea which a or which b."
 
-How §1 reads them, where they could be read two ways:
+How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
-- T5 to T7 came before T8 and T9; §1 follows the later: A ≠ B is no relation space (T9, T21), not another way to know
-  one.
-- T16's "gravity can say" is read as "we can say", and "how compared to b" as "how a compares to b". Tom to confirm.
-- T8's "same size" and T21's "assumed" are read together: A and B are the same size in fact, and from inside that is
-  assumed, not known.
-- T13's "driving" is not carried into §1, which says only that A and B are there and not considered.
-- T15 and T16 say "relation space" of the read from inside; T20 and T21 put the read with A = B outside it. §1 says both
-  as reads, from outside and from inside.
+- T5 and T6 came before T8 and T9; §1 follows the later: A ≠ B is no relation space (T9, T21), not another way to know
+  one. T7's cases, A known and B not, and neither known, are not superseded by T9; T7 says that in them all one has is
+  a and b. §1 does not yet place them (§5).
+- T2 and T3 are read as knowing all of a and b, every way they stand, which is knowing A and B; inside, one stands on a
+  single a/b and knows neither (T13, T23). So the single vantage has a and b, not all of them.
+- T15's "assign" and "don't assign" are read as T20 and T21's outside and inside: assigning A = B is the read from
+  outside; not assigning it, while A = B holds in fact (T8), is the read from inside, where A = B is assumed (T21).
+  This is the hinge of items 4, 7 and 8 and of R1982.
+- T15 and T16 say "relation space" of both; T20 and T21 put the read with A = B outside it. §1 says both as reads.
+- T16's "gravity can say" is read as "we can say", and "how compared to b" as "how a compares to b".
+- T13's "shv" is read as the single vantage, as T21 says it; "driving" is not carried into §1.
+- T23's "a/b" is read as a pair, a with b, not a quotient, so as not to bring a division into item 8.
 
 ## 3. Claude's readings, not ruled
 
-- **Where the Cauchy comes from.** Inside, at the core of the apple, directions are even. Marked where they land on a
-  flat screen ahead, they lie close straight ahead and spread without end toward the cut between the halves, which
-  never lands. The tangent of an even angle falls as the Cauchy, with density 2/(π(1 + s²)) on the slope s = b/a from 0
-  to ∞; that is classical. Its median is s = 1, which is a = b, the nexus, so item 7's median is the Cauchy's. With the
-  halves unequal, B/A ≠ 1, the median would sit at s = B/A instead.
-- **The marked places, from inside.** Straight ahead, b = 0; the cut between the halves, a = 0; between them, a = b. From
-  outside none is marked (item 3).
+- **The apple.** Held from outside, the apple is seen whole: round when its two halves are the same size, lopsided when
+  they are not. From inside, at the core, one looks out at the skin, does not see its size, and assumes the halves
+  equal.
+- **Where the Cauchy comes from** (one reading of "the Cauchy mechanism", item 7). From the core, take directions in
+  one plane, even in angle θ from straight ahead, 0 ≤ θ < π/2, and mark where they land on a flat screen ahead: s =
+  tan θ, unsigned. Then s has density 2/(π(1 + s²)) on 0 ≤ s < ∞, the half-Cauchy; classical. Its median is s = 1
+  (θ = π/4), so item 8's median would be this one. Taken signed over a half-plane the law is the standard Cauchy with
+  median 0; taken over a 3D hemisphere, directions even on it, the distance from the centre of the screen has density
+  r/(1 + r²)^{3/2} and median √3, not a Cauchy. So this reading needs the plane and the unsigned angle.
+- **Division.** s = b/a is a quotient, and item 8 says no division. The median needs none: s = 1 is the direction where
+  a = b, found by order alone (a less than b, a = b, a greater than b), and the even angle splits there into two equal
+  halves. The quotient is only how the law is written.
+- **The marked places, from inside.** Straight ahead, b = 0; the edge, a = 0; between them, a = b. From outside none is
+  marked (item 4).
+- **Why the halves are equal.** Swapping the names a and b takes s to 1/s and the half before the nexus to the half
+  after, and leaves the law unchanged.
 - **The first division.** The first thing a read from inside settles is which side of the nexus it is on: at K = 2,
-  one bit. With K places, K/2 lie on each side for even K; for odd K the nexus lies inside the middle place.
-- **Comparing with no division.** a less than b, a = b, or a greater than b: an order, not a quotient.
+  one bit. If the K places hold equal shares, K/2 lie on each side for even K, and for odd K the nexus lies inside the
+  middle place.
 - **A wrong scale costs one factor.** Every length is off by the same factor, which only something measured puts
   right.
 
 ## 4. Not yet defined
 
-The read and the write; K and the read's capacity (item 7 uses "capacity", which is Tom's word and not yet defined);
-home and the horizon (T18; from inside, the places b = 0 and a = 0 are there, unnamed); the thumb, the paint, physical
-space and the bridge. "Single vantage" is the read from inside (item 6); the read from outside has no name yet.
+- **The read and the write**; **K**; **capacity** (item 8, Tom's word): the median is a median of the read's capacity,
+  and what that is a share of is not yet said.
+- **The Cauchy mechanism** (item 7): named by Tom; its only content so far is Claude's reading in §3.
+- **Anchored** (item 2, T8): said to require A = B; what it is otherwise is not said.
+- **Assign and assume** (items 4 and 7): §2 reads them as outside and inside; neither is defined beyond that.
+- **Home and the horizon** (T18). **The thumb, the paint, physical space and the bridge.**
+- **The read from outside** has no name; "single vantage" is the read from inside (item 7).
 
 ## 5. Open
 
 - Whether T16's "gravity can say" meant "we can say" or gravity.
-- Names and definitions for home and the horizon, the read, the write, K and capacity.
-- A name for the read from outside.
+- R1982's three phrases not Tom's (after §1): "every direction is like every other"; "the a side ... the b side";
+  "in relation space" of assigning.
+- Whether §2's readings stand: assign as outside and not assigning as inside; T23's "a/b" a pair; T2 and T3 against the
+  single vantage.
+- T7's cases, A known and B not, and neither known: where they stand in §1.
+- What the Cauchy mechanism is, and whether §3's reading of it (a plane, the angle unsigned) is Tom's.
+- Names and definitions for home and the horizon, the read, the write, K and capacity, and the read from outside.
 - Three members: whether the same holds for a, b and c.
+- Whether the "Wording (kept)" rules in `docs/rules.md`, which use terms §4 lists (the stage, the paint, the write, the
+  single and dual vantage), stand until those terms are defined. Claude's reading of the governing clause, until Tom
+  says: where they use a term §4 lists, they do not define it.
 - The rewrite of the papers, from §1.
