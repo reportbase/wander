@@ -26,7 +26,7 @@ gone through.
 | A lamp's light falls as the square because it covers fewer directions, each as bright as before (§6.1, §6.2) | `thin.html`, `pinhole.html`, `thumb-sphere.html` | not looked at |
 | Counts by brightness need no distance (§6.3) | `sky.html` | not looked at |
 | A buried thing's depth is had from how wide its pull's curve is, with no mass known, until something else lies near (§6.4.4) | `buried-pipe.html` | yes: the ground's weight guessed, for the usual way alone; a second pipe beside it, or a tank for the pipe, for both |
-| The most is passed on when the two are equal: a ball to a ball, a source to its load (§6.5) | none yet | to make: a middle ball put between two unlike ones |
+| The most is passed on when the two are equal: a ball to a ball, a source to its load (§6.5) | `middle-ball.html` | yes: the middle ball away, too light or too heavy; balls of clay |
 | How far off a thing is, from two standpoints (§7.1) | `tree-sights.html`, `head-turn.html`, `parallax.html` | yes, on `tree-sights.html`: the same spot twice; the paces not counted |
 | Turning measured parallaxes over into distances and averaging them goes wrong (§7.2) | `parallax.html`, in part | to make |
 | A loop of links that does not close says one is wrong, and loops that share links say which (§7.3) | `ladder.html` has the rungs and not the loops | to make: two links wrong at once |
@@ -39,8 +39,6 @@ The two ways, for those still to make:
 
 - *A bounce's size* (§4.1): by a tape held against the drop; by its ticks counted, with the pull and a tick's length
 carried in. Both need an amount, so here it is what the looks alone cannot tell.
-- *The most passed on* (§6.5): by the two masses, with momentum and energy kept; by their ratio alone, which gives the
-same turned over, so its best is where the two are equal.
 - *A bad link* (§7.3): by every distance in one unit; by ratios taken round a loop, which come back to 1 or do not.
 
 ## 1. When will it get here? (`two-looks.html`)
@@ -148,3 +146,42 @@ evidence for either. The sifting rule is made up for the page. It is known, and 
 settings at random, 5,000 to each place of the third: both ways right in all, to rounding. Mouse, touch, keys, buttons,
 the third turning, reduced motion, light and dark, windows of 320, 390, 700 and 920, with no errors. `npm test` was not
 run, nor a real phone.
+
+## 4. A ball in the middle (`middle-ball.html`)
+
+30 December. §6.5, the best point: the energy one ball passes to another at rest, head on, is most when the two are
+alike.
+
+**What it shows.** A ball rolls at a small one and keeps most of what it has. Put a ball of a size between them in the
+way, and more goes over: with a last ball a ninth of the first, 0.36 of the energy by itself, and 0.5625 with a middle
+ball a third of the first. The best middle ball is as many times the one as the other is times it. Two ways to how much.
+By the masses: weigh the balls, and at each hit work out the speeds from what is kept, mass by speed all told and energy
+all told. By the ratio alone: set two balls as the parts a and b of one whole. In a square one whole wide, four pieces a
+by b laid round the sides are what goes over, 4ab, and the hole in the middle, (a − b)², is what is kept. It closes when
+the two are alike. No mass, unit or speed is asked, and the shares of the two hits are multiplied.
+
+**What is taken away, first.** The middle ball, or its being of a size between. Much heavier than both, it passes on
+less than none would.
+
+**What is taken away, second.** One hit to a pair. A middle ball much lighter than both rattles between them, and the
+last ball is hit more than once. The two shares multiplied are then far too small, and the way by the masses, which
+follows every hit, stays right. So the short way has a condition of its own. At a middle ball no lighter than the
+lighter of the two it always held.
+
+**What is taken away, third.** That nothing is lost. Balls of clay stay together. Both ways are then wrong, and a middle
+ball never helps.
+
+**Every case at once.** Twenty-one sizes of middle ball by eleven of last, greener the more the last ends with, a dot
+where the middle ball helps, a violet edge where the shares multiplied are wrong: of 231, it helps in 87 and the shares
+are wrong in 74, 37 of them both. Of clay, it helps in none.
+
+**What it does not show.** Two balls are two buckets and no relation space: that 4ab looks like a read's share is a
+likeness of form only (§6.5, R1692). That the balls are springy, hit head on and do not spin or rub is put in. That the
+two ways agree is no evidence for either, since both rest on the same two laws. The middle ball is known since Huygens
+(*De motu corporum ex percussione*, 1703; cited from memory, not opened here), and is no finding of ours.
+
+**Checked.** In the page's own code, 10,000 springy settings at random: mass by speed and energy kept to rounding; the
+way by the masses right in all; the shares multiplied right in all 6,310 with a middle ball no lighter than the lighter
+of the two, and in 557 of the other 3,690. The best middle ball by a search with every hit followed is the mean
+proportional at each of 21 sizes of last ball, to the search's step. Mouse, touch, keys, buttons, the roll, reduced
+motion, light and dark, windows of 320, 390, 700 and 920, with no errors. `npm test` was not run, nor a real phone.

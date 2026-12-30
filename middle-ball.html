@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A ball in the middle</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the relation-space pages. The page carries no text: the account is that of Reads and Writes in
+   Physics, section 6.5, and plans/physics-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --one: #d9650f; --mid: #1fa3b8; --end: #c22f74;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --one: #ff9447; --mid: #3cc3d8; --end: #ff7db4; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --one: #ff9447; --mid: #3cc3d8; --end: #ff7db4; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#scene { touch-action: pan-x; cursor: ns-resize; } #scene * { pointer-events: none; } #every { cursor: pointer; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } input[type=range] { width: min(260px, 74vw); }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A ball in the middle</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes-physics.md" target="_blank" rel="noopener">Reads and Writes in Physics</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegM">The middle ball</span><div class="seg" id="segM" role="group" aria-labelledby="lsegM"><button type="button" data-v="there">There</button><button type="button" data-v="away">Taken away</button></div></div>
+      <div class="ctl"><span id="lsegB">The balls</span><div class="seg" id="segB" role="group" aria-labelledby="lsegB"><button type="button" data-v="steel">Springy</button><button type="button" data-v="clay">Clay</button></div></div>
+      <div class="ctl"><span id="lg">The first ball</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bPlay">Roll it</button><button type="button" id="bAgain">Again</button></div></div>
+    </div>
+    <div class="line">
+      <div class="ctl"><label for="rMid">The middle ball, smaller to larger</label><input type="range" id="rMid" min="-5" max="5" step="any"></div>
+      <div class="ctl"><label for="rLast">The last ball, smaller to larger</label><input type="range" id="rLast" min="-5" max="5" step="any"></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="scene" viewBox="0 76 720 208" role="group" aria-label="Balls on a track. The first rolls at the middle one, which goes on to hit the last. Under them a bar shows what each ball has of what the first came with, in its own colour. Drag the middle or the last ball up to make it larger, down to make it smaller, or use the two sliders."></svg></div>
+  <div class="figure"><svg id="ways" viewBox="0 0 720 250" role="img" aria-label="Two ways to how much the last ball ends with. Above, by the masses: each ball as wide as its mass and as tall as its speed, at the start, after the first hit and at the end. Below, by the ratio alone: two balls as the two parts of one whole, a square with four pieces laid round, which go over, and a hole, which is kept, one square to a hit. The bars are what the last ball ends with, the black line is what it does end with, and the dashed line what it would with no middle ball. Green where a way is right, violet where not."></svg></div>
+  <div class="figure"><svg id="every" viewBox="0 0 720 322" role="group" aria-label="Every size of middle ball, across, by every size of last ball, downward, greener the more the last ball ends with. A dot where the middle ball helps. A violet edge where the shares multiplied are wrong. Press one to set it so."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A BALL IN THE MIDDLE (30 Dec 2026, Tom, asked: "yes, build the middle ball demo"; plans/physics-demos.md, section 4).
+  // Reads and Writes in Physics, section 6.5: one ball passes most to another at rest when the two are alike.
+  //
+  // A rolling ball hits a ball at rest, head on. How much of what it has goes over? Two ways. By the masses: weigh the balls,
+  // and at every hit work out each speed from what is kept, mass by speed all told, and energy all told. By the ratio alone:
+  // set the two balls as parts a and b of one whole. What goes over is 4ab, four a-by-b pieces laid round the whole square, and
+  // what is kept is the hole in the middle, (a − b)². No mass, no speed. Two unlike balls leave a large hole; a ball between
+  // them, as many times the one as the other is times it, makes two small ones, and more goes over.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const TOP = 32, num = (k, d) => { const v = q.get(k) === null || q.get(k) === '' ? NaN : +q.get(k); return isFinite(v) && v > 0 ? clamp(v, 1 / TOP, TOP) : d; };
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // masses against the first ball's, which is 1
+  const state = { mid: num('mid', 1 / 3), last: num('last', 1 / 9), there: q.get('middle') !== 'away', clay: q.get('balls') === 'clay', t: 0, run: false };
+  const balls = s => s.there ? [1, s.mid, s.last] : [1, s.last];
+
+  // the balls themselves, hit after hit until none is coming on another; neither way is used
+  const GAP = 34, COME = 110, radius = m => 19 * Math.cbrt(m);
+  function roll(s) {
+    const w = balls(s), n = w.length, r = w.map(radius), x = [0], v = w.map((_, i) => i ? 0 : 1), e = s.clay ? 0 : 1, log = []; let t = 0;
+    for (let i = 1; i < n; i++) x[i] = x[i - 1] + r[i - 1] + r[i] + (i === 1 ? COME : GAP);
+    log.push({ t, x: [...x], v: [...v], at: -1 });
+    for (let k = 0; k < 3000; k++) { let at = -1, dt = Infinity;
+      for (let i = 0; i + 1 < n; i++) { const c = v[i] - v[i + 1]; if (c > 1e-7) { const d = Math.max(0, x[i + 1] - x[i] - r[i] - r[i + 1]) / c; if (d < dt) { dt = d; at = i; } } }
+      if (at < 0) break; t += dt; for (let i = 0; i < n; i++) x[i] += v[i] * dt;
+      const a = w[at], b = w[at + 1], c = v[at] - v[at + 1], V = (a * v[at] + b * v[at + 1]) / (a + b); v[at] = V - e * c * b / (a + b); v[at + 1] = V + e * c * a / (a + b); log.push({ t, x: [...x], v: [...v], at }); }
+    return { w, r, log, share: w[n - 1] * v[n - 1] ** 2 };
+  }
+  // the two ways, both for balls that lose nothing. By the masses every hit is followed; by the ratio, one hit to a pair
+  const byMass = s => roll({ ...s, clay: false }).share;
+  const parts = (m, n) => ({ a: m / (m + n), b: n / (m + n) }), passes = (m, n) => { const { a, b } = parts(m, n); return 4 * a * b; };
+  const byRatio = s => balls(s).slice(1).reduce((v, m, i) => v * passes(balls(s)[i], m), 1);
+  const ok = (v, s) => Math.abs(v - roll(s).share) < .003, helps = s => roll({ ...s, there: true }).share > roll({ ...s, there: false }).share + .003;
+
+  // the balls on a track, and under them what each has of what the first came with
+  const COL = s => s.there ? ['one', 'mid', 'end'] : ['one', 'end'], FLOOR = 206, PACE = 150; let R = roll(state), place = [];
+  const over = () => { const l = R.log[R.log.length - 1]; return l.t + 110; };
+  function scene() {
+    const t = state.t, l = R.log; let k = 0; while (k + 1 < l.length && l[k + 1].t <= t) k++; const g = l[k], col = COL(state); let s = '';
+    // the second ball always stands in the same place when it is hit
+    const off = 250 - l[0].x[1]; place = g.x.map((x, i) => [x + g.v[i] * (t - g.t) + off, FLOOR - R.r[i], R.r[i]]);
+    s += `<path d="M10,${FLOOR + 2}H710" stroke="${css('muted')}" stroke-width="3"/>`;
+    place.forEach(([x, y, r], i) => { if (x + r < 0 || x - r > 720) return; s += `<circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}" fill="${css(col[i])}" ${state.clay ? '' : `stroke="${css('fg')}" stroke-width="2"`}/>`; if (!state.clay && r > 9) s += `<circle cx="${f(x - r * .32)}" cy="${f(y - r * .38)}" r="${f(r * .2)}" fill="#fff" fill-opacity=".7"/>`; });
+    s += `<rect x="20" y="236" width="680" height="34" fill="none" stroke="${css('muted')}" stroke-width="1.5"/>`; let u = 20;
+    R.w.forEach((w, i) => { const e = 680 * w * g.v[i] ** 2; s += `<rect x="${f(u)}" y="236" width="${f(e)}" height="34" fill="${css(col[i])}"/>`; u += e; });
+    $('scene').innerHTML = s;
+  }
+  // by the masses: each ball as wide as its mass and as tall as its speed, at the start, after the first hit, and at the end.
+  // By the ratio: the whole square with its four pieces laid round, and the hole
+  const X0 = 366, PW = 336;
+  function ways() {
+    const S = { ...state, clay: false }, M = roll(S), col = COL(state), w = M.w, all = w.reduce((a, b) => a + b, 0), truth = R.share; let s = '';
+    const show = [M.log[0], ...(M.log.length > 2 ? [M.log[1]] : []), M.log[M.log.length - 1]], wide = 88 / all, y = 84;
+    show.forEach((g, j) => { let x = 18 + j * 112; s += `<path d="M${x - 4},${y}h96" stroke="${css('muted')}" stroke-width="1.5"/>`;
+      g.v.forEach((v, i) => { const h = v * 33, W = w[i] * wide; s += `<rect x="${f(x)}" y="${f(Math.min(y, y - h))}" width="${f(W)}" height="${f(Math.abs(h))}" fill="${css(col[i])}"/>` + `<path d="M${f(x)},${y - 4}v8M${f(x + W)},${y - 4}v8" stroke="${css('fg')}" stroke-width="1.5"/>`; x += W; }); });
+    const B = balls(state), A = 88;
+    for (let i = 0; i + 1 < B.length; i++) { const { a, b } = parts(B[i], B[i + 1]), p = a * A, r = b * A, x = 18 + i * 112, z = 150, one = css(col[i]), two = css(col[i + 1]);
+      for (const [X, Y, W, H] of [[x, z, p, r], [x + p, z, r, p], [x + r, z + p, p, r], [x, z + r, r, p]]) s += `<rect x="${f(X)}" y="${f(Y)}" width="${f(W)}" height="${f(H)}" fill="${css('over')}" fill-opacity=".38" stroke="${css('panel')}" stroke-width="2"/>`;
+      s += `<path d="M${x},${z - 5}h${f(p)}" stroke="${one}" stroke-width="7"/><path d="M${f(x + p)},${z - 5}h${f(r)}" stroke="${two}" stroke-width="7"/>`; }
+    const direct = roll({ ...state, there: false }).share;
+    [[62, byMass(state)], [172, byRatio(state)]].forEach(([Y, v]) => { const c = css(ok(v, state) ? 'over' : 'off'); s += `<rect x="${X0}" y="${Y}" width="${PW}" height="44" fill="none" stroke="${css('muted')}" stroke-width="1.5"/><rect x="${X0}" y="${Y}" width="${f(v * PW)}" height="44" fill="${c}" fill-opacity=".45" stroke="${c}" stroke-width="3"/>`; });
+    if (state.there) s += `<path d="M${f(X0 + direct * PW)},46V232" stroke="${css('muted')}" stroke-width="3" stroke-dasharray="6 5"/>`;
+    s += `<path d="M${f(X0 + truth * PW)},46V232" stroke="${css('fg')}" stroke-width="5"/>`;
+    $('ways').innerHTML = s;
+  }
+  // every size of middle ball, across, between the first and every size of last ball, downward
+  const C = 21, N = 11, cell = (r, c) => ({ ...state, there: true, mid: 2 ** (c / 2 - 5), last: 2 ** (r - 5) }); let grid = {};
+  function every() {
+    const key = state.clay ? 'clay' : 'steel', G = grid[key] = grid[key] || Array.from({ length: N * C }, (_, i) => { const z = cell(i / C | 0, i % C); return [roll(z).share, helps(z), ok(byRatio(z), z)]; }); let s = '';
+    const lc = Math.round((Math.log2(state.mid) + 5) * 2), lr = Math.round(Math.log2(state.last) + 5), ball = (x, y, m, k) => `<circle cx="${x}" cy="${y}" r="${f(3.4 * Math.cbrt(m))}" fill="${css(k)}"/>`;
+    G.forEach(([v, h, one], i) => { const r = i / C | 0, c = i % C, x = 40 + c * 32, y = 8 + r * 26; s += `<rect x="${x}" y="${y}" width="30" height="24" rx="3" fill="${css('over')}" fill-opacity="${(.05 + .85 * v).toFixed(2)}" stroke="${css(one ? 'muted' : 'off')}" stroke-width="${one ? .7 : 2}"/>`;
+      if (h) s += `<circle cx="${x + 15}" cy="${y + 12}" r="5" fill="${css('fg')}" stroke="${css('panel')}" stroke-width="1.5"/>`;
+      if (r === lr && state.there && c === lc) s += `<rect x="${x}" y="${y}" width="30" height="24" rx="3" fill="none" stroke="${css('fg')}" stroke-width="4"/>`; });
+    for (let r = 0; r < N; r++) s += ball(18, 20 + r * 26, 2 ** (r - 5), 'end'); for (let c = 0; c < C; c += 2) s += ball(55 + c * 32, 308, 2 ** (c / 2 - 5), 'mid');
+    $('every').innerHTML = s;
+  }
+  function draw(all = true) {
+    if (all) { R = roll(state); ways(); every(); } scene();
+    for (const [id, v] of [['segM', state.there ? 'there' : 'away'], ['segB', state.clay ? 'clay' : 'steel']]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v);
+    $('rMid').value = Math.log2(state.mid); $('rLast').value = Math.log2(state.last); $('rMid').disabled = !state.there; $('bPlay').textContent = state.run ? 'Hold it' : 'Roll it';
+  }
+  let raf = 0, was = 0; const halt = () => { state.run = false; cancelAnimationFrame(raf); }, fresh = () => { halt(); state.t = 0; };
+  function step(now) { if (!state.run) return; state.t += Math.min(60, now - was) / 1000 * PACE; was = now; if (state.t >= over()) { state.t = over(); halt(); } draw(false); if (state.run) raf = requestAnimationFrame(step); }
+  const go = () => { if (state.t >= over()) state.t = 0; if (still) state.t = over(); else { state.run = true; was = performance.now(); raf = requestAnimationFrame(step); } };
+  $('segM').addEventListener('click', v => { const b = v.target.closest('button'); if (b) { fresh(); state.there = b.dataset.v === 'there'; draw(); } });
+  $('segB').addEventListener('click', v => { const b = v.target.closest('button'); if (b) { fresh(); state.clay = b.dataset.v === 'clay'; draw(); } });
+  $('rMid').addEventListener('input', () => { fresh(); state.mid = 2 ** +$('rMid').value; draw(); }); $('rLast').addEventListener('input', () => { fresh(); state.last = 2 ** +$('rLast').value; draw(); });
+  $('bPlay').addEventListener('click', () => { if (state.run) halt(); else go(); draw(false); });
+  $('bAgain').addEventListener('click', () => { fresh(); Object.assign(state, { mid: 1 / 3, last: 1 / 9, there: true, clay: false }); draw(); });
+  // a ball is pulled up to make it larger and down to make it smaller
+  const el = $('scene'), pos = (e, v) => { const r = $(e).getBoundingClientRect(); return [(v.clientX - r.left) / r.width * 720, (v.clientY - r.top) / r.width * 720]; }; let held = null;
+  el.addEventListener('pointerdown', v => { if (state.t) { fresh(); draw(false); } const [x, y0] = pos('scene', v), y = y0 + 76; let best = 0, d = 1e9; place.forEach(([X, Y, r], i) => { const w = Math.hypot(x - X, y - Y) - r; if (w < d) { d = w; best = i; } }); held = null; if (!best || d > 26) return; held = { k: state.there && best === 1 ? 'mid' : 'last', y: y0, m: 0 }; held.m = state[held.k]; try { el.setPointerCapture(v.pointerId); } catch (_) { } });
+  el.addEventListener('pointermove', v => { if (held) { state[held.k] = clamp(held.m * 2 ** ((held.y - pos('scene', v)[1]) / 22), 1 / TOP, TOP); draw(); } });
+  for (const e of ['pointerup', 'pointercancel']) el.addEventListener(e, () => { held = null; });
+  el.addEventListener('touchstart', v => { if (held) v.preventDefault(); }, { passive: false });
+  $('every').addEventListener('click', v => { const [x, y] = pos('every', v), z = cell(clamp(Math.floor((y - 7) / 26), 0, N - 1), clamp(Math.floor((x - 39) / 32), 0, C - 1)); fresh(); state.mid = z.mid; state.last = z.last; state.there = true; draw(); });
+  window.__balls = { state, balls, roll, byMass, byRatio, passes, ok, helps, cell, over, N, C };
+  if (q.get('play') === '1') go();
+  draw();
+})();
+</script>
+</body>
+</html>

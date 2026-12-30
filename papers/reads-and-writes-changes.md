@@ -3610,3 +3610,6 @@ changed.*
 
 *30 December 2026, the same day: `third-glass.html` for §8.4's share on polarizers, two ways to it side by side (Tom:
 "yes"). The passage names the page. No figure, verdict or ruling is changed.*
+
+*30 December 2026, the same day: `middle-ball.html` for §6.5's best point, two ways to it side by side (Tom: "yes, build
+the middle ball demo"). The passage names the page. No figure, verdict or ruling is changed.*
