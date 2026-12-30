@@ -1961,7 +1961,7 @@ then a² + α·ab + b², so α is twice how far a and b are the same stuff. At 0
 in two lots, the two buckets. So *different* (§1; R1689) is α = 0, and the laws between run from the one to the other.
 Each keeps its K like places, its nexus the median, and a cycle with fair bits and a handover of its own that leaves it
 unchanged (§5's is the one at α = 0). So the cycle does not pick the Cauchy among them. A third member does, nearly. Let
-three overlap alike and read from a toward the place (βb, γc): that read has α(β + γ)/√(β² + γ² + αβγ), which is α
+three overlap alike and read from a toward the place (βb, γc): that read comes to α(β + γ)/√(β² + γ² + αβγ), which is α
 toward every place only at α = 0 or 2. So where a read is the same toward any place across (§2; R1764), a and b are
 wholly different or not at all, and nothing between. That gives the quarter turn between members too. At 2 it is the law
 that is the same every way and not the reach, which leaves 2 out as well (§2, "One premise in place of two"). Exact
@@ -2394,10 +2394,10 @@ are bookkeeping about the data. A write need not have mass (R1463), and there is
 read–write (R1128). What making a write does is below (R1748); what does the keeping is known only where the other
 party can be named, and what rests on it stands provisionally (R1713).
 
-**What the reads do not hold** is of two kinds (`plans/what-is-a-write.md`). One is *which one of K*. The handover
-lands s and s ⊕ 1 on one ratio (§5), so the next read holds that ratio and not which of the two it came from. The
-other is *the size*. A ratio is the same for two amounts, A and B, and for every multiple of the two together, so a
-read holds the ratio and no size.
+**What the reads do not hold** is of two kinds (`plans/what-is-a-write.md`). One is *which one of K*. The handover lands
+s and s ⊕ 1 on one ratio (§5), so the next read is of that ratio, and not of which of the two it came from. The other is
+*the size*. A ratio is the same for two amounts, A and B, and for every multiple of the two together, so a read holds
+the ratio and no size.
 
 The first has to jump. Go once round the ring of ratios handed on, and the ratio before has gone one K-th of the way
 round; so no rule names the slot without a break, and the breaks always come to one slot in all. Open the ring and
@@ -2701,47 +2701,47 @@ are for boxes equal in the ratio, a different layout. The clipped buttons are no
 
 *The toolbar as a picture of the cycle* (R1942; Tom: "the distortion is because discreteness is fixed at K and N grows
 the width, but our width is clamped at discrete k."). The two bars carry one curve, 1 + t², in different places. The
-array's buttons keep one height, and their spacing grows as 1 + t² toward the bar's ends. The bar cuts at t = πK/2N,
-so the curve shows in the widths only as far as N puts the ends: 3.2 times the middle at N = 22 and 21 buttons, and
-past seeing by N = 1,000. The relation space's buttons are clamped at one width, 1/K of the bar, so the curve goes
-into their heights. Nothing is cut, and they grow out to the horizon. The height is the read, holding the curve as it
-is. The clamped width is the write's discreteness, physical space's setting, the same at every place (R1939). The
-distortion is the clamp's: K boxes of one width laid on a curve that does not have one width. Turning K finer narrows
-the clamp, and no K takes the curve out of the heights. A picture, an aid and never the thing (R1672). It shows one
-act, the read and the write's discreteness, and not the cycle's moves: where home goes after the write, and what the
-next read's places are. The N is the array's, and no read has or needs one.
+array's buttons keep one height, and their spacing grows as 1 + t² toward the bar's ends. The bar cuts at t = πK/2N, so
+the curve shows in the widths only as far as N puts the ends: 3.2 times the middle at N = 22 and 21 buttons, and past
+seeing by N = 1,000. The relation space's buttons are clamped at one width, 1/K of the bar, so the curve goes into their
+heights. Nothing is cut, and they grow out to the horizon. The height is the read, presenting the curve as it is. The
+clamped width is the write's discreteness, physical space's setting, the same at every place (R1939). The distortion is
+the clamp's: K boxes of one width laid on a curve that does not have one width. Turning K finer narrows the clamp, and
+no K takes the curve out of the heights. A picture, an aid and never the thing (R1672). It shows one act, the read and
+the write's discreteness, and not the cycle's moves: where home goes after the write, and what the next read's places
+are. The N is the array's, and no read has or needs one.
 
-*The toolbar's moves* (R1943). The bar also pictures the write's three ways (R1896), with its count clamped at K by
-the screen, on a bar of even buttons with home at the middle edge, as the paper's home is (`two-toolbars.html`, its
-third panel; `runs/toolbar-moves/check.py`, 2,000 still things drawn from the Cauchy). A tap that sends the focus to
-the kept button's middle, and lays the bar again at the same scale, is the move with K held: a still thing stops being
-told after a few reads, 0.00 bits a read from the tenth on at every count from 4 to 40 (R1836). The same tap, with the
-next bar laid so the buttons next to home are as wide as the step just taken, is the first page's write. The count
-stays clamped, and the bar narrows by what each button holds, which stands in for K only near home. A still thing is
-then told one bit a read at every count, 0.98 to 1.02: with the count clamped, more buttons buy nothing per read
-(R1898). Its second read can be coarser than its first, by places as wide as a long first step, the more so the more
-buttons. Opening a stacked button, so its items are laid over the whole bar, is the handover: log₂ K bits a read (4.45
-at 22), by a stretch that is put in. The moves need home at an edge: on a bar with a button centred at home, a thing
-in that button gives a step of nothing. On the same panel a thing can wander instead: the first page's write follows
-it, the scale held stays at a level its own scale sets, and the handover loses it, as R1854, R1857 and R1845 have it;
-the figures (`runs/toolbar-moves/check.py`) are distances, not the quantization loss. A picture, never the thing
-(R1672). A toolbar does not read, and its scale is not K.
+*The toolbar's moves* (R1943). The bar also pictures the write's three ways (R1896), with its count clamped at K by the
+screen, on a bar of even buttons with home at the middle edge, as the paper's home is (`two-toolbars.html`, its third
+panel; `runs/toolbar-moves/check.py`, 2,000 still things drawn from the Cauchy). A tap that sends the focus to the kept
+button's middle, and lays the bar again at the same scale, is the move with K held: a still thing stops being told after
+a few reads, 0.00 bits a read from the tenth on at every count from 4 to 40 (R1836). The same tap, with the next bar
+laid so the buttons next to home are as wide as the step just taken, is the first page's write. The count stays clamped,
+and the bar narrows by what each button holds, which stands in for K only near home. A still thing is then told one bit
+a read at every count, 0.98 to 1.02: with the count clamped, more buttons buy nothing per read (R1898). Its second write
+can lay coarser places than its first, as wide as a long first step, the more so the more buttons. Opening a stacked
+button, so its items are laid over the whole bar, is the handover: log₂ K bits a read (4.45 at 22), by a stretch that is
+put in. The moves need home at an edge: on a bar with a button centred at home, a thing in that button gives a step of
+nothing. On the same panel a thing can wander instead: the first page's write follows it, the scale held stays at a
+level its own scale sets, and the handover loses it, as R1854, R1857 and R1845 have it; the figures
+(`runs/toolbar-moves/check.py`) are distances, not the quantization loss. A picture, never the thing (R1672). A toolbar
+does not read, and its scale is not K.
 
 *Where the toolbar picture breaks* (R1944). It holds for one act, the read in the heights and the write's discreteness
 in the clamped width (R1942), and for the write's three ways on a still thing (R1943). The page sets the thumb on its
-own, 1 to 128 items, since the thumb's value and K are kept apart (R1939), and lays an even bar with home at the
-middle edge, as the paper's home is; no item stands at home, and the button just past it holds the focus. On 40 even
-buttons the heights of "The buttons' heights" are 1.013 next to home's two and 81 the last before the end
+own, 1 to 128 items, since the thumb's value and K are kept apart (R1939), and lays an even bar with home at the middle
+edge, as the paper's home is; no item stands at home, and the button just past it holds the focus. On 40 even buttons
+the heights of "The buttons' heights" are 1.013 next to home's two and 81 the last before the end
 (`runs/button-heights/check.py`). The picture breaks in seven places. One is this page's: its list is counted, from 0,
-where what the read reads is continuous and has no N (R1843). Six are any toolbar's. The bar cuts the ring at the
-horizon, its two end buttons apart where the read's meet. `two-toolbars.html` bends its bar until the two end buttons
-meet, across from home; the bending is the drawing's, never the relation space's (R1711, R1731), the list's items are
-left off it, and a straight toolbar still cuts the ring. Its K is handed by the screen, never found (R1875). A tap is
-a choice, where nothing picks the place kept (R1701). The bar moves and its reads take time, where a read is one act
-and nothing in the relation space moves (R1644). It shows one pair, never a third member or reads crossing (R1844).
-Its handover has ends and no horizon. None of the seven is the read's, so a figure from the toolbar has to say which
-part it rests on. A toolbar that ties its scale to K, at 1/tan(π/K) items a thumb, or has a button for its home,
-breaks in those two ways as well.
+where what is read is continuous and has no N (R1843). Six are any toolbar's. The bar cuts the ring at the horizon, its
+two end buttons apart where the read's meet. `two-toolbars.html` bends its bar until the two end buttons meet, across
+from home; the bending is the drawing's, never the relation space's (R1711, R1731), the list's items are left off it,
+and a straight toolbar still cuts the ring. Its K is handed by the screen, never found (R1875). A tap is a choice, where
+nothing picks the place kept (R1701). The bar moves and its reads take time, where a read is one act and nothing in the
+relation space moves (R1644). It shows one pair, never a third member or reads crossing (R1844). Its handover has ends
+and no horizon. None of the seven is the read's, so a figure from the toolbar has to say which part it rests on. A
+toolbar that ties its scale to K, at 1/tan(π/K) items a thumb, or has a button for its home, breaks in those two ways as
+well.
 
 *The loss in an aggregate.* Composed, lumped parts carry their errors with them, and the errors add: m lumped parts
 composed carry m times one part's loss (to 1% at K = 16 and 64, m to 64; `runs/which-k/aggregate.py`). So an aggregate
@@ -2917,35 +2917,35 @@ a word is not a spread, since a ring with no whole count is uneven too where few
 irregular with nothing shaking it. Known physics again, and no evidence for the stage.
 
 *If a thing is written in levels* (R1809). If a thing is written in levels, each level's kept values composed into the
-next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last
-write held by reading the thing again about the kept slot's middle, one bit finer than it wrote: the leftover lies in
-a slot by home exactly when the write held (exact; `runs/written-levels/leftover.py`). At the write's own K it cannot
-tell, and a cycle that reads only changes never can. Second, moving its K by that count alone, a step finer after a
-miss and a fraction of a step coarser after a hold, it finds the K its writes need: the parts' K about 1.2√m times the
-whole's with a fifth missed, about 2.4√m with a tenth (`runs/cfk/cfk.py`). The √m is the loss in an aggregate's, and
-the constant is the criterion's. Third, nested, K flows up and the criterion flows down. The parts' K bounds every
-level above them: no criterion holds a whole that the parts could not hold written flat (K₁ below 1.15√(m₁m₂)·K₃).
-Only the whole's criterion is put in, and each level below finds its own from the count of the level above
-(`runs/cfk/cfk2.py`), the criterion handed down being the whole setting its middles' K. In a nest of cycles of any
-depth, the whole's share put in, one criterion moved by the whole's own count holds the whole at that share; it is the
-one the composition gives, set by the share and the number of levels alone, and a nest so held needs its parts finer
-than scaling every level by one factor (`nested-levels.html`, `runs/fkp/check.mjs`). A shock that knocks every level
-coarse is undone top first, each level a steady time after the one above, where each finds its own limit; held by one
-criterion from the whole's count, the criterion carries the shock: pushed low while the whole misses, it lets the
-parts climb past where they settled, and they come back two to four times as late (`runs/shn/shn.py`). The whole's
-criterion can be the whole's own quantization loss, so that no number is chosen: the nest then holds its whole at the
-loss at K₃ (`runs/cfk/cfk3.py`), and the parts' K a whole needs grows as the cube of the whole's K, K₁ > 0.230 √(m₁m₂)
-K₃/loss(K₃); below that the whole misses at its parts' own lumping, about 0.230 √(m₁m₂) K₃/K₁ (`runs/cfk/cfk4.py`).
-That a write may miss as often as its read misses of the whole is a premise with no number in it. One count cannot set
-both the whole's K and its middles' criterion: handed by the count, the nest rests where its start leaves it
-(`runs/cfk/cfk5.py`, `cfk6.py`). Taking at each level the loss of the level above as its criterion determines the nest
-with no number chosen, the whole's K the fifth root of the parts' over two written levels and the eleventh over three
-(`runs/cfk/cfk6.py`, `cfk7.py`). The √m needs the writes' errors independent, not the parts: parts alike to within a
-slot write the same error, and K must then grow as m. Whether a thing's parts are so is physical space's. That a cycle
-settles at the coarsest K that holds is its rule's, an economy put in. Whether things are written in levels at all is
-not said here; it is held and not shown (R1809), and how things aggregate stays open (R1671). The pieces are
-classical: the lumping variance (Bennett 1948; Widrow 1956), the up-down staircase (Levitt 1971; Robbins and Monro
-1951), and an error budget, the levels' lumpings adding in quadrature. The assembly is not searched.
+next, three things follow for a cycle, and none needs a comparer outside it. First, a cycle tells whether its last write
+held by reading the thing again about the kept slot's middle, one bit finer than it wrote: the leftover lies in a slot
+by home exactly when the write held (exact; `runs/written-levels/leftover.py`). At the write's own K it cannot tell, and
+a cycle that reads only changes never can. Second, moving its K by that count alone, a step finer after a miss and a
+fraction of a step coarser after a hold, it finds the K its writes need: the parts' K about 1.2√m times the whole's with
+a fifth missed, about 2.4√m with a tenth (`runs/cfk/cfk.py`). The √m is the loss in an aggregate's, and the constant is
+the criterion's. Third, nested, K flows up and the criterion flows down. The parts' K bounds every level above them: no
+criterion holds a whole that the parts could not hold written flat (K₁ below 1.15√(m₁m₂)·K₃). Only the whole's criterion
+is put in, and each level below finds its own from the count of the level above (`runs/cfk/cfk2.py`), the criterion
+handed down being the whole setting its middles' K. In a nest of cycles of any depth, the whole's share put in, one
+criterion moved by the whole's own count holds the whole at that share; it is the one the composition gives, set by the
+share and the number of levels alone, and a nest so held needs its parts finer than scaling every level by one factor
+(`nested-levels.html`, `runs/fkp/check.mjs`). A shock that knocks every level coarse is undone top first, each level a
+steady time after the one above, where each finds its own limit; held by one criterion from the whole's count, the
+criterion carries the shock: pushed low while the whole misses, it lets the parts climb past where they settled, and
+they come back two to four times as late (`runs/shn/shn.py`). The whole's criterion can be the whole's own quantization
+loss, so that no number is chosen: the nest then holds its whole at the loss at K₃ (`runs/cfk/cfk3.py`), and the parts'
+K a whole needs grows as the cube of the whole's K, K₁ > 0.230 √(m₁m₂) K₃/loss(K₃); below that the whole misses at its
+parts' own lumping, about 0.230 √(m₁m₂) K₃/K₁ (`runs/cfk/cfk4.py`). That a write may miss as often as its K places miss
+of the whole is a premise with no number in it. One count cannot set both the whole's K and its middles' criterion:
+handed by the count, the nest rests where its start leaves it (`runs/cfk/cfk5.py`, `cfk6.py`). Taking at each level the
+loss of the level above as its criterion determines the nest with no number chosen, the whole's K the fifth root of the
+parts' over two written levels and the eleventh over three (`runs/cfk/cfk6.py`, `cfk7.py`). The √m needs the writes'
+errors independent, not the parts: parts alike to within a slot write the same error, and K must then grow as m. Whether
+a thing's parts are so is physical space's. That a cycle settles at the coarsest K that holds is its rule's, an economy
+put in. Whether things are written in levels at all is not said here; it is held and not shown (R1809), and how things
+aggregate stays open (R1671). The pieces are classical: the lumping variance (Bennett 1948; Widrow 1956), the up-down
+staircase (Levitt 1971; Robbins and Monro 1951), and an error budget, the levels' lumpings adding in quadrature. The
+assembly is not searched.
 
 **Things aggregate; how is not known.** Writes put together are larger things: their faces may cancel, as in a pull
 whose parts sum to no single direction (§13), or give one collective face. How they aggregate is physical space's and
