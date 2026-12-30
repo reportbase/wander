@@ -83,6 +83,7 @@ concepts of the papers."):
 | One place of the K can be kept with a jump, once, by a ball set just on a ridge and pushed toward the thing (§15a, C5.29, R1835) | `on-a-hilltop.html` | yes: set down a little off the top; knocked |
 | An ideal stream that forks pictures the whole cycle: the kept half is the next whole (§15a, C5.30, R1835) | `leaf-stream.html` | yes: the water stirred; uneven forks told as even |
 | A home in a row of like hollows holds, gives way and goes one place, and its record is the same at any pace (§15a, C5.63, R1862) | `marble-elastic.html` | yes: the card shaken |
+| Hollows that are shaken bring reads of a thing that holds still, and the order of the goings tells it with no clock, though home does not close in (§15a, C5.95, R1862, R1895) | `marble-elastic.html?still=1&shaken=2` | yes: a still card, and it is never told; shaken too little |
 | Places as wide as a part of a step are met in the world, the step not home's (§15a, C5.44, R1855) | `sand-ripples.html` | yes: the hollows always as wide; and the stroke made home's, which completes it |
 | A thing held by contacts of all strengths goes by steps that grow the same way and start small after a turn (§15a, C5.48, R1859) | `leaning-stack.html` | yes: nothing sticks; the weights taken off again |
 | Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
@@ -1605,6 +1606,30 @@ slid downhill in the page's own hollows gives way at 0.602, 1.002 and 1.602 for 
 groove each time. The walks lie on the exact lines within their scatter. A drag, the keys, the figures pressed, every
 button, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side.
 `npm test` was not run, nor a real phone.
+
+**The hand held still.** Added 30 December (Tom, asked whether to show on this page what shaking tells of a hand that
+does not move: "yes, add it to the demo"; §15a's "Hollows that are shaken", C5.95). *Hold still* keeps the hand where
+it is. On a still card the marble then never goes, and all that is known is that the hand is within reach. Shaken, the
+marble goes to and fro, oftener to the groove the hand is nearer. A blue band over the card is where the goings so far
+place the hand, nine times in ten, with a mark at its middle. Under the card is the same band by the number of goings,
+in doublings up to 4,096, the hand's own place in black and the groove the marble is in in green. The band closes on
+the hand and the marble does not.
+
+**What it is told from.** The goings in their order, right or left, with no times. *Shaken hard* does it; *Shaken*,
+which is enough to spoil the two lists, hardly does, since the marble almost never goes to the far side, and the band
+stays wide. How hard the card is shaken, how deep the grooves are, and that every place is alike before the first
+going are put in. The marble is drawn at five goings a second while the count runs on faster.
+
+**Its law is not the paper's.** The paper's hollows are shaken as heat shakes, and its share is 1/(1 + e^((n − x)/T)).
+Here it is the card's own rule, a knock from a bell with a chance every twentieth of a second. That the order alone
+tells the hand holds for both, and the figures are each its own.
+
+**Checked, the hand held still.** By the page's own rule run chance by chance, three million chances each, the share
+going up is 0.890 where the page works out 0.889, and 0.119 where it works out 0.121. On 60 hands shaken hard, the
+middle of the band is off by 0.074 of a groove after 100 goings, 0.022 after 1,000 and 0.008 after 4,096, the marble
+by about 0.3 at each; the band holds the hand 53, 53 and 58 times of 60, where 54 is meant. Shaken less, the band is
+still 0.7 of a groove wide after 4,096. The buttons, a drag, and windows of 390 and 1000, light only, with no errors
+and nothing off the side.
 
 ## 66. A leaning stack (`leaning-stack.html`)
 
