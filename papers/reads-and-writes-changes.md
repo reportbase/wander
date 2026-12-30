@@ -3028,6 +3028,9 @@ cycle. The fisheye stays as relation space's fact and is no longer K's measure. 
 places stop making a difference", its fisheye figures kept in a paragraph of their own; its pointers renamed; the
 physics paper's §13.5, C3.22 and C5.66 follow; R1870's and R1876's rule lines and SPN entries marked.*
 
+*30 December 2026: `how-many-cuts.html` for §5's "What a row takes", its passage on the record, C5.28 (Tom: "build the
+next demo"). The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How many cuts?</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 5, "What a row takes",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --wood: #e9d8bd; --wood2: #dcc7a5;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --wood: #6b5637; --wood2: #57462f; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --wood: #6b5637; --wood2: #57462f; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#strip { touch-action: pan-y; cursor: grab; } #fits, #every { cursor: pointer; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>How many cuts?</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegR">What is kept</span><div class="seg" id="segR" role="group" aria-labelledby="lsegR"><button type="button" data-v="piece">The piece</button><button type="button" data-v="last">Which one, last time</button><button type="button" data-v="alone">The piece, and no whole strip</button></div></div>
+      <div class="ctl"><span id="lsegK">Cut each time in</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button></div></div>
+      <div class="ctl"><span id="lc">The strip</span><div class="seg" role="group" aria-labelledby="lc"><button type="button" id="bCut">Cut again</button><button type="button" id="bNew">A new strip</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="strip" viewBox="0 0 720 290" role="group" tabindex="0" aria-label="A strip of paper with a star on it. At each cut it is cut into equal pieces and the one with the star is kept, a row lower. Drag the star along, or use the arrow keys: left and right move it, up and down cut less or more."></svg></div>
+  <div class="figure"><svg id="kept" viewBox="0 0 720 230" role="img" aria-label="What is found afterwards. The kept piece, and under it as many of it laid end to end as each cut made, again and again, until they are as long as a whole strip. Or a card that says only which piece was kept the last time."></svg></div>
+  <div class="figure"><svg id="fits" viewBox="0 0 720 96" role="group" aria-label="Twelve boxes, one for each number of cuts from one to twelve. Green is the one number that fits what is kept, violet every number that fits when there is more than one. Press one to have that many cuts."></svg></div>
+  <div class="figure"><svg id="every" viewBox="0 0 720 230" role="img" aria-label="Every place for the star, across, and every number of cuts, downward. Green where what is kept tells how many cuts there were, violet where it does not. Press to have that place and number."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // HOW MANY CUTS? (30 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 72).
+  // The paper's section 5, "What a row takes", its passage on the record (C5.28, R1834); runs/row-and-mark/check.py.
+  //
+  // A strip is cut into K alike and the piece with the star kept, again and again. The piece is what all the kept places
+  // leave together: a Kth as long at every cut, so never the same twice, and laid out K at a time it is a whole strip
+  // after as many goings as there were cuts. Which of the K was kept last is one of K things, so it comes up again.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || q.get('go') === '0', L = 20, W = 680, MOST = { 2: 8, 3: 5, 4: 4 }, LOOK = 24;
+  const num = (k, d) => q.has(k) && isFinite(+q.get(k)) ? +q.get(k) : d;
+  const state = { keep: ['last', 'alone'].includes(q.get('kept')) ? q.get('kept') : 'piece', K: MOST[q.get('pieces')] ? +q.get('pieces') : 2, n: 5, x: clamp(num('star', .36), .002, .998) };
+  state.n = clamp(Math.round(num('cuts', state.K === 2 ? 5 : 4)), 1, MOST[state.K]);
+  // which piece is kept at each cut, and where the piece then lies on the strip
+  const marks = (x, K, n) => { const o = []; for (let i = 0; i < n; i++) { const d = Math.min(K - 1, Math.floor(x * K)); o.push(d); x = x * K - d; } return o; };
+  const place = (x, K, n) => { const m = K ** n; return [Math.min(m - 1, Math.floor(x * m)) / m, 1 / m]; };
+  // laid out K at a time until as long as a whole strip: how many goings
+  const goings = (w, K) => { let i = 0; while (w < 1 - 1e-9) { w *= K; i++; } return i; };
+  // every number of cuts, 1 to `to`, that would leave what is kept
+  const fits = (x, K, n, keep = state.keep, to = LOOK) => { const o = [], m = keep === 'last' && marks(x, K, to), g = goings(place(x, K, n)[1], K); for (let i = 1; i <= to; i++) if (keep === 'alone' || (keep === 'last' ? m[i - 1] === m[n - 1] : i === g)) o.push(i); return o; };
+  const star = (x, y, r, c = 'fg') => `<path d="${Array.from({ length: 10 }, (_, i) => { const a = Math.PI * (i / 5 - .5), s = i % 2 ? r * .45 : r; return (i ? 'L' : 'M') + f(x + s * Math.cos(a)) + ',' + f(y + s * Math.sin(a)); }).join('')}Z" fill="${css(c)}"/>`;
+  const bar = (x, y, w, h, fill, edge = 'fg', sw = 2) => `<rect x="${f(x)}" y="${f(y)}" width="${Math.max(1.5, w).toFixed(2)}" height="${h}" fill="${css(fill)}" stroke="${css(edge)}" stroke-width="${w < 8 ? 1 : sw}"/>`;
+
+  function strip(go = 1) {
+    const { K, n, x } = state, H = 22, step = 32; let t = bar(L, 10, W, H, 'wood');
+    for (let i = 1; i <= n; i++) {
+      const [a, w] = place(x, K, i - 1), d = marks(x, K, i)[i - 1], u = i === n ? go : 1, y = 10 + (i - 1 + u) * step, pw = w / K * W;
+      for (let j = 0; j < K; j++) if (j !== d) t += `<rect x="${f(L + a * W + j * pw)}" y="${f(y + (u < 1 ? 0 : 0))}" width="${pw.toFixed(2)}" height="${H}" fill="none" stroke="${css('faint')}" stroke-width="${pw < 8 ? 1 : 2}" opacity="${f(u)}"/>`;
+      t += bar(L + a * W + d * pw, y, pw, H, 'wood');
+      const o = 10 + (i - 1) * step; for (let j = 1; j < K; j++) t += `<path d="M${f(L + a * W + j * pw)},${f(o - 3)}V${f(o + H + 3)}" stroke="${css('fg')}" stroke-width="${pw < 8 ? .8 : 2}" stroke-dasharray="4 3"/>`;
+    }
+    for (let i = 0; i <= n; i++) { const w = W / K ** i; t += star(L + x * W, 21 + (i < n ? i : n - 1 + go) * step, Math.min(9, Math.max(2.5, w * .4))); }
+    $('strip').innerHTML = t;
+  }
+  function kept() {
+    const { K, n, x, keep } = state; let t = '';
+    if (keep === 'last') { const s = 88, d = marks(x, K, n)[n - 1], x0 = 360 - K * s / 2; for (let j = 0; j < K; j++) t += `<rect x="${x0 + j * s}" y="70" width="${s}" height="84" fill="${css(j === d ? 'wood' : 'panel')}" stroke="${css('fg')}" stroke-width="4"/>` + (j === d ? star(x0 + (j + .5) * s, 114, 26) : ''); $('kept').innerHTML = t; return; }
+    const alone = keep === 'alone', rows = alone ? MOST[K] + 2 : n + 1, h = Math.min(24, 212 / rows - 6), top = 8; let w = W / K ** n;
+    for (let i = 0; i < rows; i++) { const y = top + i * (h + 6), fill = i === 0 ? 'wood' : alone ? 'off' : 'over', cx = 360 - w / 2;
+      t += `<rect x="${f(Math.max(-20, cx))}" y="${f(y)}" width="${Math.max(2, Math.min(760, w)).toFixed(2)}" height="${f(h)}" fill="${css(fill)}"${i ? ' fill-opacity=".35"' : ''} stroke="${css(i ? fill : 'fg')}" stroke-width="${w < 8 ? 1 : 2}"/>`;
+      if (i && w > 14) for (let j = 1; j < K; j++) { const sx = cx + w * j / K; if (sx > -5 && sx < 725) t += `<path d="M${f(sx)},${f(y)}v${f(h)}" stroke="${css(fill)}" stroke-width="2"/>`; } w *= K; }
+    if (!alone) { const y = top + n * (h + 6); t += `<rect x="${L - 5}" y="${f(y - 4)}" width="${W + 10}" height="${f(h + 8)}" rx="3" fill="none" stroke="${css('fg')}" stroke-width="3"/>`; }
+    $('kept').innerHTML = t;
+  }
+  function boxes() {
+    const { K, n, x, keep } = state, set = new Set(fits(x, K, n)), told = set.size === 1, d = marks(x, K, 12), s = 56; let t = '';
+    for (let i = 1; i <= 12; i++) { const X = 24 + (i - 1) * s, on = set.has(i), c = on ? (told ? 'over' : 'off') : 'faint'; t += `<rect x="${X}" y="8" width="${s - 6}" height="${74}" rx="6" fill="${css(on ? c : 'panel')}" fill-opacity="${on ? .22 : 0}" stroke="${css(c)}" stroke-width="${on ? 4 : 2}"/>`;
+      if (keep === 'last') { const b = 40 / K; for (let j = 0; j < K; j++) t += `<rect x="${f(X + 5 + j * b)}" y="${f(45 - b / 2)}" width="${f(b)}" height="${f(b)}" fill="${css(j === d[i - 1] ? (on ? c : 'muted') : 'panel')}" stroke="${css(on ? c : 'muted')}" stroke-width="1.5"/>`; }
+      else for (let j = 0; j < i; j++) { const w = 6 + 36 * (j + 1) / i; t += `<path d="M${f(X + 25 - w / 2)},${f(45 + (j - (i - 1) / 2) * Math.min(9, 5.3 + 6 / i))}h${f(w)}" stroke="${css(on ? c : 'muted')}" stroke-width="3"/>`; }
+      if (i === n) t += `<path d="M${X + 4},91H${X + s - 10}" stroke="${css('fg')}" stroke-width="5"/>`; }
+    $('fits').innerHTML = t;
+  }
+  let back = '';
+  function every() {
+    const { K, keep } = state, N = MOST[K], h = 212 / N; let t = '';
+    for (let n = 1; n <= N; n++) { const m = K ** n, w = W / m; for (let j = 0; j < m; j++) { const told = fits((j + .381966) / m, K, n).length === 1, d = j % K; t += `<rect x="${(L + j * w).toFixed(2)}" y="${f(8 + (n - 1) * h)}" width="${w.toFixed(2)}" height="${f(h - 2)}" fill="${css(told ? 'over' : 'off')}" fill-opacity="${(.22 + .5 * (keep === 'last' ? d / (K - 1) : j % 2)).toFixed(2)}"/>`; } }
+    back = t; mark();
+  }
+  const mark = () => { const h = 212 / MOST[state.K], X = L + state.x * W, y = 8 + (state.n - .5) * h; $('every').innerHTML = back + `<path d="M${f(X)},4V224" stroke="${css('fg')}" stroke-width="2.5"/>` + star(X, y - 1, 11); };
+  function buttons() { for (const [id, v] of [['segR', state.keep], ['segK', String(state.K)]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); $('bCut').disabled = state.n >= MOST[state.K]; }
+  let raf = 0;
+  const draw = go => { strip(go); kept(); boxes(); mark(); buttons(); };
+  function cut(n) { cancelAnimationFrame(raf); n = clamp(n, 1, MOST[state.K]); const down = n > state.n; state.n = n; if (calm || !down) return draw(); draw(0); const t0 = performance.now(), go = t => { const u = clamp((t - t0) / 420, 0, 1); strip(u * u * (3 - 2 * u)); if (u < 1) raf = requestAnimationFrame(go); }; raf = requestAnimationFrame(go); }
+  const press = (id, g) => $(id).addEventListener('click', v => { const b = v.target.closest('button'); if (b) { cancelAnimationFrame(raf); g(b.dataset.v); every(); draw(); } });
+  press('segR', v => { state.keep = v; }); press('segK', v => { state.K = +v; state.n = clamp(state.n, 1, MOST[v]); });
+  $('bCut').addEventListener('click', () => cut(state.n + 1)); $('bNew').addEventListener('click', () => { state.n = 1; cut(1); });
+  const el = $('strip'), at = (e, v) => { const r = $(e).getBoundingClientRect(); return [(v.clientX - r.left) / r.width * 720, (v.clientY - r.top) / r.width * 720]; }, move = v => { cancelAnimationFrame(raf); state.x = clamp((at('strip', v)[0] - L) / W, .002, .998); draw(); }; let held = false;
+  el.addEventListener('pointerdown', v => { held = true; try { el.setPointerCapture(v.pointerId); } catch (_) { } move(v); }); el.addEventListener('pointermove', v => { if (held) move(v); }); for (const e of ['pointerup', 'pointercancel']) el.addEventListener(e, () => { held = false; });
+  el.addEventListener('keydown', v => { const d = { ArrowRight: .01, ArrowLeft: -.01 }[v.key], c = { ArrowDown: 1, ArrowUp: -1 }[v.key]; if (d) { state.x = clamp(state.x + d, .002, .998); draw(); } if (c) cut(state.n + c); if (d || c) v.preventDefault(); });
+  $('fits').addEventListener('click', v => cut(Math.floor((at('fits', v)[0] - 21) / 56) + 1));
+  $('every').addEventListener('click', v => { const [x, y] = at('every', v); state.x = clamp((x - L) / W, .002, .998); cut(Math.floor((y - 8) / (212 / MOST[state.K])) + 1); });
+  window.__cuts = { state, marks, place, goings, fits, MOST };
+  every(); draw();
+})();
+</script>
+</body>
+</html>

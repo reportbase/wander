@@ -1047,6 +1047,14 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`how-many-cuts.html`, how many cuts? (30 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section 72;
+§5's "What a row takes" (C5.28, R1834). A strip of paper with a star is cut into K alike and the piece with the star
+kept, up to 8 times by 2, 5 by 3 and 4 by 4. What is found after: the piece, laid out K at a time until it is a whole
+strip; or a card of which piece was kept last; or the piece with no whole strip to stop at. Twelve boxes say which
+numbers of cuts fit it, and every place for the star by every number is under them. `?kept=piece|last|alone`;
+`?pieces=2|3|4`; `?cuts=`; `?star=` 0 to 1; `?go=0`. `window.__cuts` (`state`, `marks`, `place`, `goings`, `fits`,
+`MOST`). `runs/row-and-mark/check.py` is the paper's own run. No text on it.
+
 *`shelf-every-size.html`, a shelf for every size (30 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`,
 section 71; §8's "Something to read in every doubling" (C8.4). Things of 8, 16 or 40 sizes, each twice the last, given
 room in a cupboard by the density at 2^k thumbs, 2/(2^k + 2^−k), the size in the middle being the thumb; or alike; or to

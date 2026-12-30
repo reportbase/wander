@@ -96,6 +96,7 @@ concepts of the papers."):
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 | Ratios of one kind related one after another go to the Cauchy, whatever the kind (§5, C5.81) | `push-by-push.html` | yes: a table with catches; a straight track |
 | Parallax: two reads from the ends of a walk give a distance, best with the walk twice as long as it (§9, C9.2, R1426, R1595) | `tree-sights.html` | yes: the second look from the same spot; the paces not counted; the places close or far apart |
+| A record can be a row where it keeps what all its places leave together, and not where it keeps only the last (§5, C5.28, R1834) | `how-many-cuts.html` | yes: only which piece was kept last; no whole strip |
 | There is something to read at every doubling, and all of them together take about 4.5 times the middle one's share (§8, C8.4, R1289) | `shelf-every-size.html` | yes: the room shared alike; the room given to the nearest five |
 | A shape is a chain of pivots, kept as each link against the last (§9, C9.4, R1387, R1390) | `round-a-shape.html` | yes: a third corner left out; the turns alone; one corner misread |
 | The thumb's value goes in by one multiplication and comes out by one division, clean only where one value is given to both (§1, C4.60, R1963) | `enlarged.html` | yes: a value for each; a thing known to be round puts it right |
@@ -1864,3 +1865,39 @@ used.
 middle, of the forty, whole or between two, it stays from 4.5285 to 4.5324, and it is never more. The shelves dragged by
 mouse, one pressed, a touch, the keys, the last figure, every button, reduced motion, light and dark, and windows of
 320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run, nor a real phone.
+
+## 72. How many cuts? (`how-many-cuts.html`)
+
+30 December. Tom: "build the next demo". The passage is the one on the record in §5's "What a row takes" (C5.28, R1834).
+
+**What it shows.** A strip of paper has a star on it. It is cut into two, three or four alike, the piece with the star
+is kept, and that is cut again. Someone comes in afterwards and finds the last piece. They can say how many cuts there
+were: they lay out two like it, then two like that, until they have a whole strip, and count. The piece is what all the
+kept places leave together. It is smaller at every cut, so it is never the same twice, and nothing is longer than the
+whole, so going back it stops. One of the twelve boxes is green.
+
+**What is taken away, first.** All but the last place. What is found is a card saying which piece was kept the last
+time, the right one, say. There are only as many cards as pieces, so one comes up again within K + 1 cuts, and many
+numbers of cuts fit the card. Their boxes are violet.
+
+**What is taken away, second.** The whole strip. The pieces are still never the same twice, but there is nothing to say
+when to stop laying them out. Every number of cuts fits, each with a strip of its own length. That is the paper's stream
+with no first act but one that is named.
+
+**Every case at once.** Every place for the star, across, and every number of cuts, downward. By the piece it is green
+all over, and the other two are violet all over.
+
+**What it does not show.** That only a record can hold how many times: that is open (C5.8). That the whole numbers come
+from the read: *again* is used in saying what is put in. That the last place alone never tells: a star just beside a cut
+can leave a card once and not again for a long while. How many pieces each cut makes, and that the cuts are alike and
+the star holds still, are known to the one who comes in, and put in. The pieces are alike in length, which is paper's,
+and not the read's weight. The write shown is the handover's, a Kth as wide each time, with nothing magnified; by the
+move with K held the piece is half as wide after the first act, and the same holds.
+
+**Checked.** In the page's own code, with the star at 2,000 places: the piece gives the number of cuts in all 34,000
+cases, and each piece lies inside the one before with the star in it. The last piece kept, set against the first 24
+numbers of cuts, tells the number in none of 16,000 cases by halves, 3 of 10,000 by thirds and 14 of 8,000 by quarters,
+those beside a cut; and no run of K + 1 cuts goes without a repeat. `runs/row-and-mark/check.py` has the same for 400
+things of its own. The star dragged by mouse, a touch, the keys, the boxes, the last figure, every button, reduced
+motion, light and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was
+not run, nor a real phone.
