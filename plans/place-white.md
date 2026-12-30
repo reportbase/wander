@@ -98,3 +98,11 @@ next ball the white would be left, with no flight, and the best six were flown b
 flies. With the hand's error the leave was 3 to 5 in 100 better, and six more set shots did 1 to 6. It won no more games: 2,207 to 2,171 against the player as it
 is, on racks kept for that count, after 954 to 874 on the first racks. The lead is
 half the spread luck gives. (No rule for what would count as a gain was written down before those racks; this note first said one was.) So nothing was put into the games. A dozen flights already find a leave about as good as the hand can use.
+
+## Put to use for the player, in the games repo
+
+30 December 2026 (Tom: "yes", to an aid in trick shots by which you tap where the white is to stop, and "yes" to the same in the
+other pool games). There the share helps: one shot is given, its aim fixed, and the power and height are found. On made-up tables
+162 of 185 places the white could reach were met within a ball's width, and in six pool games 218 of 240. No prediction was
+written beforehand: it is a count of how the aid does, and no test. The account is in the games repo's `docs/tables.md` and in
+`papers/pool-engine.md` §11 (Tom: "yes, add it to the paper").
