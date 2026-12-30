@@ -3546,3 +3546,8 @@ next (Tom: "Add table and fix lines").*
 
 *30 December 2026: `two-looks.html` for §4.1's time to contact (Tom: "physics paper needs demos"), the first of a list
 of demos for this paper, `plans/physics-demos.md`. The passage names the page. No figure, verdict or ruling is changed.*
+
+*30 December 2026, the same day: `two-looks.html` has the usual way, distance over speed by a tape, beside the looks'
+(Tom: "the physics is classical, we just show that it can be there are more than one way to get there."). §4.1 says so.
+`plans/physics-demos.md` opens with it: a demo of this paper shows two ways to one answer. No figure, verdict or ruling
+is changed.*

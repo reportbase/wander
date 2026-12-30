@@ -6,10 +6,13 @@ opening says what makes a good one, and it holds here: a thing everyone knows, s
 or wrong at a glance, one button that takes away one thing it rests on, and a figure with every case at once. No text on
 a page but its title, controls and figures, and a link to the physics paper.
 
-The paper takes known physics and sorts it: what one standpoint can read, and what needs an amount carried in. So a demo
-here should show the sort and not only the physics: that the answer is had from looks alone, and which looks, or that it
-is not and what has to be brought. It is known physics and is said to be. A demo is never evidence: the paper's evidence
-is its runs.
+**What a demo here is for** (30 December, Tom: "the physics is classical, we just show that it can be there are more
+than one way to get there."). The physics is classical, and a demo does not test it or offer it as ours. It shows two
+ways to one answer, side by side: the usual one, which has the amounts, and the one that reads how things stand. The
+visitor sees that they come to the same thing, and what each has to be given. Often the second way is classical too, as
+it is in the first page (Lee 1976), and then that is said. The two are not two pieces of evidence: they start from the
+same premises. Where only one way gets there, or the two ask different things, the page shows that instead. A demo is
+never evidence: the paper's evidence is its runs.
 
 The list, in the paper's order. It is not all of the paper: §9's slots on measured data and §11's failures have not been
 gone through.
@@ -32,24 +35,38 @@ gone through.
 | Two balls touch when their two radii, each over the distance, add to 1, and a small fault in the aim grows at each hit (§10.1) | `pool.html`, `pool-infinite.html`, `moon.html` | to make, for the aim |
 | Where the two vantages part (§13) | none yet | to be read for a case that can be shown |
 
+The two ways, for those still to make:
+
+- *A bounce's size* (§4.1): by a tape held against the drop; by its ticks counted, with the pull and a tick's length
+carried in. Both need an amount, so here it is what the looks alone cannot tell.
+- *A buried pipe's depth* (§6.4.4): by solving for the pull of so much missing mass, with G and a density; by how wide
+the curve is, with neither.
+- *The most passed on* (§6.5): by the two masses, with momentum and energy kept; by their ratio alone, which gives the
+same turned over, so its best is where the two are equal.
+- *A bad link* (§7.3): by every distance in one unit; by ratios taken round a loop, which come back to 1 or do not.
+- *Polarizers* (§8.4): by the square of a cosine; by the slope, 1/(1 + s²).
+
 ## 1. When will it get here? (`two-looks.html`)
 
 30 December. §4.1, time to contact is the reading over its rate (Lee 1976).
 
-**What it shows.** A train comes at a camera on a straight track. At each tick the camera keeps how large the train
-looks and nothing else. How large it looked, cut into pieces of how much it has grown since, is as many ticks as are
-left. Neither its size, its distance nor its speed is known. Under it a toy, a third as large, a third as far off and a
-third as fast, gives the same looks and comes at the same tick, so the looks tell when and not which.
+**What it shows.** Two ways to when a train comes. The usual one lays a tape from the camera to the train and cuts it
+into pieces of how far the train came in a tick. The other has only the camera: how large the train looked, cut into
+pieces of how much it has grown since. Each has as many pieces as there are ticks left, and it is the same number
+always, since x₁/(x₂ − x₁) is d₂/(d₁ − d₂) when x is a size over d. The tape needs a length. The camera needs no size,
+distance or speed. Under the train a toy, a third as large, a third as far off and a third as fast, gives the same looks
+and comes at the same tick; its tape is a third as long. So the looks tell when and not which.
 
 **What is taken away, first.** One of the looks. From one look nothing is told of when: a violet band says it could be
-any tick.
+any tick. The tape's way goes on as it was.
 
 **What is taken away, second.** The ratio, with the angle in its place. It is right far off and too long near by, the
 more the larger the train looks; the last figure has it by size and distance. The paper's factor at the corner is π/2
 for looks close together.
 
 **What is taken away, third.** The steady going. A train that speeds up comes sooner than it is told. One that brakes,
-and here it stops short, is told to come and does not, until it stands and two looks are the same.
+and here it stops short, is told to come and does not, until it stands and two looks are the same. Both ways are wrong
+here, and by the same amount: they are two ways to one answer and no check on each other.
 
 **Every case at once.** Ten sizes by twenty-two distances, each told from its first two looks at the pace set. A press
 takes it.
@@ -59,7 +76,8 @@ ticks. That a tick is even, or how long it is: that is a clock's, carried in, an
 or how far off: the toy says they are not told. It is known (Lee 1976), and no finding of ours.
 
 **Checked.** In the page's own code, 20,000 trains taken at random, going steadily: by two looks right in all, the worst
-off by less than 10⁻¹² of a tick; by one look none. The toy's looks and its coming match the train's to rounding. By two
+off by less than 10⁻¹² of a tick; by one look none. The tape's answer and the looks' are the same in 30,000 of 30,000, a
+third of them braking and a third speeding up. The toy's looks and its coming match the train's to rounding. By two
 looks 220 of 220 cells are right at the page's first pace, by two angles 96. Mouse, touch, keys, every button, the run
 to its end, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with no errors. `npm test` was not
 run, nor a real phone.

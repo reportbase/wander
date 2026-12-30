@@ -506,11 +506,11 @@ named.
   carrier is the ratio.
 - **A rate joins reads, so τ is held by no single read**: it is an extent, so many of the observer's own ticks, whole or
   not, unmoved by scaling, with the earlier look kept. Two looks a tick apart give it exactly: x₁/(x₂ − x₁) is the time
-  to contact at the second look, x₂/(x₂ − x₁) one tick earlier. (*When will it get here?*, `two-looks.html`, shows
-  it: a train and a toy of it, whose looks are the same and which come at the same tick.) Seconds are carried in with a
-  clock, an amount.
-  Scale-free too is τ̇, the rate at which τ itself changes: under steady braking τ̇ + 1 = d/(2s), s here the stopping
-  distance, so Lee's critical τ̇ = −½ is stopping distance equal to distance, the pair (s, d) at its corner.
+  to contact at the second look, x₂/(x₂ − x₁) one tick earlier. (*When will it get here?*, `two-looks.html`, shows it:
+  the looks' way and the usual one, distance over speed by a tape, give one number, for a train and for a toy of it
+  whose looks are the same.) Seconds are carried in with a clock, an amount. Scale-free too is τ̇, the rate at which τ
+  itself changes: under steady braking τ̇ + 1 = d/(2s), s here the stopping distance, so Lee's critical τ̇ = −½ is
+  stopping distance equal to distance, the pair (s, d) at its corner.
 - **How close it will pass.** With ω the bearing's rate, the closest approach as a share of the present distance is
   ωτ/√(1 + (ωτ)²). The clock enters ω and τ oppositely and leaves ωτ, so this needs nothing carried in; a bearing that
   holds still while the distance shrinks is a collision, as navigators know.
