@@ -10653,12 +10653,17 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   it is pure mathematics, the mathematics of how physical space is experienced. A read is done in physical space, an
   act; what it presents is relation space's mathematics, the density in thumbs. A read has no state and no memory, does
   not sweep, and cannot change with circumstances: it does not iterate, calculate or call an algorithm, and it does one
-  thing, the same every time. What differs from one read to the next comes from physical space: home, the thumb's value,
-  and K laid by the write. So "the read is relation space" says what a read presents, never where it happens. Never call
-  relation space a place, a realm or somewhere to go; never give a read a state, a choice or a procedure.** It reads
-  R1968: the read is relation space in what it presents, and is done where everything is, in physical space, so §5's
-  reading of a read as the act done from physical space (R1958) stands, and a read counted as an act needs no change.
-  What R1968 forbids is giving the read the write's: a place kept, K, bits, telling. Narrows R1957 (no state, no
+  thing, the same every time. What differs from one act to the next comes from physical space: where it is done from,
+  and what the write lays. What the read presents is the same every time. So "the read is relation space" says what a
+  read presents, never where it happens. Never call relation space a place, a realm or somewhere to go; never give a
+  read a state, a choice or a procedure.** (Its clause on what differs amended the same day; Tom: "amend and fix", after
+  a cold read found the thumb's value, divided out for the read, and K, with which the density does not change (R1965),
+  listed as differing between reads.) It stands with R1959: relation space's mathematics holds nothing of physical
+  space, no size or thing, and is the mathematics of how physical space is experienced. "In relation space" said as of
+  mathematics, as a point is in the plane, is not calling it a place; said of where something is held or goes, it is. It
+  reads R1968: the read is relation space in what it presents, and is done where everything is, in physical space, so
+  §5's reading of a read as the act done from physical space (R1958) stands, and a read counted as an act needs no
+  change. What R1968 forbids is giving the read the write's: a place kept, K, bits, telling. Narrows R1957 (no state, no
   adapting); on R1955, R1958, R1959, R1720, R1968. Found when cold reads of R1968's sort of §5 showed "act" put for
   "read" changing nothing. No new number (R1698). *Reads and Writes* §1 "Relation space and physical space", §5's
   opening; C1.13.

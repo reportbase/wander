@@ -367,10 +367,10 @@ read relation space's and the write physical space's, as far as they will go; th
 where a thing does not sort cleanly that is said, not forced (R1968). Only physical space exists: relation space is no
 second place but pure mathematics, the mathematics of how physical space is experienced. A read is done in physical
 space, an act, and presents that mathematics; it has no state, does not adapt, iterate or calculate, and does the same
-thing every time, what differs from one read to the next coming from physical space, from home, the thumb's value and
-the K a write lays (R1970). One number stands between them, the thumb's value: relation times it is length. The step
-rules, the handover and the two shares need no other length, and m alone is a second, from the thing. So the relation of
-two anchored relations can be known without their size, and a size never without a relation, a measured length being a
+thing every time, what differs from one act to the next coming from physical space, from where it is done and what the
+write lays (R1970). One number stands between them, the thumb's value: relation times it is length. The step rules, the
+handover and the two shares need no other length, and m alone is a second, from the thing. So the relation of two
+anchored relations can be known without their size, and a size never without a relation, a measured length being a
 relation to a standard. The knowing is physical space's, us included, never the read's. That is relation space's one
 power. The ring and the circle are part of the full picture and stay in it; they are not needed to understand K. That
 physical space gives K says whose it is, and not that it sets it. What it comes out of is open: the noise hypothesis for
@@ -426,17 +426,17 @@ declaration V = H says (R1962). The multiplying and dividing are physical space'
 with a picture enlarged and brought back from the enlarged one alone.
 
 *Why the two are kept apart* (Tom: "so the question is why bother separating relational space from physical space. it's
-because of the read itself is in relational space and the write is in physical space."). The read is in relation space
-and the write in physical space (R1939, R1956), and that is the reason to keep the two apart. The read asks no size, so
-it is the same for every anchored pair, whatever a and b are (R1959): kept in relation space, nothing about it changes
-from one thing to another. The write needs sizes: it lays K places in lengths, the thumb's value given (R1955), and K
-comes out of physical space's situation, by what is open (R1958; §4, "The noise hypothesis, retired"). The thumb's value
-is the hinge: assigned for the write and divided out for the read, cleanly, so neither side carries into the other
-(R1963). Taken together, sizes come into the read, and with them what belongs to physical space: a total and π (R1964),
-V = H (R1962), the circle and the angle, and an error B*/A that only a bridge removes (R1766). The pieces are classical;
-what classical physics leaves conflated is which side each belongs to (Tom: "these two things are known, but conflated
-and not clearly separated by classical physics."). A read is done from physical space (R1958), and what it presents is
-relation space's, the density in thumbs.
+because of the read itself is in relational space and the write is in physical space."). The read presents relation
+space and the write is laid in physical space (R1939, R1956, R1970), and that is the reason to keep the two apart. The
+read asks no size, so it is the same for every anchored pair, whatever a and b are (R1959): kept to relation space's
+mathematics, nothing about it changes from one thing to another. The write needs sizes: it lays K places in lengths, the
+thumb's value given (R1955), and K comes out of physical space's situation, by what is open (R1958; §4, "The noise
+hypothesis, retired"). The thumb's value is the hinge: assigned for the write and divided out for the read, cleanly, so
+neither side carries into the other (R1963). Taken together, sizes come into the read, and with them what belongs to
+physical space: a total and π (R1964), V = H (R1962), the circle and the angle, and an error B*/A that only a bridge
+removes (R1766). The pieces are classical; what classical physics leaves conflated is which side each belongs to (Tom:
+"these two things are known, but conflated and not clearly separated by classical physics."). A read is done from
+physical space (R1958), and what it presents is relation space's, the density in thumbs.
 
 *The exchange.* Swapping a and b changes how the two ends are written: what was all a is now all b. It moves no home
 (§5; R1880), and it leaves the nexus where it is. Written as the **ratio** s = b/a, which runs from 0 at home without
@@ -1956,10 +1956,11 @@ that a change of names and nothing else, b for a and a for b, the sign saying wh
 last place changes nothing but the names, the law is the Cauchy and no peak is asked for. That a ring closes is not
 enough. Every α closes if what lies past the horizon is put back at home by undoing the K steps, but elsewhere the
 putting back mixes a with b. At α = 2 it takes away a whole, which is the two buckets, and above 2 it is a boost. On all
-of them a write's K places are alike, and each law's median is at the nexus. A peak alone leaves γ free, which the
-renaming fixes. So the renaming, and the peak with neither name preferred, are two ways of saying one condition, and one
-of them is put in. Checked in symbols and to rounding (`runs/one-page/check.py`, `runs/one-page/drop.py`). The laws and
-their three kinds are classical (Coleman and McGuinness 1991), and this use of the renaming was not searched for.
+of them a write's K places are alike, and, with γ = 1 as in the run, each law's median is at the nexus. A peak alone
+leaves γ free, which the renaming fixes. So the renaming, and the peak with neither name preferred, are two ways of
+saying one condition, and one of them is put in. Checked in symbols and to rounding (`runs/one-page/check.py`,
+`runs/one-page/drop.py`). The laws and their three kinds are classical (Coleman and McGuinness 1991), and this use of
+the renaming was not searched for.
 
 *What α is.* Take two unit parts, and let them overlap by half of α. The square of a of the one with b of the other is
 then a² + α·ab + b², so α is twice how far a and b are the same stuff. At 0 they share nothing; at 2 they are one stuff
@@ -2751,10 +2752,10 @@ well.
 
 *The loss in an aggregate.* Composed, lumped parts carry their errors with them, and the errors add: m lumped parts
 composed carry m times one part's loss (to 1% at K = 16 and 64, m to 64; `runs/which-k/aggregate.py`). So an aggregate
-written at the parts' own K falls in another slot about half the time with two to four parts (0.49 and 0.54) and 0.83 of
-it with 64, whatever K, and holds its slot only if its parts' places are laid about √m finer than its own (wrong a
-steady 0.22 of the time with the parts at 8√m against 8, m = 1 … 256, and 0.87, nothing told, with the parts held at 8).
-With K growing as √m the aggregate's whole loss, m times one part's, stays level at every size, at π/(6e) = 0.193 by
+written at the parts' own K falls in another slot about half the time with two parts and with four (0.49 and 0.54) and
+0.83 of it with 64, whatever K, and holds its slot only if its parts' places are laid about √m finer than its own (wrong
+a steady 0.22 of the time with the parts at 8√m against 8, m = 1 … 256, and 0.87, nothing told, with the parts held at
+8). With K growing as √m the aggregate's whole loss, m times one part's, stays level at every size, at π/(6e) = 0.193 by
 entropy or 1/12 with neighbours a standard deviation apart (the level the criterion's, R1802, the √m not); K growing as
 m^0.4 or log m lets it pile up without bound (13 and 2,154 at m = 2²⁰). So aggregates that hold are those whose K grows
 at least as √m, the root of counting by parts (R1659), and nothing has to decide it: one whose K grows more slowly does
@@ -2986,10 +2987,10 @@ would make the next places, or home's next step, as large as they should be (R18
 Four things hold of all these passages and are not said again in each. A read here is the act done from physical space,
 and a write is laid on it. So where a read is said to have places so wide, to leave or bring a bit, or to tell
 something, the places, the bits and what is kept are the write's, and the read itself presents only the density (R1955,
-R1957, R1958). The act is the same every time; what differs from one to the next is where it is done from and what the
-write lays (R1970). The streams their figures were worked on were made for them, and are no evidence about the world.
-And there is no new number (R1698). And a letter holds only for the passage that says what it is: s is home's step in
-most of them and b/a in the rest, and σ, r, e, w and q each stand for more than one thing in the section.
+R1957, R1958). What the read presents is the same every time; what differs from one act to the next is where it is done
+from and what the write lays (R1970). The streams their figures were worked on were made for them, and are no evidence
+about the world. And there is no new number (R1698). And a letter holds only for the passage that says what it is: s is
+home's step in most of them and b/a in the rest, and σ, r, e, w and q each stand for more than one thing in the section.
 
 **A bit and its relation space imply each other.** A write leaves which place was kept, a bit at K = 2, and the next
 read is taken from it (R1831). A bit's two values, named, are two ends, and every way those relate is a relation space
@@ -3016,11 +3017,12 @@ those that lay them evenly on a line are the fine read's picture, where the two 
 *With K held, by a move.* Home goes to the middle of what all the kept places leave together, and K stays as it is. This
 is the pivot moved (§4). One edge falls in what is left, at home, and the thing is on one side of it or the other: one
 bit, and the same again without end. It is never more than one, for a pair, since the next edges are as far apart as the
-first kept place is wide. So for a pair a K above 2 leaves log₂ K bits at the first read and one at each after it.
+first kept place is wide. So for a pair a write at a K above 2 tells log₂ K bits at the first read and one at each after
+it.
 
 *With K free, by a move.* Home goes to the middle of the last kept place, and the next places are no wider than the step
 it has just taken (R1854, R1862, R1882). That is the first page's write. More than one edge can then fall in what is
-left. So a further write is not held to one bit: with places half as wide as the step it keeps about a bit and a half of
+left. So a further write is not held to one bit: with places half as wide as the step it tells about a bit and a half of
 a thing that holds still ("K from home's last step", below).
 
 *By the handover* (its arithmetic is in "The handover", below). The last kept place is laid over the whole again, as a
@@ -3194,7 +3196,7 @@ the moves, for moves of any size. It is known in control, where a fixed most of 
 rest a long while and then go on evenly for n reads, n well over C. Home's place then tells the size of the move to
 within a fixed factor. The longer the rest, the more sizes there are to tell apart, without end, while n writes of at
 most K places can leave only so many answers. So the six and the two are had only because the places narrow with the
-step and all of them are there: a long rest makes K large, and the first read after it is the one that needs them. With
+step and all of them are there: a long rest makes K large, and the first write after it is the one that needs them. With
 a most, home can still be kept within bounds set by the moves, but by no fixed number of times them ("A most to K",
 below).
 
@@ -3214,17 +3216,17 @@ places are as wide as the step, and by examples.
 *As wide as the step* (R1898) is the first page's example, K being the least whole number that is large enough. That is
 the first count at which the fisheye next to home is no more than the step's own ("The two ways to K are one", below),
 so no ratio is picked for it. After the first read a thing that holds still is always in one of the two places beside
-home, whose middles are half a place off. So each step is half a place, K doubles, and each write keeps one bit, but for
-some near the start, at most about log₂ of the first K (computed, from K = 2 to 1,024): begun at K = 2 the third write
-keeps nothing where home's first step was a place and a half (exact). Home's steps are then the halvings of "The loss is
-the steps still to come", one by one, and this is "One rule for the step" with nothing moving. Were a thing that moves
-as likely anywhere in a place of the next read, the step's mean square would be M and up to a quarter of a place's
-square more: p(1 − p) of it, p being how far a move goes past a whole number of places, as a part of one (exact; the
-classical dither, Gray and Neuhoff 1998), and the loss would be on the mean between M/12 and M/9. The rule does not
-quite meet that: after a step of half a place the next places are half as wide, and the thing is spread over two of them
-and not one. So the loss was run: about a tenth of M where no move is told by the ones before (the table, below), and
-0.07 to 0.16 of M by moves that keep a pattern (computed). For a thing that mostly rests the mean says little, since
-nearly all the loss is in the few reads after a jump.
+home, whose middles are half a place off. So each step is half a place, K doubles, and each write tells one bit of the
+thing, but for some near the start, at most about log₂ of the first K (computed, from K = 2 to 1,024): begun at K = 2
+the third write tells nothing new where home's first step was a place and a half (exact). Home's steps are then the
+halvings of "The loss is the steps still to come", one by one, and this is "One rule for the step" with nothing moving.
+Were a thing that moves as likely anywhere in a place of the next read, the step's mean square would be M and up to a
+quarter of a place's square more: p(1 − p) of it, p being how far a move goes past a whole number of places, as a part
+of one (exact; the classical dither, Gray and Neuhoff 1998), and the loss would be on the mean between M/12 and M/9. The
+rule does not quite meet that: after a step of half a place the next places are half as wide, and the thing is spread
+over two of them and not one. So the loss was run: about a tenth of M where no move is told by the ones before (the
+table, below), and 0.07 to 0.16 of M by moves that keep a pattern (computed). For a thing that mostly rests the mean
+says little, since nearly all the loss is in the few reads after a jump.
 
 *A ceiling for it* (exact). Let the moves be small beside the ring, of mean zero and none told by the ones before. With
 s home's last step and x how far off the thing is, take V = s²/6 + x² − ⅔ s|x|, which is never negative. A write whose
@@ -3237,17 +3239,17 @@ M/2. What was run came to 1.04 to 1.46 M. The way of showing it is ordinary, and
 *Half the last step* (R1857) is the narrower case worked through, K being the whole number nearest to 2π/s, about twice
 the first count. Nothing picks it: a smaller ratio gives a smaller loss at a larger K, none is best, and how small is
 enough is not the loss's to say (R1810). A thing that holds still is, after the first read, always in one of the four
-places nearest home (exact; `runs/section-5-cold/fourth.py`), and each write keeps about a bit and a half (computed).
-One that moves is told at a loss of about a forty-fifth of M, and that hardly asks how its moves are spread, if none is
-told by the ones before. Against M it is much the same as long as the spread of a move, when one is made, is no more
-than a third of the way to what lies across; but M is the share taken from what is held only for a small move, and
-against the share the loss is more, a twenty-eighth for a bell's moves of that spread, and about a thirtieth for moves
-by the Cauchy itself, however slow the thing. When the move grew sixteen times the width was right to about 2 in 100 one
-read after. Moves fitted to the places do worse, a to and fro so fitted with a loss of 0.078 M, missed by 2.15 M before
-a read (computed; `runs/write-cold/check.py`). Whatever the moves are, chosen against it or not, the loss is between
-M/108 and M/12, and where they have a mean of zero and none is told by the ones before, between M/72 and M/24 (exact,
-for moves small beside the ring and K not made whole). With K the least whole number that is large enough it is never
-over M/12, for moves of any size (exact).
+places nearest home (exact; `runs/section-5-cold/fourth.py`), and each write tells about a bit and a half of it
+(computed). One that moves is told at a loss of about a forty-fifth of M, and that hardly asks how its moves are spread,
+if none is told by the ones before. Against M it is much the same as long as the spread of a move, when one is made, is
+no more than a third of the way to what lies across; but M is the share taken from what is held only for a small move,
+and against the share the loss is more, a twenty-eighth for a bell's moves of that spread, and about a thirtieth for
+moves by the Cauchy itself, however slow the thing. When the move grew sixteen times the width was right to about 2 in
+100 one read after. Moves fitted to the places do worse, a to and fro so fitted with a loss of 0.078 M, missed by 2.15 M
+before a read (computed; `runs/write-cold/check.py`). Whatever the moves are, chosen against it or not, the loss is
+between M/108 and M/12, and where they have a mean of zero and none is told by the ones before, between M/72 and M/24
+(exact, for moves small beside the ring and K not made whole). With K the least whole number that is large enough it is
+never over M/12, for moves of any size (exact).
 
 *Home can be farther off than the loss.* The loss is what a write misses of a thing as likely anywhere in its place.
 Where a few moves are much larger than the rest home is off, after a read, by more. Let a thing jump by J, once, and
@@ -4136,13 +4138,13 @@ stand to each other, same or opposite, and that is given in two places. *A pair'
 the pair is carried to, times the sense of the members outside it, is the whole's handedness under any turn or mirror
 (all 48 ways for three members, 384 for four, 3,840 for five); with three, the axis carries which way the pair runs
 (R1738). This moves the question outward and does not end it: at every level the orientation is relative to what lies
-outside. *Two reads', by something of the world they have in common*: two reads of one paint tell same or opposite
-exactly, if the paint is not the same in a mirror, and two of paints with nothing in common cannot, nor is there a fact
-of it, as two finished systems with nothing tying them are still two amounts (§1). Leibniz held that a world with east
-and west exchanged would be no different (Leibniz and Clarke 1717), Kant argued the other way from a left hand and a
-right (1768), and the series takes Leibniz's side, as it does for size. The identity for a pair is classical; checked
-exactly over the signed permutations (`plans/orientation.md`, `runs/orientation/given.py`); the reading was not searched
-for.
+outside. *Two reads', by something of the world they have in common*: the records of two reads of one paint tell same or
+opposite exactly, if the paint is not the same in a mirror, and two of paints with nothing in common cannot, nor is
+there a fact of it, as two finished systems with nothing tying them are still two amounts (§1). Leibniz held that a
+world with east and west exchanged would be no different (Leibniz and Clarke 1717), Kant argued the other way from a
+left hand and a right (1768), and the series takes Leibniz's side, as it does for size. The identity for a pair is
+classical; checked exactly over the signed permutations (`plans/orientation.md`, `runs/orientation/given.py`); the
+reading was not searched for.
 
 **What the world gives two reads** (R1773). A paint that is not the same in a mirror. Paints known only to follow one
 law tell it after enough draws, and neither read need know the law. A law the same as its mirror, s as likely as 1/s,
@@ -4204,8 +4206,8 @@ once more, carried from read to read, its 1 declared a length (R1631, R1766).
   said as a weight"; R1878). A picture of it: the ring closes through the horizon, so neither end is kept fixed, and of
   the ways a and b recombine linearly only the turn does that and is densest at its centre, neither name being preferred
   (adding fixes one end, scaling two, and moving a share from one bucket to the other fixes neither but has no peak;
-  §3). With a third possible this is had with the K places laid on every read at any one K; a pair with no third has it
-  at every K, or by the cycle repeating with the handover (§2; R1686, R1702, R1830, R1850).
+  §3). With a third possible the turn comes out at any one K of the places laid on every read; a pair with no third has
+  it at every K, or by the cycle repeating with the handover (§2; R1686, R1702, R1830, R1850).
 
 The chain puts in what the vantage does not give: that a third is possible, and that the K places laid on every read are
 alike, one move taking each to its next, K steps ending at what lies across and K more coming home, the steps taking
@@ -5261,9 +5263,9 @@ coin, at 0.45 (computed). Lose which question each answer was to, and twenty ans
 star in the middle case, where two places drawn with no answers at all are 37 apart. That the star holds still is put
 in.
 
-So the ring of reads is all there at once in the relation space, and a vantage holds one of them an act. That K is
-what one act holds is put in, and which place lies across in a given act is taken up next. The pieces are classical;
-the reading was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans/sharing-k.md`).
+So the ring of reads is all there at once in the mathematics, and a vantage does one of them an act. That K is what one
+act holds is put in, and which place lies across in a given act is taken up next. The pieces are classical; the reading
+was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans/sharing-k.md`).
 
 *What sets the place across.* Nothing in relation space does, and under the handover no record can tell what did
 (R1783). Relating, the exchange, the handover and reading back past the horizon all leave the third member's share as it
