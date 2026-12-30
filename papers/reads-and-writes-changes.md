@@ -2995,6 +2995,12 @@ the read presents the step, the gradient and the median.*
 relation from each edge to the next, lays the next read's places, and K is how many that takes. No other passage, no
 premise and no number is changed.*
 
+*30 December 2026: R1968 written in (Tom: "rule and record").* The read is relation space and the write physical
+space, and things are sorted so as far as possible; where they will not sort cleanly that is said. §1 says it once, and
+R1924's weight is sorted by it in §1, §2 ("The weight is a count"), the second paragraph of §2's "What it rests on", and
+§3: the weight is the read's, the density presented, and physical space has it as a count of a write's K places. The
+mathematics is unchanged; the first page keeps its words (R1955). C1.13 and C2.52 carry it.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

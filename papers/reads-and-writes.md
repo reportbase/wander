@@ -362,15 +362,16 @@ horizon, the thumb 1, with no backside and no concept of anything (R1955), and i
 options. Physical space, which is physics named to stand against relation space (R1939), gives the rest: the two things
 and their sizes, the size of the whole they share (R1959), which of them is a, the thumb's value, K, and the write with
 its strategies, its history and every computation (R1801). The whole comes with the two things, so it is not fixed from
-outside in the sense of the test above. The read is in relations and the write in lengths. One number stands between
-them, the thumb's value: relation times it is length. The step rules, the handover and the two shares need no other
-length, and m alone is a second, from the thing. So the relation of two anchored relations can be known without their
-size, and a size never without a relation, a measured length being a relation to a standard. The knowing is physical
-space's, us included, never the read's. That is relation space's one power. The ring and the circle are part of the full
-picture and stay in it; they are not needed to understand K. That physical space gives K says whose it is, and not that
-it sets it. That K comes out of its situation is the noise hypothesis, which stays a hypothesis and failed as worded in
-its one test (§4, "The noise hypothesis"; R1958, R1945). Every piece is classical or on record, and the arrangement is
-the series'.
+outside in the sense of the test above. The read is in relations and the write in lengths. Things are sorted so, the
+read relation space's and the write physical space's, as far as they will go; the world may not be so cleanly split, and
+where a thing does not sort cleanly that is said, not forced (R1968). One number stands between them, the thumb's value:
+relation times it is length. The step rules, the handover and the two shares need no other length, and m alone is a
+second, from the thing. So the relation of two anchored relations can be known without their size, and a size never
+without a relation, a measured length being a relation to a standard. The knowing is physical space's, us included,
+never the read's. That is relation space's one power. The ring and the circle are part of the full picture and stay in
+it; they are not needed to understand K. That physical space gives K says whose it is, and not that it sets it. That K
+comes out of its situation is the noise hypothesis, which stays a hypothesis and failed as worded in its one test (§4,
+"The noise hypothesis"; R1958, R1945). Every piece is classical or on record, and the arrangement is the series'.
 
 *Every anchored pair, one relation space* (R1959). The relation space is all the ways a and b stand to each other such
 that a + b = 1. It is the same for every anchored pair, whatever a and b are (§1, "One relation space, and prior to
@@ -455,14 +456,14 @@ that and never an amount (R1827; §2, "Which side each stands on").
 
 *Laid straight.* Drawn as its own frame, it is the chord a + b = 1, with b's share standing that far from all a. Drawn
 so, neither end is favoured, which is the definition's symmetry and nothing more. Two things are not in the equation.
-One is the weight a read presents on it. That is the count of a read's places (§2; R1850, R1924), and it is not even
-along the chord: it is twice as dense at the nexus as at the ends. That no place is preferred is a result as well (§2;
-R1824), and does not mean even along the chord. The other is the test above: two pools with a fixed total satisfy a + b
-= 1 as well, and are buckets (R1689). So a relation space is a + b = 1 for a pair that is anchored, different and
-composed by the turn, and the nexus follows from the exchange once one of a counts as one of b (R1761). *K on a straight
-relation space* draws it so, with the chord through that page's pivot, which there is the chord's middle. The chord is
-what is read, not where it is read from: a read is taken from home, one end of the chord, and which end that is comes
-with the orientation (R1744, R1815).
+One is the weight a read presents on it. Physical space has it as a count, the share of a write's K places in a stretch
+as K grows (§2; R1850, R1924, R1968), and it is not even along the chord: it is twice as dense at the nexus as at the
+ends. That no place is preferred is a result as well (§2; R1824), and does not mean even along the chord. The other is
+the test above: two pools with a fixed total satisfy a + b = 1 as well, and are buckets (R1689). So a relation space is
+a + b = 1 for a pair that is anchored, different and composed by the turn, and the nexus follows from the exchange once
+one of a counts as one of b (R1761). *K on a straight relation space* draws it so, with the chord through that page's
+pivot, which there is the chord's middle. The chord is what is read, not where it is read from: a read is taken from
+home, one end of the chord, and which end that is comes with the orientation (R1744, R1815).
 
 **What it is not.** Three pictures have been tried and each fails in a way that teaches.
 
@@ -814,13 +815,13 @@ and its inverse. How the parts stand decides the form, never the fit (R1617, R16
 predicted). The arc is the dual vantage's drawing of the same weight (§6); the chord does not lose the Cauchy.
 
 **What it rests on.** As far as data go the law is a premise, the even turn's, and is named as one (R1645, R1646,
-R1695). Where a third is possible it comes out (argued) of what is put in for the read, the weight being a count of
-the read's places (R1850, R1924, below). The rest of this passage is of a pair alone. Without an angle it can be
-stated as the one smooth rational weight that the exchange and the handover leave unchanged: within the Cauchy family
-CBU checked that the doubling, a ratio composed with itself (s ⊕ s, below), keeps only it, and its uniqueness over all
-densities is classical (Chin, Jung and Markowsky 2019; its identity checked in CBU run 2). Jaynes's method of
-transformation groups is the anchor: the measure a group of undetectable changes leaves unmoved, here the turns. The
-exchange and the doubling do the like for a pair, though the doubling belongs to no group, being two to one.
+R1695). Where a third is possible it comes out (argued) of what is put in for the read, the weight, which physical space
+has as a count of a write's K places (R1850, R1924, R1968, below). The rest of this passage is of a pair alone. Without
+an angle it can be stated as the one smooth rational weight that the exchange and the handover leave unchanged: within
+the Cauchy family CBU checked that the doubling, a ratio composed with itself (s ⊕ s, below), keeps only it, and its
+uniqueness over all densities is classical (Chin, Jung and Markowsky 2019; its identity checked in CBU run 2). Jaynes's
+method of transformation groups is the anchor: the measure a group of undetectable changes leaves unmoved, here the
+turns. The exchange and the doubling do the like for a pair, though the doubling belongs to no group, being two to one.
 
 Two more statements of the same premise come from the handover (§5): the weight every other weight with a density is
 carried to, pass by pass (OBP), and, among the laws the handover keeps, the one under which a pass yields a whole bit,
@@ -1174,14 +1175,15 @@ have. With it the steps make all the turns, and a weight that every turn keeps i
 (classical). One K is enough for that, where a third is possible; a pair alone, with one K and no cycle, has more (the
 first page's table) (`runs/carrying/check.py`).
 
-*The weight is a count* (R1924). A read's K places are had with no weight, by the steps alone. Call the share of them
-that lie in a stretch its count. As K grows it settles on one number, whichever K's are taken, and that is the
-stretch's weight. The reason uses no weight. Take the places at K, at M and at KM. Each place of K holds M of the
-places at KM, since the steps are the same steps gone M times. A stretch from home holds whole places of K and part of
-one more at most, so its counts at K and at M differ by less than 1/K + 1/M (exact). Places alike then weigh alike, a
-K-th each, and since the steps make all the turns the one density with that count at every K is 1/(1 + s²). At
-doublings it can be counted in fractions alone, by asking the side of the nexus and handing over: up to b/a = 3 it is
-0.750 at K = 4, 0.793 at 256 and 0.79517 at 16,384, and the Cauchy's share is 0.79517.
+*The weight is a count* (R1924, R1968). The weight is the read's, the density presented; a count is how physical space
+has it, and the K places counted are a write's (R1968). They are had with no weight, by the steps alone. Call the share
+of them that lie in a stretch its count. As K grows it settles on one number, whichever K's are taken, and that is the
+stretch's weight. The reason uses no weight. Take the places at K, at M and at KM. Each place of K holds M of the places
+at KM, since the steps are the same steps gone M times. A stretch from home holds whole places of K and part of one more
+at most, so its counts at K and at M differ by less than 1/K + 1/M (exact). Places alike then weigh alike, a K-th each,
+and since the steps make all the turns the one density with that count at every K is 1/(1 + s²). At doublings it can be
+counted in fractions alone, by asking the side of the nexus and handing over: up to b/a = 3 it is 0.750 at K = 4, 0.793
+at 256 and 0.79517 at 16,384, and the Cauchy's share is 0.79517.
 
 The count needs the clause above. A read whose steps are drawn out by a stretch has steps still, but not the same
 places: up to 3 the count is then 0.626 for twofold and 0.500 for threefold. The quantization loss is told by counting
@@ -1841,14 +1843,14 @@ that a third is possible, and that every read has K places of its own that hold 
 across and K more coming home, the steps taking what lies across along with the reads (R1819, R1830, R1850). What is put
 in is of two kinds: what physical space gives, laws, sizes, orientation and every comparison (R1956, R1957); and the
 first page's premises, which are said of relation space and are premises, not gifts (R1957). Nothing more is put in for
-the weight, which is a count of those places (R1924). That each place on a read has one other across from it is said in
-the K places. That it changes without a jump and is, over all reads, one read comes out, and so does that no place is
-preferred, no member among them, with a, b and c named so that each lies across from the others. Said of a pair alone,
-the K places are that the K steps change nothing but the names, and a possible third then comes to the same as mixture,
-that a read is every mixture of a and b; together they say that a and b recombine by the turn (R1741, R1742, R1819). One
-thing is not known: why a shape held whole has the members it has. A read's orientation is not a second (§5; R1770,
-R1771). Why a shape has its members is no question a read can put (R1764), and its reason is not in the paint, which is
-the same under every count, nor in the total, which follows from the count.
+the weight, which physical space has as a count of those places, a write's (R1924, R1968). That each place on a read has
+one other across from it is said in the K places. That it changes without a jump and is, over all reads, one read comes
+out, and so does that no place is preferred, no member among them, with a, b and c named so that each lies across from
+the others. Said of a pair alone, the K places are that the K steps change nothing but the names, and a possible third
+then comes to the same as mixture, that a read is every mixture of a and b; together they say that a and b recombine by
+the turn (R1741, R1742, R1819). One thing is not known: why a shape held whole has the members it has. A read's
+orientation is not a second (§5; R1770, R1771). Why a shape has its members is no question a read can put (R1764), and
+its reason is not in the paint, which is the same under every count, nor in the total, which follows from the count.
 
 a, b and c are three members standing relative to each other, the triangle's π/2 that configuration's total. Counted as
 facings, π/2 each and laid side by side, they are another configuration (R1733), and which count is meant is for the key
@@ -2008,15 +2010,15 @@ It says which statements go together, and not why any of them holds, nor anythin
 the table was not searched for. The pages that show each row are `any-centre.html`, `tipping.html`, `swing.html` and
 `join.html`; what else can be dropped is in the first page's table.
 
-**Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703):
-one vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's.
-The direction faced is the orientation, and it sets which end is home, all a, and which the horizon, all b (R1744). In
-ratios the read needs nothing more: the nexus, s = 1, and the density carry no scale and no point; the density is a
-count of places, and its law rests on what is put in for the read (§2; R1850, R1924). The single vantage forces *that*
-a point is selected: K slots must have edges, the first of them, at K = 2, the nexus. They leave nothing of a
-continuous paint unheld, so whatever arrives is in some slot, moved or still. That the slot it is in is *kept* is the
-write's, and put in beside the read (the first page; R1847). Which slot is kept is the play's: the write's tip comes
-from outside (R1669).
+**Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
+vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The
+direction faced is the orientation, and it sets which end is home, all a, and which the horizon, all b (R1744). In
+ratios the read needs nothing more: the nexus, s = 1, and the density carry no scale and no point; the density is the
+read's, had by physical space as a count of a write's places, and its law rests on what is put in for the read (§2;
+R1850, R1924, R1968). The single vantage forces *that* a point is selected: K slots must have edges, the first of them,
+at K = 2, the nexus. They leave nothing of a continuous paint unheld, so whatever arrives is in some slot, moved or
+still. That the slot it is in is *kept* is the write's, and put in beside the read (the first page; R1847). Which slot
+is kept is the play's: the write's tip comes from outside (R1669).
 
 The thumb is the gap between the pivot, where a read is taken from, and the picked point, and it is the read's unit,
 what the read is counted in (§5a, §7; R1822, R1757). As a ratio it is 1, one of a counting as one of b (§2; R1761), so
@@ -2076,7 +2078,7 @@ home by a thumb of 1, so a Cauchy laid by another thumb would be shown slipping,
 *What it is not.* It is the read's mechanism and not the whole cycle's: K has to be found (§4; R1875), home comes with
 the orientation (§5; R1880), and keeping a place is the write's. §5a's mechanism is another, what drives a thumb. And
 saying it takes away nothing put in. That a third is possible and the K places, with what lies across taken along, are
-put in as before (R1850, R1695). The weight is a count of those places (R1924).
+put in as before (R1850, R1695). Physical space has the weight as a count of those places, a write's (R1924, R1968).
 
 **The thumb ends at the nexus.** The single vantage gives neither member a size (§6), and its one reference is the
 thumb. Laid from home it ends at the nexus, a = b, s = 1, which is the stage's median (R1580, R1822): half the weight
