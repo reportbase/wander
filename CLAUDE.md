@@ -231,6 +231,8 @@ ruling stands. A new rule goes at the top of its group in both files: here in a 
 in full. The short lines use the current words; a line kept from before 20 Dec 2026 has h, v, H, V, "heat" and "sweep".
 
 ### The sweep, the read and Ω
+- The horizon is the continuous's end: it means the end cannot be known, not that it does not exist. It is there (the join; [0 : 1] in pairs, R1736), but no slope is it, no kept place tells where in the last slot a thing lies, and no read has the total, so the density has no mean. Never say the end does not exist. (R1978)
+- "Read" translates as the continuous acting, "write" as the discrete acting; a translation for understanding, not a swap in the text. Acts can be counted, the continuous cannot; home and orientation are the write's. (R1977)
 - The discrete cannot interface with the continuous while it has a scale: the write strips out its own scale to meet the read, and the pair meets in ratios. One change of perspective, not a switching back and forth. The scale stays the write's, in physical space; an amount is never at the interface. The cost is the scale and the quantization loss. (R1976)
 - The read gives no value: it presents ratios, with no scale. The write is a perspective with a scale, its own, from physical space, and takes the read at that scale; an amount is the read's ratio at the write's scale. Never say the write thinks. (R1975; its switching amended by R1976)
 - The discrete and the continuous interlock, imperfectly: neither can be said in the other's terms; they meet at the read–write pair, and the imperfection is the quantization loss, never zero at any K. Never say they fit exactly at any K, nor that either side thinks (R1974).
