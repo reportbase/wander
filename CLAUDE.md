@@ -20,6 +20,13 @@ Merging to `main` publishes.
 | *Reads and Writes* to evaluate: its claims by kind and check, its terms in standard words | `papers/reads-and-writes-claims.md` |
 | what only Tom can get or ask for (books, papers behind a login, people to write to); add a line when blocked on one | `plans/to-do.md` |
 
+**The papers are archived** (30 Dec 2026, Tom: "Archive the papers"). *Reads and Writes* and *Reads and Writes in
+Physics*, with their state page, map, claims and change log, are in `papers/archive/rw-2026-12-30/`, the record,
+archived with the rulings they were written under; the files at the old paths only point there.
+`plans/relation-space-note.md` governs, and the rewrite starts from it. Change the archived copies only if Tom asks;
+`runs/rw-map/build.py` and `checks.sh` now read them. What follows on keeping the paper's state, claims and map
+describes the archived paper and will be set again for the rewrite.
+
 **Reads and Writes is for AI iteration** (23 Dec 2026, Tom: "this paper is for ai iteration. arrange so it's useful for
 that purpose."; "ai is the audience so they can evaluate and iterate on it."): its reader is an AI model that evaluates
 it or iterates on it. A pull request that changes `papers/reads-and-writes.md` also brings

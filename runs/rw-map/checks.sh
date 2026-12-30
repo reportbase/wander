@@ -2,7 +2,7 @@
 # Rerun every check *Reads and Writes* cites that has a saved output beside it (script.py and script.txt), and compare.
 # The list is read from the paper, so a check cited in a new passage is picked up with no edit here. Run from anywhere:
 #   bash runs/rw-map/checks.sh
-# The claims page's runs are read too (papers/reads-and-writes-claims.md). Given claim IDs, it reruns only the
+# The claims page's runs are read too (papers/archive/rw-2026-12-30/reads-and-writes-claims.md). Given claim IDs, it reruns only the
 # scripts those rows cite: bash runs/rw-map/checks.sh C4.7 C6a.3
 # Prints SAME, DIFF or FAIL (exit status other than 0) for each as it ends, with its seconds, then the count and those
 # that are not SAME; exits 1 if any is not SAME.
@@ -14,10 +14,10 @@
 # took 401 seconds there, the longest of them 205.
 cd "$(dirname "$0")/../.."
 if [ $# -gt 0 ]; then
-  src=$(for id in "$@"; do grep -E "^\| $id \|" papers/reads-and-writes-claims.md ||
+  src=$(for id in "$@"; do grep -E "^\| $id \|" papers/archive/rw-2026-12-30/reads-and-writes-claims.md ||
     { echo "no claim $id" >&2; exit 2; }; done) || exit 2
 else
-  src=$(cat papers/reads-and-writes.md papers/reads-and-writes-claims.md)
+  src=$(cat papers/archive/rw-2026-12-30/reads-and-writes.md papers/archive/rw-2026-12-30/reads-and-writes-claims.md)
 fi
 # The slow ones, slowest first, begun before the rest so that none is left running alone at the end. A name that is no
 # longer cited does nothing here, and a new slow check only ends the run a little later until it is added.

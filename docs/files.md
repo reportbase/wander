@@ -2377,6 +2377,8 @@ n* without the storm steps 0.695, its centre cycle's 0.763 within 0.07 of it; th
 at depths 9 and 10 falling from 24 and 70 to 1 and 4, so n* there is a thin measure. Script `byt12b.py`, output
 `run12b.txt`, reproduced by diff.
 
+*`papers/archive/rw-2026-12-30/` (30 Dec 2026, Tom: "Archive the papers").* *Reads and Writes* and *Reads and Writes in Physics* as they stood, with their state page, map, claims and change log, archived with the rulings they were written under. The record, not in force; the files at the old paths in `papers/` point here, and the rewrite from `plans/relation-space-note.md` will stand there. `runs/rw-map/build.py` and `checks.sh` read the archived copies.
+
 *`docs/archive/rules-2026-12-30.md` (30 Dec 2026; Tom: "we should archive the rulings and revaluate them"; "I don't want to constantly fight them").* The rulings' rule lines as they stood, archived word for word: `docs/rules.md` in full and `CLAUDE.md`'s standing rules and keep-the-case section. The record, not in force; the note governs.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
