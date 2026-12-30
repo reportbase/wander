@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How high does it bounce?</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the relation-space pages. The page carries no text: the account is that of Reads and Writes in
+   Physics, section 4.1, and plans/physics-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --w1: #1487a0; --w2: #d9650f;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --w1: #46c4dc; --w2: #ff9447; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --w1: #46c4dc; --w2: #ff9447; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#scene, #every { cursor: pointer; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; } input[type=range] { width: min(260px, 74vw); }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .seg { flex-wrap: wrap; } .duo { grid-template-columns: minmax(0, 1fr); gap: 12px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>How high does it bounce?</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes-physics.md" target="_blank" rel="noopener">Reads and Writes in Physics</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegP">Where</span><div class="seg" id="segP" role="group" aria-labelledby="lsegP"><button type="button" data-v="earth">On the Earth</button><button type="button" data-v="moon">On the Moon</button><button type="button" data-v="known">On the Moon, its pull known</button></div></div>
+      <div class="ctl"><span id="lsegF">The small one&#39;s film</span><div class="seg" id="segF" role="group" aria-labelledby="lsegF"><button type="button" data-v="true">As it was</button><button type="button" data-v="slow">Slowed to half</button></div></div>
+    </div>
+    <div class="line">
+      <div class="ctl"><label for="rHigh">How high the large one bounces</label><input type="range" id="rHigh" min="1" max="9" step="any"></div>
+      <div class="ctl"><span id="lB">The balls</span><div class="seg" role="group" aria-labelledby="lB"><button type="button" id="bPlay">Stop</button><button type="button" id="bTick">One tick</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="scene" viewBox="0 0 720 300" role="group" aria-label="At the left two balls bouncing beside a tape, one a quarter as large as the other and bouncing a quarter as high. At the right a film of each, in which the two look the same, with where the ball was at each tick of its fall. Under each film the ticks from bounce to bounce, filling. Press beside the tape to set how high the large one bounces."></svg></div>
+  <div class="figure"><svg id="ways" viewBox="0 0 720 226" role="img" aria-label="Two ways to how high, for the large ball above and the small one below. First the tape. Under it the fall tick by tick, laid end to end, each tick&#39;s piece longer than the last. A green line where the two come out the same, and violet for how far off the ticks are."></svg></div>
+  <div class="duo">
+    <div class="figure"><svg id="looks" viewBox="0 0 360 210" role="img" aria-label="How each ball looks as the ticks go, each as a share of its own height. The curves are alike, and the small one goes faster, until its film is slowed."></svg></div>
+    <div class="figure"><svg id="every" viewBox="0 0 360 210" role="group" aria-label="Every height against its ticks from bounce to bounce. The line is what the ticks are taken to mean. Green dots lie on it and violet ones do not. The two balls are the large dots. Press to set a height."></svg></div>
+  </div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // HOW HIGH DOES IT BOUNCE? (30 Dec 2026, Tom: "yes, build the bouncing ball demo"; plans/physics-demos.md, section 7).
+  // Reads and Writes in Physics, section 4.1: a bounce to height A every P ticks under one pull has A = gP²/8. Its looks are the
+  // same at every size, and the ticks are not: four times as large takes twice the ticks.
+  //
+  // Two balls, one a quarter of the other in every way, each filmed so that it fills its film alike. Two ways to how high each
+  // bounces. A tape held beside it. Or its ticks from bounce to bounce, counted, with how far a thing falls in its first tick
+  // carried in: it falls 1 of those in the first tick, 3 in the second, 5, 7, and those laid end to end are the height.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const one = (k, l) => l.includes(q.get(k)) ? q.get(k) : l[0], num = (k, d, a, b) => q.has(k) && q.get(k) !== '' && isFinite(q.get(k)) ? clamp(+q.get(k), a, b) : d;
+  // FIRST: how far a thing falls in its first tick here, in lengths of the tape. On the Moon, a sixth of it
+  const FIRST = .25, MOON = 1 / 6, SMALL = 1 / 4, SLOW = 2, WIDE = .16, LOW = 1, HIGH = 9, RATE = 4.5;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const state = { high: num('high', 4, LOW, HIGH), place: one('place', ['earth', 'moon', 'known']), film: one('film', ['true', 'slow']), t: num('t', still ? 1 : 0, 0, 1e6), play: !still && q.get('play') !== '0' };
+  const falls = s => FIRST * (s.place === 'earth' ? 1 : MOON), thought = s => FIRST * (s.place === 'known' ? MOON : 1);
+  const tall = (s, k) => s.high * (k ? SMALL : 1), slowed = (s, k) => k && s.film === 'slow' ? SLOW : 1;
+  // ticks from bounce to bounce, as the film has them, and the height that they come to
+  const ticks = (s, k) => 2 * Math.sqrt(tall(s, k) / falls(s)) * slowed(s, k), told = (s, k) => thought(s) * (ticks(s, k) / 2) ** 2;
+  const right = (s, k) => Math.abs(told(s, k) / tall(s, k) - 1) < 1e-9;
+  // where in its bounce, as a share of its own height: at the top at tick 0
+  const share = (p, t) => { const u = ((t / p + .5) % 1 + 1) % 1 * 2 - 1; return 1 - u * u; }, COL = ['w1', 'w2'];
+
+  // at the left as it is, the tape and the two balls. At the right a film of each
+  const U = 22, G = 272, FX = [364, 546], FW = 162, FH = 168;
+  const ball = (x, foot, r, col, op = 1) => `<circle cx="${f(x)}" cy="${f(foot - r)}" r="${f(r)}" fill="${css(col)}" fill-opacity="${op}" ${op === 1 ? `stroke="${css('fg')}" stroke-width="2"` : ''}/>`;
+  function scene() {
+    let s = `<path d="M8,${G}H336" stroke="${css('fg')}" stroke-width="2.5"/>`;
+    for (let i = 0; i < 10; i++) s += `<rect x="22" y="${G - (i + 1) * U}" width="18" height="${U}" fill="${css('fg')}" fill-opacity="${i % 2 ? .12 : .55}"/>`;
+    s += `<rect x="22" y="${G - 10 * U}" width="18" height="${10 * U}" fill="none" stroke="${css('fg')}" stroke-width="1.5"/>`;
+    [0, 1].forEach(k => {
+      const h = tall(state, k), x = k ? 270 : 150, p = ticks(state, k), y = share(p, state.t), r = h * WIDE;
+      s += `<path d="M40,${f(G - h * U)}H${x + 34}" stroke="${css(COL[k])}" stroke-width="2" stroke-dasharray="5 4"/>` + ball(x, G - y * h * U, r * U, COL[k]);
+      const X = FX[k], cx = X + FW / 2, base = 252, R = WIDE * FH; s += `<rect x="${X}" y="10" width="${FW}" height="262" rx="10" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="3"/><path d="M${X + 3},${base}h${FW - 6}" stroke="${css('fg')}" stroke-width="2"/>`;
+      // where it was at each tick of its fall
+      for (let j = 0; j <= p / 2; j++) s += ball(cx, base - (1 - (j / (p / 2)) ** 2) * FH, R, COL[k], .16) + `<path d="M${X + 14},${f(base - (1 - (j / (p / 2)) ** 2) * FH)}h12" stroke="${css('fg')}" stroke-width="1.5"/>`;
+      s += ball(cx, base - y * FH, R, COL[k]);
+      // the ticks of this bounce, from ground to ground, those gone filled
+      const n = p, gone = ((state.t / p + .5) % 1) * p, w = Math.min(14, FW / Math.ceil(n)); for (let j = 0; j < n - 1e-9; j++) { const part = Math.min(1, n - j), W = (w - 2) * part, a = clamp((gone - j) / part, 0, 1), x0 = X + (FW - w * n) / 2 + j * w; s += `<rect x="${f(x0)}" y="280" width="${f(W)}" height="11" fill="none" stroke="${css(COL[k])}" stroke-width="1.5"/><rect x="${f(x0)}" y="280" width="${f(W * a)}" height="11" fill="${css(COL[k])}"/>`; }
+    });
+    $('scene').innerHTML = s;
+  }
+
+  // the two ways, to each ball: the tape, and under it the fall, tick by tick, laid end to end
+  const L0 = 30, L1 = 640, LU = 60, X = v => L0 + v * LU;
+  function ways() {
+    let s = ''; [0, 1].forEach(k => {
+      const h = tall(state, k), T = told(state, k), y = k ? 142 : 22, c = thought(state), n = ticks(state, k) / 2, ok = right(state, k), v = ok ? 'over' : 'off';
+      for (let i = 0; i < h - 1e-9; i++) s += `<rect x="${f(X(i))}" y="${y}" width="${f(Math.min(1, h - i) * LU)}" height="24" fill="${css('fg')}" fill-opacity="${i % 2 ? .12 : .55}"/>`;
+      s += `<rect x="${L0}" y="${y}" width="${f(h * LU)}" height="24" fill="none" stroke="${css('fg')}" stroke-width="1.5"/>`;
+      for (let j = 0; j < n - 1e-9; j++) { const a = X(c * j * j), b = Math.min(L1, X(c * Math.min(n, j + 1) ** 2)); if (a >= L1) break; s += `<rect x="${f(a)}" y="${y + 38}" width="${f(b - a)}" height="24" fill="${css(COL[k])}" fill-opacity="${j % 2 ? .45 : 1}" stroke="${css('panel')}" stroke-width="1"/>`; }
+      const e = Math.min(L1, X(T)); s += T * LU + L0 > L1 ? `<path d="M${L1 + 6},${y + 38}l20,12l-20,12Z" fill="${css(COL[k])}"/>` : '';
+      s += `<path d="M${f(X(h))},${y - 6}V${y + 70}" stroke="${css(v)}" stroke-width="${ok ? 4 : 2}" ${ok ? '' : 'stroke-dasharray="5 4"'}/>` + (ok ? '' : `<path d="M${f(X(h) + 2)},${y + 72}H${f(e)}" stroke="${css('off')}" stroke-width="5"/>`);
+    }); $('ways').innerHTML = s;
+  }
+
+  // how each looks as the ticks go, and every height by its ticks
+  const GX = 24, GW = 320, GY = 14, GH = 176;
+  function looks() {
+    const P = 2 * ticks(state, 0), at = (k, i) => `${f(GX + GW * i / 160)},${f(GY + GH * (1 - share(ticks(state, k), P * i / 160)))}`;
+    let s = `<path d="M${GX},${GY + GH}h${GW}" stroke="${css('muted')}" stroke-width="1.5"/>`;
+    for (let j = 0; j <= P + 1e-9; j++) s += `<path d="M${f(GX + GW * j / P)},${GY + GH}v7" stroke="${css('muted')}" stroke-width="1.5"/>`;
+    [0, 1].forEach(k => { s += `<path d="M${Array.from({ length: 161 }, (_, i) => at(k, i)).join('L')}" fill="none" stroke="${css(COL[k])}" stroke-width="${k ? 3 : 9}" stroke-opacity="${k ? 1 : .4}" stroke-linejoin="round"/>`; });
+    $('looks').innerHTML = s + `<path id="now" d="M0,${GY - 6}V${GY + GH + 8}" stroke="${css('fg')}" stroke-width="1.5"/>`;
+  }
+  const now = () => { const P = 2 * ticks(state, 0), x = GX + GW * ((state.t % P) / P); $('now').setAttribute('transform', `translate(${f(x)},0)`); };
+  const TOP = 10, yh = h => GY + GH * (1 - h / TOP);
+  function every() {
+    const M = state.place === 'earth' ? 13 : 31, x = p => GX + GW * p / M, c = thought(state), Q = Math.min(M, 2 * Math.sqrt(TOP / c)); let s = `<path d="M${GX},${GY}v${GH}h${GW}" fill="none" stroke="${css('muted')}" stroke-width="1.5"/>`;
+    s += `<path d="M${Array.from({ length: 61 }, (_, i) => { const p = Q * i / 60; return f(x(p)) + ',' + f(yh(c * (p / 2) ** 2)); }).join('L')}" fill="none" stroke="${css('fg')}" stroke-width="2.5"/>`;
+    for (let h = .5; h <= HIGH; h += .5) { const z = { ...state, high: h }; s += `<circle cx="${f(x(ticks(z, 0)))}" cy="${f(yh(h))}" r="4" fill="${css(right(z, 0) ? 'over' : 'off')}"/>`; }
+    [0, 1].forEach(k => { s += `<circle cx="${f(x(ticks(state, k)))}" cy="${f(yh(tall(state, k)))}" r="8" fill="${css(COL[k])}" stroke="${css(right(state, k) ? 'over' : 'off')}" stroke-width="4"/>`; });
+    $('every').innerHTML = s;
+  }
+  function draw() {
+    scene(); ways(); looks(); now(); every(); $('rHigh').value = state.high; $('bPlay').textContent = state.play ? 'Stop' : 'Play'; $('bPlay').setAttribute('aria-pressed', state.play);
+    for (const [id, v] of [['segP', state.place], ['segF', state.film]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v);
+  }
+  let last = 0; function frame(t) { if (!state.play) return; state.t += Math.min(100, last ? t - last : 0) / 1000 * RATE; last = t; scene(); now(); requestAnimationFrame(frame); }
+  const go = v => { state.play = v; last = 0; draw(); if (v) requestAnimationFrame(frame); };
+  for (const [id, k] of [['segP', 'place'], ['segF', 'film']]) $(id).addEventListener('click', v => { const b = v.target.closest('button'); if (b) { state[k] = b.dataset.v; draw(); } });
+  $('rHigh').addEventListener('input', () => { state.high = +$('rHigh').value; draw(); });
+  $('bPlay').addEventListener('click', () => go(!state.play));
+  $('bTick').addEventListener('click', () => { state.t = Math.floor(state.t + 1 + 1e-9); go(false); });
+  const spot = (id, v) => { const r = $(id).getBoundingClientRect(), z = $(id).viewBox.baseVal.width / r.width; return [(v.clientX - r.left) * z, (v.clientY - r.top) * z]; }, set = h => { state.high = clamp(h, LOW, HIGH); draw(); };
+  $('scene').addEventListener('click', v => { const [x, y] = spot('scene', v); if (x < 340) set((G - y) / U); });
+  $('every').addEventListener('click', v => set((1 - (spot('every', v)[1] - GY) / GH) * TOP));
+  window.__bounce = { state, ticks, told, tall, right, share, falls, draw };
+  go(state.play);
+})();
+</script>
+</body>
+</html>

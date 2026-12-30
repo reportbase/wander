@@ -1099,6 +1099,16 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`how-high.html`, how high does it bounce? (30 Dec 2026, Tom: "yes, build the bouncing ball demo").*
+`plans/physics-demos.md`, section 7; *Reads and Writes in Physics* §4.1. Two balls, one a quarter of the other in every
+way, bouncing beside a tape, and a film of each in which they look the same. Two ways to how high each bounces: the
+tape; or its ticks from bounce to bounce, the fall laid end to end tick by tick, 1, 3, 5, 7 of how far a thing falls in
+its first tick, which is carried in. On the Moon with the Earth's pull carried in the ticks say six times too high; the
+small one's film slowed to half is the large one's, and says four times. Under them how each looks as the ticks go, and
+every height against its ticks. `?high=`, 1 to 9 lengths of the tape; `?place=earth|moon|known`; `?film=true|slow`;
+`?t=`, the tick; `?play=0`. `window.__bounce` (`state`, `ticks`, `told`, `tall`, `right`, `share`, `falls`, `draw`). It
+links to the physics paper.
+
 *`average-first.html`, which do you average? (30 Dec 2026, Tom, asked whether to build the averaging demo: "yes").*
 `plans/physics-demos.md`, section 6; *Reads and Writes in Physics* §7.2. A lighthouse straight out from one place on the
 shore, sighted many times from another, each sighting slipping a little on a board. Two ways to its distance: take one

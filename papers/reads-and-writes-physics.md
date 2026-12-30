@@ -526,7 +526,8 @@ named.
   fractions, and so is its height in its own breadths. Under the same pull the larger ball takes √k times the ticks. So
   a bounce's ticks, counted, give its size, A = gP²/8, with the pull and the length of a tick carried in, both amounts:
   Galileo's law of fall, the distance as the square of the time, where the units enter motion (`sky-city.html`, the
-  slopes unchanged and the ticks doubled at k = 4).
+  slopes unchanged and the ticks doubled at k = 4). (*How high does it bounce?*, `how-high.html`, shows it on two balls
+  and a film of each, by a tape and by the ticks.)
 - **The clock is a synthesis.** A clock's one job is to bridge the continuous and the discrete (R1498). One look holds
   no time; what joins the looks is a clock. What counts time on the read's side is the cycles, between acts, since a
   read has no duration (R1620); a record of them gives their order and not how they are spaced (R1788). A clock that
