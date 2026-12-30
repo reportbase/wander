@@ -3022,6 +3022,12 @@ page's third clause. No ruling, premise or number is changed.
 *30 December 2026: `shelf-every-size.html` for §8's "Something to read in every doubling", C8.4 (Tom: "build the next
 demo"). The passage names the page. No ruling is made and no claim is changed.*
 
+*30 December 2026: R1969 written in (Tom: "yed").* K is the first count at which the places stop making a difference
+in the paint, and the measure is the paint's: a place's width against the noise where told, home's last step in a
+cycle. The fisheye stays as relation space's fact and is no longer K's measure. §3's passage is now "K is when the
+places stop making a difference", its fisheye figures kept in a paragraph of their own; its pointers renamed; the
+physics paper's §13.5, C3.22 and C5.66 follow; R1870's and R1876's rule lines and SPN entries marked.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
