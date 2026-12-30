@@ -3202,6 +3202,10 @@ write, is one of them. "A read–write pair" where "pair" could mean a and b. Th
 write name where they meet, and what they add is how they meet, worked out as a geometry from classical pieces, the
 assembly their own; they explain how the two meet, not what either is. Said in "For the reader", "What it is".*
 
+*30 December 2026: R1974 ruled (Tom: "rule and record"). The discrete and the continuous interlock, imperfectly: neither
+can be said in the other's terms, they meet at the read–write pair, and the imperfection is the quantization loss, never
+zero at any K. A framing of R1875, R1843 and R1853, said in "For the reader" and in §1; C1.13 cites it.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
