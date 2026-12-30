@@ -1,4 +1,4 @@
-*`plans/relation-space-note.md` (30 Dec 2026; Tom: "create a note to save these"): a working note, ruled as R1979.* Relation space as the continuous, nothing beyond A and B: A and B have scale, a and b do not, the chord a = A/(A + B) stripping it; given the two, the whole space is known at once, and the horizon is known as a place, [0 : 1], and not as a measure, which would narrow R1978. A draft ruling and the open points, held before the rewrite.
+*`plans/relation-space-note.md` (30 Dec 2026; Tom: "create a note to save these"; "Only our current note is good. If there is a conflict, the note is correct.").* The working note that governs the physics: relation space as the continuous; anchoring, A = B, as its condition, A and B the anchors and the chord stripping the amounts' scale; the single vantage with a and b only, A and B in the background; geometry anchoring and then injecting a scale, free in a drawn shape, birthing the unit circle; the horizon known as a place, not as a measure. Its errors are kept and marked. Where anything conflicts with it, the note is correct.
 
 *`plans/prw-plan.md` (30 Dec 2026; Tom: "but a real universe has the interface  between the discrete and the continuous.";
 "yes, plan the pool table with read-write contacts"): a pool table whose contacts are read–write pairs. Planned, not run.* At a
@@ -2376,6 +2376,8 @@ predictions 1843185): n* on run 12's field with and without the storm days, the 
 n* without the storm steps 0.695, its centre cycle's 0.763 within 0.07 of it; the two days were most of n*, its leaves
 at depths 9 and 10 falling from 24 and 70 to 1 and 4, so n* there is a thin measure. Script `byt12b.py`, output
 `run12b.txt`, reproduced by diff.
+
+*`docs/archive/rules-2026-12-30.md` (30 Dec 2026; Tom: "we should archive the rulings and revaluate them"; "I don't want to constantly fight them").* The rulings' rule lines as they stood, archived word for word: `docs/rules.md` in full and `CLAUDE.md`'s standing rules and keep-the-case section. The record, not in force; the note governs.
 
 *`docs/keep-the-case.md` (24 Dec 2026, Tom: "yes, shorten the keep the case section").* The October text of `CLAUDE.md`'s
 "keep the case" section, moved word for word, with a list of what later rulings changed in it. `CLAUDE.md` keeps the

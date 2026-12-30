@@ -1,5 +1,9 @@
 # Reads and Writes: the state, for a session iterating on it
 
+**The rulings are archived (30 Dec 2026, Tom: "we should archive the rulings and revaluate them"; "I don't want to
+constantly fight them"; "Only our current note is good. If there is a conflict, the note is correct.")** This page was
+written under them; where it conflicts with `plans/relation-space-note.md`, the note is correct.
+
 *Kept by hand, by the session that changes the paper, in the same pull request. It says where the paper stands, what
 it rests on and what is left, so that a session can begin from here and not from a read of all 4,600 lines. Where it
 and the paper differ, the paper stands and this page is out of date: put it right. Begun 23 December 2026 (Tom: "this
