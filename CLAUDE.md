@@ -206,6 +206,7 @@ In brief (each in full in `docs/files.md`):
 - `play-marbles.html`: **a bowl of marbles**
 - `flight.html`: **the corner in flight**
 - `pool-engine.js`: **the pool engine, shared with the games page**
+- `pool-effects.js`, `effects.html`: **special effects on the pool engine** (30 Dec 2026; Tom: "do it in wander for now. with demos."; a layer over `pool-engine.js`, which it does not change, and its seven demos: blast, smash, drop, fountain, sparks, fireworks, hail; seeded, played live; pictures, never evidence)
 - `swarm-engine.js`: **the swarm engine, shared with the games page** (Shepherd; VSK's flock held as pairs)
 - `demos.html`: **the list of pages**, the demos of *Reads and Writes* first and in the order of its claims (25 Dec 2026; Tom: "yes, put the demos in order by claim"); a new demo's card goes under the claim it shows, and its row in the list at the top opens it working and, where it can be, broken
 - `essays.html`: **the essays' own page**

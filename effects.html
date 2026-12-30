@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Special effects on the pool engine</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* The stage is dark in both themes, since most of what is shown on it is light (30 Dec 2026). */
+:root { --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --line: #8a919d; --on: #171a1f; --on-fg: #ffffff;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif; --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --line: #6b7280; --on: #e9ebef; --on-fg: #111317; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --line: #6b7280; --on: #e9ebef; --on-fg: #111317; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0; padding: 28px max(16px, env(safe-area-inset-right, 0px)) 40px max(16px, env(safe-area-inset-left, 0px)); }
+main { max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair); border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl > span { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair); border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:focus-visible, .about:focus-visible, #stage:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.box { position: relative; border-radius: 12px; overflow: hidden; background: #0d1016; }
+#stage { display: block; width: 100%; height: min(62vh, 580px); min-height: 330px; touch-action: manipulation; cursor: crosshair; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+#cost { position: absolute; left: 14px; bottom: 11px; margin: 0; color: #aab2c0; font: 500 12px/1 var(--body); font-variant-numeric: tabular-nums; pointer-events: none; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 24px; } }
+</style>
+</head>
+<body>
+<main>
+  <header><h1>Special effects on the pool engine</h1><a class="about" href="https://github.com/reportbase/wander/blob/main/papers/pool-engine.md" target="_blank" rel="noopener">The Pool Engine</a></header>
+  <div class="controls">
+    <div class="ctl"><span id="l1">The effect</span><div class="seg" id="segFx" role="group" aria-labelledby="l1"><button type="button" data-v="blast">Blast</button><button type="button" data-v="smash">Smash</button><button type="button" data-v="drop">Drop</button><button type="button" data-v="fountain">Fountain</button><button type="button" data-v="sparks">Sparks</button><button type="button" data-v="fireworks">Fireworks</button><button type="button" data-v="hail">Hail</button></div></div>
+    <div class="ctl"><span id="l2">The bits</span><div class="seg" id="segMeet" role="group" aria-labelledby="l2"><button type="button" data-v="0">Pass through</button><button type="button" data-v="1">Bounce off</button></div></div>
+    <div class="ctl"><span id="l3">The speed</span><div class="seg" id="segSlow" role="group" aria-labelledby="l3"><button type="button" data-v="1">Full</button><button type="button" data-v="0.2">Slow</button></div></div>
+    <div class="ctl"><span id="l4">Play</span><div class="seg" role="group" aria-labelledby="l4"><button type="button" id="bAgain">Again</button></div></div>
+  </div>
+  <div class="box"><canvas id="stage" tabindex="0" role="img" aria-label="A dark floor seen from a little above, with balls and posts on it. Press anywhere on the floor to set the effect off there. Enter sets it off in the middle."></canvas><p id="cost"></p></div>
+</main>
+<script src="pool-engine.js"></script>
+<script src="pool-effects.js"></script>
+<script>
+(function () {
+  'use strict';
+  // SPECIAL EFFECTS ON THE POOL ENGINE (30 Dec 2026; Tom: "do it in wander for now. with demos."; docs/files.md).
+  // Everything that moves is moved by pool-engine.js, a frame at a time, as it is drawn: nothing is recorded or worked
+  // out beforehand. The effects are pool-effects.js's. This page only sets them off and draws them. The figure in the
+  // corner is how many things are moving and what the engine took for a frame of them, on the visitor's own machine.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), X = POOL_FX, FXN = X.FX;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, NAMES = ['blast', 'smash', 'drop', 'fountain', 'sparks', 'fireworks', 'hail'];
+  const st = { fx: NAMES.includes(q.get('fx')) ? q.get('fx') : 'blast', meet: q.get('meet') === '1', slow: q.get('slow') === '1' ? 0.2 : 1, seed: +q.get('seed') || 1 };
+  let w = null, marks = [], idle = 0, ms = 0;
+  // each demo: what stands on the floor, what a press does, and how long after everything is still it is played again
+  const DROP = ['#4fa3e0', '#e0674f', '#57b98a', '#e3b93b', '#9b78d6'];
+  const drop = (x, z, y) => X.solid(w, x * R, z * R, 1.7 + 0.5 * w.rnd(), DROP[Math.floor(w.rnd() * DROP.length)], { brk: true, y: y * R, after: 3.6, look: 'glass' });
+  const DEMO = {
+    blast: { set() { X.heap(w, -5, -1, 3); X.heap(w, 5, 1, 3); X.post(w, 0, -7, 1.5); }, go() { X.over(w, 40, 1, () => FXN.blast(w, 0, 0)); X.over(w, 200, 1, () => FXN.blast(w, 6, 3)); }, at(x, z) { FXN.blast(w, x, z); } },
+    smash: { set() { X.heap(w, 2, 0, 4); }, go() { X.over(w, 30, 1, () => FXN.throwAt(w, 0, 0)); }, at(x, z) { FXN.throwAt(w, x, z); } },
+    drop: { set() { X.post(w, -6, -3, 1.6); X.post(w, 5, 2, 2); }, go() { [[-7, -3], [0, 0], [6, 2.4], [-3, 4], [3, -4]].forEach(([x, z], i) => X.over(w, 20 + i * 42, 1, () => drop(x, z, 19))); }, at(x, z) { drop(x, z, 19); } },
+    fountain: { set() { X.post(w, -3.4, 1.4, 1.5, '#8d7b66'); X.post(w, 3.2, 2, 1.1, '#8d7b66'); X.post(w, 1.2, -3.6, 2, '#8d7b66'); }, go() { FXN.fountain(w, 0, 0); }, at(x, z) { FXN.fountain(w, x, z, 200); } },
+    sparks: { set() { X.post(w, 1.5, 0.3, 2); X.post(w, 8, -3, 1.4); X.heap(w, 9, 3, 2, '#5b6470'); }, go() { FXN.sparks(w, -12, 0); }, at(x, z) { FXN.sparks(w, x, z, 200); } },
+    fireworks: { set() { }, go() { for (let i = 0; i < 7; i++) X.over(w, 10 + i * 48, 1, () => FXN.firework(w, -11 + 22 * w.rnd(), -8 + 12 * w.rnd())); }, at(x, z) { FXN.firework(w, x, z); } },
+    hail: { set() { X.post(w, -5, 0, 2.2, '#7c6a8a'); X.post(w, 4, -3, 2.8, '#7c6a8a'); X.post(w, 3, 4, 1.6, '#7c6a8a'); }, go() { FXN.hail(w, 0, 0); }, at(x, z) { FXN.hail(w, x, z, 160); } },
+  };
+  function begin(run = true) { w = X.world(st.seed, { meet: st.meet, say: (what, x, y, z, e, col) => { marks.push({ what, x, y, z, e, col, t: 0 }); if (marks.length > 60) marks.shift(); } }); marks = []; idle = 0; DEMO[st.fx].set(); if (run) DEMO[st.fx].go(); }
+  function step() { const t = performance.now(); X.step(w); const d = performance.now() - t; ms += (d - ms) * 0.08; for (const m of marks) m.t += 1 / 60; marks = marks.filter(m => m.t < (m.what === 'blast' ? 6 : 0.5)); idle = w.Q.length || w.F.length || w.C.length || w.S.some(b => b.life < Infinity) ? 0 : idle + 1; if (idle > 110) { st.seed++; begin(); } }
+
+  // ── the drawing: a floor seen from a little above, with everything on it by its distance ──
+  const cv = $('stage'), g = cv.getContext('2d'); let W = 0, H = 0, F = 1, far = 40; const SIN = 0.342, COS = 0.94;   // the eye's tilt, a pair
+  function size() { const b = cv.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1); W = b.width; H = b.height; cv.width = Math.round(W * d); cv.height = Math.round(H * d); g.setTransform(d, 0, 0, d, 0, 0); far = W < 560 ? 46 : 40; F = clamp(W / 32, 17, 27) * far; }
+  // a place, in R, to the screen: its x, its y and how many pixels an R is there
+  function see(x, y, z) { const dz = z, dy = y - 3.5, d = Math.max(4, far - (dz * COS + dy * SIN)), k = F / d; return [W / 2 + x * k, H * 0.60 - (dy * COS - dz * SIN) * k, k, d]; }
+  function floorAt(px, py) { const u = (px - W / 2) / F, v = (H * 0.60 - py) / F; const z = (far * v + 3.5 * SIN * v + 3.5 * COS) / (v * COS - SIN), d = far - (z * COS - 3.5 * SIN); return [u * d, z]; }
+  const pics = {};
+  const rgb = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)), mix = (c, to, k) => `rgb(${rgb(c).map((v, i) => Math.round(v + (to[i] - v) * k))})`;
+  function pic(kind, col) {
+    const key = kind + col; if (pics[key]) return pics[key]; const c = document.createElement('canvas'), n = c.width = c.height = 96, p = c.getContext('2d'), a = `rgba(${rgb(col)},`;
+    if (kind === 'glow') { const r = p.createRadialGradient(48, 48, 0, 48, 48, 48); r.addColorStop(0, a + '1)'); r.addColorStop(0.16, a + '.7)'); r.addColorStop(0.45, a + '.16)'); r.addColorStop(1, a + '0)'); p.fillStyle = r; p.fillRect(0, 0, n, n); return pics[key] = c; }
+    const clear = kind === 'glass' || kind === 'ice' || kind === 'water', r = p.createRadialGradient(36, 30, 4, 48, 48, 47);
+    r.addColorStop(0, mix(col, [255, 255, 255], clear ? 0.75 : 0.5)); r.addColorStop(0.35, mix(col, [255, 255, 255], 0.08)); r.addColorStop(0.8, mix(col, [8, 10, 18], clear ? 0.35 : 0.55)); r.addColorStop(1, mix(col, clear ? [255, 255, 255] : [6, 8, 14], clear ? 0.25 : 0.75));
+    p.globalAlpha = kind === 'glass' ? 0.9 : kind === 'water' ? 0.8 : 1; p.fillStyle = r; p.beginPath(); p.arc(48, 48, 47, 0, 7); p.fill(); p.globalAlpha = clear ? 0.95 : 0.5; p.fillStyle = '#fff'; p.beginPath(); p.ellipse(33, 27, 9, 6, -0.6, 0, 7); p.fill(); return pics[key] = c;
+  }
+  const left = b => b.life === Infinity ? 1 : clamp((b.life - b.age) / Math.min(0.7, b.life * 0.4), 0, 1);
+  function draw() {
+    const sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, '#0b0e15'); sky.addColorStop(0.32, '#10141d'); sky.addColorStop(1, '#1d2330'); g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; g.fillStyle = sky; g.fillRect(0, 0, W, H);
+    const c0 = see(0, 0, 0), lit = g.createRadialGradient(0, 0, 0, 0, 0, 17 * c0[2]); lit.addColorStop(0, 'rgba(112,128,160,.34)'); lit.addColorStop(1, 'rgba(112,128,160,0)'); g.save(); g.translate(c0[0], c0[1]); g.scale(1, 0.4); g.fillStyle = lit; g.beginPath(); g.arc(0, 0, 17 * c0[2], 0, 7); g.fill(); g.restore();
+    for (const m of marks) if (m.what === 'blast') { const [x, y, k] = see(m.x / R, 0, m.z / R), a = clamp(m.t / 0.3, 0, 1) * clamp((6 - m.t) / 2, 0, 1); g.globalAlpha = 0.55 * a; g.fillStyle = '#05060a'; g.beginPath(); g.ellipse(x, y, 3 * k, 1.1 * k, 0, 0, 7); g.fill(); } g.globalAlpha = 1;
+    const L = []; for (const b of w.S) L.push(b); for (const b of w.F) L.push(b); const P = L.map(b => { const p = see(b.x / R, (b.y + b.r) / R, b.z / R); return [b, p, left(b)]; }).filter(o => o[1][3] > 6).sort((a, b) => b[1][3] - a[1][3]);
+    // the shadows of what is solid, and the light on the floor of what glows
+    for (const [b, , l] of P) { const [x, y, k] = see(b.x / R, 0, b.z / R), s = b.r / R * l * k, up = b.y / R; if (b.glow) { if (up > 4) continue; const e = pic('glow', b.col), n = (1.2 + up * 0.35) * k; g.globalCompositeOperation = 'lighter'; g.globalAlpha = 0.2 * l * (1 - up / 4); g.drawImage(e, x - n, y - n * 0.36, 2 * n, 0.72 * n); } else { g.globalCompositeOperation = 'source-over'; g.globalAlpha = 0.5 / (1 + up * 0.16); g.fillStyle = '#04060a'; g.beginPath(); g.ellipse(x, y, s * (1 + up * 0.03), s * 0.38 * (1 + up * 0.03), 0, 0, 7); g.fill(); } }
+    g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
+    for (const c of w.C) { g.strokeStyle = '#ffd9a0'; for (const [wide, a] of [[7, 0.25], [2, 0.9]]) { g.lineWidth = wide; g.globalAlpha = a * clamp(1.15 - c.rho / (RATIO.blastEnd * R), 0, 1); g.beginPath(); const [x, y, k] = see(c.x / R, 0, c.z / R), r = c.rho / R * k; g.ellipse(x, y, r, r * 0.39, 0, 0, 7); g.stroke(); } } g.globalAlpha = 1;
+    for (const [b, p, l] of P) if (!b.glow) { const s = b.r / R * l * p[2]; if (s < 0.3) continue; g.drawImage(pic(b.look === 'steel' || b.look === 'post' ? 'solid' : b.look || 'solid', b.col), p[0] - s, p[1] - s, 2 * s, 2 * s); }
+    // what glows is drawn as the way it has just come, and as light
+    g.globalCompositeOperation = 'lighter'; g.lineCap = 'round';
+    for (const [b, p, l] of P) if (b.glow) { const t = 0.028, o = see((b.x - b.vx * t) / R, Math.max(0, b.y - b.vy * t + b.r) / R, (b.z - b.vz * t) / R); g.strokeStyle = b.col; g.globalAlpha = l; g.lineWidth = Math.max(0.8, b.r / R * 1.5 * p[2] * (0.4 + 0.6 * l)); g.beginPath(); g.moveTo(o[0], o[1]); g.lineTo(p[0], p[1]); g.stroke(); const n = b.r / R * 5 * p[2] * l; g.globalAlpha = 0.55 * l; g.drawImage(pic('glow', b.col), p[0] - n, p[1] - n, 2 * n, 2 * n); }
+    for (const m of marks) { const long = m.what === 'blast' ? 0.4 : m.what === 'pop' ? 0.3 : 0.16; if (m.t > long) continue; const f = 1 - m.t / long, [x, y, k] = see(m.x / R, m.y / R + (m.what === 'blast' ? 1 : 0), m.z / R), n = k * (m.what === 'blast' ? 5 + 9 * (1 - f) : m.what === 'pop' ? 7 : 2.4); g.globalAlpha = f * (m.what === 'break' ? 0.5 : 1); g.drawImage(pic('glow', m.col || (m.what === 'blast' ? '#ffb45e' : '#ffffff')), x - n, y - n, 2 * n, 2 * n); }
+    g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
+  }
+  let told = 0; function tell(t) { if (t - told < 400) return; told = t; $('cost').textContent = `${w.S.length + w.F.length} moving · ${ms.toFixed(1)} ms`; }
+  let was = 0, due = 0; function frame(t) { due += clamp(t - was, 0, 50) / 1000 * 60 * st.slow; was = t; let n = 0; while (due >= 1 && n++ < 3) { step(); due--; } if (due > 1) due = 0; draw(); tell(t); requestAnimationFrame(frame); }
+  function buttons() { for (const [id, v] of [['segFx', st.fx], ['segMeet', st.meet ? '1' : '0'], ['segSlow', String(st.slow)]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  const on = (id, f) => $(id).addEventListener('click', v => { const b = v.target.closest('button'); if (b) { f(b.dataset.v); buttons(); } });
+  on('segFx', v => { st.fx = v; begin(); }); on('segMeet', v => { st.meet = v === '1'; w.meet = st.meet; }); on('segSlow', v => { st.slow = +v; }); $('bAgain').addEventListener('click', () => begin());
+  // a press on the floor sets the effect off there, and calls off what was still to come by itself
+  const at = (x, z) => { w.Q = []; DEMO[st.fx].at(clamp(x, -22, 22), clamp(z, -16, 14)); };
+  cv.addEventListener('click', v => { const b = cv.getBoundingClientRect(), y = Math.max(v.clientY - b.top, H * 0.34), [x, z] = floorAt(v.clientX - b.left, y); at(x, z); });
+  cv.addEventListener('keydown', v => { if (v.key === 'Enter' || v.key === ' ') { v.preventDefault(); at(0, 0); } });
+  addEventListener('resize', () => { size(); draw(); });
+  size(); begin(!calm); buttons(); window.__effects = { st, world: () => w, step, draw, begin, at, see, floorAt, stop: () => { st.slow = 0; } };
+  if (q.get('go') !== '0') requestAnimationFrame(t => { was = t; frame(t); }); else draw();
+})();
+</script>
+</body>
+</html>
