@@ -10645,6 +10645,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1972** (30 Dec 2026; Tom, asked whether the first read starts the alternation with nothing before it: "reads and writes come as pairs, you can't have one without the other. we separate them as they are computationally very different."; of the wording offered: "rule and record. the key point is that the discrete interfaces with the continuous. reads and writes are just discripitve words for that interface."). **The key point is that the discrete interfaces with the continuous; "read" and "write" are descriptive words for that interface, a read and its write coming as a pair, neither had without the other. They are told apart because they are computationally very different: the read computes nothing and is the same every time (R1970); the write has every computation, K and what is kept (R1801, R1955). In a pair the read comes first and its write after, and pairs follow one another, so reads and writes alternate (R1971). The first read comes with its write; what comes before the first pair is not asked. Never speak of a read without its write, or a write without its read, nor of the two as things that could stand apart: the separation is of the computation, a way of describing the one interface.** Refines R1971: the interface is the pair, not the read alone, and the first read is not alone, so it needs no flag as not sorting cleanly; R1971's "the first read is where the alternation starts" becomes the first pair. It stands with R1968 (the sort a guide; the world may not be so cleanly split): the two are sorted as the computation sorts, and the words describe one interface. "Computes nothing" for the read and "every computation" for the write are Claude's, from R1970 and R1801, in the approved wording. Left open: a pull's stepped write keeps no place (R1966), so whether the pull's reads have their write in this sense is not decided; passages that speak of a read alone are read as of the pair, and reworded in the sort where they say a read could stand alone. On R1801, R1955, R1966, R1968, R1970, R1971. No new number (R1698). *Reads and Writes* §1 "Relation space and physical space"; C1.13.
 - **R1971** (30 Dec 2026; Tom: "the read is how the discrete interfaces with the continuous. every read must be proceed
   by a write."; asked whether "preceded" or "followed" was meant: "yes. reads themselves are discrete, proceed by a
   write. you can't have two reads consequently, for example. similarly, a write is discreet, it must be proceeded by a
@@ -10661,18 +10662,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   write, as C5.24 says writes; "between two reads nothing is kept" (§5, why home stays) is said as the write between and
   nothing else. Three do not sort cleanly, and are said so, not forced (R1968). The first read: the first page gives its
   home and K as any (R1903), with no write before it, and a write before it would need a read before that, so the
-  alternation runs from the first read on and the first read is where it starts. A pull (R1774): it is not the cycle
-  (R1966) and its stepped write keeps no place, so R1971 does not reach it, and its reads of two vantages, back to back
-  and summed, are not two reads of one in a row. Reads put together: two looks back to back (§3, a drawing's, R1672),
-  two reads from one home with the things swapped between them (§2, how far a home is from the nexus), a write
-  synthesized from many reads (QND, §15; "Reads are synthesized into writes", R1664, R1821) and a read of K₁ then K₂
-  inside its kept slot (R1795); each has a write, or a handover, between its reads, or is left for the sort to say how
-  it stands. Wording: Tom wrote "proceed by" and "proceeded by"; they were read as "preceded by", and the wording
-  offered, which says so, was approved. "The write before a read sets where it is done from" and "never call the join,
-  the K places or the read alone the interface" are Claude's, in the approved wording. Narrows R1687 (the cull, N held
-  in K, is no longer the interface; the K places are the write's), R1702 (capacity, R1965) and R1707 (the continuous is
-  what the read presents, not the join's). On R1687, R1938, R1955, R1970. No new number (R1698). *Reads and Writes* §1
-  "Relation space and physical space"; C1.13.
+  alternation runs from the first read on and the first read is where it starts (refined by R1972: the first pair, a
+  read with its write). A pull (R1774): it is not the cycle (R1966) and its stepped write keeps no place, so R1971 does
+  not reach it, and its reads of two vantages, back to back and summed, are not two reads of one in a row. Reads put
+  together: two looks back to back (§3, a drawing's, R1672), two reads from one home with the things swapped between
+  them (§2, how far a home is from the nexus), a write synthesized from many reads (QND, §15; "Reads are synthesized
+  into writes", R1664, R1821) and a read of K₁ then K₂ inside its kept slot (R1795); each has a write, or a handover,
+  between its reads, or is left for the sort to say how it stands. Wording: Tom wrote "proceed by" and "proceeded by";
+  they were read as "preceded by", and the wording offered, which says so, was approved. "The write before a read sets
+  where it is done from" and "never call the join, the K places or the read alone the interface" are Claude's, in the
+  approved wording. Narrows R1687 (the cull, N held in K, is no longer the interface; the K places are the write's),
+  R1702 (capacity, R1965) and R1707 (the continuous is what the read presents, not the join's). On R1687, R1938, R1955,
+  R1970. No new number (R1698). *Reads and Writes* §1 "Relation space and physical space"; C1.13.
 - **R1970** (30 Dec 2026; Tom: "it is a bit confusing. the only place that exists is physical space. relation space is
   not another place to go. it's pure math. it's the math of how physicall space is experienced"; then "a read has no
   state, it does not sweep, it has no ability to change its read based on circumstances. the read does iterate,

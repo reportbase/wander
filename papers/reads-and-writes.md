@@ -369,15 +369,17 @@ second place but pure mathematics, the mathematics of how physical space is expe
 space, an act, and presents that mathematics; it has no state, does not adapt, iterate or calculate, and does the same
 thing every time, what differs from one act to the next coming from physical space, from where it is done and what the
 write lays (R1970). Reads and writes alternate, each a discrete act preceded by one of the other kind, so two reads
-never come in a row, nor two writes; the read is how the discrete interfaces with the continuous, a discrete act
-presenting the continuous density, on which the write lays the discrete, K places with one kept (R1971). One number
-stands between them, the thumb's value: relation times it is length. The step rules, the handover and the two shares
-need no other length, and m alone is a second, from the thing. So the relation of two anchored relations can be known
-without their size, and a size never without a relation, a measured length being a relation to a standard. The knowing
-is physical space's, us included, never the read's. That is relation space's one power. The ring and the circle are part
-of the full picture and stay in it; they are not needed to understand K. That physical space gives K says whose it is,
-and not that it sets it. What it comes out of is open: the noise hypothesis for it failed as worded and is retired; on
-the one model tried, whose count is handed, the classical width rule accounts for the result (§4, "The noise hypothesis,
+never come in a row, nor two writes; the read is a discrete act presenting the continuous density, on which the write
+lays the discrete, K places with one kept (R1971). The key point is that the discrete interfaces with the continuous:
+"read" and "write" are descriptive words for that interface, a pair, neither had without the other, told apart because
+they are computationally very different, the read computing nothing and the write all of it (R1972). One number stands
+between them, the thumb's value: relation times it is length. The step rules, the handover and the two shares need no
+other length, and m alone is a second, from the thing. So the relation of two anchored relations can be known without
+their size, and a size never without a relation, a measured length being a relation to a standard. The knowing is
+physical space's, us included, never the read's. That is relation space's one power. The ring and the circle are part of
+the full picture and stay in it; they are not needed to understand K. That physical space gives K says whose it is, and
+not that it sets it. What it comes out of is open: the noise hypothesis for it failed as worded and is retired; on the
+one model tried, whose count is handed, the classical width rule accounts for the result (§4, "The noise hypothesis,
 retired"; R1958, R1945). Every piece is classical or on record, and the arrangement is the series'.
 
 *Every anchored pair, one relation space* (R1959). The relation space is all the ways a and b stand to each other such
