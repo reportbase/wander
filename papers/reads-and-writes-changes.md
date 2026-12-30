@@ -3045,6 +3045,16 @@ passage names the page and gains one exact fact, found making it: with one membe
 of equal weight on the chord near 1 + r² to 1 in width, so 2 to 1 is the least, at the thumb 1
 (`runs/shares-mild/fence.py`). The premises are untouched, and no ruling is made.*
 
+*30 December 2026: fixes from a cold read of R1969's withdrawal (Tom: "fix them"). The retirement of the noise
+hypothesis no longer keeps the fisheye alive by a second fit: held against a fitted part of the noise's square, about a
+third, the fisheye meets NFC run 4 only because near home it goes as the width squared, so that is the width rule in the
+fisheye's words (R1871), seen after the fact (§3, §4, C4.47, physics §13.5, SPN's R1969 entry). The plan's re-reading
+named beforehand is said as the plan said it, no rescue and no change to the verdict, and its count corrected to 1.7 to
+3.6 (it was given as 1.6 to 3.3). The half-of-q comparisons are factors. "Or as an amount" is back in §2 and §3. Widrow
+is said with his rule of thumb in C4.47 and the R1940 and R1945 rule lines. C2.52 and §2's sentence on the even weight
+now follow R1968: what the count means on the write's side, and on the read's side had from no place being preferred
+(R1904). No ruling is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

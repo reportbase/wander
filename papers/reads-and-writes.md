@@ -985,16 +985,16 @@ sphere and Cauchy's functional equation for the powers; the surface with free mo
 has K places of its own. Whose they are is physical space's: a read is done from physical space, and a write lays them
 (R1955, R1956, R1957; Tom: "let's keep with the theme that any decisions are made in physical space."). Physical space
 does not set K, which would take knowing the Cauchy. It knows only its own situation, the distortion now against what it
-can absorb, and K comes out of that; the noise hypothesis held the fisheye against the noise taken as a share, and it
-failed as worded and is retired (§4, "The noise hypothesis, retired"; R1958, R1876, R1940, R1945; Tom: "it's unlikely
-the physical space sets k. that would require knowing what cauchy is."). The arithmetic of this section is the same
-whoever lays them, and its "a read has its K places", here and below, is said as the first page says it, which is left
-as it was. The passages from here to "Why these things are worth putting in" ask what is then left to choose about the
-relation space, and what each part of the two does; the ones after that, why they are put in. What is left is K
-(argued). Any place can be carried to any other, crossing names the ratios, the moves are turns and the density is the
-Cauchy: call that the ordinary relation space (in standard words, the real projective plane with its rotations). First
-come the two things that have to be said of a third, then what the K places give, then what comes out with it, and last
-what is left when less is put in.
+can absorb, and K comes out of that; the noise hypothesis held the fisheye against the noise taken as a share or as an
+amount, and it failed as worded and is retired (§4, "The noise hypothesis, retired"; R1958, R1876, R1940, R1945; Tom:
+"it's unlikely the physical space sets k. that would require knowing what cauchy is."). The arithmetic of this section
+is the same whoever lays them, and its "a read has its K places", here and below, is said as the first page says it,
+which is left as it was. The passages from here to "Why these things are worth putting in" ask what is then left to
+choose about the relation space, and what each part of the two does; the ones after that, why they are put in. What is
+left is K (argued). Any place can be carried to any other, crossing names the ratios, the moves are turns and the
+density is the Cauchy: call that the ordinary relation space (in standard words, the real projective plane with its
+rotations). First come the two things that have to be said of a third, then what the K places give, then what comes out
+with it, and last what is left when less is put in.
 
 The places of three members are a surface in one piece with no edge, which comes out ("One number"). A *step* is a
 read's own move, and a *move* is of the whole, takes reads to reads and makes no jump. Where the steps are said to take
@@ -1462,11 +1462,11 @@ For a pair, with no gap, the first half gives one number and the second closes i
 place with none of home there, and a move that keeps how much there is of each place at each takes it along, which was
 put in as a clause (R1850). A move that keeps home and its sides moves nothing, so the moves that do not swap the sides
 are the turns (classical), and for every K from 2 up one of them has its K-th step at what lies across. The weight they
-keep is the even one, and since physical space has a weight as a count of places, a write's, the even one is the read's
-(R1968). With the places named by crossing, which takes a third (R1906), it is the Cauchy. Without that it need not be.
-The cubic swing has places alike, any of them home, a quarter round to what lies across and the even weight, and the
-first three edges of its K = 8 places are at 0.168, 0.365 and 0.624, where the Cauchy's are at 0.199, 0.414 and 0.668
-(computed, `runs/reasons-cold/check.py`).
+keep is the even one, and the even one is the read's, had from no place being preferred (R1904, argued); physical space
+has it as a count of a write's places (R1968). With the places named by crossing, which takes a third (R1906), it is the
+Cauchy. Without that it need not be. The cubic swing has places alike, any of them home, a quarter round to what lies
+across and the even weight, and the first three edges of its K = 8 places are at 0.168, 0.365 and 0.624, where the
+Cauchy's are at 0.199, 0.414 and 0.668 (computed, `runs/reasons-cold/check.py`).
 
 For three, with a read between any two places (R1907), the places are those of directions, each with the one opposite,
 and the moves are the turns of space (classical in kind: Helmholtz 1868; Lie 1890). They ask that some move turn any
@@ -2178,13 +2178,13 @@ threshold are physical space's (R1810). In a cycle home's last step sets the thr
 R1871), and that is the paint's side too, as any way of finding K is (§4; R1874). With the threshold at a tenth K is 4,
 at a hundredth 12, and at a thousandth 36. Where it is an amount, the scale K divides comes in, and K goes as the cube
 root of how many times that amount the scale is: 10 at a thousand times and 99 at a million. Where the threshold was
-taken to be a thing's own noise this was the noise hypothesis, retired: on the one model tried, a count the model hands,
-the noise taken as a share failed, the classical width rule accounts for the result, and the fisheye held against the
-noise's square fits as well, seen after the fact (§4, "The noise hypothesis, retired"). A larger K hides the fisheye
-there and never takes it out of the ring. Half way round to the horizon a place is about twice as wide as the one next
-to home at every K, and the fisheye in it falls only as 1/K. Of the last two places before the endless one the outer is
-nearly three times as wide as the inner, however large K is. But any place can be home (§2; R1824), and the fisheye next
-to it is then the same.
+taken to be a thing's own noise this was the noise hypothesis, retired: on the one model tried, whose count is handed,
+the noise taken as a share or as an amount failed, and the classical width rule accounts for the result, the fisheye
+against a fitted part of the noise's square being that rule in the fisheye's words (R1871) (§4, "The noise hypothesis,
+retired"). A larger K hides the fisheye there and never takes it out of the ring. Half way round to the horizon a place
+is about twice as wide as the one next to home at every K, and the fisheye in it falls only as 1/K. Of the last two
+places before the endless one the outer is nearly three times as wide as the inner, however large K is. But any place
+can be home (§2; R1824), and the fisheye next to it is then the same.
 
 Three things go with it. That K is the *first* such count is part of what K is said to be, since every larger K passes
 too; what would stop a thing there is not said (R1811). *Its halves* are a choice of measure: held against the next
@@ -2586,14 +2586,16 @@ as one over its square root and been 1.4 to 2.0, or 1.1 to 1.5 as an amount.
 noise, and that is the model's own law: its border, η = 4/q² (José, Kadanoff, Kirkpatrick and Nelson 1977), puts q times
 the spread between neighbours at √(4π) = 3.54 on the square lattice, against 3.7 to 4.0 measured. For a quantizer the
 like is Widrow's: by his theorem and its rule of thumb the steps act as added noise once each is no wider than about the
-noise (Widrow 1956). What failed is the hypothesis as worded, the noise taken as a share or as an amount. It is not the
-fisheye as a measure: near home the fisheye goes as a place's width squared, so held against a fixed part of the noise's
-square it fits the run as well as the width rule does. The plan named that re-reading beforehand, and it gave the right
-exponent and a count about half the plan's mark, half of q; that it fits with another constant is seen after the fact.
-Either way the count is handed by the model and not found (R1811), and gives no number of the series' own (R1698). So
-the hypothesis is retired, and on this model what accounts for the result is physics' own. What stays is R1958's:
-physical space does not set K, and what it comes out of is physical space's situation. It is one model, a simulation
-with a handed count, and no measured system was tried (`plans/nfm-plan.md`).
+noise (Widrow 1956). What failed is the hypothesis as worded, the noise taken as a share or as an amount. The plan named
+one re-reading beforehand, the share taken as the noise's square, so that it could not be made later as a rescue: it
+gives the right exponent and a count 1.7 to 3.6, still under half of q by a factor of 1.7 to 1.8, and it does not change
+the verdict. Held against a fitted part of the noise's square, about a third, the fisheye does meet the run; but near
+home the fisheye goes as a place's width squared, so that is the width rule said in the fisheye's words (R1871), seen
+after the fact, and no second reading. The fisheye, like the width, is a measure of every K and is not what the run
+tested. In each case the count is handed by the model and not found (R1811), and gives no number of the series' own
+(R1698). So the hypothesis is retired, and on this model what accounts for the result is physics' own. What stays is
+R1958's: physical space does not set K, and what it comes out of is physical space's situation. It is one model, a
+simulation with a handed count, and no measured system was tried (`plans/nfm-plan.md`).
 
 **K is a setting from physical space.** It is not where relation space meets physical space: that is where the thumb is
 given a value, and K, the resolution, is a second setting, not tied to it (R1939). It is the write's, and the read has
