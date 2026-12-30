@@ -20,7 +20,7 @@ gone through.
 | The result | What shows it | Does it break when a part is taken away? |
 | --- | --- | --- |
 | Two looks a tick apart tell when a coming thing arrives, with nothing else known (§4.1) | `two-looks.html`; `approach.html`, walked | yes: one look; two angles; a train that brakes or speeds up |
-| A bounce's ticks, counted, tell its size, and its looks do not (§4.1) | none yet | to make: a model filmed and the real thing filmed |
+| A bounce's ticks, counted, tell its size, and its looks do not (§4.1) | `how-high.html` | yes: the Moon taken for the Earth; the small one's film slowed |
 | A moving sky crowds ahead, and the speed is had from directions alone (§5.1) | `boost-sky.html` | not looked at |
 | Two boosts joined leave a turn (§5.3) | `plane-sphere.html`, `euler.html`, in passing | none |
 | A lamp's light falls as the square because it covers fewer directions, each as bright as before (§6.1, §6.2) | `thin.html`, `pinhole.html`, `thumb-sphere.html` | not looked at |
@@ -35,10 +35,7 @@ gone through.
 | Two balls touch when their two radii, each over the distance, add to 1, and a small fault in the aim grows at each hit (§10.1) | `pool.html`, `pool-infinite.html`, `moon.html` | to make, for the aim |
 | Where the two vantages part (§13) | none yet | to be read for a case that can be shown |
 
-The two ways, for those still to make:
-
-- *A bounce's size* (§4.1): by a tape held against the drop; by its ticks counted, with the pull and a tick's length
-carried in. Both need an amount, so here it is what the looks alone cannot tell.
+None of those still to make has its two ways written down yet: the fault in the aim (§10.1) and §13's.
 
 ## 1. When will it get here? (`two-looks.html`)
 
@@ -263,4 +260,40 @@ average sighting and by the average distance: at a slip of 0.2, 1,000 and 999; a
 1,000 at 0.3, 994 at 0.5 and 835 at 1. With the lines that never meet thrown out, at a slip of 1 neither average was
 right in any go, the one 22% short and the other 2.3 times too far, by the middling go. With the sight off, the average
 sighting was right in none at any slip. Mouse, touch, keys, buttons, light and dark, windows of 320, 390, 700 and 920,
+with no errors. `npm test` was not run, nor a real phone.
+
+## 7. How high does it bounce? (`how-high.html`)
+
+30 December. §4.1, a bounce gives its size: A = gP²/8.
+
+**What it shows.** Two balls, one a quarter of the other in every way: its size, and how high it bounces. Each has a
+film of its own, taken from a quarter as far off for the small one, and in the films they look the same. Two ways to how
+high each bounces. A tape held beside it. Or the ticks from bounce to bounce, counted: half of them are the fall, and a
+thing falls so far in its first tick, three times that in the second, five, seven, and those laid end to end are the
+height. It is the same height always. The small ball takes half the ticks, not a quarter.
+
+**What each has to be given.** The tape has to be there, beside the ball. The ticks can be counted from a film, but how
+far a thing falls in its first tick has to be carried in: that is the pull and the length of a tick, both amounts.
+
+**What is taken away, first.** The right pull. On the Moon a thing falls a sixth as far in its first tick. Taken for the
+Earth, both balls are told six times too high. With the Moon's pull carried in, the ticks tell it again.
+
+**What is taken away, second.** The right tick. The small one's film slowed to half is the large one's, tick for tick,
+and the ticks then say that it bounces four times as high as it does. This is how a model is filmed to look large.
+Nothing in the film shows it.
+
+**Every case at once.** How each looks as the ticks go, as a share of its own height, where the slowed film's curve lies
+on the large one's; and every height from half a length to nine against its ticks, on the line that they are taken to
+mean or off it.
+
+**What it does not show.** That the looks tell a size: they are the same at every size, which is the point. That a read
+tells it: the ticks are counted, a record, and the first tick's fall is an amount. A ball that loses nothing at the
+ground, and no air, are put in, and the ticks are counted to a part of one. Galileo's law of fall, and no finding of
+ours.
+
+**Checked.** A ball stepped by a method of its own, with none of the page's formula, at 400 heights in the three places:
+its ticks are the page's to within one part in 10,000. In the page's own code, at 2,000 heights taken at random the
+ticks gave the tape's height every time on the Earth and on the Moon with its pull known; six times it on the Moon taken
+for the Earth; and four times it for the small one's slowed film. The slowed film and the large one's were the same at
+2,000 ticks of 2,000. Mouse, touch, keys, buttons, reduced motion, light and dark, windows of 320, 390, 700 and 920,
 with no errors. `npm test` was not run, nor a real phone.
