@@ -1,3 +1,23 @@
+*`pool-effects.js`, `effects.html`, special effects on the pool engine (30 Dec 2026; Tom: "take a look at the pool
+engine, seems like this could be used for special effects", then "do it in wander for now. with demos.").*
+`pool-effects.js` is a layer over `pool-engine.js`, which it needs loaded first and does not change:
+`POOL_FX.world(seed)`, `step(world)` a frame of 1/60 s, and `FX`, the effects, each laid at a place on the floor:
+`blast`, `throwAt`, `fountain`, `sparks`, `firework`, `hail`. `heap` and `post` are what they are played among. The
+engine does the falling, the bounce, the contacts, the breaking and the blast's ring. The layer adds bits with a life,
+height for the ring and for what breaks, breaking by a fall, small pieces ground to bits of the same volume, air for a
+firework's sparks, and a rougher floor. Seeded, so an effect is the same each time.
+One thing found in the engine and left as it is: off the cloth it takes the heights of two balls at their feet, so a
+small ball coming down on a large one is met too low, by the difference of their radii. For balls of one size, which
+is every game but the ones with pieces, there is nothing in it. The layer raises both to their centres for the contact
+(`touch`). To put it right in the engine itself would be a change there and in games.
+The page has seven demos, a press on the floor setting the effect off there, the bits passing through each other or
+bouncing off, full speed or a fifth, and in the corner how many things move and what the engine takes for a frame on
+the visitor's machine. `?fx=` blast, smash, drop, fountain, sparks, fireworks or hail; `?meet=1`; `?slow=1`; `?go=0`.
+`window.__effects`. Measured in the sandbox, 450 frames each: 0.2 to 1.2 ms a frame on the mean and 7 at worst with
+the bits passing through, up to 1,250 things moving; bouncing off, 0.6 to 7.6 and 14 at worst (the fountain). No
+drawing is in those figures. Checked: the seven, a press on each, Enter, the buttons, the same seed twice, 390 and
+1,000 wide, no errors; not a real phone, and `npm test` was not run. Pictures, and no evidence about anything.
+
 *`plans/place-white.md`, `runs/place-white/` (30 Dec 2026; Tom: "yes, try placing the white by the share"): the share of a
 contact turned round, to say which power and height of strike leave the white at a wanted place when a ball is potted.* With
 no cushion met it is there within a ball's width in 2 flights 81 times in 100, about as a search about the best so far does in 16 (84);
