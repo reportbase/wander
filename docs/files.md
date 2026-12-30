@@ -23,7 +23,8 @@ contact turned round, to say which power and height of strike leave the white at
 no cushion met it is there within a ball's width in 2 flights 81 times in 100, about as a search about the best so far does in 16 (84);
 with the share called even, 11. After one cushion it is a good start and no more (38 against 23 in 2 flights, behind at 8), after two
 or more only a beginning. Four of seven predictions missed; by its own rule it does not fail. Classical mechanics, engine
-work, and no evidence about the world; nothing in the engine or the games is changed.
+work, and no evidence about the world; nothing in the engine or the games is changed. Tried in nine-ball
+the same day, it won no more games (2,207 to 2,171), and was not taken.
 
 *`plans/aim-write.md`, `runs/aim-write/` (30 Dec 2026; Tom: "yes, try aiming by the write"): the first page's write put to
 finding the aim of a pool shot, each flight telling which side of the pocket the ball went, against the pages' own fan of
