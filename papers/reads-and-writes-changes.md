@@ -3186,6 +3186,18 @@ It refines R1971: the interface is the pair, and the first read comes with its w
 alternation starts and needs no flag. Said in §1 after R1971's sentence; C1.13, the R1687 rule lines and R1971's rule
 line follow. Left open: whether a pull's reads have their write, its stepped write keeping no place (R1966).*
 
+*30 December 2026: fixes after a cold read (5/10) of R1972 (Tom: "fix them"). The physics paper's "not every read leaves
+a write" (§4) is struck, and its open question of a first term now says a read and its write come as a pair and what
+comes before the first pair is not asked. R1971 is marked refined by R1972 in SPN, rules.md and CLAUDE.md: the
+read–write pair is the interface, never the read alone (the last round's change note said R1971's rule line followed; it
+had not, and the R1702 note had restated the read alone). "The write has every computation" is cut: the read computes
+nothing, and what is computed is physical space's, the write's among it (R1957), in SPN, the rule lines and §1. The SPN
+entry marks which clauses are Claude's, reads R1801's bridge with it, keeps the first page's words, says reads
+synthesized into a write have a handover after each read, and sorts the passages that put reads together, two reads from
+one home with the things swapped said as not sorting cleanly. Rule lines on synthesis at K = 2 and on capacity say the
+pair; C1.13's sentence is mended; §10's ring is one write's, laid on one read, and each read a vantage does, with its
+write, is one of them. "A read–write pair" where "pair" could mean a and b. The pull stays open.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

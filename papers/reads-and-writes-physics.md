@@ -1173,9 +1173,9 @@ later read (R1174). Once made a write is past (R644): it has lost the face it wa
 stand on and meet: a body's place is a standpoint a read is taken from, the writes about it the paint, and the writes
 gathered are what the next read, faced again, is given (R1316). There is no write without a read first (R1317, R1435,
 R1632): what is written is that read recorded (R1065), and the body itself does not read (R1679). Each requires the
-other in turn (R1128); whether reads and writes in turn have a first term is open. Three things more: not every read
-leaves a write; the face goes and the write's own geometry stays; and orbits with no look anywhere are reads of the
-pull, written. [reading]
+other in turn (R1128); a read and its write come as a pair, neither had without the other, and what comes before the
+first pair is not asked (R1972). Two things more: the face goes and the write's own geometry stays; and orbits with no
+look anywhere are reads of the pull, written. [reading]
 
 Motion under a pull can be stepped as a read and a write in turn, but its write adds an amount and keeps no place of
 the K. So it is not the read–write cycle, which is *Reads and Writes* §5's (R1865, R1899, R1966), and its steps are
