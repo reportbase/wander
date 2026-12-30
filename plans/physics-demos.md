@@ -29,7 +29,7 @@ gone through.
 | The most is passed on when the two are equal: a ball to a ball, a source to its load (§6.5) | `middle-ball.html` | yes: the middle ball away, too light or too heavy; balls of clay |
 | How far off a thing is, from two standpoints (§7.1) | `tree-sights.html`, `head-turn.html`, `parallax.html` | yes, on `tree-sights.html`: the same spot twice; the paces not counted |
 | Turning measured parallaxes over into distances and averaging them goes wrong (§7.2) | `parallax.html`, in part | to make |
-| A loop of links that does not close says one is wrong, and loops that share links say which (§7.3) | `ladder.html` has the rungs and not the loops | to make: two links wrong at once |
+| A loop of links that does not close says one is wrong, and loops that share links say which (§7.3) | `bad-link.html`; `ladder.html` has the rungs | yes: three sticks; two cards that agree; all of one stick's cards |
 | What gets through two polarizers is a share told by how they stand, and a third put between lets light through again (§8.1, §8.4) | `third-glass.html`; `many-rings.html`, for a spin | yes: the third on top or underneath; light that is only sifted and leaves a glass as it came |
 | A direction carried round a loop comes back turned by the area gone round (§5.4, §8.5) | `arrow-round.html` | yes: set by a compass |
 | Two balls touch when their two radii, each over the distance, add to 1, and a small fault in the aim grows at each hit (§10.1) | `pool.html`, `pool-infinite.html`, `moon.html` | to make, for the aim |
@@ -39,7 +39,6 @@ The two ways, for those still to make:
 
 - *A bounce's size* (§4.1): by a tape held against the drop; by its ticks counted, with the pull and a tick's length
 carried in. Both need an amount, so here it is what the looks alone cannot tell.
-- *A bad link* (§7.3): by every distance in one unit; by ratios taken round a loop, which come back to 1 or do not.
 
 ## 1. When will it get here? (`two-looks.html`)
 
@@ -185,3 +184,41 @@ way by the masses right in all; the shares multiplied right in all 6,310 with a 
 of the two, and in 557 of the other 3,690. The best middle ball by a search with every hit followed is the mean
 proportional at each of 21 sizes of last ball, to the search's step. Mouse, touch, keys, buttons, the roll, reduced
 motion, light and dark, windows of 320, 390, 700 and 920, with no errors. `npm test` was not run, nor a real phone.
+
+## 5. Which card is wrong? (`bad-link.html`)
+
+30 December. §7.3, loops of links (CHN, LTR).
+
+**What it shows.** A few sticks, and to every two a card that says how many times as long the one is as the other. One
+card is wrong. Two ways to which, both from the cards alone. In one unit: call a stick so many units long, give the
+others the lengths that suit all the cards best, and look for the one card that, put right by itself, leaves every other
+suited. By loops: take a stick round three cards and back, and see whether it comes back as long as it set out. The
+wrong card is in every loop that fails and in none that closes. That way asks no unit and no length. With four sticks or
+five each names the wrong card, however far wrong it is.
+
+**What is taken away, first.** The fourth stick. With three there is one loop, and it says that a card is wrong and not
+which. The lengths in one unit do no better.
+
+**What is taken away, second.** That one card alone is wrong. Two that do not agree are mostly not told. Two at one
+stick, wrong alike, agree with each other: with four sticks, both ways then name a good card, the third at that stick.
+With a fifth stick they name none.
+
+**What is taken away, third.** Anything to tell it by. Let all of one stick's cards be wrong alike. Every loop closes,
+every card suits the lengths, and nothing shows that they are wrong, since the cards are just those of another stick.
+Only the stick itself, or an amount carried in, would tell it. So loops that close do not show that the links are right.
+
+**Every case at once.** Every card wrong alone and every two together, the second either way, with three sticks, four
+and five: green where the wrong card is named, grey where it cannot be told, violet where a good card is named or
+nothing seems wrong.
+
+**What it does not show.** Every other card is exact, which is put in. Where each is a little off, no loop closes
+exactly, and how near is near enough has to be declared. The wrong cards are all wrong by one factor, up or down. That
+the two ways agree is no evidence for either: they are one sum done in two orders. Checking a survey by its loops is an
+old practice, and no finding of ours.
+
+**Checked.** In the page's own code, all 59,805 ways for the cards of three, four or five sticks to be right, too long
+or too short: the two ways say the same in every one. One card wrong is named in all with four or five sticks and in
+none with three. Two wrong, with four sticks: a good card is named in 24 of 60, and no card in the rest; with five, no
+card in all 180. One card wrong by a factor at random from 1.1 to 2: named by both in 2,000 of 2,000. Mouse, touch,
+keys, buttons, light and dark, windows of 320, 390, 700 and 920, with no errors. `npm test` was not run, nor a real
+phone.
