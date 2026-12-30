@@ -7,8 +7,9 @@ ruling, a paper or a rules file conflicts with it, the note is correct. The earl
 against this note. Re-ruled so far: R1982. The rewrite of the papers starts from here.
 
 How to read it. §1 is what stands, said once, in order. §2 is Tom's words, which §1 is drawn from and which stand where
-the two differ, then Claude's readings of the ones that could be read two ways, which do not outrank §1 or Tom's words.
-§1's headings "outside" and "inside" rest on one of those readings, the first open item in §5. §3 is Claude's further
+the two differ, a later word of Tom's standing over an earlier one (§1 already follows this: T9 over T5, T25 over T20 to
+T22), then Claude's readings of the ones that could be read two ways, which do not outrank §1 or Tom's words. §1's
+headings "outside" and "inside" rest on one of those readings, the first open item in §5. §3 is Claude's further
 readings, which are not ruled. No pictures or metaphors (Tom, T25): the note says what a thing is, not what it is like.
 §4 lists the terms not yet defined, and §5 what is open. Nothing here leans on an archived ruling: an R number is cited
 only for R1982. The working that led here, with Claude's errors, is in `plans/relation-space-working.md`, the record and
@@ -20,7 +21,8 @@ not in force.
    two can stand relative to each other: from all of one and none of the other to the inverse (T24). a and b are a pair
    that says how much of the one and how much of the other (T26), and carry no scale (T4). A and B are the relations'
    scale, and A = B says the two have the same scale (T26). If all of a and b are known, every way they stand, the whole
-   relation space is known, and that is to know A and B (T2, T3).
+   relation space is known (T2); T3 adds that this is to know A and B, which §5 puts to Tom, since a and b carry no
+   scale and A and B are it. (Claude: the definition is read under item 2, a relation space being had only with A = B.)
 2. **Only where A = B.** In a relation space A and B are anchored, and to be anchored they are the same, "the same size"
    in T8, the same scale (T26); if A ≠ B there is no relation space (T9).
 3. **Two places to read from.** A read is from outside the relation space or from inside it (T20, T21).
@@ -32,7 +34,7 @@ not in force.
    relation (T21): there is no relation space (T9).
 6. **Scale.** A scale is a further step: after A = B, geometry must inject one (T11). With a drawn shape the scale is
    free (T12), and where A and B are in fact known it works wonderfully (T10, T14); the cost is in assuming that A and B
-   are known (T10). This "assuming" is of A and B as known; item 7's is of A = B with neither known.
+   are known (T10). (Claude: this "assuming" is of A and B as known; item 7's is of A = B with neither known.)
 7. **Inside: the single vantage.** Read from inside, A = B is assumed, though neither A nor B is known; the read then
    has a single vantage, and that brings the Cauchy mechanism (T21). A and B are there, in the background, but are not
    in its vocabulary, neither known nor knowable to it, and not considered: it has a and b only (T13). Inside, one
@@ -111,23 +113,31 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - T15 and T16 say "relation space" of both; T20 and T21 put the read with A = B outside it. §1 says both as reads.
 - T16's "gravity can say" is read as "we can say", and "how compared to b" as "how a compares to b".
 - T13's "shv" is read as the single vantage, as T21 says it; "driving" is not carried into §1.
+- T23's "yes" answered Claude's question whether, from inside, one stands on one a/b without knowing which; the words
+  after it are Tom's own.
+- T26's "how much of a and how much of b" is read as how much of the one relation and how much of the other, and "the
+  relations scale" as the relations' scale. T8's "same size" is read as T26's same scale (item 2).
+- T19's "define", T14's "stating" and T11's "declaring" A = B are each read as T15's "assign" (item 4); "unit circle"
+  (T14) is read as T17's "equal at 1", not a length.
 - T23's "a/b" is read as a pair, a with b, not a quotient, so as not to bring a division into item 8.
 
 ## 3. Claude's readings, not ruled
 
 - **Where the Cauchy comes from** (one reading of "the Cauchy mechanism", item 7). Take the ways a and b stand, from all
   of a and none of b to none of a and all of b (T24), as an angle θ from 0 to π/2, with a = cos θ and b = sin θ, and
-  take θ even. Then s = b/a = tan θ has density 2/(π(1 + s²)) on 0 ≤ s < ∞, the half-Cauchy; classical. Its median is s
-  = 1 (θ = π/4), where a = b, so item 8's median would be this one. Taken signed, θ from −π/2 to π/2, the law is the
+  take θ uniform. Then s = b/a = tan θ has density 2/(π(1 + s²)) on 0 ≤ s < ∞, the half-Cauchy; classical. Its median is
+  s = 1 (θ = π/4), where a = b, so item 8's median would be this one. Taken signed, θ from −π/2 to π/2, the law is the
   standard Cauchy with median 0; with directions even in three dimensions, the law in the radius is the two-dimensional
-  Cauchy's, with median √3. So item 8's median at a = b needs the one angle, unsigned.
+  Cauchy's, with median √3. Any law unchanged when a and b swap has its median at a = b (a + b = 1 with a uniform gives
+  density 1/(1 + s)², median 1, too); what needs the uniform angle, unsigned over T24's range, is the Cauchy, not the
+  median.
 - **Circle and ellipse from the scales.** With the pair a = cos θ, b = sin θ given the scales, the points (A cos θ, B
   sin θ) for every way the two stand form a circle when A = B and an ellipse with half-axes A and B when A ≠ B: items 4
   and 5, and T8's H = V. The amounts' slope is then (B/A)·(b/a); the pair's own slope b/a carries no scale, and is never
   to be read as B/A.
 - **Division.** s = b/a is a quotient, and item 8 says no division. The median needs none: s = 1 is the direction where
-  a = b, found by order alone (a less than b, a = b, a greater than b), and the even angle splits there into two equal
-  halves. The quotient is only how the law is written.
+  a = b, found by order alone (a less than b, a = b, a greater than b), and the uniform angle splits there into two
+  equal halves. The quotient is only how the law is written.
 - **The marked places, from inside.** All of a and none of b, b = 0; none of a and all of b, a = 0; between them, a = b.
   From outside none is marked (item 4).
 - **Why the halves are equal.** Swapping the names a and b takes s to 1/s and the half before the nexus to the half
@@ -135,7 +145,8 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **The first division.** The first thing a read from inside settles is which side of the nexus it is on: at K = 2, one
   bit. If the K places hold equal shares, K/2 lie on each side for even K, and for odd K the nexus lies inside the
   middle place.
-- **A wrong scale costs one factor.** Every length is off by the same factor, which only something measured puts right.
+- **A wrong scale costs one factor.** Given A = B, a scale put in wrong puts every length off by the same factor, which
+  only something measured puts right.
 
 ## 4. Not yet defined
 
@@ -145,9 +156,8 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **Anchored** (item 2, T8): said to require A = B; what it is otherwise is not said.
 - **Assign and assume** (items 4 and 7): §2 reads them as outside and inside; neither is defined beyond that.
 - **Home and the horizon** (T18). **The thumb, the paint, physical space and the bridge.**
-- **A position**; **H and V** (T8); **scale**, beyond that A and B are it (T26).
+- **A full relation** (item 5, T21). **A position**; **H and V** (T8); **scale**, beyond that A and B are it (T26).
 - **T16's "this"** in "this is the median": item 8 reads it as the nexus.
-- **Define, state, declare** (T19, T14, T11): item 4 reads each as assigning A = B.
 - **The read from outside** has no name; "single vantage" is the read from inside (item 7).
 
 ## 5. Open
@@ -155,6 +165,10 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **For Tom first, since §1 is built on it:** whether assigning A = B is the read from outside and not assigning it the
   read from inside (§2's hinge).
 - What the read with A ≠ B (item 5) is a read of, there being no relation space (T9).
+- Whether knowing all of a and b gives A and B (T3), or only A = B: a and b carry no scale (T4), and from outside every
+  way the two stand is seen and the scale must still be injected (items 4, 6; T11, T17).
+- How a read from inside, knowing neither which a nor which b (T23), finds that it is at the nexus (item 8). §3's
+  reading: by order alone.
 
 - Whether T16's "gravity can say" meant "we can say" or gravity.
 - R1982's three phrases not Tom's (after §1): "every direction is like every other"; "the a side ... the b side"; "in
@@ -165,7 +179,10 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - What the Cauchy mechanism is, and whether §3's reading of it (a plane, the angle unsigned) is Tom's.
 - Names and definitions for home and the horizon, the read, the write, K and capacity, and the read from outside.
 - Three members: whether the same holds for a, b and c.
-- Whether the "Wording (kept)" rules in `docs/rules.md`, which use terms §4 lists (the stage, the paint, the write, the
-  single and dual vantage), stand until those terms are defined. Claude's reading of the governing clause, until Tom
-  says: where they use a term §4 lists, they do not define it.
-- The rewrite of the papers, from §1.
+- Whether the kept rules in `docs/rules.md` ("Wording (kept)", "Where things go", "The engine and crowds"), which cite
+  archived R numbers and use terms §4 lists (the stage, the paint, the write, the single and dual vantage), stand until
+  those terms are defined. Claude's reading of the governing clause, until Tom says: where they use a term §4 lists,
+  they do not define it.
+- Whether §3's readings may go into the rewrite, and as what: as Claude's readings, marked, or not until Tom rules them.
+- The rewrite of the papers, from §1: what of the archived papers (the read–write cycle, the primes, the engine) is
+  compatible with §1 and may be carried over. §1 covers the relation space only.
