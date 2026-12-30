@@ -3031,6 +3031,15 @@ physics paper's §13.5, C3.22 and C5.66 follow; R1870's and R1876's rule lines a
 *30 December 2026: `how-many-cuts.html` for §5's "What a row takes", its passage on the record, C5.28 (Tom: "build the
 next demo"). The passage names the page. No ruling is made and no claim is changed.*
 
+*30 December 2026, later: R1969 withdrawn, and a cold read of the day's three changes put right (Tom: "undo R1969 and
+fix the rest").* R1969's edits are undone: §3 is again "K is when the fisheye stops mattering", and R1870 and R1876 stand;
+its SPN entry stays, marked withdrawn, with why. The retirement is narrowed: what failed is the noise hypothesis as
+worded, the noise taken as a share or an amount; the fisheye held against the noise's square fits run 4 as well, seen
+after the fact; the count is handed by the model; the "in angle" sentence is gone and Widrow is said loosely, as a rule
+of thumb. C4.47 and the physics paper's §13.5 compare the hypothesis's count with half of q, as the plan did (2.2 to 3.0
+short, 2.6 to 4.1 as an amount). R1958's rule lines say its noise hypothesis is retired. R1968's leftovers: C2.52, the
+state page and a §2 sentence no longer have the read counting.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
