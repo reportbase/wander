@@ -57,3 +57,37 @@ Three things were changed for it.
 - The write closes in on its mark, and the mark does not always pot: the jaws turn the ball away, it falls short, or the
   white goes in too. So an arm is added, *write, then fan*: the write for up to 5 flights, stopping if home pots, then the
   fan about its home. Its prediction (6): at 16 flights it is level with the fan or ahead in all six. The five predictions above stand as written.
+
+## What came out (`runs/aim-write/out.txt`)
+
+Pots in 100, by flights. "Fan" is the page's way; "both" is the write, then the fan about its home. The write has 5 at most there.
+
+| Shots | Guess | Fan at 3, 8, 16 | Write at 3, 8, 16 | Chord at 3, 8, 16 | Both at 3, 8, 16 |
+| --- | --- | --- | --- | --- | --- |
+| Cuts, empty table | 88 | 93, 97, 98 | 88, 87, 87 | 87, 87, 87 | 98, 99, 99 |
+| Banks, empty | 8 | 13, 29, 35 | 33, 35, 35 | 33, 35, 35 | 33, 38, 42 |
+| Combinations, empty | 74 | 82, 87, 88 | 78, 80, 80 | 81, 80, 80 | 85, 89, 92 |
+| Cuts, five balls more | 92 | 96, 99, 99 | 93, 94, 94 | 94, 94, 94 | 97, 97, 100 |
+| Banks, five more | 21 | 29, 44, 50 | 38, 50, 50 | 42, 50, 50 | 42, 60, 67 |
+| Combinations, five more | 72 | 79, 84, 89 | 72, 75, 75 | 75, 75, 75 | 82, 86, 90 |
+
+**By the rule set beforehand the write alone fails at the task**: at 16 flights on the empty table it pots fewer than the
+fan in cuts and in combinations, and as many in banks.
+
+1. *Missed.* The guess pots 88 cuts in 100, as said; the write 87, not 95.
+2. *Missed.* The guess pots 8 banks in 100 and the fan 29 at 8 flights, as said; the write 35, not 85.
+3. *Held.* The chord is level with the write or ahead at 5 flights, and within 2 of it at 12.
+4. *Held as worded, not for its reason.* With five balls more the write is behind the fan in cuts and combinations; so it is with none.
+5. *Missed.* With the hand's error of level 4 the write's banks are 20 in 100 against the fan's best of 17, 3 ahead and not
+   5, and its cuts are 74 against 76. With five balls more its banks are 37 against 24.
+6. *Held* (written after the trial, before the run). Both together are level with the fan or ahead in all six at 16 flights.
+
+**Why.** The write does what it is for: in the trial it came to its mark within a few parts in 100,000. But the mark is where
+the ball's way passes the middle of the pocket's mouth, and what is wanted is a pot. The two part where a jaw turns the ball
+away, where the ball falls short, and where the white goes in as well. The write tells where a thing is; what is wanted has to
+be that thing. Where the guess is far off, as for a bank, the write is worth most: 3 flights do what the fan needs 12 for.
+Where it is near, looking about it is better. Put together, 3 flights do for cuts what the fan does in 12 to 16.
+
+*Limits.* There are 48 banks a table, so a figure there is good to about 7 in 100 either way; one power and no spin; a shot was kept
+only where some aim near the guess pots it, which favours the guess and the fan. The chord uses how much was missed by,
+the write only which side, and here the amount saves a flight or two at most. Nothing in it says the write is new or better as a search.

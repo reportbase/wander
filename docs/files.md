@@ -1,3 +1,11 @@
+*`plans/aim-write.md`, `runs/aim-write/` (30 Dec 2026; Tom: "yes, try aiming by the write"): the first page's write put to
+finding the aim of a pool shot, each flight telling which side of the pocket the ball went, against the pages' own fan of
+aims and the classical chord rule.* By the rule set beforehand it fails alone: it comes to its mark, the middle of the
+pocket's mouth, and the mark is not always a pot (cuts 87 in 100 against the fan's 98, combinations 80 against 88, banks level at 35).
+The write for up to 5 flights and then the fan about its home is level or ahead in all six kinds tried (banks among other
+balls 67 against 50), an arm added after a trial and before the run. Three of the first five predictions missed. Engine work,
+and no evidence about the world; nothing in the engine or the games is changed.
+
 *`pool-engine.js`, the share and the nexus shot (30 Dec 2026; Tom, asking "is there a way to integrate more relation space
 ideas into the pool engine such as the Nexus", then "yes, add the share and the nexus shot").* Each contact keeps `share`, of
 the energy two balls close with, [along the line of centres, across it], a + b = 1 (`shareOf`): a readout, which no push
