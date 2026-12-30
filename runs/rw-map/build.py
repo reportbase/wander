@@ -16,15 +16,15 @@ import os
 import re
 import sys
 
-PAPER = "papers/reads-and-writes.md"
-MAP = "papers/reads-and-writes-map.md"
+PAPER = "papers/archive/rw-2026-12-30/reads-and-writes.md"
+MAP = "papers/archive/rw-2026-12-30/reads-and-writes-map.md"
 
 HEAD = re.compile(r"^(\*\*([^*]+?)\*\*|\*([^*]+?)\*)(?=[ .:(]|$)")
 RULING = re.compile(r"\bR(\d{3,4})\b")
 RUN = re.compile(r"`(runs/[^`]+)`")
 PLAN = re.compile(r"`(plans/[^`]+)`")
 PAGE = re.compile(r"`([a-z0-9-]+\.html)`")
-CLAIMS = "papers/reads-and-writes-claims.md"
+CLAIMS = "papers/archive/rw-2026-12-30/reads-and-writes-claims.md"
 SPN = "papers/serial-parallel-nowhere.md"
 KINDS = {"def", "premise", "exact", "argued", "classical", "measured", "reading", "limit", "open"}
 WHERE = re.compile(r'^(?:§(\w+)|(Opening|Closing|The model on one page)) "([^"]+)"$')

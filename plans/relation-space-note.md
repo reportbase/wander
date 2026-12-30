@@ -6,6 +6,8 @@
 
 *Then R1981 (30 Dec 2026): stating A = B as lengths births the unit circle and geometry; where A and B are in fact known, as in a drawn shape, geometry is exact.*
 
+*The papers are archived too (30 Dec 2026, Tom: "Archive the papers"), in `papers/archive/rw-2026-12-30/`; the rewrite starts from this note.*
+
 **This note governs the physics** (30 Dec 2026, Tom: "we should archive the rulings and revaluate them"; "I don't want
 to constantly fight them"; "Only our current note is good. If there is a conflict, the note is correct.") Where a
 ruling, a paper or a rules file conflicts with it, the note is correct. The rulings, R1979 to R1981 among them, are
