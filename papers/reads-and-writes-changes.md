@@ -3134,6 +3134,19 @@ state, no adapting and no calculating, the same every time; what differs comes f
 space it confirms; C1.13 follows. R1968's sort goes on on these terms: a read counted as an act stays, and only a read
 given the write's (a place kept, K, bits, telling) is changed.*
 
+*30 December 2026: fixes after a cold read (5/10) of R1968's §5 batch, on R1970's terms (Tom: "fix them"). Where "act"
+had been put for "read" for nothing, the write is now the subject: a write makes the largest no larger, and each write
+keeps one bit, or about a bit and a half. A dozen §5 sentences that still had a read keep, hold, leave or tell are said
+of what does: what is kept under a leaning answer; nothing kept, and no record; a further write; what the last write
+left; n writes; home an edge of the places laid about it; the places laid on the horizon's read; the records of two
+reads; the third write; the clause said in the read's terms. The places kept by writes with homes set beforehand tell,
+and the rest of that paragraph says writes, so C5.24 and its paragraph agree. §3's "so does" is mended, the median is
+each law's (C3.12 follows), and the K places laid on every read have the Cauchy no longer. The aggregate passages say a
+write's places, writes laid one inside another, the whole written in Kw slots, and the wrong slot about half the time
+with two to four parts (0.49 and 0.54, `runs/which-k/aggregate.txt`; it said "a third to a half with two to five"). In
+the physics paper run 5's filter has what it keeps cut to K slots and the read presents the density. "Where the browse
+goes" in §5 is "where the cycle goes"; §15's browse is left for its own batch. No ruling is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
