@@ -46,3 +46,14 @@ and how often does it with the hand's error of levels 3, 4 and 5 (0.8°, 0.4°, 
    since it ends in the middle of the aims that pot and the fan at their edge.
 
 *It fails at the task* if at 16 flights on the empty table it pots fewer than the fan in two kinds of the three.
+
+## Seen in a trial, before the full run
+
+Some 50 shots a run were flown first to see that the script was right, and they are not in the full run, which has draws of its own.
+Three things were changed for it.
+
+- For a bank the side was told by the ball's way just after the cushion, which curves. It is told where the ball passes nearest the pocket.
+- The counts are 200 cuts, 48 banks and 200 combinations on each table, banks being slow to find, and the scan that keeps a shot goes by 0.002.
+- The write closes in on its mark, and the mark does not always pot: the jaws turn the ball away, it falls short, or the
+  white goes in too. So an arm is added, *write, then fan*: the write for up to 5 flights, stopping if home pots, then the
+  fan about its home. Its prediction (6): at 16 flights it is level with the fan or ahead in all six. The five predictions above stand as written.
