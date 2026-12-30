@@ -7,6 +7,7 @@ engine has it, with its loss and grip, 0.875 to 1 there. Classical mechanics; th
 `nexus` (`NEXUS`, `evenShot`): the share across between 2/5 and 3/5 and both balls stopped alike to a fifth, off no cushion.
 The stops alone would not do, since a white that rolls stops level with the 1 near 0.3 across. About 2° of aim solves it
 by the reference shot's tip and pace. The scale test holds for all 16. In games with it.
+In `papers/pool-engine.md` §3 since the same day (Tom: "yes, add it to section 3").
 
 *`plans/two-kept.md`, `runs/two-kept/` (30 Dec 2026; Tom: "yes, check his rule in our cycle").* Jayant's width, from the
 place kept and the old width apart, against home's last step, in the cycle on made streams: 0.35 of a bit a read cheaper for a
