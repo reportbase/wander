@@ -15,28 +15,25 @@ Claude's errors marked, and an R number cited there is archived history, not aut
 bullet's head marks its first point as Tom's; the rest of a bullet is Claude's unless quoted.
 
 1. **Relation space** is a and b and every way they stand; it adds nothing to them. "A and B have scale, a and b don't"
-   (Tom).
-2. **Anchored.** One of a counts as one of b, and A = B is true: "in a relation space, A and B are in fact anchored, so
-   the do have the same size"; "if A != B, than there is no relation space." (Tom). A and B are there, in the background;
-   the single vantage has a and b only and does not consider them (Tom, "A and B are not in the shv vocabulary at all,
-   only a and b").
-3. **Not assigned: the nexus.** With A = B true but not assigned, there is one preferred position, a = b, the nexus,
-   preferred because it is the one position where a = b (Tom). Without knowing A and B, how a stands to b is said by
-   their relation alone, with no division needed (Tom). The nexus is the median: half the read's capacity on the a side
-   of it, half on the b side (Tom).
-4. **Assigned: equal at 1, no scale.** "assigning A=B does not give scale. it just says they are equal at 1." (Tom).
-   Assigned, there is no preferred position (Tom): every direction is like every other. Stating A = B births the unit
-   circle and geometry (Tom, "stating A=B births the unit circle and geometry").
-5. **Scaled.** After A = B, geometry "must inject a scale" (Tom); "with a drawn shape, you get scale for free" (Tom);
-   where A and B are in fact known, "it works wonderfully" (Tom). Otherwise the scale is assumed, and a wrong one costs
-   (Claude's reading).
-6. **Not yet defined here**: home and the horizon (Tom: "we have not defined home or horizon yet"; the places b = 0 and
-   a = 0 are there, unnamed); the read and the write; K and the read's capacity; the thumb, the paint, the vantages, the
-   bridge, physical space. The working below uses some of them in their archived senses, which are not in force.
-7. **Claude's readings, not ruled**: the swap of a and b carries one side of the nexus to the other, which is why the
-   halves are equal; the first thing a read settles is which side of the nexus it is on, one bit at K = 2; with K places,
-   K/2 on each side for even K, the nexus inside the middle place for odd K; the write strips a scale where geometry
-   injects one; the parallax runs as the measured cost of a wrong scale.
+(Tom). 2. **Anchored.** One of a counts as one of b, and A = B is true: "in a relation space, A and B are in fact
+anchored, so the do have the same size"; "if A != B, than there is no relation space." (Tom). A and B are there, in the
+background; the single vantage has a and b only and does not consider them (Tom, "A and B are not in the shv vocabulary
+at all, only a and b"). 3. **Not assigned: the nexus.** With A = B true but not assigned, there is one preferred
+position, a = b, the nexus, preferred because it is the one position where a = b (Tom). Without knowing A and B, how a
+stands to b is said by their relation alone, with no division needed (Tom). The nexus is the median: half the read's
+capacity on the a side of it, half on the b side (Tom). 4. **Assigned: equal at 1, no scale.** "assigning A=B does not
+give scale. it just says they are equal at 1." (Tom). Assigned, there is no preferred position (Tom): every direction is
+like every other. "if you define A=B, there is no home Nexus or horizon." (Tom). Stating A = B births the unit circle
+and geometry (Tom, "stating A=B births the unit circle and geometry"). 5. **Scaled.** After A = B, geometry "must inject
+a scale" (Tom); "with a drawn shape, you get scale for free" (Tom); where A and B are in fact known, "it works
+wonderfully" (Tom). Otherwise the scale is assumed, and a wrong one costs (Claude's reading). 6. **Not yet defined
+here**: home and the horizon (Tom: "we have not defined home or horizon yet"; the places b = 0 and a = 0 are there,
+unnamed, and, like the nexus, belong to the relation space with A = B not assigned); the read and the write; K and the
+read's capacity; the thumb, the paint, the vantages, the bridge, physical space. The working below uses some of them in
+their archived senses, which are not in force. 7. **Claude's readings, not ruled**: the swap of a and b carries one side
+of the nexus to the other, which is why the halves are equal; the first thing a read settles is which side of the nexus
+it is on, one bit at K = 2; with K places, K/2 on each side for even K, the nexus inside the middle place for odd K; the
+write strips a scale where geometry injects one; the parallax runs as the measured cost of a wrong scale.
 
 30 December 2026. Worked out with Tom after R1977 and R1978, and saved at his word ("create a note to save these").
 Tom's words are quoted; the rest is Claude's working, marked so where it is a reading.
@@ -295,6 +292,18 @@ if Tom meant gravity.) Claude's working:
 - **The first division** (Claude's reading). The first thing any read settles is which side of the nexus it is on; at
   K = 2 that is the whole read, one bit, and each finer read splits each half again. So the nexus is the first division
   of the capacity, and it needs only the comparison of a with b, never their sizes.
+
+## Defined A = B: no home, no nexus, no horizon
+
+Tom: "if you define A=B, there is no home Nexus or horizon." Claude's working:
+
+- **Assigned, nothing marked** (Tom). On the circle every direction is like every other, so nothing is marked: no home,
+  no nexus, no horizon. Any position can be carried to any other.
+- **Not assigned, three marked places** (Claude's reading). With A = B true and not stated, the relation space has its
+  two ends, where b = 0 and where a = 0, and the nexus, a = b, between them, the median.
+- **What it settles** (Claude's reading). Home and the horizon are not geometry's, drawn on a circle and found again:
+  they are what the relation space has when A = B is not assigned, as the nexus is, and they are to be defined there.
+  The names wait for Tom.
 
 ## Open
 
