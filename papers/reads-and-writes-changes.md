@@ -3230,6 +3230,19 @@ read" (R1706, R1730). Put to Tom: the §5a heading "Where relation space and the
 space, R1755's "the read forces a thumb", the heading "One pair, two uses", "N is never read, only K", and whether
 R1939's meeting at the thumb's value and R1972's at the read–write pair are one.*
 
+*30 December 2026: the re-read against R1970–R1974, part three: §6 to the Closing, 106 changes. §6 to §14: the K places,
+slots and edges are the write's; what the read presents has rates, ignorances and [0 : 1]; kept places tell; a vantage's
+reads are taken in turn, each an act with its write, and its many reads at once are lines in the mathematics, not acts;
+"sweep" gone from our prose; the pool engine's reads before contact said as not sorting as the cycle does. §15 to the
+Closing: bits and digits a read held are what its write keeps; "browse" in our prose is the cycle or home; the cull is
+no longer called the interface, the two meeting at the read–write pair, imperfectly (R1974); §15b's byte is eight
+read–write pairs; §16's statistical method is "the read's route", since a read computes nothing; the Closing says read
+and write are words for one interface, and that the papers work out how the discrete and the continuous meet, not what
+either is (R1973). Put to Tom: headings that are anchors ("The browse, run on a page", "Where the browse goes is the
+stream's", "What a later read sorts", "Where the read wins, measured, and only there", "The sign no read sees", "What
+the read alone holds"), the world-of-cycles hypothesis's wording (R1966), reads of a pull, R1765's nexus where relation
+space and the world meet, and the page title "K, the capacity to read".*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
