@@ -2990,6 +2990,11 @@ paper's §1.1 say "which of them is a". In the physics paper TBT's nine leaves �
 is carried through §9.6 and §13.3: a word of reads keeps, this working stops and is chained, a write lays the cells, and
 the read presents the step, the gradient and the median.*
 
+*30 December 2026: a passage in §5 after "The two ways to K are one", "The step lays the places", with claim C5.96
+(R1967; Tom, of the wording offered: "yes, record the ruling and add it to section 5"). Home's last step, taken as a
+relation from each edge to the next, lays the next read's places, and K is how many that takes. No other passage, no
+premise and no number is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

@@ -1,6 +1,6 @@
 # The step again: how the places can be laid without knowing the Cauchy
 
-30 December 2026 (Tom: "yes, go back to the paper"). A note, not a ruling. Nothing in the paper is changed by it.
+30 December 2026 (Tom: "yes, go back to the paper"). Ruled the same day (R1967, below).
 
 ## The gap
 
@@ -53,3 +53,8 @@ laying the places by the step itself was not looked up.
 was, until what lies across is reached, and K is how many that takes. So the write needs no Cauchy, no total and no count.
 The places come out alike by the Cauchy, all but the last, which is short unless the step goes a whole number of times.*
 Refines R1958 and R1871.
+
+## Ruled
+
+R1967, 30 December 2026 (Tom, of the wording offered: "yes, record the ruling and add it to section 5"): the wording
+above, in §5 as "The step lays the places", claim C5.96.

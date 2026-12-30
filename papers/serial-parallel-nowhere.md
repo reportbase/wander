@@ -10645,6 +10645,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1967** (30 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to section 5"). **The places
+  of the next read are laid by home's last step: each edge stands to the one before as home stands to where it was,
+  until what lies across is reached, and K is how many that takes. So the write needs no Cauchy, no total and no count.
+  The places come out alike by the Cauchy, all but the last, which is short unless the step goes a whole number of
+  times.** It answers how what does not know the Cauchy (R1958) can lay places that are alike by it. The K is R1871's
+  first count at every step (exact), and the third clause is kept. Put in: that the step is taken as a relation, not a
+  length (R1873), and that the next read is of what was kept (R1900). No premise is saved and no number is new (R1698).
+  Refines R1958 and R1871. Not searched for. `runs/step-again/check.py`, `plans/step-again.md`; §5, C5.96.
 - **R1966** (29 Dec 2026; Tom, of the wording offered: "Record the ruling"). **Motion under a pull can be stepped
   as a read and a write in turn, but its write adds an amount and keeps no place of the K. So it is not the
   read–write cycle, and its steps are put in.** Found reading the physics paper's §6.4 cold. R1318 had gravity as

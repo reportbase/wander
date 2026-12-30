@@ -134,7 +134,8 @@ Each was looked for and is kept as a limit, not closed.
   does not already tie and whose tie hangs on no criterion (R1805); any K works and nothing in a relation is a size
   (R1803). A read's K is the first count at which the fisheye next to home is below the paint's threshold, past which
   discrete or continuous makes no difference in the paint, and the threshold is physical space's (R1876, on R1870); in a
-  cycle home's last step sets it (R1871). That K must be found, for a read's places to pass for continuous, follows from
+  cycle home's last step sets it (R1871)
+  and can lay the places, the last of them short (R1967). That K must be found, for a read's places to pass for continuous, follows from
   the stage (R1875), and how it is found is the paint's (R1874). How strong the squeeze is on a line is only the scale,
   and what it may be in the world is open (R1873).
 - Where two numbers tell how two things stand, as with quantum mechanics' amplitudes, the whole of it is not a
