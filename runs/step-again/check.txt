@@ -1,0 +1,20 @@
+1. 3000 steps of whole numbers: times until it reaches across = the first count whose places are no wider than the step, wrong 0; it lands just on it in 4
+   steps up to 40 by 40 that land just on it, as slopes: [Fraction(1, 1)]
+2. a thing that holds still, 2000 starts, 14 reads: always within the step, and every step after the second just half the last (exact): 2000
+   by K alike places, the first count, the same halving in 2000 of 2000
+3. a thing that moves, 200,000 reads (computed): off just before a read, root mean square in the moves' own; bits, the mean of log2 K; reads that keep the short place
+   a bell          move 0.01: K alike off 1.050 bits 7.10  |  step again off 1.053 bits 7.09 short 0.0000
+   a bell          move  0.1: K alike off 1.042 bits 3.83  |  step again off 1.051 bits 3.77 short 0.0000
+   a bell          move  0.3: K alike off 1.029 bits 2.37  |  step again off 1.049 bits 2.19 short 0.0112
+   mostly resting  move 0.01: K alike off 1.135 bits 24.59  |  step again off 1.141 bits 24.37 short 0.0082
+   mostly resting  move  0.1: K alike off 1.044 bits 21.04  |  step again off 1.089 bits 21.27 short 0.0086
+   mostly resting  move  0.3: K alike off 0.454 bits 20.59  |  step again off 0.489 bits 20.45 short 0.0094
+   to and fro      move 0.01: K alike off 0.949 bits 7.11  |  step again off 0.967 bits 7.06 short 0.0000
+   to and fro      move  0.1: K alike off 0.917 bits 3.82  |  step again off 0.967 bits 3.74 short 0.0000
+   to and fro      move  0.3: K alike off 1.080 bits 1.92  |  step again off 0.967 bits 2.16 short 0.0000
+   evenly on       move 0.01: K alike off 1.060 bits 6.74  |  step again off 1.044 bits 6.74 short 0.0000
+   evenly on       move  0.1: K alike off 1.099 bits 3.47  |  step again off 1.045 bits 3.42 short 0.0000
+   evenly on       move  0.3: K alike off 1.144 bits 2.02  |  step again off 1.045 bits 1.83 short 0.0000
+4. step 1: as a relation it is across after 2; as a length after 1000 it is at 1000 thumbs, never across
+4. step 1/2: as a relation it is across after 4; as a length after 1000 it is at 500 thumbs, never across
+4. step 1/10: as a relation it is across after 16; as a length after 1000 it is at 100 thumbs, never across
