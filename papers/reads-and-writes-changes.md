@@ -3115,6 +3115,18 @@ write's in this paper's terms, with the read the density (physics §9.4). C4.51 
 "not sorting cleanly" were wrong as labels: "bits a read" and "how often it is read" sort as physical space's, a count
 of acts and a rate, and stay as worded; "counted in" stays as R1757 words it. No ruling is made.*
 
+*30 December 2026: R1968's sort, §5 (Tom: "go on"), every sentence that names a read searched in full, about 170, and
+each changed one checked in place. Under the section's own gloss a read in §5 is the act done from physical space, so
+"before a read", "at each read" and "bits a read" stay: they count acts, physical space's. Twenty-six change: the
+gloss's read presents only the density; places kept at a read, not reads, tell bits (R1872); a write lays the next
+places, two at the fewest, brings log₂(2/f) of a bit, takes home to a middle and keeps the side; an act, not a read,
+makes nothing larger and knocks the thing; writes with homes set beforehand lay 2Kj edges (C5.24 follows); the edge at K
+= 2 and the last place are laid on the read; a read is taken from home; the next read is of a stream; places w wide miss
+w²/12. "A fine read" (R1818), "a leaning read" (R1914), "a read's orientation" (R1897) and the route "read at K = 2,
+log₂ K times" (R1821) stay as their rulings word them. "Where the browse goes" in the cycle page's passage is now "where
+the cycle goes" (R1953); the §15 heading "Where the browse goes is the stream's" and C5.75 still say browse. No ruling
+is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
