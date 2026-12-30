@@ -3178,6 +3178,14 @@ the write between two reads, and nothing else is kept between them; a write at K
 write. §10's ring: each act of a vantage is one of them. §2's turn comes out with the K places laid on every read, at
 any one K. C1.13 says the alternation.*
 
+*30 December 2026: R1972 ruled (Tom: "rule and record. the key point is that the discrete interfaces with the
+continuous. reads and writes are just discripitve words for that interface."). A read and its write come as a pair,
+neither had without the other, told apart because they are computationally very different: the read computes nothing,
+the write has every computation. They are descriptive words for one interface, where the discrete meets the continuous.
+It refines R1971: the interface is the pair, and the first read comes with its write, so the first pair is where the
+alternation starts and needs no flag. Said in §1 after R1971's sentence; C1.13, the R1687 rule lines and R1971's rule
+line follow. Left open: whether a pull's reads have their write, its stepped write keeping no place (R1966).*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
