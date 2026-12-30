@@ -20,8 +20,10 @@ write strips out its own scale, which stays the write's, in physical space (R197
 the whole shape at once. It gives h and v sizes and declares that the 1 is a length, which is written V = H (R1766): V =
 H itself is required by anchoring, and what is declared is the 1 as a length, a scale injected, free in a drawn shape
 and a guess in measurement (R1979). The single vantage has a and b only; A and B exist, in physical space, in the
-background, and to it are neither known nor knowable, and not considered (R1980). So an angle, a trigonometric function
-or a carried mean here is the DHV speaking, and what is worked from a read alone is rational in the slope s = v/h.*
+background, and to it are neither known nor knowable, and not considered (R1980). Stating A = B as lengths births the
+unit circle, a² + b² = 1, and geometry with it; where A and B are in fact known, as in a drawn shape, geometry is exact
+(R1981). So an angle, a trigonometric function or a carried mean here is the DHV speaking, and what is worked from a
+read alone is rational in the slope s = v/h.*
 
 *How it is kept. A tag such as R1530 is a ruling, given with Tom's words in `papers/serial-parallel-nowhere.md` (SPN).
 Three capital letters, such as FWD, name a run: its plan is `plans/fwd-plan.md` and its scripts and results are in

@@ -3335,6 +3335,11 @@ exist, in physical space, in the background, what the paint comes from, neither 
 and not considered; the dual vantage considers them, injecting their scale. Tom's "driving" is said as "what the paint
 comes from" (R1979, R1809). Said in §1 after R1979 and in the physics front note.*
 
+*30 December 2026: R1981 recorded (Tom: "rule and record"). Stating A = B as lengths births the unit circle, a² + b² =
+1, and with it π, angle, length and area: geometry; without it only a and b on the chord, a + b = 1. Where A and B are
+in fact known, as in a drawn shape, geometry is exact; where not, as good as the stated size. Said in §1 after R1980 and
+in the physics front note.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
