@@ -358,6 +358,23 @@ hand might slip. In nine-ball six shots chosen by the share, flown beside the tw
 shots ahead is little helped by a better first guess. Where one shot is given and the flights are few, the
 share helps with no cushion met, and the write with a look about its home.
 
+**It helps a person.** Trick shots and six pool games in the games repo now ask the player where the white is to stop. The aim
+is the player's and stays. The share weighs 480 powers and heights with no flight, the nearest is flown and mended by its
+miss up to four times, and then the best is searched about, 60 flights at most. In a pool game what a strike is worth is
+asked of the game's own rules, run on a copy: one that loses the game is never taken, one that keeps the turn is
+preferred. Each place was the end of a shot drawn by chance, so the white could be sent there:
+
+| Tables | Places | Within one ball's width | Within two |
+| --- | --- | --- | --- |
+| Made up, one to four balls to hit | 185 | 162 | 179 |
+| The same, no cushion or second ball met | 47 | 46 | 47 |
+| Six pool games, part way through | 240 | 218 | 234 |
+
+Of 211 places drawn anywhere on the made-up tables, many of them out of reach for that aim, it came within one width of 110 and two of 154.
+It took about 38 flights a place and less than a tenth of a second on the machine it was measured on. In the pool games the strike found kept the turn 106 times
+of 240, where the chance shots that gave the places kept it 69. This is the finder's own count, in the engine's own flights: how
+far a hand's error spoils it was not measured, nor whether it helps a person win.
+
 ## 12. What is put in
 
 - **Laws:** Newton's push with a part lost; a cloth whose grip does not hang on the slip's speed; Han's cushion;
@@ -382,7 +399,7 @@ share helps with no cushion met, and the write with a look about its home.
 
 `pool-engine.js` is the source; the games page carries it word for word. The runs: ENG, PEX, EVT, PEB, PSV, MPD and RLE,
 each `plans/<code>-plan.md` and `runs/<code>/`. §11's are `plans/aim-write.md`
-and `plans/place-white.md`, and the games' own trials are in the games repo's `docs/tables.md`. *Reads and Writes* §14 has the engine's place in that paper.
+and `plans/place-white.md`, and the games' own trials and the player's aid are in the games repo's `docs/tables.md`. *Reads and Writes* §14 has the engine's place in that paper.
 
 ## References
 
