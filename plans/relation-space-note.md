@@ -187,6 +187,30 @@ and you often do, such as a drawn shape." Claude's working:
   anchoring is given; knowing the anchors' size is given (a drawing) or assumed (most measurement), the assuming the dual
   vantage's cost; and the write strips that size either way (R1976).
 
+## Geometry's two steps: anchor, then inject a scale
+
+Tom: "so look at what geometry must do, after declaring A =B, they must inject a scale."; then "with a drawn shape, you
+get scale for free". Claude's working:
+
+- **Two steps, only the second costs.** First, anchor: A = B, which a relation space requires (above), so it is true and
+  costs nothing; it says only that one of a counts as one of b. Second, inject a scale: how big that 1 is, so that there
+  are lengths. That is the declaration, and the cost is there, not in A = B. R1766 has it: "What the dual vantage
+  declares is that the 1 is a length, a size A, and its amounts, total, mean, circle and π come from that." What geometry
+  measures follows the injection, not the anchoring. This sharpens "the cost is assuming A and B known" above: the
+  anchoring is always given, and the cost is the injected scale.
+- **With a drawn shape the scale is free** (Tom). The drawer injects it, so it is known exactly: nothing guessed, nothing
+  lost. That is why geometry is exact on paper: both its steps are free there, A = B because anchoring requires it and
+  the scale because the drawing gives it.
+- **Free inside the drawing only** (Claude's reading). Once the drawing stands for the world, a map, a plan, a model,
+  carrying its scale across takes a bridge, a scale bar, and a wrong bridge costs the factor again (R1613). Geometry
+  pays nothing until it measures what it did not draw. In measurement the injected scale is a prior, a quoted σ, a
+  declared distance, and the parallax runs above measured what a wrong one costs.
+- **The write does the reverse** (Claude's reading). Geometry injects a scale into relation space to get amounts; the
+  write strips its scale to meet the continuous (R1976). At the interface the scale is taken out, in geometry one is put
+  in; the relation space is the same either way, and the scale is never part of it.
+- **Where each vantage works** (Claude's reading): the dual vantage is exact wherever the scale is drawn; the single
+  vantage needs none, so it holds where the scale would have to be guessed.
+
 ## Open
 
 - Whether to rule the draft (R1979 was free on 30 Dec 2026; check again before taking it).
