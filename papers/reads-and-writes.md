@@ -14,8 +14,10 @@ evaluate and iterate on it."; 23 December 2026).
   how they meet, worked out as a geometry (the Cauchy as the density the write's K places are laid on, log₂ K bits a
   write, the loss of K places, home's step, the handover, the nexus), from classical pieces (quantization noise,
   Shannon's bits, bisection, adaptive quantization), the assembly its own. It explains how the two meet, not what either
-  is (R1973). So it is evaluated by four questions: do its checks reproduce; is each classical claim the classical
-  result; is each claim of the kind it says; and was what it calls "not found" said before.
+  is (R1973). They interlock, imperfectly: neither can be said in the other's terms, and the imperfection is the
+  quantization loss, never zero at any K (R1974). So it is evaluated by four questions: do its checks reproduce; is each
+  classical claim the classical result; is each claim of the kind it says; and was what it calls "not found" said
+  before.
 - **What it is for.** Groundwork for a new theory (Tom: "we could find new numbers, no problem, but we are laying the
   ground work for a new theory"; 24 December 2026, R1816). It sets out the terms, what is put in, what follows from each
   and where it stops. The theory itself is not claimed: as stated the paper predicts nothing of its own (Opening, "Where
@@ -377,15 +379,17 @@ never come in a row, nor two writes; the read is a discrete act presenting the c
 lays the discrete, K places with one kept (R1971). The key point is that the discrete interfaces with the continuous:
 "read" and "write" are descriptive words for that interface, a pair, neither had without the other, told apart because
 they are computationally very different, the read computing nothing and what is computed being physical space's, the
-write's among it (R1972). One number stands between them, the thumb's value: relation times it is length. The step
-rules, the handover and the two shares need no other length, and m alone is a second, from the thing. So the relation of
-two anchored relations can be known without their size, and a size never without a relation, a measured length being a
-relation to a standard. The knowing is physical space's, us included, never the read's. That is relation space's one
-power. The ring and the circle are part of the full picture and stay in it; they are not needed to understand K. That
-physical space gives K says whose it is, and not that it sets it. What it comes out of is open: the noise hypothesis for
-it failed as worded and is retired; on the one model tried, whose count is handed, the classical width rule accounts for
-the result (§4, "The noise hypothesis, retired"; R1958, R1945). Every piece is classical or on record, and the
-arrangement is the series'.
+write's among it (R1972). The two interlock, imperfectly: the discrete cannot be said in the continuous's terms, nor the
+continuous in the discrete's, and the imperfection is the quantization loss, 1 − sinc²(π/2K), never zero at any K
+(R1974). One number stands between them, the thumb's value: relation times it is length. The step rules, the handover
+and the two shares need no other length, and m alone is a second, from the thing. So the relation of two anchored
+relations can be known without their size, and a size never without a relation, a measured length being a relation to a
+standard. The knowing is physical space's, us included, never the read's. That is relation space's one power. The ring
+and the circle are part of the full picture and stay in it; they are not needed to understand K. That physical space
+gives K says whose it is, and not that it sets it. What it comes out of is open: the noise hypothesis for it failed as
+worded and is retired; on the one model tried, whose count is handed, the classical width rule accounts for the result
+(§4, "The noise hypothesis, retired"; R1958, R1945). Every piece is classical or on record, and the arrangement is the
+series'.
 
 *Every anchored pair, one relation space* (R1959). The relation space is all the ways a and b stand to each other such
 that a + b = 1. It is the same for every anchored pair, whatever a and b are (§1, "One relation space, and prior to
