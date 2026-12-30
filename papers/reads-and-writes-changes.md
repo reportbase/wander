@@ -3278,6 +3278,21 @@ slot), and §8.2's slopes (2s/(1 + s²) and (1 − s²)/(1 + s²)); the physics 
 results, a held relation or a write that sets the next read. Claims C4.52, C7.14, C5.74 and C5.75 follow their sections.
 The first page keeps its words, among them "the next read's places".*
 
+*30 December 2026: a full sweep after a third cold read (7/10) of the R1970–R1974 revision (Tom: "full sweep"). Both
+papers were searched by pattern ("the read's …", "a read has, holds, keeps, gives …", "write keeps", "pair") outside the
+first page, 132 hits sorted as fix, ruled or Tom's. Fixed: the physics paper's parallax runs say "the interval by the
+read's route", defined once as the single vantage's working, as §16 of *Reads and Writes* already does, in text and
+tables, and its table column and terms are the single vantage's; the Bell test's share is the share of what the read
+presents, in both papers; AUG's and CRS's information is what a read–write pair or a word's kept places tell, not what a
+write keeps (a write keeps log₂ K bits); two swaps of the earlier fixes are undone the right way, "no kept place tells
+it" at the nexus of three and Ivanovic's discrimination that "gives no answer"; the physics CRC sentence parts the
+write's sum from the median; R1974 is no longer cited for the DHV's declared continuum, where no K is in play; R1620's
+"nothing laid out beforehand" put back; "pair" in QND, ERA and physics §1 said so it cannot be misread; physical space
+said in *Reads and Writes* §1, as in physics, to be the only place there is (R1970); two slips mended. Claims C3.24,
+C5.43 and C5a.11 follow their sections. Left: §2's wordings under its license ("a read has its K places … is said as the
+first page says it"), which Tom may narrow; ruled headings and terms; "the read's heat", "ring", "pair" (a and b),
+"direction" and "Cauchy", which name what the read presents; negatives such as "no read has a total".*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

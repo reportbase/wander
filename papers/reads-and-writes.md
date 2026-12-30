@@ -365,31 +365,32 @@ by physical space, and their ratio returns a and b (R1961; "π, the sum of the w
 physical space, but it has one critical super power, you can know the relation of two anchored relations without knowing
 their size."). Relation space is how a and b stand. A read of it presents the Cauchy density in thumbs, home to the
 horizon, the thumb 1, with no backside and no concept of anything (R1955), and it has no size, no whole, no logic and no
-options. Physical space, which is physics named to stand against relation space (R1939), gives the rest: the two things
-and their sizes, the size of the whole they share (R1959), which of them is a, the thumb's value, K, and the write with
-its strategies and its history, and every computation, the write's among it (R1801, R1972). The whole comes with the two
-things, so it is not fixed from outside in the sense of the test above. The read is in relations and the write in
-lengths. Things are sorted so, the read relation space's and the write physical space's, as far as they will go; the
-world may not be so cleanly split, and where a thing does not sort cleanly that is said, not forced (R1968). Only
-physical space exists: relation space is no second place but pure mathematics, the mathematics of how physical space is
-experienced. A read is done in physical space, an act, and presents that mathematics; it has no state, does not adapt,
-iterate or calculate, and does the same thing every time, what differs from one act to the next coming from physical
-space, from where it is done and what the write lays (R1970). Reads and writes alternate, each a discrete act preceded
-by one of the other kind, so two reads never come in a row, nor two writes; the read is a discrete act presenting the
-continuous density, on which the write lays the discrete, K places with one kept (R1971). The key point is that the
-discrete interfaces with the continuous: "read" and "write" are descriptive words for that interface, a read–write pair,
-neither had without the other, told apart because they are computationally very different, the read computing nothing
-and what is computed being physical space's, the write's among it (R1972). The discrete and the continuous interlock,
-imperfectly: the discrete cannot be said in the continuous's terms, nor the continuous in the discrete's, and the
-imperfection is the quantization loss, 1 − sinc²(π/2K), never zero at any K (R1974). One number stands between relation
-space and physical space, the thumb's value: relation times it is length. The step rules, the handover and the two
-shares need no other length, and m alone is a second, from the thing. So the relation of two anchored relations can be
-known without their size, and a size never without a relation, a measured length being a relation to a standard. The
-knowing is physical space's, us included, never the read's. That is relation space's one power. The ring and the circle
-are part of the full picture and stay in it; they are not needed to understand K. That physical space gives K says whose
-it is, and not that it sets it. What it comes out of is open: the noise hypothesis for it failed as worded and is
-retired; on the one model tried, whose count is handed, the classical width rule accounts for the result (§4, "The noise
-hypothesis, retired"; R1958, R1945). Every piece is classical or on record, and the arrangement is the series'.
+options. Physical space, which is physics named to stand against relation space (R1939) and the only place there is
+(R1970), gives the rest: the two things and their sizes, the size of the whole they share (R1959), which of them is a,
+the thumb's value, K, and the write with its strategies and its history, and every computation, the write's among it
+(R1801, R1972). The whole comes with the two things, so it is not fixed from outside in the sense of the test above. The
+read is in relations and the write in lengths. Things are sorted so, the read relation space's and the write physical
+space's, as far as they will go; the world may not be so cleanly split, and where a thing does not sort cleanly that is
+said, not forced (R1968). Only physical space exists: relation space is no second place but pure mathematics, the
+mathematics of how physical space is experienced. A read is done in physical space, an act, and presents that
+mathematics; it has no state, does not adapt, iterate or calculate, and does the same thing every time, what differs
+from one act to the next coming from physical space, from where it is done and what the write lays (R1970). Reads and
+writes alternate, each a discrete act preceded by one of the other kind, so two reads never come in a row, nor two
+writes; the read is a discrete act presenting the continuous density, on which the write lays the discrete, K places
+with one kept (R1971). The key point is that the discrete interfaces with the continuous: "read" and "write" are
+descriptive words for that interface, a read–write pair, neither had without the other, told apart because they are
+computationally very different, the read computing nothing and what is computed being physical space's, the write's
+among it (R1972). The discrete and the continuous interlock, imperfectly: the discrete cannot be said in the
+continuous's terms, nor the continuous in the discrete's, and the imperfection is the quantization loss, 1 −
+sinc²(π/2K), never zero at any K (R1974). One number stands between relation space and physical space, the thumb's
+value: relation times it is length. The step rules, the handover and the two shares need no other length, and m alone is
+a second, from the thing. So the relation of two anchored relations can be known without their size, and a size never
+without a relation, a measured length being a relation to a standard. The knowing is physical space's, us included,
+never the read's. That is relation space's one power. The ring and the circle are part of the full picture and stay in
+it; they are not needed to understand K. That physical space gives K says whose it is, and not that it sets it. What it
+comes out of is open: the noise hypothesis for it failed as worded and is retired; on the one model tried, whose count
+is handed, the classical width rule accounts for the result (§4, "The noise hypothesis, retired"; R1958, R1945). Every
+piece is classical or on record, and the arrangement is the series'.
 
 *Every anchored pair, one relation space* (R1959). The relation space is all the ways a and b stand to each other such
 that a + b = 1. It is the same for every anchored pair, whatever a and b are (§1, "One relation space, and prior to
@@ -1758,9 +1759,9 @@ three (an octant, 4π/8), π²/8 for four, π²/12 for five.
 it, the slope toward each member is (3/√2)·(share − ⅓), three in all, so to compare three things is to read their
 shares. But nothing single lies across from a member. The read from a that goes through a = b = c has the nexus of b and
 c for its horizon, and a = b = c is 0.608 of the way there by weight. It is an edge of no write's places from a member,
-at any K, so no write keeps a bit at it. A read meets three members pair by pair, each pair at a nexus of its own, and
-three writes at K = 2, one on each pair's read, leave six answers and not eight, one for each order of a, b and c. With
-n members the place where all are equal is at a slope of √(n − 1) from a member. That is half way for two and two thirds
+at any K, so no kept place tells it. A read meets three members pair by pair, each pair at a nexus of its own, and three
+writes at K = 2, one on each pair's read, leave six answers and not eight, one for each order of a, b and c. With n
+members the place where all are equal is at a slope of √(n − 1) from a member. That is half way for two and two thirds
 of the way for four, an edge at K = 3, and for any other n it is an edge at no K (Niven). A balance can tell three at
 once (§5a, "A plate for three"). Exact (`runs/nexus-facts/check.py`).
 
@@ -2386,8 +2387,8 @@ Near an edge the look's slots run through the join. Laid flat on the line ahead,
 turn from straight ahead, which is the games toolbar's layout: on a strip 2.4 radii either way 2 of 2, 2 of 4, 6 of 8,
 12 of 16, 24 of 32 and 48 of 64 slots fall. So on the page the whole takes two looks. The factor of two is the drawing's
 choice, the inner hemisphere holding the whole in a half turn and the turn needing a whole one. Two looks back to back,
-as drawn, have 2K equal slots over the whole, as many as one write of 2K slots, so a look drawn at K is half of a write
-of 2K and as fine as that write is.
+as drawn, show the 2K equal slots that one write of 2K lays over the whole, so a look drawn at K is half of a write of
+2K and as fine as that write is.
 
 ## 4. Things are writes
 
@@ -2703,10 +2704,10 @@ is no nexus that the rest is laid about. That is why it needs N and π and the C
 beforehand has to be built whole. One item more in the list, and every turn but the first has to be given out again.
 
 *Told afresh* is said of how everything stands from home, at each read, and home can be anywhere, with no steps between
-homes. The relation space is not made or changed by it: it is every way a and b stand, given whole (R1643). Between a
-read and the next there is only the first one's write (R1620, R1971). And classical arithmetic gets the same ratios from
-a table of turns by taking one from another, so this is a difference in what is needed and what is kept, and not in a
-number (`runs/rebuilt/check.py`).
+homes. The relation space is not made or changed by it: it is every way a and b stand, given whole (R1643). Between
+reads nothing is laid out beforehand: there is only the one write between them (R1620, R1971). And classical arithmetic
+gets the same ratios from a table of turns by taking one from another, so this is a difference in what is needed and
+what is kept, and not in a number (`runs/rebuilt/check.py`).
 
 *The buttons' heights* (R1941; Tom: "to be accurate, the toolbar buttons would need to vary in height not width. but we
 clip the buttons height to equal it's width, but this is just a physical space concern."). The boxes laid on the read
@@ -5980,10 +5981,10 @@ against contrasts 0.69 and 0.56 (WVP; Aspden, Padgett and Spalding 2016), on neu
 a of 0.05 and up, the three weakest foils (a under 0.005) falling off it, which killed the prediction for the foils
 (DUO).
 
-A Bell test: the read's share gives E = −v·cos φ; the linear share a total would give needs v = 1.365 ± 0.012 to meet
-Weihs et al.'s S = 2.728 ± 0.024, 30σ past 1, and is killed, while the read's at v = 0.965 gives 2.729, though that one
-v would serve all four settings was predicted and killed (χ² 40.1 on 3); on Dehlinger and Mitchell the triangle's third
-harmonic is excluded at 8.3σ (BNT). No mechanism for the correlations is offered; that is Bell's.
+A Bell test: the share of what the read presents gives E = −v·cos φ; the linear share a total would give needs v = 1.365
+± 0.012 to meet Weihs et al.'s S = 2.728 ± 0.024, 30σ past 1, and is killed, while that share at v = 0.965 gives 2.729,
+though that one v would serve all four settings was predicted and killed (χ² 40.1 on 3); on Dehlinger and Mitchell the
+triangle's third harmonic is excluded at 8.3σ (BNT). No mechanism for the correlations is offered; that is Bell's.
 
 Concurrence is 2ab = sech(ln s), twice the density per ln s (§8; Wootters 1998), and the Bell maximum 2√(1 + (2ab)²)
 runs from 2 at home to 2√2 at the corner (ENH, exact on 2,000 rational slopes).
@@ -6436,9 +6437,9 @@ leave a contrast of at most 1 − f and tell the way at most f, so a + b ≤ 1, 
 the arc, where a + b reaches √2 at the corner (R1618's two ways for parts to stand, end to end and square). The points
 of Schwindt, Kwiat and Englert (1999), as ERA read them from the figure, pass 1 by more than 0.03 at six settings of
 seven and reach 1.397. So the part is a part each time. The chord comes back in the reading: a read–write pair on the
-third party whose write is never wrong, and sometimes keeps no answer, keeps one with chance 1 − a exactly (Ivanovic
-1987; Dieks and Peres 1988), so a record can be read all or nothing and is not kept so. After the meeting the two are
-left equally mixed, each alone short of the same amount, and together short of nothing (741 slopes, exact). A thousand
+third party that is never wrong, and sometimes gives no answer, gives one with chance 1 − a exactly (Ivanovic 1987;
+Dieks and Peres 1988), so a record can be read all or nothing and is not kept so. After the meeting the two are left
+equally mixed, each alone short of the same amount, and together short of nothing (741 slopes, exact). A thousand
 meetings at a = 99/101 leave 2·10⁻⁹ of the contrast, never nought (Zurek's many holders of one record, 2003). Quantum
 mechanics is put in, the seven points are one experiment's, and the chord against the arc as the test was looked for in
 two searches and not found, which is thin.
@@ -6468,7 +6469,7 @@ the eight slots are five classes however many reads (2.25 of log₂ 5 = 2.32 bit
 place tells two slots apart at less than their own overlap (Fuchs and Caves 1995): the loss DCH measured and the
 record's gain are two sides of one meeting, and the gain is never the faster.
 
-**What one pair tells.** One read–write pair tells 0.45 bits of the slot at full contrast and c²/(4 ln 2) at small
+**What one read–write pair tells.** One such pair tells 0.45 bits of the slot at full contrast and c²/(4 ln 2) at small
 contrast c, the level start again; bits do not add (a cycle of four holds 1.40, not 1.80); and the chance that the kept
 slot is wrong falls, late, by the neighbours' overlap a read (its logarithm by 0.0834 a read against the overlap's
 0.0792, at full contrast). From a flat start, 100,000 simulated sequences keep each slot as often as the paint weights
@@ -6495,7 +6496,7 @@ providing a bit", the fewest atoms: that is the handover's route (§5), not take
 reproduction (R1598) with nothing killed; the plan's first clause on the two routes was misstated and is recorded so.
 The reading, one route of a write by two on a measured play, is ours and was not searched for.
 
-**What a later read sorts** (ERA). A read–write pair on the third party afterwards sorts DCH's pair, by its write, and
+**What a later read sorts** (ERA). A later read of the third party, with its write, sorts what DCH's meeting left and
 moves nothing: each half stands on the arc again, and the pair unsorted is as the meeting left it, whatever is read
 later. On two experiments the halves follow the rule. Two predictions were killed.
 
@@ -6842,10 +6843,10 @@ be the same next time: every crossing, each side of home, or how the round chang
 put in.
 
 *What it leaves out.* No measured swing has given a whole byte even half the time, and no other from past 90 degrees has
-been read. The reads and their writes were made afterward on recordings and are bookkeeping about them, not writes in
-the world (R1746), and what in the world would set a wait by the place kept is not said. The usual account of a clock
-and an uneven beat gives every figure here. So none of it speaks for the series over that account, and no number is the
-series' own (R1698; `plans/swb-plan.md`).
+been read. The read–write pairs were made afterward on recordings and are bookkeeping about them, not pairs in the world
+(R1746), and what in the world would set a wait by the place kept is not said. The usual account of a clock and an
+uneven beat gives every figure here. So none of it speaks for the series over that account, and no number is the series'
+own (R1698; `plans/swb-plan.md`).
 
 **The browse, run on a page** (`browse-cycle.html`; §5, "The cycle closed, with no ledger"). Each write takes the paint
 over a quarter of the next read about its pivot, by the page's rule, which is a play's. What that does to the cycle,
@@ -6860,7 +6861,7 @@ stream's level.
 
 **How much a write takes** (KSW runs 1 to 4, five streams, every prediction written first; `plans/ksw-plan.md`). The
 share of the next read a write darkens is what sets whether home keeps moving; K does not. Say the cycle is *freed* at a
-K when, with the writes written, it rests at the finest grain for at most half the acts it does without them. A write
+K when, with the writes written, home rests at the finest grain for at most half the acts it does without them. A write
 that takes only its own slot darkens a share of the next read that falls as about 1/K, and home comes to rest again past
 K = 16 (run 1, where that kill stands). A fixed share holds K = 64 and 128 at the K = 16 level, but half the next read
 is too much at K = 8 (run 3, KSL killed). Of six shares from 1/64 to 1/2, each laid evenly about the pivot, a quarter
@@ -6928,8 +6929,8 @@ against the Voigt fit's 90.765 GeV, the quartiles' half-width 1.698 against the 
 the PDG's (ZBW, 2,304 CMS dimuons).
 
 **Air showers.** Cosmic rays: a dipole within 0.1 to 0.4σ of Rayleigh, variance ratio 0.80 to 0.83 against 8/π² = 0.811
-(AUG); the spectral index within 1σ in three windows, the ankle at 5.4σ. One read's write keeps about ¾ of the
-information in a narrow window and half in the wide one read blind, and six keep all of it; the blind index is 3.267 ±
+(AUG); the spectral index within 1σ in three windows, the ankle at 5.4σ. One read–write pair tells about ¾ of the
+information in a narrow window and half in the wide one read blind, and six tell all of it; the blind index is 3.267 ±
 0.051 by reads and 3.296 ± 0.037 by the likelihood, against the published 3.31 (CRS; a second knee by reads was killed).
 Λ is 49.6 ± 4.0 against 47.9 ± 2.9 g/cm² (XTL; the price of a bit was killed there, 0.530 for 0.480).
 
