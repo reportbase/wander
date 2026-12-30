@@ -366,14 +366,20 @@ preferred. Each place was the end of a shot drawn by chance, so the white could 
 
 | Tables | Places | Within one ball's width | Within two |
 | --- | --- | --- | --- |
-| Made up, one to four balls to hit | 185 | 162 | 179 |
-| The same, no cushion or second ball met | 47 | 46 | 47 |
+| Made up, one to four balls to hit | 159 | 141 | 156 |
+| The same, no cushion or second ball met | 30 | 29 | 30 |
 | Six pool games, part way through | 240 | 218 | 234 |
 
-Of 211 places drawn anywhere on the made-up tables, many of them out of reach for that aim, it came within one width of 110 and two of 154.
+Of 194 places drawn anywhere on the made-up tables, many of them out of reach for that aim, it came within one width of 106 and two of 144.
 It took about 38 flights a place and less than a tenth of a second on the machine it was measured on. In the pool games the strike found kept the turn 106 times
-of 240, where the chance shots that gave the places kept it 69. This is the finder's own count, in the engine's own flights: how
-far a hand's error spoils it was not measured, nor whether it helps a person win.
+of 240, where the chance shots that gave the places kept it 69. This is the finder's own count, in the engine's own flights, and
+the games play the strike it finds exactly.
+
+**With a hand that slips** by 0.4° in the aim, 5% in the power and a twentieth of the radius in the height, all put in and not
+measured on people, the white stops within one width 48 times in 100 on the made-up tables and within two 67, and in the pool
+games 64 and 80. With nothing met after the first ball two widths are kept 90 times in 100, after two cushions or more 51, after
+another ball 41. The slip in the aim does the most harm, and that is the part the player chose. Other strikes that reach the same
+places are spoilt about as much. Whether the aid helps a person win was not measured.
 
 ## 12. What is put in
 
@@ -398,8 +404,8 @@ far a hand's error spoils it was not measured, nor whether it helps a person win
 ## Where it is kept
 
 `pool-engine.js` is the source; the games page carries it word for word. The runs: ENG, PEX, EVT, PEB, PSV, MPD and RLE,
-each `plans/<code>-plan.md` and `runs/<code>/`. §11's are `plans/aim-write.md`
-and `plans/place-white.md`, and the games' own trials and the player's aid are in the games repo's `docs/tables.md`. *Reads and Writes* §14 has the engine's place in that paper.
+each `plans/<code>-plan.md` and `runs/<code>/`. §11's are `plans/aim-write.md`,
+`plans/place-white.md` and `plans/place-hand.md`, and the games' own trials and the player's aid are in the games repo's `docs/tables.md`. *Reads and Writes* §14 has the engine's place in that paper.
 
 ## References
 

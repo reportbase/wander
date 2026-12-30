@@ -1,3 +1,10 @@
+*`plans/place-hand.md`, `runs/place-hand/` (30 Dec 2026; Tom: "yes, measure the hand's error"): how much a slip of the hand
+spoils the strike the games' aid finds to leave the white at a place.* With slips put in (0.4° in the aim, 5% in the power, a
+twentieth of the radius in the height) the white is within two balls' widths 67 times in 100 on made-up tables and 80 in the
+pool games; the aim's slip does the most harm, and other strikes to the same places are spoilt as much. Two of six predictions
+held. The run drives the games page (`PAGE`, `GAMES`, `LIBS_DIR`). **A generator to avoid:** `(s * 1103515245 + 12345) % 2147483648` in plain
+numbers repeats after some 10,500 draws; use `Math.imul`. Told in `papers/pool-engine.md` §11. Engine work, and no evidence about the world.
+
 *`pool-effects.js`, `effects.html`, special effects on the pool engine (30 Dec 2026; Tom: "take a look at the pool
 engine, seems like this could be used for special effects", then "do it in wander for now. with demos.").*
 `pool-effects.js` is a layer over `pool-engine.js`, which it needs loaded first and does not change:
