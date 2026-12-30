@@ -10860,7 +10860,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   of how two of its amounts stand. Refines R1938; rewords R1939's "joined", relation space and physical space
   *meeting* at the thumb's value. No new number (R1698). §5 "No join is put in", §4 in four places; a new claim after
   C5.70.
-- **R1945** (28 Dec 2026; Tom: "fish eye is the distortion that noise is compared against", told that §3 and §4 gave
+- **R1945** (Retired 30 Dec 2026, Tom: "retire our fisheye hypothesis if a better theory is available"; it failed on the clock model, NFC run 4, where what held is classical, a place's width against the noise; §4 "The noise hypothesis, retired".) (28 Dec 2026; Tom: "fish eye is the distortion that noise is compared against", told that §3 and §4 gave
   two counts for K). **In the noise hypothesis a system's noise is held against the fisheye next to home. The noise is
   the paint's threshold, and K the first count at which that fisheye is no more than it.** For a noise σ told as a
   share, K is about π/√(8σ); where it is an amount, the cube root of home's scale over it. Changes R1940's 0.8/σ²,
@@ -10914,7 +10914,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   centred at home, not the page's; corrected before recording. These boxes are equal in the read; R1939's box figures
   are for boxes equal in the ratio. `two-toolbars.html` draws the buttons unclipped under its bar. Refines R1939, R1870
   and R1574. Classical pieces. No new number (R1698). §4 "The buttons' heights"; C4.48.
-- **R1940** (28 Dec 2026; Tom: "hypothesis: physical space finds k indirectly, by aggregating at a resolution less than
+- **R1940** (Retired 30 Dec 2026, Tom: "retire our fisheye hypothesis if a better theory is available"; it failed on the clock model, NFC run 4, where what held is classical, a place's width against the noise; §4 "The noise hypothesis, retired".) (28 Dec 2026; Tom: "hypothesis: physical space finds k indirectly, by aggregating at a resolution less than
   the systems noise, so that distortion of laying discrete blocks onto a continuous cauchy is small enough to not be
   noticed."; "record the first part as a hypothesis"). **The noise hypothesis: physical space finds K indirectly, things
   aggregating at a resolution finer than their own noise, so that the gap of discrete boxes laid on the continuous

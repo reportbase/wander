@@ -350,3 +350,11 @@ an amount, where the clock washes out 6 to 12 places.
 - **The earlier runs.** Runs 2 and 3 stay not told. Their readings agree with run 4.
 - **Next.** A wording for §4's "The noise hypothesis" and for C4.47's row goes to Tom. Nothing in the paper is changed
   here, and no R number is taken.
+
+## Retired (30 Dec 2026)
+
+Tom: "retire our fisheye hypothesis if a better theory is available". Run 4's border is the model's own law: η = 4/q²
+(José, Kadanoff, Kirkpatrick and Nelson 1977) gives q·s = √(4π) = 3.54 for the spread between neighbours on the square
+lattice, against 3.7 to 4.0 measured, and for a quantizer the same rule is Widrow's (1956). So the width rule that held
+is classical, and the fisheye hypothesis (R1945, R1940) is retired. §4 is now "The noise hypothesis, retired"; C4.47 is
+kind classical. No further run is planned.
