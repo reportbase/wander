@@ -4059,7 +4059,8 @@ last is not enough to keep: there are only K, so one comes up again within K + 1
 together is enough. Of a thing that holds still it is smaller at every act, by the handover a Kth as wide and by the
 move with K held half as wide after the first, so it is never the same twice. Going back it widens by 2 or more each
 time and nothing is wider than the whole, so such a record has a first act; of a stream that moves, a first can only be
-named. That *only* a record can hold the times round is not shown (C5.8).
+named. That *only* a record can hold the times round is not shown (C5.8). *How many cuts?* (`how-many-cuts.html`) shows
+it with a strip of paper.
 
 Checked exactly (`runs/row-and-mark/check.py`): rings inside rings in pairs, with no angle and no root, 2,304 pairs to
 48 places; 1/2 for 2,000 steps; √3 home at three; records by the move with K held and by the handover, 400 things each.
@@ -8221,14 +8222,14 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `apex.html` and `enlarged.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html`,
 `up-and-down.html` and `places-for-three.html` for §2; `compare.html` and `tipping.html` for §4 and §5a;
 `two-heaters.html` for §4; `join.html`, `sieve.html`, `reels.html`, `which-way-round.html` and `train-stops.html`,
-`two-trains.html`, `push-by-push.html`, `bakers-fold.html`, `how-heavy.html`, `same-tap.html` and `ball-under-cups.html`
-for §5; `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
-`wedges-round.html` for §6a; `shelf-every-size.html` for §8; `tree-sights.html`, `round-a-shape.html` and
-`coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html`
-for §10; `there-and-back.html`, `tune-by-order.html`, `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for
-§11; `running-guess.html`, `breaks-in-half.html`, `folded-card.html`, `sticky-compass.html`, `on-a-hilltop.html`,
-`leaf-stream.html`, `marble-elastic.html`, `sand-ripples.html`, `leaning-stack.html` and `in-step.html` for §15a;
-`two-dials.html` for §15b.
+`two-trains.html`, `push-by-push.html`, `bakers-fold.html`, `how-heavy.html`, `same-tap.html`, `ball-under-cups.html`
+and `how-many-cuts.html` for §5; `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and
+`plate.html` for §5a; `wedges-round.html` for §6a; `shelf-every-size.html` for §8; `tree-sights.html`,
+`round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html`,
+`sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`, `two-taps.html`,
+`round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`, `breaks-in-half.html`, `folded-card.html`,
+`sticky-compass.html`, `on-a-hilltop.html`, `leaf-stream.html`, `marble-elastic.html`, `sand-ripples.html`,
+`leaning-stack.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and
