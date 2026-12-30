@@ -3127,6 +3127,13 @@ log₂ K times" (R1821) stay as their rulings word them. "Where the browse goes"
 the cycle goes" (R1953); the §15 heading "Where the browse goes is the stream's" and C5.75 still say browse. No ruling
 is made.*
 
+*30 December 2026: R1970 (Tom: "rule and record"). Only physical space exists; relation space is pure mathematics, how
+physical space is experienced, and no place. A read is an act in physical space presenting that mathematics, with no
+state, no adapting and no calculating, the same every time; what differs comes from physical space. Said once in §1
+"Relation space and physical space" and once in §5's opening, whose reading of a read as the act done from physical
+space it confirms; C1.13 follows. R1968's sort goes on on these terms: a read counted as an act stays, and only a read
+given the write's (a place kept, K, bits, telling) is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
