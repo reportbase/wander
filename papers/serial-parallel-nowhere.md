@@ -10664,7 +10664,9 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   times.** It answers how what does not know the Cauchy (R1958) can lay places that are alike by it. The K is R1871's
   first count at every step (exact), and the third clause is kept. Put in: that the step is taken as a relation, not a
   length (R1873), and that the next read is of what was kept (R1900). No premise is saved and no number is new (R1698).
-  Refines R1958 and R1871. Not searched for. `runs/step-again/check.py`, `plans/step-again.md`; §5, C5.96.
+  Refines R1958 and R1871. Searched for the
+  same day: the width by the last step is Stroh's (1970), the laying by one turn taken again Meggitt's (1962); the two
+  together were not found, on a thin search. `runs/step-again/check.py`, `plans/step-again.md`; §5, C5.96.
 - **R1966** (29 Dec 2026; Tom, of the wording offered: "Record the ruling"). **Motion under a pull can be stepped
   as a read and a write in turn, but its write adds an amount and keeps no place of the K. So it is not the
   read–write cycle, and its steps are put in.** Found reading the physics paper's §6.4 cold. R1318 had gravity as

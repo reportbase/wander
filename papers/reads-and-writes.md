@@ -3309,23 +3309,26 @@ last step finds a K fit for the thing with nothing told, and the K found is the 
 thing's own.
 
 *What is known beforehand.* That the next width is the last one times a number set by the place just kept is known in
-signal coding (Jayant 1973, the abstract read), and this rule is that, the number being how many places home went. So is
-it known there that such a width settles where each value is not told by the ones before (Goodman and Gersho 1974, the
-abstract read), and that it does not run away: on the mean, for such values (Goodman and Gersho; Mitra 1974 for four
-levels), and for some kinds of values that hang on each other (Kieffer 1982). Setting it by a running mean is likely
-known there too, and was not looked up beyond one search. For a reading of one side only, with a step that grows or
-shrinks by a factor, there is a bound for any input that has a most, given for factors under 2 with a random error put
-in for the working (Aldajani and Sayed 2001); that 2 is of the step's growth and not of this passage's line. Nearest is
-control by coarse readings. There how far off a thing is stays within bounds set by its knocks alone, whatever they are
-and with none of them known, by finitely many places whose width, or width and middle, are set again as it goes,
-widening and narrowing by turns (Liberzon and Nešić 2007; Sharon and Liberzon 2012). So a bound of this kind is not
-ours, nor is the half claimed to be. Neither paper has the rule by the last step alone. It, the line at 2, and the six
-and the two were not found stated, on eight searches, with one paper read and those two in part; nor was a width told by
-how many places home went, with a loss at one part of the move, on five searches of summaries. Both are thin (R1806;
-`runs/find-k/check.py`, `runs/find-k/second.py`, `runs/one-rule/check.py`, `runs/one-rule/rests.py`,
-`runs/one-rule/second.py`, `runs/one-rule/bound.py`, `runs/any-part/check.py`, `runs/any-part/nearest.py`,
-`runs/ripples/check.py`, `runs/ripples/more.py`; `plans/find-k.md`, `plans/one-rule.md`, `plans/any-part.md`,
-`plans/ripples.md`).
+signal coding (Jayant 1973, read in part), and this rule is that, the number being how many places home went. The rule
+itself is known there too: with two places to a side, the next places as wide as the last step, bar a correction at the
+end place, is what Jayant gives as the simplest case of Stroh's (1970), to within half of one in a hundred. There it is
+a guess at the size of what comes next. Jayant finds it does less well than a width set from the place kept and the old
+width apart, for few places and a bell's values. So is it known there that such a width settles where each value is not
+told by the ones before (Goodman and Gersho 1974, the abstract read), and that it does not run away: on the mean, for
+such values (Goodman and Gersho; Mitra 1974 for four levels), and for some kinds of values that hang on each other
+(Kieffer 1982). Setting it by a running mean is likely known there too, and was not looked up beyond one search. For a
+reading of one side only, with a step that grows or shrinks by a factor, there is a bound for any input that has a most,
+given for factors under 2 with a random error put in for the working (Aldajani and Sayed 2001); that 2 is of the step's
+growth and not of this passage's line. Nearest is control by coarse readings. There how far off a thing is stays within
+bounds set by its knocks alone, whatever they are and with none of them known, by finitely many places whose width, or
+width and middle, are set again as it goes, widening and narrowing by turns (Liberzon and Nešić 2007; Sharon and
+Liberzon 2012). So a bound of this kind is not ours, nor is the half claimed to be. Neither paper has the rule by the
+last step alone, which is Stroh's. The line at 2, and the six and the two, were not found stated, on eight searches,
+with one paper read and those two in part; nor was a width told by how many places home went, with a loss at one part of
+the move, on five searches of summaries. Both are thin (R1806; `runs/find-k/check.py`, `runs/find-k/second.py`,
+`runs/one-rule/check.py`, `runs/one-rule/rests.py`, `runs/one-rule/second.py`, `runs/one-rule/bound.py`,
+`runs/any-part/check.py`, `runs/any-part/nearest.py`, `runs/ripples/check.py`, `runs/ripples/more.py`;
+`plans/find-k.md`, `plans/one-rule.md`, `plans/any-part.md`, `plans/ripples.md`).
 
 **The two ways to K are one** (R1871). K is the first count at which the fisheye next to home is too small to matter
 (§3; R1870), and that leaves open what matters. The write says it, on the paint's side: the stage settles no K (§4;
@@ -3366,7 +3369,15 @@ length along a straight line it never gets across (R1873). *Again* here says how
 the laying is one act (R1541, R1872). It is the clause said another way, that the next read is of what was kept (R1900),
 and saves no premise. The K is the cycle's and not the thing's (R1854), and nothing was found in the world that does
 this for a thing that moves (R1895). A compass that sticks comes to K places with no Cauchy too, by a push and a hold
-(§15a). Not searched for (`runs/step-again/check.py`; `plans/step-again.md`).
+(§15a; `runs/step-again/check.py`; `plans/step-again.md`).
+
+*What is known beforehand.* Both halves. That the last step sets the width is Stroh's (1970; "K from home's last step",
+above). To turn a pair by one turn again and again, by adding alone, until one of the two would go below nothing, and to
+count the times, is how Meggitt (1962) finds an arctangent, his turn being a fixed one; the HP-35 calculator worked so.
+That one turn taken again cuts a ring into places alike but for a last one is as old as dividing a circle. Not found:
+home's last step as the turn, K as the count that comes of it where the coders hold the number of places fixed, or
+either on a ring. That is on seventeen searches of summaries, with Jayant's paper read in part and Meggitt's method in
+another's account, which is thin (R1806).
 
 **A most to K** (R1862, R1810). Say K can grow no further than some most. The places laid on a read are alike right
 round, so none is missing and the thing is never out of reach. All that a most does is stop the places from narrowing,
@@ -8271,6 +8282,8 @@ order, the map from the records and the checklist of what must survive are in `p
   modes in atomic-scale friction. *Physical Review Letters* 97, 136106. (Not opened; as given in Vanossi and others,
   *Reviews of Modern Physics* 85, 529, 2013, opened as arXiv 1112.3234.)
 - McCullagh, P. (1996). Möbius transformation and Cauchy parameter estimation. *Annals of Statistics* 24(2), 787–808.
+- Meggitt, J. E. (1962). Pseudo division and pseudo multiplication processes. *IBM Journal of Research and Development*
+  6(2), 210–226. (Not opened; as J. Laporte gives it in "HP35 inverse trigonometric algorithm", archived.hpcalc.org.)
 - Mitra, D. (1974). Mathematical analysis of an adaptive quantizer. *Bell System Technical Journal* 53(5), 867–898.
   (The abstract read.)
 - Monaco, R., Mygind, J., Rivers, R. J. and Koshelets, V. P. (2009). Spontaneous fluxoid formation in superconducting
@@ -8493,8 +8506,8 @@ order, the map from the records and the checklist of what must survive are in `p
   angewandte Mathematik* 3, 191.
 - Jain, R. and Chlamtac, I. (1985). The P² algorithm for dynamic calculation of quantiles and histograms without storing
   observations. *Communications of the ACM* 28(10), 1076–1085.
-- Jayant, N. S. (1973). Adaptive quantization with a one-word memory. *Bell System Technical Journal* 52(7),
-  1119–1144. (Not opened; its abstract read of in a search's summary.)
+- Jayant, N. S. (1973). Adaptive quantization with a one-word memory. *Bell System Technical Journal* 52(7), 1119–1144.
+  (Read in part, its §3 closely.)
 - Jaynes, E. T. (1963). Information theory and statistical mechanics. In K. W. Ford (ed.), *Statistical Physics*
   (Brandeis Summer Institute 1962), 181–218. Benjamin.
 - Jaynes, E. T. (1968). Prior probabilities. *IEEE Transactions on Systems Science and Cybernetics* 4(3), 227–241.
@@ -8651,6 +8664,8 @@ order, the map from the records and the checklist of what must survive are in `p
   1, 93–104. (Not opened.)
 - Stevens, S. S. (1946). On the theory of scales of measurement. *Science* 103(2684), 677–680.
 - Stolfi, J. (1991). *Oriented Projective Geometry: A Framework for Geometric Computations.* Academic Press.
+- Stroh, R. W. (1970). *Optimum and Adaptive Differential Pulse Code Modulation.* Ph.D. thesis, Polytechnic Institute of
+  Brooklyn. (Not opened; as Jayant 1973 gives it.)
 - Størmer, C. (1897). Sur l'application de la théorie des nombres entiers complexes à la solution en nombres rationnels
   de l'équation c₁ arctg x₁ + … + cₙ arctg xₙ = kπ/4. *Archiv for Mathematik og Naturvidenskab* 19(3), 1–95.
 - Stray, B., Lamb, A., Kaushik, A., Vovrosh, J., Rodgers, A., Winch, J., Hayati, F., Boddice, D., Stabrawa, A.,

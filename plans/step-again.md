@@ -85,8 +85,8 @@ end. Seventeen searches by summary, one paper read in part, one account of anoth
 on a thin search", never new.
 
 **What it changes.** R1967 stands: it is a wording of how the places are laid, and claims nothing as ours. Two lines of
-the paper are now wrong and are not yet changed: §5's "Neither paper has the rule by the last step alone. It … not found
-stated", and "Not searched for" in "The step lays the places"; with C5.96's "not searched".
+§5 were wrong by it, and were put right the same day (Tom, asked whether to credit the three: "yes"), with C5.43, C5.50
+and C5.96.
 
 Sources: Jayant 1973, *Bell System Technical Journal* 52(7), 1119–1144 (archive.org, bstj52-7-1119); R. W. Stroh,
 *Optimum and Adaptive Differential Pulse Code Modulation*, thesis, Polytechnic Institute of Brooklyn, 1970 (not opened);

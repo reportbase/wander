@@ -3001,6 +3001,11 @@ R1924's weight is sorted by it in §1, §2 ("The weight is a count"), the second
 §3: the weight is the read's, the density presented, and physical space has it as a count of a write's K places. The
 mathematics is unchanged; the first page keeps its words (R1955). C1.13 and C2.52 carry it.*
 
+*30 December 2026, the same day: two lines of §5 put right after a search (Tom, asked whether to credit Stroh, Jayant
+and Meggitt: "yes"). The width by the last step alone, called not found stated, is Stroh's (1970), as Jayant 1973 gives
+it; the laying, called not searched for, is Meggitt's (1962) by a fixed turn. C5.43, C5.50 and C5.96 follow, and three
+references. R1967 stands.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
