@@ -234,7 +234,7 @@ to B, then there is a preferred position. And that is where small a equals small
   equal reach make a circle. On a circle any turn carries any direction to any other, so every position is like every
   other: a = b is the 45° direction, one among them, with nothing to mark it. Geometry has no preferred position because
   of the equality it states.
-- **Not assigned, one preferred position.** With no length there are no turns that carry one position to another
+- **Not assigned, one preferred position** (its reason corrected by "The nexus: a = b, compared without division, the median" below: it is preferred because it is the one place where a = b). With no length there are no turns that carry one position to another
   keeping sizes. What is left is the exchange of a and b, s to 1/s, and it has one fixed place inside the space: a = b,
   s = 1, the nexus. It is preferred as the one place the exchange leaves as it is, not because anything puts it there;
   it is also where the weight splits evenly, the median (Claude's reading of why). Home and the horizon, the two ends,
@@ -245,6 +245,24 @@ to B, then there is a preferred position. And that is where small a equals small
 - **What it corrects** (Claude's error). "With A = B puts a = ½ at the corner, why the corner is at 1", above, had it
   the wrong way round: the nexus does not come from A = B; it is there when A = B is not assigned, and assigning it
   takes its preference away.
+
+## The nexus: a = b, compared without division, the median
+
+Tom: "it's preferred because it's the unique position where a=b. and without knowing A and B, gravity can say how
+compared to b with out division, just the relation of a to b. this is the median, so 1/2 of the read's capacity before
+the median and 1/2 of the capacity after the median." ("gravity can say" read by Claude as "we can say"; to be put right
+if Tom meant gravity.) Claude's working:
+
+- **Preferred because a = b** (Tom). The nexus is the one position where a = b; that is the whole reason. The exchange's
+  fixed place, above, is Claude's and is not needed.
+- **Compared without division** (Tom). Without A and B there is nothing to divide by, so b/a as a number is not to hand;
+  the relation of a to b still says how it stands: a before b, a = b, or a after b. That is a comparison, not a
+  quotient. The nexus is the one place where it comes out even; every other position is on one side of it.
+- **The median** (Tom). The nexus halves the read's capacity: half before it, half after. With K places, K/2 on the a
+  side and K/2 on the b side; the weight splits the same way, one half on each side, with no length needed to say so.
+- **The first division** (Claude's reading). The first thing any read settles is which side of the nexus it is on; at
+  K = 2 that is the whole read, one bit, and each finer read splits each half again. So the nexus is the first division
+  of the capacity, and it needs only the comparison of a with b, never their sizes.
 
 ## Open
 
