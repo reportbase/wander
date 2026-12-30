@@ -3159,6 +3159,13 @@ two reads tell same or opposite; a write at K above 2 tells log₂ K bits first;
 places; the turn comes out at any one K of the places laid on every read; each law's median is at the nexus with γ = 1,
 as in the run; the aggregate's figures are for two parts and for four. No new ruling.*
 
+*30 December 2026: R1971 ruled (Tom: "rule and record"). Reads and writes alternate, each a discrete act preceded by one
+of the other kind, so two reads never come in a row, nor two writes; the read is how the discrete interfaces with the
+continuous, a discrete act presenting the continuous density, on which the write lays the discrete K places. Said in §1
+after R1970's sentence; C1.13 cites it. The SPN entry sets how R1821's reads at K = 2 (the handover is the write
+between), reads counted in a row, a pull's two vantages (R1774) and the first read (preceded by the write that gave
+home) stand with it. Those passages are not yet reworded; that is for the sort.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
