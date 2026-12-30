@@ -23,17 +23,19 @@ position, a = b, the nexus, preferred because it is the one position where a = b
 stands to b is said by their relation alone, with no division needed (Tom). The nexus is the median: half the read's
 capacity on the a side of it, half on the b side (Tom). 4. **Assigned: equal at 1, no scale.** "assigning A=B does not
 give scale. it just says they are equal at 1." (Tom). Assigned, there is no preferred position (Tom): every direction is
-like every other. "if you define A=B, there is no home Nexus or horizon." (Tom). Stating A = B births the unit circle
-and geometry (Tom, "stating A=B births the unit circle and geometry"). 5. **Scaled.** After A = B, geometry "must inject
-a scale" (Tom); "with a drawn shape, you get scale for free" (Tom); where A and B are in fact known, "it works
-wonderfully" (Tom). Otherwise the scale is assumed, and a wrong one costs (Claude's reading). 6. **Not yet defined
-here**: home and the horizon (Tom: "we have not defined home or horizon yet"; the places b = 0 and a = 0 are there,
-unnamed, and, like the nexus, belong to the relation space with A = B not assigned); the read and the write; K and the
-read's capacity; the thumb, the paint, the vantages, the bridge, physical space. The working below uses some of them in
-their archived senses, which are not in force. 7. **Claude's readings, not ruled**: the swap of a and b carries one side
-of the nexus to the other, which is why the halves are equal; the first thing a read settles is which side of the nexus
-it is on, one bit at K = 2; with K places, K/2 on each side for even K, the nexus inside the middle place for odd K; the
-write strips a scale where geometry injects one; the parallax runs as the measured cost of a wrong scale.
+like every other. "if you define A=B, there is no home Nexus or horizon." (Tom). "if A equals B. That means you see both
+hemispheres at once. So you exist outside of the relation space." (Tom): the dual vantage, seeing both hemispheres at
+once, from outside; not assigned, one stands inside, in one hemisphere (Claude's reading of the contrast). Stating A = B
+births the unit circle and geometry (Tom, "stating A=B births the unit circle and geometry"). 5. **Scaled.** After A =
+B, geometry "must inject a scale" (Tom); "with a drawn shape, you get scale for free" (Tom); where A and B are in fact
+known, "it works wonderfully" (Tom). Otherwise the scale is assumed, and a wrong one costs (Claude's reading). 6. **Not
+yet defined here**: home and the horizon (Tom: "we have not defined home or horizon yet"; the places b = 0 and a = 0 are
+there, unnamed, and, like the nexus, belong to the relation space with A = B not assigned); the read and the write; K
+and the read's capacity; the thumb, the paint, the vantages, the bridge, physical space. The working below uses some of
+them in their archived senses, which are not in force. 7. **Claude's readings, not ruled**: the swap of a and b carries
+one side of the nexus to the other, which is why the halves are equal; the first thing a read settles is which side of
+the nexus it is on, one bit at K = 2; with K places, K/2 on each side for even K, the nexus inside the middle place for
+odd K; the write strips a scale where geometry injects one; the parallax runs as the measured cost of a wrong scale.
 
 30 December 2026. Worked out with Tom after R1977 and R1978, and saved at his word ("create a note to save these").
 Tom's words are quoted; the rest is Claude's working, marked so where it is a reading.
@@ -304,6 +306,22 @@ Tom: "if you define A=B, there is no home Nexus or horizon." Claude's working:
 - **What it settles** (Claude's reading). Home and the horizon are not geometry's, drawn on a circle and found again:
   they are what the relation space has when A = B is not assigned, as the nexus is, and they are to be defined there.
   The names wait for Tom.
+
+## A = B: both hemispheres at once, outside the relation space
+
+Tom: "if A equals B. That means you see both hemispheres at once. So you exist outside of the relation space." Claude's
+working:
+
+- **Assigned, outside** (Tom). Seeing both hemispheres at once is holding the whole circle together, standing at no one
+  way that a and b stand; from outside no position is special, no ends and no nexus. Claude's: this is the dual
+  vantage, the two hemispheres together, seen from beyond them, and Tom's line is the note's first definition of it.
+- **Not assigned, inside** (Claude's reading). With a and b only, one stands within one hemisphere, and from there the
+  relation space has its marked places, the two ends, b = 0 and a = 0, and the nexus between them.
+- **The three steps by where one stands** (Claude's reading). Inside, not assigned: one hemisphere, a and b only, the
+  ends and the nexus. Outside, assigned at 1: both hemispheres at once, the circle, nothing marked, no scale. Outside,
+  scaled: the circle given a size, lengths and amounts.
+- **The marked places are seen from inside** (Claude's reading): not things in the relation space but what it has seen
+  from within, which is why defining A = B, stepping outside, takes all three away at once.
 
 ## Open
 
