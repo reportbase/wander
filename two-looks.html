@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>When will it get here?</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the relation-space pages. The page carries no text: the account is that of Reads and Writes in
+   Physics, section 4.1, and plans/physics-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --train: #e2a13c; --glass: #fff6df; --sky: #e6eef5;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --train: #b97a1d; --glass: #ffe9b8; --sky: #202a35; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --train: #b97a1d; --glass: #ffe9b8; --sky: #202a35; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#way { touch-action: pan-y; cursor: ew-resize; } #way * { pointer-events: none; } #every { cursor: pointer; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>When will it get here?</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes-physics.md" target="_blank" rel="noopener">Reads and Writes in Physics</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegG">It goes</span><div class="seg" id="segG" role="group" aria-labelledby="lsegG"><button type="button" data-v="steady">Steadily</button><button type="button" data-v="brakes">Braking</button><button type="button" data-v="faster">Faster and faster</button></div></div>
+      <div class="ctl"><span id="lsegB">Told from</span><div class="seg" id="segB" role="group" aria-labelledby="lsegB"><button type="button" data-v="looks">Two looks</button><button type="button" data-v="one">One look</button><button type="button" data-v="angle">Two angles</button></div></div>
+    </div>
+    <div class="line">
+      <div class="ctl"><label for="rS">How large it is</label><input type="range" id="rS" min="0.5" max="4" step="any"></div><div class="ctl"><label for="ru">How fast</label><input type="range" id="ru" min="2" max="6" step="any"></div>
+      <div class="ctl"><span id="lt">The train</span><div class="seg" role="group" aria-labelledby="lt"><button type="button" id="bGo">Let it come</button><button type="button" id="bLook">One more look</button><button type="button" id="bAgain">Again</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="way" viewBox="0 0 720 300" role="group" tabindex="0" aria-label="A train on a straight track comes at a camera, and beside the track is what the camera has: the train as large as it looks now, and dashed as large as it looked a tick before. Under it a toy, a third as large, a third as far off and a third as fast, whose looks are the same. Drag a train, or use the left and right arrow keys, to set it nearer or farther."></svg></div>
+  <div class="figure"><svg id="pieces" viewBox="0 0 720 92" role="img" aria-label="How large it looked, cut into pieces of how much it has grown since, the solid piece at the left: as many ticks as are left until it comes. The black line is when it does come. Green where the two agree, violet where not."></svg></div>
+  <div class="figure"><svg id="every" viewBox="0 0 720 268" role="group" aria-label="Every size, small to large downward, by every distance, near to far across, each told from its first two looks. Green where the time told is right, violet the farther off it is. Press one to set the train so."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // WHEN WILL IT GET HERE? (30 Dec 2026, Tom: "physics paper needs demos"; plans/physics-demos.md, section 1).
+  // Reads and Writes in Physics, section 4.1: time to contact is the reading over its rate (Lee 1976).
+  //
+  // A train comes at a camera, which keeps how large it looks at each tick, its half height over how far off it is, and
+  // nothing else. How large it looked, cut into pieces of how much it has grown since, is as many ticks as are left. A toy
+  // a third as large, a third as far off and a third as fast gives the very same looks, and comes at the same tick.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const num = (k, d, a, b) => clamp(q.get(k) && isFinite(+q.get(k)) ? +q.get(k) : d, a, b), one = (k, l) => l.includes(q.get(k)) ? q.get(k) : l[0];
+  const TOY = 1 / 3, FAR = 40, NEAR = 8, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // S half its height, d how far off at the first look, u how far it goes in the first tick were it to go on so
+  const state = { go: one('go', ['steady', 'brakes', 'faster']), by: one('by', ['looks', 'one', 'angle']), S: num('size', 2.2, .5, 4), d: num('far', 20, NEAR, FAR), u: num('pace', 2.5, 2, 6), t: num('t', 1, 1, 60), run: false };
+  const pull = s => s.go === 'steady' ? 0 : s.go === 'faster' ? s.u * s.u / (1.5 * s.d) : -s.u * s.u / (1.4 * s.d);
+  const stop = s => s.go === 'brakes' ? 1.4 * s.d / s.u : Infinity;
+  const at = (s, t) => { const x = Math.min(t, stop(s)), a = pull(s); return Math.max(0, s.d - s.u * x - a * x * x / 2); };
+  const comes = s => { const a = pull(s); return s.go === 'brakes' ? Infinity : a ? (-s.u + Math.sqrt(s.u * s.u + 2 * a * s.d)) / a : s.d / s.u; };
+  const last = s => s.go === 'brakes' ? Math.ceil(stop(s)) + 1 : comes(s);
+  // from the looks alone: how many ticks after the last of them it is told to come
+  const tell = (x1, x2, by) => { if (by === 'one') return NaN; if (by === 'angle') { x1 = Math.atan(x1); x2 = Math.atan(x2); } return x2 - x1 > 1e-9 ? x1 / (x2 - x1) : Infinity; };
+  const look = (s, t) => s.S / at(s, t);
+  // the last whole tick at which it could still be looked at
+  const tick = s => { const n = Math.floor(s.t + 1e-9); return n >= comes(s) - 1e-6 ? Math.max(1, Math.ceil(comes(s) - 1e-6) - 1) : n; };
+  const told = s => { const n = tick(s); return n + tell(look(s, n - 1), look(s, n), s.by); };
+  const right = s => { const a = told(s), b = comes(s); return a === b || Math.abs(a - b) < .05; };
+
+  const PX = 12.4, X0 = 214;
+  // the front of a train as the camera has it, or the whole of it from the side
+  const front = (cx, cy, r, how) => how ? `<rect x="${f(cx - r)}" y="${f(cy - r)}" width="${f(2 * r)}" height="${f(2 * r)}" rx="${f(r * .25)}" fill="none" stroke="${css('fg')}" stroke-width="2" stroke-dasharray="5 4"/>`
+    : `<rect x="${f(cx - r)}" y="${f(cy - r)}" width="${f(2 * r)}" height="${f(2 * r)}" rx="${f(r * .25)}" fill="${css('train')}" stroke="${css('fg')}" stroke-width="1.5"/>` + [-1, 1].map(k => `<rect x="${f(cx + k * r * .42 - r * .32)}" y="${f(cy - r * .62)}" width="${f(r * .64)}" height="${f(r * .62)}" rx="${f(r * .1)}" fill="${css('glass')}"/><circle cx="${f(cx + k * r * .6)}" cy="${f(cy + r * .5)}" r="${f(r * .15)}" fill="${css('glass')}"/>`).join('');
+  function side(x, y, S, toy) {
+    const h = 2 * S * PX, L = h * 2.6; let s = `<rect x="${f(x)}" y="${f(y - h)}" width="${f(L)}" height="${f(h * .84)}" rx="${f(h * .12)}" fill="${css('train')}" stroke="${css('fg')}" stroke-width="1.5"/>`;
+    for (const k of [.05, .3, .53, .76]) s += `<rect x="${f(x + L * k)}" y="${f(y - h * .85)}" width="${f(L * .15)}" height="${f(h * .32)}" rx="${f(h * .04)}" fill="${css('glass')}"/>`;
+    for (const k of [.14, .32, .68, .86]) s += `<circle cx="${f(x + L * k)}" cy="${f(y - h * .11)}" r="${f(h * .11)}" fill="${css('fg')}"/>`;
+    if (toy) s += `<path d="M${f(x + L * .5)},${f(y - h)}v${f(-7)}" stroke="${css('fg')}" stroke-width="2.5"/><circle cx="${f(x + L * .5 - 5)}" cy="${f(y - h - 9)}" r="4" fill="none" stroke="${css('fg')}" stroke-width="2.5"/><circle cx="${f(x + L * .5 + 5)}" cy="${f(y - h - 9)}" r="4" fill="none" stroke="${css('fg')}" stroke-width="2.5"/>`;
+    return s;
+  }
+  function way() {
+    const n = tick(state), d = at(state, state.t); let s = '<defs>' + [0, 1].map(i => `<clipPath id="fr${i}"><rect x="10" y="${10 + i * 150}" width="130" height="130" rx="8"/></clipPath>`).join('') + `<clipPath id="tr"><rect x="150" y="0" width="570" height="300"/></clipPath></defs>`;
+    [1, TOY].forEach((k, i) => {
+      const y0 = 10 + i * 150, cy = y0 + 65, y = y0 + 122, r = 190;
+      s += `<rect x="10" y="${y0}" width="130" height="130" rx="8" fill="${css('sky')}"/><g clip-path="url(#fr${i})">` + front(75, cy, r * Math.min(9, look(state, n)), false) + (state.by === 'one' ? '' : front(75, cy, r * Math.min(9, look(state, n - 1)), true)) + `</g><rect x="10" y="${y0}" width="130" height="130" rx="8" fill="none" stroke="${css('muted')}" stroke-width="2"/>`;
+      s += `<path d="M160,${y}H720" stroke="${css('muted')}" stroke-width="3"/>`;
+      // where it was at each look so far
+      for (let j = 0; j <= n; j++) s += `<circle cx="${f(X0 + at(state, j) * k * PX)}" cy="${y + 8}" r="${j >= n - 1 ? 4.5 : 2.5}" fill="${css(j >= n - 1 ? 'fg' : 'muted')}"/>`;
+      s += `<g clip-path="url(#tr)">${side(X0 + d * k * PX, y - 1, state.S * k, i)}</g>`;
+      s += `<path d="M${X0 - 38},${y}l14,-18l14,18" fill="none" stroke="${css('fg')}" stroke-width="3"/><rect x="${X0 - 42}" y="${y - 40}" width="32" height="22" rx="4" fill="${css('fg')}"/><rect x="${X0 - 10}" y="${y - 35}" width="9" height="12" fill="${css('fg')}"/>`;
+    });
+    $('way').innerHTML = s;
+  }
+  // how large it looked, cut into pieces of what it has grown since, the solid one at the left: a piece a tick. The black line is when it does come
+  const W = 28, P0 = 74, PW = W * 22;
+  function pieces() {
+    const n = tick(state), ok = right(state), c = css(ok ? 'over' : 'off'), T = told(state), left = T - state.t, truth = comes(state) - state.t; let s = '';
+    for (let j = 0; j <= 22; j++) s += `<path d="M${P0 + j * W},76v10" stroke="${css('muted')}" stroke-width="1.5"/>`;
+    s += `<path d="M${P0},76H${P0 + PW}" stroke="${css('muted')}" stroke-width="1.5"/>`;
+    if (state.by === 'one') s += `<rect x="${P0}" y="20" width="${PW}" height="46" fill="${c}" fill-opacity=".14" stroke="${c}" stroke-width="3" stroke-dasharray="7 6"/>`;
+    else { s += `<rect x="${P0 - W - 10}" y="20" width="${W}" height="46" fill="${c}" stroke="${c}" stroke-width="3"/>`; const w = Math.min(PW, Math.max(0, left * W)), off = state.t - n;
+      if (left * W > PW + 1) s += `<path d="M700,30l12,13l-12,13" fill="none" stroke="${c}" stroke-width="4"/>`;
+      s += `<rect x="${P0}" y="20" width="${f(w)}" height="46" fill="${c}" fill-opacity=".35" stroke="${c}" stroke-width="3"/>`;
+      if (T !== Infinity) for (let j = 1; (j - off) * W < w - 1; j++) if (j > off) s += `<path d="M${f(P0 + (j - off) * W)},20v46" stroke="${c}" stroke-width="2"/>`; }
+    if (truth < 22.2) s += `<path d="M${f(P0 + Math.max(0, truth) * W)},8V84" stroke="${css('fg')}" stroke-width="5"/>`;
+    $('pieces').innerHTML = s;
+  }
+  // every size by every distance, told from the first two looks at the same pace
+  const C = 22, R = 10, size = r => .5 + 3.5 * r / (R - 1), dist = c => NEAR + (FAR - NEAR) * c / (C - 1);
+  const cell = (r, c) => ({ ...state, S: size(r), d: dist(c), t: 1 });
+  function every() {
+    let s = ''; const pr = Math.round((state.S - .5) / 3.5 * (R - 1)), pc = Math.round((state.d - NEAR) / (FAR - NEAR) * (C - 1));
+    for (let r = 0; r < R; r++) for (let c = 0; c < C; c++) { const z = cell(r, c), a = told(z), b = comes(z), ok = right(z), miss = ok ? 0 : a !== a || b === Infinity ? 1 : clamp(Math.abs(a - b) / b, .12, 1), me = r === pr && c === pc;
+      s += `<rect x="${31 + c * 30}" y="${9 + r * 24}" width="28" height="22" rx="4" fill="${css(ok ? 'over' : 'off')}" fill-opacity="${f(ok ? .5 : .15 + .75 * miss)}" stroke="${css(me ? 'fg' : ok ? 'over' : 'off')}" stroke-width="${me ? 4 : 1}"/>`; }
+    // smaller to larger down the side, nearer to farther along the foot
+    for (let r = 0; r < R; r += 3) { const h = 3 + 2.2 * r; s += `<rect x="${f(14 - h / 2)}" y="${f(20 + r * 24 - h / 2)}" width="${f(h)}" height="${f(h)}" rx="2" fill="${css('train')}" stroke="${css('fg')}"/>`; }
+    s += `<path d="M31,262L691,252V262Z" fill="${css('muted')}" fill-opacity=".6"/>`;
+    $('every').innerHTML = s;
+  }
+  function draw(all = true) { way(); pieces(); if (all) { every(); for (const [id, v] of [['segG', state.go], ['segB', state.by]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); for (const k of ['S', 'u']) $('r' + k).value = state[k]; } $('bGo').textContent = state.run ? 'Hold it' : 'Let it come'; $('bLook').disabled = state.run || state.t >= last(state) - 1e-9; }
+  let raf = 0, was = 0;
+  const halt = () => { state.run = false; cancelAnimationFrame(raf); };
+  const again = () => { halt(); state.t = 1; };
+  function step(now) { if (!state.run) return; state.t = Math.min(last(state), state.t + Math.min(60, now - was) / 700); was = now; if (state.t >= last(state) - 1e-9) halt(); else raf = requestAnimationFrame(step); draw(false); }
+  function run() { if (state.t >= last(state) - 1e-9) state.t = 1; if (still) { state.t = last(state); return; } state.run = true; was = performance.now(); raf = requestAnimationFrame(step); }
+  const press = (id, g) => $(id).addEventListener('click', v => { const b = v.target.closest('button'); if (b) { g(b.dataset.v); draw(); } });
+  press('segG', v => { state.go = v; again(); }); press('segB', v => { state.by = v; });
+  $('bGo').addEventListener('click', () => { state.run ? halt() : run(); draw(); });
+  $('bLook').addEventListener('click', () => { state.t = Math.min(last(state), Math.floor(state.t + 1e-9) + 1); draw(); });
+  $('bAgain').addEventListener('click', () => { again(); draw(); });
+  for (const k of ['S', 'u']) $('r' + k).addEventListener('input', e => { state[k] = +e.target.value; again(); draw(); });
+  // the train pulled along its track, by itself or by its toy
+  const el = $('way'), pos = (e, v) => { const r = $(e).getBoundingClientRect(); return [(v.clientX - r.left) / r.width * 720, (v.clientY - r.top) / r.width * 720]; }; let held = null;
+  const far = v => { state.d = clamp(v, NEAR, FAR); again(); draw(); };
+  el.addEventListener('pointerdown', v => { const [x, y] = pos('way', v), k = y > 150 ? TOY : 1; if (x < X0) return; again(); held = { k, off: x - X0 - at(state, 1) * k * PX }; if (Math.abs(held.off) > 150) held.off = 0; try { el.setPointerCapture(v.pointerId); } catch (_) { } draw(); });
+  // it is pulled by where it stands at the second look
+  const start = d1 => { let a = NEAR, b = FAR; for (let i = 0; i < 40; i++) { const m = (a + b) / 2; if (at({ ...state, d: m }, 1) < d1) a = m; else b = m; } return (a + b) / 2; };
+  el.addEventListener('pointermove', v => { if (held) far(start((pos('way', v)[0] - X0 - held.off) / held.k / PX)); });
+  for (const e of ['pointerup', 'pointercancel']) el.addEventListener(e, () => { held = null; });
+  el.addEventListener('touchstart', v => { if (held) v.preventDefault(); }, { passive: false });
+  el.addEventListener('keydown', v => { const d = { ArrowRight: 1, ArrowLeft: -1 }[v.key]; if (d) { v.preventDefault(); far(state.d + d); } });
+  $('every').addEventListener('click', v => { const [x, y] = pos('every', v), z = cell(clamp(Math.floor((y - 8) / 24), 0, R - 1), clamp(Math.floor((x - 30) / 30), 0, C - 1)); state.S = z.S; state.d = z.d; again(); draw(); });
+  state.t = Math.min(state.t, last(state));
+  window.__looks = { state, at, look, tell, told, comes, right, cell, last, R, C };
+  if (q.get('play') === '1') run();
+  draw();
+})();
+</script>
+</body>
+</html>

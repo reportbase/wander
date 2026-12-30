@@ -3536,3 +3536,6 @@ world-of-cycles hypothesis no longer has the cycle played as dynamics.*
 *29 December 2026, the same day: §8.1 and §13.3 no longer call a measurement's outcome the read–write cycle's write
 outright. It is a write of the cycle's kind, and a cycle only in part, since the kept place does not say what is asked
 next (Tom: "Add table and fix lines").*
+
+*30 December 2026: `two-looks.html` for §4.1's time to contact (Tom: "physics paper needs demos"), the first of a list
+of demos for this paper, `plans/physics-demos.md`. The passage names the page. No figure, verdict or ruling is changed.*
