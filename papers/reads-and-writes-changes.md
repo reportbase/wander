@@ -3302,6 +3302,11 @@ revision (#2474) and is left. "The read's route" is defined at its first use, in
 where a read gives, tells or says a measured value ("a read gives x = S/d", "the two reads give β = 1", "a sharp read's
 kept place says"), a few dozen in both papers, which stand or go by whether R1970's "presents" rules out that use.*
 
+*30 December 2026: Tom, asked whether a read may give or tell a measured value, as in "a read gives x = S/d": "yes it
+may". So the few dozen sentences left for Tom after the fourth cold read stand as they are. This is not a ruling; it
+sits with R1872, which forbids a read telling what only places side by side can tell (K, steps, counts, comparisons),
+not a read giving the one value it is done for.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
