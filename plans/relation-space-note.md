@@ -157,8 +157,9 @@ be anchored. geometrys declaration that H=V is vindicated." Claude's working:
 - **Two ways, not four.** What is known of an anchored pair is either its size, A = B, so amounts can be said, or
   nothing but a and b: the read's case, where R1976's stripping ends.
 - **What stands**: the relation space unchanged whatever is known; relation space adding nothing to A and B; the chord
-  stripping the scale, which with A = B puts a = ½ at the corner, why the corner is at 1; the horizon known as a place
-  and not as a measure.
+  stripping the scale, which with A = B puts a = ½ at the corner, why the corner is at 1 (corrected by "A = B and the
+  preferred position" below: the nexus is preferred where A = B is not assigned, and assigning it takes the preference
+  away); the horizon known as a place and not as a measure.
 - **R1766's "declares".** The equality is required by anchoring, and what is still declared is only that the 1 is a
   length.
 
@@ -223,6 +224,27 @@ get scale for free". Claude's working:
   in; the relation space is the same either way, and the scale is never part of it.
 - **Where each vantage works** (Claude's reading): the dual vantage is exact wherever the scale is drawn; the single
   vantage needs none, so it holds where the scale would have to be guessed.
+
+## A = B and the preferred position
+
+Tom: "Notice that when you assign A=B, there is no preferred position in relation space. When you don't assign A equals
+to B, then there is a preferred position. And that is where small a equals small b." Claude's working:
+
+- **Assigned, no preferred position.** With A = B stated, the 1 is a length the same every way, and the directions of
+  equal reach make a circle. On a circle any turn carries any direction to any other, so every position is like every
+  other: a = b is the 45° direction, one among them, with nothing to mark it. Geometry has no preferred position because
+  of the equality it states.
+- **Not assigned, one preferred position.** With no length there are no turns that carry one position to another
+  keeping sizes. What is left is the exchange of a and b, s to 1/s, and it has one fixed place inside the space: a = b,
+  s = 1, the nexus. It is preferred as the one place the exchange leaves as it is, not because anything puts it there;
+  it is also where the weight splits evenly, the median (Claude's reading of why). Home and the horizon, the two ends,
+  are exchanged with each other, so neither is preferred alone.
+- **What it explains** (Claude's reading). The single vantage has a centre and geometry does not. The nexus is not
+  added to the relation space: it is what the relation space has when nothing is stated, and stating A = B dissolves it
+  into a circle with no centre among its directions.
+- **What it corrects** (Claude's error). "With A = B puts a = ½ at the corner, why the corner is at 1", above, had it
+  the wrong way round: the nexus does not come from A = B; it is there when A = B is not assigned, and assigning it
+  takes its preference away.
 
 ## Open
 
