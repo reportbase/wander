@@ -1701,7 +1701,9 @@ the most its source can give, k the ratio of the resistances (at the match half 
 the source); and the light that goes straight in between two clear glasses, k the ratio of the indices. A driven series
 circuit has a best point too, with a width of its own: P/P_max = 1/(1 + s²), s = Q(ω/ω₀ − ω₀/ω), unchanged by ω ↔ ω₀²/ω.
 That 4hv can be written as 1/(1 + s²), by s = sinh(½ ln k), shows nothing, since anything between 0 and 1 can be. It is
-a likeness of form only: two masses, or a load and its source, are two buckets, not a relation space (R1692).
+a likeness of form only: two masses, or a load and its source, are two buckets, not a relation space (R1692). (*A ball
+in the middle*, `middle-ball.html`, shows the balls: what goes over by the masses, hit by hit, and by the ratio alone,
+4hv, are one number, and a ball put between two unlike ones passes more on.)
 
 In three more cases two quantities multiply to 1 (BLS): the first and the last carry one value to another, and the
 second is a condition, met at one angle. *A thin lens*, object and image counted from its focal points in focal lengths,

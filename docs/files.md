@@ -1086,6 +1086,17 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`middle-ball.html`, a ball in the middle (30 Dec 2026, Tom: "yes, build the middle ball demo").*
+`plans/physics-demos.md`, section 4; *Reads and Writes in Physics* §6.5, known since Huygens. A ball rolls at a middle
+one, which hits a last one, and a bar shows what each has of what the first came with. Two ways to what the last ends
+with: by the masses, every hit followed, mass by speed and energy kept; by the ratio alone, two balls as parts a and b
+of one whole square, four a-by-b pieces laid round it that go over and a hole that is kept, the shares multiplied. The
+middle ball can be taken away, made much lighter than both, when it rattles between them and the shares multiplied are
+wrong, or the balls made of clay, when both ways are. Under them 21 sizes of middle ball by 11 of last. A ball is pulled
+up to make it larger. `?mid=` and `?last=`, masses against the first's, 1/32 to 32; `?middle=away`; `?balls=clay`;
+`?play=1`. `window.__balls` (`state`, `balls`, `roll`, `byMass`, `byRatio`, `passes`, `ok`, `helps`, `cell`, `over`,
+`N`, `C`); `roll` follows the balls hit after hit. It links to the physics paper.
+
 *`third-glass.html`, a third glass (30 Dec 2026, Tom, asked whether to build the polarizer demo: "yes").*
 `plans/physics-demos.md`, section 3; *Reads and Writes in Physics* §8.1 and §8.4, Malus's law (1809). Two dark glasses
 with lines across them overlap on a lit panel, and a small third lies between, on top, underneath or nowhere; each
