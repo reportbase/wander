@@ -1,3 +1,5 @@
+*`plans/relation-space-note.md` (30 Dec 2026; Tom: "create a note to save these"): a working note, nothing ruled.* Relation space as the continuous, nothing beyond A and B: A and B have scale, a and b do not, the chord a = A/(A + B) stripping it; given the two, the whole space is known at once, and the horizon is known as a place, [0 : 1], and not as a measure, which would narrow R1978. A draft ruling and the open points, held before the rewrite.
+
 *`plans/prw-plan.md` (30 Dec 2026; Tom: "but a real universe has the interface  between the discrete and the continuous.";
 "yes, plan the pool table with read-write contacts"): a pool table whose contacts are read–write pairs. Planned, not run.* At a
 contact one of K places a side is kept of how a and b stand, and the balls go on from its middle. On paper momentum and energy

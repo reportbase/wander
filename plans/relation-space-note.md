@@ -1,0 +1,53 @@
+# Relation space, A and B, and the horizon: a working note
+
+30 December 2026. Worked out with Tom after R1977 and R1978, and saved at his word ("create a note to save these") before
+anything is ruled. Nothing here is a ruling; R1978 stands as recorded until Tom rules on its narrowing. Tom's words are
+quoted; the rest is Claude's working, marked so where it is a reading.
+
+## What Tom said
+
+- "the relation space is this concept precisely." (after R1977, read as the continuous acting, and R1978, the horizon)
+- "let's work this out before contining. notice that if a and b are known, that the complete relation space is known."
+- "but notice, if a and b relation space is known, it just means A and B are known."
+- "A and B have scale, a and b don't"
+
+## Worked out so far
+
+1. **Relation space is the continuous**, precisely: what a read is the act of (R1977), with the horizon its end (R1978).
+   It fits R1968 (the read sorts as relation space) and R1970 (relation space is mathematics, never a place).
+2. **Two members are all it needs.** Given a and b, every way they stand is fixed at once: every ratio, the ring, home,
+   the corner, the join, the Cauchy weight on it ("every way a and b stand, given whole", R1643). Nothing more has to be
+   found out about the space, which is why a read has nothing to learn and is the same at every act (R1970).
+3. **Relation space adds nothing to A and B.** To know the a–b relation space is just to know the two things, A and B
+   (in SPN's older rulings the two parties). It is not a second thing to know: R1970's "only physical space exists",
+   from the other side.
+4. **A and B have scale; a and b do not.** The chord strips it (Claude's reading): a = A/(A + B), b = B/(A + B), so
+   a + b = 1 and s = b/a = B/A, the same under any scale put on A and B. A + B, the size of the whole they share
+   (R1959), is the scale that goes. So knowing relation space is knowing A and B up to their scale, and the chord is
+   R1976's stripping written as a formula.
+5. **What is not known is physical space's**: where a thing lies between them (the paint), and which is a (R1939). The
+   write keeps that to within a slot, at a cost (R1974); the cost R1976 names, the scale, is A + B.
+6. **R1978 says too much.** If A and B give the whole space, the horizon is known as a place: the join, a = 0 and b = 1,
+   [0 : 1]. What is unknowable is only by measure: no slope is it, B/A runs out of bounds there, and how far out a thing
+   near it lies cannot be told, no scale being left. So "known as a place, not knowable as a measure", not "cannot be
+   known". Tom's "the end is not knowable, not that end does not exist" holds with "knowable" meaning by measure.
+7. **One term for the rewrite.** "Relation space" for the mathematics, "the continuous" for its part at the interface,
+   "what the read presents" for the act: one thing from three sides (Claude's wording).
+
+## Draft ruling, not ruled
+
+> Relation space is the continuous, precisely, and it is nothing beyond A and B. A and B have scale; a and b do not:
+> a = A/(A + B) and b = B/(A + B), so a + b = 1, the chord, is the scale stripped out, and A + B is the scale that goes
+> (R1959, R1976). To know the a–b relation space is just to know A and B up to their scale; given the two, the whole of
+> it is known at once, every way they stand, its weight and its end, which is why a read, the continuous acting, is the
+> same at every act (R1977). What is not known is physical space's: where a thing lies between them, and which is a
+> (R1939). The horizon, its end, is known as a place, [0 : 1], and not knowable as a measure: no slope is it, and how far
+> out a thing near it lies cannot be told (narrowing R1978).
+
+## Open
+
+- Whether to rule the draft (R1979 was free on 30 Dec 2026; check again before taking it).
+- Whether "a and b are known" means named as two members with no sizes: Claude's reading, which Tom's last two lines
+  bear out (A and B carry the scale, a and b do not).
+- Three members: the same for a, b and c, the chord a + b + c = 1 stripping A + B + C? Not worked out.
+- The rewrite of *Reads and Writes* on R1970 to R1978 and this, held until this is settled.
