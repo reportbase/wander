@@ -14,7 +14,7 @@ engine, which keeps no place, size or speed at all but only how each two things 
 same game.
 
 Against five measured shots the struck ball's speed is right to within 4%, and the white's to within 3% on four of the
-five. Its cushion is wrong in one way that is known (§10).
+five. Its cushion gives back less the harder it is met, in the way measured on a snooker table (§10).
 
 ## 1. What it is, and what it is not
 
@@ -154,9 +154,13 @@ a little off the cue's line, by the slope
 b the share across and m how many times the cue's end the ball weighs, here 20 (Alciatore).
 
 **The cushion.** A cushion's nose is above the ball's middle, by 0.27 of its radius, so it pushes the ball down as well as
-back. Han's model takes that height as a share, and works out one push with a part given back (0.85) and a friction (0.2)
-that either stops the slide at the nose or does not. The engine's agrees with *pooltool*'s to 10⁻¹⁵ over 200 states (PEX
-run 1). A ball's radius and its spin only ever come in together, as how fast its face goes.
+back. Han's model takes that height as a share, and works out one push with a part given back and a friction (0.2) that
+either stops the slide at the nose or does not. The part given back is 0.85 for a slow ball, and less for a fast one,
+
+0.85/(1 + 0.00505·w²/(G·R)),
+
+w the speed straight into the cushion. That fall is added to Han's (§10). With it left out the engine's push agrees with
+*pooltool*'s to 10⁻¹⁵ over 200 states (PEX run 1). A ball's radius and its spin only ever come in together, as how fast its face goes.
 
 ## 6. No angles
 
@@ -310,14 +314,28 @@ the engine changed (MPD run 1):
 The bounds, written beforehand, were 5%, 10% and 3°. The first held on all five. The other two were broken by shot 1, where
 the authors' own model misses by about as much and the same way. Why is not known.
 
-**The cushion is wrong in shape.** Han's model gives back the same part of the speed at any speed: 0.81 here. A measured
-snooker cushion (Mathavan and others 2009) gives back about 0.95 near 1 metre a second and 0.80 at 3.5, and the engine is
-within 0.05 of it at only three of eight speeds. It is a snooker cushion and a pool engine. No open measurements of a
-pool cushion were found.
+**The cushion.** Han's model gives back the same part of the speed at any speed, and a real cushion does not. A snooker
+cushion was measured from 0.28 to 3.5 metres a second (Mathavan and others 2009): of a rolling ball's speed it gives back
+0.95 near 1 metre a second and 0.80 at 3.5. The engine now follows the shape of that (CSP):
+
+| Speed, m/s | Han's alone | The engine | Snooker, measured |
+| ---: | ---: | ---: | ---: |
+| 1 | 0.81 | 0.80 | 0.95 |
+| 2 | 0.81 | 0.76 | 0.91 |
+| 3 | 0.81 | 0.69 | 0.84 |
+| 3.5 | 0.81 | 0.66 | 0.80 |
+
+Each told against its own value at 1 metre a second, the last two columns part by 0.011 at most. One number was fitted for this,
+so it is a fit and not a test. The level was left as it was, lower than the snooker cushion's, because the engine is of a pool
+table. The one measurement of a pool rail found that could be read, a forum post, has a ball at 1.4 metres a second keep 0.52 of its
+speed on a cold day and 0.55 on a warm one, once it rolls again; the engine gives 0.53. No measurement of a pool cushion at
+several speeds was found, and none of either kind above 3.5 metres a second.
 
 The throw is Alciatore's fit to his own measurements, so agreement with those would say nothing.
 
 ## 11. Put to use: an aim, and a place for the white
+
+(The counts here were made before the cushion gave back less at speed, §10.)
 
 Two ideas of the series were given work a player does. Both are engine work: they show what the ideas can do here, and are no
 evidence about the world.
@@ -385,7 +403,7 @@ places are spoilt about as much. Whether the aid helps a person win was not meas
 
 - **Laws:** Newton's push with a part lost; a cloth whose grip does not hang on the slip's speed; Han's cushion;
   Alciatore's grip and squirt.
-- **Pure numbers:** between balls 0.96 given back; at a cushion 0.85 given back and 0.2 of friction; the cloth's grip
+- **Pure numbers:** between balls 0.96 given back; at a cushion 0.85 given back, 0.00505 for how it falls with speed, and 0.2 of friction; the cloth's grip
   0.195 of G and its drag 0.0078; the chalk 0.6; the slate gives back half.
 - **Amounts:** R and G at the top, and how hard the white is struck.
 - **Taken as so:** balls perfectly round and of one stuff; contacts that take no time; a table that does not turn; no air;
@@ -395,8 +413,8 @@ places are spoilt about as much. Whether the aid helps a person win was not meas
 
 - A heap leaning on a slope. Its grips drag where they should hold, so the last of its creep is stopped by a rule (§8) and not by
   the contacts themselves.
-- A cushion that gives back less at speed, which would bring in a number with a speed in it: by §7 it has to be told
-  against √(R·G), or against the cushion's own stuff.
+- A pool cushion measured at several speeds. How the engine's falls off is a snooker cushion's, and the number for it is told
+  against √(R·G), where a cushion's own stuff would have a say in a real one.
 - How three balls touching at once share a push. The engine has a rule for it that asks no order, but springs of two kinds
   part from it and from each other (TBT run 1): how the balls give would have to be put in.
 - A deeper search for engines that keep only relations, above all for code with no paper (§9).

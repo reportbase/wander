@@ -1,0 +1,21 @@
+1. a ball rolling square into the rail: m/s, share of its speed kept before, now, measured (snooker, their fit), and once it rolls again
+  0.5 0.811 0.808 0.897 0.545
+  1 0.811 0.797 0.948 0.536
+  1.38 0.811 0.784 0.941 0.525
+  1.5 0.811 0.779 0.936 0.521
+  2 0.811 0.755 0.908 0.500
+  2.5 0.811 0.727 0.874 0.476
+  3 0.811 0.695 0.836 0.449
+  3.5 0.811 0.661 0.797 0.420
+  5 0.811 0.553 - 0.327
+  8 0.811 0.366 - 0.167
+2. the shape alone, each over its own value at 1 m/s: now, measured
+  1 1.000 1.000
+  1.5 0.978 0.987
+  2 0.948 0.958
+  2.5 0.913 0.922
+  3 0.873 0.882
+  3.5 0.830 0.841
+  farthest apart 0.011
+3. four times as large: 16 of 16 reference shots the same, bit for bit
+4. reference shots that do what they are for: 16 of 16

@@ -3,7 +3,7 @@
 import fs from 'fs'; import vm from 'vm'; import { relationsOf, play } from '../rle/relations.mjs';
 const c = vm.createContext({ Math, console, Float32Array, Float64Array, Int8Array, Int32Array, performance: { now: () => 0 } }); vm.runInContext(fs.readFileSync(new URL('../../pool-engine.js', import.meta.url), 'utf8'), c); const E = s => vm.runInContext(s, c);
 const LX = E('LX'), LZ = E('LZ'), R = E('R'), G = E('G'), sim = E('simulate'), strike = E('strikeOf'), pd = E('pairOfDeg'), q = E('RATIO'), own = E('LAYOUTS').rack().B, h3 = Math.sqrt(3) / 2;
-const ratio = Object.fromEntries(['roll', 'slide', 'spin', 'eBall', 'gripA', 'gripB', 'gripC', 'eps', 'eRail', 'muRail', 'cushH', 'eTable', 'bounce', 'gone'].map(k => [k, q[k]])), V0 = Math.sqrt(E('TOP0').R * E('TOP0').G);
+const ratio = Object.fromEntries(['roll', 'slide', 'spin', 'eBall', 'gripA', 'gripB', 'gripC', 'eps', 'eRail', 'fadeRail', 'muRail', 'cushH', 'eTable', 'bounce', 'gone'].map(k => [k, q[k]])), V0 = Math.sqrt(E('TOP0').R * E('TOP0').G);
 const turn = { press: q.press, sink: q.sink }, once = { ...turn, together: true };   // the ratios of a speed are over √(GR), as eps is
 let sd = 23; const rnd = () => (sd = sd * 48271 % 2147483647) / 2147483647, mix = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const scene = ({ B, st }, x, d = 0) => ({ G, ratio: { ...ratio, ...x }, ref: R, marks: [[-LX / 2, 0], [LX / 2, 0]], tableV: [0, 0], segs: E('RAIL_SEGS'), noses: E('NOSES'), sides: [[-1, 0], [1, 0], [0, -1], [0, 1]].map(o => ({ p: [o[0] * LX / 2, o[1] * LZ / 2], o })), holes: E('HOLES'),

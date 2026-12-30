@@ -151,7 +151,7 @@ export function play(S0, watch, peek) {
     function cushion(i, o) {   // Han's, in rates of the ball's own mass: his R and ω only ever come together, as e
         const v = w[0][i], E = e[i], sm = c.cushH - 1, sr = c.cushH * T.ref / k[i] - 1, sh = Math.abs(sr) > sm * 1.000001 ? Math.sign(sr) * sm : sr, ch = Math.sqrt(1 - sh * sh), t = [o[1], -o[0]];
         const vX = dot(v, o), vY = dot(v, t), eX = E[0] * o[0] + E[2] * o[1], eY = E[0] * t[0] + E[2] * t[1], eZ = E[1];
-        const sx = vX * sh - (y[i] > 0 ? up[i] : 0) * ch + eY, sy = -vY - eZ * ch + eX * sh, P = (1 + c.eRail) * vX * ch, s0 = Math.hypot(sx, sy);
+        const sx = vX * sh - (y[i] > 0 ? up[i] : 0) * ch + eY, sy = -vY - eZ * ch + eX * sh, P = (1 + c.eRail / (1 + (c.fadeRail || 0) * (vX / v0) ** 2)) * vX * ch, s0 = Math.hypot(sx, sy);
         const stick = s0 / 3.5 <= c.muRail * P, px = stick ? sx / 3.5 : c.muRail * P * sx / s0, py = stick ? sy / 3.5 : c.muRail * P * sy / s0;
         const dX = -px * sh - P * ch, dZ = px * ch - P * sh;
         tell(i, [dX * o[0] + py * t[0], dX * o[1] + py * t[1]]);
