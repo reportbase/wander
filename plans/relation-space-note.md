@@ -13,6 +13,8 @@ quoted; the rest is Claude's working, marked so where it is a reading.
 
 ## Worked out so far
 
+*Corrected by "No relation space without A = B; the chord; the cost" below: A and B are the anchors, each member's 1, and the chord strips the scale from the thing's amounts, not from A and B.*
+
 1. **Relation space is the continuous**, precisely: what a read is the act of (R1977), with the horizon its end (R1978).
    It fits R1968 (the read sorts as relation space) and R1970 (relation space is mathematics, never a place).
 2. **Two members are all it needs.** Given a and b, every way they stand is fixed at once: every ratio, the ring, home,
@@ -35,6 +37,8 @@ quoted; the rest is Claude's working, marked so where it is a reading.
    "what the read presents" for the act: one thing from three sides (Claude's wording).
 
 ## Draft ruling, not ruled
+
+*Corrected by "No relation space without A = B; the chord; the cost" below: A and B are the anchors, each member's 1, and the chord strips the scale from the thing's amounts, not from A and B.*
 
 > Relation space is the continuous, precisely, and it is nothing beyond A and B. A and B have scale; a and b do not:
 > a = A/(A + B) and b = B/(A + B), so a + b = 1, the chord, is the scale stripped out, and A + B is the scale that goes
@@ -152,6 +156,37 @@ Draft sentence for the ruling, not ruled:
 > space in other units (R1614), not another way to know it. What is known of an anchored pair is either its size, A = B,
 > or nothing but a and b.
 
+## No relation space without A = B; the chord; the cost
+
+Tom: "if A != B, than there is no relation space."; then "A=B is true, but the cost is your assuming you know A and B
+and you often do, such as a drawn shape." Claude's working:
+
+- **No relation space without A = B.** With A ≠ B there is no common thumb: one of a does not count as one of b, b/a
+  means nothing, and there is no relation. Anchoring is not one way among others to have a relation space; it is the
+  condition for having one. R1614's ellipse is a relation space only once put back in units where A = B.
+- **The chord, corrected** (Claude's error). If A = B always, A and B cannot be the things' sizes: a = A/(A + B) would
+  always be ½. A and B are the anchors, each member's 1, its unit; their common size is the scale the write strips
+  (R1976). The thing's amounts, α of a and β of b, are measured in that one unit and are the paint; the chord strips
+  their scale, a = α/(α + β), b = β/(α + β), b/a = β/α, the same at any scale. "A + B is the scale that goes" above is
+  to be read as the anchors' common size and the amounts' total. Tom's "if a and b relation space is known, it just
+  means A and B are known" fits: what is known is the anchors.
+- **The cost is assuming A and B known** (Tom). A = B always holds; what can cost is assuming their size. In a drawn
+  shape it is free: the drawer sets one unit on the page for both directions, so A and B are known by construction, and
+  geometry's H = V is right every time. Measuring the world one often has only a and b, and a size for A and B is a
+  guess; a wrong one costs one factor, which only a bridge corrects (R1613, R1766).
+- **The two vantages** (Claude's reading). The dual vantage assumes A and B known: it "declares that the 1 is a length",
+  and amounts, totals, means, the circle and π come from that (R1766). The single vantage does not: a and b, ratios, no
+  size.
+- **The cost, measured** (Claude's link; the numbers are the runs'). The carried route declares what it cannot check, a
+  prior on distance, every quoted σ. Where its declared length lay near the truth it covered well (OCB: 74–79% in the
+  open clusters); where it lay off it fell (GCP: 29% at fractional errors of 2 to 5, 6.7% past 5). The read's route
+  assumes nothing and held 67–71% in both. So the papers' one measured edge is what assuming A and B costs when the
+  assumption is wrong.
+- **The chain.** Anchoring requires A = B, without which there is no relation space; with one unit the amounts compare,
+  and the chord strips their scale to a and b; the relation space is every way a and b stand, known whole once the
+  anchoring is given; knowing the anchors' size is given (a drawing) or assumed (most measurement), the assuming the dual
+  vantage's cost; and the write strips that size either way (R1976).
+
 ## Open
 
 - Whether to rule the draft (R1979 was free on 30 Dec 2026; check again before taking it).
@@ -166,4 +201,5 @@ Draft sentence for the ruling, not ruled:
   needs more than a row (what of the corner when only one member is sized).
 - Whether the boost's sign, which anchoring does not settle, is a declaration of physical space or something else.
 - Whether R1766's "declares" is to be narrowed: the equality required by anchoring, only the 1 as a length declared.
+- Whether the draft ruling should be redrafted on the anchors, A = B as the condition, and the cost as assuming their size.
 - The rewrite of *Reads and Writes* on R1970 to R1978 and this, held until this is settled.
