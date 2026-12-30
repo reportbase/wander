@@ -287,9 +287,9 @@ the read's unit (R1757); it picks no H (a picked H would imply a missing V) and 
 from the pivot, [h : v], h and v being a and b with the thumb valued, charted as the ratio v/h, which returns b/a
 (R1961). Neither share, a or b, can pass 1, so every relation turns over at one point, v = h, the *corner*, the one
 reading the reciprocal x ↦ 1/x leaves where it is. At one end is *home*, v/h = 0, the direction faced; at the other the
-*horizon*, [0 : 1], which no slope reaches and the pair of members does (R1736). V\*, the other member's breadth, never
-enters a read: every reading is a ratio of the thumb's own shares, and nothing is put in V\*'s place (what stands for
-where a thing is, is in §1.3).
+*horizon*, [0 : 1], which no slope reaches and the pair of shares [h : v] does (R1736). V\*, the other member's breadth,
+never enters a read: every reading is a ratio of the thumb's own shares, and nothing is put in V\*'s place (what stands
+for where a thing is, is in §1.3).
 
 **The heat.** Turned uniformly, the thumb's readings follow the Cauchy law. On the relation space from h to v, one
 side of home, normalized over the DHV's quarter turn, the density in v/h is (2/π)/(1 + (v/h)²), its median at the
@@ -2254,8 +2254,8 @@ the analysers on the Bloch sphere: E = −w·(1 − 2φ/π), w the visibility. T
 where the linear share bounds |S| by 2 for any w ≤ 1.
 
 - **Weihs et al. 1998**, counts as tabulated by Gill (2023), 14,573 coincidences: S = 2.728 ± 0.024. The linear share
-  needs w = 1.365 ± 0.012, 30σ past 1, and is killed. That share needs w = 0.965, the mean of the four correlations over
-  cos 45°; that it gives S = 2.729 back is arithmetic and no test.
+  needs w = 1.365 ± 0.012, 30σ past 1, and is killed. The share of what the read presents needs w = 0.965, the mean of
+  the four correlations over cos 45°; that it gives S = 2.729 back is arithmetic and no test.
 - **Two predictions on them killed.** One visibility for all four setting pairs: χ² 40.1 on 3, one pair at 0.87. And
   each side's share of outcomes, taken from coincidences, the same whatever the other side's setting: it moves with it,
   by up to 7.9 errors. Both were my set-up: only about one pair in 400 is detected at both sides, and such a selection

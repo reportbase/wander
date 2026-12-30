@@ -3293,6 +3293,15 @@ C5.43 and C5a.11 follow their sections. Left: §2's wordings under its license (
 first page says it"), which Tom may narrow; ruled headings and terms; "the read's heat", "ring", "pair" (a and b),
 "direction" and "Cauchy", which name what the read presents; negatives such as "no read has a total".*
 
+*30 December 2026: fixes after a fourth cold read (7/10) of the R1970–R1974 revision, to errors the earlier fixes made
+(Tom: "yes"). The Bell test, in both papers, had "that share" pointing at the linear share that was killed; it is the
+share of what the read presents again, at v = 0.965. ERA's "the pair unsorted" had lost its referent and names DCH's
+pair of members again. Physics §1's horizon is reached by the pair of shares [h : v], not "the pair of members". R1804's
+ruled "finer read" is put back in §6 and C4.11, where the second fixes changed it; §4's "finer write" predates the
+revision (#2474) and is left. "The read's route" is defined at its first use, in §5, not in §16. Left for Tom: sentences
+where a read gives, tells or says a measured value ("a read gives x = S/d", "the two reads give β = 1", "a sharp read's
+kept place says"), a few dozen in both papers, which stand or go by whether R1970's "presents" rules out that use.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
