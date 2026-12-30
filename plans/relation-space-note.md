@@ -16,19 +16,20 @@ not in force.
 
 ## 1. What stands
 
-1. **Relation space.** A relation space consists of two relations, a and b, and is the set of all the ways the two can
-   stand relative to each other: from all of one and none of the other to the inverse (T24). a and b carry no scale; A
-   and B have scale (T4). If all of a and b are known, every way they stand, the whole relation space is known, and that
-   is to know A and B (T2, T3).
-2. **Only where A = B.** In a relation space A and B are anchored, and to be anchored they are the same size (T8); if A
-   ≠ B there is no relation space (T9).
+1. **Relation space; a and b; A and B.** A relation space consists of two relations and is the set of all the ways the
+   two can stand relative to each other: from all of one and none of the other to the inverse (T24). a and b are a pair
+   that says how much of the one and how much of the other (T26), and carry no scale (T4). A and B are the relations'
+   scale, and A = B says the two have the same scale (T26). If all of a and b are known, every way they stand, the whole
+   relation space is known, and that is to know A and B (T2, T3).
+2. **Only where A = B.** In a relation space A and B are anchored, and to be anchored they are the same, "the same size"
+   in T8, the same scale (T26); if A ≠ B there is no relation space (T9).
 3. **Two places to read from.** A read is from outside the relation space or from inside it (T20, T21).
-4. **Outside, A = B: a circle.** A and B are the same size and form a circle, and both are seen in one read (T21). To
-   assign A = B says only that the two are equal at 1, and gives no scale (T17). With A = B assigned, no position is
-   preferred, and there is no home, nexus or horizon (T15, T19). Stating A = B births the unit circle and geometry
-   (T14).
-5. **Outside, A ≠ B: an ellipse.** The two relations form an ellipse and are not a full relation (T21): there is no
-   relation space (T9).
+4. **Outside, A = B: a circle.** The two relations have the same scale and form a circle, and both are seen in one read
+   (T21, T26). To assign A = B says only that the two are equal at 1, and gives no scale (T17). With A = B assigned, no
+   position is preferred, and there is no home, nexus or horizon (T15, T19). Stating A = B births the unit circle and
+   geometry (T14).
+5. **Outside, A ≠ B: an ellipse.** The two relations have different scales and form an ellipse and are not a full
+   relation (T21): there is no relation space (T9).
 6. **Scale.** A scale is a further step: after A = B, geometry must inject one (T11). With a drawn shape the scale is
    free (T12), and where A and B are in fact known it works wonderfully (T10, T14); the cost is in assuming that A and B
    are known (T10). This "assuming" is of A and B as known; item 7's is of A = B with neither known.
@@ -93,6 +94,8 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
 - **T24.** "a relation space consists of two relations, the set of all the ways the two relations can stand relative to
   each other. from all of one relation to none of the other relation and the inverse."
 - **T25.** "drop the apple and hemisphere pictures, apparently metaphor is not allowed."
+- **T26.** "No, A and B are the relations scale. A = B says they have the same scale. a and b are a pair that says how
+  much of a and how much of b"
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
@@ -118,6 +121,10 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   = 1 (θ = π/4), where a = b, so item 8's median would be this one. Taken signed, θ from −π/2 to π/2, the law is the
   standard Cauchy with median 0; with directions even in three dimensions, the law in the radius is the two-dimensional
   Cauchy's, with median √3. So item 8's median at a = b needs the one angle, unsigned.
+- **Circle and ellipse from the scales.** With the pair a = cos θ, b = sin θ given the scales, the points (A cos θ, B
+  sin θ) for every way the two stand form a circle when A = B and an ellipse with half-axes A and B when A ≠ B: items 4
+  and 5, and T8's H = V. The amounts' slope is then (B/A)·(b/a); the pair's own slope b/a carries no scale, and is never
+  to be read as B/A.
 - **Division.** s = b/a is a quotient, and item 8 says no division. The median needs none: s = 1 is the direction where
   a = b, found by order alone (a less than b, a = b, a greater than b), and the even angle splits there into two equal
   halves. The quotient is only how the law is written.
@@ -138,8 +145,7 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **Anchored** (item 2, T8): said to require A = B; what it is otherwise is not said.
 - **Assign and assume** (items 4 and 7): §2 reads them as outside and inside; neither is defined beyond that.
 - **Home and the horizon** (T18). **The thumb, the paint, physical space and the bridge.**
-- **A and B**: said to have scale (T4), to be equal or not (items 4, 5), and to be anchored (T8); what they are the
-  sizes of is not yet said. **A position**; **H and V** (T8).
+- **A position**; **H and V** (T8); **scale**, beyond that A and B are it (T26).
 - **T16's "this"** in "this is the median": item 8 reads it as the nexus.
 - **Define, state, declare** (T19, T14, T11): item 4 reads each as assigning A = B.
 - **The read from outside** has no name; "single vantage" is the read from inside (item 7).
@@ -148,8 +154,6 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 
 - **For Tom first, since §1 is built on it:** whether assigning A = B is the read from outside and not assigning it the
   read from inside (§2's hinge).
-- What A and B are, now that a relation space is two relations and every way they stand (T24), and the hemispheres of
-  T20 and T21 are dropped (T25). If A and B are an ellipse's two half-axes, H and V (T8), items 4 and 5 follow.
 - What the read with A ≠ B (item 5) is a read of, there being no relation space (T9).
 
 - Whether T16's "gravity can say" meant "we can say" or gravity.
