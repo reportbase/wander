@@ -2715,14 +2715,14 @@ reproduction (adaptive gain, Kesten 1958).
 
 **Matched in both halves (run 5, `plans/btl5-plan.md`).** Calibrated on synthetic draws before the data. A geared slot
 reader, as the plan names it, keeps one of K Cauchy slots a cycle and moves the pivot by the slot's mean log-ratio times
-a gain the same gear doubles and halves: run 4's geared filter with its read cut to K slots, its steps laid once, no
-transcendental call a cycle. The run calls its two halves the read and the write; in this paper's terms both are the
-write's, its K slots with the one kept and the gain on its step, and the read is the density they are laid on (R1955,
-R1968). At K = 128 (7 bits) it recovered at the geared filter's pace on both streams (first hit 0.57 to 1.35 of it,
-settle 1.03 to 1.28), and overshot as far on LIGO (0.67 against 0.61; in time order 0.65 against 0.64). On KiDS its
-median overshoot at ten decades was 1.27 against 0.67, 0.601 above (the band 0.6), with its five-decade first hit faster
-than its band (21.5 cycles against 38): killed there; the twelve overshoots behind each median spread 0.4 to 2.9 for
-both.
+a gain the same gear doubles and halves: run 4's geared filter with what it keeps cut to K slots, its steps laid once,
+no transcendental call a cycle. The run calls its two halves the read and the write; in this paper's terms both are the
+write's, its K slots with the one kept and the gain on its step, and the read presents the density they are laid on
+(R1955, R1968, R1970). At K = 128 (7 bits) it recovered at the geared filter's pace on both streams (first hit 0.57 to
+1.35 of it, settle 1.03 to 1.28), and overshot as far on LIGO (0.67 against 0.61; in time order 0.65 against 0.64). On
+KiDS its median overshoot at ten decades was 1.27 against 0.67, 0.601 above (the band 0.6), with its five-decade first
+hit faster than its band (21.5 cycles against 38): killed there; the twelve overshoots behind each median spread 0.4 to
+2.9 for both.
 
 One bit with this capped gear overshot 1.29 on LIGO, against 1.21 for run 3's gear, and 0.88 on KiDS, against 2.97. So
 on KiDS the cap took most of the overshoot away and on LIGO none of it. Run 3's largest, at m = 3, were not run again.
