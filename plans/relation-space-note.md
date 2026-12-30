@@ -21,10 +21,11 @@ not in force.
    two can stand relative to each other: from all of one and none of the other to the inverse (T24). a and b are a pair
    that says how much of the one and how much of the other (T26), and carry no scale (T4). A and B are the relations'
    scale, and A = B says the two have the same scale (T26). If all of a and b are known, every way they stand, the whole
-   relation space is known (T2); T3 adds that this is to know A and B, which §5 puts to Tom, since a and b carry no
-   scale and A and B are it. (Claude: the definition is read under item 2, a relation space being had only with A = B.)
+   relation space is known (T2), and with it A/B = 1, which is why A and B are written in capitals (T28): their ratio,
+   never their size. Classical: a shape without a size (similar figures; homogeneous coordinates) (T3, T27). (Claude:
+   the definition is read under item 2, a relation space being had only with A = B.)
 2. **Only where A = B.** In a relation space A and B are anchored, and to be anchored they are the same, "the same size"
-   in T8, the same scale (T26); if A ≠ B there is no relation space (T9).
+   in T8, the same scale (T26), the capitals meaning A/B = 1 (T28); if A ≠ B there is no relation space (T9).
 3. **Two places to read from.** A read is from outside the relation space or from inside it (T20, T21).
 4. **Outside, A = B: a circle.** The two relations have the same scale and form a circle, and both are seen in one read
    (T21, T26). To assign A = B says only that the two are equal at 1, and gives no scale (T17). With A = B assigned, no
@@ -95,9 +96,10 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
 - **T23.** "yes. from inside the relation, you stand on a particular a/b but you have no idea which a or which b."
 - **T24.** "a relation space consists of two relations, the set of all the ways the two relations can stand relative to
   each other. from all of one relation to none of the other relation and the inverse."
-- **T25.** "drop the apple and hemisphere pictures, apparently metaphor is not allowed."
-- **T26.** "No, A and B are the relations scale. A = B says they have the same scale. a and b are a pair that says how
-  much of a and how much of b"
+- **T25.** "drop the apple and hemisphere pictures, apparently metaphor is not allowed." \1
+- **T27.** "this is standard stuff from classical." (Asked whether knowing every way a and b stand gives A and B, or
+  only A = B.)
+- **T28.** "A and B are uppercase because A/B=1"
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
@@ -105,8 +107,9 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - T5 and T6 came before T8 and T9; §1 follows the later: A ≠ B is no relation space (T9, T21), not another way to know
   one. T7's cases, A known and B not, and neither known, are not superseded by T9; T7 says that in them all one has is a
   and b. §1 does not yet place them (§5).
-- T2 and T3 are read as knowing all of a and b, every way they stand, which is knowing A and B; inside, one stands on a
-  single a/b and knows neither (T13, T23). So the single vantage has a and b, not all of them.
+- T2 and T3 are read as knowing all of a and b, every way they stand, which is knowing A/B = 1 and not the size of A or
+  B (T27, T28); inside, one stands on a single a/b and knows neither (T13, T23). So the single vantage has a and b, not
+  all of them.
 - T15's "assign" and "don't assign" are read as T20 and T21's outside and inside: assigning A = B is the read from
   outside; not assigning it, while A = B holds in fact (T8), is the read from inside, where A = B is assumed (T21). This
   is the hinge of items 4, 7 and 8 and of R1982.
@@ -165,16 +168,13 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **For Tom first, since §1 is built on it:** whether assigning A = B is the read from outside and not assigning it the
   read from inside (§2's hinge).
 - What the read with A ≠ B (item 5) is a read of, there being no relation space (T9).
-- Whether knowing all of a and b gives A and B (T3), or only A = B: a and b carry no scale (T4), and from outside every
-  way the two stand is seen and the scale must still be injected (items 4, 6; T11, T17).
 - How a read from inside, knowing neither which a nor which b (T23), finds that it is at the nexus (item 8). §3's
   reading: by order alone.
 
 - Whether T16's "gravity can say" meant "we can say" or gravity.
 - R1982's three phrases not Tom's (after §1): "every direction is like every other"; "the a side ... the b side"; "in
   relation space" of assigning.
-- Whether §2's readings stand: assign as outside and not assigning as inside; T23's "a/b" a pair; T2 and T3 against the
-  single vantage.
+- Whether §2's readings stand: assign as outside and not assigning as inside; T23's "a/b" a pair.
 - T7's cases, A known and B not, and neither known: where they stand in §1.
 - What the Cauchy mechanism is, and whether §3's reading of it (a plane, the angle unsigned) is Tom's.
 - Names and definitions for home and the horizon, the read, the write, K and capacity, and the read from outside.
