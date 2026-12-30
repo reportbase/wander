@@ -3319,6 +3319,11 @@ the discrete cannot interface with the continuous while it has a scale, so the w
 pair meets in ratios; the scale stays the write's, and the cost is the scale and the quantization loss. It amends
 R1975's switching, marked so in SPN, rules.md and CLAUDE.md; §1 and the physics front note follow.*
 
+*30 December 2026: R1977 and R1978 recorded (Tom: "rule and record"). R1977: "read" translates as the continuous acting
+and "write" as the discrete acting, a translation and not a swap in the text. R1978: the horizon is the continuous's
+end, there and not knowable; never say it does not exist. Said in §1 after R1976, and R1978 at the horizon in physics
+§1. The papers' two "never reached" are the light cone's and stand.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
