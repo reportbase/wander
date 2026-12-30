@@ -1,3 +1,9 @@
+*`plans/prw-plan.md` (30 Dec 2026; Tom: "but a real universe has the interface  between the discrete and the continuous.";
+"yes, plan the pool table with read-write contacts"): a pool table whose contacts are read–write pairs. Planned, not run.* At a
+contact one of K places a side is kept of how a and b stand, and the balls go on from its middle. On paper momentum and energy
+balance and every path runs backward exactly; the stretch of an ordinary contact is gone, and like starts are drawn together, by
+about ln K/K² a contact. A made table, never evidence about the world (R1745).
+
 *`plans/csp-plan.md`, `runs/csp/` (30 Dec 2026; Tom: "yes", to cushions that give back less when hit harder): `pool-engine.js`'s
 cushion now gives back 0.85/(1 + 0.00505·w²/(G·R)), w the speed straight into it (`railGives`, `RATIO.fadeRail`).* The shape is a
 measured snooker cushion's (Mathavan and others 2009), the level the engine's own. One number fitted, so no test. The break's
