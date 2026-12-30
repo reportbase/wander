@@ -90,3 +90,11 @@ does in sixteen. Called even it does not, so it is the share that does it. A cus
 number put in for it standing for a good deal of the cushion's working, and after two or more the guess is only somewhere to begin. The share's own
 corrections stop helping after about four flights. The hand's error was not looked at, nor other balls in the way. Nothing in the engine or
 the games is changed.
+
+## Tried in nine-ball, in the games repo
+
+30 December 2026 (Tom: "yes, try it in 9-ball"). For each pot the share weighed 171 powers and heights by how good a shot at the
+next ball the white would be left, with no flight, and the best six were flown beside the twelve set shots the computer already
+flies. With the hand's error the leave was 3 to 5 in 100 better, and six more set shots did 1 to 6. It won no more games: 2,207 to 2,171 against the player as it
+is, on racks kept for that count, after 954 to 874 on the first racks. The rule set before those racks was twice the
+spread luck gives; this is half of one. So nothing was put into the games. A dozen flights already find a leave about as good as the hand can use.
