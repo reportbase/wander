@@ -2961,6 +2961,24 @@ is still cited; no ruling and no claim's kind changed, and the claims keep their
 whether to add it: "yes"). Shaken, a home in hollows brings reads of a thing at rest, and the record of its goings
 tells the thing with no clock; home itself does not close in. No ruling is made or changed.*
 
+*30 December 2026: three cold reads of 29 December's edits, and what they found put right (Tom: "fix them all").* Each
+read had the day's diff, the papers and the rules, and no view of ours. No result or number fell. Put right in *Reads and
+Writes*: §1, §2 and §4 now say that K coming out of physical space's situation is the noise hypothesis, failed as worded
+(R1958, R1945); the weight is the share of a write's K places, not a count of a read's (R1924, read by R1955 and R1965),
+in §1, §2 and §3; the §2 crossing argument cites `papers/k-note-long.tex` F2 and earns its "reflection" in order; the
+square roots hold at every K whose 2K-gon can be drawn with ruler and compass, not only at powers of two; "setting" in §4
+said as R1939's noun; a repeated paragraph in §2 folded into the next. In §5, what the C cuts broke: the figures C5.35 and
+C5.36 cite are back, "in fractions" and "only" restored, the chain's "the two" named, the comparer named. §5's map and
+§16 no longer say the Cauchy comes with the K places (R1965). In §15a the superconducting ring and the point drawn over a
+crystal keep an end, not a place, so they miss the first two of the write's three (as §5 and C5.57 have it; C5.93 too);
+the hold has R1958's form, not its comparison; the world-of-cycles hypothesis is back as worded (R1966) and loses gravity;
+the pool engine's steps as *The Pool Engine* §8 gives them. C1.13 is in line with R1959 and C4.47's ratio is run 4's, 4.4
+to 6.0 (5.3 to 8.2 as an amount), not 3 to 6. In the physics paper: the engine hands no break to the tick since TBT run
+3 and steps no slope; a write's cost, not the read's, goes by K; the moved runs of §9.5 to §9.7 and §13.3 no longer have
+the read find, hold or pay (R1957); a write is one act (R1957); §9's opening says which runs were not on measured data or
+not predicted first; §1.1 and §1.3 in line with R1959 and R1962; RQF's median is the lower half's; the tick of §6.4 is a
+law of motion's (R1966); §13.5's ratio as above.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
