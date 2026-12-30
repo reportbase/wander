@@ -1,0 +1,120 @@
+made: 148 places, 130 reached, 86 potted or kept the turn
+  aid    fine   one 73 two 86 pot 62
+  aid    fair   one 48 two 67 pot 55
+  aid    loose  one 27 two 49 pot 43
+  aid    aim    one 62 two 76 pot 56
+  aid    power  one 79 two 92 pot 64
+  aid    height one 75 two 88 pot 64
+  chance fine   one 76 two 88 pot 60
+  chance fair   one 49 two 70 pot 54
+  chance loose  one 27 two 49 pot 44
+made, none: 43 places, 39 reached, 18 potted or kept the turn
+  aid    fine   one 93 two 99 pot 44
+  aid    fair   one 71 two 90 pot 41
+  aid    loose  one 44 two 72 pot 36
+  aid    aim    one 89 two 96 pot 44
+  aid    power  one 88 two 97 pot 44
+  aid    height one 87 two 97 pot 44
+  chance fine   one 89 two 99 pot 46
+  chance fair   one 64 two 84 pot 44
+  chance loose  one 38 two 63 pot 39
+made, one: 36 places, 33 reached, 25 potted or kept the turn
+  aid    fine   one 86 two 97 pot 70
+  aid    fair   one 56 two 74 pot 62
+  aid    loose  one 32 two 52 pot 49
+  aid    aim    one 70 two 86 pot 65
+  aid    power  one 86 two 96 pot 71
+  aid    height one 79 two 94 pot 71
+  chance fine   one 87 two 94 pot 69
+  chance fair   one 55 two 75 pot 63
+  chance loose  one 29 two 53 pot 51
+made, two: 38 places, 33 reached, 26 potted or kept the turn
+  aid    fine   one 58 two 78 pot 73
+  aid    fair   one 29 two 51 pot 65
+  aid    loose  one 14 two 33 pot 47
+  aid    aim    one 43 two 63 pot 62
+  aid    power  one 66 two 87 pot 77
+  aid    height one 67 two 82 pot 78
+  chance fine   one 67 two 82 pot 62
+  chance fair   one 39 two 62 pot 56
+  chance loose  one 21 two 41 pot 40
+made, ball: 31 places, 25 reached, 17 potted or kept the turn
+  aid    fine   one 45 two 60 pot 65
+  aid    fair   one 25 two 41 pot 57
+  aid    loose  one 12 two 30 pot 42
+  aid    aim    one 35 two 49 pot 57
+  aid    power  one 72 two 85 pot 66
+  aid    height one 58 two 77 pot 67
+  chance fine   one 52 two 72 pot 65
+  chance fair   one 29 two 49 pot 57
+  chance loose  one 14 two 33 pot 46
+games: 167 places, 148 reached, 61 potted or kept the turn
+  aid    fine   one 80 two 90 pot 36
+  aid    fair   one 64 two 80 pot 31
+  aid    loose  one 49 two 67 pot 28
+  aid    aim    one 77 two 88 pot 34
+  aid    power  one 82 two 93 pot 37
+  aid    height one 80 two 92 pot 37
+  chance fine   one 85 two 95 pot 27
+  chance fair   one 67 two 83 pot 24
+  chance loose  one 51 two 69 pot 23
+nine: 25 places, 21 reached, 6 potted or kept the turn
+  aid    fine   one 81 two 94 pot 22
+  aid    fair   one 69 two 84 pot 20
+  aid    loose  one 55 two 73 pot 22
+  aid    aim    one 81 two 89 pot 26
+  aid    power  one 84 two 93 pot 23
+  aid    height one 79 two 91 pot 24
+  chance fine   one 79 two 94 pot 24
+  chance fair   one 65 two 82 pot 24
+  chance loose  one 50 two 66 pot 25
+eight: 28 places, 26 reached, 17 potted or kept the turn
+  aid    fine   one 77 two 87 pot 54
+  aid    fair   one 62 two 77 pot 39
+  aid    loose  one 48 two 65 pot 35
+  aid    aim    one 70 two 81 pot 47
+  aid    power  one 85 two 95 pot 56
+  aid    height one 82 two 94 pot 57
+  chance fine   one 84 two 93 pot 38
+  chance fair   one 64 two 75 pot 30
+  chance loose  one 51 two 66 pot 30
+one: 29 places, 28 reached, 17 potted or kept the turn
+  aid    fine   one 74 two 84 pot 56
+  aid    fair   one 59 two 76 pot 51
+  aid    loose  one 49 two 66 pot 47
+  aid    aim    one 72 two 85 pot 54
+  aid    power  one 80 two 93 pot 59
+  aid    height one 77 two 90 pot 60
+  chance fine   one 87 two 95 pot 42
+  chance fair   one 72 two 85 pot 39
+  chance loose  one 58 two 74 pot 38
+bank: 28 places, 22 reached, 10 potted or kept the turn
+  aid    fine   one 83 two 95 pot 39
+  aid    fair   one 72 two 81 pot 31
+  aid    loose  one 56 two 70 pot 29
+  aid    aim    one 81 two 95 pot 36
+  aid    power  one 84 two 95 pot 39
+  aid    height one 80 two 88 pot 36
+  chance fine   one 90 two 97 pot 24
+  chance fair   one 70 two 84 pot 22
+  chance loose  one 52 two 72 pot 23
+straight: 29 places, 26 reached, 10 potted or kept the turn
+  aid    fine   one 83 two 93 pot 35
+  aid    fair   one 69 two 86 pot 34
+  aid    loose  one 54 two 72 pot 31
+  aid    aim    one 79 two 87 pot 35
+  aid    power  one 86 two 92 pot 36
+  aid    height one 81 two 94 pot 36
+  chance fine   one 88 two 98 pot 30
+  chance fair   one 73 two 91 pot 26
+  chance loose  one 55 two 77 pot 23
+carom: 28 places, 25 reached, 1 potted or kept the turn
+  aid    fine   one 81 two 90 pot 4
+  aid    fair   one 56 two 79 pot 4
+  aid    loose  one 36 two 59 pot 2
+  aid    aim    one 82 two 90 pot 4
+  aid    power  one 77 two 88 pot 4
+  aid    height one 79 two 93 pot 4
+  chance fine   one 84 two 93 pot 2
+  chance fair   one 58 two 79 pot 2
+  chance loose  one 36 two 59 pot 0
