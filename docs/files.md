@@ -1083,6 +1083,15 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`two-looks.html`, when will it get here? (30 Dec 2026, Tom: "physics paper needs demos").* `plans/physics-demos.md`,
+section 1; the first demo made for *Reads and Writes in Physics*, §4.1's time to contact (Lee 1976). A train comes at a
+camera that keeps how large it looks at each tick; under it a toy a third as large, as far off and as fast, whose looks
+are the same. Under them how large it looked, cut into pieces of what it has grown since, a piece a tick, against when
+it does come; under that ten sizes by twenty-two distances. `?go=steady|brakes|faster`; `?by=looks|one|angle`; `?size=`
+0.5 to 4 (half its height), `?far=` 8 to 40, `?pace=` 2 to 6 a tick, `?t=` ticks gone, 1 at the second look; `?play=1`.
+`window.__looks` (`state`, `at`, `look`, `tell`, `told`, `comes`, `right`, `cell`, `last`, `R`, `C`). It links to the
+physics paper.
+
 *`hanging-mobile.html`, a hanging mobile (30 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section 74;
 §2's "Packaging is a way of writing" (C2.15, R1762, R1763). Four things on three rods, two to a rod, each dragged down
 to be heavier. Under it each one's share, and what the places of the three hooks alone tell of it; under that all 15
