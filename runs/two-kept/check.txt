@@ -1,0 +1,49 @@
+1, 2. No move told by the ones before. Cost in bits a read at the same loss, less is better: last step, Jayant's, mean of ten; then what Jayant's saves
+  places 1.0 of a steady step
+    a bell                           0.95    0.60    0.42   saves +0.35   (bits 2.61 2.26 2.08; loss 0.1005 0.0997 0.0998)
+    even up to a most                0.73    0.47    0.34   saves +0.26   (bits 2.41 2.13 2.00; loss 0.0979 0.1006 0.0999)
+    falls off alike                  1.12    0.67    0.41   saves +0.45   (bits 2.74 2.33 2.07; loss 0.1069 0.1015 0.1003)
+    a bell, rests 90                 0.67   -0.18   -0.50   saves +0.85   (bits 2.25 1.41 1.09; loss 0.1123 0.1111 0.1103)
+    a bell, rests 99                -0.80   -0.94   -0.86   saves +0.14   (bits 0.76 0.62 0.70; loss 0.1147 0.1148 0.1147)
+    one size                        -0.66   -0.54   -0.48   saves -0.12   (bits 1.11 1.11 1.12; loss 0.0860 0.1017 0.1095)
+    one size or a rest              -0.45   -0.52   -0.54   saves +0.07   (bits 1.15 1.10 1.09; loss 0.1086 0.1060 0.1042)
+    +10 one in 11, else -1          -0.95   -1.02   -1.12   saves +0.08   (bits 0.61 0.57 0.53; loss 0.1153 0.1101 0.1009)
+    3 in 100 twenty times larger    -0.20   -0.36   -0.52   saves +0.15   (bits 1.32 1.25 1.11; loss 0.1209 0.1085 0.1041)
+    1 in 1,000 fifty times larger   -0.46   -0.50   -0.50   saves +0.04   (bits 1.12 1.12 1.11; loss 0.1113 0.1058 0.1073)
+    one size, rests 90              -0.24   -0.76   -0.85   saves +0.51   (bits 1.34 0.81 0.74; loss 0.1121 0.1141 0.1103)
+    one size, rests 99              -1.15   -1.23   -0.99   saves +0.08   (bits 0.44 0.36 0.60; loss 0.1103 0.1101 0.1099)
+  places 0.5 of a steady step
+    a bell                           1.04    0.50    0.32   saves +0.54   (bits 3.80 3.27 3.08; loss 0.0216 0.0217 0.0217)
+    even up to a most                0.68    0.27    0.17   saves +0.41   (bits 3.44 3.03 2.93; loss 0.0217 0.0218 0.0218)
+    falls off alike                  1.24    0.57    0.28   saves +0.68   (bits 4.00 3.33 3.05; loss 0.0218 0.0217 0.0216)
+    a bell, rests 90                 0.55   -1.07   -1.47   saves +1.62   (bits 3.27 1.68 1.27; loss 0.0229 0.0223 0.0223)
+    a bell, rests 99                -1.88   -2.05   -2.05   saves +0.17   (bits 0.82 0.68 0.68; loss 0.0237 0.0229 0.0230)
+    one size                        -1.69   -1.65   -1.62   saves -0.04   (bits 1.09 1.10 1.12; loss 0.0212 0.0221 0.0222)
+    one size or a rest              -1.41   -1.65   -1.67   saves +0.24   (bits 1.33 1.10 1.09; loss 0.0226 0.0219 0.0219)
+    +10 one in 11, else -1          -2.13   -2.18   -2.25   saves +0.05   (bits 0.61 0.57 0.53; loss 0.0224 0.0221 0.0213)
+    3 in 100 twenty times larger    -1.40   -1.47   -1.51   saves +0.07   (bits 1.33 1.30 1.26; loss 0.0227 0.0217 0.0215)
+    1 in 1,000 fifty times larger   -1.64   -1.65   -1.64   saves +0.01   (bits 1.11 1.11 1.12; loss 0.0221 0.0216 0.0217)
+    one size, rests 90              -0.93   -1.89   -2.00   saves +0.96   (bits 1.79 0.86 0.75; loss 0.0229 0.0221 0.0222)
+    one size, rests 99              -2.29   -2.38   -2.20   saves +0.09   (bits 0.44 0.37 0.55; loss 0.0227 0.0219 0.0220)
+   a bell again, two other seeds, at 1: 0.955  0.604  0.422; 0.959  0.606  0.423
+   a bell by memory, at 1.0: T=1: 0.95  T=1.5: 0.69  T=2: 0.60  T=3: 0.52  T=5: 0.46  T=10: 0.42  T=30: 0.40
+   a bell by memory, at 0.5: T=1: 1.04  T=1.5: 0.60  T=2: 0.50  T=3: 0.42  T=5: 0.36  T=10: 0.32  T=30: 0.30
+3. A thing that holds still, bits of narrowing a read: at 1.0: T=1 1.000, T=2 0.339, T=10 0.056; at 0.5: T=1 1.538, T=2 0.456, T=10 0.071; worked for T=2, half its step always: 0.339, 0.456
+4. On the ring, K whole, cost by log2 K: last step, Jayant's, mean of ten
+    to and fro  move 0.01 at 1.0:   5.12    4.93    4.85   (log2 K 7.11 6.39 5.80; home off after a read, mean square over the move's 0.0978 0.2102 0.6966)
+    to and fro  move 0.01 at 0.5:   4.92    4.87    4.85   (log2 K 7.71 7.49 7.29; home off after a read, mean square over the move's 0.0245 0.0417 0.0881)
+    to and fro  move  0.1 at 1.0:   1.64    1.59    1.56   (log2 K 3.82 3.03 2.78; home off after a read, mean square over the move's 0.0675 0.2057 0.3505)
+    to and fro  move  0.1 at 0.5:   1.59    1.55    1.55   (log2 K 4.45 4.23 4.30; home off after a read, mean square over the move's 0.0203 0.0343 0.0327)
+    bell        move 0.01 at 1.0:   5.44    5.08    4.89   (log2 K 7.10 6.76 6.57; home off after a read, mean square over the move's 0.1013 0.0969 0.0976)
+    bell        move 0.01 at 0.5:   5.60    5.07    4.89   (log2 K 8.37 7.84 7.66; home off after a read, mean square over the move's 0.0214 0.0216 0.0214)
+    bell        move  0.1 at 1.0:   2.08    1.74    1.57   (log2 K 3.83 3.50 3.33; home off after a read, mean square over the move's 0.0886 0.0861 0.0873)
+    bell        move  0.1 at 0.5:   2.26    1.74    1.57   (log2 K 5.08 4.55 4.37; home off after a read, mean square over the move's 0.0200 0.0202 0.0205)
+5. A bell whose size goes sixteenfold up and down: last step, Jayant's, mean of ten
+    every  5 reads, at 1.0:   3.37    3.08    2.94
+    every  5 reads, at 0.5:   3.31    2.64    2.47
+    every 20 reads, at 1.0:   2.59    2.46    2.77
+    every 20 reads, at 0.5:   2.54    2.18    2.28
+    every 60 reads, at 1.0:   1.93    1.87    2.34
+    every 60 reads, at 0.5:   1.90    1.64    1.98
+6. Reads after which the next places are wider than home's last step, by a bell, at 1: T=1 0.00, T=2 0.63, T=10 0.69; at 0.5: T=1 0.00, T=2 0.36, T=10 0.38
+7. The fall in parts of w^2 for y = 0..5 (exact): 1/8 1/8 9/8 25/8 49/8 81/8; so the mean of w^2 is at most 8 moves' mean square, the loss at most 2/3 of it, at any T

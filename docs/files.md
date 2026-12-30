@@ -1,3 +1,7 @@
+*`plans/two-kept.md`, `runs/two-kept/` (30 Dec 2026; Tom: "yes, check his rule in our cycle").* Jayant's width, from the
+place kept and the old width apart, against home's last step, in the cycle on made streams: 0.35 of a bit a read cheaper for a
+bell's moves at the same loss, a third as fast for a thing that holds still. Predictions first, two small misses. No ruling.
+
 *`plans/step-again.md`, `runs/step-again/` (30 Dec 2026; Tom: "yes, go back to the paper").* How a write can lay its places
 without knowing the Cauchy (R1958): by home's last step, each edge standing to the one before as home does to where it was,
 K being how many that takes; the same K as R1871's (exact), with the last place short. Ruled: R1967. Searched for the same day: the width is Stroh's (1970), the laying Meggitt's (1962), the two together not found.
