@@ -383,10 +383,11 @@ computationally very different, the read computing nothing and what is computed 
 among it (R1972). The discrete and the continuous interlock, imperfectly: the discrete cannot be said in the
 continuous's terms, nor the continuous in the discrete's, and the imperfection is the quantization loss, 1 −
 sinc²(π/2K), never zero at any K (R1974). The read gives no value: it presents ratios, with no scale, and the write is a
-perspective with a scale, its own, taking the read at that scale; one may switch between the two perspectives as needed,
-and the switch has a cost, the loss one way and the scale the other (R1975). One number stands between relation space
-and physical space, the thumb's value: relation times it is length. The step rules, the handover and the two shares need
-no other length, and m alone is a second, from the thing. So the relation of two anchored relations can be known without
+perspective with a scale, its own, taking the read at that scale (R1975). One change of perspective is needed: the
+discrete cannot meet the continuous while it has a scale, so the write strips out its own scale and the pair meets in
+ratios, at the cost of the scale and the quantization loss (R1976). One number stands between relation space and
+physical space, the thumb's value: relation times it is length. The step rules, the handover and the two shares need no
+other length, and m alone is a second, from the thing. So the relation of two anchored relations can be known without
 their size, and a size never without a relation, a measured length being a relation to a standard. The knowing is
 physical space's, us included, never the read's. That is relation space's one power. The ring and the circle are part of
 the full picture and stay in it; they are not needed to understand K. That physical space gives K says whose it is, and
