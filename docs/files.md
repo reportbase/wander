@@ -1037,6 +1037,14 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`shelf-every-size.html`, a shelf for every size (30 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`,
+section 71; §8's "Something to read in every doubling" (C8.4). Things of 8, 16 or 40 sizes, each twice the last, given
+room in a cupboard by the density at 2^k thumbs, 2/(2^k + 2^−k), the size in the middle being the thumb; or alike; or to
+the nearest five. The cupboard, to drag, with a post at five of the widest shelf; its length as sizes are added; each
+size's room by halvings; and every size of the forty in the middle in turn. `?shared=read|alike|near`; `?sizes=8|16|40`;
+`?middle=` the power of two, in millimetres; `?go=0`. `window.__shelf` (`state`, `shelves`, `room`, `total`, `SPAN`,
+`ROOM`). No text on it.
+
 *`ball-under-cups.html`, a ball under cups (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section
 70; §5's "How many places to a side" (C5.94). The first page's write with J cups to each side of home and the next cups
 F times as wide as its step; a ball past the end cup is taken as under it. The table, the ball to drag; the last forty

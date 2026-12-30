@@ -3014,6 +3014,9 @@ Widrow's theorem for a quantizer. §4's passage is now "The noise hypothesis, re
 paper's §1.1 and §13.5, the state page, R1940's and R1945's rule lines and their SPN entries are marked retired;
 `plans/nfc-plan.md` and `plans/nfm-plan.md` closed. R1870's definition of K by the fisheye is left as it was.*
 
+*30 December 2026: `shelf-every-size.html` for §8's "Something to read in every doubling", C8.4 (Tom: "build the next
+demo"). The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
