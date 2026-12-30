@@ -3255,6 +3255,16 @@ remaining "sweep" run-in heads, the anchor headings "Born's weight as the read's
 R1498's clock that bridges the continuous and the discrete, pool contact, programs called readers, and §13.5's "What K a
 thing has" against R1809.*
 
+*30 December 2026: fixes after a cold read (7/10) of the R1970–R1974 revision (Tom: "fix them"). Put back as they were:
+§5a's R1765 passage, the nexus where relation space and the world meet (it was reworked though put to Tom), and R1965's
+ruled sentence, "A read has the thumb and the map and no capacity", which C3.5 carries. "A read alone" means one vantage
+with no other, not a read without its write: §5's orientation sentence is "One vantage alone cannot tell its read's
+orientation", and §11's "The read alone holds the 50" is restored. ERA's pair sorted by the write, the one-way read a
+read–write pair; QND's 110 read–write pairs (C15.8 follows); a write adds one like push; §3's two looks "as drawn";
+§10's thumbs drawn, not laid; §2's "the first tells s" restored; "the read's route" defined once in §16; the loss told
+against a finer write in §4 and §6 (C4.11 follows). In the physics paper R1974 is no longer cited for the CDW ripple, a
+different quantity, and §2's restatement of the pair is cut to one line; two broken sentences are mended.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
