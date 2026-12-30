@@ -92,6 +92,30 @@ states for example." Claude's working:
 - **For physics** (Claude's reading): the speed of light is such a declaration, c turning time's units into length's,
   the aspect between the two members with the boost's sign; "c = 1" in natural units is the relativist's A = B.
 
+## The same relation space, different ways to know it
+
+Tom: "you forget if A is known, B is not. and both A and B are not known. in these cases, all you have is a and b. but
+notice, in all the different situations, the relation space it self is in unchanged, these are just different ways to
+know it". Claude's working:
+
+| What is known | What one has | How it is known |
+| --- | --- | --- |
+| A and B, A = B | a, b, a scale, aspect 1 | geometry's circle: amounts in one unit both ways |
+| A and B, A ≠ B | a, b, a scale, aspect B/A | the ellipse: the corner at B/A in the turn's measure |
+| A, not B | a, b, a scale on one side | amounts on a's side only; no aspect declared |
+| neither | a and b alone | ratios with no scale: the read's own case |
+
+- **The relation space is unchanged in every row** (Tom): every ratio, the ring, home, the horizon, the weight and the
+  places' equal weights are fixed by a and b, whatever is known of A and B. The rows differ only in what physical space
+  adds, a scale, an aspect, a sign; those are the knowing's, not the space's.
+- **The last row is what every row shares**: each other row is it with declarations added. It is the continuous as the
+  read presents it (R1975, R1977), and where R1976's stripping ends: the write takes whichever row it starts from down to
+  a and b alone to meet the continuous, so the cost is always whatever A and B added.
+- **The ellipse and the circle are not shapes of the space** (Claude's reading) but maps from physical space's measures,
+  such as the even turn, onto the same shares; geometry's A = B is the map on which the turn's measure and the shares
+  agree at the corner. This sharpens the sections above: "an elliptical relation space" is the one relation space known
+  through A ≠ B.
+
 ## Open
 
 - Whether to rule the draft (R1979 was free on 30 Dec 2026; check again before taking it).
@@ -102,4 +126,6 @@ states for example." Claude's working:
   as setting the corner.
 - Whether the papers' κ is best said as the aspect squared, with its sign a second declaration, and whether c as that
   declaration is to be said in the physics paper.
+- Whether the draft ruling should say the relation space is one and the rows are ways to know it, and whether "A, not B"
+  needs more than a row (what of the corner when only one member is sized).
 - The rewrite of *Reads and Writes* on R1970 to R1978 and this, held until this is settled.
