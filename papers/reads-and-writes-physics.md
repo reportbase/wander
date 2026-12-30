@@ -1929,8 +1929,9 @@ it is not. Where the error is as large as the parallax, 16% of the readings are 
 Averaging the inverses as if they were distances gives the transformation bias (Smith and Eichhorn 1996; Luri et al.
 2018): a ratio with an error is taken for an extent without one. Of the misplaced boundaries in this paper, this is the
 one shown to cause a known difficulty, and not to invert noisy parallaxes one by one is Bailer-Jones's (2015) advice.
-Lutz and Kelker's bias (1973) is another thing: it comes from how the stars are spread in depth, more of them lying
-beyond a measured parallax than within it.
+(*Which do you average?*, `average-first.html`, shows it on a lighthouse sighted from the shore, the average taken
+before and after, and the middle one, which is the same either way.) Lutz and Kelker's bias (1973) is another thing: it
+comes from how the stars are spread in depth, more of them lying beyond a measured parallax than within it.
 
 Five runs put this to measured parallaxes and to published values, the last of them in §7.3. All are reproductions.
 Below, ϖ is a star's parallax in Gaia's third release, after Lindegren et al.'s (2021) correction of the zero point,

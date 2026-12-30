@@ -1093,6 +1093,17 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`average-first.html`, which do you average? (30 Dec 2026, Tom, asked whether to build the averaging demo: "yes").*
+`plans/physics-demos.md`, section 6; *Reads and Writes in Physics* §7.2. A lighthouse straight out from one place on the
+shore, sighted many times from another, each sighting slipping a little on a board. Two ways to its distance: take one
+sighting from them all and turn it over once, or turn each over and take one distance. By the average they part, the
+more the larger the slip, and the second does not settle; by the middle one they are the same, the lines that never meet
+put in order past the far end. Under them each way's answer as the sightings go on, 1 to 3,001, and at every size of
+slip over a hundred goes. `?take=average|middle`; `?lost=kept|out`; `?scope=true|off` (every sighting 0.12 over);
+`?slip=`, 0 to 1, a share of the true reading; `?n=`, 1 to 1001, odd; `?far=`, 1.5 to 4.5; `?seed=`. `window.__sights`
+(`state`, `bell`, `sight`, `both`, `right`, `mean`, `mid`, `midFar`, `sights`, `goes`, `xOf`). It links to the physics
+paper.
+
 *`bad-link.html`, which card is wrong? (30 Dec 2026, Tom: "yes, build the bad link demo").* `plans/physics-demos.md`,
 section 5; *Reads and Writes in Physics* §7.3 (CHN, LTR). Three, four or five sticks, and a card to every two that says
 how many times as long the one is as the other; a card pressed is told too long, then too short, then right. Two ways to

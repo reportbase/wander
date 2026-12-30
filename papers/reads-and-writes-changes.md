@@ -3695,3 +3695,6 @@ the middle ball demo"). The passage names the page. No figure, verdict or ruling
 
 *30 December 2026, the same day: `bad-link.html` for §7.3's loops of links, two ways to the wrong one side by side (Tom:
 "yes, build the bad link demo"). The passage names the page. No figure, verdict or ruling is changed.*
+
+*30 December 2026, the same day: `average-first.html` for §7.2's parallaxes turned over and averaged, two ways side by
+side (Tom, asked whether to build it: "yes"). The passage names the page. No figure, verdict or ruling is changed.*

@@ -28,7 +28,7 @@ gone through.
 | A buried thing's depth is had from how wide its pull's curve is, with no mass known, until something else lies near (§6.4.4) | `buried-pipe.html` | yes: the ground's weight guessed, for the usual way alone; a second pipe beside it, or a tank for the pipe, for both |
 | The most is passed on when the two are equal: a ball to a ball, a source to its load (§6.5) | `middle-ball.html` | yes: the middle ball away, too light or too heavy; balls of clay |
 | How far off a thing is, from two standpoints (§7.1) | `tree-sights.html`, `head-turn.html`, `parallax.html` | yes, on `tree-sights.html`: the same spot twice; the paces not counted |
-| Turning measured parallaxes over into distances and averaging them goes wrong (§7.2) | `parallax.html`, in part | to make |
+| Turning measured parallaxes over into distances and averaging them goes wrong (§7.2) | `average-first.html`; `parallax.html`, in part | yes: the lines that never meet thrown out; a sight that is a little off |
 | A loop of links that does not close says one is wrong, and loops that share links say which (§7.3) | `bad-link.html`; `ladder.html` has the rungs | yes: three sticks; two cards that agree; all of one stick's cards |
 | What gets through two polarizers is a share told by how they stand, and a third put between lets light through again (§8.1, §8.4) | `third-glass.html`; `many-rings.html`, for a spin | yes: the third on top or underneath; light that is only sifted and leaves a glass as it came |
 | A direction carried round a loop comes back turned by the area gone round (§5.4, §8.5) | `arrow-round.html` | yes: set by a compass |
@@ -222,3 +222,45 @@ none with three. Two wrong, with four sticks: a good card is named in 24 of 60, 
 card in all 180. One card wrong by a factor at random from 1.1 to 2: named by both in 2,000 of 2,000. Mouse, touch,
 keys, buttons, light and dark, windows of 320, 390, 700 and 920, with no errors. `npm test` was not run, nor a real
 phone.
+
+## 6. Which do you average? (`average-first.html`)
+
+30 December. §7.2, parallaxes as measured: the transformation bias (Smith and Eichhorn 1996; Luri et al. 2018).
+
+**What it shows.** A lighthouse straight out from one place on the shore, sighted again and again from another, one
+stretch along. Each sighting slips a little on a board one stretch out, either way alike. How far in the line comes
+there is a ratio, and the distance is one over it. Two ways to one distance from them all: take the average sighting and
+turn it over once, or turn each over and take the average distance. Slips that are even on the board are not even out at
+sea: a slip one way brings the crossing in a little, and the same slip the other way sends it far out, or past the end,
+so that the line never meets. So the average distance is drawn off, and it has nothing to settle to, however many there
+are. At small slips the far crossings are too rare to be met in a few hundred sightings, and it does no harm; from a
+slip of about a third of the reading it shows.
+
+**Where the two ways are one.** Take the middle one in place of the average. Turning over keeps the order, so the middle
+sighting's distance is the middle distance, the same number. The lines that never meet have to be kept, and put in order
+past the far end, since they are the far side of the row and not distances behind you.
+
+**What is taken away, first.** The lines that never meet. Thrown out, the average of the distances comes out too far;
+and where the slips are as large as the reading, the average sighting, and the middle one too, come out too near. They
+looked like mistakes and were half of what balanced the rest.
+
+**What is taken away, second.** That the slips fall alike to either side. With the sight a little off, every sighting is
+over by the same, and both ways are wrong, by the average and by the middle, however many are taken. The average
+distance is then sometimes right by one fault making up for the other.
+
+**Every case at once.** What each way says as the sightings go on, from one to 3,001; and at every size of slip, from
+none to as large as the reading, where the middle two thirds of a hundred goes come out.
+
+**What it does not show.** That the middle is the better: with bell slips the average sighting comes a little closer.
+That averaging distances is always wrong: with slips of a fifth of the reading or less both ways are within a tenth. The
+green band is a tenth to either side, which is declared. The stretch of shore is an amount, or here a unit, that both
+ways use alike. Known, and no finding of ours. The page opens on one set of sightings, picked as a middling one; *Sight
+again* gives others.
+
+**Checked.** In the page's own code, a thousand goes of 301 sightings each at 2.4 stretches. Within a tenth, by the
+average sighting and by the average distance: at a slip of 0.2, 1,000 and 999; at 0.3, 1,000 and 188; at 0.5, 1,000 and
+111; at 1, 919 and 56. By the middle one the two ways were the same in every go at every slip, and within a tenth in
+1,000 at 0.3, 994 at 0.5 and 835 at 1. With the lines that never meet thrown out, at a slip of 1 neither average was
+right in any go, the one 22% short and the other 2.3 times too far, by the middling go. With the sight off, the average
+sighting was right in none at any slip. Mouse, touch, keys, buttons, light and dark, windows of 320, 390, 700 and 920,
+with no errors. `npm test` was not run, nor a real phone.
