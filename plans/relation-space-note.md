@@ -36,6 +36,15 @@ them in their archived senses, which are not in force. 7. **Claude's readings, n
 one side of the nexus to the other, which is why the halves are equal; the first thing a read settles is which side of
 the nexus it is on, one bit at K = 2; with K places, K/2 on each side for even K, the nexus inside the middle place for
 odd K; the write strips a scale where geometry injects one; the parallax runs as the measured cost of a wrong scale.
+8. **Outside and inside, the apple** (Tom: "A = B says the front hemisphere and back hemisphere have are the same size
+   and forms a circle. Here, both sides are visible in one read. A != B means that the two realtions form an ellipse and
+   are not a full relation. in either case, the read is from outside the space. if the read is from inside the relation
+   space, and A =B is assumed, even though neither A or B is known, than the read has a singlr vantage. and that bring s
+   the cau6chy mechanism."; "think about it like an apple."; "from inside the relation, you stand on a particular a/b
+   but you have no idea which a or which b."). From outside, A and B are the two hemispheres' sizes: equal, a circle,
+   both sides seen in one read; unequal, an ellipse, not a full relation. From inside, A = B is assumed with neither
+   known: the single vantage, which brings the Cauchy mechanism. Inside, one stands on a particular a/b and does not
+   know which a or which b.
 
 30 December 2026. Worked out with Tom after R1977 and R1978, and saved at his word ("create a note to save these").
 Tom's words are quoted; the rest is Claude's working, marked so where it is a reading.
@@ -322,6 +331,31 @@ working:
   scaled: the circle given a size, lengths and amounts.
 - **The marked places are seen from inside** (Claude's reading): not things in the relation space but what it has seen
   from within, which is why defining A = B, stepping outside, takes all three away at once.
+
+## The apple: outside and inside
+
+Tom: "A = B says the front hemisphere and back hemisphere have are the same size and forms a circle. Here, both sides
+are visible in one read. A != B means that the two realtions form an ellipse and are not a full relation. in either
+case, the read is from outside the space. if the read is from inside the relation space, and A =B is assumed, even
+though neither A or B is known, than the read has a singlr vantage. and that bring s the cau6chy mechanism."; "think
+about it like an apple."; then, of Claude's picture, "yes. from inside the relation, you stand on a particular a/b but
+you have no idea which a or which b." Claude's working:
+
+- **Outside, holding the apple** (Tom). It is seen whole, front half and back half together. Halves the same size, A = B,
+  it is round, a circle; one half larger, A ≠ B, lopsided, an ellipse, still an apple but its halves no full relation.
+  Either way its shape is known from outside. A and B are here the two halves' sizes (Tom); the note's earlier reading
+  of them as each member's unit gives way to this.
+- **Inside, at the core** (Tom). One faces one half, the back behind; the skin's size and whether the apple is lopsided
+  are not seen, so A = B is assumed with neither A nor B known. This is the single vantage. Inside, one stands on a
+  particular a/b and has no idea which a or which b (Tom): the ratio, never the amounts that give it.
+- **The Cauchy mechanism** (Claude's reading; the piece classical: the tangent of an even angle falls as the Cauchy,
+  1/(π(1 + s²))). Directions from the core are even; marked where they land on a flat screen ahead, they lie close
+  straight ahead and spread without end toward the cut between the halves, which never lands. Even directions landing
+  on a flat screen are the Cauchy.
+- **The marked places, from the core** (Claude's reading). Straight ahead, b = 0; the cut between the halves, a = 0;
+  between them, at 45°, a = b, the nexus, the median, half the marks on each side. From outside none is marked; the
+  apple is just round (Tom: "if you define A=B, there is no home Nexus or horizon"). If the assumption failed, the halves
+  unequal, the median would move off a = b.
 
 ## Open
 
