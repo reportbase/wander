@@ -2222,12 +2222,14 @@ n₁·n₂)/2, n₁ and n₂ their Bloch directions; with only the phase lost th
 The ray, with the phase held, is the read: a direction with no length, unmoved by scaling the amplitudes. Its reading is
 ζ = ψ₁/ψ₀. Normalising (Σ|ψ|² = 1) puts the amplitudes in one unit: the one-length circle, a convention that moves no
 ray. Born's weights are the read's shares, 1/(1 + |ζ|²) and |ζ|²/(1 + |ζ|²), or with n outcomes |s_k|²/(1 + Σ|s_j|²)
-over one shared denominator: rational in the slopes, with no angle and no π. The two outcomes are the read's ends, home
-and the horizon; the exchange swaps them and the corner gives even odds. For spin-½ the amplitude slope is the
-half-slope tan(Θ/2) of the Bloch angle, so the half angle is the read's own. Each click is a write, and a frequency is a
-count laid over clicks, tending to the share. That it does is Born's rule, the bridge (§8.1); it is not derived here.
-The Bloch sphere held whole is the DHV, and the state is fixed by counted writes over many copies: one measurement
-leaves one outcome, and a copy cannot be made to be measured again (no-cloning).
+over one shared denominator: rational in the slopes, with no angle and no π. (*A third glass*, `third-glass.html`, shows
+the share on polarizers: the square of the turn's cosine, by a protractor, and a² over a² + b², by how two glasses'
+lines stand, give one number, and a third glass between two crossed ones lets light through.) The two outcomes are the
+read's ends, home and the horizon; the exchange swaps them and the corner gives even odds. For spin-½ the amplitude
+slope is the half-slope tan(Θ/2) of the Bloch angle, so the half angle is the read's own. Each click is a write, and a
+frequency is a count laid over clicks, tending to the share. That it does is Born's rule, the bridge (§8.1); it is not
+derived here. The Bloch sphere held whole is the DHV, and the state is fixed by counted writes over many copies: one
+measurement leaves one outcome, and a copy cannot be made to be measured again (no-cloning).
 
 Born's weight is the heat at one slope, unnormalized (§8.1; R1557). What is not Born's weight is that heat totalled from
 home, the arctangent, which needs π. In calculus' terms (R1593) Born's weight is the rate, had exactly per slope, and

@@ -1085,6 +1085,17 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`third-glass.html`, a third glass (30 Dec 2026, Tom, asked whether to build the polarizer demo: "yes").*
+`plans/physics-demos.md`, section 3; *Reads and Writes in Physics* §8.1 and §8.4, Malus's law (1809). Two dark glasses
+with lines across them overlap on a lit panel, and a small third lies between, on top, underneath or nowhere; each
+overlap is as bright as what gets through it. Two ways to how much gets through: by the turn, the cosine squared; by how
+the lines stand, along and across, a² over a² + b², with no angle. Light can be made to leave a glass as it came, only
+sifted, and then no third glass lets any through. Under them 24 ways to lay the third by 13 to lay the last. A glass is
+turned by dragging it, and is held as a pair. `?third=between|top|under|out`; `?light=along|sifted`; `?first=`, `?mid=`,
+`?last=` as pairs, `1,1` half way; `?play=1` turns the third. `window.__glass` (`state`, `order`, `through`, `byTurn`,
+`byLines`, `told`, `ok`, `cell`, `more`, `way`, `R`, `C`); `through` carries the light itself and uses neither way. It
+links to the physics paper.
+
 *`buried-pipe.html`, how deep is the pipe? (30 Dec 2026, Tom, offered a buried pipe with both ways side by side:
 "yes").* `plans/physics-demos.md`, section 2; *Reads and Writes in Physics* §6.4.3 and §6.4.4. Weights on springs hang
 in a row over the ground, higher over an empty pipe. Two ways to its depth: from the two places where the lift is half

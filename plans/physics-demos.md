@@ -30,7 +30,7 @@ gone through.
 | How far off a thing is, from two standpoints (§7.1) | `tree-sights.html`, `head-turn.html`, `parallax.html` | yes, on `tree-sights.html`: the same spot twice; the paces not counted |
 | Turning measured parallaxes over into distances and averaging them goes wrong (§7.2) | `parallax.html`, in part | to make |
 | A loop of links that does not close says one is wrong, and loops that share links say which (§7.3) | `ladder.html` has the rungs and not the loops | to make: two links wrong at once |
-| What gets through two polarizers is a share told by how they stand, and a third put between lets light through again (§8.1, §8.4) | `many-rings.html`, for a spin | to make: light as a stream that is only thinned |
+| What gets through two polarizers is a share told by how they stand, and a third put between lets light through again (§8.1, §8.4) | `third-glass.html`; `many-rings.html`, for a spin | yes: the third on top or underneath; light that is only sifted and leaves a glass as it came |
 | A direction carried round a loop comes back turned by the area gone round (§5.4, §8.5) | `arrow-round.html` | yes: set by a compass |
 | Two balls touch when their two radii, each over the distance, add to 1, and a small fault in the aim grows at each hit (§10.1) | `pool.html`, `pool-infinite.html`, `moon.html` | to make, for the aim |
 | Where the two vantages part (§13) | none yet | to be read for a case that can be shown |
@@ -42,7 +42,6 @@ carried in. Both need an amount, so here it is what the looks alone cannot tell.
 - *The most passed on* (§6.5): by the two masses, with momentum and energy kept; by their ratio alone, which gives the
 same turned over, so its best is where the two are equal.
 - *A bad link* (§7.3): by every distance in one unit; by ratios taken round a loop, which come back to 1 or do not.
-- *Polarizers* (§8.4): by the square of a cosine; by the slope, 1/(1 + s²).
 
 ## 1. When will it get here? (`two-looks.html`)
 
@@ -116,3 +115,36 @@ It is known, and no finding of ours.
 **Checked.** In the page's own code, 5,000 pipes at random and 5,000 with the second taken out: both ways right in all,
 to rounding. With a second pipe, right in about one in twenty-five. Mouse, touch, keys, buttons, light and dark, windows
 of 320, 390, 700 and 920, with no errors. `npm test` was not run, nor a real phone.
+
+## 3. A third glass (`third-glass.html`)
+
+30 December. §8.1 and §8.4, Born's weight as a share, on the light of polarizers: Malus's law (1809).
+
+**What it shows.** Dark glasses lie on a lit panel, each with lines that say which way it lets light through. Two with
+their lines across each other let nothing by. Lay a third between them and light comes through, an eighth of the panel's
+at most, with the third half way. Two ways to how much gets through each glass after the first. By the turn: measure it
+with a protractor, and square its cosine. By how the lines stand: so much along the last glass's lines, a, and so much
+across, b, and the share is a² over a² + b², which is 1/(1 + s²), with no angle. The two are one number at every glass,
+and what gets through them all is the shares multiplied.
+
+**What is taken away, first.** The third's being between. On top or underneath it never lets more through than there
+was.
+
+**What is taken away, second.** That light leaves a glass along its lines. Let each glass only sift, letting by what
+comes within half a right angle of its lines and leaving it as it came. A glass more can then only stop more, and no
+third lets light through, wherever it lies. Both ways go on giving the same number, and it is wrong, about one
+setting in ten aside: they rest on the
+same thing.
+
+**Every case at once.** Twenty-four ways to lay the third by thirteen to lay the last, both told from the first, each as
+bright as what gets through, a green dot where the third lets more through: 90 of 312 with it between, none with it on
+top or underneath, none where light is only sifted.
+
+**What it does not show.** Why light leaves a glass along its lines: that is put in. How one bit of light is let by or
+not: it is of much light at once, and light that goes round (circular) is left out. That the two ways agree is no
+evidence for either. The sifting rule is made up for the page. It is known, and no finding of ours.
+
+**Checked.** In the page's own code the light is carried through the glasses by itself, with neither way used. 20,000
+settings at random, 5,000 to each place of the third: both ways right in all, to rounding. Mouse, touch, keys, buttons,
+the third turning, reduced motion, light and dark, windows of 320, 390, 700 and 920, with no errors. `npm test` was not
+run, nor a real phone.

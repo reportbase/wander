@@ -3599,3 +3599,6 @@ is changed.*
 *30 December 2026, the same day: `buried-pipe.html` for §6.4.3's width and height and §6.4.4's "Whose curve it is", two
 ways to a buried pipe's depth side by side (Tom: "yes"). The passage names the page. No figure, verdict or ruling is
 changed.*
+
+*30 December 2026, the same day: `third-glass.html` for §8.4's share on polarizers, two ways to it side by side (Tom:
+"yes"). The passage names the page. No figure, verdict or ruling is changed.*
