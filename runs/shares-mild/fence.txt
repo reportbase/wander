@@ -1,0 +1,8 @@
+even ends, K = 4, 8, 12, 16, 24: [1.414, 1.668, 1.767, 1.821, 1.877]  largest of K = 2 to 2,000: 1.99843
+one end 1.0 times as far: K = 12 1.767, K = 4,000 1.999, limit 2.000
+one end 1.25 times as far: K = 12 2.205, K = 4,000 2.561, limit 2.562
+one end 1.5 times as far: K = 12 2.726, K = 4,000 3.248, limit 3.250
+one end 2.0 times as far: K = 12 3.975, K = 4,000 4.996, limit 5.000
+one end 3.0 times as far: K = 12 7.199, K = 4,000 9.988, limit 10.000
+at the doublings of b/a, K = 4, 8, 12, 16, 24: [2.0, 1.88, 5.84, 21.84, 341.83]
+room of each doubling over the one before: [0.8, 0.667, 0.588, 0.545, 0.523, 0.512, 0.506, 0.503, 0.501, 0.501]

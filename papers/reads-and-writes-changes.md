@@ -3040,6 +3040,11 @@ of thumb. C4.47 and the physics paper's §13.5 compare the hypothesis's count wi
 short, 2.6 to 4.1 as an amount). R1958's rule lines say its noise hypothesis is retired. R1968's leftovers: C2.52, the
 state page and a §2 sentence no longer have the read counting.*
 
+*30 December 2026: `fence-corner.html` for §2's "On shares the density is mild", C2.36 (Tom: "build the next demo"). The
+passage names the page and gains one exact fact, found making it: with one member's length r times the other's, K slots
+of equal weight on the chord near 1 + r² to 1 in width, so 2 to 1 is the least, at the thumb 1
+(`runs/shares-mild/fence.py`). The premises are untouched, and no ruling is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

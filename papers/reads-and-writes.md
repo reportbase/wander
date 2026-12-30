@@ -738,12 +738,14 @@ the coordinate at every fraction but home (R1619). Geometry's charts are Part II
 
 **On shares the density is mild.** Per unit of b's share x the density is 1/(a² + b²): 1 at both ends and 2 at the
 nexus, so K slots of equal weight laid on the chord differ in width by at most 2 to 1: by 1.67 to 1 at K = 8 and 1.82 to
-1 at K = 16, nearing 2. What crowds the ends is the slope, not the weight: b/a = 2ⁿ stands at the share 2ⁿ/(1 + 2ⁿ), so
-the doublings bunch against the ends of any drawing in shares, each taking less room than the one before, and nearing
-half of it. Drawn instead on a semicircle at r·(b² − a², 2ab)/(a² + b²), the circle's rational parametrisation
-(classical), equal arc is equal weight with no angle computed: the arc from home is 2·arctan(b/a), whose step is 2·ds/(1
-+ s²). Laying shares evenly round a semicircle would need cos πx at every point, the dual vantage's price. The page
-`relation-space.html` draws both, the hemisphere and the chord.
+1 at K = 16, nearing 2. That is with the thumb at 1. Laid with one member's length r times the other's, r at least 1,
+they near 1 + r² to 1, so they are most alike where neither is preferred (`runs/shares-mild/fence.py`). What crowds the
+ends is the slope, not the weight: b/a = 2ⁿ stands at the share 2ⁿ/(1 + 2ⁿ), so the doublings bunch against the ends of
+any drawing in shares, each taking less room than the one before, and nearing half of it. Drawn instead on a semicircle
+at r·(b² − a², 2ab)/(a² + b²), the circle's rational parametrisation (classical), equal arc is equal weight with no
+angle computed: the arc from home is 2·arctan(b/a), whose step is 2·ds/(1 + s²). Laying shares evenly round a semicircle
+would need cos πx at every point, the dual vantage's price. The page `relation-space.html` draws both, the hemisphere
+and the chord. *A fence across a corner* (`fence-corner.html`) shows the chord as a fence lit by a lamp.
 
 **Comparing is the ratio told from the nexus.** Any place can be home (§3), and so can the nexus. With home there, the
 ratio s = b/a is (s − 1)/(1 + s), which is (b − a)/(a + b): the difference over the total, the way two amounts are most
@@ -8219,8 +8221,8 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` and `enlarged.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html`,
-`up-and-down.html` and `places-for-three.html` for §2; `compare.html` and `tipping.html` for §4 and §5a;
-`two-heaters.html` for §4; `join.html`, `sieve.html`, `reels.html`, `which-way-round.html` and `train-stops.html`,
+`up-and-down.html`, `fence-corner.html` and `places-for-three.html` for §2; `compare.html` and `tipping.html` for §4 and
+§5a; `two-heaters.html` for §4; `join.html`, `sieve.html`, `reels.html`, `which-way-round.html` and `train-stops.html`,
 `two-trains.html`, `push-by-push.html`, `bakers-fold.html`, `how-heavy.html`, `same-tap.html`, `ball-under-cups.html`
 and `how-many-cuts.html` for §5; `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and
 `plate.html` for §5a; `wedges-round.html` for §6a; `shelf-every-size.html` for §8; `tree-sights.html`,
