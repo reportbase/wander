@@ -4,6 +4,8 @@
 
 *Then R1980 (30 Dec 2026): the single vantage's vocabulary has a and b only; A and B exist in physical space, in the background, neither known nor knowable to it, and not considered.*
 
+*Then R1981 (30 Dec 2026): stating A = B as lengths births the unit circle and geometry; where A and B are in fact known, as in a drawn shape, geometry is exact.*
+
 30 December 2026. Worked out with Tom after R1977 and R1978, and saved at his word ("create a note to save these") before
 anything is ruled. Nothing here is a ruling; R1978 stands as recorded until Tom rules on its narrowing. Tom's words are
 quoted; the rest is Claude's working, marked so where it is a reading.
