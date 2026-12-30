@@ -3147,6 +3147,18 @@ with two to four parts (0.49 and 0.54, `runs/which-k/aggregate.txt`; it said "a 
 the physics paper run 5's filter has what it keeps cut to K slots and the read presents the density. "Where the browse
 goes" in §5 is "where the cycle goes"; §15's browse is left for its own batch. No ruling is made.*
 
+*30 December 2026: R1970 amended, and fixes after a cold read (6/10) of it and of §5's fixes (Tom: "amend and fix").
+R1970's clause on what differs now reads: what differs from one act to the next comes from physical space, where it is
+done from and what the write lays, and what the read presents is the same every time; the thumb's value, divided out for
+the read, and K, with which the density does not change (R1965), are no longer listed. Its SPN entry says how it stands
+with R1959, and that "in relation space" said of mathematics is not calling it a place; §1 and §5's opening follow. §1
+says the read presents relation space and the write is laid in physical space, kept to relation space's mathematics. A
+write keeps log₂ K bits always (C3.14), so where §5 had a write keep one bit, a bit and a half, or nothing, it now tells
+that much of the thing. The ring of reads is all there in the mathematics, a vantage doing one an act; the records of
+two reads tell same or opposite; a write at K above 2 tells log₂ K bits first; the first write after a rest needs the
+places; the turn comes out at any one K of the places laid on every read; each law's median is at the nexus with γ = 1,
+as in the run; the aggregate's figures are for two parts and for four. No new ruling.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
