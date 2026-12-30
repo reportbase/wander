@@ -4529,7 +4529,7 @@ close, because what four edges show goes as the square of the step. All the plac
 as K grows, while K of the steps themselves always reach what lies across. How little is too little to matter is
 physical space's to say (R1810), and with that said K is told, by the swelling next to home (§3, "K is when the fisheye
 stops mattering"; R1870). A read is one act and steps nothing (R1643); going round and keeping what is found is a record
-("One look, and once round" below; R1814), and what is left of the curve is told only against a finer write (R1804). The
+("One look, and once round" below; R1814), and what is left of the curve is told only against a finer read (R1804). The
 pieces are classical (Menger's curvature; the Schwarzian, Ovsienko and Tabachnikov 1995); the contrast was not found in
 two searches. **Checked** (`runs/read-alone/closes.py`; `two-vantages.html` shows it).
 
@@ -4645,7 +4645,8 @@ each has asked its own question: a share fixed from K alone, or a count or total
 
 One case where they part is among the primes: the rings' share of places on no join equals a row's count over whole
 turns of the rings and stands off it otherwise, by a ratio that tends to 2e^(−γ) = 1.1229 where every ring to the root
-of the row is in play (classical; Mertens). A known number reached by the read's route still counts by that agreement,
+of the row is in play (classical; Mertens). A known number reached by the read's route (the single vantage's way of
+working, in ratios with no total and no prior; a read itself computes nothing, R1970) still counts by that agreement,
 never by the single vantage beating the dual (R1651).
 
 **One look, and once round.** The page *K on a straight relation space* (`k-chord.html`) draws one look from the pivot,
@@ -5982,9 +5983,10 @@ a of 0.05 and up, the three weakest foils (a under 0.005) falling off it, which 
 (DUO).
 
 A Bell test: the share of what the read presents gives E = −v·cos φ; the linear share a total would give needs v = 1.365
-± 0.012 to meet Weihs et al.'s S = 2.728 ± 0.024, 30σ past 1, and is killed, while that share at v = 0.965 gives 2.729,
-though that one v would serve all four settings was predicted and killed (χ² 40.1 on 3); on Dehlinger and Mitchell the
-triangle's third harmonic is excluded at 8.3σ (BNT). No mechanism for the correlations is offered; that is Bell's.
+± 0.012 to meet Weihs et al.'s S = 2.728 ± 0.024, 30σ past 1, and is killed, while the share of what the read presents,
+at v = 0.965, gives 2.729, though that one v would serve all four settings was predicted and killed (χ² 40.1 on 3); on
+Dehlinger and Mitchell the triangle's third harmonic is excluded at 8.3σ (BNT). No mechanism for the correlations is
+offered; that is Bell's.
 
 Concurrence is 2ab = sech(ln s), twice the density per ln s (§8; Wootters 1998), and the Bell maximum 2√(1 + (2ab)²)
 runs from 2 at home to 2√2 at the corner (ENH, exact on 2,000 rational slopes).
@@ -6496,8 +6498,8 @@ providing a bit", the fewest atoms: that is the handover's route (§5), not take
 reproduction (R1598) with nothing killed; the plan's first clause on the two routes was misstated and is recorded so.
 The reading, one route of a write by two on a measured play, is ours and was not searched for.
 
-**What a later read sorts** (ERA). A later read of the third party, with its write, sorts what DCH's meeting left and
-moves nothing: each half stands on the arc again, and the pair unsorted is as the meeting left it, whatever is read
+**What a later read sorts** (ERA). A later read of the third party, with its write, sorts DCH's pair of members and
+moves nothing: each half stands on the arc again, and that pair, unsorted, is as the meeting left it, whatever is read
 later. On two experiments the halves follow the rule. Two predictions were killed.
 
 DCH closed on a record never read and QND on one write by many reads. Between them stands what the eraser experiments
@@ -8038,10 +8040,9 @@ Beside the flaws, its contribution: it gives mass a geometry (R1640, R1641).
 B:
 
 - *The carried route declares what it cannot check* (a prior on distance, every quoted σ). The parallax interval by the
-  read's route (worked as the single vantage works, in ratios with no total and no prior; a read itself computes
-  nothing, R1970) held 65.6% to 69.3% against a nominal 68.3% at fractional errors from 0.2 up, where Bailer-Jones et
-  al.'s held 25.2% to 52.4% from 1 up (SPX); across 32 globular clusters (175,368 members) the read's route held 66.6%
-  to 69.3% at every fractional error above a half, its misses even (65.3% from 0.2 to 0.5 and 53.5% below 0.2, where the
+  read's route held 65.6% to 69.3% against a nominal 68.3% at fractional errors from 0.2 up, where Bailer-Jones et al.'s
+  held 25.2% to 52.4% from 1 up (SPX); across 32 globular clusters (175,368 members) the read's route held 66.6% to
+  69.3% at every fractional error above a half, its misses even (65.3% from 0.2 to 0.5 and 53.5% below 0.2, where the
   error of the cluster's own distance and the survey's small faults count), while the prior held 51.6%, 28.6% and 6.7%
   at fractional errors of 1 to 2, 2 to 5 and past 5, short in all 26 clusters at 6 kpc or more (GCP). Huchra's 583
   values of the Hubble constant: median 68, inverse-variance mean 66.4 with one stray entry left out, eight formal
