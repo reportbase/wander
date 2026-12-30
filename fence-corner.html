@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A fence across a corner</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 2,
+   "On shares the density is mild", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --wood: #e9d8bd; --wood2: #cdb48c; --beam: #f3e3a2; --gold: #e8a500;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --wood: #7d6644; --wood2: #57462f; --beam: #6a6030; --gold: #e8a500; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --wood: #7d6644; --wood2: #57462f; --beam: #6a6030; --gold: #e8a500; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#yard { touch-action: pan-y; } #yard * { pointer-events: none; } #every { cursor: pointer; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A fence across a corner</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegM">Marks on the fence</span><div class="seg" id="segM" role="group" aria-labelledby="lsegM"><button type="button" data-v="turn">At even turns of the lamp</button><button type="button" data-v="doubling">Each twice as steep</button></div></div>
+      <div class="ctl"><span id="lsegF">The fence runs</span><div class="seg" id="segF" role="group" aria-labelledby="lsegF"><button type="button" data-v="across">Across the corner</button><button type="button" data-v="square">Straight up from one wall</button></div></div>
+      <div class="ctl"><span id="lsegK">Pieces</span><div class="seg" id="segK" role="group" aria-labelledby="lsegK"><button type="button" data-v="4">4</button><button type="button" data-v="8">8</button><button type="button" data-v="12">12</button><button type="button" data-v="24">24</button></div></div>
+      <div class="ctl"><span id="le">Its two ends</span><div class="seg" role="group" aria-labelledby="le"><button type="button" id="bEven">As far along both</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="yard" viewBox="0 0 720 396" role="group" tabindex="0" aria-label="A lamp in the corner where two walls meet, and a fence from one wall to the other, cut into pieces by the lines the lamp throws. Drag either end of the fence along its wall, or use the arrow keys: left and right move one end, up and down the other."></svg></div>
+  <div class="figure"><svg id="flat" viewBox="0 0 720 190" role="img" aria-label="The fence laid flat, its longest and its shortest piece marked. Under it the longest piece, and under that the shortest set down twice: green where the two are at least as long, violet where they fall short."></svg></div>
+  <div class="figure"><svg id="every" viewBox="0 0 720 222" role="group" aria-label="Every number of pieces from 2 to 32, and how many times its shortest piece the longest is. Green up to twice, violet past it. Press to have that many pieces."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A FENCE ACROSS A CORNER (30 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 73).
+  // The paper's section 2, "On shares the density is mild" (C2.36); runs/shares-mild/fence.py.
+  //
+  // A lamp stands where two walls meet square, and a fence runs straight from the one to the other. A place on the fence is
+  // so much along the one wall and so much up the other, a and b, and the fence as far along both is a + b = 1. K even turns
+  // of the lamp cut it into K pieces: per unit of fence the turn is 1/(a² + b²), 1 at the ends and 2 in the middle, so no
+  // piece is twice another. Marks at each doubling of b/a crowd to the ends, and a fence with no end has a piece with none.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const num = (k, d) => q.has(k) && isFinite(+q.get(k)) ? +q.get(k) : d, X0 = 180, Y0 = 376, LO = 110, HI = 350, FULL = 320, L = 20, W = 680, KM = 32, SQ = 150;
+  const state = { marks: q.get('marks') === 'doubling' ? 'doubling' : 'turn', fence: q.get('fence') === 'square' ? 'square' : 'across', K: clamp(Math.round(num('pieces', 12)), 2, KM), p: clamp(num('along', 1), .35, 1.09) * FULL, r: clamp(num('up', 1), .35, 1.09) * FULL };
+  // the slope b/a at mark j of K, home to the horizon
+  const slope = (j, K, how) => j === 0 ? 0 : j === K ? Infinity : how === 'doubling' ? 2 ** (j - K / 2) : Math.tan(j * Math.PI / 2 / K);
+  // how far along the fence, as a share of it, the lamp's line at that slope meets it (across), or how far up it (square)
+  const at = (s, p, r) => s === Infinity ? 1 : p * s / (r + p * s);
+  const edges = (st = state, K = st.K) => Array.from({ length: K + 1 }, (_, j) => { const s = slope(j, K, st.marks); return st.fence === 'square' ? s : at(s, st.p, st.r); });
+  const widths = (st, K) => { const e = edges(st, K); return e.slice(1).map((v, i) => v - e[i]); };
+  const spread = (st, K) => { const w = widths(st, K), hi = Math.max(...w), lo = Math.min(...w); return { w, hi, lo, r: hi / lo, iHi: w.indexOf(hi), iLo: w.findIndex(v => v < lo * (1 + 1e-9)) }; };
+  const ok = r => r <= 2 + 1e-9, even = st => st.p === st.r;
+
+  function yard() {
+    const { K, p, r, fence, marks } = state, sq = fence === 'square', e = edges(), pt = v => sq ? [X0 + SQ, Y0 - Math.min(v, 1e4) * SQ] : [X0 + (1 - v) * p, Y0 - v * r]; let t = '';
+    for (let j = 0; j < K; j++) { const [x1, y1] = pt(e[j]), top = sq && e[j + 1] === Infinity, [x2, y2] = top ? [X0, -400] : pt(e[j + 1]); t += `<path d="M${X0},${Y0}L${f(x1)},${f(y1)}${top ? `V-400` : ''}L${f(x2)},${f(y2)}Z" fill="${css('beam')}" fill-opacity="${j % 2 ? .75 : .3}"/>`; }
+    t += `<path d="M${X0},${Y0}H${X0 + 366}" stroke="${css('a')}" stroke-width="7"/><path d="M${X0},${Y0}V10" stroke="${css('b')}" stroke-width="7"/>`;
+    for (let j = 0; j < K; j++) { const [x1, y1] = pt(e[j]), [x2, y2] = e[j + 1] === Infinity ? [X0 + SQ, -400] : pt(e[j + 1]); t += `<path d="M${f(x1)},${f(y1)}L${f(x2)},${f(y2)}" stroke="${css(j % 2 ? 'wood2' : 'wood')}" stroke-width="13"/>`; }
+    const len = Math.hypot(p, r), nx = sq ? 1 : r / len, ny = sq ? 0 : -p / len;
+    for (let j = 0; j <= K; j++) if (e[j] !== Infinity) { const [x, y] = pt(e[j]); t += `<path d="M${f(x - nx * 9)},${f(y - ny * 9)}L${f(x + nx * 9)},${f(y + ny * 9)}" stroke="${css('fg')}" stroke-width="2.5"/>`; }
+    // where there is as much of a as of b, the nexus
+    const [gx, gy] = pt(sq ? 1 : at(1, p, r)); t += `<circle cx="${f(gx)}" cy="${f(gy)}" r="6" fill="${css('gold')}" stroke="${css('fg')}" stroke-width="1.5"/>`;
+    if (!sq) for (const [x, y] of [pt(0), pt(1)]) t += `<circle cx="${f(x)}" cy="${f(y)}" r="12" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="3"/>`;
+    t += `<circle cx="${X0}" cy="${Y0}" r="11" fill="${css('beam')}" stroke="${css('fg')}" stroke-width="3"/>`;
+    $('yard').innerHTML = t;
+  }
+  const row = (x, y, w, h, fill, edge, sw = 2, op = 1) => `<rect x="${f(x)}" y="${f(y)}" width="${Math.max(1, w).toFixed(2)}" height="${h}" fill="${css(fill)}" fill-opacity="${op}" stroke="${css(edge)}" stroke-width="${w < 6 ? 1 : sw}"/>`;
+  // the fence laid flat; then its longest piece, and its shortest set down twice under it
+  function flat() {
+    const st = spread(state, state.K), sq = state.fence === 'square', e = edges(), k = sq ? 170 : W, good = ok(st.r), c = good ? 'over' : 'off'; let t = '';
+    for (let i = 0; i < state.K; i++) { const x = L + e[i] * k, w = Math.min(st.w[i] * k, 900); if (x < 740) t += row(x, 14, w, 34, i % 2 ? 'wood2' : 'wood', 'fg', 2); }
+    for (const i of [st.iHi, st.iLo]) { const x = L + e[i] * k + Math.min(st.w[i] * k, 900) / 2; if (x < 720) t += `<path d="M${f(x)},54l7,11h-14Z" fill="${css(c)}"/>`; }
+    const s = st.hi === Infinity ? 40 / st.lo : Math.min(W / st.hi, W / 2 / st.lo), hi = Math.min(st.hi * s, 900), lo = st.lo * s;
+    t += row(L, 88, hi, 38, 'wood', 'fg', 3) + row(L, 134, lo, 38, c, c, 3, .4) + row(L + lo, 134, lo, 38, c, c, 3, .4) + `<path d="M${f(L + 2 * lo)},82V178" stroke="${css(c)}" stroke-width="3" stroke-dasharray="6 5"/>`;
+    $('flat').innerHTML = t;
+  }
+  // every number of pieces, 2 to 32: how many of its shortest the longest is
+  const TOP = 4, y3 = v => 196 - (Math.min(v, TOP) - 1) * 58, x3 = K => 36 + (K - 2) * 648 / (KM - 2);
+  function every() {
+    let t = `<rect x="14" y="${y3(2)}" width="692" height="${f(y3(1) - y3(2) + 14)}" fill="${css('over')}" fill-opacity=".1"/><path d="M14,${y3(2)}H706" stroke="${css('fg')}" stroke-width="2.5"/><path d="M14,${y3(1)}H706" stroke="${css('faint')}" stroke-width="2"/>`;
+    for (let K = 2; K <= KM; K++) { const r = spread(state, K).r, c = css(ok(r) ? 'over' : 'off'), x = x3(K), y = y3(r); t += (K === state.K ? `<path d="M${f(x)},8V216" stroke="${css('fg')}" stroke-width="2.5"/>` : '') + (r > TOP ? `<path d="M${f(x)},${y3(TOP) - 12}l8,15h-16Z" fill="${c}"/>` : `<circle cx="${f(x)}" cy="${f(y)}" r="${K === state.K ? 9 : 6.5}" fill="${c}"/>`); }
+    $('every').innerHTML = t;
+  }
+  function draw() { yard(); flat(); every(); for (const [id, v] of [['segM', state.marks], ['segF', state.fence], ['segK', String(state.K)]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); $('bEven').disabled = state.fence === 'square' || even(state); $('yard').style.cursor = state.fence === 'square' ? 'default' : 'grab'; }
+  const press = (id, g) => $(id).addEventListener('click', v => { const b = v.target.closest('button'); if (b) { g(b.dataset.v); draw(); } });
+  press('segM', v => { state.marks = v; }); press('segF', v => { state.fence = v; }); press('segK', v => { state.K = +v; });
+  $('bEven').addEventListener('click', () => { state.r = state.p; draw(); });
+  const el = $('yard'), pos = (e, v) => { const r = $(e).getBoundingClientRect(); return [(v.clientX - r.left) / r.width * 720, (v.clientY - r.top) / r.width * 720]; };
+  // an end of the fence, moved along its wall; close to as far as the other end, it is as far
+  const set = (k, v, snap) => { const o = state[k === 'p' ? 'r' : 'p']; v = clamp(v, LO, HI); state[k] = snap && Math.abs(v - o) < 9 ? o : v; draw(); };
+  const take = v => { const [x, y] = pos('yard', v); if (held === 'p') set('p', x - X0, true); else set('r', Y0 - y, true); }; let held = null;
+  el.addEventListener('pointerdown', v => { if (state.fence === 'square') return; const [x, y] = pos('yard', v), d = [Math.hypot(x - X0 - state.p, y - Y0), Math.hypot(x - X0, y - Y0 + state.r)]; if (Math.min(...d) > 70) return; held = d[0] < d[1] ? 'p' : 'r'; try { el.setPointerCapture(v.pointerId); } catch (_) { } take(v); });
+  el.addEventListener('pointermove', v => { if (held) take(v); }); for (const e of ['pointerup', 'pointercancel']) el.addEventListener(e, () => { held = null; });
+  el.addEventListener('touchstart', v => { if (held) v.preventDefault(); }, { passive: false });
+  el.addEventListener('keydown', v => { const m = { ArrowRight: ['p', 10], ArrowLeft: ['p', -10], ArrowUp: ['r', 10], ArrowDown: ['r', -10] }[v.key]; if (!m || state.fence === 'square') return; v.preventDefault(); set(m[0], state[m[0]] + m[1]); });
+  $('every').addEventListener('click', v => { state.K = clamp(Math.round((pos('every', v)[0] - 36) / (648 / (KM - 2))) + 2, 2, KM); draw(); });
+  window.__fence = { state, spread, widths, slope };
+  draw();
+})();
+</script>
+</body>
+</html>

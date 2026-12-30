@@ -88,6 +88,7 @@ concepts of the papers."):
 | A thing held by contacts of all strengths goes by steps that grow the same way and start small after a turn (§15a, C5.48, R1859) | `leaning-stack.html` | yes: nothing sticks; the weights taken off again |
 | Something in the world does all of the write's rule for a thing that holds still: a layer that breaks at its middle (§15a, C5.40, R1849, R1895) | `breaks-in-half.html` | yes: a long layer; flaws; a nick put by hand |
 | Tied and shaken, far things keep step in a block, and not in a row or a sheet, though none is at rest (§15a, C5.79, R1869) | `in-step.html` | yes: the ties to the sides cut, and all are rows; a tenth as strong, a block still does |
+| On shares the density is mild, so no one of K slots of equal weight is twice as wide as another; what crowds the ends is the slope (§2, C2.36) | `fence-corner.html` | yes: marks at each doubling; one end nearer; a fence with no end |
 | A comparison, the difference over the total, is the ratio told with home at the nexus, and changing the two over changes its side alone (§2, C2.39) | `up-and-down.html` | yes: the change told against what was there, and there and back is not home |
 | Telling a thing with no range given has a price, least where the known thing is as large, and a bad guess costs little (§5, C5.33) | `how-heavy.html` | yes: a scale that ends, and what is past it is never told; the known weight far off |
 | A turn alike at every go is told ever finer with no place stretched, by looks after 1, K, K² … goes (§5, C5.23, R1832) | `same-tap.html` | yes: the waits all one; the taps a little off; the start not known |
@@ -1901,3 +1902,40 @@ those beside a cut; and no run of K + 1 cuts goes without a repeat. `runs/row-an
 things of its own. The star dragged by mouse, a touch, the keys, the boxes, the last figure, every button, reduced
 motion, light and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was
 not run, nor a real phone.
+
+## 73. A fence across a corner (`fence-corner.html`)
+
+30 December. Tom: "build the next demo". The passage is §2's "On shares the density is mild" (C2.36).
+
+**What it shows.** A lamp stands in the corner where two walls meet, and a fence runs straight across, its ends as far
+along the one wall as along the other. The lamp turns by the same amount again and again, from the one wall to the
+other, and its lines cut the fence into pieces. The pieces by the ends are longer, and never by much: the shortest set
+down twice is always longer than the longest, at every number of pieces. A place on the fence is so much along the one
+wall and so much along the other, a and b, and the fence is a + b = 1. The gold place has as much of each.
+
+**What is taken away, first.** The even turns. The marks are put where the line is twice as steep as at the mark before.
+By twelve pieces the longest is nearly six times the shortest, and by twenty-four, over three hundred. They crowd to
+both ends, each nearing half the one before. So a crowd at the ends is what comes of counting by the ratio, and not of
+the weight. With four to eight pieces they are still within twice, which the last figure shows.
+
+**What is taken away, second.** That neither member is preferred. Drag one end nearer the lamp. With one end twice as
+far off as the other the longest of twelve is about four of the shortest, and with ever more pieces it nears five, 1 +
+r² for an end r times as far. That is least where the two are as far off. By a hair, with few pieces, the two short ones
+still reach.
+
+**What is taken away, third.** The fence's far end. It runs straight up from the one wall, alongside the other, which is
+how the slope b/a is drawn. The last piece has no end, whatever the number.
+
+**Every case at once.** Every number of pieces from 2 to 32, and how many of its shortest the longest is, green up to
+two.
+
+**What it does not show.** That a read turns or cuts anything: the lamp is an aid, its turning the page's, and the K
+pieces are a write's. That the pieces are alike in length: they are alike in weight, and nearing 2 to 1 is as far from
+alike as they come. The walls standing square is put in, as a and b being wholly different. The fence has a length,
+which is physical space's.
+
+**Checked.** In the page's own code, for 2 to 32 pieces: even turns and even ends never pass 2 (1.906 at the most), and
+every mark at a doubling from nine pieces on does. `runs/shares-mild/fence.py` has the same by its own arithmetic to
+2,000 pieces, and the limits 1 + r² at five values of r. An end dragged by mouse and by touch, the keys, every button,
+the last figure, light and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side. `npm
+test` was not run, nor a real phone.
