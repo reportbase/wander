@@ -372,15 +372,16 @@ write lays (R1970). Reads and writes alternate, each a discrete act preceded by 
 never come in a row, nor two writes; the read is a discrete act presenting the continuous density, on which the write
 lays the discrete, K places with one kept (R1971). The key point is that the discrete interfaces with the continuous:
 "read" and "write" are descriptive words for that interface, a pair, neither had without the other, told apart because
-they are computationally very different, the read computing nothing and the write all of it (R1972). One number stands
-between them, the thumb's value: relation times it is length. The step rules, the handover and the two shares need no
-other length, and m alone is a second, from the thing. So the relation of two anchored relations can be known without
-their size, and a size never without a relation, a measured length being a relation to a standard. The knowing is
-physical space's, us included, never the read's. That is relation space's one power. The ring and the circle are part of
-the full picture and stay in it; they are not needed to understand K. That physical space gives K says whose it is, and
-not that it sets it. What it comes out of is open: the noise hypothesis for it failed as worded and is retired; on the
-one model tried, whose count is handed, the classical width rule accounts for the result (§4, "The noise hypothesis,
-retired"; R1958, R1945). Every piece is classical or on record, and the arrangement is the series'.
+they are computationally very different, the read computing nothing and what is computed being physical space's, the
+write's among it (R1972). One number stands between them, the thumb's value: relation times it is length. The step
+rules, the handover and the two shares need no other length, and m alone is a second, from the thing. So the relation of
+two anchored relations can be known without their size, and a size never without a relation, a measured length being a
+relation to a standard. The knowing is physical space's, us included, never the read's. That is relation space's one
+power. The ring and the circle are part of the full picture and stay in it; they are not needed to understand K. That
+physical space gives K says whose it is, and not that it sets it. What it comes out of is open: the noise hypothesis for
+it failed as worded and is retired; on the one model tried, whose count is handed, the classical width rule accounts for
+the result (§4, "The noise hypothesis, retired"; R1958, R1945). Every piece is classical or on record, and the
+arrangement is the series'.
 
 *Every anchored pair, one relation space* (R1959). The relation space is all the ways a and b stand to each other such
 that a + b = 1. It is the same for every anchored pair, whatever a and b are (§1, "One relation space, and prior to
@@ -5243,10 +5244,10 @@ out, but along any line half are then within 0.55, and no line has the Cauchy.
 
 *One K, and a ring of reads.* One act is one read, and the write on it has all of K (R1780, R1955). K is not divided
 among a vantage's reads: they are taken in turn, an act each. A vantage has one capacity, and K slots for each of
-endlessly many reads would be no finite capacity. The write on one read uses all of K and has nothing over: its K
-slots, with the third share left free, are K slices round the axis, each 1/K of the weight, and together they are
-every direction the wedge holds. K joined places, each the last one turned, go round one axis, so a ring of K is
-always one read's.
+endlessly many reads would be no finite capacity. The write on one read uses all of K and has nothing over: its K slots,
+with the third share left free, are K slices round the axis, each 1/K of the weight, and together they are every
+direction the wedge holds. K joined places, each the last one turned, go round one axis, so a ring of K is always one
+write's, laid on one read.
 
 Were K divided, K₁ slots toward b and K₁ toward c in one act, it would be two rings, and they would overlap, having home
 in common. Both ratios are nearer than a thumb for a third of the weight, not a quarter, and what is held falls short of
@@ -5267,9 +5268,9 @@ coin, at 0.45 (computed). Lose which question each answer was to, and twenty ans
 star in the middle case, where two places drawn with no answers at all are 37 apart. That the star holds still is put
 in.
 
-So the ring of reads is all there at once in the mathematics, and each act of a vantage is one of them. That K is what
-one act holds is put in, and which place lies across in a given act is taken up next. The pieces are classical; the
-reading was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans/sharing-k.md`).
+So the ring of reads is all there at once in the mathematics, and each read a vantage does, with its write, is one of
+them. That K is what one act holds is put in, and which place lies across in a given act is taken up next. The pieces
+are classical; the reading was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans/sharing-k.md`).
 
 *What sets the place across.* Nothing in relation space does, and under the handover no record can tell what did
 (R1783). Relating, the exchange, the handover and reading back past the horizon all leave the third member's share as it
