@@ -1,3 +1,13 @@
+*`pool-engine.js`, the share and the nexus shot (30 Dec 2026; Tom, asking "is there a way to integrate more relation space
+ideas into the pool engine such as the Nexus", then "yes, add the share and the nexus shot").* Each contact keeps `share`, of
+the energy two balls close with, [along the line of centres, across it], a + b = 1 (`shareOf`): a readout, which no push
+reads, so the fifteen reference shots are as they were, bit for bit, by events and by the tick. Two equal balls, one of them
+still, nothing lost, no spin: their ways are as b to a (tried from b/a = 1/16 to 9, alike to a part in 10⁵), and alike at the nexus; as the
+engine has it, with its loss and grip, 0.875 to 1 there. Classical mechanics; the reading is ours. A sixteenth challenge,
+`nexus` (`NEXUS`, `evenShot`): the share across between 2/5 and 3/5 and both balls stopped alike to a fifth, off no cushion.
+The stops alone would not do, since a white that rolls stops level with the 1 near 0.3 across. About 2° of aim solves it
+by the reference shot's tip and pace. The scale test holds for all 16. In games with it.
+
 *`plans/two-kept.md`, `runs/two-kept/` (30 Dec 2026; Tom: "yes, check his rule in our cycle").* Jayant's width, from the
 place kept and the old width apart, against home's last step, in the cycle on made streams: 0.35 of a bit a read cheaper for a
 bell's moves at the same loss, a third as fast for a thing that holds still. Predictions first, two small misses. No ruling.

@@ -8,7 +8,7 @@
    constant goes into RATIO and `scaleTest(4, refShots())` must stay bit for bit), the table (setTop, setTable, withTable:
    six pockets with jaws, no pockets, or plain holes; rails moved out), the physics (contact at h + v = 1 read from inside,
    Han's cushion, the cloth, spin, throw, squirt, jumps, a slope), games' additions (fixed balls, balls on a rail, the TRAP
-   hook; Nov 25), the whole shot ahead (`simulate`), what a player sees (`sightOf`), the layouts and the fifteen challenges
+   hook; Nov 25), the whole shot ahead (`simulate`), what a player sees (`sightOf`), the layouts and the sixteen challenges
    with their reference shots, the strike, and the checks (`spinChecks`, `scaleTest`, `refShots`).
    It reads nothing of a page: a function that needs the balls on a table, the chalk or the cue's rise takes them. ══ */
 const TAU = 2 * Math.PI, D = Math.PI / 180;
@@ -189,6 +189,17 @@ function respond(a, ia, ib, ub, e, tick, want, now) {   // now: at the moment it
    cut scales with the top), and a ball asks only the balls in its own cell and the eight round it, in the same order as before
    (i, then each j > i in turn): two balls in cells apart cannot touch, so what is found is what the whole loop finds. Below `CROWD_N` (every rack of the other games) the loop is as it was, so their shots and their baked games are unchanged. */
 const CROWD_N = 40;
+// THE SHARE (30 Dec 2026; Tom, asking whether more of the relation space, "such as the Nexus", could go into the engine, then "yes, add the
+// share and the nexus shot"): of the energy two balls close with, [a along the line of centres, b across it], a + b = 1, a relation pair
+// (papers/pool-engine.md §3). A contact keeps it as `share`, a readout: no push reads it. Two equal balls, one of them still, nothing lost
+// and no spin: the struck ball leaves with a and the other with b, and as the cloth stops a ball in a way as long as its energy, their ways
+// are as b to a, alike at the nexus, a = b. No angle and no root. (With a ball off the cloth the line of centres is the one through the air.)
+function shareOf(A, B, n) {
+    const x = B.vx - A.vx, z = B.vz - A.vz; let al, w = x * x + z * z, q = 1;
+    if (A.y > 0 || B.y > 0) { const y = B.vy - A.vy, dx = B.x - A.x, dy = B.y - A.y, dz = B.z - A.z; al = x * dx + y * dy + z * dz; w += y * y; q = dx * dx + dy * dy + dz * dz; }
+    else al = x * n[0] + z * n[1];
+    const a = w > 0 ? Math.min(1, al * al / (w * q)) : 1; return [a, 1 - a];
+}
 function pairs(B, log) {
     if (B.length > CROWD_N) return pairsGrid(B, log);
     for (let i = 0; i < B.length; i++) for (let j = i + 1; j < B.length; j++) meet(B[i], B[j], log);
@@ -765,7 +776,7 @@ function simulateEvents(B0, ang, power, w, vy) {
         frames.push(f); heights.push(y); };
     const log = (A, Bb, ia, ib, ra) => {   // as simulate's
         const ax = A.x - A.vx * ra.tau, az = A.z - A.vz * ra.tau;
-        contacts.push({ t: t - ra.tau, x: ax + ra.n[0] * A.r, z: az + ra.n[1] * A.r, hv: ia.v + ib.v, hvC: ra.hvC, a: A.n, b: Bb.n, w: Math.hypot(A.vx - Bb.vx, A.vz - Bb.vz), A, Bb });
+        contacts.push({ t: t - ra.tau, x: ax + ra.n[0] * A.r, z: az + ra.n[1] * A.r, hv: ia.v + ib.v, hvC: ra.hvC, a: A.n, b: Bb.n, w: Math.hypot(A.vx - Bb.vx, A.vz - Bb.vz), share: shareOf(A, Bb, ra.n), A, Bb });
         if (!first && (A.cue || Bb.cue)) {
             const c = A.cue ? A : Bb, o = A.cue ? Bb : A, n_ = ra.n, sp = Math.hypot(c.vx, c.vz) || 1;
             const sinPhi = Math.min(1, Math.abs((c.vx * n_[1] - c.vz * n_[0]) / sp));
@@ -1036,7 +1047,7 @@ function simulate(B0, ang, power, w, vy) {   // w: the white's spin from the str
     const frames = [snap()], heights = [snapY()], contacts = [], sunk = []; let first = null, rails = 0, t = 0;
     const log = (A, Bb, ia, ib, ra) => {   // ra: A's response, with the line of centres (n) at the exact contact, τ before now
         const ax = A.x - A.vx * ra.tau, az = A.z - A.vz * ra.tau;
-        contacts.push({ t: t - ra.tau, x: ax + ra.n[0] * A.r, z: az + ra.n[1] * A.r, hv: ia.v + ib.v, hvC: ra.hvC, a: A.n, b: Bb.n, w: Math.hypot(A.vx - Bb.vx, A.vz - Bb.vz), A, Bb });
+        contacts.push({ t: t - ra.tau, x: ax + ra.n[0] * A.r, z: az + ra.n[1] * A.r, hv: ia.v + ib.v, hvC: ra.hvC, a: A.n, b: Bb.n, w: Math.hypot(A.vx - Bb.vx, A.vz - Bb.vz), share: shareOf(A, Bb, ra.n), A, Bb });
         if (!first && (A.cue || Bb.cue)) {   // the first ball the cue ball meets, read from the cue ball
             const c = A.cue ? A : Bb, o = A.cue ? Bb : A, n_ = ra.n, sp = Math.hypot(c.vx, c.vz) || 1;
             const sinPhi = Math.min(1, Math.abs((c.vx * n_[1] - c.vz * n_[0]) / sp));
@@ -1143,6 +1154,20 @@ const THROW = (() => { const P = [LX / 2, -LZ / 2], u = [Math.SQRT1_2, -Math.SQR
 const TWO = cutSetup([LX / 2 - 4 * Math.SQRT1_2, LZ / 2 - 4 * Math.SQRT1_2], [LX / 2, LZ / 2], -30, 4);
 const railsAfter = s => { const c1 = s.contacts.find(c => c.a === 0 || c.b === 0); return c1 ? s.cushions.filter(c => c.n === 0 && c.t > c1.t).length : 0; };
 const potted1 = s => whiteOut(s) || (!potOf(s, 1) && 'the 1 stayed up');
+// the nexus (30 Dec 2026; Tom: "yes, add the share and the nexus shot"): the white one ball's width back from the ghost ball, the 1 where a shot
+// straight along the table meets it with as much along the line of centres as across it (1 along, 1 across: no angle). Both halves are asked:
+// the contact's share across between 2/5 and 3/5, and the stops alike to a fifth. The stops alone would do for a white that rolls, off the
+// nexus, near a share of 0.3 across, since its roll carries it on; the share alone asks nothing of the cue. By the reference shot's tip and
+// pace about 2° of aim solve it, and a white struck at the middle never does at any pace that stays off the cushions.
+const NEXUS = (() => { const W = [-3, 0], g = [W[0] + 2 * R, 0], k = 2 * R * Math.SQRT1_2; return { W, T: [g[0] + k, g[1] + k] }; })();
+function evenShot(s) {
+    const w = whiteOut(s); if (w) return w;
+    if (!s.first || s.first.n !== 1) return 'the white missed the 1';
+    const b = met(s, 0, 1)[0].share[1]; if (b < 0.4) return 'too full a hit: the 1 took more than its half'; if (b > 0.6) return 'too thin a hit: the white kept more than its half';
+    if (s.cushions.length || s.sunk.length) return 'an even hit, but a ball met a cushion: play it softer';
+    const p = restOf(s, 0), q = restOf(s, 1), g = s.first.ghost, d = Math.hypot(p.x - g[0], p.z - g[1]), e = Math.hypot(q.x - NEXUS.T[0], q.z - NEXUS.T[1]);
+    return d > 1.25 * e ? 'an even hit, but the white ran on too far: strike it lower' : e > 1.25 * d ? 'an even hit, but the white stopped short: strike it higher' : null;
+}
 const CHALLENGES = [   // in sight first (the preview shows the whole shot), then past it
     { id: 'half', name: '½-ball', see: 1, par: 1, text: 'pot the 1. The preview follows it: aim until its path meets the pocket (a ½-ball hit, the white covering half the 1, is a 30° cut).',
       B: () => [ballOf(0, ...HALF.W), ballOf(1, ...HALF.T), ballOf(8, -6, 3)], at: 1, power: 12,
@@ -1192,6 +1217,9 @@ const CHALLENGES = [   // in sight first (the preview shows the whole shot), the
     { id: 'break', name: 'the break', see: 1, par: 4, text: 'break the rack: pot one or more and keep the white on the table. Past the first contact you are on your own.',
       B: () => LAYOUTS.rack().B, at: null, power: 14,
       goal: s => whiteOut(s) || (!s.sunk.some(p => p.n !== 0 && p.pocket >= 0) && 'none went in'), sol: { a: 3.25, p: 45 } },
+    { id: 'nexus', name: 'the nexus', see: 1, par: 3, text: 'share the shot evenly: meet the 1 halfway between full and a graze, and let both balls stop as far from where they met, off no cushion. A rolling white runs on too far, so strike it below the middle.',
+      B: () => [ballOf(0, ...NEXUS.W), ballOf(1, ...NEXUS.T)], at: 1, power: 10,
+      goal: evenShot, sol: { a: -0.3, p: 10, tip: [0, -0.3] } },
 ];
 function inZone(s, z) { const w = restOf(s, 0); return Math.hypot(w.x - z[0], w.z - z[1]) <= z[2] ? null : 'the white stopped outside the ring'; }
 function respot(balls) {   // the white, if pocketed or off the table, back on the head spot (or the nearest free place behind it);
