@@ -25,7 +25,7 @@ gone through.
 | Two boosts joined leave a turn (§5.3) | `plane-sphere.html`, `euler.html`, in passing | none |
 | A lamp's light falls as the square because it covers fewer directions, each as bright as before (§6.1, §6.2) | `thin.html`, `pinhole.html`, `thumb-sphere.html` | not looked at |
 | Counts by brightness need no distance (§6.3) | `sky.html` | not looked at |
-| A buried thing's depth is had from how wide its pull's curve is, with no mass known, until something else lies near (§6.4.4) | none yet | to make: a second pipe beside the first |
+| A buried thing's depth is had from how wide its pull's curve is, with no mass known, until something else lies near (§6.4.4) | `buried-pipe.html` | yes: the ground's weight guessed, for the usual way alone; a second pipe beside it, or a tank for the pipe, for both |
 | The most is passed on when the two are equal: a ball to a ball, a source to its load (§6.5) | none yet | to make: a middle ball put between two unlike ones |
 | How far off a thing is, from two standpoints (§7.1) | `tree-sights.html`, `head-turn.html`, `parallax.html` | yes, on `tree-sights.html`: the same spot twice; the paces not counted |
 | Turning measured parallaxes over into distances and averaging them goes wrong (§7.2) | `parallax.html`, in part | to make |
@@ -39,8 +39,6 @@ The two ways, for those still to make:
 
 - *A bounce's size* (§4.1): by a tape held against the drop; by its ticks counted, with the pull and a tick's length
 carried in. Both need an amount, so here it is what the looks alone cannot tell.
-- *A buried pipe's depth* (§6.4.4): by solving for the pull of so much missing mass, with G and a density; by how wide
-the curve is, with neither.
 - *The most passed on* (§6.5): by the two masses, with momentum and energy kept; by their ratio alone, which gives the
 same turned over, so its best is where the two are equal.
 - *A bad link* (§7.3): by every distance in one unit; by ratios taken round a loop, which come back to 1 or do not.
@@ -81,3 +79,40 @@ third of them braking and a third speeding up. The toy's looks and its coming ma
 looks 220 of 220 cells are right at the page's first pace, by two angles 96. Mouse, touch, keys, every button, the run
 to its end, reduced motion, light and dark, and windows of 320, 390, 700 and 920, with no errors. `npm test` was not
 run, nor a real phone.
+
+## 2. How deep is the pipe? (`buried-pipe.html`)
+
+30 December. §6.4.3, one curve's width and height, and §6.4.4, whose curve it is. Both ways are in the textbooks of
+gravity surveying (Blakely 1995).
+
+**What it shows.** Weights hang on springs in a row over the ground. Over an empty pipe there is less ground to pull
+them, and they hang higher. Two ways to how deep it is. By how they stand: a long pipe's pull square to the ground is
+d/(x² + d²) of its mass, half its most just where x = d. So where the lift is half, the pipe is as far down as it is
+along, and a line one down for one along from each side meets the other at the pipe. No weight, density or G is known,
+and the depth comes in steps along the ground. By the amounts: how much the weights are lifted is 2Gλ/d, so with G, the
+pipe's size and how heavy the ground is, d follows. The two are one number.
+
+**What is taken away, first.** How heavy the ground is. Guessed at seven tenths of what it is, the second way gives
+seven tenths of the depth. The first is as it was.
+
+**What is taken away, second.** The pipe's being alone. A second as deep, with three tenths of its mass, moves both
+ways. As far to the side as the pipe is down, the width is 20% too large, at one and a half times that 34%, at three
+times 6%; the amounts' way is 13%, 9% and 3% too small. (The paper's 20%, 36% and 13% are of a rod's curve and a
+constant fitted to the sum, where the page reads the half straight off, with the level far away known.) With the second
+known and its curve taken out, both are right again.
+
+**What is taken away, third.** Its being a pipe. A round tank's curve is at half its most at 0.77 of its depth and not
+at its depth, so the rule reads it too shallow, and the amounts, taken for a pipe's, are far out. So the first way does
+need something put in: the shape.
+
+**Every case at once.** Twenty-one depths by eleven guesses at the ground, each told both ways: by the width right in
+all, by the amounts in the one row where the guess is right. With a second pipe a few are right by the amounts, by luck.
+
+**What it does not show.** That a read tells a depth: it takes many places along the ground, each kept, and the depth is
+an extent, in steps. That the two agree is no evidence for either: both start from the inverse square. The springs' lift
+is drawn far larger than it would be; on the paper's measured ground the first way came 16% high and 21% low (§6.4.4).
+It is known, and no finding of ours.
+
+**Checked.** In the page's own code, 5,000 pipes at random and 5,000 with the second taken out: both ways right in all,
+to rounding. With a second pipe, right in about one in twenty-five. Mouse, touch, keys, buttons, light and dark, windows
+of 320, 390, 700 and 920, with no errors. `npm test` was not run, nor a real phone.

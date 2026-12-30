@@ -3583,3 +3583,7 @@ of demos for this paper, `plans/physics-demos.md`. The passage names the page. N
 (Tom: "the physics is classical, we just show that it can be there are more than one way to get there."). §4.1 says so.
 `plans/physics-demos.md` opens with it: a demo of this paper shows two ways to one answer. No figure, verdict or ruling
 is changed.*
+
+*30 December 2026, the same day: `buried-pipe.html` for §6.4.3's width and height and §6.4.4's "Whose curve it is", two
+ways to a buried pipe's depth side by side (Tom: "yes"). The passage names the page. No figure, verdict or ruling is
+changed.*

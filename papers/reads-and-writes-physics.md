@@ -1639,7 +1639,9 @@ a rod is, and its height, with that depth, how much mass there is (§6.4.3). A n
 deep, a second as deep, with three tenths of its mass, moves the depth read by 20%, 36% and 13% from 1, 1.5 and 3 to the
 side, and the mass by 41%, 47% and 5%. Only what is the same all along the line moves neither, where a constant is
 fitted. So a depth or a mass read from a curve is no one body's until the others are known and taken out, and naming it
-one body's is bookkeeping. [float64: `runs/physics-cold/seventh.py`]
+one body's is bookkeeping. (*How deep is the pipe?*, `buried-pipe.html`, shows it: an empty pipe's depth by where its
+curve is at half, with nothing known of any mass, and by the curve's height, with the pipe's size, the ground's density
+and G; the two are one number, until a second pipe lies near.) [float64: `runs/physics-cold/seventh.py`]
 
 *A depth from a dip's width* (FCL run 11). Blecha and Mašín (2013) measured gravity at 21 stations 5 m apart on each of
 two lines across the railway tunnel at Březno, and took out the trend along each. The values, read from their figure and

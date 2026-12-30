@@ -1085,6 +1085,16 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`buried-pipe.html`, how deep is the pipe? (30 Dec 2026, Tom, offered a buried pipe with both ways side by side:
+"yes").* `plans/physics-demos.md`, section 2; *Reads and Writes in Physics* §6.4.3 and §6.4.4. Weights on springs hang
+in a row over the ground, higher over an empty pipe. Two ways to its depth: from the two places where the lift is half
+its most, one down for one along, the lines meeting at the pipe; and by how much the weights are lifted, with the pipe's
+size, how heavy the ground is and G. A second pipe of three tenths the mass beside it, the second taken out, or a round
+tank in the pipe's place; the ground's weight guessed; under them 21 depths by 11 guesses, each told both ways. The
+pipes are dragged. `?what=pipe|two|out|tank`; `?x=` −6 to 6, `?deep=` 2 to 7, `?x2=`, `?deep2=` 1.2 to 7, in steps;
+`?size=` 0.6 to 1.3; `?ground=` 0.5 to 1.5, what it is told as over what it is. `window.__pipe` (`state`, `pull`,
+`shape`, `width`, `amount`, `ok`, `cell`, `R`, `C`). It links to the physics paper.
+
 *`two-looks.html`, when will it get here? (30 Dec 2026, Tom: "physics paper needs demos").* `plans/physics-demos.md`,
 section 1; the first demo made for *Reads and Writes in Physics*, §4.1's time to contact (Lee 1976). A train comes at a
 camera that keeps how large it looks at each tick; under it a toy a third as large, as far off and as fast, whose looks
