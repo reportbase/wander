@@ -3166,6 +3166,18 @@ after R1970's sentence; C1.13 cites it. The SPN entry sets how R1821's reads at 
 between), reads counted in a row, a pull's two vantages (R1774) and the first read (preceded by the write that gave
 home) stand with it. Those passages are not yet reworded; that is for the sort.*
 
+*30 December 2026: fixes after a cold read (6/10) of R1970's amendment and R1971 (Tom: "fix them"). R1971's SPN entry no
+longer says the first read is preceded by the write that gave home: the first page gives the first read's home and K as
+any (R1903), so the first read is where the alternation starts, said as not sorting cleanly (R1968). A pull is not the
+cycle (R1966), so R1971 does not reach it. Passages that put reads together (two looks back to back, two reads from one
+home with the things swapped, a write synthesized from reads, a read inside a kept slot) are listed for the sort. The
+entry marks which clauses are Claude's in the approved wording, how "proceed by" was read, and that R1971 narrows R1687,
+R1702 and R1707, whose rule lines now say so. R1970's entry marks its R1959 reconciliation as put here, says
+"experienced" brings in no living thing (R1747), and says where an act is done from is home. In §5, what moves home is
+the write between two reads, and nothing else is kept between them; a write at K above 2 tells log₂ K bits at the first
+write. §10's ring: each act of a vantage is one of them. §2's turn comes out with the K places laid on every read, at
+any one K. C1.13 says the alternation.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
