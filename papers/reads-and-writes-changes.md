@@ -2979,6 +2979,17 @@ the read find, hold or pay (R1957); a write is one act (R1957); §9's opening sa
 not predicted first; §1.1 and §1.3 in line with R1959 and R1962; RQF's median is the lower half's; the tick of §6.4 is a
 law of motion's (R1966); §13.5's ratio as above.*
 
+*30 December 2026, later: a cold read of the fixes, and what it found put right (Tom: "fix them and put R1924 back").*
+R1924's wording is back in §1, §2 and §3, the weight a count of a read's places: the earlier note's "a write's K places,
+read by R1955 and R1965" was a reading no ruling makes, and stays for Tom to rule on. §5's map and §16 now say the Cauchy
+comes with its steps and a write's K places are laid on it, as §3 has it, and §16 says the first page's way gets it from
+the K places and the move. The rule for "nearer" is back in "What the world gives two reads". The hold: the push stands
+where R1958 has the fisheye. §14: on a slope a ball goes by pieces of steady pull, as *The Pool Engine* §8 has it, in both
+papers. C4.55 now says K coming out of the comparison is the noise hypothesis, failed as worded; C1.13 and the physics
+paper's §1.1 say "which of them is a". In the physics paper TBT's nine leaves §9's list, being §10's, and the R1957 sweep
+is carried through §9.6 and §13.3: a word of reads keeps, this working stops and is chained, a write lays the cells, and
+the read presents the step, the gradient and the median.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

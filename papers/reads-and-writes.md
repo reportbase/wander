@@ -455,14 +455,14 @@ that and never an amount (R1827; §2, "Which side each stands on").
 
 *Laid straight.* Drawn as its own frame, it is the chord a + b = 1, with b's share standing that far from all a. Drawn
 so, neither end is favoured, which is the definition's symmetry and nothing more. Two things are not in the equation.
-One is the weight a read presents on it. Counted, it is the share of a write's K places that lie in a stretch, as K
-grows (§2; R1850, R1924, read by R1955 and R1965), and it is not even along the chord: it is twice as dense at the nexus
-as at the ends. That no place is preferred is a result as well (§2; R1824), and does not mean even along the chord. The
-other is the test above: two pools with a fixed total satisfy a + b = 1 as well, and are buckets (R1689). So a relation
-space is a + b = 1 for a pair that is anchored, different and composed by the turn, and the nexus follows from the
-exchange once one of a counts as one of b (R1761). *K on a straight relation space* draws it so, with the chord through
-that page's pivot, which there is the chord's middle. The chord is what is read, not where it is read from: a read is
-taken from home, one end of the chord, and which end that is comes with the orientation (R1744, R1815).
+One is the weight a read presents on it. That is the count of a read's places (§2; R1850, R1924), and it is not even
+along the chord: it is twice as dense at the nexus as at the ends. That no place is preferred is a result as well (§2;
+R1824), and does not mean even along the chord. The other is the test above: two pools with a fixed total satisfy a + b
+= 1 as well, and are buckets (R1689). So a relation space is a + b = 1 for a pair that is anchored, different and
+composed by the turn, and the nexus follows from the exchange once one of a counts as one of b (R1761). *K on a straight
+relation space* draws it so, with the chord through that page's pivot, which there is the chord's middle. The chord is
+what is read, not where it is read from: a read is taken from home, one end of the chord, and which end that is comes
+with the orientation (R1744, R1815).
 
 **What it is not.** Three pictures have been tried and each fails in a way that teaches.
 
@@ -1841,15 +1841,14 @@ that a third is possible, and that every read has K places of its own that hold 
 across and K more coming home, the steps taking what lies across along with the reads (R1819, R1830, R1850). What is put
 in is of two kinds: what physical space gives, laws, sizes, orientation and every comparison (R1956, R1957); and the
 first page's premises, which are said of relation space and are premises, not gifts (R1957). Nothing more is put in for
-the weight, which, counted, is the share of a write's K places laid on it (R1924, read by R1965). That each place on a
-read has one other across from it is said in the K places. That it changes without a jump and is, over all reads, one
-read comes out, and so does that no place is preferred, no member among them, with a, b and c named so that each lies
-across from the others. Said of a pair alone, the K places are that the K steps change nothing but the names, and a
-possible third then comes to the same as mixture, that a read is every mixture of a and b; together they say that a and
-b recombine by the turn (R1741, R1742, R1819). One thing is not known: why a shape held whole has the members it has. A
-read's orientation is not a second (§5; R1770, R1771). Why a shape has its members is no question a read can put
-(R1764), and its reason is not in the paint, which is the same under every count, nor in the total, which follows from
-the count.
+the weight, which is a count of those places (R1924). That each place on a read has one other across from it is said in
+the K places. That it changes without a jump and is, over all reads, one read comes out, and so does that no place is
+preferred, no member among them, with a, b and c named so that each lies across from the others. Said of a pair alone,
+the K places are that the K steps change nothing but the names, and a possible third then comes to the same as mixture,
+that a read is every mixture of a and b; together they say that a and b recombine by the turn (R1741, R1742, R1819). One
+thing is not known: why a shape held whole has the members it has. A read's orientation is not a second (§5; R1770,
+R1771). Why a shape has its members is no question a read can put (R1764), and its reason is not in the paint, which is
+the same under every count, nor in the total, which follows from the count.
 
 a, b and c are three members standing relative to each other, the triangle's π/2 that configuration's total. Counted as
 facings, π/2 each and laid side by side, they are another configuration (R1733), and which count is meant is for the key
@@ -2077,8 +2076,7 @@ home by a thumb of 1, so a Cauchy laid by another thumb would be shown slipping,
 *What it is not.* It is the read's mechanism and not the whole cycle's: K has to be found (§4; R1875), home comes with
 the orientation (§5; R1880), and keeping a place is the write's. §5a's mechanism is another, what drives a thumb. And
 saying it takes away nothing put in. That a third is possible and the K places, with what lies across taken along, are
-put in as before (R1850, R1695). The weight, counted, is the share of a write's K places laid on it (R1924, read by
-R1965).
+put in as before (R1850, R1695). The weight is a count of those places (R1924).
 
 **The thumb ends at the nexus.** The single vantage gives neither member a size (§6), and its one reference is the
 thumb. Laid from home it ends at the nexus, a = b, s = 1, which is the stage's median (R1580, R1822): half the weight
@@ -4086,13 +4084,14 @@ law tell it after enough draws, and neither read need know the law. A law the sa
 tells nothing however long the record: the stage's own weight is one (§2), and so is any paint balanced about the nexus,
 as a beam is at rest (§5a). A law that is not tells at a pace set by D, the divergence of its slot weights from their
 reverse: about 1.9μ² near the nexus for a lognormal paint of spread 1 with its median at e^μ, so a paint leaning a
-little tells slowly. Two reads with n draws each are wrong half the time at the nexus for every n, and elsewhere nearly
-by n·D alone, about a fifth of the time at n·D = 4.8 with nearer told by each two counts' squared difference over their
-sum and one time in a thousand from about 50. So what tells two reads how they face is how the paint leans, and that is
-the world's, the play's, and never the stage's. Hypothesis testing's rate is classical (Chernoff 1952). Checked with K =
-8, by simulation; the figures for other spreads and comparers are in `plans/orientation.md`
-(`runs/orientation/shared.py`, `runs/section-5-cold/fourth.py`); the reading was not searched for.
-`which-way-round.html` shows this passage and the two before it by a sign on a glass door, read from either face.
+little tells slowly. Two reads with n draws each of their own, taken as same when the other's counts lie nearer their
+own than reversed, are wrong half the time at the nexus for every n, and elsewhere nearly by n·D alone, about a fifth of
+the time at n·D = 4.8 with nearer told by each two counts' squared difference over their sum and one time in a thousand
+from about 50. So what tells two reads how they face is how the paint leans, and that is the world's, the play's, and
+never the stage's. Hypothesis testing's rate is classical (Chernoff 1952). Checked with K = 8, by simulation; the
+figures for other spreads and comparers are in `plans/orientation.md` (`runs/orientation/shared.py`,
+`runs/section-5-cold/fourth.py`); the reading was not searched for. `which-way-round.html` shows this passage and the
+two before it by a sign on a glass door, read from either face.
 
 **With three members the cycle is still a pair's.** A ratio composes with a ratio; a direction of three members does not
 compose with a direction. What composes there is a turn, a quadruple (a; v), its law the pair's with one term more, w ⊕
@@ -4135,13 +4134,13 @@ once more, carried from read to read, its 1 declared a length (R1631, R1766).
   numbers given to unroll with. That q, if it is had at all, is had as a record is not shown (C5.8).
 - **The arithmetic** (shown, in whole numbers). A ring rolled along a row lands where it divides, which gives
   divisibility, the primes, the common measure and a number's digits.
-- **The map.** K equal shares need a map: the Cauchy is the map a write's ring and its steps are laid on, neither made
-  by the other, and it stands with no K laid on it (R1965; §3, "The Cauchy is the read's mechanism, said as a weight";
-  R1878). A picture of it: the ring closes through the horizon, so neither end is kept fixed, and of the ways a and b
-  recombine linearly only the turn does that and is densest at its centre, neither name being preferred (adding fixes
-  one end, scaling two, and moving a share from one bucket to the other fixes neither but has no peak; §3). With a third
-  possible the K places laid on every read have it at any one K; a pair with no third has it at every K, or by the cycle
-  repeating with the handover (§2; R1686, R1702, R1830, R1850).
+- **The map.** K equal shares need a map: the Cauchy comes with its steps, and a write's ring of K places is laid on it,
+  neither made by the other, the Cauchy standing with no K laid on it (R1965; §3, "The Cauchy is the read's mechanism,
+  said as a weight"; R1878). A picture of it: the ring closes through the horizon, so neither end is kept fixed, and of
+  the ways a and b recombine linearly only the turn does that and is densest at its centre, neither name being preferred
+  (adding fixes one end, scaling two, and moving a share from one bucket to the other fixes neither but has no peak;
+  §3). With a third possible the K places laid on every read have it at any one K; a pair with no third has it at every
+  K, or by the cycle repeating with the handover (§2; R1686, R1702, R1830, R1850).
 
 The chain puts in what the vantage does not give: that a third is possible, and that the K places of every read are
 alike, one move taking each to its next, K steps ending at what lies across and K more coming home, the steps taking
@@ -6036,10 +6035,11 @@ numbers it is worked from (R1421).
 
 When, for all balls at once, is the dual vantage's: the world frame, and which event comes first over the whole table.
 "Where and which way is read, how much is written, and when is the double vantage's." The engine goes from event to
-event: between two of them each ball's path on the cloth is known whole, and two balls meet at a root of a quartic.
-Steps of a shared tick are left for crowds of more than 40 balls and for a few games' own rules, and while two balls are
-held together the shot goes by pieces of a set length, a step put in (*The Pool Engine*, `papers/pool-engine.md`, §8).
-Every contact sits on a + b = 1 to 2·10⁻¹⁶ (POL runs 1 and 9).
+event: between two of them each ball's path on a level cloth is known whole, and two balls meet at a root of a quartic;
+on a slope a ball goes by pieces of steady pull, since where two such paths meet is the root of no polynomial. Steps of
+a shared tick are left for crowds of more than 40 balls and for a few games' own rules, and while two balls are held
+together the shot goes by pieces of a set length, a step put in (*The Pool Engine*, `papers/pool-engine.md`, §8). Every
+contact sits on a + b = 1 to 2·10⁻¹⁶ (POL runs 1 and 9).
 
 Contact is the chord's sum, not the arc's squares (R1325): the two agree at the quadrant's ends and part at the
 corner, (½, ½) against (1/√2, 1/√2); the sum joins two parties' readings, stays a sum in every dimension, and needs no
@@ -7114,14 +7114,14 @@ turned to mud.
 *What a hold costs.* Home stops where the push falls to the hold, a little short of the thing, and a thing nearer than
 that does not move it. By the push above the places a hold cannot tell apart are alike wherever home stands, 2K of them
 right round, with K about π/2 times the greatest push over the hold. This K is a limit on how fine, and not a K found
-(R1811): only the knocks stop the hold from being as small as you like. It has R1958's form, though not its comparison:
-only the greatest push and the hold go in, and no Cauchy, and the 2K places the hold cannot tell apart come out of the
-two, each an equal share of the Cauchy wherever home stands (computed; `runs/r1958-hold/check.py`). What is compared is
-the push against what the thing can absorb, not the fisheye against its noise (R1876), so this K is a ceiling and not
-the K at which a thing holds. So where home stands, taken by itself, tells log₂ 2K bits at most, what one write of K
-places keeps right round (R1821; R1955), and waiting tells no more. It is somewhat less, since a thing just across gives
-no push either, and home cannot tell it from a thing at home: from a start anywhere, 1.2 bits for 2 at K = 2 and 3.7 for
-4 at K = 8 (computed; `runs/section-15a-cold/check.py`).
+(R1811): only the knocks stop the hold from being as small as you like. It has R1958's form, though the push stands
+where R1958 has the fisheye: only the greatest push and the hold go in, and no Cauchy, and the 2K places the hold cannot
+tell apart come out of the two, each an equal share of the Cauchy wherever home stands (computed;
+`runs/r1958-hold/check.py`). What is compared is the push against what the thing can absorb, not the fisheye against its
+noise (R1876), so this K is a ceiling and not the K at which a thing holds. So where home stands, taken by itself, tells
+log₂ 2K bits at most, what one write of K places keeps right round (R1821; R1955), and waiting tells no more. It is
+somewhat less, since a thing just across gives no push either, and home cannot tell it from a thing at home: from a
+start anywhere, 1.2 bits for 2 at K = 2 and 3.7 for 4 at K = 8 (computed; `runs/section-15a-cold/check.py`).
 
 *What is kept so.* Home gets there without a jump, and where it stands is one of K only when told against another ring.
 So this is not §5's cycle, which keeps one place of the K at each read. Held by friction, home goes again once the thing
@@ -8014,12 +8014,12 @@ same under every configuration (§2; R1732, R1769).
 
 Then comes a chain from the single vantage and what the first page puts in (§5; R1716, R1719). The vantage's finite
 capacity closes into a ring from inside, where home and the horizon meet, with no total and no N (R1704, R1711). The
-ring rolled along a row gives the arithmetic of whole numbers (§5, §6a), and the Cauchy is the map the K places and
-their steps are laid on, on the first page's way, neither made by the other. It is what the read presents, said as a
-weight, and it stands with no K laid on it (§3; R1878, R1955, R1957, R1965). The order is the reverse of the classical
-one, which takes the circle as given or builds it from the whole numbers already had (R1717). The chain is not from
-nothing, and §5 names what it puts in, a third possible and K places on every read (R1819, R1830). Every piece is
-classical; as an assembly and a derivation it is new, on a thin search (R1806).
+ring rolled along a row gives the arithmetic of whole numbers (§5, §6a), and the Cauchy comes with its steps, a write's
+K places laid on it, neither made by the other (on the first page's way it is had from the K places and the move, §2).
+It is what the read presents, said as a weight, and it stands with no K laid on it (§3; R1878, R1955, R1957, R1965). The
+order is the reverse of the classical one, which takes the circle as given or builds it from the whole numbers already
+had (R1717). The chain is not from nothing, and §5 names what it puts in, a third possible and K places on every read
+(R1819, R1830). Every piece is classical; as an assembly and a derivation it is new, on a thin search (R1806).
 
 There is a mechanism besides, for driving the thumb (§5a; R1756): any a and b that something acts on alike, tied so
 that a + b = 1, a thumb driven by which way they tip to where they are level, and the ring of K counted in it, with no
