@@ -2165,30 +2165,35 @@ width at K = 8, and one in 55,000 at K = 32. That a cross-ratio is the same on e
 that four kept edges tell the K they were laid at was not found in three searches. **Checked**
 (`runs/read-alone/stretch.py`).
 
-**K is when the fisheye stops mattering** (R1870). Relation space does not give K. It gives how the places lie at each
-K, and every K holds the whole (§4; R1796, R1803). The *fisheye* is the swelling as one place shows it, the ring seen on
-a straight line, and it is there at every K. K is the first count at which the fisheye in the place next to home is no
-more than the paint's threshold, past which whether the places are discrete or continuous makes no difference in the
-paint (§4, "What K is"; R1876). How the fisheye falls as K grows is relation space's: the outer half of that place,
-alike in weight with the inner half, is wider than it by √(1 + t²) − 1, t the slope of one step. That is 8.2% at K = 4,
-2.0% at 8 and 0.12% at 32, and for a fine read π²/(8K²), half as much again as the quantization loss. The scale and the
-threshold are physical space's (R1810). In a cycle home's last step sets the threshold (§5, "The two ways to K are one";
-R1871), and that is the paint's side too, as any way of finding K is (§4; R1874). With the threshold at a tenth K is 4,
-at a hundredth 12, and at a thousandth 36. Where it is an amount, the scale K divides comes in, and K goes as the cube
-root of how many times that amount the scale is: 10 at a thousand times and 99 at a million. Where the threshold was
-taken to be a thing's own noise this was the noise hypothesis, retired: on the one model tried a place's width against
-the noise told the count, as physics has it (§4, "The noise hypothesis, retired"). A larger K hides the fisheye there
-and never takes it out of the ring. Half way round to the horizon a place is about twice as wide as the one next to home
-at every K, and the fisheye in it falls only as 1/K. Of the last two places before the endless one the outer is nearly
-three times as wide as the inner, however large K is. But any place can be home (§2; R1824), and the fisheye next to it
-is then the same.
+**K is when the places stop making a difference** (R1870, R1876, R1969). Relation space does not give K. It gives how
+the places lie at each K, and every K holds the whole (§4; R1796, R1803). K is the first count at which the places stop
+making a difference in the paint: from there on, whether they are discrete or continuous does not show (R1876). What
+measures the difference, and how much is too little to show, are the paint's (R1874). Where it has been told, the
+measure is a place's width against the noise. On a simulated clock model the places wash out when one is about 1.6 to
+1.7 times as wide as the noise, the model's own law, and a quantizer's steps do so once each is about as wide as the
+noise (§4, "The noise hypothesis, retired"; Widrow 1956). In a cycle the measure is home's last step, places no wider
+than it (§5, "The two ways to K are one"; R1862, R1871). The scale and the threshold are physical space's (R1810).
+
+*The fisheye* is what relation space says of the places at each K: the swelling as one place shows it, the ring seen on
+a straight line, and it is there at every K. How it falls as K grows is relation space's: the outer half of the place
+next to home, alike in weight with the inner half, is wider than it by √(1 + t²) − 1, t the slope of one step. That is
+8.2% at K = 4, 2.0% at 8 and 0.12% at 32, and for a fine read π²/(8K²), half as much again as the quantization loss. A
+larger K hides the fisheye there and never takes it out of the ring. Half way round to the horizon a place is about
+twice as wide as the one next to home at every K, and the fisheye in it falls only as 1/K. Of the last two places before
+the endless one the outer is nearly three times as wide as the inner, however large K is. But any place can be home (§2;
+R1824), and the fisheye next to it is then the same. It was once K's measure (R1870, R1876), with a threshold of a tenth
+giving K = 4, a hundredth 12 and a thousandth 36, and the cube root of the scale over the threshold where that is an
+amount. But every K has one fisheye, so held against a threshold it only renames K, and the one threshold named for it,
+a thing's own noise, failed (§4; R1969). In angle every place is equally wide, so a noise in where a thing stands meets
+no fisheye. In a cycle the two still agree as arithmetic: places no wider than home's last step are places whose fisheye
+is no more than an eighth of the step's square (R1871).
 
 Three things go with it. That K is the *first* such count is part of what K is said to be, since every larger K passes
-too; what would stop a thing there is not said (R1811). *Its halves* are a choice of measure: held against the next
-place over, the same share takes twice the K. And nothing laid at K shows its own fisheye. The two halves are places
-of a write of 2K, so only a finer one tells them (R1804). All this is of a K that is found, and not of a count that
-stands in a thing's law already, as a crystal's six directions do (R1811). The pieces are classical, and the reading
-was not searched for. **Checked** (`runs/read-alone/matters.py`).
+too; what would stop a thing there is not said (R1811). *The fisheye's halves* are a choice of measure: held against the
+next place over, the same share takes twice the K. And nothing laid at K shows its own fisheye. The two halves are
+places of a write of 2K, so only a finer one tells them (R1804). All this is of a K that is found, and not of a count
+that stands in a thing's law already, as a crystal's six directions do (R1811). The pieces are classical, and the
+reading was not searched for. **Checked** (`runs/read-alone/matters.py`).
 
 **The squeeze completes the stage** (R1873). The stage's places are alike, and on a straight line equal steps never
 reach the horizon. Squeezed, however lightly, they reach it and come home. The squeeze is in the step: from s the next
@@ -2569,7 +2574,7 @@ worked.
 **The noise hypothesis, retired** (R1940, R1945; retired 30 December 2026, Tom: "retire our fisheye hypothesis if a
 better theory is available"). It held that physical space finds K indirectly: things aggregate finely enough that the
 distortion of laying discrete places on the continuous Cauchy goes unnoticed under their own noise, the distortion being
-the fisheye in the place next to home (§3, "K is when the fisheye stops mattering"), so that K would be about π/√(8σ)
+the fisheye in the place next to home (§3, "K is when the places stop making a difference"), so that K would be about π/√(8σ)
 for a noise told as a share σ, and the cube root of home's scale over the noise where the noise is an amount
 (`runs/noise-fisheye/check.py`).
 
@@ -3351,7 +3356,7 @@ R1874). Places no wider than the step home has just taken are places whose fishe
 step's own, however the fisheye is measured (exact). Too small to matter has to mean no more than that here, and not
 less than it, or the first count would be one more and nothing would halve exactly. So the least K the clause allows
 is that first count, and for a small step what is too small to matter is an eighth of the step's square, once right
-round being 2π (§3, "K is when the fisheye stops mattering"). Held against a share that stays put instead, K has a
+round being 2π (§3, "K is when the places stop making a difference"). Held against a share that stays put instead, K has a
 most ("A most to K", below); held against the step's length and not its square, K stops as well.
 
 For a thing that holds still the fisheye never stops mattering. By places as wide as the step, the next read's two
@@ -5443,7 +5448,7 @@ curve the relation's, is the series'.
 **The fisheye is the curve on one read** (MCV, R1937). One read alone has no curve: a line has none of its own, and its
 weight, dt/(1 + t²), is by itself only a way to count along it. The curve is three members'. Laid on any read through
 home, the curve above is dt/(1 + t²), the read's own weight, whose K shares are the places widening out to the horizon;
-so the fisheye (§3, "K is when the fisheye stops mattering") is what that curve leaves on one read. It asks nothing of
+so the fisheye (§3, "K is when the places stop making a difference") is what that curve leaves on one read. It asks nothing of
 the places laid on it: the curve is the same at every K, and how much of it one place shows is that place's width, never
 the curve's (R1870). It is the same from every home because the curve is the same at every place: a composition by a
 pair of length one keeps the curve, and on the read it is s ⊕ e. With the bend the other way the same steps give dt/(1 −
