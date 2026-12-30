@@ -89,6 +89,25 @@ ball leaves along n with a of the energy, the white across it with b, and so at 
 rule. A full hit is all a and the white stops dead. The thinnest graze is all b. In the middle, at the nexus, the energy
 is shared evenly, at a cut of slope 1; a half-ball hit is short of it, ¾ and ¼.
 
+**The shares can be seen on the cloth.** The cloth stops a ball that leaves without spin in a way as long as its energy, that is, as the
+square of its speed. So with nothing lost the white's way is to the struck ball's as b to a, and at the nexus the two balls
+stop as far from where they met. The engine gives it back, from b/a = 1/16 to 9, to a part in 10⁵. With its loss and its
+grip put back the white goes a little less far:
+
+| Across over along | b/a | The white's way over the struck ball's, nothing lost | As the engine has it |
+| --- | --- | --- | --- |
+| 0.577, a half-ball hit | 1/3 | 0.333 | 0.254 |
+| 1, the nexus | 1 | 1.000 | 0.875 |
+| 2 | 4 | 4.000 | 3.845 |
+
+(Struck at a speed of √(R·G), on a table with no cushion in the way.) This is for a white that comes in without roll. One
+that is already rolling runs on after the hit, and stops level with the other at a fuller one, near b = 0.3. That is the
+roll's doing: the hit is shared as before, but the way no longer tells the share. The mechanics is textbook; the reading is ours.
+
+Each contact in the engine keeps its two shares, as a readout that no push uses. With a post, or balls of two weights, they
+are the shares of the energy the two close with, and what each ball leaves with is another matter. One of the challenges
+asks for the nexus: an even hit, and both balls stopped as far.
+
 So the same equation is met twice in one collision, and says two things. For the sizes it says *when*. For the cut it
 says *how it is shared*, and only the second is a relation pair.
 
