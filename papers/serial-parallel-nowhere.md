@@ -10645,6 +10645,23 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1970** (30 Dec 2026; Tom: "it is a bit confusing. the only place that exists is physical space. relation space is
+  not another place to go. it's pure math. it's the math of how physicall space is experienced"; then "a read has no
+  state, it does not sweep, it has no ability to change its read based on circumstances. the read does iterate,
+  calculate, call math algorithms, it does one thing, the same thing, every time."; then "does NOT iterate calculate
+  ...."; of the wording offered: "rule and record"). **Only physical space exists. Relation space is not a second place:
+  it is pure mathematics, the mathematics of how physical space is experienced. A read is done in physical space, an
+  act; what it presents is relation space's mathematics, the density in thumbs. A read has no state and no memory, does
+  not sweep, and cannot change with circumstances: it does not iterate, calculate or call an algorithm, and it does one
+  thing, the same every time. What differs from one read to the next comes from physical space: home, the thumb's value,
+  and K laid by the write. So "the read is relation space" says what a read presents, never where it happens. Never call
+  relation space a place, a realm or somewhere to go; never give a read a state, a choice or a procedure.** It reads
+  R1968: the read is relation space in what it presents, and is done where everything is, in physical space, so §5's
+  reading of a read as the act done from physical space (R1958) stands, and a read counted as an act needs no change.
+  What R1968 forbids is giving the read the write's: a place kept, K, bits, telling. Narrows R1957 (no state, no
+  adapting); on R1955, R1958, R1959, R1720, R1968. Found when cold reads of R1968's sort of §5 showed "act" put for
+  "read" changing nothing. No new number (R1698). *Reads and Writes* §1 "Relation space and physical space", §5's
+  opening; C1.13.
 - **R1969** (Withdrawn the same day; Tom: "undo R1969 and fix the rest", after a cold read.) (30 Dec 2026; Tom: "draft
   the rewording"; "yed".) It had K be the first count at which the places stop making a difference in the paint, the
   measure the paint's, a place's width against the noise where told, and the fisheye no longer K's measure. Its reasons

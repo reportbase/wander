@@ -364,15 +364,19 @@ and their sizes, the size of the whole they share (R1959), which of them is a, t
 its strategies, its history and every computation (R1801). The whole comes with the two things, so it is not fixed from
 outside in the sense of the test above. The read is in relations and the write in lengths. Things are sorted so, the
 read relation space's and the write physical space's, as far as they will go; the world may not be so cleanly split, and
-where a thing does not sort cleanly that is said, not forced (R1968). One number stands between them, the thumb's value:
-relation times it is length. The step rules, the handover and the two shares need no other length, and m alone is a
-second, from the thing. So the relation of two anchored relations can be known without their size, and a size never
-without a relation, a measured length being a relation to a standard. The knowing is physical space's, us included,
-never the read's. That is relation space's one power. The ring and the circle are part of the full picture and stay in
-it; they are not needed to understand K. That physical space gives K says whose it is, and not that it sets it. What it
-comes out of is open: the noise hypothesis for it failed as worded and is retired; on the one model tried, whose count
-is handed, the classical width rule accounts for the result (§4, "The noise hypothesis, retired"; R1958, R1945). Every
-piece is classical or on record, and the arrangement is the series'.
+where a thing does not sort cleanly that is said, not forced (R1968). Only physical space exists: relation space is no
+second place but pure mathematics, the mathematics of how physical space is experienced. A read is done in physical
+space, an act, and presents that mathematics; it has no state, does not adapt, iterate or calculate, and does the same
+thing every time, what differs from one read to the next coming from physical space, from home, the thumb's value and
+the K a write lays (R1970). One number stands between them, the thumb's value: relation times it is length. The step
+rules, the handover and the two shares need no other length, and m alone is a second, from the thing. So the relation of
+two anchored relations can be known without their size, and a size never without a relation, a measured length being a
+relation to a standard. The knowing is physical space's, us included, never the read's. That is relation space's one
+power. The ring and the circle are part of the full picture and stay in it; they are not needed to understand K. That
+physical space gives K says whose it is, and not that it sets it. What it comes out of is open: the noise hypothesis for
+it failed as worded and is retired; on the one model tried, whose count is handed, the classical width rule accounts for
+the result (§4, "The noise hypothesis, retired"; R1958, R1945). Every piece is classical or on record, and the
+arrangement is the series'.
 
 *Every anchored pair, one relation space* (R1959). The relation space is all the ways a and b stand to each other such
 that a + b = 1. It is the same for every anchored pair, whatever a and b are (§1, "One relation space, and prior to
@@ -2982,9 +2986,10 @@ would make the next places, or home's next step, as large as they should be (R18
 Four things hold of all these passages and are not said again in each. A read here is the act done from physical space,
 and a write is laid on it. So where a read is said to have places so wide, to leave or bring a bit, or to tell
 something, the places, the bits and what is kept are the write's, and the read itself presents only the density (R1955,
-R1957, R1958). The streams their figures were worked on were made for them, and are no evidence about the world. And
-there is no new number (R1698). And a letter holds only for the passage that says what it is: s is home's step in most
-of them and b/a in the rest, and σ, r, e, w and q each stand for more than one thing in the section.
+R1957, R1958). The act is the same every time; what differs from one to the next is where it is done from and what the
+write lays (R1970). The streams their figures were worked on were made for them, and are no evidence about the world.
+And there is no new number (R1698). And a letter holds only for the passage that says what it is: s is home's step in
+most of them and b/a in the rest, and σ, r, e, w and q each stand for more than one thing in the section.
 
 **A bit and its relation space imply each other.** A write leaves which place was kept, a bit at K = 2, and the next
 read is taken from it (R1831). A bit's two values, named, are two ends, and every way those relate is a relation space
