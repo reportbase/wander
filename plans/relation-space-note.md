@@ -66,6 +66,32 @@ Tom: "look what happens A and B are known but different. an elliptical relation 
   |s| as 1.004, 3.008 and 0.249 for B/A = 1, 3 and 0.25. An exact check in fractions is still to do before anything is
   ruled.
 
+## One relation space, understood relative to A and B
+
+Tom: "so we have a relation space, and different ways it can be understood, relative to A and B. A=B is what geometry
+states for example." Claude's working:
+
+- **The dial is the papers' κ.** They compose slopes by s ⊕ t = (s + t)/(1 − κst). With s = (B/A) tan θ, adding the
+  turns gives s ⊕ t = (s + t)/(1 − st·(A/B)²), so κ = (A/B)²: the aspect of A and B, squared. Three lines of tangent
+  addition, checked by hand; no run.
+- **The ways of understanding one relation space:**
+
+  | Declaration about A and B | κ | What it gives |
+  | --- | --- | --- |
+  | A = B | 1 | geometry's circle: the corner at 1, total π; Euclid's "one length every way" (R1766) |
+  | A ≠ B | (A/B)² | the ellipse: only the corner moves, to B/A |
+  | B without bound against A | 0 | the flat chart: slopes add, as Galilean velocities do |
+  | opposite sign | < 0 | the boost: no corner, a light cone at 1/√\|κ\|, the rapidity's logarithm for the turn's arctangent |
+
+- **What stays in every row**: the relation space itself, home and the horizon, the K places' equal weights, and the
+  cost. Each row is a declaration, physical space's, about how A and B stand; none is a different space.
+- **Two declarations, not one** (Claude's reading): the size of the aspect, |B/A|, the thumb's value (R1939), which
+  geometry declares to be 1; and its sign, which parts the turn, closing with total π, from the boost, which does not
+  close ("π is the turn's total, set by the closing sign", *Reads and Writes in Physics* §2). A negative κ cannot come from two
+  real sizes, so the sign is a declaration of its own.
+- **For physics** (Claude's reading): the speed of light is such a declaration, c turning time's units into length's,
+  the aspect between the two members with the boost's sign; "c = 1" in natural units is the relativist's A = B.
+
 ## Open
 
 - Whether to rule the draft (R1979 was free on 30 Dec 2026; check again before taking it).
@@ -74,4 +100,6 @@ Tom: "look what happens A and B are known but different. an elliptical relation 
 - Three members: the same for a, b and c, the chord a + b + c = 1 stripping A + B + C? Not worked out.
 - Whether the aspect B/A, the thumb's value, belongs in the draft ruling, and whether R1766's declaration V = H is best said
   as setting the corner.
+- Whether the papers' κ is best said as the aspect squared, with its sign a second declaration, and whether c as that
+  declaration is to be said in the physics paper.
 - The rewrite of *Reads and Writes* on R1970 to R1978 and this, held until this is settled.
