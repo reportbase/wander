@@ -10645,6 +10645,18 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
+- **R1968** (30 Dec 2026; Tom: "the read write separation of concerns is just a guide for us. it's a helpful metaphor,
+  but reality is probably not so cleanly separated."; then "the read is relation space, the write is physical space,
+  that much does seem accurate, we should sort things that way as much as possible."; of the wording offered: "rule and
+  record"). **The read is relation space and the write physical space, and things are sorted that way as far as
+  possible. The world may not be so cleanly split, and where a thing will not sort cleanly that is said, not forced.**
+  By this R1924 sorts in two: the weight is the read's, the density presented; the count of a write's K places in a
+  stretch, as K grows, is physical space's way of having it, settling on the Cauchy's share. The mathematics is
+  unchanged (exact as before), and so is the first page, whose words R1955 left as they were. That places alike weigh
+  alike is what the count means on the write's side; on the read's side it is had from no place being preferred
+  (R1904, argued). Found when three cold reads of 29 December's edits flagged R1924 against R1950, R1955 and R1965.
+  Sorts R1924; on R1939, R1950, R1955, R1965. No new number (R1698). *Reads and Writes* §1 "Relation space and
+  physical space", §2 "The weight is a count", §3; C1.13, C2.52.
 - **R1967** (30 Dec 2026; Tom, of the wording offered: "yes, record the ruling and add it to section 5"). **The places
   of the next read are laid by home's last step: each edge stands to the one before as home stands to where it was,
   until what lies across is reached, and K is how many that takes. So the write needs no Cauchy, no total and no count.
