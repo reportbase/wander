@@ -9,23 +9,25 @@ against this note. Re-ruled so far: R1982. The rewrite of the papers starts from
 How to read it. §1 is what stands, said once, in order. §2 is Tom's words, which §1 is drawn from and which stand where
 the two differ, then Claude's readings of the ones that could be read two ways, which do not outrank §1 or Tom's words.
 §1's headings "outside" and "inside" rest on one of those readings, the first open item in §5. §3 is Claude's further
-readings, which are not ruled. §4 lists the terms not yet defined, and §5 what is open. Nothing here leans on an
-archived ruling: an R number is cited only for R1982. The working that led here, with Claude's errors, is in
-`plans/relation-space-working.md`, the record and not in force.
+readings, which are not ruled. No pictures or metaphors (Tom, T25): the note says what a thing is, not what it is like.
+§4 lists the terms not yet defined, and §5 what is open. Nothing here leans on an archived ruling: an R number is cited
+only for R1982. The working that led here, with Claude's errors, is in `plans/relation-space-working.md`, the record and
+not in force.
 
 ## 1. What stands
 
-1. **a and b; A and B.** a and b carry no scale; A and B have scale (T4). A and B are the sizes of the two hemispheres
-   (T21); "front and back" is Tom's in T21. If all of a and b are known, every way they stand, the whole relation space
-   is known, and that is to know A and B (T2, T3).
+1. **Relation space.** A relation space consists of two relations, a and b, and is the set of all the ways the two can
+   stand relative to each other: from all of one and none of the other to the inverse (T24). a and b carry no scale; A
+   and B have scale (T4). If all of a and b are known, every way they stand, the whole relation space is known, and that
+   is to know A and B (T2, T3).
 2. **Only where A = B.** In a relation space A and B are anchored, and to be anchored they are the same size (T8); if A
    ≠ B there is no relation space (T9).
 3. **Two places to read from.** A read is from outside the relation space or from inside it (T20, T21).
-4. **Outside, A = B: a circle.** The two hemispheres are the same size and form a circle, and both sides are seen in one
-   read (T21). To assign A = B says only that the two are equal at 1, and gives no scale (T17). With A = B assigned, no
-   position is preferred, and there is no home, nexus or horizon (T15, T19). Stating A = B births the unit circle and
-   geometry (T14).
-5. **Outside, A ≠ B: an ellipse.** The two hemispheres form an ellipse and are not a full relation (T21): there is no
+4. **Outside, A = B: a circle.** A and B are the same size and form a circle, and both are seen in one read (T21). To
+   assign A = B says only that the two are equal at 1, and gives no scale (T17). With A = B assigned, no position is
+   preferred, and there is no home, nexus or horizon (T15, T19). Stating A = B births the unit circle and geometry
+   (T14).
+5. **Outside, A ≠ B: an ellipse.** The two relations form an ellipse and are not a full relation (T21): there is no
    relation space (T9).
 6. **Scale.** A scale is a further step: after A = B, geometry must inject one (T11). With a drawn shape the scale is
    free (T12), and where A and B are in fact known it works wonderfully (T10, T14); the cost is in assuming that A and B
@@ -38,8 +40,6 @@ archived ruling: an R number is cited only for R1982. The working that led here,
    preferred because it is the one position where a = b (T15, T16). Without knowing A and B, how a stands to b is said
    by their relation alone, with no division (T16). The nexus is the median: half of the read's capacity lies before it
    and half after (T16).
-9. **The apple.** Tom: "think about it like an apple" (T22), said of outside and inside (T21). Claude's reading of the
-   picture is in §3.
 
 **R1982**, re-ruled from items 4 and 8 (`docs/rules.md`, "Re-ruled"): "Assigning A = B says only that the two are equal
 at 1, with no scale, and leaves no preferred position in relation space: every direction is like every other. Not
@@ -90,9 +90,13 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
   even though neither A or B is known, than the read has a singlr vantage. and that bring s the cau6chy mechanism."
 - **T22.** "think about it like an apple."
 - **T23.** "yes. from inside the relation, you stand on a particular a/b but you have no idea which a or which b."
+- **T24.** "a relation space consists of two relations, the set of all the ways the two relations can stand relative to
+  each other. from all of one relation to none of the other relation and the inverse."
+- **T25.** "drop the apple and hemisphere pictures, apparently metaphor is not allowed."
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
+- T25 drops the hemispheres of T20 and T21 and the apple of T22: §1 keeps of them only what is said without the picture.
 - T5 and T6 came before T8 and T9; §1 follows the later: A ≠ B is no relation space (T9, T21), not another way to know
   one. T7's cases, A known and B not, and neither known, are not superseded by T9; T7 says that in them all one has is a
   and b. §1 does not yet place them (§5).
@@ -108,22 +112,17 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 
 ## 3. Claude's readings, not ruled
 
-- **The apple.** Held from outside, the apple is seen whole: round when its two halves are the same size, out of round
-  when they are not. (Two half-circles of unequal size make an egg, not an ellipse; an ellipse is had when A and B are
-  its two half-axes, as T8's H = V suggests. Which Tom meant is open, §5.) From inside, at the core, one looks out at
-  the skin, does not see its size, and assumes the halves equal.
-- **Where the Cauchy comes from** (one reading of "the Cauchy mechanism", item 7). From the core, take directions in one
-  plane, even in angle θ from straight ahead, 0 ≤ θ < π/2, and mark where they land on a flat screen ahead: s = tan θ,
-  unsigned. Then s has density 2/(π(1 + s²)) on 0 ≤ s < ∞, the half-Cauchy; classical. Its median is s = 1 (θ = π/4), so
-  item 8's median would be this one. Taken signed over a half-plane the law is the standard Cauchy with median 0; taken
-  over a 3D hemisphere, directions even on it, the distance from the centre of the screen has density r/(1 + r²)^{3/2}
-  and median √3: the radial law of the two-dimensional Cauchy, whose marginals along any line are Cauchy, but not the
-  one-dimensional law in r. So item 8's median at a = b needs the plane and the unsigned angle.
+- **Where the Cauchy comes from** (one reading of "the Cauchy mechanism", item 7). Take the ways a and b stand, from all
+  of a and none of b to none of a and all of b (T24), as an angle θ from 0 to π/2, with a = cos θ and b = sin θ, and
+  take θ even. Then s = b/a = tan θ has density 2/(π(1 + s²)) on 0 ≤ s < ∞, the half-Cauchy; classical. Its median is s
+  = 1 (θ = π/4), where a = b, so item 8's median would be this one. Taken signed, θ from −π/2 to π/2, the law is the
+  standard Cauchy with median 0; with directions even in three dimensions, the law in the radius is the two-dimensional
+  Cauchy's, with median √3. So item 8's median at a = b needs the one angle, unsigned.
 - **Division.** s = b/a is a quotient, and item 8 says no division. The median needs none: s = 1 is the direction where
   a = b, found by order alone (a less than b, a = b, a greater than b), and the even angle splits there into two equal
   halves. The quotient is only how the law is written.
-- **The marked places, from inside.** Straight ahead, b = 0; the edge, a = 0; between them, a = b. From outside none is
-  marked (item 4).
+- **The marked places, from inside.** All of a and none of b, b = 0; none of a and all of b, a = 0; between them, a = b.
+  From outside none is marked (item 4).
 - **Why the halves are equal.** Swapping the names a and b takes s to 1/s and the half before the nexus to the half
   after, and leaves the law unchanged.
 - **The first division.** The first thing a read from inside settles is which side of the nexus it is on: at K = 2, one
@@ -139,8 +138,8 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **Anchored** (item 2, T8): said to require A = B; what it is otherwise is not said.
 - **Assign and assume** (items 4 and 7): §2 reads them as outside and inside; neither is defined beyond that.
 - **Home and the horizon** (T18). **The thumb, the paint, physical space and the bridge.**
-- **a and b, the relation space, a hemisphere, a position**: used throughout, said only to carry no scale (a and b) and
-  to be a and b in every way they stand (the relation space); H and V (T8).
+- **A and B**: said to have scale (T4), to be equal or not (items 4, 5), and to be anchored (T8); what they are the
+  sizes of is not yet said. **A position**; **H and V** (T8).
 - **T16's "this"** in "this is the median": item 8 reads it as the nexus.
 - **Define, state, declare** (T19, T14, T11): item 4 reads each as assigning A = B.
 - **The read from outside** has no name; "single vantage" is the read from inside (item 7).
@@ -149,8 +148,8 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 
 - **For Tom first, since §1 is built on it:** whether assigning A = B is the read from outside and not assigning it the
   read from inside (§2's hinge).
-- What A and B are the sizes of: the front and back hemispheres (T21), or the two half-axes, H and V (T8). Two unequal
-  half-circles make an egg, not an ellipse; the ellipse of T5 and T21 needs the half-axes.
+- What A and B are, now that a relation space is two relations and every way they stand (T24), and the hemispheres of
+  T20 and T21 are dropped (T25). If A and B are an ellipse's two half-axes, H and V (T8), items 4 and 5 follow.
 - What the read with A ≠ B (item 5) is a read of, there being no relation space (T9).
 
 - Whether T16's "gravity can say" meant "we can say" or gravity.
