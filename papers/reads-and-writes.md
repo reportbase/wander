@@ -3019,8 +3019,8 @@ those that lay them evenly on a line are the fine read's picture, where the two 
 *With K held, by a move.* Home goes to the middle of what all the kept places leave together, and K stays as it is. This
 is the pivot moved (§4). One edge falls in what is left, at home, and the thing is on one side of it or the other: one
 bit, and the same again without end. It is never more than one, for a pair, since the next edges are as far apart as the
-first kept place is wide. So for a pair a write at a K above 2 tells log₂ K bits at the first read and one at each after
-it.
+first kept place is wide. So for a pair a write at a K above 2 tells log₂ K bits at the first write and one at each
+after it.
 
 *With K free, by a move.* Home goes to the middle of the last kept place, and the next places are no wider than the step
 it has just taken (R1854, R1862, R1882). That is the first page's write. More than one edge can then fall in what is
@@ -3706,10 +3706,10 @@ nothing. So a finite K always serves (exact; §2, "Why a read has a finite numbe
 was, the gap between the middles of the last two kept places could stand in for the step, but that gap can be nothing,
 as when one place is kept twice, and then no finite K is large enough. This does not show that no other rule would do.
 
-*Why home stays until the next read.* What moves home is a write, and between two reads nothing is kept. If home went
-on by itself, how far would have to be said: by its last step, or by that and the change in it, and so on. Each is one
-more count put in, and staying puts in none. It favours a thing that holds still all the same, and which way suits a
-thing is the thing's (R1863).
+*Why home stays until the next read.* What moves home is a write, the one between two reads, and nothing else is kept
+between them. If home went on by itself, how far would have to be said: by its last step, or by that and the change in
+it, and so on. Each is one more count put in, and staying puts in none. It favours a thing that holds still all the
+same, and which way suits a thing is the thing's (R1863).
 
 *What is not put in.* Nothing is said of whether the act leaves the thing where it was, and nothing need be. Only how
 home and the thing stand counts, so a thing knocked one way and home knocked as much the other leave one record (exact).
@@ -4208,8 +4208,8 @@ once more, carried from read to read, its 1 declared a length (R1631, R1766).
   said as a weight"; R1878). A picture of it: the ring closes through the horizon, so neither end is kept fixed, and of
   the ways a and b recombine linearly only the turn does that and is densest at its centre, neither name being preferred
   (adding fixes one end, scaling two, and moving a share from one bucket to the other fixes neither but has no peak;
-  §3). With a third possible the turn comes out at any one K of the places laid on every read; a pair with no third has
-  it at every K, or by the cycle repeating with the handover (§2; R1686, R1702, R1830, R1850).
+  §3). With a third possible the turn comes out with the K places laid on every read, at any one K; a pair with no third
+  has it at every K, or by the cycle repeating with the handover (§2; R1686, R1702, R1830, R1850).
 
 The chain puts in what the vantage does not give: that a third is possible, and that the K places laid on every read are
 alike, one move taking each to its next, K steps ending at what lies across and K more coming home, the steps taking
@@ -5265,9 +5265,9 @@ coin, at 0.45 (computed). Lose which question each answer was to, and twenty ans
 star in the middle case, where two places drawn with no answers at all are 37 apart. That the star holds still is put
 in.
 
-So the ring of reads is all there at once in the mathematics, and a vantage does one of them an act. That K is what one
-act holds is put in, and which place lies across in a given act is taken up next. The pieces are classical; the reading
-was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans/sharing-k.md`).
+So the ring of reads is all there at once in the mathematics, and each act of a vantage is one of them. That K is what
+one act holds is put in, and which place lies across in a given act is taken up next. The pieces are classical; the
+reading was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans/sharing-k.md`).
 
 *What sets the place across.* Nothing in relation space does, and under the handover no record can tell what did
 (R1783). Relating, the exchange, the handover and reading back past the horizon all leave the third member's share as it

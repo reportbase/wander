@@ -10645,7 +10645,34 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
-- **R1971** (30 Dec 2026; Tom: "the read is how the discrete interfaces with the continuous. every read must be proceed by a write."; asked whether "preceded" or "followed" was meant: "yes. reads themselves are discrete, proceed by a write. you can't have two reads consequently, for example. similarly, a write is discreet, it must be proceeded by a read."; of the wording offered: "rule and record"). **Reads and writes alternate: a read is a discrete act, preceded by a write, and a write is a discrete act, preceded by a read. Two reads never come in a row, nor two writes. The read is how the discrete interfaces with the continuous: a discrete act that presents the continuous, the density in thumbs, on which the write lays the discrete, K places, one kept. The write before a read sets where it is done from. Never call the join, the K places or the read alone the interface; never put two reads, or two writes, with nothing of the other kind between.** It reads R1687 (the Cauchy culls N into K, how the discrete interfaces with the continuous) at the act: the continuous is what the read presents, the discrete is the act and what the write lays. It stands with R1970 (the read the same every time, what differs coming from physical space) and R1955 (the K places are the write's). Readings it sets: "read at K = 2, log₂ K times" (R1821) has the handover, laying the kept half over the whole, as the write between each two reads; reads counted in a row (sixteen reads of one go, 15 reads) each have their write, as C5.24 says writes; a pull's "reads of two vantages, back to back" (R1774) is two vantages' acts, each with its own write, not two reads of one in a row; the first read is preceded by the write that gave home. On R1687, R1938, R1955, R1970. No new number (R1698). *Reads and Writes* §1 "Relation space and physical space"; C1.13.
+- **R1971** (30 Dec 2026; Tom: "the read is how the discrete interfaces with the continuous. every read must be proceed
+  by a write."; asked whether "preceded" or "followed" was meant: "yes. reads themselves are discrete, proceed by a
+  write. you can't have two reads consequently, for example. similarly, a write is discreet, it must be proceeded by a
+  read."; of the wording offered: "rule and record"). **Reads and writes alternate: a read is a discrete act, preceded
+  by a write, and a write is a discrete act, preceded by a read. Two reads never come in a row, nor two writes. The read
+  is how the discrete interfaces with the continuous: a discrete act that presents the continuous, the density in
+  thumbs, on which the write lays the discrete, K places, one kept. The write before a read sets where it is done from.
+  Never call the join, the K places or the read alone the interface; never put two reads, or two writes, with nothing of
+  the other kind between.** It reads R1687 (the Cauchy culls N into K, how the discrete interfaces with the continuous)
+  at the act: the continuous is what the read presents, the discrete is the act and what the write lays. It stands with
+  R1970 (the read the same every time, what differs coming from physical space) and R1955 (the K places are the
+  write's). Readings it sets: "read at K = 2, log₂ K times" (R1821) has the handover, laying the kept half over the
+  whole, as the write between each two reads; reads counted in a row (sixteen reads of one go, 15 reads) each have their
+  write, as C5.24 says writes; "between two reads nothing is kept" (§5, why home stays) is said as the write between and
+  nothing else. Three do not sort cleanly, and are said so, not forced (R1968). The first read: the first page gives its
+  home and K as any (R1903), with no write before it, and a write before it would need a read before that, so the
+  alternation runs from the first read on and the first read is where it starts. A pull (R1774): it is not the cycle
+  (R1966) and its stepped write keeps no place, so R1971 does not reach it, and its reads of two vantages, back to back
+  and summed, are not two reads of one in a row. Reads put together: two looks back to back (§3, a drawing's, R1672),
+  two reads from one home with the things swapped between them (§2, how far a home is from the nexus), a write
+  synthesized from many reads (QND, §15; "Reads are synthesized into writes", R1664, R1821) and a read of K₁ then K₂
+  inside its kept slot (R1795); each has a write, or a handover, between its reads, or is left for the sort to say how
+  it stands. Wording: Tom wrote "proceed by" and "proceeded by"; they were read as "preceded by", and the wording
+  offered, which says so, was approved. "The write before a read sets where it is done from" and "never call the join,
+  the K places or the read alone the interface" are Claude's, in the approved wording. Narrows R1687 (the cull, N held
+  in K, is no longer the interface; the K places are the write's), R1702 (capacity, R1965) and R1707 (the continuous is
+  what the read presents, not the join's). On R1687, R1938, R1955, R1970. No new number (R1698). *Reads and Writes* §1
+  "Relation space and physical space"; C1.13.
 - **R1970** (30 Dec 2026; Tom: "it is a bit confusing. the only place that exists is physical space. relation space is
   not another place to go. it's pure math. it's the math of how physicall space is experienced"; then "a read has no
   state, it does not sweep, it has no ability to change its read based on circumstances. the read does iterate,
@@ -10659,15 +10686,16 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   read presents, never where it happens. Never call relation space a place, a realm or somewhere to go; never give a
   read a state, a choice or a procedure.** (Its clause on what differs amended the same day; Tom: "amend and fix", after
   a cold read found the thumb's value, divided out for the read, and K, with which the density does not change (R1965),
-  listed as differing between reads.) It stands with R1959: relation space's mathematics holds nothing of physical
-  space, no size or thing, and is the mathematics of how physical space is experienced. "In relation space" said as of
-  mathematics, as a point is in the plane, is not calling it a place; said of where something is held or goes, it is. It
-  reads R1968: the read is relation space in what it presents, and is done where everything is, in physical space, so
-  §5's reading of a read as the act done from physical space (R1958) stands, and a read counted as an act needs no
-  change. What R1968 forbids is giving the read the write's: a place kept, K, bits, telling. Narrows R1957 (no state, no
-  adapting); on R1955, R1958, R1959, R1720, R1968. Found when cold reads of R1968's sort of §5 showed "act" put for
-  "read" changing nothing. No new number (R1698). *Reads and Writes* §1 "Relation space and physical space", §5's
-  opening; C1.13.
+  listed as differing between reads.) It stands with R1959, as put here and not in Tom's words: relation space's
+  mathematics holds nothing of physical space, no size or thing, and is the mathematics of how physical space is
+  experienced; "experienced" is Tom's word and brings in no living thing (R1747). "Where it is done from" is home, which
+  the write before sets (R1971). "In relation space" said as of mathematics, as a point is in the plane, is not calling
+  it a place; said of where something is held or goes, it is. It reads R1968: the read is relation space in what it
+  presents, and is done where everything is, in physical space, so §5's reading of a read as the act done from physical
+  space (R1958) stands, and a read counted as an act needs no change. What R1968 forbids is giving the read the write's:
+  a place kept, K, bits, telling. Narrows R1957 (no state, no adapting); on R1955, R1958, R1959, R1720, R1968. Found
+  when cold reads of R1968's sort of §5 showed "act" put for "read" changing nothing. No new number (R1698). *Reads and
+  Writes* §1 "Relation space and physical space", §5's opening; C1.13.
 - **R1969** (Withdrawn the same day; Tom: "undo R1969 and fix the rest", after a cold read.) (30 Dec 2026; Tom: "draft
   the rewording"; "yed".) It had K be the first count at which the places stop making a difference in the paint, the
   measure the paint's, a place's width against the noise where told, and the fisheye no longer K's measure. Its reasons
