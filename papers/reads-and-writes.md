@@ -10,8 +10,12 @@ This paper is written for an AI model asked to evaluate it or to iterate on it (
 evaluate and iterate on it."; 23 December 2026).
 
 - **What it is.** An assembly of classical pieces, read in the paper's own terms. It claims no number of its own
-  (R1698). So it is evaluated by four questions: do its checks reproduce; is each classical claim the classical result;
-  is each claim of the kind it says; and was what it calls "not found" said before.
+  (R1698). It repackages the continuous and the discrete: "read" and "write" name where they meet, and what it adds is
+  how they meet, worked out as a geometry (the Cauchy as the density the write's K places are laid on, log₂ K bits a
+  write, the loss of K places, home's step, the handover, the nexus), from classical pieces (quantization noise,
+  Shannon's bits, bisection, adaptive quantization), the assembly its own. It explains how the two meet, not what either
+  is (R1973). So it is evaluated by four questions: do its checks reproduce; is each classical claim the classical
+  result; is each claim of the kind it says; and was what it calls "not found" said before.
 - **What it is for.** Groundwork for a new theory (Tom: "we could find new numbers, no problem, but we are laying the
   ground work for a new theory"; 24 December 2026, R1816). It sets out the terms, what is put in, what follows from each
   and where it stops. The theory itself is not claimed: as stated the paper predicts nothing of its own (Opening, "Where
