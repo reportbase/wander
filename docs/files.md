@@ -1,3 +1,10 @@
+*`plans/place-white.md`, `runs/place-white/` (30 Dec 2026; Tom: "yes, try placing the white by the share"): the share of a
+contact turned round, to say which power and height of strike leave the white at a wanted place when a ball is potted.* With
+no cushion met it is there within a ball's width in 2 flights 81 times in 100, about as a search about the best so far does in 16 (84);
+with the share called even, 11. After one cushion it is a good start and no more (38 against 23 in 2 flights, behind at 8), after two
+or more only a beginning. Four of seven predictions missed; by its own rule it does not fail. Classical mechanics, engine
+work, and no evidence about the world; nothing in the engine or the games is changed.
+
 *`plans/aim-write.md`, `runs/aim-write/` (30 Dec 2026; Tom: "yes, try aiming by the write"): the first page's write put to
 finding the aim of a pool shot, each flight telling which side of the pocket the ball went, against the pages' own fan of
 aims and the classical chord rule.* By the rule set beforehand it fails alone: it comes to its mark, the middle of the

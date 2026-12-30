@@ -55,3 +55,38 @@ goes against the first (look's first flight is done in half of the no-cushion pl
   or ahead in all three kinds, and at 4 flights ahead in all three.
 - The whole is run again with done meaning within one ball's width (2R). Prediction (7): there the share's lead over near at 4 flights is
   larger than at two widths in the no-cushion kind.
+
+## What came out
+
+The first full run stopped on a fault before it printed anything (for some places the closed form has no guess, and *share, then near* had
+nothing to start from; it now starts from the middle there). The run after it is `runs/place-white/out.txt`. Done in 100, 200 places a
+kind, within two balls' width and, after the stroke, within one:
+
+| Kind | Arm | 1 flight | 2 | 4 | 8 | 16 |
+| --- | --- | --- | --- | --- | --- | --- |
+| No cushion | near | 49 / 25 | 58 / 37 | 76 / 49 | 88 / 71 | 94 / 84 |
+| | share | 77 / 46 | 87 / 81 | 89 / 84 | 89 / 86 | 89 / 87 |
+| | even | 13 / 6 | 21 / 11 | 25 / 13 | 32 / 19 | 38 / 20 |
+| | share, then near | 77 / 46 | 87 / 81 | 89 / 84 | 99 / 97 | 99 / 98 |
+| One cushion | near | 34 / 21 | 38 / 23 | 60 / 40 | 76 / 55 | 92 / 83 |
+| | share | 39 / 15 | 55 / 38 | 62 / 52 | 70 / 60 | 73 / 66 |
+| | share, then near | 39 / 15 | 55 / 38 | 63 / 52 | 83 / 71 | 91 / 87 |
+| Two or more | near | 6 / 3 | 6 / 3 | 16 / 9 | 32 / 19 | 81 / 65 |
+| | share | 16 / 6 | 26 / 13 | 33 / 21 | 35 / 25 | 39 / 27 |
+| | share, then near | 16 / 6 | 26 / 13 | 34 / 22 | 55 / 39 | 69 / 62 |
+
+By its own rule it does not fail: at 8 flights the share is behind near in one kind, one cushion.
+
+1. Missed: the first guess is done in 77, as said, but look's first in 49, two balls' width being wide where the white goes no great way.
+2. Missed, narrowly in its first half (89 for over 90), and near in 16 is 94.
+3. Missed: 62 in 4 flights against near's 76 in 8.
+4. Held: 16, and at 16 flights it is far behind near.
+5. Held: ahead of even at every count in both, by 64 at the first flight with no cushion.
+6. Missed: ahead at 4 flights in all three, and at 16 ahead, level and behind (69 against 81).
+7. Held: a lead of 35 at one width against 13 at two.
+
+**What it says.** Where the white meets no cushion, the share places it: within one ball's width in two flights as often as a search
+does in sixteen. Called even it does not, so it is the share that does it. A cushion takes most of that away, the
+number put in for it standing for a good deal of the cushion's working, and after two or more the guess is only somewhere to begin. The share's own
+corrections stop helping after about four flights. The hand's error was not looked at, nor other balls in the way. Nothing in the engine or
+the games is changed.

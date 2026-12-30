@@ -50,7 +50,7 @@ if (process.argv[2] !== 'part') {
             for (const g0 of G) { let g = g0, aim = W, bd = 1e9, bad = 0; while (o.length < n && !done() && bad < 3) { const r = fly(L, g.p, g.t), m = miss(r, W); o.push(m); tried.push([g.i / (NP - 1), g.j / (NT - 1)]); if (m < bd - 0.1) { bd = m; bad = 0; } else bad++; if (!r.ok) break;
                 aim = [aim[0] + W[0] - r.at[0], aim[1] + W[1] - r.at[1]].map((v, j) => Math.max(-(j ? BZ : BX), Math.min(j ? BZ : BX, v))); g = fine(L, aim, even, g.i, g.j, 1, 1); } if (o.length >= n || done()) break; }
             return o; },
-        both(L, W, n) { const tried = [], o = arms.share(L, W, Math.min(n, 4), false, tried); let bd = Math.min(...o), best = tried[o.indexOf(bd)], s = 0.12;
+        both(L, W, n) { const tried = [], o = arms.share(L, W, Math.min(n, 4), false, tried); let bd = Math.min(...o), best = tried[o.indexOf(bd)] || [0.5, 0.5], s = o.length ? 0.12 : 0.35;   // (no guess at all: from the middle)
             for (let k = 1; o.length < n && bd > near4; k++) { const a = 2 * Math.PI * hal(k, 2), x = [best[0] + s * Math.cos(a), best[1] + s * Math.sin(a)].map(v => Math.max(0, Math.min(1, v))), m = miss(fly(L, P0 * Math.pow(P1 / P0, x[0]), T0 + (T1 - T0) * x[1]), W); o.push(m); if (m < bd) { bd = m; best = x; } else s *= 0.85; }
             return o; },
         even(L, W, n) { return arms.share(L, W, n, true); } };
