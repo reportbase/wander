@@ -3014,6 +3014,11 @@ Widrow's theorem for a quantizer. §4's passage is now "The noise hypothesis, re
 paper's §1.1 and §13.5, the state page, R1940's and R1945's rule lines and their SPN entries are marked retired;
 `plans/nfc-plan.md` and `plans/nfm-plan.md` closed. R1870's definition of K by the fisheye is left as it was.*
 
+*30 December 2026: a passage in §5 under "The width by many steps", "A short memory: the place kept and the old width",
+with claim C5.97 (Tom, asked whether to add the result there: "yes, add it to section 5").* Jayant's rule in the cycle,
+from `plans/two-kept.md`: cheaper for a thing that moves, a third as fast for one that holds still, and outside the first
+page's third clause. No ruling, premise or number is changed.
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
