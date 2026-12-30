@@ -317,7 +317,48 @@ pool cushion were found.
 
 The throw is Alciatore's fit to his own measurements, so agreement with those would say nothing.
 
-## 11. What is put in
+## 11. Put to use: an aim, and a place for the white
+
+Two ideas of the series were given work a player does. Both are engine work: they show what the ideas can do here, and are no
+evidence about the world.
+
+**An aim, by the write.** The aim wanted is a place on the ways round the white, and a shot flown tells only which side of it
+the shot was on. The write of *Reads and Writes* closes in on it: steps outward till the side changes, home to the middle of
+the place kept, the next places no wider than that step. Searching so is classical (Bentley and Yao 1976). By the rule set
+beforehand it failed on its own. It finds the way through the middle of the pocket's mouth, and that way does not always pot:
+a jaw turns the ball away, it falls short, or the white goes in too. Pots in 100, on a table with nothing in the way:
+
+| Shots | The first guess | Looking to either side, 3 and 16 flights | The write alone, 3 and 16 | The write, then looking about its home, 3 and 16 |
+| --- | --- | --- | --- | --- |
+| Straight to a pocket | 88 | 93, 98 | 88, 87 | 98, 99 |
+| Off one cushion | 8 | 13, 35 | 33, 35 | 33, 42 |
+| Off another ball | 74 | 82, 88 | 78, 80 | 85, 92 |
+
+So it is worth most where the guess is far off, as off a cushion, and best with a look about where it ends. (There were 48
+shots off a cushion, so those figures are good to about 7 in 100; the last column was added after a trial, before the run.)
+
+**A place for the white, by the share.** A pot fixes the cut, and so the share (§3). The power and the height of the strike
+are left. From the share, the roll the white brings and the cloth in closed form, where it stops is told with no flight, so
+the power and height for a wanted place can be guessed at once, and the guess mended by what each flight missed by. The
+mechanics is classical; players call it position play. Stopped within a ball's width of the place, in 100:
+
+| Cushions the white meets | By the share, 2 and 16 flights | By searching, 2 and 16 | By the share, then searching about it, 16 |
+| --- | --- | --- | --- |
+| None | 81, 87 | 37, 84 | 98 |
+| One | 38, 66 | 23, 83 | 87 |
+| Two or more | 13, 27 | 3, 65 | 62 |
+
+With no cushion, two flights do nearly what a search does in sixteen. With the share always called even they do 11, so it is
+the share that does it. A cushion takes most of that away: one number stands there for a good deal of the cushion's working.
+
+**In play neither made the computer players better.** In bank pool the write by itself landed as many banks as
+before, 60 in 100 against 59, a table having many banks to choose from; what helped was to fly each good shot again as the
+hand might slip. In nine-ball six shots chosen by the share, flown beside the twelve set ones, left the next ball 3 to 5 in
+100 better, about what six more set shots did, and won 2,207 games to 2,171, which is no gain. A player that can fly a dozen
+shots ahead is little helped by a better first guess. Where one shot is given and the flights are few, the
+share helps with no cushion met, and the write with a look about its home.
+
+## 12. What is put in
 
 - **Laws:** Newton's push with a part lost; a cloth whose grip does not hang on the slip's speed; Han's cushion;
   Alciatore's grip and squirt.
@@ -327,7 +368,7 @@ The throw is Alciatore's fit to his own measurements, so agreement with those wo
 - **Taken as so:** balls perfectly round and of one stuff; contacts that take no time; a table that does not turn; no air;
   contacts at the same moment shared out by one rule, not by how the balls give; no grip between balls when one is in the air.
 
-## 12. What is open
+## 13. What is open
 
 - A heap leaning on a slope. Its grips drag where they should hold, so the last of its creep is stopped by a rule (§8) and not by
   the contacts themselves.
@@ -340,7 +381,8 @@ The throw is Alciatore's fit to his own measurements, so agreement with those wo
 ## Where it is kept
 
 `pool-engine.js` is the source; the games page carries it word for word. The runs: ENG, PEX, EVT, PEB, PSV, MPD and RLE,
-each `plans/<code>-plan.md` and `runs/<code>/`. *Reads and Writes* §14 has the engine's place in that paper.
+each `plans/<code>-plan.md` and `runs/<code>/`. §11's are `plans/aim-write.md`
+and `plans/place-white.md`, and the games' own trials are in the games repo's `docs/tables.md`. *Reads and Writes* §14 has the engine's place in that paper.
 
 ## References
 
@@ -357,6 +399,8 @@ was opened for this draft: what §9 says of Lagrange, Albouy and Chenciner, Hegg
 - Barbour, J. (2003). Scale-invariant gravity: particle dynamics. *Classical and Quantum Gravity* 20, 1543.
 - Barbour, J. B. and Bertotti, B. (1982). Mach's principle and the structure of dynamical theories. *Proceedings of the
   Royal Society of London A* 382, 295–306.
+- Bentley, J. L. and Yao, A. C.-C. (1976). An almost optimal algorithm for unbounded searching. *Information Processing
+  Letters* 5(3), 82–87. Not opened.
 - Buckingham, E. (1914). On physically similar systems; illustrations of the use of dimensional equations. *Physical
   Review* 4, 345–376.
 - Coriolis, G. (1835). *Théorie mathématique des effets du jeu de billard.* Carilian-Goeury, Paris.
