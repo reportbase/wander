@@ -1,20 +1,42 @@
 # Relation space, A and B, and the horizon: a working note
 
-*Ruled as R1979 (30 Dec 2026, Tom: "rule and record"); the note keeps the working, its errors marked.*
-
-*Then R1980 (30 Dec 2026): the single vantage's vocabulary has a and b only; A and B exist in physical space, in the background, neither known nor knowable to it, and not considered.*
-
-*Then R1981 (30 Dec 2026): stating A = B as lengths births the unit circle and geometry; where A and B are in fact known, as in a drawn shape, geometry is exact.*
-
-*The papers are archived too (30 Dec 2026, Tom: "Archive the papers"), in `papers/archive/rw-2026-12-30/`; the rewrite starts from this note.*
-
-*Re-ruled from this note: R1982 (30 Dec 2026), from "A = B and the preferred position" and "The nexus: a = b, compared without division, the median".*
-
 **This note governs the physics** (30 Dec 2026, Tom: "we should archive the rulings and revaluate them"; "I don't want
 to constantly fight them"; "Only our current note is good. If there is a conflict, the note is correct.") Where a
-ruling, a paper or a rules file conflicts with it, the note is correct. The rulings, R1979 to R1981 among them, are
-archived (`docs/archive/rules-2026-12-30.md`) and come back only as Tom re-rules them against the note. Within the note,
-a section marked corrected yields to the section that corrects it.
+ruling, a paper or a rules file conflicts with it, the note is correct. The rulings are archived
+(`docs/archive/rules-2026-12-30.md`), R1979 to R1981, drawn from this note, among them; their content stands only as the
+current state below has it. The papers are archived too (Tom: "Archive the papers"), in `papers/archive/rw-2026-12-30/`;
+the rewrite starts from this note. Re-ruled from it so far: R1982.
+
+## Current state
+
+Claude's summary of what stands, from Tom's words, which are quoted where they are his; where this summary and his
+quoted words differ, his words stand. Only this list says what stands: the sections after it are the working, kept with
+Claude's errors marked, and an R number cited there is archived history, not authority. In the working, "(Tom)" after a
+bullet's head marks its first point as Tom's; the rest of a bullet is Claude's unless quoted.
+
+1. **Relation space** is a and b and every way they stand; it adds nothing to them. "A and B have scale, a and b don't"
+   (Tom).
+2. **Anchored.** One of a counts as one of b, and A = B is true: "in a relation space, A and B are in fact anchored, so
+   the do have the same size"; "if A != B, than there is no relation space." (Tom). A and B are there, in the background;
+   the single vantage has a and b only and does not consider them (Tom, "A and B are not in the shv vocabulary at all,
+   only a and b").
+3. **Not assigned: the nexus.** With A = B true but not assigned, there is one preferred position, a = b, the nexus,
+   preferred because it is the one position where a = b (Tom). Without knowing A and B, how a stands to b is said by
+   their relation alone, with no division needed (Tom). The nexus is the median: half the read's capacity on the a side
+   of it, half on the b side (Tom).
+4. **Assigned: equal at 1, no scale.** "assigning A=B does not give scale. it just says they are equal at 1." (Tom).
+   Assigned, there is no preferred position (Tom): every direction is like every other. Stating A = B births the unit
+   circle and geometry (Tom, "stating A=B births the unit circle and geometry").
+5. **Scaled.** After A = B, geometry "must inject a scale" (Tom); "with a drawn shape, you get scale for free" (Tom);
+   where A and B are in fact known, "it works wonderfully" (Tom). Otherwise the scale is assumed, and a wrong one costs
+   (Claude's reading).
+6. **Not yet defined here**: home and the horizon (Tom: "we have not defined home or horizon yet"; the places b = 0 and
+   a = 0 are there, unnamed); the read and the write; K and the read's capacity; the thumb, the paint, the vantages, the
+   bridge, physical space. The working below uses some of them in their archived senses, which are not in force.
+7. **Claude's readings, not ruled**: the swap of a and b carries one side of the nexus to the other, which is why the
+   halves are equal; the first thing a read settles is which side of the nexus it is on, one bit at K = 2; with K places,
+   K/2 on each side for even K, the nexus inside the middle place for odd K; the write strips a scale where geometry
+   injects one; the parallax runs as the measured cost of a wrong scale.
 
 30 December 2026. Worked out with Tom after R1977 and R1978, and saved at his word ("create a note to save these").
 Tom's words are quoted; the rest is Claude's working, marked so where it is a reading.
@@ -184,8 +206,8 @@ and you often do, such as a drawn shape." Claude's working:
   always be ½. A and B are the anchors, each member's 1, its unit; their common size is the scale the write strips
   (R1976). The thing's amounts, α of a and β of b, are measured in that one unit and are the paint; the chord strips
   their scale, a = α/(α + β), b = β/(α + β), b/a = β/α, the same at any scale. "A + B is the scale that goes" above is
-  to be read as the anchors' common size and the amounts' total. Tom's "if a and b relation space is known, it just
-  means A and B are known" fits: what is known is the anchors.
+  withdrawn: what goes is the amounts' total, α + β. Tom's "if a and b relation space is known, it just means A and B
+  are known" fits: what is known is the anchors.
 - **The cost is assuming A and B known** (Tom). A = B always holds; what can cost is assuming their size. In a drawn
   shape it is free: the drawer sets one unit on the page for both directions, so A and B are known by construction, and
   geometry's H = V is right every time. Measuring the world one often has only a and b, and a size for A and B is a
@@ -204,6 +226,10 @@ and you often do, such as a drawn shape." Claude's working:
   vantage's cost; and the write strips that size either way (R1976).
 
 ## Geometry's two steps: anchor, then inject a scale
+
+*Corrected by the current state (item 4; Tom: "assigning A=B does not give scale. it just says they are equal at 1."):
+three steps, not two. Anchored, A = B is true; assigned, A = B is equal at 1, with no scale; injecting a scale is a
+further step.*
 
 Tom: "so look at what geometry must do, after declaring A =B, they must inject a scale."; then "with a drawn shape, you
 get scale for free". Claude's working:
@@ -233,9 +259,10 @@ Tom: "Notice that when you assign A=B, there is no preferred position in relatio
 to B, then there is a preferred position. And that is where small a equals small b." Claude's working:
 
 - **Assigned, no preferred position.** With A = B stated, the 1 is a length the same every way, and the directions of
-  equal reach make a circle. On a circle any turn carries any direction to any other, so every position is like every
-  other: a = b is the 45° direction, one among them, with nothing to mark it. Geometry has no preferred position because
-  of the equality it states.
+  equal reach make a circle (corrected: assigned, A = B is equal at 1, with no scale; Tom: "assigning A=B does not give
+  scale"). On a circle any turn carries any direction to any other, so every position is like every other: a = b is the
+  45° direction, one among them, with nothing to mark it. Geometry has no preferred position because of the equality it
+  states.
 - **Not assigned, one preferred position** (its reason corrected by "The nexus: a = b, compared without division, the median" below: it is preferred because it is the one place where a = b). With no length there are no turns that carry one position to another
   keeping sizes. What is left is the exchange of a and b, s to 1/s, and it has one fixed place inside the space: a = b,
   s = 1, the nexus. It is preferred as the one place the exchange leaves as it is, not because anything puts it there;
@@ -256,29 +283,23 @@ the median and 1/2 of the capacity after the median." ("gravity can say" read by
 if Tom meant gravity.) Claude's working:
 
 - **Preferred because a = b** (Tom). The nexus is the one position where a = b; that is the whole reason. The exchange's
-  fixed place, above, is Claude's and is not needed.
-- **Compared without division** (Tom). Without A and B there is nothing to divide by, so b/a as a number is not to hand;
-  the relation of a to b still says how it stands: a before b, a = b, or a after b. That is a comparison, not a
-  quotient. The nexus is the one place where it comes out even; every other position is on one side of it.
-- **The median** (Tom). The nexus halves the read's capacity: half before it, half after. With K places, K/2 on the a
-  side and K/2 on the b side; the weight splits the same way, one half on each side, with no length needed to say so.
+  fixed place, above, was Claude's reason; Tom's is a = b. (Claude's, not ruled: the exchange carries one side to the
+  other, which is why the halves are equal.)
+- **Compared without division** (Tom). Without knowing A and B, how a stands to b is said by their relation alone, with
+  no division needed. Claude's: it is one of three, a less than b, a = b, a greater than b; ratios are still to hand
+  with no scale, and the point is that none is needed. That is a comparison, not a quotient. The nexus is the one place
+  where it comes out even; every other position is on one side of it.
+- **The median** (Tom). The nexus halves the read's capacity: half on the a side, half on the b side. Claude's: with K
+  places, K/2 on each side for even K, the nexus inside the middle place for odd K; the weight splits the same way, with
+  no length needed to say so. The read's capacity is not yet defined in this note.
 - **The first division** (Claude's reading). The first thing any read settles is which side of the nexus it is on; at
   K = 2 that is the whole read, one bit, and each finer read splits each half again. So the nexus is the first division
   of the capacity, and it needs only the comparison of a with b, never their sizes.
 
 ## Open
 
-- Whether to rule the draft (R1979 was free on 30 Dec 2026; check again before taking it).
-- Whether "a and b are known" means named as two members with no sizes: Claude's reading, which Tom's last two lines
-  bear out (A and B carry the scale, a and b do not).
-- Three members: the same for a, b and c, the chord a + b + c = 1 stripping A + B + C? Not worked out.
-- Whether the aspect B/A, the thumb's value, belongs in the draft ruling, and whether R1766's declaration V = H is best said
-  as setting the corner.
-- Whether the papers' κ is best said as the aspect squared, with its sign a second declaration, and whether c as that
-  declaration is to be said in the physics paper.
-- Whether the draft ruling should say the relation space is one and the rows are ways to know it, and whether "A, not B"
-  needs more than a row (what of the corner when only one member is sized).
-- Whether the boost's sign, which anchoring does not settle, is a declaration of physical space or something else.
-- Whether R1766's "declares" is to be narrowed: the equality required by anchoring, only the 1 as a length declared.
-- Whether the draft ruling should be redrafted on the anchors, A = B as the condition, and the cost as assuming their size.
-- The rewrite of *Reads and Writes* on R1970 to R1978 and this, held until this is settled.
+- Whether "gravity can say" (Tom, of comparing a with b) meant "we can say" (Claude's reading) or gravity.
+- Home and the horizon: to be defined.
+- The read, the write, K and the read's capacity: to be defined in this note.
+- Three members: whether the same holds for a, b and c.
+- The rewrite, from the current state.
