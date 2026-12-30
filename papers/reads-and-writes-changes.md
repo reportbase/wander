@@ -3031,6 +3031,30 @@ physics paper's §13.5, C3.22 and C5.66 follow; R1870's and R1876's rule lines a
 *30 December 2026: `how-many-cuts.html` for §5's "What a row takes", its passage on the record, C5.28 (Tom: "build the
 next demo"). The passage names the page. No ruling is made and no claim is changed.*
 
+*30 December 2026, later: R1969 withdrawn, and a cold read of the day's three changes put right (Tom: "undo R1969 and
+fix the rest").* R1969's edits are undone: §3 is again "K is when the fisheye stops mattering", and R1870 and R1876 stand;
+its SPN entry stays, marked withdrawn, with why. The retirement is narrowed: what failed is the noise hypothesis as
+worded, the noise taken as a share or an amount; the fisheye held against the noise's square fits run 4 as well, seen
+after the fact; the count is handed by the model; the "in angle" sentence is gone and Widrow is said loosely, as a rule
+of thumb. C4.47 and the physics paper's §13.5 compare the hypothesis's count with half of q, as the plan did (2.2 to 3.0
+short, 2.6 to 4.1 as an amount). R1958's rule lines say its noise hypothesis is retired. R1968's leftovers: C2.52, the
+state page and a §2 sentence no longer have the read counting.*
+
+*30 December 2026: `fence-corner.html` for §2's "On shares the density is mild", C2.36 (Tom: "build the next demo"). The
+passage names the page and gains one exact fact, found making it: with one member's length r times the other's, K slots
+of equal weight on the chord near 1 + r² to 1 in width, so 2 to 1 is the least, at the thumb 1
+(`runs/shares-mild/fence.py`). The premises are untouched, and no ruling is made.*
+
+*30 December 2026: fixes from a cold read of R1969's withdrawal (Tom: "fix them"). The retirement of the noise
+hypothesis no longer keeps the fisheye alive by a second fit: held against a fitted part of the noise's square, about a
+third, the fisheye meets NFC run 4 only because near home it goes as the width squared, so that is the width rule in the
+fisheye's words (R1871), seen after the fact (§3, §4, C4.47, physics §13.5, SPN's R1969 entry). The plan's re-reading
+named beforehand is said as the plan said it, no rescue and no change to the verdict, and its count corrected to 1.7 to
+3.6 (it was given as 1.6 to 3.3). The half-of-q comparisons are factors. "Or as an amount" is back in §2 and §3. Widrow
+is said with his rule of thumb in C4.47 and the R1940 and R1945 rule lines. C2.52 and §2's sentence on the even weight
+now follow R1968: what the count means on the write's side, and on the read's side had from no place being preferred
+(R1904). No ruling is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

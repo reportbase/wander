@@ -10645,18 +10645,14 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   that keeps mixture or nearness, as R1819 also has it. With K places about c alone the pair keeps its Cauchy at
   every share of c; with none, its nexus alone. Refines R1819, whose "no place is preferred" is now a result, and
   R1761 and R1739. Classical pieces, from memory; this use not searched for. No new number (R1698).
-- **R1969** (30 Dec 2026; Tom: "look at R1870"; "draft the rewording"; of the wording offered: "yed"). **Relation
-  space does not give K. K is the first count at which the places stop making a difference in the paint: from there on,
-  whether they are discrete or continuous does not show. What measures the difference, and how much is too little to
-  show, are the paint's (R1874). Where it has been told, the measure is a place's width against the noise, as physics
-  has it (the clock model's border; Widrow's quantizer), and in a cycle a place's width against home's last step
-  (R1862, R1871). The fisheye, how the place next to home swells laid on a line, falls with K and is relation space's,
-  but it is not K's measure: every K has one, so held against a threshold it only renames K, and the one threshold
-  named for it, a thing's own noise, failed.** Changes R1870's and R1876's "the fisheye … below the paint's threshold";
-  the rest of R1876 stands (the first count, no difference in the paint, the joining saying nothing). R1871 stands as
-  arithmetic. Found after the fisheye noise hypothesis was retired (NFC run 4, `plans/nfc-plan.md`), where a place's
-  width against the noise told the count, the model's own law (José et al. 1977). No new number (R1698). *Reads and
-  Writes* §3 "K is when the places stop making a difference"; physics §13.5; C3.22, C5.66.
+- **R1969** (Withdrawn the same day; Tom: "undo R1969 and fix the rest", after a cold read.) (30 Dec 2026; Tom: "draft
+  the rewording"; "yed".) It had K be the first count at which the places stop making a difference in the paint, the
+  measure the paint's, a place's width against the noise where told, and the fisheye no longer K's measure. Its reasons
+  did not hold: every K has one width as it has one fisheye, so the width renames K as much; near home the fisheye goes
+  as the width squared, so the fisheye held against a fitted part of the noise's square meets NFC run 4 as the width
+  does, being the width rule in its words (R1871), seen after the fact; R1871 names a second threshold for the fisheye,
+  which stands; and its measure came from a count the clock model hands, which §3 sets aside (R1811). R1870 and R1876
+  stand as they were. Nothing of it is left in the papers.
 - **R1968** (30 Dec 2026; Tom: "the read write separation of concerns is just a guide for us. it's a helpful metaphor,
   but reality is probably not so cleanly separated."; then "the read is relation space, the write is physical space,
   that much does seem accurate, we should sort things that way as much as possible."; of the wording offered: "rule and
@@ -11609,7 +11605,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   (R1698, stock-take 3), tying its tick to something named; a K named before its data is left (R1805). Quoted in the paper
   as "there can't be a tick", the typing put right. Refines R1698, R1745 and R1788; on R1540, R1843, R1866 and R1876. No
   premise moves. No new number.
-- **R1876** (Its measure, the fisheye, changed by R1969: K is where the places stop making a difference, the measure the paint's.) (26 Dec 2026; Tom: "can k=2 wrap around?  no"; "the first and last items must join with no fish eye
+- **R1876** (26 Dec 2026; Tom: "can k=2 wrap around?  no"; "the first and last items must join with no fish eye
   distortion in the front horizon."; "k is the first size that the fish eye distortion is below the paints threshold that
   the difference between discreteness and continuity can be detected"; of the wording offered: "yes, record the definition
   and put it in sections 3 and 4"). **K is the first count at which the fisheye next to home is below the paint's
@@ -11675,7 +11671,7 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   share that stays put, or a part of the step's length, stops K. What matters is still the world's, the step coming of
   the thing's moves, and the comparison is still put in. Refines R1870 and R1862; on R1810, R1854 and R1857. The
   reading not searched for. `runs/k-two-ways/check.py`, `plans/k-two-ways.md`. No new number (R1698).
-- **R1870** (Its measure, the fisheye, changed by R1969: K is where the places stop making a difference, the measure the paint's.) (26 Dec 2026; Tom: "relation space does not give K. k is when the fish eye distortion is small enough not
+- **R1870** (26 Dec 2026; Tom: "relation space does not give K. k is when the fish eye distortion is small enough not
   to matter."; of the wording offered: "yes, record the ruling and change those two lines"). **Relation space does not
   give K. K is the first count at which the fisheye, in the place next to home, is too small to matter. How the fisheye
   falls as K grows is relation space's. The scale, and what is too small to matter, are physics'. A larger K hides the
