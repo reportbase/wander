@@ -4,14 +4,15 @@
 to constantly fight them"; "Only our current note is good. If there is a conflict, the note is correct."). Where a
 ruling, a paper or a rules file conflicts with it, the note is correct. The earlier rulings and both papers are archived
 (`docs/archive/rules-2026-12-30.md`, `papers/archive/rw-2026-12-30/`); a ruling comes back only when Tom re-rules it
-against this note. Re-ruled so far: R1982. The rewrite of the papers starts from here.
+against this note. None is re-ruled now: R1982 was re-ruled and archived the same day (T31). The rewrite of the papers
+starts from here.
 
 How to read it. §1 is what stands, said once, in order. §2 is Tom's words, which §1 is drawn from and which stand where
 the two differ, a later word of Tom's standing over an earlier one (§1 already follows this: T9 over T5, T25 over T20 to
 T22), then Claude's readings of the ones that could be read two ways, which do not outrank §1 or Tom's words. §3 is
 Claude's further readings, which are not ruled. No pictures or metaphors (Tom, T25): the note says what a thing is, not
-what it is like. §4 lists the terms not yet defined, and §5 what is open. Nothing here leans on an archived ruling: an R
-number is cited only for R1982. The working that led here, with Claude's errors, is in
+what it is like. §4 lists the terms not yet defined, and §5 what is open. Nothing here leans on an archived ruling, and
+no R number is cited but R1982's, to say it is archived. The working that led here, with Claude's errors, is in
 `plans/relation-space-working.md`, the record and not in force.
 
 ## 1. What stands
@@ -43,15 +44,6 @@ number is cited only for R1982. The working that led here, with Claude's errors,
 8. **Inside: the nexus.** One position is preferred, the nexus, where a = b, and it is preferred because it is the one
    position where a = b (T15, T16). Without knowing A and B, how a stands to b is said by their relation alone, with no
    division (T16). The nexus is the median: half of the read's capacity lies before it and half after (T16, T29).
-
-**R1982** (`docs/rules.md`, "Re-ruled") is overtaken in part by T29 and T30 and waits on Tom (§5). Its text: "Assigning
-A = B says only that the two are equal at 1, with no scale, and leaves no preferred position in relation space: every
-direction is like every other. Not assigning it, A = B being true all the same, leaves one, the nexus, preferred because
-it is the one position where a = b. Without knowing A and B, how a stands to b is said by their relation alone, with no
-division needed. The nexus is the median: half the read's capacity lies on the a side of it and half on the b side." Its
-split between assigning A = B and not assigning it falls with T30: no assignment is needed. What stands of it is item 8:
-the nexus, compared with no division, and the median. "Every direction is like every other" and "on the a side ... on
-the b side" are Claude's wording, not Tom's.
 
 ## 2. Tom's words
 
@@ -104,6 +96,8 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
   unit circle." (Asked whether assigning A = B is the read from outside and not assigning it the read from inside.)
 - **T30.** "relations are anchored to each other, so they are equal to each other by definition. no A=B assignment is
   even needed"
+- **T31.** "ok" (Asked whether to archive R1982, whose split between assigning A = B and not assigning it fell with T30,
+  and leave item 8 as the record.)
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
@@ -175,8 +169,6 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 
 ## 5. Open
 
-- R1982: its split between assigning A = B and not assigning it falls with T30. To re-rule what stands of it (item 8),
-  in Tom's words, or to let it go.
 - Whether T15's "no preferred position" and T19's "no home, nexus or horizon", said of assigning A = B, hold of the
   outside read, the Gaussian mean.
 - What the read with A ≠ B (item 5) is a read of, there being no relation space (T9).
