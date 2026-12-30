@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A hanging mobile</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 2,
+   "Packaging is a way of writing", and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --c: #12924b; --d: #8a94a3;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --c: #35cf87; --d: #8a94a3; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --c: #35cf87; --d: #8a94a3; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#mobile { touch-action: pan-y; cursor: ns-resize; } #mobile * { pointer-events: none; } #every { cursor: pointer; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A hanging mobile</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegH">Each rod hangs</span><div class="seg" id="segH" role="group" aria-labelledby="lsegH"><button type="button" data-v="level">Where it is level</button><button type="button" data-v="middle">By its middle</button><button type="button" data-v="lost">One, not known where</button></div></div>
+      <div class="ctl"><span id="lsegW">The four are hung</span><div class="seg" id="segW" role="group" aria-labelledby="lsegW"><button type="button" data-v="two">Two and two</button><button type="button" data-v="row">One after another</button></div></div>
+      <div class="ctl"><span id="lt">The things</span><div class="seg" role="group" aria-labelledby="lt"><button type="button" id="bNew">Other sizes</button><button type="button" id="bAlike">All alike</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="mobile" viewBox="0 0 720 340" role="group" tabindex="0" aria-label="A mobile: four things hung from three rods, two to a rod, where what hangs from an end may be another rod. Drag a thing down to make it heavier and up to make it lighter, or use the arrow keys: left and right choose a thing, up and down change it. Where one rod's place is not known, press another rod's hook to lose that one instead."></svg></div>
+  <div class="figure"><svg id="shares" viewBox="0 0 720 186" role="img" aria-label="The share each of the four things is of them all, a black line, and what the places of the hooks alone tell of it, a bar: green where the two agree, violet where they do not or it is not told."></svg></div>
+  <div class="figure"><svg id="every" viewBox="0 0 720 412" role="group" aria-label="Every way to hang the four by twos, fifteen of them, each with the four shares had back from its hooks. Green where they are right, violet where not. Press one to hang them so."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A HANGING MOBILE (30 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 74).
+  // The paper's section 2, "Packaging is a way of writing" (C2.15, R1762, R1763); runs/nested-pairs/mobile.py.
+  //
+  // Four things hang from three rods, two to a rod, and what hangs from one end of a rod may be a rod again. A rod hangs
+  // level from one place along it, which is how the two sides stand and nothing else. From the three places every thing's
+  // share comes back, however the four were hung, 15 ways. Rods all hung by the middle count what is under an end as one.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`, N = 'abcd';
+  // every way to hang the things of a list by twos, the first of them always at the left
+  const ways = s => { if (s.length === 1) return [s]; const [h, ...t] = s, o = []; for (let m = 0; m < 2 ** t.length - 1; m++) { const l = h + t.filter((_, i) => m >> i & 1).join(''), r = t.filter((_, i) => !(m >> i & 1)).join(''); for (const x of ways(l)) for (const y of ways(r)) o.push([x, y]); } return o; };
+  const rank = t => typeof t === 'string' ? 0 : 1 + Math.max(rank(t[0]), rank(t[1])), WAYS = ways(N).sort((x, y) => rank(x) - rank(y)), leaf = t => typeof t === 'string';
+  const num = (k, d) => q.has(k) && isFinite(+q.get(k)) ? +q.get(k) : d, LO = .6, HI = 9;
+  const state = { hooks: ['middle', 'lost'].includes(q.get('hooks')) ? q.get('hooks') : 'level', way: clamp(Math.round(num('way', 1)), 1, 15) - 1, w: { a: 2, b: 5, c: 1, d: 4 }, lost: clamp(Math.round(num('lost', 1)), 1, 3) - 1, pick: 'a' };
+  for (const k of N) state.w[k] = clamp(num(k, state.w[k]), LO, HI);
+  const heavy = (t, w) => leaf(t) ? w[t] : heavy(t[0], w) + heavy(t[1], w);
+  // where each rod hangs, as a part of it from its left end: outermost first
+  const places = (t, w, how) => leaf(t) ? [] : [how === 'middle' ? .5 : heavy(t[1], w) / heavy(t, w), ...places(t[0], w, how), ...places(t[1], w, how)];
+  // the shares had back from those places alone
+  const back = (t, p) => { const o = {}; let i = 0; const go = (n, s) => { if (leaf(n)) o[n] = s; else { const x = p[i++]; go(n[0], s * (1 - x)); go(n[1], s * x); } }; go(t, 1); return o; };
+  // what is told of each thing: from and to, the same where it is told
+  function told(st = state, t = WAYS[st.way]) { const p = places(t, st.w, st.hooks), one = back(t, p); if (st.hooks !== 'lost') return Object.fromEntries([...N].map(k => [k, [one[k], one[k]]])); const at = v => back(t, p.map((x, i) => i === st.lost ? v : x)), l = at(0), r = at(1); return Object.fromEntries([...N].map(k => [k, [Math.min(l[k], r[k]), Math.max(l[k], r[k])]])); }
+  const share = st => { const s = heavy([...N].reduce((x, y) => [x, y]), st.w); return Object.fromEntries([...N].map(k => [k, st.w[k] / s])); };
+  const right = (st, t) => { const o = told(st, t), s = share(st); return [...N].every(k => Math.abs(o[k][0] - s[k]) < 1e-3 && Math.abs(o[k][1] - s[k]) < 1e-3); };
+
+  const R = 14, rad = w => R * Math.sqrt(w);
+  const thing = (k, x, y, r) => { const c = css(k), e = `fill="${c}" stroke="${css('fg')}" stroke-width="${r < 9 ? .8 : 2}"`, A = Math.PI * r * r; if (k === 'a') return `<circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}" ${e}/>`; const n = { b: 4, c: 3, d: 6 }[k], R0 = Math.sqrt(2 * A / n / Math.sin(2 * Math.PI / n)), t0 = n === 4 ? Math.PI / 4 : -Math.PI / 2; return `<path d="M${Array.from({ length: n }, (_, i) => f(x + R0 * Math.cos(t0 + i * 2 * Math.PI / n)) + ',' + f(y + R0 * Math.sin(t0 + i * 2 * Math.PI / n))).join('L')}Z" ${e}/>`; };
+  // how far a hanging thing reaches to either side of its string, the rods as short as let nothing touch
+  function lay(t, w, how, gap) { if (leaf(t)) { const r = rad(w[t]) * 1.3; return { t, el: r, er: r }; } const l = lay(t[0], w, how, gap), r = lay(t[1], w, how, gap), L = l.er + r.el + gap, W = heavy(t, w), p = how === 'middle' ? .5 : heavy(t[1], w) / W, tip = how === 'middle' ? (heavy(t[1], w) - heavy(t[0], w)) / W * .5 : 0; return { l, r, L, p, tip, el: Math.max(p * L + l.el, l.er === 0 ? 0 : 0), er: (1 - p) * L + r.er }; }
+  // the mobile, its things' places kept in `out`
+  function hang(t, X, Y, wide, scale, out, big) {
+    const m = lay(t, state.w, state.hooks, 26), k = Math.min(scale, wide / (m.el + m.er)), x0 = X + (m.el - m.er) / 2 * k; let s = '', i = 0;
+    const line = (x1, y1, x2, y2, c, w) => `<path d="M${f(x1)},${f(y1)}L${f(x2)},${f(y2)}" stroke="${css(c)}" stroke-width="${w}" stroke-linecap="round"/>`;
+    const go = (n, x, y) => {
+      if (n.t) { const r = rad(state.w[n.t]) * k, yy = y + 22 * k + r; s += line(x, y, x, yy, 'muted', big ? 2 : 1) + thing(n.t, x, yy, r); if (big && n.t === state.pick) s += `<circle cx="${f(x)}" cy="${f(yy)}" r="${f(r * 1.4 + 5)}" fill="none" stroke="${css('muted')}" stroke-width="2" stroke-dasharray="4 5"/>`; if (out) out.push({ k: n.t, x, y: yy, r }); return; }
+      const me = i++, y1 = y + 34 * k, c = Math.cos(Math.atan(n.tip)), d = c * n.tip, L = n.L * k, xl = x - n.p * L * c, yl = y1 - n.p * L * d, xr = x + (1 - n.p) * L * c, yr = y1 + (1 - n.p) * L * d;
+      s += line(x, y, x, y1, 'muted', big ? 2 : 1); go(n.l, xl, yl); go(n.r, xr, yr); s += line(xl, yl, xr, yr, 'fg', big ? 5 : 2);
+      const gone = state.hooks === 'lost' && me === state.lost; if (big) s += `<circle cx="${f(x)}" cy="${f(y1)}" r="${gone ? 15 : 7}" fill="${css(gone ? 'off' : 'panel')}" stroke="${css(gone ? 'off' : 'fg')}" stroke-width="3"/>`; else if (gone) s += `<circle cx="${f(x)}" cy="${f(y1)}" r="4.5" fill="${css('off')}"/>`;
+      if (out) out.push({ hook: me, x, y: y1 }); };
+    go(m, x0, Y); return s;
+  }
+  let spots = [];
+  function mobile() { spots = []; $('mobile').innerHTML = `<path d="M60,12H660" stroke="${css('line')}" stroke-width="8" stroke-linecap="round"/>` + hang(WAYS[state.way], 360, 14, 660, 1.35, spots, true); }
+  // each thing's share: what it is, a line; what the rods tell, a bar, or how far it might be
+  function shares() {
+    const o = told(), s = share(state), x = v => 70 + v * 620, top = Math.max(.62, ...[...N].map(k => Math.max(o[k][1], s[k]))), X = v => x(v / top); let t = '';
+    [...N].forEach((k, i) => { const y = 14 + i * 44, [lo, hi] = o[k], ok = Math.abs(lo - s[k]) < 1e-3 && hi - lo < 1e-3, c = css(ok ? 'over' : 'off');
+      t += thing(k, 38, y + 15, 12) + `<rect x="70" y="${y}" width="620" height="30" fill="${css('faint')}" fill-opacity=".25"/>`;
+      t += hi - lo > 1e-3 ? `<rect x="${f(X(lo))}" y="${y}" width="${f(X(hi) - X(lo))}" height="30" fill="${c}" fill-opacity=".3" stroke="${c}" stroke-width="3" stroke-dasharray="7 5"/>` : `<rect x="70" y="${y}" width="${f(X(hi) - 70)}" height="30" fill="${c}" fill-opacity=".45" stroke="${c}" stroke-width="3"/>`;
+      t += `<path d="M${f(X(s[k]))},${y - 5}v40" stroke="${css('fg')}" stroke-width="5"/>`; });
+    $('shares').innerHTML = t;
+  }
+  function every() {
+    let t = ''; WAYS.forEach((w, i) => { const X = 8 + i % 5 * 142, Y = 8 + Math.floor(i / 5) * 134, ok = right(state, w), o = told(state, w), c = css(ok ? 'over' : 'off'); let x = X + 10;
+      t += `<rect x="${X}" y="${Y}" width="134" height="126" rx="8" fill="${c}" fill-opacity=".08" stroke="${i === state.way ? css('fg') : c}" stroke-width="${i === state.way ? 5 : 2}"/>` + hang(w, X + 67, Y + 6, 112, .42, null, false);
+      if (state.hooks === 'lost') t += `<rect x="${x}" y="${Y + 106}" width="114" height="12" fill="none" stroke="${c}" stroke-width="2" stroke-dasharray="4 3"/>`;
+      else for (const k of N) { const v = o[k][0] * 114; t += `<rect x="${f(x)}" y="${Y + 106}" width="${f(v)}" height="12" fill="${css(k)}"/>`; x += v; } });
+    $('every').innerHTML = t;
+  }
+  const same = (x, y) => JSON.stringify(x) === JSON.stringify(y), TWO = WAYS.findIndex(w => same(w, [['a', 'b'], ['c', 'd']])), ROW = WAYS.findIndex(w => same(w, ['a', ['b', ['c', 'd']]]));
+  function draw() { mobile(); shares(); every(); for (const [id, v] of [['segH', state.hooks], ['segW', state.way === TWO ? 'two' : state.way === ROW ? 'row' : '']]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); $('bAlike').disabled = [...N].every(k => state.w[k] === state.w.a); }
+  const press = (id, g) => $(id).addEventListener('click', v => { const b = v.target.closest('button'); if (b) { g(b.dataset.v); draw(); } });
+  press('segH', v => { state.hooks = v; }); press('segW', v => { state.way = v === 'two' ? TWO : ROW; });
+  $('bNew').addEventListener('click', () => { for (const k of N) state.w[k] = LO + (HI - LO) * Math.random() ** 1.5; draw(); }); $('bAlike').addEventListener('click', () => { for (const k of N) state.w[k] = 3; draw(); });
+  const el = $('mobile'), pos = (e, v) => { const r = $(e).getBoundingClientRect(); return [(v.clientX - r.left) / r.width * 720, (v.clientY - r.top) / r.width * 720]; }; let held = null;
+  // a thing pulled down is heavier, pushed up lighter
+  el.addEventListener('pointerdown', v => { const [x, y] = pos('mobile', v), hook = spots.find(s => s.hook !== undefined && Math.hypot(x - s.x, y - s.y) < 18); if (hook && state.hooks === 'lost') { state.lost = hook.hook; return draw(); } const s = spots.filter(s => s.k).map(s => [Math.hypot(x - s.x, y - s.y) - s.r, s]).sort((p, r) => p[0] - r[0])[0]; if (!s || s[0] > 16) return; held = { y, w: state.w[s[1].k] }; state.pick = s[1].k; try { el.setPointerCapture(v.pointerId); } catch (_) { } draw(); });
+  el.addEventListener('pointermove', v => { if (held) { state.w[state.pick] = clamp(held.w * Math.exp((pos('mobile', v)[1] - held.y) / 90), LO, HI); draw(); } }); for (const e of ['pointerup', 'pointercancel']) el.addEventListener(e, () => { held = null; });
+  el.addEventListener('touchstart', v => { if (held) v.preventDefault(); }, { passive: false });
+  el.addEventListener('keydown', v => { const d = { ArrowRight: 1, ArrowLeft: 3 }[v.key], g = { ArrowDown: 1.1, ArrowUp: 1 / 1.1 }[v.key]; if (d) state.pick = N[(N.indexOf(state.pick) + d) % 4]; if (g) state.w[state.pick] = clamp(state.w[state.pick] * g, LO, HI); if (d || g) { v.preventDefault(); draw(); } });
+  $('every').addEventListener('click', v => { const [x, y] = pos('every', v); state.way = clamp(Math.floor((x - 4) / 142), 0, 4) + 5 * clamp(Math.floor((y - 4) / 134), 0, 2); draw(); });
+  window.__mobile = { state, WAYS, places, back, told, share, right, spots: () => spots };
+  draw();
+})();
+</script>
+</body>
+</html>

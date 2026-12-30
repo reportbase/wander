@@ -1056,6 +1056,13 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`hanging-mobile.html`, a hanging mobile (30 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`, section 74;
+§2's "Packaging is a way of writing" (C2.15, R1762, R1763). Four things on three rods, two to a rod, each dragged down
+to be heavier. Under it each one's share, and what the places of the three hooks alone tell of it; under that all 15
+ways to hang the four. `?hooks=level|middle|lost`; `?lost=` 1 to 3, which rod's place is not known, the outermost first
+(or press a hook); `?way=` 1 to 15; `?a=`, `?b=`, `?c=`, `?d=` 0.6 to 9. `window.__mobile` (`state`, `WAYS`, `places`,
+`back`, `told`, `share`, `right`, `spots`). `runs/nested-pairs/mobile.py` has it in fractions. No text on it.
+
 *`fence-corner.html`, a fence across a corner (30 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`,
 section 73; §2's "On shares the density is mild" (C2.36). A lamp stands where two walls meet square and a fence runs
 from the one to the other, its ends to drag along their walls; the lamp's lines cut it into K pieces. Under it the fence

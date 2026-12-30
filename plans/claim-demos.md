@@ -50,6 +50,7 @@ concepts of the papers."):
 | What no read can tell of its facings (§2, R1807) | `count-facings.html` | yes: only the last read kept; a small K |
 | A read whose home is the nexus (§2, C2.43) | `nexus-home.html` | yes: which way round not given, and the read from the nexus no longer tells which is the more |
 | How far a home is from the nexus (§2, C2.47) | `nexus-home.html`, the two changed over | yes: the hanger's mark a step off, the same left for every pair; or one notch off, less left the more unlike the two are |
+| Any number of members can be written as relations of two, nested, with nothing lost, and the members inside a package always count (§2, C2.15) | `hanging-mobile.html` | yes: every rod hung by its middle; one rod's place not known |
 | K is a read's, and not three members' at once (§2, C2.41) | `places-for-three.html` | yes: K past 2, where a pair's places are still alike and the three's are not. That it breaks there is the claim |
 | The straight line's stretch is there at every K (§3, "The stretch tells K") | `swing.html`, its single vantage | yes, seemingly: the view moved in, a small piece of the line held |
 | Four edges tell K, and the last is joined to the first at any count (§3, "Joined at any count") | `four-edges.html` | yes: steps even, or doubling; an edge moved by hand; the last only called next to the first |
@@ -1939,3 +1940,37 @@ every mark at a doubling from nine pieces on does. `runs/shares-mild/fence.py` h
 2,000 pieces, and the limits 1 + r² at five values of r. An end dragged by mouse and by touch, the keys, every button,
 the last figure, light and dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side. `npm
 test` was not run, nor a real phone.
+
+## 74. A hanging mobile (`hanging-mobile.html`)
+
+30 December. Tom: "build the next demo". The passage is §2's "Packaging is a way of writing" (C2.15, R1762, R1763).
+
+**What it shows.** Four things hang from three rods, two to a rod, and what hangs from one end of a rod may be another
+rod. Each rod hangs level from one place along it. That place says how its two sides stand and no more. From the three
+places alone, with nothing weighed, each thing's share of all four comes back. Hang the four another way and the places
+are others, but the shares are the same. The visitor sets how heavy each is and which way they hang.
+
+**What is taken away, first.** That the members inside a package count. Each rod is hung by its middle, as if what is
+under one end were one thing and what is under the other end were one thing. It does not hang level, and the shares told
+by such places are a half, a quarter, an eighth, by how far down a thing hangs and not by what it is. With the four all
+alike the three ways that hang them two and two still come out right, and the other twelve do not: which was hung with
+which has been added.
+
+**What is taken away, second.** One rod's place. n members take n − 1 places, and with one short the shares on the two
+sides of that rod are not told against each other. A broken bar says how far each might be. Press another hook to lose
+that one instead: things under neither end of it are told as before.
+
+**Every case at once.** All 15 ways to hang four things by twos, each with the shares had back from its own hooks. By
+the level places the 15 strips are one strip.
+
+**What it does not show.** That a read tells four things, or a package: a read is home and one place across, and the
+three places are three relations kept. That relation space hangs anything, or prefers a way: which way was written is in
+the key, and the page shows the mobile, so the visitor has it. That things in the world do count as one, or what makes
+them. The lever's law and a pull on all four alike are put in, as §5a's plank has them, and the rods weigh nothing. How
+far a rod tips when hung by its middle is only drawn: it goes with the difference over the total.
+
+**Checked.** In the page's own code, 2,000 sets of four by all 15 ways: by the level places every share is right in
+30,000 of 30,000, by the middles in none, and with one place not known in none. `runs/nested-pairs/mobile.py` has it
+exactly, in fractions, for 2 to 6 members by all 1, 3, 15, 105 and 945 ways. A thing dragged by mouse and by touch, a
+hook pressed, the keys, every button, the last figure, light and dark, and windows of 320, 390, 700 and 920, with no
+errors and nothing off the side. `npm test` was not run, nor a real phone.
