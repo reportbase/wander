@@ -17,8 +17,8 @@ per unit. A* read *presents that weight, from one standpoint, and a* write *lays
 two come as a read–write pair, the one interface of the discrete with the continuous, told apart because the read
 computes nothing (R1972). The* single *hemispherical vantage (SHV) is one read's: ratios, and no size. The* dual *one
 (DHV) holds the whole shape at once. It gives h and v sizes and declares that the 1 is a length, which is written V = H
-(R1766). So an angle, a trigonometric function or a carried mean here is the DHV speaking, and a read's own results are
-rational in the slope s = v/h.*
+(R1766). So an angle, a trigonometric function or a carried mean here is the DHV speaking, and what is worked from a
+read alone is rational in the slope s = v/h.*
 
 *How it is kept. A tag such as R1530 is a ruling, given with Tom's words in `papers/serial-parallel-nowhere.md` (SPN).
 Three capital letters, such as FWD, name a run: its plan is `plans/fwd-plan.md` and its scripts and results are in
@@ -115,14 +115,14 @@ and Writes* §3; R1707, R1955). A count and the number line are descriptions, no
 table: pure ratios that scaling does not move and no count reaches, they are how both hemispheres at once, completeness
 and no standpoint are put into numbers (*Reads and Writes* §11).
 
-A law is a synthesis (*Reads and Writes* §14, R1332): it holds every case at once, and a read holds one relation and
+A law is a synthesis (*Reads and Writes* §14, R1332): it holds every case at once, and a read presents one relation and
 meets one case of it. Nothing is said about what does the synthesizing. A relation space is put together into larger
-shapes in various ways (R1346), each adding one thing it lacks: members joined, which gives a total; a second value
-kept beside the first; a new pivot, by a step, as in triangulation; more pivots, which give places; silhouettes, the
-outlines seen from round about, which give the convex hull; a count of steps, which gives a size. The read–write cycle
-is among them, and perhaps the form of most (R1348). Drawn as a shape it is a chain of pivots, the relation space at
-each the read's and the link to the next the write, and a shape held whole is the chain completed and plotted (*Reads
-and Writes* §9; R1387–R1390, R1398, R1399, R1405, R1427, R1428, R1431).
+shapes in various ways (R1346), each adding one thing it lacks: members joined, which gives a total; a second value kept
+beside the first; a new pivot, by a step, as in triangulation; more pivots, which give places; silhouettes, the outlines
+seen from round about, which give the convex hull; a count of steps, which gives a size. The read–write cycle is among
+them, and perhaps the form of most (R1348). Drawn as a shape it is a chain of pivots, the relation space at each the
+read's and the link to the next the write, and a shape held whole is the chain completed and plotted (*Reads and Writes*
+§9; R1387–R1390, R1398, R1399, R1405, R1427, R1428, R1431).
 
 Physics has the chain in familiar forms. One is triangulation's count: a polygon of n corners is 2n − 4 fractions,
 unmoved by place, turn and size, and one link given a length gives every other (CHN; several of its checks are
@@ -1368,23 +1368,23 @@ r²)^(3/2)). Exactly: the two densities compose to one, heights added (P_d ∗ P
 mass); the heat-weighted reading of the paint is the pull at the vantage's own place, every component; on the line it is
 the Cauchy at (x₁ − x₂) + i(d + h₁ + h₂), feet subtracting and heights adding: x₁ and x₂ the feet of the vantage and of
 the matter, d the vantage's height over the plane, h₁ the plane's over the ground and h₂ the matter's depth under it (a
-relay of standpoints, one the matter's). Three things stop it. The identity is a sum, a write's statistic: the stage's
-own, the median of the painted pulls, misses, in the case worked, by 59% in the part square to the plane, and by more or
-less as the matter lies nearer or deeper. It holds only with nothing on the vantage's side: in the cases worked, a mass
-between it and the plane puts the reading off by 100%, and one above it by 109%. And what lies on that side the reading
-has as its mirror in the plane, the vertical part flipped. The read's heat carries a write's pull only through a write's
-operation, and being one hemisphere folds the near side onto the far. Nor can any vantage count the planes between it
-and the matter, or share the height out among them: a plane at 1 over matter at 2 reads as a plane at 2 over matter at
-1, the inverse problem in this form (R1238). Each passes on directions, and the amount enters once, where the matter is
-met (R1197). Every part is in print: Poisson's integral for a half-space, which Kellogg (1929, p. 243) puts as taken
-over the solid angle; the mirror in a plane (Kellogg, p. 229); upward continuation (Peters 1949, Henderson and Zietz
-1949, Dean 1958, Blakely 1995); equivalent sources (Dampney 1969); the Cauchy's widths adding (Cauchy 1853, eqs. 14 and
-25); and a random path's first landing place (Kakutani 1944), which on lines at growing depth is the Cauchy process
-(Spitzer 1958). What was read of each is in the references. None is sorted by reads and writes: the kernel and density
-both held as gravity's (R1195), the survey plane data rather than a write others read, the continuation height a
-sensor's setting rather than a standpoint, the mirror a boundary condition with no reader; and Holtsmark's law of random
-pulls (1919; Chandrasekhar 1943) is a law of amounts, index 3/2, not the turn's (R1203). [exact, the misses by
-quadrature: CRC]
+relay of standpoints, one the matter's). Three things stop it. The identity is a sum, a write's statistic: the median of
+the painted pulls, the statistic of what a read presents, misses, in the case worked, by 59% in the part square to the
+plane, and by more or less as the matter lies nearer or deeper. It holds only with nothing on the vantage's side: in the
+cases worked, a mass between it and the plane puts the reading off by 100%, and one above it by 109%. And what lies on
+that side the reading has as its mirror in the plane, the vertical part flipped. The read's heat carries a write's pull
+only through a write's operation, and being one hemisphere folds the near side onto the far. Nor can any vantage count
+the planes between it and the matter, or share the height out among them: a plane at 1 over matter at 2 reads as a plane
+at 2 over matter at 1, the inverse problem in this form (R1238). Each passes on directions, and the amount enters once,
+where the matter is met (R1197). Every part is in print: Poisson's integral for a half-space, which Kellogg (1929, p.
+243) puts as taken over the solid angle; the mirror in a plane (Kellogg, p. 229); upward continuation (Peters 1949,
+Henderson and Zietz 1949, Dean 1958, Blakely 1995); equivalent sources (Dampney 1969); the Cauchy's widths adding
+(Cauchy 1853, eqs. 14 and 25); and a random path's first landing place (Kakutani 1944), which on lines at growing depth
+is the Cauchy process (Spitzer 1958). What was read of each is in the references. None is sorted by reads and writes:
+the kernel and density both held as gravity's (R1195), the survey plane data rather than a write others read, the
+continuation height a sensor's setting rather than a standpoint, the mirror a boundary condition with no reader; and
+Holtsmark's law of random pulls (1919; Chandrasekhar 1943) is a law of amounts, index 3/2, not the turn's (R1203).
+[exact, the misses by quadrature: CRC]
 
 *Newton's equations from faced reads summed.* From here G = c = 1. Let the pull at a place be the reads of two vantages
 there, back to back, whose payload's faces cancel (R1624, R1632, R1774): along each direction the payload is the mass
@@ -2187,16 +2187,16 @@ bit again. So nothing carries the discrete outcome over to the continuous state:
 continuum, and the write after the continuum's read leaves an outcome (R1587 at its smallest). Classically the same
 shape is the interval of chances [0, 1] two outcomes imply, and a clocked latch. The numbers are unchanged; the
 superposition principle, Born's weight and the evolution between measurements are classical; what is ours is the reading
-of the implied space as the sweep and of the implication as how a write sets the next read. [reading]
+of the implied space as the sweep and of the implication as how a write sets where the next read is done from. [reading]
 
 ### 8.2 The duality relation [exact, data]
 
-In the DHV's angle, sin 2θ = 2hv and cos 2θ = h² − v²; in slopes they are 2hv and h² − v² themselves, with no angle.
-With h and v two paths' amplitudes, the fringe visibility V is at most 2hv and the which-path predictability P is |h² −
-v²|, so V² + P² ≤ 1, with equality for a pure state (Greenberger and Yasin 1988; Englert 1996). Full visibility comes
-only at the corner, and 2hv is sech of the logarithm of the amplitudes' ratio, already in print as V = sech θ, P = tanh
-θ, θ there that logarithm (Bramon, Garbarino and Hiesmayr 2004). The bridge is Born's rule: an amplitude is the square
-root of a share of the counts.
+In the DHV's angle, sin 2θ = 2hv and cos 2θ = h² − v²; in h and v themselves they are 2hv and h² − v², with no angle,
+and in the slope s = v/h, 2s/(1 + s²) and (1 − s²)/(1 + s²). With h and v two paths' amplitudes, the fringe visibility V
+is at most 2hv and the which-path predictability P is |h² − v²|, so V² + P² ≤ 1, with equality for a pure state
+(Greenberger and Yasin 1988; Englert 1996). Full visibility comes only at the corner, and 2hv is sech of the logarithm
+of the amplitudes' ratio, already in print as V = sech θ, P = tanh θ, θ there that logarithm (Bramon, Garbarino and
+Hiesmayr 2004). The bridge is Born's rule: an amplitude is the square root of a share of the counts.
 
 - **Single photons.** Aspden, Padgett and Spalding (2016) lit a double slit one heralded photon at a time. The slits'
   counts come from runs that imaged the slits, not from the fringes' own photons, and are taken as the fringes' lighting
@@ -3968,8 +3968,8 @@ is that two slopes read as two bytes lean, so the word must be the plane's own, 
 writer's sum of amounts goes to the Gaussian as 1/√n, the sum of slopes goes to the Cauchy geometrically, in a number of
 terms fixed in advance by one rational coefficient of the input law (CNS): 4 at the median thumb, 24 at a thumb 18.7
 times off; that sum forgets its input faster, and this arithmetic loses nothing in its own steps, the kept bit undoing
-the doubling in fractions; the place kept still stands for the density with the quantization loss, never nothing at any
-K (R1974).
+the doubling in fractions; the place kept still tells where the thing is only to within its slot, with the quantization
+loss, never zero at any K (R1974).
 
 *A scale held one bit a cycle* (BTL, §9.4). At rest one bit and a counter tie the log filter, a float and a logarithm
 a cycle, since under the turn's weight the median and the mean of ln s have the same efficiency, 8/π²: kind N. After a

@@ -3265,6 +3265,19 @@ read–write pair; QND's 110 read–write pairs (C15.8 follows); a write adds on
 against a finer write in §4 and §6 (C4.11 follows). In the physics paper R1974 is no longer cited for the CDW ripple, a
 different quantity, and §2's restatement of the pair is cut to one line; two broken sentences are mended.*
 
+*30 December 2026: fixes after a second cold read (7/10) of the R1970–R1974 revision (Tom: "fix them"). QND's 0.176 bits
+and the 0.45 bits at full contrast are what one read–write pair tells of the slot, not what its write keeps, which is
+log₂ K bits (the revision and the first fixes had said the write kept them; C15.8 follows); the heading "What a write
+keeps" in §15 is "What one pair tells". The physics CRC paragraph's median of the painted pulls is the statistic of what
+a read presents, not "the stage's own". "The next read's places" is "the places the next write lays" in §4, §15a and the
+open questions, as §5 already had it; a read's places are the places laid on a read in §2 and §3; the nexus of three is
+an edge of no write's places; ERA's lede and C15.9 have the write sort DCH's pair; the handover is said as the write's,
+and QND's pivot moves with each write, so no two writes stand in a row; "pair" that meant two members says so. Mended:
+§10's curve sentence, BTL's doubled "whatever the paint", physics' kept place (it tells where the thing is to within its
+slot), and §8.2's slopes (2s/(1 + s²) and (1 − s²)/(1 + s²)); the physics front note, §1 and §8.1 no longer give a read
+results, a held relation or a write that sets the next read. Claims C4.52, C7.14, C5.74 and C5.75 follow their sections.
+The first page keeps its words, among them "the next read's places".*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
