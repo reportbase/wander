@@ -3,7 +3,7 @@ import fs from 'fs'; import vm from 'vm'; import { relationsOf, play } from './r
 const ctx = vm.createContext({ Math, console, Float32Array, Float64Array, Int8Array, Int32Array, performance: { now: () => 0 } });
 vm.runInContext(fs.readFileSync(process.argv[2] || new URL('../../pool-engine.js', import.meta.url), 'utf8'), ctx); const E = s => vm.runInContext(s, ctx);
 const LX = E('LX'), LZ = E('LZ'), R = E('R'), G = E('G'), sim = E('simulate'), strike = E('strikeOf');
-const q = E('RATIO'), ratio = Object.fromEntries(['roll', 'slide', 'spin', 'eBall', 'gripA', 'gripB', 'gripC', 'eps', 'eRail', 'muRail', 'cushH', 'eTable', 'bounce'].map(k => [k, q[k]]));
+const q = E('RATIO'), ratio = Object.fromEntries(['roll', 'slide', 'spin', 'eBall', 'gripA', 'gripB', 'gripC', 'eps', 'eRail', 'fadeRail', 'muRail', 'cushH', 'eTable', 'bounce'].map(k => [k, q[k]]));
 const scene = (B, st) => ({ G, ratio, ref: R, marks: [[-LX / 2, 0], [LX / 2, 0]], tableV: [0, 0], segs: E('RAIL_SEGS'), noses: E('NOSES'), sides: [[-1, 0], [1, 0], [0, -1], [0, 1]].map(o => ({ p: [o[0] * LX / 2, o[1] * LZ / 2], o })), holes: E('HOLES'),
     balls: B.map(b => ({ n: b.n, p: [b.x, b.z], r: b.r, vy: b.cue ? st.vy : 0, v: b.cue ? [st.speed * st.u[0], st.speed * st.u[1]] : [0, 0], w: b.cue ? st.w : [0, 0, 0] })) });
 function engine(B, st, nudge = 0) {   // the pool engine's own play, its events in order

@@ -1,3 +1,9 @@
+*`plans/csp-plan.md`, `runs/csp/` (30 Dec 2026; Tom: "yes", to cushions that give back less when hit harder): `pool-engine.js`'s
+cushion now gives back 0.85/(1 + 0.00505·w²/(G·R)), w the speed straight into it (`railGives`, `RATIO.fadeRail`).* The shape is a
+measured snooker cushion's (Mathavan and others 2009), the level the engine's own. One number fitted, so no test. The break's
+reference shot is now 1.4° at 39. The relations engine (`runs/rle/relations.mjs`, `c.fadeRail`) has the same rule. Told in
+`papers/pool-engine.md` §5 and §10. Engine work, and no evidence about the world.
+
 *`plans/place-hand.md`, `runs/place-hand/` (30 Dec 2026; Tom: "yes, measure the hand's error"): how much a slip of the hand
 spoils the strike the games' aid finds to leave the white at a place.* With slips put in (0.4° in the aim, 5% in the power, a
 twentieth of the radius in the height) the white is within two balls' widths 67 times in 100 on made-up tables and 80 in the

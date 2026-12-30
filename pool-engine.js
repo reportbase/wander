@@ -38,6 +38,9 @@ const RATIO = {
     press: 1e-2 / V0, sink: 1e-5, piece: 0.02, long: 0.32, bend: 1e-6, rest: 0.02, wait: 20,
     // Han's cushion (2005, as pooltool 0.6.0 carries it): restitution and friction, pure numbers
     eRail: 0.85, muRail: 0.2,
+    // and it gives back less the harder it is met (30 Dec 2026, CSP, plans/csp-plan.md): e = eRail/(1 + fadeRail·w²/(G·R)), w the speed straight into
+    // it. The shape is a measured snooker cushion's (Mathavan and others 2009, 1 to 3.5 m/s, followed to 0.006); the level is this engine's own.
+    fadeRail: 0.00505,
     // squirt (Alciatore TP A-31): the ball's mass over the cue's end mass
     mEnd: 20,
     // the pockets as games aim at them (the old table's points and its pocket's reach, 0.85): in R
@@ -300,8 +303,10 @@ function cushionHit(b, c) {
 // ══ Han's cushion (2005; as pooltool 0.6.0's han2005, PEX 2). The rail meets the ball above its equator, at its nose,
 //    CUSH_H up: from the ball's centre the contact's rise over its reach is a share, s = CUSH_H/R − 1, and the run
 //    c = √(1 − s²); Han's θ_a enters only as these two (no angle). In the cushion's frame (X toward the cushion, Y along
-//    it, Z up): the slide at the contact, Han's impulse with restitution E_RAIL and friction MU_RAIL (sticking if the
+//    it, Z up): the slide at the contact, Han's impulse with restitution railGives(VX) and friction MU_RAIL (sticking if the
 //    friction can stop the slide within the push, sliding otherwise), the vertical impulse left to the slate. ══
+// what a cushion met at w (straight into it) gives back: less at speed, with no change of a slow one (RATIO.fadeRail)
+const railGives = w => E_RAIL / (1 + RATIO.fadeRail * w * w / (G * R));
 function han(b, n) {
     // (a ball of another size than the pool ball, games' crowd balls half one across or pool hockey's mallets, meets the
     //  cushion no more steeply, up or down, than a pool ball does: its share held to ±(CUSH_H/R − 1), so a ball under the
@@ -310,7 +315,7 @@ function han(b, n) {
     const VX = b.vx * n[0] + b.vz * n[1], VY = b.vx * t[0] + b.vz * t[1], VZ = b.y > 0 ? b.vy : 0;
     const wX = b.wx * n[0] + b.wz * n[1], wY = b.wx * t[0] + b.wz * t[1], wZ = b.wy;
     const sx = VX * sh - VZ * ch + Rb * wY, sy = -VY - Rb * wZ * ch + Rb * wX * sh, cc = -VX * ch;
-    const A = 3.5 / m, B = 1 / m, PzE = -(1 + E_RAIL) * cc / B, s0 = Math.hypot(sx, sy);
+    const A = 3.5 / m, B = 1 / m, PzE = -(1 + railGives(VX)) * cc / B, s0 = Math.hypot(sx, sy);
     let PxE, PyE;
     if (s0 / A <= MU_RAIL * PzE) { PxE = sx / A; PyE = sy / A; }
     else { PxE = MU_RAIL * PzE * sx / s0; PyE = MU_RAIL * PzE * sy / s0; }
@@ -1216,7 +1221,7 @@ const CHALLENGES = [   // in sight first (the preview shows the whole shot), the
       goal: s => whiteOut(s) || (!potOf(s, 4) && 'the 4 stayed up'), sol: { a: 24, p: 16 } },
     { id: 'break', name: 'the break', see: 1, par: 4, text: 'break the rack: pot one or more and keep the white on the table. Past the first contact you are on your own.',
       B: () => LAYOUTS.rack().B, at: null, power: 14,
-      goal: s => whiteOut(s) || (!s.sunk.some(p => p.n !== 0 && p.pocket >= 0) && 'none went in'), sol: { a: 3.25, p: 45 } },
+      goal: s => whiteOut(s) || (!s.sunk.some(p => p.n !== 0 && p.pocket >= 0) && 'none went in'), sol: { a: 1.4, p: 39 } },
     { id: 'nexus', name: 'the nexus', see: 1, par: 3, text: 'share the shot evenly: meet the 1 halfway between full and a graze, and let both balls stop as far from where they met, off no cushion. A rolling white runs on too far, so strike it below the middle.',
       B: () => [ballOf(0, ...NEXUS.W), ballOf(1, ...NEXUS.T)], at: 1, power: 10,
       goal: evenShot, sol: { a: -0.3, p: 10, tip: [0, -0.3] } },

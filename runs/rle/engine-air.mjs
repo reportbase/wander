@@ -4,7 +4,7 @@ import fs from 'fs'; import vm from 'vm'; import { relationsOf, play } from './r
 const load = f => { const c = vm.createContext({ Math, console, Float32Array, Float64Array, Int8Array, Int32Array, performance: { now: () => 0 } }); vm.runInContext(fs.readFileSync(f, 'utf8'), c); return s => vm.runInContext(s, c); };
 const E = load(new URL('../../pool-engine.js', import.meta.url)), O = process.argv[2] && load(process.argv[2]);
 const LX = E('LX'), LZ = E('LZ'), R = E('R'), G = E('G'), sim = E('simulate'), strike = E('strikeOf'), q = E('RATIO');
-const ratio = Object.fromEntries(['roll', 'slide', 'spin', 'eBall', 'gripA', 'gripB', 'gripC', 'eps', 'eRail', 'muRail', 'cushH', 'eTable', 'bounce', 'gone'].map(k => [k, q[k]]));
+const ratio = Object.fromEntries(['roll', 'slide', 'spin', 'eBall', 'gripA', 'gripB', 'gripC', 'eps', 'eRail', 'fadeRail', 'muRail', 'cushH', 'eTable', 'bounce', 'gone'].map(k => [k, q[k]]));
 let sd = 23; const rnd = () => { sd = (sd * 48271) % 2147483647; return sd / 2147483647; };
 const table = n0 => { const B = []; for (let n = 0; n < n0;) { const x = (rnd() - .5) * (LX - 3 * R), z = (rnd() - .5) * (LZ - 3 * R); if (B.every(b => Math.hypot(b.x - x, b.z - z) > 2.05 * R)) B.push(E('ballOf')(n++, x, z)); } return B; };
 const shot = up => { const B = table(7), o = B[1 + Math.floor(rnd() * 6)], st = strike([o.x - B[0].x + (rnd() - .5) * R, o.z - B[0].z + (rnd() - .5) * R], (rnd() - .5) * .6, (rnd() - .5) * .6, 15 + 45 * rnd(), undefined, up ? [1, 1 / 3 + rnd() * 5 / 3] : 0); return !!st.vy === up ? { B, st } : shot(up); };
