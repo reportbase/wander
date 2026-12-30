@@ -4059,8 +4059,8 @@ last is not enough to keep: there are only K, so one comes up again within K + 1
 together is enough. Of a thing that holds still it is smaller at every act, by the handover a Kth as wide and by the
 move with K held half as wide after the first, so it is never the same twice. Going back it widens by 2 or more each
 time and nothing is wider than the whole, so such a record has a first act; of a stream that moves, a first can only be
-named. That *only* a record can hold the times round is not shown (C5.8). *How many cuts?* (`how-many-cuts.html`) shows
-it with a strip of paper.
+named. *How many cuts?* (`how-many-cuts.html`) shows this with a strip of paper. That *only* a record can hold the times
+round is not shown (C5.8).
 
 Checked exactly (`runs/row-and-mark/check.py`): rings inside rings in pairs, with no angle and no root, 2,304 pairs to
 48 places; 1/2 for 2,000 steps; √3 home at three; records by the move with K held and by the handover, 400 things each.
