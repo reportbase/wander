@@ -3324,6 +3324,12 @@ and "write" as the discrete acting, a translation and not a swap in the text. R1
 end, there and not knowable; never say it does not exist. Said in §1 after R1976, and R1978 at the horizon in physics
 §1. The papers' two "never reached" are the light cone's and stand.*
 
+*30 December 2026: R1979 recorded (Tom: "rule and record", over `plans/relation-space-note.md`). Relation space is the
+continuous and needs only that a and b be anchored, so A = B; without it there is no relation space; anchored, it is
+known whole at once; geometry anchors and then injects a scale, the injection the cost, free in a drawn shape. It
+narrows R1766 (only the 1 as a length is declared) and R1978 (the end known as a place, not as a measure), each marked
+so. Said in §1 after R1978 and in the physics front note at the dual vantage.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

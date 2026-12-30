@@ -1,5 +1,7 @@
 # Relation space, A and B, and the horizon: a working note
 
+*Ruled as R1979 (30 Dec 2026, Tom: "rule and record"); the note keeps the working, its errors marked.*
+
 30 December 2026. Worked out with Tom after R1977 and R1978, and saved at his word ("create a note to save these") before
 anything is ruled. Nothing here is a ruling; R1978 stands as recorded until Tom rules on its narrowing. Tom's words are
 quoted; the rest is Claude's working, marked so where it is a reading.
