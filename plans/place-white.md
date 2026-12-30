@@ -105,4 +105,5 @@ half the spread luck gives. (No rule for what would count as a gain was written 
 other pool games). There the share helps: one shot is given, its aim fixed, and the power and height are found. On made-up tables
 162 of 185 places the white could reach were met within a ball's width, and in six pool games 218 of 240. No prediction was
 written beforehand: it is a count of how the aid does, and no test. The account is in the games repo's `docs/tables.md` and in
-`papers/pool-engine.md` §11 (Tom: "yes, add it to the paper").
+`papers/pool-engine.md` §11 (Tom: "yes, add it to the paper"). The made-up tables were counted again the same day with a better
+generator, 141 of 159, and the hand's error measured: `plans/place-hand.md`.
