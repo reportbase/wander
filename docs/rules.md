@@ -17,9 +17,10 @@ or two for each. The groups after it are working rules, kept.
   and half on the b side. (R1982, 30 Dec 2026, Tom's words in SPN; amended the same day: "assigning A=B does not give
   scale. it just says they are equal at 1." Re-ruled against the note; replaces the archived R1718 in part. "gravity can
   say" read as "we can say". The read's capacity is not yet defined in the note. Claude's, not ruled: the swap of a and
-  b as why the halves are equal; the first division. Three phrases are Claude's wording, not Tom's, and
-  wait on Tom, as the note's §1 says: "every direction is like every other", "the a side ... the b side", and "in
-  relation space" of assigning.)
+  b as why the halves are equal; the first division. Overtaken in part the same day (the note, T29, T30; Tom:
+  "relations are anchored to each other, so they are equal to each other by definition. no A=B assignment is even
+  needed"): its split between assigning A = B and not assigning it falls; what stands is the nexus, compared with no
+  division, and the median, the note's §1 item 8. Waits on Tom to re-rule or let go.)
 
 ### Wording (kept)
 - The classical Cauchy is the baseline: the series' reading never contradicts it (every fact and number agrees, R1615, R1650; a statement of ours that does is a fault to find first), and on it the series says more, as its own: where the Cauchy comes from (derived from the single vantage, relations composed in one facing, the heat with no constant, π at a declared total, where the classical routes begin from a whole, R1686), what it is for (the stage, the cull, R1695), whose its median and mean are (R1605), and what it leaves (the pair, from the same premises, `plans/far-end-twice.md`); cite the classical piece for each fact and claim the derivation and the framing; what the thumb derivation defines (the density map, the near field, the far field, the corner) is all the read's, and classical takes the Cauchy as a write, the law of a record: draws counted against a declared total, its scale a fitted amount (it has their numbers, half the mass inside the scale, 1/X Cauchy again, and gives them no role); one function, two uses, and of what the derivation gives only the pair is the write's; the Cauchy read is the stage to a continuous paint and says nothing about the paint itself, which may not have moved at all: never read a statement about the paint (how it falls, that it changed) off the stage, the law of a record being a statement about a paint, the play's; it commits to no number the classical account lacks (R1698). (R1699, refining R1650)
