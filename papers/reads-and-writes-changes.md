@@ -3314,6 +3314,11 @@ scale the other. Said in §1 after R1974 and in the physics front note at the si
 that a read may give a measured value: a read gives one only as a ratio. Sentences in which a read gives an amount ("a
 read gives x = S/d" gives a ratio, and stands) are not yet reworded.*
 
+*30 December 2026: R1976 recorded (Tom: "rule and record"). One change of perspective, not a switching back and forth:
+the discrete cannot interface with the continuous while it has a scale, so the write strips out its own scale and the
+pair meets in ratios; the scale stays the write's, and the cost is the scale and the quantization loss. It amends
+R1975's switching, marked so in SPN, rules.md and CLAUDE.md; §1 and the physics front note follow.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
