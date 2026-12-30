@@ -44,10 +44,34 @@ quoted; the rest is Claude's working, marked so where it is a reading.
 > (R1939). The horizon, its end, is known as a place, [0 : 1], and not knowable as a measure: no slope is it, and how far
 > out a thing near it lies cannot be told (narrowing R1978).
 
+## A and B known but different: an elliptical relation space
+
+Tom: "look what happens A and B are known but different. an elliptical relation space". Claude's working:
+
+- **The working.** The ring as directions at an even turn θ: with equal units the slope is s = tan θ, Cauchy of scale 1,
+  the circle. With A ≠ B the same turn lands on an ellipse, x = A cos θ, y = B sin θ, and s = (B/A) tan θ: Cauchy of
+  scale B/A. The ellipse is the circle stretched, and the Cauchy keeps its form under the stretch.
+- **What stays.** Home and the horizon (s = 0 and s = ∞ are fixed by any stretch; the end is still [0 : 1]); the ring,
+  K and the places' weights, one K-th each, their edges stretched by B/A; the quantization loss at every K, which does
+  not depend on the stretch.
+- **What moves.** Only the corner, the slope where the weight splits evenly: s = 1 when A = B, s = B/A when they differ,
+  where the two balance in their own units.
+- **Two numbers from A and B.** The common scale, A + B, is stripped and is the write's, never at the interface
+  (R1976). The aspect, B/A, is a ratio, so it survives the stripping, and shows only as where the corner sits.
+- **The aspect is the thumb's value.** One of a counts as B/A of b: the one number between relation space and physical
+  space (R1939). So A and B known but different is relation space with a thumb that is not 1. The papers have the pieces:
+  "a linear map gives an elliptical Cauchy", and "B = C = A says that the 1 is one length every way" (R1766), V = H a
+  declaration. The example shows what that declaration sets: the corner, and only the corner.
+- **Checked.** A rough numerical check in scratch, not a committed run: 400,001 even turns gave the slopes' median
+  |s| as 1.004, 3.008 and 0.249 for B/A = 1, 3 and 0.25. An exact check in fractions is still to do before anything is
+  ruled.
+
 ## Open
 
 - Whether to rule the draft (R1979 was free on 30 Dec 2026; check again before taking it).
 - Whether "a and b are known" means named as two members with no sizes: Claude's reading, which Tom's last two lines
   bear out (A and B carry the scale, a and b do not).
 - Three members: the same for a, b and c, the chord a + b + c = 1 stripping A + B + C? Not worked out.
+- Whether the aspect B/A, the thumb's value, belongs in the draft ruling, and whether R1766's declaration V = H is best said
+  as setting the corner.
 - The rewrite of *Reads and Writes* on R1970 to R1978 and this, held until this is settled.
