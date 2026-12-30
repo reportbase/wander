@@ -3243,6 +3243,18 @@ stream's", "What a later read sorts", "Where the read wins, measured, and only t
 the read alone holds"), the world-of-cycles hypothesis's wording (R1966), reads of a pull, R1765's nexus where relation
 space and the world meet, and the page title "K, the capacity to read".*
 
+*30 December 2026: the re-read against R1970–R1974, part four: *Reads and Writes in Physics*, 70 changes. A read is done
+from one standpoint and presents; the read–write pair is said once in the front note, §1.1 and §2; an amount enters with
+the write, in physical space, the only place there is, relation space its mathematics (R1939, R1970); the stepped orbit
+is the stepped pull, not the cycle (R1966), and whether a pull's read has its write is left open; the never-exact fit is
+said at the continuum paragraph, the CDW ripple, K without bound, the bit cycle's arithmetic and the DHV's joining
+(R1974); reads and moved pivots in turn are read–write pairs; operations and arithmetic once given to a read are the
+single vantage's; "judge" and "sweep" taken out where they were ours. Kept as ruled: "how focused or diffuse the read
+is" (R1661). Put to Tom: the two senses of "write" (a thing with a size, and the act), the pull in read–write terms, the
+remaining "sweep" run-in heads, the anchor headings "Born's weight as the read's share" and "Where the read wins",
+R1498's clock that bridges the continuous and the discrete, pool contact, programs called readers, and §13.5's "What K a
+thing has" against R1809.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
