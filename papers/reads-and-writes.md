@@ -2590,13 +2590,14 @@ like is Widrow's: by his theorem and its rule of thumb the steps act as added no
 noise (Widrow 1956). What failed is the hypothesis as worded, the noise taken as a share or as an amount. The plan named
 one re-reading beforehand, the share taken as the noise's square, so that it could not be made later as a rescue: it
 gives the right exponent and a count 1.7 to 3.6, still under half of q by a factor of 1.7 to 1.8, and it does not change
-the verdict. Held against a fitted part of the noise's square, about a third, the fisheye does meet the run; but near
-home the fisheye goes as a place's width squared, so that is the width rule said in the fisheye's words (R1871), seen
-after the fact, and no second reading. The fisheye, like the width, is a measure of every K and is not what the run
-tested. In each case the count is handed by the model and not found (R1811), and gives no number of the series' own
-(R1698). So the hypothesis is retired, and on this model what accounts for the result is physics' own. What stays is
-R1958's: physical space does not set K, and what it comes out of is physical space's situation. It is one model, a
-simulation with a handed count, and no measured system was tried (`plans/nfm-plan.md`).
+the verdict. Held against a fitted part of the noise's square, about a third with the count set at half of q, the
+fisheye does meet the run; but near home the fisheye goes as a place's width squared, so that is the width rule said in
+the fisheye's words (R1871), seen after the fact, and no second reading. What the run tested is what the fisheye is held
+against, not which measure is used: the fisheye and the width are each a measure of every K. In the run, and in both
+readings of it, the count is handed by the model and not found (R1811), and gives no number of the series' own (R1698).
+So the hypothesis is retired, and on this model what accounts for the result is physics' own. What stays is R1958's:
+physical space does not set K, and what it comes out of is physical space's situation. It is one model, a simulation
+with a handed count, and no measured system was tried (`plans/nfm-plan.md`).
 
 **K is a setting from physical space.** It is not where relation space meets physical space: that is where the thumb is
 given a value, and K, the resolution, is a second setting, not tied to it (R1939). It is the write's, and the read has

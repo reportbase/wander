@@ -3059,6 +3059,13 @@ now follow R1968: what the count means on the write's side, and on the read's si
 The passage names the page, and the claim gains a check in fractions (`runs/nested-pairs/mobile.py`): 2 to 6 members,
 every way of nesting them, every share back. No ruling is made and no claim is changed.*
 
+*30 December 2026: fixes from a second cold read (Tom: "fix them"). §4 no longer says the fisheye is not what the run
+tested: what the run tested is what the fisheye is held against, not which measure, the fisheye and the width each being
+a measure of every K; the third of the noise's square is said with the count set at half of q; "in each case" names its
+cases. C2.52's rulings gain R1904 and C4.47's R1871. The R1940 and R1945 rule lines say no quantizer was run. In SPN's
+R1969 entry "its words" is the fisheye's, marked as reworded, and the plan's results line notes its comparator changed
+from the clock's count to half of q. No ruling is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

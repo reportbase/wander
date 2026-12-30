@@ -10650,9 +10650,10 @@ misread link (P1). Corrections: `physics.md` §1½ and its dictionary, `parallax
   measure the paint's, a place's width against the noise where told, and the fisheye no longer K's measure. Its reasons
   did not hold: every K has one width as it has one fisheye, so the width renames K as much; near home the fisheye goes
   as the width squared, so the fisheye held against a fitted part of the noise's square meets NFC run 4 as the width
-  does, being the width rule in its words (R1871), seen after the fact; R1871 names a second threshold for the fisheye,
-  which stands; and its measure came from a count the clock model hands, which §3 sets aside (R1811). R1870 and R1876
-  stand as they were. Nothing of it is left in the papers.
+  does, being the width rule in the fisheye's words (R1871), seen after the fact (this clause reworded 30 Dec 2026 after
+  a cold read); R1871 names a second threshold for the fisheye, which stands; and its measure came from a count the
+  clock model hands, which §3 sets aside (R1811). R1870 and R1876 stand as they were. Nothing of it is left in the
+  papers.
 - **R1968** (30 Dec 2026; Tom: "the read write separation of concerns is just a guide for us. it's a helpful metaphor,
   but reality is probably not so cleanly separated."; then "the read is relation space, the write is physical space,
   that much does seem accurate, we should sort things that way as much as possible."; of the wording offered: "rule and
