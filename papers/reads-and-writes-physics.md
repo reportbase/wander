@@ -163,11 +163,11 @@ that never settles, where its median does. Whether a misplaced boundary is what 
 question this paper raises and does not settle.
 
 *Which side is physics* (R1956). Physical space is physics, named to stand against relation space (R1939). It gives the
-two things, their sizes and the size of the whole they share, which is a, the thumb's value, and K (it does not set K,
-which by the noise hypothesis comes out of its situation; R1958, R1959, R1945); and which strategy a system takes, with
-its options, history and trade-offs, is physics. Relation space gives one thing, how the two stand, which can be known
-without their size; a measured length is such a relation, to a standard. So this paper's sorting is that one: what is
-the relation, and what physical space puts in.
+two things, their sizes, the size of the whole they share, which of them is a, the thumb's value, and K (it does not set
+K, which by the noise hypothesis comes out of its situation; R1958, R1959, R1945); and which strategy a system takes,
+with its options, history and trade-offs, is physics. Relation space gives one thing, how the two stand, which can be
+known without their size; a measured length is such a relation, to a standard. So this paper's sorting is that one: what
+is the relation, and what physical space puts in.
 
 ### 1.2 Two tests, as physics uses them
 
@@ -2336,7 +2336,7 @@ data (§9.6) and prime numbers (§9.7). Every run here reproduces known mathemat
 is on whole numbers, and the exact parts of §9.3 and §9.6. Each sorts plays by how their paint falls, and none is
 evidence for the stage, which no data settle (R1695). The predictions were written before the data were fetched, or, for
 the reads in slots, before the script, but where a run says a band was set after a look (BLC runs 2, 4 and 5, CRS's
-narrower windows) or that a figure had no prediction (TBT's nine); what was killed is told with its run.
+narrower windows) ; what was killed is told with its run.
 
 ### 9.1 Two channels
 
@@ -2857,13 +2857,13 @@ the likelihood's 3.20, 2.59 and 3.15, within 1σ, and both breaks, the ankle at 
 pay the price worked out before the run (variance ratios 0.69 to 0.78): on a clean power law the likelihood is
 efficient, its mean of ln E settling. A reproduction.
 
-*What a word of reads holds.* How much a word of reads holds is a curve (CRS run 2). Read the same events in K slots
-equal in the ratio, by comparisons with the slots' edges, a word of log₂ K reads an event and no logarithm, and fit
-the index to the counts. The index agrees with the likelihood's at every K, and the information held climbs as the
-grouped Fisher information says, worked out first: about three quarters at one read, 0.93 at two, 0.98 at three, all
-of it at six. One cell of fifteen missed its band, set too narrow for the bootstrap's own spread. This is the
-trade-off between the K and N relation spaces (R1662) measured: the word's first read holds most, each further read
-less, and a few reads hold what a logarithm an event holds. A reproduction (Sheppard; Fisher).
+*What a word of reads keeps.* How much a word of reads keeps is a curve (CRS run 2). Read the same events in K slots
+equal in the ratio, by comparisons with the slots' edges, a word of log₂ K reads an event and no logarithm, and fit the
+index to the counts. The index agrees with the likelihood's at every K, and the information held climbs as the grouped
+Fisher information says, worked out first: about three quarters at one read, 0.93 at two, 0.98 at three, all of it at
+six. One cell of fifteen missed its band, set too narrow for the bootstrap's own spread. This is the trade-off between
+the K and N relation spaces (R1662) measured: the word's first bit keeps most, each further bit less, and a few bits
+keep what a logarithm an event keeps. A reproduction (Sheppard; Fisher).
 
 *Run blind.* The routes then ran blind (CRS run 3). Frozen as runs 1 and 2 left them and taken unchanged to the 54,473
 events of Auger's denser array, read only after the predictions were committed, they give the index above the second
@@ -3044,9 +3044,9 @@ already. The predictions were written before each run, and what was killed is to
 
 The pool engine of these runs was stepped by a fixed tick until December 2026. By default it now goes from one event to
 the next, a contact, a slip's end or a ball's stopping, each placed at its own moment (EVT, RLE; `papers/pool-engine.md`
-§8). It still steps for crowds of more than 40 balls and for a few games' own rules, and goes by pieces of a set length
-while two balls are held together; since TBT run 3 no break has been handed to the tick. What a run below says of the
-engine's tick is said of the engine as that run found it.
+§8). It still steps for crowds of more than 40 balls and for a few games' own rules, goes by pieces of a set length
+while two balls are held together, and on a slope by pieces of steady pull; since TBT run 3 no break has been handed to
+the tick. What a run below says of the engine's tick is said of the engine as that run found it.
 
 **Contact read from inside (POL, `plans/pol-plan.md`).** From ball a, ball b is read as v = r_b/d, with h = r_a/d told:
 two radii, each over the distance d between the centres, so ratios with no bridge.
@@ -3935,18 +3935,18 @@ what this working pays is depth, 38 to 41 bits in a float over 10⁵ samples, an
 arctangent reader goes wrong 3 to 4 bits sooner (CBU run 3), its error one rounding relative to its answer, this
 working's the first steps' rounding scaled by at most 1/π and carried exactly. Uniqueness of the doubling's law is
 classical (Chin, Jung and Markowsky 2019); the posit's Pareto is Bayes–Laplace carried by the corner's turn (s + 1)/(1 −
-s), exactly (CBU run 3), so the rivals are three laws, not four, and the Cauchy is the one the turn keeps. Chained, the
-reader is a number system (CBU run 5): a byte in eight cycles, tangent addition the carry, w ↦ ±wᵏ the multiplication,
+s), exactly (CBU run 3), so the rivals are three laws, not four, and the Cauchy is the one the turn keeps. Chained, this
+working is a number system (CBU run 5): a byte in eight cycles, tangent addition the carry, w ↦ ±wᵏ the multiplication,
 all exact under any law; the Cauchy is the one law the arithmetic leaves unchanged and the one whose bytes carry 8 bits,
 the rivals 7.50 to 7.97. The DHV adds and multiplies angles and pays π to read their digits; this working does the same
 with fractions, and the price is again depth, not width: a chain of 10⁴ additions keeps 37 bits in every chain (CBU run
-6). Where the read stops is where a root comes in: halving and division need one, and a choice of branch, a write. On a
-plane the same holds: the DHV's equal-area cells are laid by z = cos θ and an azimuth, calls at every point, while the
-read's word lays them by q against rational edges and the bit cycle on η/ξ, with no root (CBU run 7); its price is that
-two slopes read as two bytes lean, so the word must be the plane's own, not a pair of the line's. Where the writer's sum
-of amounts goes to the Gaussian as 1/√n, the read's sum of slopes goes to the Cauchy geometrically, in a number of terms
-fixed in advance by one rational coefficient of the input law (CNS): 4 at the median thumb, 24 at a thumb 18.7 times
-off; the read's sum forgets its input faster, and the read's arithmetic is lossless between read and write, the kept bit
+6). Where this working stops is where a root comes in: halving and division need one, and a choice of branch, a write.
+On a plane the same holds: the DHV's equal-area cells are laid by z = cos θ and an azimuth, calls at every point, while
+a write lays them by the word's q against rational edges and the bit cycle on η/ξ, with no root (CBU run 7); its price
+is that two slopes read as two bytes lean, so the word must be the plane's own, not a pair of the line's. Where the
+writer's sum of amounts goes to the Gaussian as 1/√n, the sum of slopes goes to the Cauchy geometrically, in a number of
+terms fixed in advance by one rational coefficient of the input law (CNS): 4 at the median thumb, 24 at a thumb 18.7
+times off; that sum forgets its input faster, and this arithmetic is lossless between read and write, the kept bit
 undoing the doubling in fractions.
 
 *A scale held one bit a cycle* (BTL, §9.4). At rest one bit and a counter tie the log filter, a float and a logarithm
@@ -3956,8 +3956,8 @@ the one-bit loop would win small jumps was killed. Matched in both, a gear and 1
 so what decides is the write's memory and its slots and not the vantage. A reproduction of known estimators. [data]
 
 *The present and the carried* (VSK, R1597, R1605, R1609). A flock's order, a potential and a mean are carried
-quantities: each needs a record or a far end, which a read, present-tense, does not hold. The read has the step, the
-gradient and the median exactly; the DHV's numbers here answer other questions. VSK's exponents, fitted to a carried
+quantities: each needs a record or a far end, which a read, present-tense, does not hold. The read presents the step,
+the gradient and the median exactly; the DHV's numbers here answer other questions. VSK's exponents, fitted to a carried
 far end, were killed on both routes alike: the failure was the fit's, not the vantage's. [simulation, exact]
 
 *Totals declared or counted* (R1607, R1608). A total is had by declaring it (V = H), by adding up the weight along the
