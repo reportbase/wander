@@ -3006,6 +3006,14 @@ and Meggitt: "yes"). The width by the last step alone, called not found stated, 
 it; the laying, called not searched for, is Meggitt's (1962) by a fixed turn. C5.43, C5.50 and C5.96 follow, and three
 references. R1967 stands.*
 
+*30 December 2026: the fisheye noise hypothesis retired (Tom: "retire our fisheye hypothesis if a better theory is
+available").* It failed on the clock model (NFC run 4), and what held there is classical: the places wash out when one
+is about as wide as the noise, the model's border η = 4/q² giving q·s = √(4π) = 3.54 against 3.7 to 4.0 measured, and
+Widrow's theorem for a quantizer. §4's passage is now "The noise hypothesis, retired", shorter, and says so; §1, §2 and
+§3 point to it; R1958 stays, what K comes out of being open. C4.47 is kind classical, C4.55 follows; the physics
+paper's §1.1 and §13.5, the state page, R1940's and R1945's rule lines and their SPN entries are marked retired;
+`plans/nfc-plan.md` and `plans/nfm-plan.md` closed. R1870's definition of K by the fisheye is left as it was.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

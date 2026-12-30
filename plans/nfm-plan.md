@@ -205,3 +205,6 @@ run 2 as planned, with its script committed before the two numbers are entered.
 washing out and the spread of the direction there are measured. Gao et al.'s polarimetry, the one lead left, measures
 the two heats and no spread. The paper's "No measured system has been tried" still holds, so nothing in the paper
 changes.
+
+*30 December 2026.* The hypothesis this plan tested is retired (Tom: "retire our fisheye hypothesis if a better theory
+is available"; `plans/nfc-plan.md`, "Retired"). Run 2 will not be run.

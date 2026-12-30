@@ -53,12 +53,13 @@ Before taking a number, check it is free: `grep -c '\*\*R1234\*\*' papers/serial
 - **What it is.** Part I (§1 to §6a) is relation space and the core ideas (R1683); Part II is geometry, a and b
   completed; Part III is a and b in other stuff, with the runs on measured data. The world-of-cycles hypothesis is a
   separate one (R1745), stated in §15. The noise hypothesis, that physical space finds K by aggregating until the
-  fisheye next to home is under its noise, is another (R1940, R1945), stated in §4; it failed on the clock model, a
-  simulation, and has no measured test (`plans/nfc-plan.md`). What in the world does part or all of the write is §15a,
-  and the measured swings are in §15, both moved there from §5 on 26 Dec 2026, as the depths a cycle settles at on
-  measured streams were from §4, and on 27 Dec what keeps a place once and what a record could be told from (§15a) and
-  the runs of the browse (§15). The primes are §15b, moved the same day from §6a, which keeps what the whole numbers say
-  of K, the four exact points, the sign and what the primes changed.
+  fisheye next to home is under its noise (R1940, R1945), failed on the clock model, a simulation, and was retired on 30
+  Dec 2026 (Tom: "retire our fisheye hypothesis if a better theory is available"): what held is classical, a place's
+  width against the noise (§4; `plans/nfc-plan.md`). What in the world does part or all of the write is §15a, and the
+  measured swings are in §15, both moved there from §5 on 26 Dec 2026, as the depths a cycle settles at on measured
+  streams were from §4, and on 27 Dec what keeps a place once and what a record could be told from (§15a) and the runs
+  of the browse (§15). The primes are §15b, moved the same day from §6a, which keeps what the whole numbers say of K,
+  the four exact points, the sign and what the primes changed.
 - **Its claims and their searches** are on one page, `plans/assembly-claims.md`. Add a new "not found" there when it is
   recorded, with its search, in the paper's own words for depth.
 - **Its reader** is an AI model that evaluates it or iterates on it (23 Dec 2026, Tom: "ai is the audience so they can

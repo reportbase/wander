@@ -164,10 +164,10 @@ question this paper raises and does not settle.
 
 *Which side is physics* (R1956). Physical space is physics, named to stand against relation space (R1939). It gives the
 two things, their sizes, the size of the whole they share, which of them is a, the thumb's value, and K (it does not set
-K, which by the noise hypothesis comes out of its situation; R1958, R1959, R1945); and which strategy a system takes,
-with its options, history and trade-offs, is physics. Relation space gives one thing, how the two stand, which can be
-known without their size; a measured length is such a relation, to a standard. So this paper's sorting is that one: what
-is the relation, and what physical space puts in.
+K, which comes out of its situation; R1958, R1959); and which strategy a system takes, with its options, history and
+trade-offs, is physics. Relation space gives one thing, how the two stand, which can be known without their size; a
+measured length is such a relation, to a standard. So this paper's sorting is that one: what is the relation, and what
+physical space puts in.
 
 ### 1.2 Two tests, as physics uses them
 
@@ -4232,14 +4232,15 @@ on it is a reproduction, or measures what is kept and lost, and is planned as th
 **What stays a reading.** Each open question of the core was asked whether any test could tell the framing from the
 usual physics (stock-take 2). None could; each is held as a reading, named here so that a later test can change it.
 - **What K a thing has** (R1659, R1870). Relation space does not give it. K is the first count at which the fisheye in
-  the place next to home is below the paint's threshold (R1876), and by the noise hypothesis it comes out of the thing's
-  situation; physical space does not set K (R1958). That the threshold is the thing's own noise, K about 1.11/√σ for a
-  noise told as a share σ, is a hypothesis (R1945), and it failed as said in its first test, a simulated clock model
-  with a handed count, where the count went as one over the noise and the hypothesis's was 4.4 to 6.0 times too small,
-  5.3 to 8.2 as an amount (NFC run 4, `plans/nfc-plan.md`). Two routes to a thing's K were tried before that: a thing's
-  parts, its faces summed, keep the binomial's bits (KMS, shot noise reproduced); a cavity's finesse is K, step and
-  reach tied by 1 + (2𝓕/π)² exactly (FPK), but the measured cavity was a wedge and the routes parted. Any data test
-  found reproduces the play's physics.
+  the place next to home is below the paint's threshold (R1876), and it comes out of the thing's situation; physical
+  space does not set K (R1958). That the threshold is the thing's own noise, K about 1.11/√σ for a noise told as a share
+  σ, was a hypothesis (R1945). It failed in its one test, a simulated clock model with a handed count, where the count
+  went as one over the noise and the hypothesis's was 4.4 to 6.0 times too small, 5.3 to 8.2 as an amount (NFC run 4,
+  `plans/nfc-plan.md`), and it is retired (30 Dec 2026, Tom). What held there is classical: a place's width against the
+  noise, the clock's border η = 4/q² (José et al. 1977), as Widrow (1956) has it for a quantizer. Two routes to a
+  thing's K were tried before that: a thing's parts, its faces summed, keep the binomial's bits (KMS, shot noise
+  reproduced); a cavity's finesse is K, step and reach tied by 1 + (2𝓕/π)² exactly (FPK), but the measured cavity was a
+  wedge and the routes parted. Any data test found reproduces the play's physics.
 - **Energy not at a point** (R1607): a reading inside the quasi-local debate of general relativity; no measurement
   separates its readings.
 - **How much of V is counted** (R1608): the read's ln V, the holographic bound's area, ordinary matter's volume, kept
