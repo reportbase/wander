@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A third glass</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the relation-space pages. The page carries no text: the account is that of Reads and Writes in
+   Physics, sections 8.1 and 8.4, and plans/physics-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --a: #2a5cff; --b: #ff3228; --turn: #8a94a3; --third: #1fa3b8; --knob: #dfe5ee;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --a: #5b86ff; --b: #ff5a50; --turn: #8a94a3; --third: #3cc3d8; --knob: #dfe5ee; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --a: #5b86ff; --b: #ff5a50; --turn: #8a94a3; --third: #3cc3d8; --knob: #dfe5ee; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#glass { touch-action: pan-y; cursor: grab; } #glass * { pointer-events: none; } #every { cursor: pointer; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A third glass</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes-physics.md" target="_blank" rel="noopener">Reads and Writes in Physics</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegT">The third glass</span><div class="seg" id="segT" role="group" aria-labelledby="lsegT"><button type="button" data-v="between">Between</button><button type="button" data-v="top">On top</button><button type="button" data-v="under">Underneath</button><button type="button" data-v="out">Taken away</button></div></div>
+    </div>
+    <div class="line">
+      <div class="ctl"><span id="lsegL">Light leaves a glass</span><div class="seg" id="segL" role="group" aria-labelledby="lsegL"><button type="button" data-v="along">Along its lines</button><button type="button" data-v="sifted">As it came</button></div></div>
+      <div class="ctl"><span id="lg">The glasses</span><div class="seg" role="group" aria-labelledby="lg"><button type="button" id="bTurn">Turn the third</button><button type="button" id="bAgain">Again</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="glass" viewBox="0 0 720 300" role="group" tabindex="0" aria-label="Dark glasses on a lit panel, each with lines across it that show which way it lets light through. Two large ones overlap, and a small third lies where they do. Each overlap is as bright as the light that gets through it, and at the right is the light through them all. Drag a glass to turn it, or use the left and right arrow keys for the third, with shift for the last."></svg></div>
+  <div class="figure"><svg id="ways" viewBox="0 0 720 240" role="img" aria-label="Two ways to how much light gets through, a step for each glass after the first. Above, by the turn: a protractor, and the cosine squared. Below, by how the lines stand: so much along and so much across, and the part the blue square is of the two. The bars are what gets through of the light that left the first glass, and the black line is what does. Green where a way is right, violet where not."></svg></div>
+  <div class="figure"><svg id="every" viewBox="0 0 720 322" role="group" aria-label="Every way to lay the third glass, across, by every way to lay the last, downward, each as bright as what gets through. A green dot where more gets through than without the third. Press one to set it so."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A THIRD GLASS (30 Dec 2026, Tom, asked whether to build the polarizer demo: "yes"; plans/physics-demos.md, section 3).
+  // Reads and Writes in Physics, sections 8.1 and 8.4: what gets through is a share, 1/(1 + s²) of the slope between.
+  //
+  // Dark glasses, each with a way its lines run, lie on a lit panel. Two with their lines across each other let nothing by. A
+  // third between them lets some through. Two ways to how much, at each glass after the first. By the turn: measure it with a
+  // protractor and square its cosine (Malus 1809). By how the lines stand: so much along and so much across, a and b, and the
+  // part a² is of a² + b², with no angle. What makes the third let light through is that light leaves a glass along its lines.
+  // Were it only sifted, let by or not and left as it was, no third glass could add any.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const one = (k, l) => l.includes(q.get(k)) ? q.get(k) : l[0], still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // a way a glass's lines run, held as a pair, so much to the right and so much up, turned over or not alike
+  const way = (p, u) => { const n = Math.hypot(p, u); if (!(n > 1e-9) || !isFinite(n)) return null; const k = u < 0 || (u === 0 && p < 0) ? -1 : 1; return [k * p / n, k * u / n]; };
+  const given = (k, d) => { const v = (q.get(k) || '').split(',').map(Number); return (v.length === 2 && way(v[0], v[1])) || way(...d); };
+  const state = { third: one('third', ['between', 'top', 'under', 'out']), light: one('light', ['along', 'sifted']), A: given('first', [1, 0]), C: given('mid', [1, 1]), B: given('last', [0, 1]), run: false };
+  const order = s => ({ between: ['A', 'C', 'B'], top: ['A', 'B', 'C'], under: ['C', 'A', 'B'], out: ['A', 'B'] })[s.third];
+
+  // the light itself, with neither way used: every way it could come, alike, carried through the glasses one after another
+  const SIFT = 720;
+  function through(s, list) {
+    if (!list.length) return 1; let sum = 0; const sift = s.light === 'sifted', N = sift ? SIFT : 8;
+    for (let i = 0; i < N; i++) { const w = Math.PI * (i + .5) / N; let x = Math.cos(w), y = Math.sin(w);
+      for (const k of list) { const [p, u] = s[k], along = x * p + y * u; if (sift) { if (along * along < .5) { x = y = 0; break; } } else { x = along * p; y = along * u; } }
+      sum += x * x + y * y; }
+    return sum / N;
+  }
+  // the two ways. Each has the share at every glass after the first
+  const byTurn = (m, n) => { let t = Math.abs(Math.atan2(m[1], m[0]) - Math.atan2(n[1], n[0])); if (t > Math.PI / 2) t = Math.PI - t; return { t, share: Math.cos(t) ** 2 }; };
+  const byLines = (m, n) => { const a = Math.abs(m[0] * n[0] + m[1] * n[1]), b = Math.abs(m[0] * n[1] - m[1] * n[0]); return { a, b, share: a * a / (a * a + b * b) }; };
+  const steps = (s, how) => { const l = order(s); return l.slice(1).map((k, i) => how(s[l[i]], s[k])); };
+  const told = (s, how) => steps(s, how).reduce((v, z) => v * z.share, .5);
+  const ok = (v, s) => Math.abs(v - through(s, order(s))) < .003;
+
+  // the glasses on the panel, light from under them. Shades go by how bright a screen shows so much light
+  const G = { A: [232, 150, 126], B: [424, 150, 126], C: [328, 150, 72] };
+  const shade = v => { const g = clamp(v, 0, 1) ** (1 / 2.2); return `rgb(${[255, 243, 205].map(c => Math.round(14 + (c - 14) * g)).join()})`; };
+  const lines = (k, clip) => { const [x, y, r] = G[k], [p, u] = state[k]; let s = ''; for (let j = -5; j <= 5; j++) { const o = j * r / 5.5, h = Math.sqrt(r * r - o * o) - 3; s += `<path d="M${f(x + u * o - p * h)},${f(y + p * o + u * h)}L${f(x + u * o + p * h)},${f(y + p * o - u * h)}"/>`; } return `<g stroke="#8b95a6" stroke-width="1.4" stroke-opacity=".75">${s}</g>`; };
+  function glass() {
+    const l = order(state); let s = '<defs>' + l.map(k => `<clipPath id="g${k}"><circle cx="${G[k][0]}" cy="${G[k][1]}" r="${G[k][2]}"/></clipPath>`).join('') + '</defs>';
+    s += `<rect x="0" y="0" width="720" height="300" rx="10" fill="${shade(1)}"/>`;
+    // every overlap has the light that gets through just those glasses, in their order
+    const sets = []; for (let m = 1; m < 1 << l.length; m++) sets.push(l.filter((_, i) => m >> i & 1)); sets.sort((a, b) => a.length - b.length);
+    for (const z of sets) { let r = `<rect x="0" y="0" width="720" height="300" fill="${shade(through(state, z))}"/>`; for (const k of z) r = `<g clip-path="url(#g${k})">${r}</g>`; s += r; }
+    for (const k of l) s += lines(k) + `<circle cx="${G[k][0]}" cy="${G[k][1]}" r="${G[k][2]}" fill="none" stroke="#5d6675" stroke-width="3"/>`;
+    // a knob at each end of the middle line, to turn it by
+    for (const k of l) { const [x, y, r] = G[k], [p, u] = state[k]; for (const e of [-1, 1]) s += `<circle cx="${f(x + e * p * r)}" cy="${f(y - e * u * r)}" r="9" fill="${css(k === 'C' ? 'third' : 'knob')}" stroke="#14181f" stroke-width="2"/>`; }
+    // the light that comes through them all, by itself
+    s += `<rect x="600" y="90" width="96" height="120" rx="8" fill="${shade(through(state, l))}" stroke="#5d6675" stroke-width="3"/>`;
+    $('glass').innerHTML = s;
+  }
+  // the two ways, each step drawn and then how much is let through of what left the first glass
+  const X0 = 330, PW = 372;
+  function ways() {
+    const T = steps(state, byTurn), L = steps(state, byLines), truth = 2 * through(state, order(state)); let s = '';
+    T.forEach((z, i) => { const x = 20 + i * 155, y = 92, R = 62, c = Math.cos(z.t), n = Math.sin(z.t);
+      s += `<path d="M${x},${y}V${y - R}A${R},${R} 0 0 1 ${x + R},${y}Z" fill="none" stroke="${css('muted')}" stroke-width="1.5"/>`; for (let j = 1; j < 9; j++) { const w = j * Math.PI / 18; s += `<path d="M${f(x + R * Math.cos(w))},${f(y - R * Math.sin(w))}L${f(x + (R - (j % 3 ? 5 : 9)) * Math.cos(w))},${f(y - (R - (j % 3 ? 5 : 9)) * Math.sin(w))}" stroke="${css('muted')}" stroke-width="1.5"/>`; }
+      if (z.t > .01) s += `<path d="M${x},${y}h34A34,34 0 0 0 ${f(x + 34 * c)},${f(y - 34 * n)}Z" fill="${css('turn')}" fill-opacity=".45"/>`;
+      s += `<path d="M${x + R + 6},${y}H${x}L${f(x + (R + 6) * c)},${f(y - (R + 6) * n)}" fill="none" stroke="${css('fg')}" stroke-width="3" stroke-linecap="round"/>`; });
+    // along and across, and the squares on them
+    L.forEach((z, i) => { const x = 20 + i * 155, y = 186, k = 52, a = z.a * k, b = z.b * k;
+      if (a > .3) s += `<rect x="${x}" y="${y}" width="${f(a)}" height="${f(a)}" fill="${css('a')}"/>`; if (b > .3) s += `<rect x="${f(x + a)}" y="${f(y - b)}" width="${f(b)}" height="${f(b)}" fill="${css('b')}"/>`;
+      s += `<path d="M${x},${y}H${f(x + a)}V${f(y - b)}Z" fill="${css('panel')}" stroke="${css('fg')}" stroke-width="3" stroke-linejoin="round"/>`; });
+    const bar = (y, z, how) => { const v = 2 * told(state, how), col = css(ok(v / 2, state) ? 'over' : 'off'); let o = `<rect x="${X0}" y="${y}" width="${PW}" height="44" fill="none" stroke="${css('muted')}" stroke-width="1.5"/>`; if (z.length > 1) o += `<rect x="${X0}" y="${y}" width="${f(z[0].share * PW)}" height="44" fill="${col}" fill-opacity=".16"/><path d="M${f(X0 + z[0].share * PW)},${y}v44" stroke="${col}" stroke-width="2" stroke-dasharray="5 4"/>`; return o + `<rect x="${X0}" y="${y}" width="${f(v * PW)}" height="44" fill="${col}" fill-opacity=".45" stroke="${col}" stroke-width="3"/>`; };
+    s += bar(42, T, byTurn) + bar(156, L, byLines);
+    for (let j = 0; j <= 8; j++) s += `<path d="M${X0 + j * PW / 8},116v${j % 4 ? 8 : 14}" stroke="${css('muted')}" stroke-width="1.5"/>`; s += `<path d="M${X0},116H${X0 + PW}" stroke="${css('muted')}" stroke-width="1.5"/>`;
+    s += `<path d="M${f(X0 + truth * PW)},28V212" stroke="${css('fg')}" stroke-width="5"/>`;
+    $('ways').innerHTML = s;
+  }
+  // every way to lay the third across, by every way to lay the last down, both told from the first
+  const C = 24, R = 13, turned = (m, j) => { const t = j * Math.PI / 24, c = Math.cos(t), n = Math.sin(t); return way(m[0] * c - m[1] * n, m[0] * n + m[1] * c) || m; };
+  const cell = (r, c) => ({ ...state, C: turned(state.A, c), B: turned(state.A, r) });
+  const more = s => { const w = order(s).filter(k => k !== 'C'); return through(s, order(s)) > through(s, w) + .003; };
+  const near = (m, n) => byLines(m, n).b < .066;
+  const mark = (x, y, [p, u], col) => `<circle cx="${x}" cy="${y}" r="9" fill="none" stroke="${css('muted')}" stroke-width="1.5"/><path d="M${f(x - 9 * p)},${f(y + 9 * u)}L${f(x + 9 * p)},${f(y - 9 * u)}" stroke="${css(col)}" stroke-width="3"/>`;
+  function every() {
+    let s = ''; for (let r = 0; r < R; r++) { for (let c = 0; c < C; c++) { const z = cell(r, c), x = 40 + c * 28, y = 8 + r * 22, me = near(z.B, state.B) && (state.third === 'out' || near(z.C, state.C));
+      s += `<rect x="${x}" y="${y}" width="26" height="20" rx="3" fill="${shade(2 * through(z, order(z)))}" stroke="${css('muted')}" stroke-width=".7"/>`; if (state.third !== 'out' && more(z)) s += `<circle cx="${x + 13}" cy="${y + 10}" r="4.5" fill="#0b9a5b" stroke="#fff" stroke-width="1.5"/>`; if (me) s += `<rect x="${x}" y="${y}" width="26" height="20" rx="3" fill="none" stroke="${css('third')}" stroke-width="4"/>`; }
+      if (r % 3 === 0) s += mark(18, 18 + r * 22, turned(state.A, r), 'fg'); }
+    for (let c = 0; c < C; c += 3) s += mark(53 + c * 28, 308, turned(state.A, c), 'third');
+    $('every').innerHTML = s;
+  }
+  function draw(all = true) {
+    glass(); ways(); if (all || state.run) every();
+    for (const [id, v] of [['segT', state.third], ['segL', state.light]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v);
+    $('bTurn').textContent = state.run ? 'Hold it' : 'Turn the third'; $('bTurn').disabled = state.third === 'out';
+  }
+  let raf = 0, was = 0; const halt = () => { state.run = false; cancelAnimationFrame(raf); };
+  // a small turn, as a pair: t is half its slope
+  const nudge = (k, t) => { const [p, u] = state[k], c = 1 - t * t, n = 2 * t; state[k] = way(p * c - u * n, p * n + u * c); };
+  function step(now) { if (!state.run) return; nudge('C', Math.min(60, now - was) / 5000); was = now; draw(false); raf = requestAnimationFrame(step); }
+  const press = (id, g) => $(id).addEventListener('click', v => { const b = v.target.closest('button'); if (b) { g(b.dataset.v); draw(); } });
+  press('segT', v => { state.third = v; if (v === 'out') halt(); }); press('segL', v => { state.light = v; });
+  $('bTurn').addEventListener('click', () => { if (state.run) halt(); else if (still) nudge('C', .1); else { state.run = true; was = performance.now(); raf = requestAnimationFrame(step); } draw(); });
+  $('bAgain').addEventListener('click', () => { halt(); state.A = way(1, 0); state.C = way(1, 1); state.B = way(0, 1); state.third = 'between'; state.light = 'along'; draw(); });
+  // turned by the pointer, whose place from the glass's middle is itself a pair; it settles on level, upright and half way
+  const settle = ([p, u]) => Math.abs(u) < .05 ? [1, 0] : Math.abs(p) < .05 ? [0, 1] : Math.abs(Math.abs(p) - Math.abs(u)) < .05 ? way(Math.sign(p), 1) : [p, u];
+  const el = $('glass'), pos = (e, v) => { const r = $(e).getBoundingClientRect(); return [(v.clientX - r.left) / r.width * 720, (v.clientY - r.top) / r.width * 720]; }; let held = null;
+  const from = (k, x, y) => way(x - G[k][0], G[k][1] - y);
+  el.addEventListener('pointerdown', v => { const [x, y] = pos('glass', v); let best = null, d = 26;
+    for (const k of order(state)) for (const e of [-1, 1]) { const w = Math.hypot(x - G[k][0] - e * state[k][0] * G[k][2], y - G[k][1] + e * state[k][1] * G[k][2]); if (w < d) { d = w; best = k; } }
+    if (!best) for (const k of order(state)) { const w = Math.hypot(x - G[k][0], y - G[k][1]); if (w < G[k][2] && (!best || k === 'C' || (best !== 'C' && w < Math.hypot(x - G[best][0], y - G[best][1])))) best = k; }
+    const z = best && from(best, x, y); if (!z) return; halt(); const [p, u] = state[best];
+    // what turns the pointer's way into the glass's
+    held = { k: best, c: z[0] * p + z[1] * u, n: z[0] * u - z[1] * p }; try { el.setPointerCapture(v.pointerId); } catch (_) { } draw(); });
+  el.addEventListener('pointermove', v => { if (!held) return; const z = from(held.k, ...pos('glass', v)); if (z) { state[held.k] = settle(way(z[0] * held.c - z[1] * held.n, z[0] * held.n + z[1] * held.c)); draw(); } });
+  for (const e of ['pointerup', 'pointercancel']) el.addEventListener(e, () => { held = null; });
+  el.addEventListener('touchstart', v => { if (held) v.preventDefault(); }, { passive: false });
+  el.addEventListener('keydown', v => { const d = { ArrowLeft: 1, ArrowRight: -1 }[v.key]; if (d) { v.preventDefault(); halt(); nudge(v.shiftKey || state.third === 'out' ? 'B' : 'C', d * .0437); draw(); } });
+  $('every').addEventListener('click', v => { const [x, y] = pos('every', v), z = cell(clamp(Math.floor((y - 7) / 22), 0, R - 1), clamp(Math.floor((x - 39) / 28), 0, C - 1)); halt(); state.B = z.B; if (state.third !== 'out') state.C = z.C; draw(); });
+  window.__glass = { state, order, through, byTurn, byLines, told, ok, cell, more, way, R, C };
+  if (q.get('play') === '1' && state.third !== 'out') $('bTurn').click();
+  draw();
+})();
+</script>
+</body>
+</html>
