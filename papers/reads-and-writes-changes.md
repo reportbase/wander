@@ -3198,6 +3198,10 @@ one home with the things swapped said as not sorting cleanly. Rule lines on synt
 pair; C1.13's sentence is mended; §10's ring is one write's, laid on one read, and each read a vantage does, with its
 write, is one of them. "A read–write pair" where "pair" could mean a and b. The pull stays open.*
 
+*30 December 2026: R1973 ruled (Tom: "rule and record"). The papers repackage the continuous and the discrete: read and
+write name where they meet, and what they add is how they meet, worked out as a geometry from classical pieces, the
+assembly their own; they explain how the two meet, not what either is. Said in "For the reader", "What it is".*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
