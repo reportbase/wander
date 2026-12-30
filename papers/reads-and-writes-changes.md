@@ -3066,6 +3066,16 @@ cases. C2.52's rulings gain R1904 and C4.47's R1871. The R1940 and R1945 rule li
 R1969 entry "its words" is the fisheye's, marked as reworded, and the plan's results line notes its comparator changed
 from the clock's count to half of q. No ruling is made.*
 
+*30 December 2026: R1968's sort, first part (Tom: "yes", to fixing the twelve errors first). Twelve sentences gave the
+read what the rulings give the write or physical space, and now give it there: K and where its places lie belong to the
+write (§2, "The stage is what is configured"; R1955); the nexus is special only from the home it comes with (§6); the
+map gives something to calibrate a write's capacity against (§2; R1965); the arc's square root is the dual vantage's
+(§7); ratios are handed over and their sum, not the read's, tends to the Cauchy (§5; R1964); the write's test is b ≥ a
+(§15; R1957); a write lays K places on the read over the cubic swing (§2), a write keeps the place the handover lays
+(§1), a write's places are laid at once (§3, twice), and writing on the read takes 42 bits (§5). In the physics paper
+the single vantage, not the read, computes (§10), and the geared slot filter keeps one of K slots, its writes cut to K
+(§9.4). The world-of-cycles hypothesis keeps "a write is what it leaves" (R1966). No ruling is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
