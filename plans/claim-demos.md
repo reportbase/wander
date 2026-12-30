@@ -96,6 +96,7 @@ concepts of the papers."):
 | A median and no mean (§2, "There is no mean", C2.6; §6, C6.4, R1605) | `spinner.html` | yes: the wall cut, and there is an average. How far out, it says where the cut was |
 | Ratios of one kind related one after another go to the Cauchy, whatever the kind (§5, C5.81) | `push-by-push.html` | yes: a table with catches; a straight track |
 | Parallax: two reads from the ends of a walk give a distance, best with the walk twice as long as it (§9, C9.2, R1426, R1595) | `tree-sights.html` | yes: the second look from the same spot; the paces not counted; the places close or far apart |
+| There is something to read at every doubling, and all of them together take about 4.5 times the middle one's share (§8, C8.4, R1289) | `shelf-every-size.html` | yes: the room shared alike; the room given to the nearest five |
 | A shape is a chain of pivots, kept as each link against the last (§9, C9.4, R1387, R1390) | `round-a-shape.html` | yes: a third corner left out; the turns alone; one corner misread |
 | The thumb's value goes in by one multiplication and comes out by one division, clean only where one value is given to both (§1, C4.60, R1963) | `enlarged.html` | yes: a value for each; a thing known to be round puts it right |
 | An amount needs a unit carried in, and one bridge puts every length right (§9, "The zero: a unit carried in", C9.6; §6, R1613, R1766, R1768) | `coin-photo.html` | yes: no coin, and a size declared; the coin held nearer the camera |
@@ -1827,3 +1828,39 @@ first cups in all with one to a side, and 6.0 with two by half the step, as the 
 and followed, dragged with one cup and lost, a touch, the keys, the last figure, every button, reduced motion, light and
 dark, and windows of 320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run, nor a real
 phone.
+
+## 71. A shelf for every size (`shelf-every-size.html`)
+
+30 December. Tom: "build the next demo". The passage is §8's "Something to read in every doubling" (C8.4; TWK runs 4 and
+5).
+
+**What it shows.** Things are kept in a cupboard along a wall, a shelf for each size, each size twice the one before.
+The size in the middle has the widest shelf, and the others have room by the read's density at so many thumbs, the
+middle size being the thumb: 0.8 of it one size away, 0.47 two away, and about half the last at each size after. No size
+is left out. With forty sizes the cupboard stops at 4.53 of the widest shelf, short of a post that stands at five, and
+more sizes would not bring it nearer. With sixteen set evenly about the middle it is at 4.51 already. Drag the shelves
+to have another size in the middle: the cupboard is as long as it was, away from the ends of the list.
+
+**What is taken away, first.** The falling off. With the room shared alike five sizes fill the wall, and every size more
+needs as much again, without end.
+
+**What is taken away, second.** The far sizes. With the room given to the nearest five the cupboard does end, at the
+post, and the other thirty-five things are on the floor. Shared alike keeps every size and has no end; the nearest five
+end and do not keep every size. As the read is dense has both.
+
+**Every case at once.** Each of the forty sizes in the middle in turn, with the shelves laid one on another. The top is
+level but for the last few at either end of the list, where there are no more sizes to one side. Beside it, the
+cupboard's length for one to forty sizes under all three ways, and the room of each size by halvings.
+
+**What it does not show.** That a read gives out room, or adds anything up: the sharing out is the cupboard's, put in,
+and the total is physical space's to take. That only this sharing comes to an end: any that falls off fast enough does,
+and which it is comes from the read and not from the cupboard. That 4.53 is one number of the read's own: it is π/ln 2,
+the ln 2 from taking sizes by doublings, and by tens it would be another. That a far size is shown well: its shelf is
+there, and soon too thin to see. The things' sizes are amounts and round ones; only how each stands to the middle one is
+used.
+
+**Checked.** In the page's own code: the whole is 1, 2.6, 3.54, 4.158, 4.509 and 4.5324 of the widest shelf for 1, 3, 5,
+8, 16 and 40 sizes set evenly about the middle, against π/ln 2 = 4.53236. With any size from 16 mm to 17 km in the
+middle, of the forty, whole or between two, it stays from 4.5285 to 4.5324, and it is never more. The shelves dragged by
+mouse, one pressed, a touch, the keys, the last figure, every button, reduced motion, light and dark, and windows of
+320, 390, 700 and 920, with no errors and nothing off the side. `npm test` was not run, nor a real phone.

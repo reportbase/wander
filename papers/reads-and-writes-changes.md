@@ -3019,6 +3019,9 @@ with claim C5.97 (Tom, asked whether to add the result there: "yes, add it to se
 from `plans/two-kept.md`: cheaper for a thing that moves, a third as fast for one that holds still, and outside the first
 page's third clause. No ruling, premise or number is changed.
 
+*30 December 2026: `shelf-every-size.html` for §8's "Something to read in every doubling", C8.4 (Tom: "build the next
+demo"). The passage names the page. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

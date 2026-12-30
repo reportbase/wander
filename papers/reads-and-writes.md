@@ -4989,9 +4989,10 @@ more bits there and err 1.83 times as much.
 **Something to read in every doubling.** The density at 2^k thumbs is sech(k ln 2): there is something to read at every
 scale (R1957), a decimal digit per 3⅓ doublings. With each doubling given its share, all of them together, without end
 either way, cost about 4.5 times what the middle one does as measured on the walk, against π/ln 2 ≈ 4.53 (TWK runs 4 and
-5). As a control, the read is a dial: s = sinh ζ, the corner at ζ = 0.881, a turn of the dial a scale (`dial.js`, in the
-calendar's repository; Shepard 1964 for a scale that never ends). A record at the size of what it records is a map at
-full scale (Carroll 1893, Borges 1946); a circle that cycles is N known (R1289; PYT, BLD).
+5). *A shelf for every size* (`shelf-every-size.html`) shows it. As a control, the read is a dial: s = sinh ζ, the
+corner at ζ = 0.881, a turn of the dial a scale (`dial.js`, in the calendar's repository; Shepard 1964 for a scale that
+never ends). A record at the size of what it records is a map at full scale (Carroll 1893, Borges 1946); a circle that
+cycles is N known (R1289; PYT, BLD).
 
 **Density and paint.** The density is the read's; the **paint** is what arrives, coloured light, a count, a state
 (R1560). No colour carries distance: the *of* is the paint, the *per* the read (Gibson 1979 for the hand's case). The
@@ -8217,11 +8218,12 @@ capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-c
 `two-heaters.html` for §4; `join.html`, `sieve.html`, `reels.html`, `which-way-round.html` and `train-stops.html`,
 `two-trains.html`, `push-by-push.html`, `bakers-fold.html`, `how-heavy.html`, `same-tap.html` and `ball-under-cups.html`
 for §5; `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a;
-`wedges-round.html` for §6a; `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`,
-`arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html` for §10; `there-and-back.html`,
-`tune-by-order.html`, `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`,
-`breaks-in-half.html`, `folded-card.html`, `sticky-compass.html`, `on-a-hilltop.html`, `leaf-stream.html`,
-`marble-elastic.html`, `sand-ripples.html`, `leaning-stack.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
+`wedges-round.html` for §6a; `shelf-every-size.html` for §8; `tree-sights.html`, `round-a-shape.html` and
+`coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html`
+for §10; `there-and-back.html`, `tune-by-order.html`, `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for
+§11; `running-guess.html`, `breaks-in-half.html`, `folded-card.html`, `sticky-compass.html`, `on-a-hilltop.html`,
+`leaf-stream.html`, `marble-elastic.html`, `sand-ripples.html`, `leaning-stack.html` and `in-step.html` for §15a;
+`two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

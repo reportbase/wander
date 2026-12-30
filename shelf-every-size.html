@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A shelf for every size</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the other relation-space pages. The page carries no text: the account is the paper's, section 8, "Something to read in every doubling",
+   and plans/claim-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --wood: #e9d8bd; --wood2: #dcc7a5;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --wood: #453827; --wood2: #57462f; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --wood: #453827; --wood2: #57462f; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#cup { touch-action: pan-y; cursor: grab; } #every { cursor: pointer; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .duo { grid-template-columns: minmax(0, 1fr); gap: 12px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A shelf for every size</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes.md" target="_blank" rel="noopener">Reads and Writes</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegR">The room is shared</span><div class="seg" id="segR" role="group" aria-labelledby="lsegR"><button type="button" data-v="read">As a read is dense</button><button type="button" data-v="alike">Alike</button><button type="button" data-v="near">To the nearest five</button></div></div>
+      <div class="ctl"><span id="lsegN">Sizes, each twice the last</span><div class="seg" id="segN" role="group" aria-labelledby="lsegN"><button type="button" data-v="8">8</button><button type="button" data-v="16">16</button><button type="button" data-v="40">40</button></div></div>
+      <div class="ctl"><span id="lsegM">In the middle</span><div class="seg" id="segM" role="group" aria-labelledby="lsegM"><button type="button" data-v="3">A pea</button><button type="button" data-v="9">A stool</button><button type="button" data-v="13">A house</button></div></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="cup" viewBox="0 0 720 250" role="group" tabindex="0" aria-label="A cupboard along a wall with a shelf for each size of thing, small ones at the left, each size twice the one before. The dark post is where the room ends: shelves past it are violet. Things with no shelf lie on the floor, violet too. Drag the shelves, press one, or use the arrow keys, to have another size in the middle."></svg></div>
+  <div class="duo">
+  <div class="figure"><svg id="grow" viewBox="0 0 360 280" role="img" aria-label="How much room the cupboard takes as sizes are added on both sides of the middle one, from one to forty. The heavy line is the sharing in use, the dark level line is where the room ends."></svg></div>
+  <div class="figure"><svg id="share" viewBox="0 0 360 280" role="img" aria-label="How much room each size has, by halvings downward, for the sizes from the smallest to the largest. The ones with none are violet, at the foot."></svg></div>
+  </div>
+  <div class="figure"><svg id="every" viewBox="0 0 720 300" role="img" aria-label="Every size in the middle in turn, from the smallest of forty at the left to the largest at the right, and upward the shelves laid one on another. The dark level line is where the room ends. Press to have that size in the middle."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // A SHELF FOR EVERY SIZE (30 Dec 2026, Tom: "build the next demo"; plans/claim-demos.md, section 71).
+  // The paper's section 8, "Something to read in every doubling" (C8.4, R1289); TWK runs 4 and 5.
+  //
+  // At 2^k thumbs a read's density, by the doubling, is sech(k ln 2), 2/(2^k + 2^-k) of what it is at one thumb. Give each
+  // size of thing, twice the one before, room by that, the size in the middle being the thumb. Every size has some, and
+  // all of them together, without end either way, take pi/ln 2, about 4.53, times the middle one's. Shared alike there is
+  // room for all only in a cupboard without end; given to the nearest few it ends, and the rest have none.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches || q.get('go') === '0', ROOM = 5, U = 130, LEFT = 20;
+  // which sizes there are, by how many: 2^k mm, from 1 mm to 13 cm, to 33 m, or from a sixty-fourth of a mm to 8,600 km
+  const SPAN = { 8: [2, 9], 16: [0, 15], 40: [-6, 33] };
+  const state = { rule: ['alike', 'near'].includes(q.get('shared')) ? q.get('shared') : 'read', n: SPAN[q.get('sizes')] ? +q.get('sizes') : 40, c: q.has('middle') && isFinite(+q.get('middle')) ? +q.get('middle') : 9 };
+  const RULES = { read: d => 2 / (2 ** d + 2 ** -d), alike: () => 1, near: d => Math.abs(d) <= 2.5 ? 1 : 0 };
+  const mid = (c, rule) => rule === 'near' ? Math.round(c) : c, room = (k, c, rule = state.rule) => RULES[rule](k - mid(c, rule));
+  const shelves = (c = state.c, rule = state.rule, n = state.n) => { const [a, b] = SPAN[n], o = []; let x = 0; for (let k = a; k <= b; k++) { const w = room(k, c, rule); o.push({ k, x, w }); x += w; } o.all = x; return o; };
+  const total = (n, rule) => { let t = RULES[rule](0); for (let i = 1; i < n; i++) t += RULES[rule](Math.ceil(i / 2) * (i % 2 ? 1 : -1)); return t; };
+  const hold = c => clamp(c, ...SPAN[state.n]);
+
+  // the things, in a square of 100, standing on its foot
+  const line = 'fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"', solid = 'fill="currentColor"';
+  const ICON = [
+    `<circle cx="50" cy="78" r="22" ${solid}/>`, `<ellipse cx="50" cy="78" rx="40" ry="20" ${solid}/>`, `<circle cx="50" cy="62" r="28" ${line} style="stroke-width:16"/>`, `<circle cx="50" cy="58" r="40" ${solid}/>`,
+    `<circle cx="50" cy="54" r="42" ${line}/><circle cx="37" cy="54" r="7" ${solid}/><circle cx="63" cy="54" r="7" ${solid}/>`, `<path d="M28,14H72L96,55L72,96H28L4,55Z" ${line}/><circle cx="50" cy="55" r="18" ${line}/>`,
+    `<path d="M16,30H70V72Q70,94 50,94H36Q16,94 16,72ZM70,42H80Q92,42 92,54T80,68H70" ${line}/>`, `<path d="M20,10H80V94H20ZM34,10V94M46,30H68" ${line}/>`,
+    `<circle cx="50" cy="52" r="42" ${line}/><path d="M8,52H92M50,10Q22,52 50,94Q78,52 50,10" ${line}/>`, `<path d="M14,30H86M24,30L14,96M76,30L86,96M20,66H80" ${line}/>`,
+    `<path d="M4,36H96M14,36V96M86,36V96" ${line}/>`, `<path d="M24,6H76V96H24ZM62,52V54" ${line}/>`, `<path d="M4,78V58L22,54L34,34H66L80,54L96,58V78Z" ${line}/><circle cx="26" cy="82" r="11" ${solid}/><circle cx="74" cy="82" r="11" ${solid}/>`,
+    `<path d="M4,48L50,10L96,48M16,42V96H84V42M42,96V66H58V96" ${line}/>`, `<path d="M50,96V60M50,6L80,40H66L88,68H12L34,40H20Z" ${line}/>`, `<path d="M34,96L40,30H60L66,96ZM34,30H66M40,30V16L50,4L60,16V30" ${line}/>`];
+  const HILL = `<path d="M2,96L36,30L54,62L68,42L98,96Z" ${line}/>`, LAND = `<path d="M10,60Q14,24 44,30Q60,8 78,28Q100,44 84,66Q80,92 50,82Q18,94 10,60Z" ${line}/>`, MOON = `<circle cx="50" cy="52" r="42" ${line}/><circle cx="36" cy="40" r="9" ${line}/><circle cx="62" cy="62" r="13" ${line}/>`, DUST = `<circle cx="50" cy="86" r="12" ${solid}/>`;
+  const thing = (k, x, foot, s, col) => `<g transform="translate(${f(x - s / 2)} ${f(foot - s)}) scale(${(s / 100).toFixed(3)})" style="color:${css(col)}">${k < 0 ? DUST : k < 16 ? ICON[k] : k < 24 ? HILL : k < 31 ? LAND : MOON}</g>`;
+
+  function cup() {
+    const L = shelves(), top = 28, foot = 176, end = LEFT + ROOM * U; let t = '', none = []; const near = Math.round(state.c);
+    for (const s of L) { if (!s.w) { none.push(s.k); continue; } const x = LEFT + s.x * U, w = s.w * U; if (x > 740) continue; const out = x + w > end + 1; t += `<rect x="${f(x)}" y="${top}" width="${f(w)}" height="${foot - top}" fill="${css(out ? 'off' : s.k % 2 ? 'wood' : 'wood2')}"${out ? ' fill-opacity=".45"' : ''}/>`; const z = Math.min(w * .74, 96); if (z > 1.6) t += thing(s.k, x + w / 2, foot - 8, z, 'fg'); if (s.k === near) t += `<path d="M${f(x)},${top - 9}H${f(x + w)}" stroke="${css('over')}" stroke-width="6"/>`; }
+    const R = Math.min(740, LEFT + L.all * U); t += `<path d="M${LEFT},${top}H${f(R)}V${foot}H${LEFT}Z" fill="none" stroke="${css('fg')}" stroke-width="4" stroke-linejoin="round"/><path d="M4,212H716" stroke="${css('faint')}" stroke-width="3"/><rect x="${end + 4}" y="8" width="8" height="204" fill="${css('fg')}"/>`;
+    none.forEach((k, i) => { t += thing(k, LEFT + 10 + (i + .5) * (640 / Math.max(none.length, 14)), 211, Math.min(26, 600 / Math.max(none.length, 14)), 'off'); }); $('cup').innerHTML = t;
+  }
+  const GY = v => 262 - v * 40, GX = n => 16 + (n - 1) * 8.4, SUMS = {}; for (const r in RULES) SUMS[r] = Array.from({ length: 40 }, (_, i) => total(i + 1, r));
+  function grow() { let t = ''; for (const r of ['alike', 'near', 'read'].sort((a, b) => (a === state.rule) - (b === state.rule))) { const on = r === state.rule; t += `<path d="${SUMS[r].map((v, i) => (i ? 'L' : 'M') + f(GX(i + 1)) + ',' + f(GY(v))).join('')}" fill="none" stroke="${css(on ? (r === 'read' ? 'over' : 'off') : 'faint')}" stroke-width="${on ? 5 : 3.5}" stroke-linejoin="round"/>`; } const v = SUMS[state.rule][state.n - 1]; t += `<path d="M10,${f(GY(ROOM))}H350" stroke="${css('fg')}" stroke-width="3"/>`; if (GY(v) > 4) t += `<circle cx="${f(GX(state.n))}" cy="${f(GY(v))}" r="7" fill="${css(state.rule === 'read' ? 'over' : 'off')}"/>`; else t += `<path d="M${f(GX(state.n) - 7)},16l7,-12l7,12z" fill="${css('off')}"/>`; $('grow').innerHTML = t; }
+  function share() { const [a, b] = SPAN[state.n], dx = 332 / (b - a + 1); let t = ''; for (let h = 0; h <= 30; h += 5) t += `<path d="M12,${16 + h * 8}H348" stroke="${css('faint')}" stroke-width="1.2"/>`; for (let k = a; k <= b; k++) { const w = room(k, state.c), y = w ? 16 - Math.log2(w) * 8 : 268, x = 14 + (k - a + .5) * dx, r = Math.min(6, dx * .42); if (w) t += `<path d="M${f(x)},${f(y)}V268" stroke="${css('over')}" stroke-width="${f(dx * .5)}" opacity=".3"/>`; t += `<circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}" fill="${css(w ? 'over' : 'off')}"/>`; } $('share').innerHTML = t; }
+  // every size in the middle in turn, of forty
+  const [LO, HI] = SPAN[40], EX = c => 14 + (c - LO) / (HI - LO) * 692, EY = v => 282 - v * 48;
+  function every() {
+    const cs = Array.from({ length: 235 }, (_, i) => LO + (HI - LO) * i / 234), S = cs.map(c => shelves(c, state.rule, 40)); let t = '';
+    for (let i = 0; i < 40; i++) { let up = '', back = ''; S.forEach((L, j) => { const x = f(EX(cs[j])); up += (j ? 'L' : 'M') + x + ',' + f(Math.max(-20, EY(L[i].x + L[i].w))); back = 'L' + x + ',' + f(Math.max(-20, EY(L[i].x))) + back; }); t += `<path d="${up}${back}Z" fill="${css(i % 2 ? 'wood' : 'wood2')}" stroke="${css('panel')}" stroke-width=".7"/>`; }
+    if (state.rule === 'alike') t += `<rect x="14" y="0" width="692" height="${f(EY(ROOM))}" fill="${css('off')}" opacity=".5"/>`; t += `<path d="M8,${f(EY(ROOM))}H712" stroke="${css('fg')}" stroke-width="3"/>`; if (state.rule === 'near') t += `<path d="M14,${f(EY(0) + 8)}H706" stroke="${css('off')}" stroke-width="7"/>`; back_ = t; mark();
+  }
+  let back_ = ''; const mark = () => { $('every').innerHTML = back_ + `<path d="M${f(EX(state.c))},12V282" stroke="${css('over')}" stroke-width="4"/>`; };
+  function buttons() { for (const [id, v] of [['segR', state.rule], ['segN', String(state.n)], ['segM', String(state.c)]]) for (const b of $(id).children) b.setAttribute('aria-pressed', b.dataset.v === v); }
+  const draw = () => { cup(); share(); mark(); buttons(); };
+  let raf = 0; function to(c) { cancelAnimationFrame(raf); c = hold(c); if (calm) { state.c = c; draw(); return; } const from = state.c, t0 = performance.now(); const go = t => { const u = clamp((t - t0) / 650, 0, 1); state.c = u < 1 ? from + (c - from) * u * u * (3 - 2 * u) : c; draw(); if (u < 1) raf = requestAnimationFrame(go); }; raf = requestAnimationFrame(go); }
+  $('segR').addEventListener('click', v => { const b = v.target.closest('button'); if (b) { state.rule = b.dataset.v; every(); grow(); draw(); } });
+  $('segN').addEventListener('click', v => { const b = v.target.closest('button'); if (b) { cancelAnimationFrame(raf); state.n = +b.dataset.v; state.c = hold(state.c); grow(); draw(); } });
+  $('segM').addEventListener('click', v => { const b = v.target.closest('button'); if (b) { if (+b.dataset.v > SPAN[state.n][1]) { state.n = 16; grow(); } to(+b.dataset.v); } });
+  const el = $('cup'), X = v => { const r = el.getBoundingClientRect(); return (v.clientX - r.left) / r.width * 720; }; let grab = null;
+  el.addEventListener('pointerdown', v => { cancelAnimationFrame(raf); grab = { x: X(v), c: state.c, far: 0 }; try { el.setPointerCapture(v.pointerId); } catch (_) { } });
+  el.addEventListener('pointermove', v => { if (!grab) return; const d = X(v) - grab.x; grab.far = Math.max(grab.far, Math.abs(d)); if (grab.far > 5) { state.c = hold(grab.c - d / U); draw(); } });
+  el.addEventListener('pointerup', v => { if (!grab) return; const g = grab; grab = null; if (g.far > 5) return; const x = (g.x - LEFT) / U, s = shelves().find(s => s.w && x >= s.x && x < s.x + s.w); if (s) to(s.k); }); el.addEventListener('pointercancel', () => { grab = null; });
+  el.addEventListener('keydown', v => { const d = { ArrowRight: 1, ArrowUp: 1, ArrowLeft: -1, ArrowDown: -1 }[v.key]; if (d) { v.preventDefault(); to(Math.round(state.c) + d); } });
+  $('every').addEventListener('click', v => { const r = $('every').getBoundingClientRect(), c = Math.round(LO + ((v.clientX - r.left) / r.width * 720 - 14) / 692 * (HI - LO)); if (c < SPAN[state.n][0] || c > SPAN[state.n][1]) { state.n = 40; grow(); } to(c); });
+  state.c = hold(state.c); window.__shelf = { state, shelves, room, total, SPAN, ROOM };
+  every(); grow(); draw();
+})();
+</script>
+</body>
+</html>
