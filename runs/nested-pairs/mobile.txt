@@ -1,0 +1,6 @@
+2 members: 1 ways, 1 places each; shares back 20 of 20; by the middles 0; one place wrong 0; all alike, by the middles 1 of 1 ways
+3 members: 3 ways, 2 places each; shares back 60 of 60; by the middles 0; one place wrong 0; all alike, by the middles 0 of 3 ways
+4 members: 15 ways, 3 places each; shares back 300 of 300; by the middles 0; one place wrong 0; all alike, by the middles 3 of 15 ways
+5 members: 105 ways, 4 places each; shares back 2100 of 2100; by the middles 0; one place wrong 0; all alike, by the middles 0 of 105 ways
+6 members: 945 ways, 5 places each; shares back 4725 of 4725; by the middles 0; one place wrong 0; all alike, by the middles 0 of 945 ways
+the outer place with the pairs 7 and 5 shared out two ways inside: 5/12 5/12

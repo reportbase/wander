@@ -1799,14 +1799,15 @@ relations of two: a to b, c to d, and the one package to the other. Nothing is l
 comes back, and the outer ratio is the same whatever the inner ones are. A package need not point anywhere to be a
 member. It has only to be full or empty relative to the other, which is all a member is. So n members, packaged down to
 pairs, always make n − 1 relations of two, one for the circle and two for the sphere, and every relation space is one
-kind of thing, a relation of two, nested. Which packaging was written no kept reads tell: it names the directions and
-moves nothing, so it is in the key kept with them (R1784, R1807). Relation space makes no choice in this. No member is
-preferred, and b and c are still members inside a package, so *the members inside always count*: a against the package
-of b and c has its middle at 1.73, each of the three is the greatest a third of the time, and joined whole they are the
-round sphere however they were packaged. Whole against whole narrows about the nexus as the packages grow, half of all
-ratios from 0.58 to 1.73 for two against two and from 0.92 to 1.09 for sixty-four against sixty-four; large things told
-so look settled against each other, which is averaging. So packaging adds; reads taken one inside another multiply, and
-there the primes split them (§15b, R1795).
+kind of thing, a relation of two, nested. *A hanging mobile* (`hanging-mobile.html`) shows it: four things on three
+rods, hung in any of the 15 ways, and each one's share had back from where the rods hang level. Which packaging was
+written no kept reads tell: it names the directions and moves nothing, so it is in the key kept with them (R1784,
+R1807). Relation space makes no choice in this. No member is preferred, and b and c are still members inside a package,
+so *the members inside always count*: a against the package of b and c has its middle at 1.73, each of the three is the
+greatest a third of the time, and joined whole they are the round sphere however they were packaged. Whole against whole
+narrows about the nexus as the packages grow, half of all ratios from 0.58 to 1.73 for two against two and from 0.92 to
+1.09 for sixty-four against sixty-four; large things told so look settled against each other, which is averaging. So
+packaging adds; reads taken one inside another multiply, and there the primes split them (§15b, R1795).
 
 *A package that counts as one* is made so from outside relation space. The thumb between packages is then 1, whole
 stands to whole as a stands to b, and the Cauchy is the same at every level, without end. But a is now the greatest 53%
@@ -8223,16 +8224,17 @@ assessments plainly, and they change with the evidence (R1203). What has changed
 Pages that show what the paper says, with no text of their own: *A relation space* (`relation-space.html`), *K, the
 capacity to read* (`k-capacity.html`) and *K on a straight relation space* (`k-chord.html`), for §1 to §3 and §6;
 `apex.html` and `enlarged.html` for §1, `members.html`, `round-three.html`, `spinner.html`, `nexus-home.html`,
-`up-and-down.html`, `fence-corner.html` and `places-for-three.html` for §2; `compare.html` and `tipping.html` for §4 and
-§5a; `two-heaters.html` for §4; `join.html`, `sieve.html`, `reels.html`, `which-way-round.html` and `train-stops.html`,
-`two-trains.html`, `push-by-push.html`, `bakers-fold.html`, `how-heavy.html`, `same-tap.html`, `ball-under-cups.html`
-and `how-many-cuts.html` for §5; `any-centre.html`, `lamp-post.html` and `city-blocks.html` for §3; `plank.html` and
-`plate.html` for §5a; `wedges-round.html` for §6a; `shelf-every-size.html` for §8; `tree-sights.html`,
-`round-a-shape.html` and `coin-photo.html` for §9; `book-turns.html`, `arrow-round.html`, `globe-dots.html`,
-`sparks.html` and `find-star.html` for §10; `there-and-back.html`, `tune-by-order.html`, `two-taps.html`,
-`round-a-pole.html` and `with-a-stick.html` for §11; `running-guess.html`, `breaks-in-half.html`, `folded-card.html`,
-`sticky-compass.html`, `on-a-hilltop.html`, `leaf-stream.html`, `marble-elastic.html`, `sand-ripples.html`,
-`leaning-stack.html` and `in-step.html` for §15a; `two-dials.html` for §15b.
+`up-and-down.html`, `fence-corner.html`, `hanging-mobile.html` and `places-for-three.html` for §2; `compare.html` and
+`tipping.html` for §4 and §5a; `two-heaters.html` for §4; `join.html`, `sieve.html`, `reels.html`,
+`which-way-round.html` and `train-stops.html`, `two-trains.html`, `push-by-push.html`, `bakers-fold.html`,
+`how-heavy.html`, `same-tap.html`, `ball-under-cups.html` and `how-many-cuts.html` for §5; `any-centre.html`,
+`lamp-post.html` and `city-blocks.html` for §3; `plank.html` and `plate.html` for §5a; `wedges-round.html` for §6a;
+`shelf-every-size.html` for §8; `tree-sights.html`, `round-a-shape.html` and `coin-photo.html` for §9;
+`book-turns.html`, `arrow-round.html`, `globe-dots.html`, `sparks.html` and `find-star.html` for §10;
+`there-and-back.html`, `tune-by-order.html`, `two-taps.html`, `round-a-pole.html` and `with-a-stick.html` for §11;
+`running-guess.html`, `breaks-in-half.html`, `folded-card.html`, `sticky-compass.html`, `on-a-hilltop.html`,
+`leaf-stream.html`, `marble-elastic.html`, `sand-ripples.html`, `leaning-stack.html` and `in-step.html` for §15a;
+`two-dials.html` for §15b.
 
 The paper was rewritten from relation space, begun 18 December 2026 (R1682, R1683), from the paper as it stood, kept
 unchanged as `papers/archive/rw/readers-and-writers-record-2.md` and

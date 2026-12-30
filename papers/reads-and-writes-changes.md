@@ -3055,6 +3055,10 @@ is said with his rule of thumb in C4.47 and the R1940 and R1945 rule lines. C2.5
 now follow R1968: what the count means on the write's side, and on the read's side had from no place being preferred
 (R1904). No ruling is made.*
 
+*30 December 2026: `hanging-mobile.html` for §2's "Packaging is a way of writing", C2.15 (Tom: "build the next demo").
+The passage names the page, and the claim gains a check in fractions (`runs/nested-pairs/mobile.py`): 2 to 6 members,
+every way of nesting them, every share back. No ruling is made and no claim is changed.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
