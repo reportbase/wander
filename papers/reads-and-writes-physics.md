@@ -93,9 +93,9 @@ Reading and writing are two words for one interface, where the discrete meets th
 are computationally very different (R1972); the division is worked out in *Reads and Writes* from relation space, which
 comes before geometry (its §1; R1682). Two properties sort what is met and what is put down: whether it is continuous or
 discrete, and whether scaling moves it, *scaling* here being a change of the units (§1.2). The sorting is a reading.
-What a read presents, and an extent got from two looks together, carries no amount; an amount enters with the write, in
-physical space, where the read too is done (R1939, R1970). (A write is what no read presents, kept in the world whether
-or not anyone knows it, R1746; what does the keeping is not known, and what rests on it is provisional, R1713.)
+What a read presents, and an extent got from two looks together, carry no amount; an amount enters with the first write,
+in physical space, where the read too is done (R1939, R1970). (A write is what no read presents, kept in the world
+whether or not anyone knows it, R1746; what does the keeping is not known, and what rests on it is provisional, R1713.)
 
 | | unmoved by scaling | moved by scaling |
 |---|---|---|
@@ -146,12 +146,12 @@ write adds an amount and keeps no place, so it is not the read–write cycle (R1
 Whether the world physics describes is continuous or discrete depends, on this reading, on the way the whole is held
 (R1334). Held by a page at the limit, the number line whole, it is continuous: a count completed. Held by a read–write
 cycle, it is discrete in what is written and in each write's K places, and continuous only in the map the places lie on.
-What the writes keep can hardly tell them apart, though the two never fit exactly (R1974): with the thumb H spacings of
-the writes, all that tells the writes from a continuum is a ripple of about 2e^(−2πH) of the mean, under half a percent
-at one spacing and under a thousandth of a percent at two (§6.4.3) [exact: CDW], and any test of the question is itself
-made of read–write pairs. This follows from *Reads and Writes*' world-of-cycles hypothesis, that what happens in the
-world is reads and writes in turn, which is held apart from both papers' claims (its §15; R1745). It is no claim about
-the world: whether space, time or matter is discrete is physics' question, settled, if at all, by measurement.
+What the writes keep can hardly tell them apart: with the thumb H spacings of the writes, all that tells the writes from
+a continuum is a ripple of about 2e^(−2πH) of the mean, under half a percent at one spacing and under a thousandth of a
+percent at two (§6.4.3) [exact: CDW], and any test of the question is itself made of read–write pairs. This follows from
+*Reads and Writes*' world-of-cycles hypothesis, that what happens in the world is reads and writes in turn, which is
+held apart from both papers' claims (its §15; R1745). It is no claim about the world: whether space, time or matter is
+discrete is physics' question, settled, if at all, by measurement.
 
 If physics is written, as the abstract says, two questions follow. Which parts of a known physical result could have
 been read, from a standpoint, or placed, from several, before any amount was carried in? And for the rest, what exactly
@@ -305,15 +305,13 @@ of slope, given whole before anything arrives.
 **A read is synchronous** (R1539–R1542, R1881; *Reads and Writes* §3). A read is one act, with no duration. It presents
 the whole at once, as a density, with no concept of K, and a write lays its K places of equal weight on that, closed
 into a ring, the last next to the first (R1707, R1955). A read and its write come as a pair, neither had without the
-other, and the pairs follow one another, so reads and writes alternate: the two words describe one interface, the
-discrete meeting the continuous, told apart because the read computes nothing and what is computed is physical space's,
-the write's among it (R1971, R1972). Neither is one value on the map; arctan, which turns the map into one number
-accumulated from home, is the DHV's. What a write costs goes by K and not by N, how many things there are. In computing
-terms the read is one frame: the heat its fixed layout, the paint landing in every direction at once, with no order
-inside it, no stored state and no clock; state and order begin where a write latches it. For physics the one caution:
-the read is synchronous in arrival, not in the world's events. What lands together at a standpoint left its sources at
-different times, which is why a look points to where a moving mass was. (An evenly moving mass's pull points to where it
-is; §6.4.2, MVM.) These describe how a standpoint works, not what the world computes.
+other (R1972). Neither is one value on the map; arctan, which turns the map into one number accumulated from home, is
+the DHV's. What a write costs goes by K and not by N, how many things there are. In computing terms the read is one
+frame: the heat its fixed layout, the paint landing in every direction at once, with no order inside it, no stored state
+and no clock; state and order begin where a write latches it. For physics the one caution: the read is synchronous in
+arrival, not in the world's events. What lands together at a standpoint left its sources at different times, which is
+why a look points to where a moving mass was. (An evenly moving mass's pull points to where it is; §6.4.2, MVM.) These
+describe how a standpoint works, not what the world computes.
 
 **The cycle and the handover** (*Reads and Writes* §5; R1645, R1831). In the *read–write cycle* a read and a write
 take turns: the write keeps one of its K places, and what was kept sets the next read. It can do so by a move, home
@@ -512,12 +510,12 @@ named.
   times arctan(x)(1 + x²)/x: right far off, too long by a factor of π/2 at the corner, and worse past it. So the exact
   carrier is the ratio.
 - **A rate joins reads, so τ is held by no single read**: it is an extent, so many of the observer's own ticks, whole or
-  not, unmoved by scaling, with what the earlier look's write kept held in things. Two looks a tick apart give it
-  exactly: x₁/(x₂ − x₁) is the time to contact at the second look, x₂/(x₂ − x₁) one tick earlier. (*When will it get
-  here?*, `two-looks.html`, shows it: the looks' way and the usual one, distance over speed by a tape, give one number,
-  for a train and for a toy of it whose looks are the same.) Seconds are carried in with a clock, an amount. Scale-free
-  too is τ̇, the rate at which τ itself changes: under steady braking τ̇ + 1 = d/(2s), s here the stopping distance, so
-  Lee's critical τ̇ = −½ is stopping distance equal to distance, the pair (s, d) at its corner.
+  not, unmoved by scaling, with the earlier look kept. Two looks a tick apart give it exactly: x₁/(x₂ − x₁) is the time
+  to contact at the second look, x₂/(x₂ − x₁) one tick earlier. (*When will it get here?*, `two-looks.html`, shows it:
+  the looks' way and the usual one, distance over speed by a tape, give one number, for a train and for a toy of it
+  whose looks are the same.) Seconds are carried in with a clock, an amount. Scale-free too is τ̇, the rate at which τ
+  itself changes: under steady braking τ̇ + 1 = d/(2s), s here the stopping distance, so Lee's critical τ̇ = −½ is
+  stopping distance equal to distance, the pair (s, d) at its corner.
 - **How close it will pass.** With ω the bearing's rate, the closest approach as a share of the present distance is
   ωτ/√(1 + (ωτ)²). The clock enters ω and τ oppositely and leaves ωτ, so this needs nothing carried in; a bearing that
   holds still while the distance shrinks is a collision, as navigators know.
@@ -1615,16 +1613,15 @@ whole numbers, and let the stage's density, scaled to a total of 1, its thumb H 
 from one mark to the next, weigh them all. The sum is sinh(2πH)/(cosh(2πH) − cos(2πf)), the wrapped Cauchy (Poisson
 summation). Where home stands among the marks moves it by a half-ripple of about 2e^(−2πH) of the mean: 0.0037 at one
 mark a thumb, 3·10⁻²² at eight. So the marks pass for a continuum where that is too small to be told, at 0.84 marks a
-thumb for one part in a hundred and 2.3 for one in a million; at no spacing is the ripple nothing, so marks and
-continuum never fit exactly (R1974), and discreteness counts for something only where a finer ripple can be told. Rods s
-apart at depth d, their pull met h above the ground, do the same with u = (h + d)/s: the half-ripple is 1/sinh(2πu) of
-the mean, exactly. (Point masses in a row leave more, 3.3 times as much at u = 1.) Asked the other way, from the pull
-back to the rods, for a row that repeats and stands at known places, the total came back to within the noise at every
-depth tried. What is lost is how the mass is shared among them: a difference between one rod and the next reaches the
-line as e^(−πu), and with noise of σ, a share of the largest pull, it should be gone by about u = ln(1/σ)/π. Foretold,
-4.4 spacings at σ = 10⁻⁶ and 2.2 at 10⁻³; found, 5.0 and 2.75, the error in the shares growing at 0.925 of the foretold
-rate at the first and too soon lost to be timed at the second [simulation]. That is the inverse problem of the pull
-(R1197), as marks too fine to be told.
+thumb for one part in a hundred and 2.3 for one in a million; at no spacing is the ripple nothing, and discreteness
+counts for something only where a finer ripple can be told. Rods s apart at depth d, their pull met h above the ground,
+do the same with u = (h + d)/s: the half-ripple is 1/sinh(2πu) of the mean, exactly. (Point masses in a row leave more,
+3.3 times as much at u = 1.) Asked the other way, from the pull back to the rods, for a row that repeats and stands at
+known places, the total came back to within the noise at every depth tried. What is lost is how the mass is shared among
+them: a difference between one rod and the next reaches the line as e^(−πu), and with noise of σ, a share of the largest
+pull, it should be gone by about u = ln(1/σ)/π. Foretold, 4.4 spacings at σ = 10⁻⁶ and 2.2 at 10⁻³; found, 5.0 and 2.75,
+the error in the shares growing at 0.925 of the foretold rate at the first and too soon lost to be timed at the second
+[simulation]. That is the inverse problem of the pull (R1197), as marks too fine to be told.
 
 In print: upward continuation, by which a ripple of wavelength λ fades as e^(−2πh/λ) at h up; its way back down,
 ill-posed; the Poisson kernel; the wrapped Cauchy; Abel summation; the row's ripple; and the kernel as a point's
@@ -3082,9 +3079,9 @@ two radii, each over the distance d between the centres, so ratios with no bridg
   (R1326), and the distance, from Δx² + Δy² + Δz², is the frame's, the DHV's. Where the contact points, and what crosses
   it (friction, throw, spin), takes a leg a dimension.
 - **Before and after.** Before contact there are reads, h and v, and at contact h + v = 1 is the last of them; each
-  ball's new state is then written. The push's direction is a read. The mass ratio is one only given one material: b's
-  mass over a's is then (v/h)³. Restitution, grip, gravity and speeds in a unit are amounts. That every ball is taken at
-  once, by one frame, one tick and one integrator, is the DHV's. That a contact is one impulse is classical.
+  ball's new state is then written. The push's direction is what is read. The mass ratio is one only given one material:
+  b's mass over a's is then (v/h)³. Restitution, grip, gravity and speeds in a unit are amounts. That every ball is
+  taken at once, by one frame, one tick and one integrator, is the DHV's. That a contact is one impulse is classical.
 - **Against a referee.** Played from inside, each ball in its own size, a rack of 16 balls equals the referee's to
   rounding over its 8 seconds. A crowded field does so for about two, and then its rounding has grown into another game.
   Making the world larger moves no reading and no contact: at twice the size, with speeds and the cloth's drag to match,
