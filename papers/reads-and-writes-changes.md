@@ -3330,6 +3330,11 @@ known whole at once; geometry anchors and then injects a scale, the injection th
 narrows R1766 (only the 1 as a length is declared) and R1978 (the end known as a place, not as a measure), each marked
 so. Said in §1 after R1978 and in the physics front note at the dual vantage.*
 
+*30 December 2026: R1980 recorded (Tom: "rule and record"). The single vantage's vocabulary has a and b only; A and B
+exist, in physical space, in the background, what the paint comes from, neither known nor knowable to the single vantage
+and not considered; the dual vantage considers them, injecting their scale. Tom's "driving" is said as "what the paint
+comes from" (R1979, R1809). Said in §1 after R1979 and in the physics front note.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
