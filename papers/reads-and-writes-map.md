@@ -14,7 +14,7 @@ is used is in `papers/reads-and-writes-state.md`; the claims, by kind and check,
 | 264–322 | Opening | 5 | 23 |
 | 323–324 | **Part I. Relation space** | 0 | 0 |
 | 325–599 | 1. Relation a and relation b | 27 | 70 |
-| 600–1867 | 2. The weight on a relation space | 67 | 97 |
+| 600–1867 | 2. The weight on a relation space | 67 | 98 |
 | 1868–2374 | 3. The read | 34 | 82 |
 | 2375–2957 | 4. Things are writes | 44 | 99 |
 | 2958–4253 | 5. The cycle | 128 | 142 |
@@ -163,7 +163,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
   - 1610: Why every read has its K places — R1904, R1915, R1924 — `runs/why-k-places/check.py`; `plans/why-k-places.md` — [C2.44]
   - 1638: Why a read has a finite number of places — R1867, R1915, R1926, R1934, R1936, R1947, R1950 — `runs/why-finite-k/check.py`; `plans/why-finite-k.md` — [C2.53]
   - 1665: Why a third should be possible — R1742, R1906, R1930 — `runs/why-a-third/check.py`; `plans/why-a-third.md` — [C2.45]
-- 1691: One function, two uses — R1695, R1699, R1700, R1705 — `plans/far-end-twice.md` — [C2.13]
+- 1691: One function, two uses — R1695, R1699, R1700, R1705, R1965 — `plans/far-end-twice.md` — [C2.13]
 - 1726: More facings: the shape held whole — R1772, R1807 — [C2.14]
 - 1732: The shape, member by member — [C2.35]
   - 1737: The weight and the total
@@ -175,7 +175,7 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
   - 1794: A member added
   - 1797: Packaging is a way of writing — R1762, R1763, R1784, R1795, R1807 — `hanging-mobile.html` — [C2.15]
   - 1812: A package that counts as one — R1671
-  - 1820: The stage is what is configured — R1639, R1695, R1705, R1732, R1764, R1769, R1807, R1888 — [C2.34]
+  - 1820: The stage is what is configured — R1639, R1695, R1705, R1732, R1764, R1769, R1807, R1888, R1955 — [C2.34]
 - 1834: Measured (MEM) — `plans/mem-plan.md` — [C2.16]
 - 1846: What is put in, what is not known, and what is ours — R1733, R1741, R1742, R1764, R1770, R1771, R1817, R1819, R1830, R1850, R1924, R1956, R1957, R1968
 
@@ -206,9 +206,9 @@ Each bold head, and each italic head under it, with what it cites and, in bracke
 - 2147: Where the slots fall — R1629 — [C3.28]
 - 2152: The stretch tells K — R1643, R1796, R1814, R1870 — `runs/read-alone/stretch.py`; `swing.html` — [C3.19]
 - 2171: K is when the fisheye stops mattering — R1796, R1803, R1804, R1810, R1811, R1824, R1870, R1871, R1874, R1876 — `runs/read-alone/matters.py` — [C3.22]
-- 2197: The squeeze completes the stage — R1872, R1873 — [C3.23, C3.24]
+- 2197: The squeeze completes the stage — R1872, R1873, R1955 — [C3.23, C3.24]
   - 2211: An uneven one is the play's — R1824 — `runs/ivg/ivg.py`; `runs/read-alone/squeeze.py`; `plans/ivg-plan.md`
-- 2235: Joined at any count — R1643, R1730, R1814 — `runs/read-alone/joined.py`; `four-edges.html` — [C3.20]
+- 2235: Joined at any count — R1643, R1730, R1814, R1955 — `runs/read-alone/joined.py`; `four-edges.html` — [C3.20]
 - 2250: Four edges tell where the vantage stands — R1643, R1674, R1796 — `runs/read-alone/stands.py` — [C3.21]
 - 2265: Equal slots carry the most — R1644 — [C3.7]
 - 2275: What K slots hold of the whole — `plans/information-theory.md` — [C3.8]
@@ -1248,7 +1248,7 @@ read again.
 - R1952: 2678 (4, Told afresh, or already built)
 - R1953: 2664 (4, Alike in purpose); 2678 (4, Told afresh, or already built)
 - R1954: 2664 (4, Alike in purpose)
-- R1955: 358 (1, Relation space and physical space); 377 (1, Every anchored pair, one relation space); 398 (1, h and v, the thumb valued); 424 (1, Why the two are kept apart); 484 (1, The relation space is what is read); 984 (2, What the two things put in do); 1876 (3, What a read is); 1885 (3, The read in the thumb, the write in its value); 1902 (3, The read does not rest on the write); 1909 (3, The relation space is the unit); 1923 (3, A write's K places are a ring of K pointers); 1930 (3, The read by itself); 2099 (3, One write keeps log₂ K bits); 2106 (3, N is never read, only K); 2358 (3, A look and the turn); 2446 (4, Three kinds of synthesis); 2512 (4, Where read and write meet); 2543 (4, Where physical space steps in); 2551 (4, The read does no logic and no computation); 2602 (4, K is a setting from physical space); 2651 (4, Two distortions); 3462 (5, An answer that leans); 3803 (5, One pair, two uses); 4039 (5, Same or different is the write's); 4442 (6, The nexus, to each vantage); 4481 (6, By its curve, or by its coming home); 5234 (10, One K, and a ring of reads); 6934 (15, The cutoff paints, the Cauchy culls); 7177 (15a, What a hold costs); 8071 (Closing, What is ours); 8109 (Closing, Open questions)
+- R1955: 358 (1, Relation space and physical space); 377 (1, Every anchored pair, one relation space); 398 (1, h and v, the thumb valued); 424 (1, Why the two are kept apart); 484 (1, The relation space is what is read); 984 (2, What the two things put in do); 1820 (2, The stage is what is configured); 1876 (3, What a read is); 1885 (3, The read in the thumb, the write in its value); 1902 (3, The read does not rest on the write); 1909 (3, The relation space is the unit); 1923 (3, A write's K places are a ring of K pointers); 1930 (3, The read by itself); 2099 (3, One write keeps log₂ K bits); 2106 (3, N is never read, only K); 2197 (3, The squeeze completes the stage); 2235 (3, Joined at any count); 2358 (3, A look and the turn); 2446 (4, Three kinds of synthesis); 2512 (4, Where read and write meet); 2543 (4, Where physical space steps in); 2551 (4, The read does no logic and no computation); 2602 (4, K is a setting from physical space); 2651 (4, Two distortions); 3462 (5, An answer that leans); 3803 (5, One pair, two uses); 4039 (5, Same or different is the write's); 4442 (6, The nexus, to each vantage); 4481 (6, By its curve, or by its coming home); 5234 (10, One K, and a ring of reads); 6934 (15, The cutoff paints, the Cauchy culls); 7177 (15a, What a hold costs); 8071 (Closing, What is ours); 8109 (Closing, Open questions)
 - R1956: 358 (1, Relation space and physical space); 405 (1, The sizes, and the declaration); 424 (1, Why the two are kept apart); 984 (2, What the two things put in do); 1846 (2, What is put in, what is not known, and what is o); 2551 (4, The read does no logic and no computation)
 - R1957: 377 (1, Every anchored pair, one relation space); 389 (1, π, the sum of the weights); 398 (1, h and v, the thumb valued); 411 (1, The thumb, assigned and unassigned); 713 (2, The total is a completion); 984 (2, What the two things put in do); 1846 (2, What is put in, what is not known, and what is o); 2551 (4, The read does no logic and no computation); 2651 (4, Two distortions); 5000 (8, Something to read in every doubling); 8071 (Closing, What is ours)
 - R1958: 358 (1, Relation space and physical space); 424 (1, Why the two are kept apart); 984 (2, What the two things put in do); 1885 (3, The read in the thumb, the write in its value); 2586 (4, The better theory, which is classical); 2602 (4, K is a setting from physical space); 3376 (5, The step lays the places); 7177 (15a, What a hold costs); 8030 (16, What stays a reading); 8046 (16, The cycle's own claims); 8109 (Closing, Open questions)
@@ -1258,7 +1258,7 @@ read again.
 - R1962: 405 (1, The sizes, and the declaration); 411 (1, The thumb, assigned and unassigned); 424 (1, Why the two are kept apart); 469 (1, What it is not); 4420 (6, Sizes or none)
 - R1963: 411 (1, The thumb, assigned and unassigned); 424 (1, Why the two are kept apart)
 - R1964: 377 (1, Every anchored pair, one relation space); 389 (1, π, the sum of the weights); 405 (1, The sizes, and the declaration); 424 (1, Why the two are kept apart); 713 (2, The total is a completion)
-- R1965: 2043 (3, The Cauchy is the read's mechanism, said as a we); 2051 (3, Capacity, thumb and map, one package); 2518 (4, K's settings and its trade-off); 4187 (5, From the single vantage); 4985 (8, A is a zoom); 8071 (Closing, What is ours)
+- R1965: 1691 (2, One function, two uses); 2043 (3, The Cauchy is the read's mechanism, said as a we); 2051 (3, Capacity, thumb and map, one package); 2518 (4, K's settings and its trade-off); 4187 (5, From the single vantage); 4985 (8, A is a zoom); 8071 (Closing, What is ours)
 - R1966: 5967 (13, A pull); 6268 (15, The world-of-cycles hypothesis); 6302 (15, The tick on a write that keeps); 7060 (15a, The cases sorted)
 - R1967: 3376 (5, The step lays the places)
 - R1968: 358 (1, Relation space and physical space); 458 (1, Laid straight); 820 (2, What it rests on); 1182 (2, The weight is a count); 1441 (2, One sentence for most of it); 1846 (2, What is put in, what is not known, and what is o); 2018 (3, Nothing picks a point); 2083 (3, What it is not)

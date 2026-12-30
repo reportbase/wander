@@ -2712,8 +2712,8 @@ it also reads more, a float and its logarithm a cycle against one bit: matched i
 reproduction (adaptive gain, Kesten 1958).
 
 **Matched in both halves (run 5, `plans/btl5-plan.md`).** Calibrated on synthetic draws before the data. A geared slot
-reader reads one of K Cauchy slots a cycle and moves the pivot by the slot's mean log-ratio times a gain the same gear
-doubles and halves: run 4's geared filter with its read cut to K slots, its steps laid once, no transcendental call a
+filter keeps one of K Cauchy slots a cycle and moves the pivot by the slot's mean log-ratio times a gain the same gear
+doubles and halves: run 4's geared filter with its writes cut to K slots, its steps laid once, no transcendental call a
 cycle. At K = 128 (7 bits) it recovered at the geared filter's pace on both streams (first hit 0.57 to 1.35 of it,
 settle 1.03 to 1.28), and overshot as far on LIGO (0.67 against 0.61; in time order 0.65 against 0.64). On KiDS its
 median overshoot at ten decades was 1.27 against 0.67, 0.601 above (the band 0.6), with its five-decade first hit faster
@@ -3037,8 +3037,8 @@ precision. A reproduction (Hecke).
 ## 10. Many bodies [simulation, exact, data]
 
 What is shown here is of three kinds, and each passage has its tag: exact arithmetic, measured data, and simulations. A
-simulation is a toy. What it can show is that the read's way of computing gives what a referee gives, or what is known
-already. The predictions were written before each run, and what was killed is told with its run.
+simulation is a toy. What it can show is that the single vantage's way of computing gives what a referee gives, or what
+is known already. The predictions were written before each run, and what was killed is told with its run.
 
 ### 10.1 Contact, and the engines
 

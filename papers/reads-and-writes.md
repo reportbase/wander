@@ -586,16 +586,16 @@ as two are the chord. A place with more of a is a place with less of b and c tog
 (That is every way the three stand as amounts, none negative. Counting the side of home each stands on there are four
 such triangles, and it takes all four for K places alike; §2, "Which side each stands on", R1827.) A place in it takes
 two ratios to say: of the three pairs' ratios one is the product of the other two, (b/a)(c/b) = c/a. Each two of the
-three are a pair with its own nexus, the lines a = b, b = c and a = c, which meet at a = b = c. The even measure is
-the two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's nexus halves it, and the near
-field, where a is the greatest, is a third (R220, R221). With n other members each pair's nexus halves the weight
-still, and the near field is 1/(n + 1) (R225). One against the other two is not a pair of that kind: no place is both
-its nexus and its median (a greater than b + c holds 0.21635 of the weight). Two members alone have both a composition
-of one place with another (§2) and a handover, the step that lays the place a read keeps over the whole again, that
-leaves the stage, the read's weight, as it was (§5). So a cycle by the handover is a pair's. Each step of the first
-page's cycle, a step of home, goes along one read, and a read is a pair whatever the members (§5). Drawn as directions
-they are the same three (§10). How many members a relation space has, and so its freedoms, its weight and its total,
-belongs to the shape held whole (§2; R1732, R1769).
+three are a pair with its own nexus, the lines a = b, b = c and a = c, which meet at a = b = c. The even measure is the
+two-dimensional Cauchy, on the triangle db dc/(a² + b² + c²)^(3/2): each pair's nexus halves it, and the near field,
+where a is the greatest, is a third (R220, R221). With n other members each pair's nexus halves the weight still, and
+the near field is 1/(n + 1) (R225). One against the other two is not a pair of that kind: no place is both its nexus and
+its median (a greater than b + c holds 0.21635 of the weight). Two members alone have both a composition of one place
+with another (§2) and a handover, the step that lays the place a write keeps over the whole again, that leaves the
+stage, the read's weight, as it was (§5). So a cycle by the handover is a pair's. Each step of the first page's cycle, a
+step of home, goes along one read, and a read is a pair whatever the members (§5). Drawn as directions they are the same
+three (§10). How many members a relation space has, and so its freedoms, its weight and its total, belongs to the shape
+held whole (§2; R1732, R1769).
 
 ## 2. The weight on a relation space
 
@@ -1334,12 +1334,12 @@ has this very pair across it, each part the other's rate, with the third part be
 cube of the height, take the height now and the height a quarter round on. Neither is preferred, K places are alike in
 time, the nexus is the median, and a quarter round changes nothing but the names. But the heights add by the
 lemniscate's rule ("What each premise gives", above), its first three edges at K = 8 at 0.168, 0.365 and 0.624, and no
-third could join it by the names its heights have. A pendulum has the first only as its swing gets small. By its
-height, the angle, it goes off the other way from the cube: the edge a quarter of the way is 0.414 where the pull is
-in proportion, 0.365 for the cube, and 0.432 for a pendulum swinging 90 degrees each way. By its rate it goes toward
-the cube, meets it there at 90 degrees, and goes past (`runs/section-2-cold/check.py`). How a thing moves is its play
-and not the stage (R1636, R1695), and a read lays K equal places over the cubic swing too, in which its time falls
-unevenly, as paint may. So the swings say nothing for or against mixture in the read; they show that the other
+third could join it by the names its heights have. A pendulum has the first only as its swing gets small. By its height,
+the angle, it goes off the other way from the cube: the edge a quarter of the way is 0.414 where the pull is in
+proportion, 0.365 for the cube, and 0.432 for a pendulum swinging 90 degrees each way. By its rate it goes toward the
+cube, meets it there at 90 degrees, and goes past (`runs/section-2-cold/check.py`). How a thing moves is its play and
+not the stage (R1636, R1695), and a write lays K equal places on the read over the cubic swing too, in which its time
+falls unevenly, as paint may. So the swings say nothing for or against mixture in the read; they show that the other
 premises do not bring it with them (`runs/swing-third/check.py`).
 
 **Why these things are worth putting in.** The passages above ask what the things put in give. The next says what is
@@ -1710,11 +1710,11 @@ number and gives it no role:
 So it is one function used two ways, and they say different things. Read, it is the stage to a continuous paint: the
 weight by which one act holds the relation space whole, and it says nothing about the paint itself. The paint may fall
 evenly or any other way, and it may not have moved at all between one act and the next; the stage is the same (§8). It
-holds turned round as well: the paint says nothing about the stage. Nothing said of the stage turns on what lies in
-its places, of whatever kinds and mixed, so no meaning found in what a place holds is the stage's, and no data settle
-the weight (R1705, R1695). What the map gives a read is something to calibrate a capacity against (§3; R1700).
-Written, it is a statement about a paint: that a record's draws fall as the density, which is so when the paint is
-even and not otherwise, the play's to settle and never the stage's (R1695).
+holds turned round as well: the paint says nothing about the stage. Nothing said of the stage turns on what lies in its
+places, of whatever kinds and mixed, so no meaning found in what a place holds is the stage's, and no data settle the
+weight (R1705, R1695). What the map gives is something to calibrate a write's capacity against (§3; R1700, R1965).
+Written, it is a statement about a paint: that a record's draws fall as the density, which is so when the paint is even
+and not otherwise, the play's to settle and never the stage's (R1695).
 
 Of everything the derivation gives, only the pair that composing cannot tell apart ("What the composition leaves: a
 pair", above) bears on the write: it is where the read's own composition stops being able to hold something, and what
@@ -1817,12 +1817,12 @@ inward, where a slot kept is laid out as a whole relation space (§5), and they 
 whose every place is a ring is a torus. What makes some things count as one is a question about the world, how things
 aggregate (R1671), and two finished systems with nothing tying them are still two amounts (§1).
 
-*The stage is what is configured.* The stage's configuration has two parts, and they have different owners (R1769).
-The count of facings, how it is counted, the freedoms, the weight over all of them and the total belong to the shape
-held whole. How finely a read is held, K, and so where its pointers lie, belong to the read. A read neither sets the
-number of facings nor can tell it (above; R1764). The paint is whatever shows up where a pointer points, and it is the
-same under every configuration: the paint has no reason to care whether the relation space has one member or eight
-(R1732).
+*The stage is what is configured.* The stage's configuration has two parts, and they have different owners (R1769). The
+count of facings, how it is counted, the freedoms, the weight over all of them and the total belong to the shape held
+whole. How finely a write is laid on the read, K, and so where its places lie, belong to the write (R1955). A read
+neither sets the number of facings nor can tell it (above; R1764). The paint is whatever shows up where a pointer
+points, and it is the same under every configuration: the paint has no reason to care whether the relation space has one
+member or eight (R1732).
 
 That gives the split a clean reason. What a configuration changes is the stage's and never the paint's, and the paint
 is the same under every configuration. It does not go the other way (R1888). A pair's law, its nexus and its thumb are
@@ -2200,13 +2200,13 @@ place is (s + t)/(1 − κ·s·t), where t is the step next to home and κ is ho
 are even and never arrive, and under 0 they stay short of a place they never pass. Over 0 they arrive, however small κ
 is: the step of K = 8 is at the horizon at step 8 for κ = 1, and at it or past it by step 16 for ¼ and by 79 for a
 hundredth. Whether they land on it, and on home, is for "Joined at any count", below. The going on along the line is a
-record's, and the read has its places at once (R1872). The squeeze is not added. It comes with K places that end at what
-lies across and come home after as many more, since no other step that takes mixtures to mixtures does that (exact). How
-strong it is on a line is only the scale, which is physical space's: at κ = r² the step is the stage's own, with the
-line counted in lengths of 1/r (exact). By it a play with no end is held whole. Half the stage holds the play out to one
-scale, and the other half holds all the rest, with the nexus between them. The play is not changed (§5, "A paint on the
-stage"), and one that goes round as the places do, as a wheel does, is not squeezed at all. The fisheye is this squeeze
-seen in one place.
+record's, and a write's places are laid at once (R1872, R1955). The squeeze is not added. It comes with K places that
+end at what lies across and come home after as many more, since no other step that takes mixtures to mixtures does that
+(exact). How strong it is on a line is only the scale, which is physical space's: at κ = r² the step is the stage's own,
+with the line counted in lengths of 1/r (exact). By it a play with no end is held whole. Half the stage holds the play
+out to one scale, and the other half holds all the rest, with the nexus between them. The play is not changed (§5, "A
+paint on the stage"), and one that goes round as the places do, as a wheel does, is not squeezed at all. The fisheye is
+this squeeze seen in one place.
 
 *An uneven one is the play's.* The stage's squeeze is even everywhere, since any place can be home (§2; R1824), so one
 that is stronger in some places than in others is always the play's. An even one may be the play's too, and no read
@@ -2236,13 +2236,13 @@ stage. What the squeeze may be in the world is left open. **Checked** (`runs/rea
 Then the places swell on a straight line as a ring's do, whatever the count. Even steps never come back, nor do
 doublings; only a turn does. And the count needs no formula: a record that holds any four edges in a row can go on by
 the same step, out past the end of the line and in at the other, and count until the first comes round. In a read that
-is 2K: K out to what lies across, and K home. The going on and the counting are the record's; the read has its places at
-once (R1643, R1814). The joining by itself is not enough: a row of even marks whose last is only called next to its
-first has one step unlike the rest. A step here takes every mixture to a mixture, as a read's does (§2), and a line has
-only three kinds of it. Their fours have one number each, wherever the four begin: 4/3 for even steps, under it for
-doublings and their like (9/7 for 1, 2, 4, 8), and over it for a turn. A turn comes home after N steps at certain steps
-only, and the K places are one of these, the one that does so the first time round. What is counted is the places laid.
-How many things a stream holds never enters, and the edges are the same whatever that number is (R1730). The three
+is 2K: K out to what lies across, and K home. The going on and the counting are the record's; a write's places are laid
+at once (R1643, R1814, R1955). The joining by itself is not enough: a row of even marks whose last is only called next
+to its first has one step unlike the rest. A step here takes every mixture to a mixture, as a read's does (§2), and a
+line has only three kinds of it. Their fours have one number each, wherever the four begin: 4/3 for even steps, under it
+for doublings and their like (9/7 for 1, 2, 4, 8), and over it for a turn. A turn comes home after N steps at certain
+steps only, and the K places are one of these, the one that does so the first time round. What is counted is the places
+laid. How many things a stream holds never enters, and the edges are the same whatever that number is (R1730). The three
 kinds, and that a step which comes home is a turn, are classical; the use made of them here was not searched for.
 **Checked** (`runs/read-alone/joined.py`): in fractions for N = 3 to 120, and by going on from four edges for N = 4 to
 200, 997 and 1000 (`four-edges.html` shows it).
@@ -3794,11 +3794,11 @@ little (`how-heavy.html`). Two buckets pay 2 bits at the nexus and the law of on
 turns round, the posit's paying 0.35 of a bit more than the Cauchy and the buckets' 0.65 less.
 
 *What this does not show.* The Cauchy is not the cheapest law, at the nexus or far out, and cheapness is no reason for
-it. The read is not the shortest way to say how large a thing is: to say which doubling it lies in, from 2⁴⁰ to 2⁴¹, it
-takes about 42 bits where a code that counts the doublings takes 11 (Elias 1975). Nor does any of it pick an A or a K.
-That a weight fixes a length in bits is classical (Shannon 1948). The Cauchy's own case was not found stated in fourteen
-web searches, nor in four papers of Lindstrom's; it is his formula with the Cauchy put in. The figures, and what it
-costs far out, are in `plans/no-range.md` (`runs/no-range/check.py`; essay 65).
+it. Writing on the read is not the shortest way to say how large a thing is: to say which doubling it lies in, from 2⁴⁰
+to 2⁴¹, it takes about 42 bits where a code that counts the doublings takes 11 (Elias 1975). Nor does any of it pick an
+A or a K. That a weight fixes a length in bits is classical (Shannon 1948). The Cauchy's own case was not found stated
+in fourteen web searches, nor in four papers of Lindstrom's; it is his formula with the Cauchy put in. The figures, and
+what it costs far out, are in `plans/no-range.md` (`runs/no-range/check.py`; essay 65).
 
 **One pair, two uses.** The pair {0, 1} is the same in both acts (R1647). Read, its ends bound the relation space
 between two members, and the nexus is their equal share; written, the record keeps one of the two, and by the handover
@@ -3895,8 +3895,8 @@ lean, by 0.0817 bits, and a word of a face, a ring and a bearing (§10, "The sky
 equal-area with no root (CBU run 7).
 
 **The cycle as a system.** (CNS runs 1 and 2.) The kept bit undoes the handover in fractions: with y the handover of a
-fraction, on either half 1 + y² is a rational square, and 4,000 ratios were read and written back exactly. The read's
-sum, of n ratios drawn from one law and related one after another, tends to the Cauchy as the largest |c_k|ⁿ, c_k the
+fraction, on either half 1 + y² is a rational square, and 4,000 ratios were handed over and written back exactly. The
+sum of n ratios drawn from one law and related one after another, tends to the Cauchy as the largest |c_k|ⁿ, c_k the
 mean of w²ᵏ over that law (Lévy; Kawada–Itô); a writer's sum, of a law with a mean and a spread, tends to the Gaussian
 as 1/√n. On the lengths of gamma-ray bursts, the one record tried, the largest was the first, and the thumb set the
 pace: four terms with it at the record's median, twenty-four with it 18.7 times off. *Push after push* shows it on a
@@ -4446,8 +4446,8 @@ the chord or a line (§1, "Laid straight").
 - The **single vantage** gives it a preferred place, and the first one is home, the way it faces. What lies across comes
   with home, and so does the nexus, half way between them. With home elsewhere the nexus is elsewhere: home at a slope
   of ⅓ has its nexus at (⅓ + 1)/(1 − ⅓) = 2. So every place is the nexus of some home, and no place is the nexus by
-  itself. It is special to the read that has it. The Cauchy is the same even weight laid along a line from one home,
-  crowded near home and thin far out, so the unevenness is the vantage's and not the relation space's.
+  itself. It is special only from the home it comes with. The Cauchy is the same even weight laid along a line from one
+  home, crowded near home and thin far out, so the unevenness is the vantage's and not the relation space's.
 - To the **dual vantage** the nexus is nothing special. It holds the whole and faces no one way, and the whole turned
   about its centre is as it was ("Declared and named", below). So it has no home, and nothing to be half way from. Two
   axes can be drawn on it and the line half way between them marked, but those are names, and the axes could have been
@@ -4787,7 +4787,7 @@ b made a length, B = A (§6; R1766): in the plane a² + b² = 1, in space a² + 
 the dual vantage's drawing of a direction. The read's own frame is the **chord**, a + b = 1, a = 1/(1 + s), with no root
 and no B (R1617, R1618; §1, §2). Either way the reading is a ratio of legs, the **slope** s = b/a, 0 at home and without
 end toward the horizon; in space a second slope s₂ = c/a. The arc's legs in the slope, a = 1/√(1 + s²), b = s/√(1 + s²),
-carry the one square root a read has, which no reading uses (§11). Scaling every length moves no reading (GEN, G1 and
+carry a square root, the dual vantage's, which no reading uses (§11). Scaling every length moves no reading (GEN, G1 and
 G13).
 
 **One derivation.** Laying the thumb along a leg would make every reading a leg, but a leg's length changes with
@@ -6915,10 +6915,10 @@ jump"). The runs' own figures: held scale at 1.013 and 0.993 of the log filter's
 tighter (0.909 and 0.901 against √8/π = 0.900), efficiency sinc²(π/2K), the one-bit loop's predicted lead at small jumps
 killed.
 
-**The two laws as Haar measures.** The Cauchy is the circle's Haar measure through the Cayley map, dx/x the ray's; ℂ×
-is ray × circle (Haar 1933; Hecke 1918, 1920; Tate 1950). So doubling keeps both, they combine as a product, and the
-routes agree. On a rational slope b/a the read is b ≥ a and the handover squares a + bi; a byte is eight sign tests
-and squarings.
+**The two laws as Haar measures.** The Cauchy is the circle's Haar measure through the Cayley map, dx/x the ray's; ℂ× is
+ray × circle (Haar 1933; Hecke 1918, 1920; Tate 1950). So doubling keeps both, they combine as a product, and the routes
+agree. On a rational slope b/a the write's test is b ≥ a and the handover squares a + bi; a byte is eight sign tests and
+squarings.
 
 Every byte of 664,360 Gaussian primes and every 12-bit word to 10⁷ equals the 50-digit angle; the variance over the
 mean rises with ln K at slope 0.092 against Rudnick and Waxman's 0.109, with a floor at 0.84 of chance that is the
