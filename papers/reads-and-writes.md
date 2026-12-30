@@ -3343,6 +3343,29 @@ home, so any rule for K can be said in its words; what is found is what it may b
 searched for (`runs/k-two-ways/check.py`; `plans/k-two-ways.md`). `fisheye.html` shows it for a thing that holds
 still: held against home's last step K doubles at each read, and held against a share that stays put K stops.
 
+**The step lays the places** (R1967; Tom, of the wording offered: "yes, record the ruling and add it to section 5"). A
+write lays its K places alike in weight, which is alike by the Cauchy, and physical space does not know the Cauchy
+(R1958). Home's last step is enough to lay them. Each edge of the next read stands to the one before as home now stands
+to where it was, out to either side, until what lies across is reached, and K is how many that takes. With the step a
+pair of whole numbers (p, q), the edge after (a, b) is (ap − bq, bp + aq), and the places end where a is no longer above
+0. So whole numbers and one sign do it, with no weight, no total, no π and no count beforehand (exact). That the places
+come out alike is a result. How many it takes is the K of the passage above, the first count whose places are no wider
+than the step, at every step (exact). No width is held against the step, since the step is the width.
+
+*What it costs.* The step seldom goes a whole number of times, and then the place that ends at what lies across is
+short, the places are not all alike, and K steps do not come to the place across, as the first page's do. A step in
+whole numbers lands there only at the nexus (classical, Niven 1956; R1785). The short place is by the horizon. No place
+is wider than the step, so what the third clause gives still holds: a thing that holds still is closed in on, each step
+half the last from the second on, and home cannot run away. On streams made for it, home is off by up to about a tenth
+more or less than by K alike places (computed).
+
+*What is put in.* The step is taken as a relation, by the turn, the first page's own move being home's last. Taken as a
+length along a straight line it never gets across (R1873). *Again* here says how each edge stands to the one before, and
+the laying is one act (R1541, R1872). It is the clause said another way, that the next read is of what was kept (R1900),
+and saves no premise. The K is the cycle's and not the thing's (R1854), and nothing was found in the world that does
+this for a thing that moves (R1895). A compass that sticks comes to K places with no Cauchy too, by a push and a hold
+(§15a). Not searched for (`runs/step-again/check.py`; `plans/step-again.md`).
+
 **A most to K** (R1862, R1810). Say K can grow no further than some most. The places laid on a read are alike right
 round, so none is missing and the thing is never out of reach. All that a most does is stop the places from narrowing,
 at w = π/K for the most K. But the clause is lost there. Home is an edge, so its step is half a place at the least,
