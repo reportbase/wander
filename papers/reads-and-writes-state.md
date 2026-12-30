@@ -146,7 +146,7 @@ Each was looked for and is kept as a limit, not closed.
   still it is the steps home has still to take, a bit each (R1853). Of one that moves a cycle holds it to about a tenth
   of the move's mean square with K at the first count (R1898), and to about a forty-fifth with places half as wide
   (R1857), though home is off by up to three times as much if the thing mostly rests, and the mean of many steps does it
-  with fewer bits a read (C5.49). How small is enough is not told.
+  with fewer bits a read (C5.49, C5.97). How small is enough is not told.
 - What is kept helps only while home is nearly right, if both sides of home are taken to last alike. On measured
   swings, home fixed and the pace timed there and back, waits set by the places kept do better than waits set beforehand
   with home within about a twentieth of how wide it swings to a side, and not past it. With each wait set by how long

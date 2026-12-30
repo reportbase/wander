@@ -68,3 +68,5 @@ for a thing that moves. It is what lets a still thing be told a whole bit a read
 
 **Limits.** On a line, by moves small beside the ring, but for the fourth line, which is on the ring with K whole. The bits
 are counted knowing the moves' law. Laws made for it. Few places, Jayant's own case, was not run.
+
+In *Reads and Writes* since the same day (Tom: "yes, add it to section 5"): §5 "The width by many steps", C5.97.

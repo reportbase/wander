@@ -3290,6 +3290,33 @@ mean square less the mean of their log₂: for places far narrower than the move
 bits a read for a bell's, and without end the more a thing rests (exact). What stays with half the last step is that it
 is one rule for both kinds, with nothing of the thing's told and no T to choose (`runs/one-rule/samebits.py`).
 
+*A short memory: the place kept and the old width.* Jayant (1973) sets the width from those two apart, and finds it
+better than the last step alone, by few places and values that come fresh each time. In our words his rule is
+w′² = ½w² + ½(f·s)², with s home's last step, w the old width and f how wide the places are beside a steady step: the
+mean of many steps with T = 2, home and one width kept. Put into the cycle, with every place there and one thing
+followed, his finding carries over, at a price. The cost here is bits a read at the same loss, the bits a kept place
+leaves with half the log₂ of the loss in M added, so less is better and only differences mean anything:
+
+| | T = 1, home's last step | T = 2, Jayant's | T = 10 |
+| --- | --- | --- | --- |
+| A bell's moves, places as wide as a steady step: cost | 0.95 | 0.60 | 0.42 |
+| The same, half as wide | 1.04 | 0.50 | 0.32 |
+| A thing that holds still, as wide: bits of narrowing a read | 1.00 | 0.34 | 0.06 |
+| The same, half as wide | 1.54 | 0.46 | 0.07 |
+| A bell whose moves go sixteenfold in size, up and down, every 20 reads, as wide: cost | 2.59 | 2.46 | 2.77 |
+
+(Computed on made streams, on a line, the bits counted with the moves' law known; `runs/two-kept/check.py`,
+`plans/two-kept.md`.) For a bell's moves the cost falls as the memory grows, and T of 1.5 already has about half of what
+there is to gain. The narrowing for a thing that holds still falls the same way. So no one memory is best for both, and
+the last step, the first page's, stays the one that tells a still thing a whole bit a read. Under twelve laws Jayant's
+costs less than the last step by eleven, and by moves all of one size, either way by chance, 0.12 more. It gives up two
+things: by a bell's moves its next places are wider than home's last step after 63 reads in 100, so it is outside the
+first page's third clause, and its width is no step of home's, so the step no longer lays the places ("The step lays the
+places"). Home still cannot run away, at any T, by places as wide as a steady step and moves not told by the ones
+before: home's miss squared, with T/2 times the width's square, falls at each read by at least an eighth of that
+square, less what the move adds, so the width's mean square is at most 8M and the loss at most two thirds of M (exact);
+by the runs it is about a tenth.
+
 *What such a rule is for.* Where no move is told by the ones before, no rule can miss less than about M just before the
 next read: what is missed then is M and what the last read left, which is about the loss, or more after a jump. A K held
 large enough misses M and no more, at more bits a read. So none of these is the rule that misses least. A rule by the
