@@ -3084,6 +3084,16 @@ places across, fixed places of a move and limits of reads are said as lying on a
 against finer ones; three members are read pair by pair. Lines under §2's license for the first page's "a read has its K
 places" are left. No ruling is made.*
 
+*30 December 2026: fixes to R1968's first two batches, after a cold read (5/10). Löwen's count is again a read's, its
+places told by 1, 2, 4 or 8 numbers (§2); the nexus is special to the single vantage, which gives it with home, and
+stuff can mark one too (§6; R1894); a read of b : c is again such a place (R1947); composition leaves something untold,
+and that is two-valued; kept places, not the density, tell how unlike two are (R1872); a write's place, bit and slot at
+K = 2 and the loss of K places replace the read's (§2); the limits are the places' on the reads; the 4,000 ratios
+composed tend to the Cauchy, with no read's sum; places kept on reads past K = 2 tell three members; the line under §2's
+license is back as it was; §1 no longer has the read present the nexus. In the physics paper run 5 keeps its read cut to
+K slots, with a sentence that its read and write do not sort cleanly (R1968), and computing is by ratios (§10). C2.41
+and C2.53 follow. The heading "K is a read's, and not three members' at once" is left for Tom. No ruling is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

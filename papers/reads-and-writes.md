@@ -555,10 +555,10 @@ Essay 43 gives examples at length.
 may be natural, as it is for a and b above, where more of one already is less of the other; or it may be made, by
 something outside the two that forces the sum, as a scroll bar does with two colours. Two buckets are not a relation
 space by themselves (R1681), and a conserved total does not make them a natural one (R1689); tied by such a third thing
-they can be read as a made one. The read presents the same home, horizon, nexus and density either way, and a write lays
-the same K slots on it. What differs is what they tell. In a natural one a = b is a fact about the two by themselves. In
-a made one it says how the two compare there, under the third thing, and nothing of whether they were related before
-(§5a; R1756). Natural ones are rare.
+they can be read as a made one. The same density, home, horizon and nexus are presented either way, and a write lays the
+same K slots on them. What differs is what they tell. In a natural one a = b is a fact about the two by themselves. In a
+made one it says how the two compare there, under the third thing, and nothing of whether they were related before (§5a;
+R1756). Natural ones are rare.
 
 **A new nexus.** A stream's own median is the nexus of the two parts a cut makes of it: what lies below the cut and
 what lies above are one whole, a made relation space, equal where the cut stands at the median (R1754). Bringing two
@@ -694,9 +694,9 @@ end of the next read (§5) and the eighth turn (§15b).
 
 For a pair the two are at one place, and the reason is that neither a nor b is preferred. Count one of a as two of b and
 they part: half way is then at s = 2, and swapping the names still leaves s = 1. So which way a balance tips, and which
-place a K = 2 read keeps, are one bit for as long as neither name is preferred. With three members the two facts part
-whatever is preferred ("The nexus with three", below). Exact, and every piece is classical (`runs/nexus-facts/check.py`;
-the nexus's jobs side by side, and what each follows from, in `plans/nexus-facts.md`).
+place a write at K = 2 keeps, are one bit for as long as neither name is preferred. With three members the two facts
+part whatever is preferred ("The nexus with three", below). Exact, and every piece is classical
+(`runs/nexus-facts/check.py`; the nexus's jobs side by side, and what each follows from, in `plans/nexus-facts.md`).
 
 **There is no mean.** The density falls off as 1/s² toward the horizon, too slowly for the ratio to have an average:
 the integral of s against the density grows without bound. A mean needs a finite first moment, and the Cauchy has none
@@ -717,16 +717,16 @@ classical (`runs/no-mean/check.py`). `spinner.html` shows it, with a spinner one
 is a proper integral: both ends are reached, a = 0 is an ordinary end of the chord, and no infinity is declared. Its
 value is the one number that does not depend on the chart, 1.5707963…, which the angle's chart names π/2. Writing the
 decimals does not remove π: evaluating the total is a completion, by a limit or a transcendental call. So it is the
-total that brings π in, and nothing else does (R1633, R1639). Declaring B = A is one way to have a total: the 1 is
-then a length, and π/2 is the length of the quarter arc (§1, "π, the sum of the weights"; R1960, R1964). Summing the
-weight along the chord, as here, is another, and declares no length. Either way the summing is physical space's and
-never the read's (R1957). The π in a read's quantization loss is this one, a place being the total over K. The read's
-own operations, the density, its ratios, the nexus and the composition of ratios ("Where the weight comes from",
-below), stay rational. The total has two routes and one number: integrated on the chord, each point a fraction,
-float64 rounding is reached at 20 Gauss–Legendre points (12 when split at the nexus), exact Simpson error falling as
-m⁻⁶; by the round trip through a hemisphere's arc it is still off by 1.4 parts in a hundred at 40 points, falling
-about as 1/n (SWD run 1). The result does not change, only the route. A pair's relation space, whole, totals this one
-number, whatever the two things are and whatever it points at (R1728).
+total that brings π in, and nothing else does (R1633, R1639). Declaring B = A is one way to have a total: the 1 is then
+a length, and π/2 is the length of the quarter arc (§1, "π, the sum of the weights"; R1960, R1964). Summing the weight
+along the chord, as here, is another, and declares no length. Either way the summing is physical space's and never the
+read's (R1957). The π in the quantization loss of K places is this one, a place being the total over K. The read's own
+operations, the density, its ratios, the nexus and the composition of ratios ("Where the weight comes from", below),
+stay rational. The total has two routes and one number: integrated on the chord, each point a fraction, float64 rounding
+is reached at 20 Gauss–Legendre points (12 when split at the nexus), exact Simpson error falling as m⁻⁶; by the round
+trip through a hemisphere's arc it is still off by 1.4 parts in a hundred at 40 points, falling about as 1/n (SWD run
+1). The result does not change, only the route. A pair's relation space, whole, totals this one number, whatever the two
+things are and whatever it points at (R1728).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s, which is the log-odds of b's share, it is the hyperbolic secant, greatest at the nexus, and Jeffreys's prior,
@@ -769,8 +769,8 @@ are the nexuses of the other, and relation space prefers neither (R1894). This i
 Write the names the other way round, and what was a home at a is called a home at b. Only the nexus and its mirror are
 called as they were, and they are one read's two ends. With home at a member, home has the name in it. With home at the
 nexus, all that the names change is which way round the ring runs from there, the bit that nothing in a cycle gives
-(R1770, R1897). So read from there, the density presents how unlike two are, and which is the more only where a way
-round is given from outside. A beam's is the side it is taken from: from behind it, the heavy pan is on the other hand.
+(R1770, R1897). So from there kept places tell how unlike two are, and which is the more only where a way round is given
+from outside. A beam's is the side it is taken from: from behind it, the heavy pan is on the other hand.
 
 That is no cost that a home at a member escapes. Where the names are not given, an answer is one with what it turns into
 when they are written the other way round. At an even K that leaves half the answers from either home, and the same
@@ -778,13 +778,12 @@ half: how unlike the two are, and whether they are of one sign. (At an odd K one
 place on each side of home.) From a the names run through the places, and the read has to be folded over about the nexus
 to be rid of them. From the nexus they are one bit, and the rest is free of them already.
 
-Two answers change places with the home. From a, the side of home says whether a and b are of one sign, and the one
-edge of a K = 2 read says which is the greater. From the nexus the side says which is the greater, and the edge
-whether they are of one sign. So what is a read's bit from a member is a side of home from the nexus. Level is an
-answer there, too. From a, at an even K, the nexus is an edge, and no place says that two are level. From the nexus
-the place next to home says it, the side left out, the closer the larger K. From a only an odd K has such a place, its
-middle one. At an even K the places right round are the very same from both homes, and at an odd K each is cut in half
-by the other's edges.
+Two answers change places with the home. From a, the side of home says whether a and b are of one sign, and the one edge
+of a K = 2 read says which is the greater. From the nexus the side says which is the greater, and the edge whether they
+are of one sign. So what is a write's bit from a member is a side of home from the nexus. Level is an answer there, too.
+From a, at an even K, the nexus is an edge, and no place says that two are level. From the nexus the place next to home
+says it, the side left out, the closer the larger K. From a only an odd K has such a place, its middle one. At an even K
+the places right round are the very same from both homes, and at an odd K each is cut in half by the other's edges.
 
 The handover's s ↦ ½(s − 1/s) is the slope told from the nexus, related to itself. That is why, laid on both sides of
 home, a cycle at K = 2 has home at the old nexus every time (§5, "The same on both sides of home"). In the world, two
@@ -880,8 +879,8 @@ bc), with no division, so the ends compose like any other way of standing. Then 
 home: (0, 1)(0, 1) = (−1, 0), ∞ ⊕ ∞ = 0. So a relation composed with itself cannot tell s from s ⊕ ∞: both land on s ⊕
 s. No third does, since s ⊕ s = t ⊕ t only when s ⊖ t is home or the horizon. What the handover cannot tell apart is a
 pair, and the pair is the relation space's own two ends (§5). In it the two are s and 1/s, the far one with its sign
-turned; the edge between them is the nexus; and which of the two it was is the sign of a − b, the K = 2 read's slot
-(§3).
+turned; the edge between them is the nexus; and which of the two it was is the sign of a − b, the slot a write at K = 2
+keeps (§3).
 
 Read back on the ring, where the two ends are one place, the two are s and s ⊕ 1, a nexus apart: 1/2 and 3 both land on
 4/3. It is another pair, a nexus apart and not a horizon apart, and the same bit, which side of the nexus. (With the
@@ -1033,9 +1032,9 @@ cross.
 K of 2 or more goes part of the way to the one number. A ball's surface has no such steps: a change without a jump that
 leaves no place where it was turns the surface inside out, in kind, so done twice it does not, and leaves some place
 where it was. That place is home after two goes and not after 2K (classical: Lefschetz's count of the places kept). The
-same count rules out four numbers and eight. And where finitely many numbers tell the places, they are 1, 2, 4 or 8 and
-no other (Löwen 1983, Theorem 1). So one is left, but only for reads already taken to close up and to need finitely many
-numbers. Something has to be put in either way, and the one number is the plainest.
+same count rules out four numbers and eight. And where finitely many numbers tell the places, the places of a read are
+told by 1, 2, 4 or 8 of them and no other (Löwen 1983, Theorem 1). So one is left, but only for reads already taken to
+close up and to need finitely many numbers. Something has to be put in either way, and the one number is the plainest.
 
 The amplitudes of quantum mechanics are the known case of two numbers. The whole of how two of them stand has a phase
 in it besides their sizes, and is not a relation space of this kind ("Why one number should tell it", below). Hold the
@@ -1054,13 +1053,13 @@ a home is three places and not a read, two reads in one direction never cross, a
 
 It is enough to say it of near places. Let every place have some room round it in which any two places have a read
 between them, and let no two places anywhere have more than one. The argument, in short. The K places close every read
-into a ring. Then the places a home is joined to leave no edge out, since all the limits of the reads that go out from
-it are among them. And each of them has room round it that is joined as well. Take some other place near the joined one:
-a read out of the home and a read out of that place are each told by one number, the two cross in one place, and such
-pairs of numbers fill the room. The places are in one piece, so all of them are joined to the home. That reads close is
-needed: a flat stage with a bite taken out of it has open reads, and places either side of the bite with none between
-them. It is a clause made smaller and not one saved, so the first page keeps its plain words. Argued; two web searches
-did not find it stated (`plans/near-places.md`, `runs/near-places/check.py`).
+into a ring. Then the places a home is joined to leave no edge out, since the places on the reads that go out from it
+include all their limits. And each of them has room round it that is joined as well. Take some other place near the
+joined one: a read out of the home and a read out of that place are each told by one number, the two cross in one place,
+and such pairs of numbers fill the room. The places are in one piece, so all of them are joined to the home. That reads
+close is needed: a flat stage with a bite taken out of it has open reads, and places either side of the bite with none
+between them. It is a clause made smaller and not one saved, so the first page keeps its plain words. Argued; two web
+searches did not find it stated (`plans/near-places.md`, `runs/near-places/check.py`).
 
 *Crossing names the ratios* (R1829). That reads crossing name the ratios need not be put in. Not every continuous
 plane of reads is of that kind, but by a theorem of Salzmann's (1962, 4.3) one is, if its moves carry any place to
@@ -1357,11 +1356,11 @@ Three are for the read. How the members stand is how much there is of each to th
 other as of the other at the one, with nothing added but which side of home. Any way they can stand can be home, by a
 move that keeps how much there is of every place at every other and takes reads to reads. And a way that no read rules
 out is a way to stand, so there is no gap: where any finite number of the places that could be kept, from any homes,
-share a way, their ends counted in, some way is in them all. Such a place lies on a read of b : c, with a left to run,
-too: all the ways a, b and c stand that have b : c in it (R1947). Two are for the write (§5, "Why the parts of the
-write"). Which of the K places is kept hangs on which of them a thing stands in: had it stood in another, that one would
-have been kept, or kept more often. And the next read is a read of the place that was kept. One is for size, that the 1
-is a length. They do not ask less than the first page, since they say that *any* place can be home.
+share a way, their ends counted in, some way is in them all. A read of b : c, with a left to run, is such a place too:
+all the ways a, b and c stand that have b : c in it (R1947). Two are for the write (§5, "Why the parts of the write").
+Which of the K places is kept hangs on which of them a thing stands in: had it stood in another, that one would have
+been kept, or kept more often. And the next read is a read of the place that was kept. One is for size, that the 1 is a
+length. They do not ask less than the first page, since they say that *any* place can be home.
 
 None of the six follows from the other five. For the first there are two cases, one a clause. Take a ring on which how
 much there is of home falls to none over a third of the way round and comes back over the rest: any place can be home,
@@ -1475,17 +1474,16 @@ Call the ring of all the mixtures of two places the straight read through them. 
 both keeps every place of it and moves every other but its own axis (exact), and it takes the one read through the two
 to itself. If that read left the straight one, two such half turns, one after the other, would be a turn about a place
 on it, by any amount in some range and so, done again and again, by any amount at all. A whole ring round that place,
-and the place besides, would then lie on the read, as on no one read they do. So reads join and cross without a jump,
+and the place besides, would then lie on one read, and on no one read do they. So reads join and cross without a jump,
 any two cross in one place, and crossing names the ratio.
 
 The three beside it do not come out. A pair alone has the sentence, so a third is not in it (exact). The ring has places
-at every K and picks none, so that a write lays some one K on a read is put in on its own. And numbers with every root
-of a sum of squares, and no more, have the sentence and a gap: K places at 2, 4 and 8, and none at 7 (classical). It is
-a swap for the first page's two things. Most of what is put in is said at once by it, and of a, b and c, and it asks for
-more, since it says that *any* place can be home, where they say it of the K places of a read. So the first page keeps
-its words. That how the members stand is how much there is of each is held and not shown. The step by half turns is
-given in short form. And most of what is said of three is likely to be known (`plans/one-sentence.md`,
-`runs/one-sentence/check.py`).
+at every K and picks none, so that a read has some one K is its own. And numbers with every root of a sum of squares,
+and no more, have the sentence and a gap: K places at 2, 4 and 8, and none at 7 (classical). It is a swap for the first
+page's two things. Most of what is put in is said at once by it, and of a, b and c, and it asks for more, since it says
+that *any* place can be home, where they say it of the K places of a read. So the first page keeps its words. That how
+the members stand is how much there is of each is held and not shown. The step by half turns is given in short form. And
+most of what is said of three is likely to be known (`plans/one-sentence.md`, `runs/one-sentence/check.py`).
 
 *Why one number should tell it* (R1915). Because how a and b stand is how much there is of the one to the other, and
 nothing else is needed to say it. How much is told by more, less or level, as a balance tells it, and that needs no
@@ -1716,9 +1714,9 @@ Written, it is a statement about a paint: that a record's draws fall as the dens
 and not otherwise, the play's to settle and never the stage's (R1695).
 
 Of everything the derivation gives, only the pair that composing cannot tell apart ("What the composition leaves: a
-pair", above) bears on the write: it is where composition along the read stops telling two things apart, and the two it
-cannot part are two-valued. That pair is the stage's, left whatever is painted, by a paint that stood still as by one
-that moved. That is as far as the connection is shown. It does not show that a record is kept, why a draw lands where it
+pair", above) bears on the write: it is where composition along the read leaves something untold, and what it leaves
+untold is two-valued. That pair is the stage's, left whatever is painted, by a paint that stood still as by one that
+moved. That is as far as the connection is shown. It does not show that a record is kept, why a draw lands where it
 does, or that anything in the paint changed. The classical routes are listed as known; the derivation from the thumb was
 searched for and not found stated (`plans/far-end-twice.md`).
 
@@ -1755,9 +1753,8 @@ reads to reads and the set of places to itself (R1826). Then either every place 
 is so preferred, or there are 3, 4, 6, 10, 12, 15, 24, 30 or 60 of them and no other count (the finite turns: Klein
 1884). A write on each pair's read gives two of these: at K = 1 four places, on which side of home a place stands for
 each member, and at K = 2 twenty-four, the sides and the order, six of them in the triangle with none negative. Past K =
-2 such reads, kept together, tell three members as finely as one likes, and the places they leave are never alike. So a
-K that can be any whole number is had only where one number tells, and that is a reason three members are read pair by
-pair.
+2 the places kept on such reads tell three members as finely as one likes, and are never alike. So a K that can be any
+whole number is had only where one number tells, and that is a reason three members are read pair by pair.
 
 *Past K = 2 the places left are of many kinds.* Two places are of one kind where a move of the whole that takes the
 reads to themselves takes one to the other. From K = 2 on there are 24 such moves, the renamings of a, b and c with
@@ -3894,18 +3891,18 @@ lean, by 0.0817 bits, and a word of a face, a ring and a bearing (§10, "The sky
 equal-area with no root (CBU run 7).
 
 **The cycle as a system.** (CNS runs 1 and 2.) The kept bit undoes the handover in fractions: with y the handover of a
-fraction, on either half 1 + y² is a rational square, and 4,000 ratios were handed over and written back exactly. The
-sum of n ratios drawn from one law and related one after another, tends to the Cauchy as the largest |c_k|ⁿ, c_k the
-mean of w²ᵏ over that law (Lévy; Kawada–Itô); a writer's sum, of a law with a mean and a spread, tends to the Gaussian
-as 1/√n. On the lengths of gamma-ray bursts, the one record tried, the largest was the first, and the thumb set the
-pace: four terms with it at the record's median, twenty-four with it 18.7 times off. *Push after push* shows it on a
-round table (`push-by-push.html`, `runs/push-by-push/push.py`), pushed again and again by one crooked kind of push, none
-told by the ones before; its mark's place, as a ratio, is the tangent of half the turn, and with the side of home
-counted c_k is the mean of wᵏ. Pushes one way, never over three eighths of a round, leave the marks 0.65 off even after
-one, 0.21 after eight and 0.0001 after 64, off even being the share that would have to move for 24 slots to hold alike,
-falling by |c₁| = 0.871 a push. A table that stops only at four catches has |c₄| = 1 and stays 0.83 off: every |c_k| has
-to be under 1. A straight track has no even to go to: the pushes only add, the spread grows as √n and the shape goes to
-a bell. The round is the play's, and where marks land is paint.
+fraction, on either half 1 + y² is a rational square, and 4,000 ratios were handed over and written back exactly.
+Composed one after another, n ratios drawn from one law tend to the Cauchy as the largest |c_k|ⁿ, c_k the mean of w²ᵏ
+over that law (Lévy; Kawada–Itô); a writer's sum, of a law with a mean and a spread, tends to the Gaussian as 1/√n. On
+the lengths of gamma-ray bursts, the one record tried, the largest was the first, and the thumb set the pace: four terms
+with it at the record's median, twenty-four with it 18.7 times off. *Push after push* shows it on a round table
+(`push-by-push.html`, `runs/push-by-push/push.py`), pushed again and again by one crooked kind of push, none told by the
+ones before; its mark's place, as a ratio, is the tangent of half the turn, and with the side of home counted c_k is the
+mean of wᵏ. Pushes one way, never over three eighths of a round, leave the marks 0.65 off even after one, 0.21 after
+eight and 0.0001 after 64, off even being the share that would have to move for 24 slots to hold alike, falling by |c₁|
+= 0.871 a push. A table that stops only at four catches has |c₄| = 1 and stays 0.83 off: every |c_k| has to be under 1.
+A straight track has no even to go to: the pushes only add, the spread grows as √n and the shape goes to a bell. The
+round is the play's, and where marks land is paint.
 
 **The join.** K places are a ring when a step on from the last is the first. That one step is all that closes it, the
 same whether the ring has two places or the p + 1 of a prime (§15b), and it is there before anything is in the places
@@ -4445,8 +4442,9 @@ the chord or a line (§1, "Laid straight").
 - The **single vantage** gives it a preferred place, and the first one is home, the way it faces. What lies across comes
   with home, and so does the nexus, half way between them. With home elsewhere the nexus is elsewhere: home at a slope
   of ⅓ has its nexus at (⅓ + 1)/(1 − ⅓) = 2. So every place is the nexus of some home, and no place is the nexus by
-  itself. It is special only from the home it comes with. The Cauchy is the same even weight laid along a line from one
-  home, crowded near home and thin far out, so the unevenness is the vantage's and not the relation space's.
+  itself. It is special to the single vantage, which gives home and the nexus with it (R1894). The Cauchy is the same
+  even weight laid along a line from one home, crowded near home and thin far out, so the unevenness is the vantage's
+  and not the relation space's.
 - To the **dual vantage** the nexus is nothing special. It holds the whole and faces no one way, and the whole turned
   about its centre is as it was ("Declared and named", below). So it has no home, and nothing to be half way from. Two
   axes can be drawn on it and the line half way between them marked, but those are names, and the axes could have been
