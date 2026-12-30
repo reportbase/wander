@@ -1,7 +1,7 @@
 # Has an engine of relations only been written before? A search
 
 *29 December 2026 (Claude), on Tom's "yes, search for earlier relations-only engines". It answers the last item of
-`papers/pool-engine.md` §12 for the engine of its §9 (`runs/rle/relations.mjs`, RLE). An internal working document.*
+`papers/pool-engine.md` §13 for the engine of its §9 (`runs/rle/relations.mjs`, RLE). An internal working document.*
 
 ## The answer
 

@@ -96,5 +96,5 @@ the games is changed.
 30 December 2026 (Tom: "yes, try it in 9-ball"). For each pot the share weighed 171 powers and heights by how good a shot at the
 next ball the white would be left, with no flight, and the best six were flown beside the twelve set shots the computer already
 flies. With the hand's error the leave was 3 to 5 in 100 better, and six more set shots did 1 to 6. It won no more games: 2,207 to 2,171 against the player as it
-is, on racks kept for that count, after 954 to 874 on the first racks. The rule set before those racks was twice the
-spread luck gives; this is half of one. So nothing was put into the games. A dozen flights already find a leave about as good as the hand can use.
+is, on racks kept for that count, after 954 to 874 on the first racks. The lead is
+half the spread luck gives. (No rule for what would count as a gain was written down before those racks; this note first said one was.) So nothing was put into the games. A dozen flights already find a leave about as good as the hand can use.

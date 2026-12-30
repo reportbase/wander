@@ -1,7 +1,7 @@
 # TBT: three balls touching at once
 
 *29 December 2026 (Claude), on Tom's "yes, look into three balls touching at once", the third open item of
-`papers/pool-engine.md` §12. An internal working document. What it can show is about the engine and about laws put in,
+`papers/pool-engine.md` §13. An internal working document. What it can show is about the engine and about laws put in,
 never about the world: every number is worked out, none measured.*
 
 ## The question
