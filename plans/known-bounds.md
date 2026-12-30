@@ -46,3 +46,7 @@ papers"), and were read for their rules and results. Both widen the places when 
 while it is held, at rates set beforehand, so neither has the rule by the last step alone. Parts of Yüksel 2018 (arXiv
 1612.06988) were read for its account of Goodman and Gersho. The proofs of 1974 and Martins 2006 were not opened. So
 "not found" is still thin (R1806).
+
+*30 December 2026: the rule by the last step alone is known after all. Jayant 1973, §3.2, has it as Stroh's (1970), at
+two places to a side; see `plans/step-again.md`, "What is known". The line at 2, the six and the two are still not found
+stated.*

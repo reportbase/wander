@@ -44,8 +44,54 @@ a tenth more or less than with K alike places, and the short place is kept in at
 - Never that anything in the world does this for a thing that moves: none was found (R1895).
 - Never that it finds a thing's own K. It is the cycle's (R1854).
 
-Not searched for. A cycle whose step sets its next resolution is known in control as zooming (Brockett and Liberzon 2000);
+Searched for since ("What is known", below). A cycle whose step sets its next resolution is known in control as zooming (Brockett and Liberzon 2000);
 laying the places by the step itself was not looked up.
+
+## What is known
+
+Searched 30 December 2026 (Tom: "yes, search the literature for it"). **Each half is known; the two together, on a ring,
+were not found.**
+
+**The width is Stroh's, from 1970, as Jayant 1973 gives it.** Jayant's paper was read for its §3 (its pages 1137 to
+1139). He sets the next width at K(B) times his best guess at the size of what comes, and in his §3.2 takes "the type
+considered by Stroh" in its simplest case, the guess being the last value alone. His (32) is then a width of K(B) times
+the last output, bar a correction for the end slot. For four places in all, two to a side, K is 0.996, and his Table VI
+prints the numbers 0.50 and 1.50: the next width is the last output, which is our "as wide as the step" within half of
+one in a hundred. For more places his K is smaller (0.586 for eight), so the width is a smaller part of the step.
+
+- *Whose output.* Stroh's thesis is on differential coding, where the output is what is added to the running value, so
+  it is home's step. Jayant's own case there is of values each taken by itself. The thesis was not opened.
+
+- *Why he sets it so.* To guess the size of a bell's values. Ours is that the next read is of what was kept. The rule is
+  the same, the reason another.
+
+- *He finds it the worse rule.* By signal against noise it is beaten by one that uses the place kept and the old width
+  apart and not only their product, which "seems to wipe out" some of what they tell. This is for few places and a
+  bell's values. It bears on R1845 and R1856, where home does better by a width that does not hang on the last step
+  alone.
+
+**The laying is Meggitt's, from 1962.** In his pseudo-division for the arctangent a pair is turned by one fixed turn
+again and again, by adding and shifting only, until one of the two would go below nothing, and the times are counted.
+That is our whole-number laying, with the turn a fixed one (45°, then slope 1/10, 1/100 …) and the count a digit of the
+angle wanted. It was the HP-35 calculator's way. Read in J. Laporte's account of it, not in the paper, which is closed.
+
+**That one turn again and again cuts a ring into places alike but for a last one** is as old as dividing a circle, and
+is the simplest case of the three-gap theorem. That the places are alike by the Cauchy is the tangent of an even angle,
+classical.
+
+**Not found:** the last step used as the turn that lays the next places; the count of places coming out of it, where the
+coding papers have a fixed number of places and only the width moves; and either on a ring, with what lies across as the
+end. Seventeen searches by summary, one paper read in part, one account of another. That is thin (R1806): say "not found
+on a thin search", never new.
+
+**What it changes.** R1967 stands: it is a wording of how the places are laid, and claims nothing as ours. Two lines of
+the paper are now wrong and are not yet changed: §5's "Neither paper has the rule by the last step alone. It … not found
+stated", and "Not searched for" in "The step lays the places"; with C5.96's "not searched".
+
+Sources: Jayant 1973, *Bell System Technical Journal* 52(7), 1119–1144 (archive.org, bstj52-7-1119); R. W. Stroh,
+*Optimum and Adaptive Differential Pulse Code Modulation*, thesis, Polytechnic Institute of Brooklyn, 1970 (not opened);
+J. E. Meggitt, "Pseudo division and pseudo multiplication processes", *IBM Journal of Research and Development* 6(2),
+1962, 210–226 (not opened); J. Laporte, "HP35 inverse trigonometric algorithm" (archived.hpcalc.org/laporte).
 
 ## Wording offered
 
