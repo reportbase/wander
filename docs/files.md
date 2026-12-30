@@ -25,7 +25,8 @@ with the share called even, 11. After one cushion it is a good start and no more
 or more only a beginning. Four of seven predictions missed; by its own rule it does not fail. Classical mechanics, engine
 work, and no evidence about the world; nothing in the engine or the games is changed. Tried in nine-ball
 the same day, it won no more games (2,207 to 2,171), and was not taken. Both this and
-`plans/aim-write.md` are told in `papers/pool-engine.md` §11 (Tom: "yes, add both results to the paper").
+`plans/aim-write.md` are told in `papers/pool-engine.md` §11 (Tom: "yes, add both results to the paper"). It is put to use for the
+player in the games repo, who taps where the white is to stop (games #532 and #534), told in §11 too ("yes, add it to the paper").
 
 *`plans/aim-write.md`, `runs/aim-write/` (30 Dec 2026; Tom: "yes, try aiming by the write"): the first page's write put to
 finding the aim of a pool shot, each flight telling which side of the pocket the ball went, against the pages' own fan of
