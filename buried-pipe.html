@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How deep is the pipe?</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* One quiet column, as the relation-space pages. The page carries no text: the account is that of Reads and Writes in
+   Physics, sections 6.4.3 and 6.4.4, and plans/physics-demos.md has this page (Tom, 21 Dec 2026). */
+:root {
+  --bg: #f4f5f7; --panel: #ffffff; --fg: #171a1f; --muted: #5d6470; --hair: #d9dde3; --faint: #e3e6eb;
+  --line: #8a919d; --on: #171a1f; --on-fg: #ffffff; --join: #5d6470; --a: #2a5cff; --b: #ff3228; --over: #0b9a5b; --off: #7a3cff; --gold: #e8a500; --soil: #e3d5c1; --weight: #9aa5b4;
+  --display: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --gold: #e8a500; --soil: #3a3026; --weight: #76839a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111317; --panel: #191c22; --fg: #e9ebef; --muted: #9aa1ad; --hair: #2c313a; --faint: #262a32;
+  --line: #6b7280; --on: #e9ebef; --on-fg: #111317; --join: #9aa1ad; --over: #35cf87; --off: #b79aff; --gold: #e8a500; --soil: #3a3026; --weight: #76839a; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); margin: 0;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 40px; }
+main { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 22px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.about { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; text-decoration: none; white-space: nowrap; }
+.about:hover { border-color: var(--line); }
+.controls { display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: flex-end; }
+.line { display: flex; flex-wrap: wrap; gap: 14px 20px; flex: 1 0 100%; min-width: 0; }
+.ctl { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl[hidden] { display: none; }
+.ctl > span, .ctl > label { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.seg { display: flex; flex-wrap: wrap; gap: 4px; }
+.seg button { font: 500 13px/1 var(--body); color: var(--fg); background: var(--panel); border: 1px solid var(--hair);
+  border-radius: 7px; padding: 9px 12px; min-width: 40px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.seg button:hover { border-color: var(--line); }
+.seg button[aria-pressed="true"] { background: var(--on); color: var(--on-fg); border-color: var(--on); }
+.seg button:disabled { opacity: 0.4; cursor: default; border-color: var(--hair); }
+.seg button:focus-visible, .about:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; padding: 14px; min-width: 0; }
+.duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure svg:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; border-radius: 6px; }
+.duo .figure { display: flex; flex-direction: column; justify-content: center; }
+#way { touch-action: auto; cursor: move; } #way * { pointer-events: none; } #every { cursor: pointer; } .figure svg { user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+@media (max-width: 640px) { body { padding-top: 16px; } main { gap: 12px; } h1 { font-size: 25px; } .figure { padding: 8px; } .seg { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>How deep is the pipe?</h1>
+    <a class="about" href="https://github.com/reportbase/wander/blob/main/papers/reads-and-writes-physics.md" target="_blank" rel="noopener">Reads and Writes in Physics</a>
+  </header>
+
+  <div class="controls">
+    <div class="line">
+      <div class="ctl"><span id="lsegW">Down there</span><div class="seg" id="segW" role="group" aria-labelledby="lsegW"><button type="button" data-v="pipe">A pipe</button><button type="button" data-v="two">A second beside it</button><button type="button" data-v="out">The second taken out</button><button type="button" data-v="tank">A round tank</button></div></div>
+    </div>
+    <div class="line">
+      <div class="ctl"><span id="lsegG">How heavy the ground is</span><div class="seg" id="segG" role="group" aria-labelledby="lsegG"><button type="button" data-v="known">Known</button><button type="button" data-v="guess">Guessed</button></div></div>
+      <div class="ctl"><label for="rr">How large it is</label><input type="range" id="rr" min="0.6" max="1.3" step="any"></div>
+    </div>
+  </div>
+
+  <div class="figure"><svg id="way" viewBox="0 0 720 440" role="group" tabindex="0" aria-label="A row of weights on springs hangs over the ground, and an empty pipe is buried under it, seen end on. Over the pipe the weights hang higher. From the two places where the lift is half its most, lines go straight down to the ground and then one down for one along, and meet: at the pipe, green, or not at it, violet. Drag what is buried, or use the arrow keys, with shift for the second pipe."></svg></div>
+  <div class="figure"><svg id="ways" viewBox="0 0 720 138" role="img" aria-label="Two ways to how deep it is, a piece a step. Above, by where the lift is half its most. Below, by how much higher the weights hang, with the size of the pipe and how heavy the ground is. The black line is how deep it is. Green where a way is right, violet where not."></svg></div>
+  <div class="figure"><svg id="every" viewBox="0 0 720 290" role="group" aria-label="Every depth, near to deep across, by every guess at how heavy the ground is, light to heavy downward. The upper half of each is told by where the lift is half, the lower half by how much the weights are lifted. Green where right, violet where not. Press one to set it so."></svg></div>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  // HOW DEEP IS THE PIPE? (30 Dec 2026, Tom: "yes", to a buried pipe with both ways side by side; plans/physics-demos.md,
+  // section 2). Reads and Writes in Physics, sections 6.4.3 and 6.4.4: a curve's width tells how deep, its height how much.
+  //
+  // Weights hang on springs in a row over the ground. Over an empty pipe there is less ground to pull them, and they hang
+  // higher. Two ways to how deep it is. One: where the lift is half its most is as far along as the pipe is down, so go down
+  // from there at one along for one down, from both sides, and the two lines meet at it. No weight is known. The other: how
+  // much higher they hang, with the pipe's size, how heavy the ground is and G. Textbook, both of them; the inverse square,
+  // a long level pipe and what the weights would do with nothing there are put in.
+  const $ = id => document.getElementById(id), q = new URLSearchParams(location.search), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), f = v => (+v).toFixed(1), css = k => `var(--${k})`;
+  const num = (k, d, a, b) => clamp(q.get(k) && isFinite(+q.get(k)) ? +q.get(k) : d, a, b), one = (k, l) => l.includes(q.get(k)) ? q.get(k) : l[0];
+  const D0 = 2, D1 = 7, SHARE = .3, TANK = 1.3, GUESS = .7;
+  // x and d where it lies, in steps; r how large; x2 and d2 the second pipe, three tenths of the first's mass; g the ground's
+  // weight as told, over what it is. The pull's unit is 2πG times the ground's density, so a pipe's lift at its foot is r²/d
+  const state = { what: one('what', ['pipe', 'two', 'out', 'tank']), x: num('x', 0, -6, 6), d: num('deep', 4, D0, D1), r: num('size', 1.15, .6, 1.3), x2: 0, d2: 0, g: num('ground', 1, .5, 1.5) };
+  state.x2 = num('x2', state.x + 1.5 * state.d, -11, 11); state.d2 = num('deep2', state.d, 1.2, D1);
+  const pipe = (x, d, m) => m * d / (x * x + d * d);
+  const pull = (s, x) => s.what === 'tank' ? 2 / 3 * (TANK * s.r) ** 3 * s.d / ((x - s.x) ** 2 + s.d * s.d) ** 1.5
+    : pipe(x - s.x, s.d, s.r * s.r) + (s.what === 'two' ? pipe(x - s.x2, s.d2, SHARE * s.r * s.r) : 0);
+  // the highest place, and where the lift is half of that to either side
+  function shape(s) {
+    let top = 0, at = 0; for (let x = -14; x <= 14; x += .1) { const v = pull(s, x); if (v > top) { top = v; at = x; } }
+    let a = at - .1, b = at + .1; for (let i = 0; i < 50; i++) { const m = a + (b - a) / 3, n = b - (b - a) / 3; if (pull(s, m) < pull(s, n)) a = m; else b = n; }
+    at = (a + b) / 2; top = pull(s, at);
+    const side = k => { let u = 0; while (pull(s, at + k * u) > top / 2 && u < 60) u += .1; let lo = u - .1, hi = u; for (let i = 0; i < 40; i++) { const m = (lo + hi) / 2; if (pull(s, at + k * m) > top / 2) lo = m; else hi = m; } return at + k * hi; };
+    return { at, top, left: side(-1), right: side(1) };
+  }
+  const width = (s, c = shape(s)) => (c.right - c.left) / 2;
+  // by the amounts: taken for a pipe of the size told, in ground as heavy as told
+  const amount = (s, c = shape(s)) => s.g * (s.what === 'tank' ? TANK * s.r : s.r) ** 2 / c.top;
+  const ok = (t, s) => Math.abs(t - s.d) < .05;
+
+  const U = 30, X = x => 360 + x * U, GY = 192, Y = d => GY + d * U, REST = 150, LIFT = 130;
+  const hole = (x, d, r, tank, faint) => `<circle cx="${f(X(x))}" cy="${f(Y(d))}" r="${f(r * U)}" fill="${css('panel')}" stroke="${css(faint ? 'muted' : 'fg')}" stroke-width="${faint ? 2 : 3}"${faint ? ' stroke-dasharray="5 4"' : ''}/>` + (tank ? `<ellipse cx="${f(X(x))}" cy="${f(Y(d))}" rx="${f(r * U)}" ry="${f(r * U * .3)}" fill="none" stroke="${css('fg')}" stroke-width="1.5"/>` : `<circle cx="${f(X(x))}" cy="${f(Y(d))}" r="${f(r * U - 5)}" fill="none" stroke="${css('muted')}" stroke-width="1.5"/>`);
+  function way() {
+    const c = shape(state), w = width(state, c), good = ok(w, state), col = css(good ? 'over' : 'off'), lift = x => REST - LIFT * pull(state, x); let s = '';
+    s += `<rect x="0" y="${GY}" width="720" height="250" fill="${css('soil')}"/><path d="M0,${GY}H720" stroke="${css('fg')}" stroke-width="3"/>`;
+    for (let j = -11; j <= 11; j++) s += `<path d="M${X(j)},${GY}v7" stroke="${css('fg')}" stroke-width="1.5"/>`;
+    // the weights, each on its spring, and where they would hang with nothing down there
+    s += `<path d="M0,10H720" stroke="${css('fg')}" stroke-width="5"/><path d="M0,${REST}H720" stroke="${css('muted')}" stroke-width="1.5" stroke-dasharray="3 5"/>`;
+    for (let j = -11; j <= 11; j++) { const x = X(j), y = lift(j), n = 9, h = (y - 20) / n; let p = `M${x},10v5`; for (let i = 0; i < n; i++) p += `L${x + (i % 2 ? -5 : 5)},${f(15 + h * (i + .5))}`; s += `<path d="${p}L${x},${f(y - 5)}" fill="none" stroke="${css('muted')}" stroke-width="1.5"/><circle cx="${x}" cy="${f(y)}" r="6.5" fill="${css('weight')}" stroke="${css('fg')}" stroke-width="1.5"/>`; }
+    let p = ''; for (let x = -12; x <= 12.01; x += .1) p += `${p ? 'L' : 'M'}${f(X(x))},${f(lift(x))}`; s += `<path d="${p}" fill="none" stroke="${css('fg')}" stroke-width="2"/>`;
+    // what is down there
+    if (state.what === 'two' || state.what === 'out') s += hole(state.x2, state.d2, Math.sqrt(SHARE) * state.r, false, state.what === 'out');
+    s += hole(state.x, state.d, (state.what === 'tank' ? TANK : 1) * state.r, state.what === 'tank');
+    // half the lift, down to the ground from there, and one down for one along
+    const hy = REST - LIFT * c.top / 2, mid = (c.left + c.right) / 2;
+    s += `<path d="M${f(X(c.left))},${f(hy)}H${f(X(c.right))}" stroke="${col}" stroke-width="3" stroke-dasharray="7 5"/>`;
+    for (const e of [c.left, c.right]) s += `<path d="M${f(X(e))},${f(hy)}V${GY}L${f(X(mid))},${f(Y(w))}" fill="none" stroke="${col}" stroke-width="3.5"/><circle cx="${f(X(e))}" cy="${f(hy)}" r="6" fill="${css(good ? 'gold' : 'off')}" stroke="${css('fg')}" stroke-width="1.5"/>`;
+    s += `<circle cx="${f(X(mid))}" cy="${f(Y(w))}" r="7" fill="${col}" stroke="${css('fg')}" stroke-width="1.5"/>`;
+    $('way').innerHTML = s;
+  }
+  // the two ways, a piece a step down, against how deep it is
+  const W = 46, P0 = 92, PW = W * 13;
+  function ways() {
+    const c = shape(state); let s = `<path d="M${P0},122H${P0 + PW}" stroke="${css('muted')}" stroke-width="1.5"/>`;
+    for (let j = 0; j <= 13; j++) s += `<path d="M${P0 + j * W},122v10" stroke="${css('muted')}" stroke-width="1.5"/>`;
+    const bar = (y, t) => { const col = css(ok(t, state) ? 'over' : 'off'), w = Math.min(PW, t * W); let o = `<rect x="${P0}" y="${y}" width="${f(w)}" height="38" fill="${col}" fill-opacity=".35" stroke="${col}" stroke-width="3"/>`; for (let j = 1; j * W < w - 1; j++) o += `<path d="M${P0 + j * W},${y}v38" stroke="${col}" stroke-width="2"/>`; return o + (t > 13 ? `<path d="M${P0 + PW + 9},${y + 7}l11,12l-11,12" fill="none" stroke="${col}" stroke-width="4"/>` : ''); };
+    s += bar(16, width(state, c)) + bar(70, amount(state, c));
+    // one down for one along; and a weight
+    s += `<path d="M14,24H66M18,24L40,46L62,24" fill="none" stroke="${css('fg')}" stroke-width="3.5"/><circle cx="18" cy="24" r="5" fill="${css('fg')}"/><circle cx="62" cy="24" r="5" fill="${css('fg')}"/>`;
+    s += `<path d="M22,106L28,84H52L58,106Z" fill="${css('weight')}" stroke="${css('fg')}" stroke-width="2"/><circle cx="40" cy="77" r="6" fill="none" stroke="${css('fg')}" stroke-width="3.5"/>`;
+    s += `<path d="M${f(P0 + state.d * W)},6V130" stroke="${css('fg')}" stroke-width="5"/>`;
+    $('ways').innerHTML = s;
+  }
+  // every depth by every guess at the ground, each told both ways
+  const C = 21, R = 11, deep = k => D0 + (D1 - D0) * k / (C - 1), guess = r => (5 + r) / 10;
+  const cell = (r, k) => ({ ...state, d: deep(k), g: guess(r), x2: state.x + clamp(state.x2 - state.x, -11, 11) });
+  function every() {
+    const pr = Math.round(state.g * 10 - 5), pk = Math.round((state.d - D0) / (D1 - D0) * (C - 1)); let s = '';
+    for (let k = 0; k < C; k++) { const c = shape(cell(0, k)); for (let r = 0; r < R; r++) { const z = cell(r, k), t = [width(z, c), amount(z, c)], me = r === pr && k === pk, x = 40 + k * 32, y = 8 + r * 24;
+      t.forEach((v, i) => { const good = ok(v, z); s += `<rect x="${x}" y="${y + i * 11}" width="30" height="11" fill="${css(good ? 'over' : 'off')}" fill-opacity="${f(good ? .6 : clamp(.25 + 1.5 * Math.abs(v - z.d) / z.d, .3, .9))}"/>`; });
+      if (me) s += `<rect x="${x}" y="${y}" width="30" height="22" fill="none" stroke="${css('fg')}" stroke-width="4"/>`; } }
+    // told lighter to heavier down the side, nearer to deeper along the foot
+    for (let r = 0; r < R; r += 2) { const h = 7 + r * .9, y = 19 + r * 24; s += `<path d="M${f(18 - h)},${f(y + h * .8)}L${f(18 - h * .6)},${f(y - h * .8)}H${f(18 + h * .6)}L${f(18 + h)},${f(y + h * .8)}Z" fill="${css('weight')}" stroke="${css('fg')}"/>`; }
+    s += `<path d="M40,284L710,274V284Z" fill="${css('muted')}" fill-opacity=".6"/>`;
+    $('every').innerHTML = s;
+  }
+  function draw() {
+    way(); ways(); every(); $('rr').value = state.r;
+    for (const b of $('segW').children) b.setAttribute('aria-pressed', b.dataset.v === state.what);
+    for (const b of $('segG').children) b.setAttribute('aria-pressed', (b.dataset.v === 'known') === (Math.abs(state.g - 1) < 1e-9));
+  }
+  const press = (id, g) => $(id).addEventListener('click', v => { const b = v.target.closest('button'); if (b) { g(b.dataset.v); draw(); } });
+  press('segW', v => { state.what = v; if (v === 'two' || v === 'out') apart(); }); press('segG', v => { state.g = v === 'known' ? 1 : GUESS; });
+  $('rr').addEventListener('input', e => { state.r = +e.target.value; apart(); draw(); });
+  // two pipes are never in one place: the second is put aside
+  function apart() { const need = state.r * (1 + Math.sqrt(SHARE)) + .1, dy = state.d2 - state.d, dx = state.x2 - state.x; if (dx * dx + dy * dy < need * need) { const m = Math.sqrt(need * need - dy * dy), k = dx < 0 ? -1 : 1; state.x2 = state.x + k * m; if (Math.abs(state.x2) > 11) state.x2 = state.x - k * m; } }
+  const move = (second, x, d) => { if (second) { state.x2 = clamp(x, -11, 11); state.d2 = clamp(d, 1.2, D1); } else { state.x = clamp(x, -6, 6); state.d = clamp(d, D0, D1); } apart(); draw(); };
+  const el = $('way'), pos = (e, v) => { const r = $(e).getBoundingClientRect(); return [(v.clientX - r.left) / r.width * 720, (v.clientY - r.top) / r.width * 720]; }; let held = null;
+  el.addEventListener('pointerdown', v => { const [px, py] = pos('way', v), x = (px - 360) / U, d = (py - GY) / U; if (d < 0) return;
+    const far = (a, b) => Math.hypot(x - a, d - b), second = (state.what === 'two' || state.what === 'out') && far(state.x2, state.d2) < far(state.x, state.d), n = second ? [state.x2, state.d2] : [state.x, state.d], near = far(...n) < 2;
+    held = { second, x: near ? n[0] - x : 0, d: near ? n[1] - d : 0 }; try { el.setPointerCapture(v.pointerId); } catch (_) { } move(second, x + held.x, d + held.d); });
+  el.addEventListener('pointermove', v => { if (held) { const [px, py] = pos('way', v); move(held.second, (px - 360) / U + held.x, (py - GY) / U + held.d); } });
+  for (const e of ['pointerup', 'pointercancel']) el.addEventListener(e, () => { held = null; });
+  el.addEventListener('touchstart', v => { if (held) v.preventDefault(); }, { passive: false });
+  el.addEventListener('keydown', v => { const m = { ArrowRight: [.25, 0], ArrowLeft: [-.25, 0], ArrowUp: [0, -.25], ArrowDown: [0, .25] }[v.key]; if (m) { v.preventDefault(); move(v.shiftKey && (state.what === 'two' || state.what === 'out'), ...(v.shiftKey && (state.what === 'two' || state.what === 'out') ? [state.x2 + m[0], state.d2 + m[1]] : [state.x + m[0], state.d + m[1]])); } });
+  $('every').addEventListener('click', v => { const [x, y] = pos('every', v), r = clamp(Math.floor((y - 7) / 24), 0, R - 1), k = clamp(Math.floor((x - 39) / 32), 0, C - 1); state.d = deep(k); state.g = guess(r); apart(); draw(); });
+  apart(); window.__pipe = { state, pull, shape, width, amount, ok, cell, R, C };
+  draw();
+})();
+</script>
+</body>
+</html>
