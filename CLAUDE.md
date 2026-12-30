@@ -240,7 +240,7 @@ archived one, and goes at the top of "Re-ruled" here in a line or two and in `do
 it are working rules, kept.
 
 ### Re-ruled
-- Assigning A = B says only that they are equal at 1, with no scale, and leaves no preferred position; not assigning it (A = B still true) leaves one, the nexus, the one position where a = b. Without knowing A and B, how a stands to b needs no division. The nexus is the median: half the read's capacity on each side. (R1982; replaces the archived R1718 in part. Overtaken in part by the note, T30: "no A=B assignment is even needed"; what stands is the nexus and the median, the note's §1 item 8.)
+None in force: R1982 was archived the same day it was re-ruled (30 Dec 2026, Tom: "ok"); what stood of it is the note's §1 item 8.
 
 ### Wording (kept)
 - The classical Cauchy is the baseline: a statement of ours that contradicts it is a fault to find first. What the series claims on it is the derivation and the framing; cite the classical piece for each fact, and never read a statement about the paint off the stage. (R1699)
