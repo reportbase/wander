@@ -6256,6 +6256,12 @@ Example: v = 3h reads h/v = ⅓, facing back, under R167, and v/(4h) = ¾, facin
 
 ## Appendix A. Rulings cited
 
+**Archived (30 Dec 2026, Tom: "we should archive the rulings and revaluate them"; "I don't want to constantly fight
+them"; "Only our current note is good. If there is a conflict, the note is correct.")** These rulings, R1 to R1981, are
+the record and not in force: `plans/relation-space-note.md` governs the physics, and where a ruling conflicts with it,
+the note is correct. Each comes back only when Tom re-rules it against the note, under a new R number citing the old
+one. The rule lines as they stood are in `docs/archive/rules-2026-12-30.md`.
+
 *Quoted as recorded. "Written up in §…" in this list refers to the session record's sections. Situation numbers here are as numbered when ruled, before 6 October: their 3 is 3 and 4 now, their 4 is 0, their 5 is 3 or 4 known approximately (§2.1).*
 
 - **R37** (25 Sep, ruled in *Reader Geometry as Addressing*; scoped by R173): v and h are magnitudes on [0, 1]; direction comes from which freedom is read and which facing, never from a

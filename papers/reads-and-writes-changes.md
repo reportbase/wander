@@ -3340,6 +3340,14 @@ comes from" (R1979, R1809). Said in §1 after R1979 and in the physics front not
 in fact known, as in a drawn shape, geometry is exact; where not, as good as the stated size. Said in §1 after R1980 and
 in the physics front note.*
 
+*30 December 2026: the rulings archived (30 Dec 2026, Tom: "we should archive the rulings and revaluate them"; "I don't
+want to constantly fight them"; "Only our current note is good. If there is a conflict, the note is correct.") R1 to
+R1981 are the record, not in force; `plans/relation-space-note.md` governs the physics, and where anything conflicts
+with it, the note is correct. `docs/rules.md` and `CLAUDE.md`'s standing rules keep only working rules (the Cauchy as
+baseline and its citation, what is checked and claimed, where things go, the engine); the rest is in
+`docs/archive/rules-2026-12-30.md`. A ruling comes back only as Tom re-rules it, under a new R number. The papers are
+unchanged and were written under the archived rulings.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
