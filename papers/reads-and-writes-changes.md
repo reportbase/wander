@@ -3206,6 +3206,16 @@ assembly their own; they explain how the two meet, not what either is. Said in "
 can be said in the other's terms, they meet at the read–write pair, and the imperfection is the quantization loss, never
 zero at any K. A framing of R1875, R1843 and R1853, said in "For the reader" and in §1; C1.13 cites it.*
 
+*30 December 2026: the papers re-read against R1970–R1974 (Tom: "we know the problem now, re-read the papers and revise
+them accordingly."), part one: For the reader to §2, 22 changes. §1: a read–write pair; the discrete and the continuous
+interlock; the thumb's value stands between relation space and physical space; relation space holds nothing of physical
+space; every computation is physical space's, the write's among it; a read is the same on any two continuous things. §2:
+a read presents the ways a and b stand, weighted; home set by a write; two read–write pairs from one home, said as not
+sorting cleanly; the count comes in with the write; no write keeps a bit at the nexus; three writes at K = 2; pairs
+taken one inside another multiply. Left as worded and put to Tom: the first page's rows of reads with no record, the
+held premise "what reads could tell of it" (R1921, R1935), and R1765's "where relation space and the physical world
+meet".*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

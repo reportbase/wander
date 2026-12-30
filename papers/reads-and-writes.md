@@ -367,40 +367,40 @@ their size."). Relation space is how a and b stand. A read of it presents the Ca
 horizon, the thumb 1, with no backside and no concept of anything (R1955), and it has no size, no whole, no logic and no
 options. Physical space, which is physics named to stand against relation space (R1939), gives the rest: the two things
 and their sizes, the size of the whole they share (R1959), which of them is a, the thumb's value, K, and the write with
-its strategies, its history and every computation (R1801). The whole comes with the two things, so it is not fixed from
-outside in the sense of the test above. The read is in relations and the write in lengths. Things are sorted so, the
-read relation space's and the write physical space's, as far as they will go; the world may not be so cleanly split, and
-where a thing does not sort cleanly that is said, not forced (R1968). Only physical space exists: relation space is no
-second place but pure mathematics, the mathematics of how physical space is experienced. A read is done in physical
-space, an act, and presents that mathematics; it has no state, does not adapt, iterate or calculate, and does the same
-thing every time, what differs from one act to the next coming from physical space, from where it is done and what the
-write lays (R1970). Reads and writes alternate, each a discrete act preceded by one of the other kind, so two reads
-never come in a row, nor two writes; the read is a discrete act presenting the continuous density, on which the write
-lays the discrete, K places with one kept (R1971). The key point is that the discrete interfaces with the continuous:
-"read" and "write" are descriptive words for that interface, a pair, neither had without the other, told apart because
-they are computationally very different, the read computing nothing and what is computed being physical space's, the
-write's among it (R1972). The two interlock, imperfectly: the discrete cannot be said in the continuous's terms, nor the
-continuous in the discrete's, and the imperfection is the quantization loss, 1 − sinc²(π/2K), never zero at any K
-(R1974). One number stands between them, the thumb's value: relation times it is length. The step rules, the handover
-and the two shares need no other length, and m alone is a second, from the thing. So the relation of two anchored
-relations can be known without their size, and a size never without a relation, a measured length being a relation to a
-standard. The knowing is physical space's, us included, never the read's. That is relation space's one power. The ring
-and the circle are part of the full picture and stay in it; they are not needed to understand K. That physical space
-gives K says whose it is, and not that it sets it. What it comes out of is open: the noise hypothesis for it failed as
-worded and is retired; on the one model tried, whose count is handed, the classical width rule accounts for the result
-(§4, "The noise hypothesis, retired"; R1958, R1945). Every piece is classical or on record, and the arrangement is the
-series'.
+its strategies and its history, and every computation, the write's among it (R1801, R1972). The whole comes with the two
+things, so it is not fixed from outside in the sense of the test above. The read is in relations and the write in
+lengths. Things are sorted so, the read relation space's and the write physical space's, as far as they will go; the
+world may not be so cleanly split, and where a thing does not sort cleanly that is said, not forced (R1968). Only
+physical space exists: relation space is no second place but pure mathematics, the mathematics of how physical space is
+experienced. A read is done in physical space, an act, and presents that mathematics; it has no state, does not adapt,
+iterate or calculate, and does the same thing every time, what differs from one act to the next coming from physical
+space, from where it is done and what the write lays (R1970). Reads and writes alternate, each a discrete act preceded
+by one of the other kind, so two reads never come in a row, nor two writes; the read is a discrete act presenting the
+continuous density, on which the write lays the discrete, K places with one kept (R1971). The key point is that the
+discrete interfaces with the continuous: "read" and "write" are descriptive words for that interface, a read–write pair,
+neither had without the other, told apart because they are computationally very different, the read computing nothing
+and what is computed being physical space's, the write's among it (R1972). The discrete and the continuous interlock,
+imperfectly: the discrete cannot be said in the continuous's terms, nor the continuous in the discrete's, and the
+imperfection is the quantization loss, 1 − sinc²(π/2K), never zero at any K (R1974). One number stands between relation
+space and physical space, the thumb's value: relation times it is length. The step rules, the handover and the two
+shares need no other length, and m alone is a second, from the thing. So the relation of two anchored relations can be
+known without their size, and a size never without a relation, a measured length being a relation to a standard. The
+knowing is physical space's, us included, never the read's. That is relation space's one power. The ring and the circle
+are part of the full picture and stay in it; they are not needed to understand K. That physical space gives K says whose
+it is, and not that it sets it. What it comes out of is open: the noise hypothesis for it failed as worded and is
+retired; on the one model tried, whose count is handed, the classical width rule accounts for the result (§4, "The noise
+hypothesis, retired"; R1958, R1945). Every piece is classical or on record, and the arrangement is the series'.
 
 *Every anchored pair, one relation space* (R1959). The relation space is all the ways a and b stand to each other such
 that a + b = 1. It is the same for every anchored pair, whatever a and b are (§1, "One relation space, and prior to
 geometry"; R1692, R1693). An anchored pair here is one that passes the whole test above, anchored, different and
 composed by the turn: an event's time and place are anchored too, but compose by the boost, and are not one ("Not
-relation spaces", below). It has nothing to do with physical space. Its 1 has no size, as the thumb's 1 has none: a
-and b are shares of it. Physical space gives that 1 its size, as it gives the thumb its value (R1955), so what the
-passage above gives physical space is the size of the whole, and a + b = 1 is the relation space's. A sizeless 1 is no
-size, so relation space still has no size and no whole of amounts. The weight from home to a = b, π/4 = 1 − 1/3 + 1/5
-− …, needs no geometry, and is reached only as a total, at no K (R1607). No read has the total. The dual vantage has
-it by declaring B = A, and adding up the weight along the chord has it too, with no length declared (R1766, R1957,
+relation spaces", below). It holds nothing of physical space, no size and no thing. Its 1 has no size, as the thumb's 1
+has none: a and b are shares of it. Physical space gives that 1 its size, as it gives the thumb its value (R1955), so
+what the passage above gives physical space is the size of the whole, and a + b = 1 is the relation space's. A sizeless
+1 is no size, so relation space still has no size and no whole of amounts. The weight from home to a = b, π/4 = 1 − 1/3
++ 1/5 − …, needs no geometry, and is reached only as a total, at no K (R1607). No read has the total. The dual vantage
+has it by declaring B = A, and adding up the weight along the chord has it too, with no length declared (R1766, R1957,
 R1964); a = b is only the place it is counted to.
 
 *π, the sum of the weights* (R1960; Tom: "no distance in relation space, that is physical space. pi/2 is the sum of
@@ -568,14 +568,14 @@ each, which arrives as totals and carries a different weight, the sum share's, e
 marks at 1/3 and 3 where the turn's are at 0.414 and 2.414 (§12, "A ratio of two channels carries the turn's weight").
 Essay 43 gives examples at length.
 
-**Natural or made.** The read works the same on any two continuous things held to a + b = 1 (R1752). That relation space
-may be natural, as it is for a and b above, where more of one already is less of the other; or it may be made, by
-something outside the two that forces the sum, as a scroll bar does with two colours. Two buckets are not a relation
-space by themselves (R1681), and a conserved total does not make them a natural one (R1689); tied by such a third thing
-they can be read as a made one. The same density, home, horizon and nexus are presented either way, and a write lays the
-same K slots on the density. What differs is what they tell. In a natural one a = b is a fact about the two by
-themselves. In a made one it says how the two compare there, under the third thing, and nothing of whether they were
-related before (§5a; R1756). Natural ones are rare.
+**Natural or made.** A read is the same on any two continuous things held to a + b = 1 (R1752). That relation space may
+be natural, as it is for a and b above, where more of one already is less of the other; or it may be made, by something
+outside the two that forces the sum, as a scroll bar does with two colours. Two buckets are not a relation space by
+themselves (R1681), and a conserved total does not make them a natural one (R1689); tied by such a third thing they can
+be read as a made one. The same density, home, horizon and nexus are presented either way, and a write lays the same K
+slots on the density. What differs is what they tell. In a natural one a = b is a fact about the two by themselves. In a
+made one it says how the two compare there, under the third thing, and nothing of whether they were related before (§5a;
+R1756). Natural ones are rare.
 
 **A new nexus.** A stream's own median is the nexus of the two parts a cut makes of it: what lies below the cut and
 what lies above are one whole, a made relation space, equal where the cut stands at the median (R1754). Bringing two
@@ -609,10 +609,10 @@ where a is the greatest, is a third (R220, R221). With n other members each pair
 the near field is 1/(n + 1) (R225). One against the other two is not a pair of that kind: no place is both its nexus and
 its median (a greater than b + c holds 0.21635 of the weight). Two members alone have both a composition of one place
 with another (§2) and a handover, the step that lays the place a write keeps over the whole again, that leaves the
-stage, the read's weight, as it was (§5). So a cycle by the handover is a pair's. Each step of the first page's cycle, a
-step of home, goes along one read, and a read is a pair whatever the members (§5). Drawn as directions they are the same
-three (§10). How many members a relation space has, and so its freedoms, its weight and its total, belongs to the shape
-held whole (§2; R1732, R1769).
+stage, the weight a read presents, as it was (§5). So a cycle by the handover is a pair's. Each step of the first page's
+cycle, a step of home, goes along one read, and a read is between two members, however many the relation space has (§5).
+Drawn as directions they are the same three (§10). How many members a relation space has, and so its freedoms, its
+weight and its total, belongs to the shape held whole (§2; R1732, R1769).
 
 ## 2. The weight on a relation space
 
@@ -677,7 +677,7 @@ all three, the lines meet only when it is in the middle. Why thumb 1 gives four 
 which thumbs give any others in §15b (R1787). Checked in fractions (`plans/closing-thumb.md`,
 `runs/closing-thumb/check.py`).
 
-**The weight.** A read weights the ways a and b can stand by one law. In the ratio s = b/a it is
+**The weight.** A read presents the ways a and b can stand weighted by one law. In the ratio s = b/a it is
 
   1/(1 + s²) per unit of s,
 
@@ -715,10 +715,10 @@ place a write at K = 2 keeps, are one bit for as long as neither name is preferr
 part whatever is preferred ("The nexus with three", below). Exact, and every piece is classical
 (`runs/nexus-facts/check.py`; the nexus's jobs side by side, and what each follows from, in `plans/nexus-facts.md`).
 
-**There is no mean.** The density falls off as 1/s² toward the horizon, too slowly for the ratio to have an average:
-the integral of s against the density grows without bound. A mean needs a finite first moment, and the Cauchy has none
-(Poisson 1824). The median is the read's statistic; the mean, where one is wanted, is carried, and needs a total (§6).
-The sample median estimates the Cauchy's centre with asymptotic efficiency 8/π² (classical).
+**There is no mean.** The density falls off as 1/s² toward the horizon, too slowly for the ratio to have an average: the
+integral of s against the density grows without bound. A mean needs a finite first moment, and the Cauchy has none
+(Poisson 1824). The median is the statistic of the density a read presents; the mean, where one is wanted, is carried,
+and needs a total (§6). The sample median estimates the Cauchy's centre with asymptotic efficiency 8/π² (classical).
 
 So a paint that falls by this law is not settled by averaging. With both sides of home counted, and no mark told by the
 ones before, the average of any number of marks falls just as one mark does, while their median closes in on home. Cut
@@ -806,16 +806,17 @@ The handover's s ↦ ½(s − 1/s) is the slope told from the nexus, related to 
 home, a cycle at K = 2 has home at the old nexus every time (§5, "The same on both sides of home"). In the world, two
 like things joined, each pulling the other alike, have two shapes that they keep as they go, together and against each
 other. Those are the nexus and its mirror, as they have to be where changing the names changes nothing (classical, the
-axes of a symmetric form). It is not said that any read takes home there, nor that it is the better home. Exact
+axes of a symmetric form). It is not said that any write sets home there, nor that it is the better home. Exact
 (`runs/nexus-facts/check.py`, section 10; `plans/nexus-facts.md`). `nexus-home.html` shows the same two things read from
 a and from the nexus. The reading was not found on one short web search.
 
-**How far a home is from the nexus.** Take two reads from one home, the same way round, and between them put the two
-things in each other's place. The first tells s and the second 1/s. From the nexus these are one slope with its sign
+**How far a home is from the nexus.** Take two read–write pairs from one home, the same way round, and between them put
+the two things in each other's place. The first kept place tells s and the second 1/s. (This does not sort cleanly: the
+swap keeps no place, so it is no write, and each read has its own.) From the nexus these are one slope with its sign
 turned, and related together (s ⊕ t, below) they leave nothing, whatever the two things are. From any other home, h as
 told from a, they leave (1 − h²)/2h, again whatever the two things are. That is the gap from the home to the nexus
-related to itself. Only from the nexus and from what lies across from it, one read's two ends, do they leave nothing.
-So a home can be told against *equal*, with no size known and nothing ever level. One read cannot tell it. It takes
+related to itself. Only from the nexus and from what lies across from it, one read's two ends, do they leave nothing. So
+a home can be told against *equal*, with no size known and nothing ever level. One kept place cannot tell it. It takes
 two, kept together, and at K they tell it to within one place.
 
 It is not the same as writing the names the other way round. The names take the home with them, and nothing is learnt by
@@ -1477,11 +1478,11 @@ For a pair, with no gap, the first half gives one number and the second closes i
 place with none of home there, and a move that keeps how much there is of each place at each takes it along, which was
 put in as a clause (R1850). A move that keeps home and its sides moves nothing, so the moves that do not swap the sides
 are the turns (classical), and for every K from 2 up one of them has its K-th step at what lies across. The weight they
-keep is the even one, and the even one is the read's, had from no place being preferred (R1904, argued); physical space
-has it as a count of a write's places (R1968). With the places named by crossing, which takes a third (R1906), it is the
-Cauchy. Without that it need not be. The cubic swing has places alike, any of them home, a quarter round to what lies
-across and the even weight, and the first three edges of its K = 8 places are at 0.168, 0.365 and 0.624, where the
-Cauchy's are at 0.199, 0.414 and 0.668 (computed, `runs/reasons-cold/check.py`).
+keep is the even one, and the even one is what the read presents, had from no place being preferred (R1904, argued);
+physical space has it as a count of a write's places (R1968). With the places named by crossing, which takes a third
+(R1906), it is the Cauchy. Without that it need not be. The cubic swing has places alike, any of them home, a quarter
+round to what lies across and the even weight, and the first three edges of its K = 8 places are at 0.168, 0.365 and
+0.624, where the Cauchy's are at 0.199, 0.414 and 0.668 (computed, `runs/reasons-cold/check.py`).
 
 For three, with a read between any two places (R1907), the places are those of directions, each with the one opposite,
 and the moves are the turns of space (classical in kind: Helmholtz 1868; Lie 1890). They ask that some move turn any
@@ -1561,7 +1562,7 @@ the reason needs (R1930). A relation space that has gaps can be filled in as wel
 there by some read. In standard words the relation space is then complete, as Hilbert's axiom of completeness has it
 (1900).
 
-No read can show whether there is a gap: by the handover the fractions leave every record that the whole does, however
+No record can show whether there is a gap: by the handover the fractions leave every record that the whole does, however
 many reads are kept, and the Cauchy's shares come out by them alone (exact). It gives no fourth member. A fourth is
 something else for a, b and c to stand with, and no way for the three to stand. The K places by themselves give less.
 They fill some gaps and never all, since the places of every K can be counted off in a row and the whole cannot
@@ -1642,12 +1643,11 @@ near, and they take any place to any other, so they are all the turns, and the w
 keep a home and a read through it keep one other place on that read and no more (exact). That is what lies across, and
 every turn takes it along. Then for every K from 2 up some turn has its K-th step there and its 2K-th home.
 
-So the stage gives every K and picks none: a uniform ring can be cut in any count of like places, and the count comes
-in with the read. Without the weight home marks nothing on its read, since some move keeps both and takes any other
-place there to any other (exact). The first page keeps the K places, which are said of a read. What this adds is a
-reason for them: nothing marks a place, and that every place is like every other is, said of a read that closes, that
-its K places are alike. A pair by itself needs more, as before (`plans/why-k-places.md`,
-`runs/why-k-places/check.py`).
+So the stage gives every K and picks none: a uniform ring can be cut in any count of like places, and the count comes in
+with the write. Without the weight home marks nothing on its read, since some move keeps both and takes any other place
+there to any other (exact). The first page keeps the K places, which are said of a read. What this adds is a reason for
+them: nothing marks a place, and that every place is like every other is, said of a read that closes, that its K places
+are alike. A pair by itself needs more, as before (`plans/why-k-places.md`, `runs/why-k-places/check.py`).
 
 *Why a read has a finite number of places* (R1926). Because each place has a next one, to either side, with nothing
 between. Go from home by the next place, and the next, and say it never ended. A read closes, so the places cannot run
@@ -1677,8 +1677,8 @@ word "finite". It says that K is finite and never which K; that K is 2 or more i
 told (`plans/why-finite-k.md`, `runs/why-finite-k/check.py`).
 
 *Why a third should be possible* (R1906). Because a and b have no size. What is to be told is a ratio, b/a. With sizes
-it would be one amount over another. Without them it has to be told by how places stand to each other. Reads that
-cross tell it, and a pair alone has nothing to cross.
+it would be one amount over another. Without them it has to be told by how places stand to each other. Reads that cross
+name it, and a pair alone has nothing to cross.
 
 Take a pair whose places are alike at every K, and so weigh alike. The one sentence and no gap give that of a pair by
 itself ("Why one number should tell it", above; R1930), so nothing of three members is used. By itself it has its
@@ -1722,9 +1722,9 @@ number and gives it no role:
 | the density map, with no constant | the density, normalized by 1/π |
 
 So it is one function used two ways, and they say different things. Read, it is the stage to a continuous paint: the
-weight by which one act holds the relation space whole, and it says nothing about the paint itself. The paint may fall
-evenly or any other way, and it may not have moved at all between one act and the next; the stage is the same (§8). It
-holds turned round as well: the paint says nothing about the stage. Nothing said of the stage turns on what lies in its
+weight one act presents, the relation space whole, and it says nothing about the paint itself. The paint may fall evenly
+or any other way, and it may not have moved at all between one act and the next; the stage is the same (§8). It holds
+turned round as well: the paint says nothing about the stage. Nothing said of the stage turns on what lies in its
 places, of whatever kinds and mixed, so no meaning found in what a place holds is the stage's, and no data settle the
 weight (R1705, R1695). What the map gives is something to calibrate a write's capacity against (§3; R1700, R1965).
 Written, it is a statement about a paint: that a record's draws fall as the density, which is so when the paint is even
@@ -1756,13 +1756,13 @@ three (an octant, 4π/8), π²/8 for four, π²/12 for five.
 *The nexus with three.* Of the two facts met at a pair's nexus ("Two facts at one place", above), *equal* goes on and
 *half way* stops. a = b = c is the one place that the renaming a to b to c leaves. Comparing goes on there: told from
 it, the slope toward each member is (3/√2)·(share − ⅓), three in all, so to compare three things is to read their
-shares. But nothing single lies across from a member. The read from a that goes through a = b = c has the nexus of b
-and c for its horizon, and a = b = c is 0.608 of the way there by weight. It is an edge of no read from a member, at
-any K, so no read tells a bit at it. A read meets three members pair by pair, each pair at a nexus of its own, and
-three reads at K = 2, one to a pair, leave six answers and not eight, one for each order of a, b and c. With n members
-the place where all are equal is at a slope of √(n − 1) from a member. That is half way for two and two thirds of the
-way for four, an edge at K = 3, and for any other n it is an edge of no read (Niven). A balance can tell three at once
-(§5a, "A plate for three"). Exact (`runs/nexus-facts/check.py`).
+shares. But nothing single lies across from a member. The read from a that goes through a = b = c has the nexus of b and
+c for its horizon, and a = b = c is 0.608 of the way there by weight. It is an edge of no read from a member, at any K,
+so no write keeps a bit at it. A read meets three members pair by pair, each pair at a nexus of its own, and three
+writes at K = 2, one on each pair's read, leave six answers and not eight, one for each order of a, b and c. With n
+members the place where all are equal is at a slope of √(n − 1) from a member. That is half way for two and two thirds
+of the way for four, an edge at K = 3, and for any other n it is an edge of no read (Niven). A balance can tell three at
+once (§5a, "A plate for three"). Exact (`runs/nexus-facts/check.py`).
 
 *K is a read's, and not three members' at once.* A pair's relation space can be cut into any whole number of places, all
 alike. That of three members cannot. Alike is said here as it is of a read's places, by moves of the whole that take
@@ -1821,7 +1821,8 @@ so *the members inside always count*: a against the package of b and c has its m
 greatest a third of the time, and joined whole they are the round sphere however they were packaged. Whole against whole
 narrows about the nexus as the packages grow, half of all ratios from 0.58 to 1.73 for two against two and from 0.92 to
 1.09 for sixty-four against sixty-four; large things told so look settled against each other, which is averaging. So
-packaging adds; reads taken one inside another multiply, and there the primes split them (§15b, R1795).
+packaging adds; read–write pairs taken one inside another, each read in the slot the last write kept, multiply, and
+there the primes split them (§15b, R1795).
 
 *A package that counts as one* is made so from outside relation space. The thumb between packages is then 1, whole
 stands to whole as a stands to b, and the Cauchy is the same at every level, without end. But a is now the greatest 53%
@@ -1838,12 +1839,12 @@ neither sets the number of facings nor can tell it (above; R1764). The paint is 
 points, and it is the same under every configuration: the paint has no reason to care whether the relation space has one
 member or eight (R1732).
 
-That gives the split a clean reason. What a configuration changes is the stage's and never the paint's, and the paint
-is the same under every configuration. It does not go the other way (R1888). A pair's law, its nexus and its thumb are
-the same under every count and every K too, and they are the stage's. What is the stage's is what asks nothing of what
-is pointed at (R1705). So every total, π included, is a configuration's and never the paint's, the completion said for
+That gives the split a clean reason. What a configuration changes is the stage's and never the paint's, and the paint is
+the same under every configuration. It does not go the other way (R1888). A pair's law, its nexus and its thumb are the
+same under every count and every K too, and they are the stage's. What is the stage's is what asks nothing of what is
+pointed at (R1705). So every total, π included, is a configuration's and never the paint's, the completion said for
 every count (R1639), and no data settle the weight (R1695), though kept reads tell the count (R1807). "The stage is
-fixed" means the same whatever is played, and a configuration, the shape's or the read's, is never the paint's to set.
+fixed" means the same whatever is played, and a configuration, the shape's or the write's, is never the paint's to set.
 
 **Measured (MEM).** The read of a pair does not change with the number of members: for n = 2 to 8, a million places
 each, the pair's median and its K slots (K = 2 to 64, laid from the map alone) stand within bands sized beforehand from
