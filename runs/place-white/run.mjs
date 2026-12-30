@@ -1,13 +1,13 @@
 // Placing the white by the share (plans/place-white.md): node run.mjs [n a kind] [seed]; three processes, a kind each
 import fs from 'node:fs'; import vm from 'node:vm'; import { fork } from 'node:child_process'; import { fileURLToPath } from 'node:url';
-const BUD = [1, 2, 4, 8, 16], ARMS = ['look', 'near', 'share', 'even'], KIND = ['no cushion', 'one cushion', 'two or more'], me = fileURLToPath(import.meta.url);
+const BUD = [1, 2, 4, 8, 16], ARMS = ['look', 'near', 'share', 'even', 'both'], KIND = ['no cushion', 'one cushion', 'two or more'], me = fileURLToPath(import.meta.url);
 if (process.argv[2] !== 'part') {
-    const n = +(process.argv[2] || 200), seed = +(process.argv[3] || 1);
-    const out = await Promise.all([0, 1, 2].map(k => new Promise(ok => fork(me, ['part', k, n, seed]).on('message', ok))));
+    const n = +(process.argv[2] || 200), seed = +(process.argv[3] || 1), win = +(process.argv[4] || 2);   // (win: done within so many balls' widths)
+    const out = await Promise.all([0, 1, 2].map(k => new Promise(ok => fork(me, ['part', k, n, seed, win]).on('message', ok))));
     out.forEach((m, k) => { console.log(`${KIND[k]}: ${m.N} places; done in 100, by flights ${BUD.join(', ')}; then the middle miss in balls' widths`);
         for (const a of ARMS) console.log('  ' + a.padEnd(7) + m.res[a].map(r => String(Math.round(100 * r.done / m.N)).padStart(5)).join('') + '    ' + m.res[a].map(r => r.mid.toFixed(2).padStart(6)).join('')); });
 } else {
-    const [, , , kind, NN, seed] = process.argv, N = +NN, ctx = vm.createContext({ console, Math, Float32Array, Float64Array, performance });
+    const [, , , kind, NN, seed, win] = process.argv, N = +NN, ctx = vm.createContext({ console, Math, Float32Array, Float64Array, performance });
     vm.runInContext(fs.readFileSync(new URL('../../pool-engine.js', import.meta.url), 'utf8'), ctx);
     const E = vm.runInContext('({R,LX,LZ,POCKETS,simulate,strikeOf,ballOf,MU_TIP,MU,MU_S,E_BALL})', ctx), { R, LX, LZ, POCKETS, MU, MU_S } = E;
     let sd = 7919 * (+kind + 1) + 1000003 * +seed; const rnd = () => { sd = (sd + 0x6D2B79F5) | 0; let t = Math.imul(sd ^ (sd >>> 15), 1 | sd); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
@@ -39,16 +39,19 @@ if (process.argv[2] !== 'part') {
     function fine(L, W, even, i, j, si = 0.5, sj = 0.5) { const f = (i, j) => { const x = place(L, pn(i), tn(j), even); return x ? len(sub(x, W)) : 1e9; }; let d = f(i, j);
         while (si > 0.01) { let got = false; for (const [a, b] of [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [-1, -1], [1, -1], [-1, 1]]) { const x = Math.max(0, Math.min(NP - 1, i + a * si)), y = Math.max(0, Math.min(NT - 1, j + b * sj)), e = f(x, y); if (e < d) { d = e; i = x; j = y; got = true; } } if (!got) { si /= 2; sj /= 2; } }
         return { i, j, d, p: pn(i), t: tn(j) }; }
-    const hal = (i, b) => { let f = 1, r = 0; while (i) { f /= b; r += f * (i % b); i = Math.floor(i / b); } return r; }, miss = (r, W) => r.ok ? len(sub(r.at, W)) : 99, near4 = 4 * R;
+    const hal = (i, b) => { let f = 1, r = 0; while (i) { f /= b; r += f * (i % b); i = Math.floor(i / b); } return r; }, miss = (r, W) => r.ok ? len(sub(r.at, W)) : 99, near4 = 2 * R * +win;
     // each arm: the misses of its flights in turn (it stops when done)
     const arms = {
         look(L, W, n) { const o = []; for (let k = 1; k <= n && !(o.at(-1) <= near4); k++) o.push(miss(fly(L, P0 * Math.pow(P1 / P0, hal(k, 2)), T0 + (T1 - T0) * hal(k, 3)), W)); return o; },
         near(L, W, n) { const o = []; let best = [0.5, 0.5], bd = 1e9; const go = x => { const m = miss(fly(L, P0 * Math.pow(P1 / P0, x[0]), T0 + (T1 - T0) * x[1]), W); o.push(m); if (m < bd) { bd = m; best = x; return true; } return false; };
             const h = Math.ceil(n / 2); for (let k = 1; k <= h && bd > near4; k++) go([hal(k, 2), hal(k, 3)]); let s = 0.35 / Math.sqrt(h);
             for (let k = h; k < n && bd > near4; k++) { const a = 2 * Math.PI * hal(k, 2), x = [best[0] + s * Math.cos(a), best[1] + s * Math.sin(a)].map(v => Math.max(0, Math.min(1, v))); if (!go(x)) s *= 0.85; } return o; },
-        share(L, W, n, even = false) { const F = net(L, even), G = guesses(L, F, W, even), o = [], done = () => o.at(-1) <= near4;
-            for (const g0 of G) { let g = g0, aim = W, bd = 1e9, bad = 0; while (o.length < n && !done() && bad < 3) { const r = fly(L, g.p, g.t), m = miss(r, W); o.push(m); if (m < bd - 0.1) { bd = m; bad = 0; } else bad++; if (!r.ok) break;
+        share(L, W, n, even = false, tried = []) { const F = net(L, even), G = guesses(L, F, W, even), o = [], done = () => o.at(-1) <= near4;
+            for (const g0 of G) { let g = g0, aim = W, bd = 1e9, bad = 0; while (o.length < n && !done() && bad < 3) { const r = fly(L, g.p, g.t), m = miss(r, W); o.push(m); tried.push([g.i / (NP - 1), g.j / (NT - 1)]); if (m < bd - 0.1) { bd = m; bad = 0; } else bad++; if (!r.ok) break;
                 aim = [aim[0] + W[0] - r.at[0], aim[1] + W[1] - r.at[1]].map((v, j) => Math.max(-(j ? BZ : BX), Math.min(j ? BZ : BX, v))); g = fine(L, aim, even, g.i, g.j, 1, 1); } if (o.length >= n || done()) break; }
+            return o; },
+        both(L, W, n) { const tried = [], o = arms.share(L, W, Math.min(n, 4), false, tried); let bd = Math.min(...o), best = tried[o.indexOf(bd)], s = 0.12;
+            for (let k = 1; o.length < n && bd > near4; k++) { const a = 2 * Math.PI * hal(k, 2), x = [best[0] + s * Math.cos(a), best[1] + s * Math.sin(a)].map(v => Math.max(0, Math.min(1, v))), m = miss(fly(L, P0 * Math.pow(P1 / P0, x[0]), T0 + (T1 - T0) * x[1]), W); o.push(m); if (m < bd) { bd = m; best = x; } else s *= 0.85; }
             return o; },
         even(L, W, n) { return arms.share(L, W, n, true); } };
     const res = {}; for (const a of ARMS) res[a] = BUD.map(() => ({ done: 0, m: [] })); let kept = 0;

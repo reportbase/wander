@@ -44,3 +44,14 @@ Done if the ball goes down, the white stays up and it stops within two balls' wi
 5. The share is ahead of even at every count in the first two kinds, by 20 or more at the first flight with no cushion.
 
 *It fails at the task* if at 8 flights it is behind near in two kinds of the three.
+
+## Seen in a trial, before the full run
+
+Thirty places a kind were flown first, with a draw of its own (seed 9001). The predictions above stand as written, though the trial already
+goes against the first (look's first flight is done in half of the no-cushion places, two balls' width being wide there).
+
+- The share's first guess is good and its corrections stop helping after about four flights, so an arm is added, *share, then near*:
+  the share for up to 4 flights, then steps about its best that shrink, as in *near*. Its prediction (6): at 16 flights it is level with near
+  or ahead in all three kinds, and at 4 flights ahead in all three.
+- The whole is run again with done meaning within one ball's width (2R). Prediction (7): there the share's lead over near at 4 flights is
+  larger than at two widths in the no-cushion kind.
