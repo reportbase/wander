@@ -3094,6 +3094,15 @@ license is back as it was; §1 no longer has the read present the nexus. In the 
 K slots, with a sentence that its read and write do not sort cleanly (R1968), and computing is by ratios (§10). C2.41
 and C2.53 follow. The heading "K is a read's, and not three members' at once" is left for Tom. No ruling is made.*
 
+*30 December 2026: R1968's sort, §3 and §4 (Tom: "yes"), each sentence checked against its passage. Six change: a read
+from a comes to its value, and has none (§3); the next read is of the ratio the handover lands on, not of which of two
+it came from (§4, "What the reads do not hold"); the toolbar's height is the read presenting the curve; its second write
+lays coarser places than its first; what is read is continuous; a write misses as often as its K places miss of the
+whole. Left, as not sorting cleanly (R1968): "what the read is counted in", R1757's own words for the thumb; "bits a
+read" as a rate, a count of acts the tables of §5 use too; "how often it is read", a stream's rate, R1810's words; and
+"read at the parts' own K" and "read finely enough" in the aggregate passages, R1804's words, where the K is a write's.
+No ruling is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
