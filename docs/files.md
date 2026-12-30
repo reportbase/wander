@@ -1078,6 +1078,11 @@ with its stops left out, each with its list, green where the two agree and viole
 half to two, what it costs for a hand that goes by chance, and how many goings undo the one before. `?reach=` 0.51 to 2;
 `?shaken=1`; `?go=0`. `window.__elastic` (`state`, `run`, `evenly`, `hand`, `shared`, `walk`, `deep`, `reachOf`, `lies`,
 `cost`, `draw`, `long`). `runs/gives-way/check.py` is the paper's own run. No text on it.
+Since 30 Dec 2026 (Tom: "yes, add it to the demo") the hand can be held still (THE HAND HELD STILL; §15a's "Hollows
+that are shaken", C5.95): the goings of a shaken marble, in their order and with no times, place the hand, a band over
+the card and the same band by the number of goings in `#told`, which stands where the two ways were. `?still=1`; `?x=`
+0 to 8; `?shaken=2` is shaken hard. `hold`, `sides`, `bands`, `SHAKE` on the hook. The knocks are the card's own, not
+the paper's.
 
 *`leaf-stream.html`, a leaf on a stream that forks (29 Dec 2026, Tom: "build the next demo").* `plans/claim-demos.md`,
 section 64; the picture in §15a's "A ridge" (C5.30, R1835). A stream drawn as wide as its flow, forking five times into
