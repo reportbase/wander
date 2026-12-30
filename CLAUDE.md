@@ -240,7 +240,7 @@ archived one, and goes at the top of "Re-ruled" here in a line or two and in `do
 it are working rules, kept.
 
 ### Re-ruled
-(None yet.)
+- Assigning A = B leaves no preferred position in relation space; not assigning it leaves one, the nexus, the one position where a = b. Without A and B, a and b compare without division, by their relation alone. The nexus is the median: half the read's capacity before it, half after. (R1982; replaces the archived R1644, R1718)
 
 ### Wording (kept)
 - The classical Cauchy is the baseline: a statement of ours that contradicts it is a fault to find first. What the series claims on it is the derivation and the framing; cite the classical piece for each fact, and never read a statement about the paint off the stage. (R1699)
