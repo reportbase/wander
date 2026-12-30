@@ -3216,6 +3216,33 @@ taken one inside another multiply. Left as worded and put to Tom: the first page
 held premise "what reads could tell of it" (R1921, R1935), and R1765's "where relation space and the physical world
 meet".*
 
+*30 December 2026: the re-read against R1970–R1974, part two: §3 to §5a, 56 changes. §3 and §4: two things meet in a
+read–write pair; the density does not rest on K; the joined ring is still K places, discrete; the peak is the density's;
+the discrete meets a stream at a read and its write; a byte is eight writes of two, each with its read; the slot edges
+are exact and the loss between them is how the two interlock, imperfectly (R1974); "to browse is a person's doing" cut;
+between a read and the next there is only the first one's write. §5 and §5a: the places and edges the next write lays;
+one read–write pair does not ask for the clause; the kept place tells only the side; the next read presents the whole
+again; eight read–write pairs keep a byte; the discrete meets the continuous at the read–write pair, never exactly; a
+second ratio, kept, holds what the first drops; the kept places of one pair cannot tell the read's orientation; new as
+an assembly, not as an account of what the continuous or the discrete is (R1973); in §5a relation space is said as
+mathematics, the nexus where a balance settles, the thumb's value physical space's. Kept as ruled: "the capacity to
+read" (R1706, R1730). Put to Tom: the §5a heading "Where relation space and the world meet", R1752's made relation
+space, R1755's "the read forces a thumb", the heading "One pair, two uses", "N is never read, only K", and whether
+R1939's meeting at the thumb's value and R1972's at the read–write pair are one.*
+
+*30 December 2026: the re-read against R1970–R1974, part three: §6 to the Closing, 106 changes. §6 to §14: the K places,
+slots and edges are the write's; what the read presents has rates, ignorances and [0 : 1]; kept places tell; a vantage's
+reads are taken in turn, each an act with its write, and its many reads at once are lines in the mathematics, not acts;
+"sweep" gone from our prose; the pool engine's reads before contact said as not sorting as the cycle does. §15 to the
+Closing: bits and digits a read held are what its write keeps; "browse" in our prose is the cycle or home; the cull is
+no longer called the interface, the two meeting at the read–write pair, imperfectly (R1974); §15b's byte is eight
+read–write pairs; §16's statistical method is "the read's route", since a read computes nothing; the Closing says read
+and write are words for one interface, and that the papers work out how the discrete and the continuous meet, not what
+either is (R1973). Put to Tom: headings that are anchors ("The browse, run on a page", "Where the browse goes is the
+stream's", "What a later read sorts", "Where the read wins, measured, and only there", "The sign no read sees", "What
+the read alone holds"), the world-of-cycles hypothesis's wording (R1966), reads of a pull, R1765's nexus where relation
+space and the world meet, and the page title "K, the capacity to read".*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

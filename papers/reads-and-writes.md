@@ -1906,20 +1906,20 @@ The count and each slot's weight are the same in thumbs and in the thumb's value
 is kept, one of K slots, and its log₂ K bits, are the write's; the read lays, keeps and marks nothing. The first page
 is left in its own words, and its "every read has its K places" is said of the read done from physical space (R1958).
 
-**K is laid on top** (R1950; Tom: "we have k discrete slots thats it.   but a relation space creates the curviture.
-we just overlay k on top."). Two things meet in a read, and each brings its own. K brings slots, a finite number of
-them, each with a next, and nothing else: no curve, no weight and no widths. The relation space brings the curve,
-which along a read is its weight, dt/(1 + t²), the same at every K and with no K at all (§10, "The fisheye is the
-curve on one read"; R1690, R1937). Laid on it, the slots come out alike in weight and unlike in width along a straight
-line. So that the K places are alike is said of slots laid on that weight, and is no property of slots by themselves:
-K slots laid on two buckets are as discrete and have no curve.
+**K is laid on top** (R1950; Tom: "we have k discrete slots thats it. but a relation space creates the curviture. we
+just overlay k on top."). Two things meet in a read–write pair, and each brings its own. K brings slots, a finite number
+of them, each with a next, and nothing else: no curve, no weight and no widths. The relation space brings the curve,
+which along a read is its weight, dt/(1 + t²), the same at every K and with no K at all (§10, "The fisheye is the curve
+on one read"; R1690, R1937). Laid on it, the slots come out alike in weight and unlike in width along a straight line.
+So that the K places are alike is said of slots laid on that weight, and is no property of slots by themselves: K slots
+laid on two buckets are as discrete and have no curve.
 
-*The read does not rest on the write.* K is the write's (R1955), so the first page, taken by itself, seems to get the
-read's curve from something of the write's. It need not. The other way round puts in no K: where a third is possible and
-reads close, let moves that keep a weight take any place to any other, and the Cauchy follows, with room on it for every
-K (R1904; argued, on Salzmann's theorem). So the read's curve stands with nothing laid on it, and the write's K places
-come after. The first page's way is a swap for this one, and neither saves a premise; what does the work on the first
-page is the move, which is of the whole relation space, and not the count.
+*The density does not rest on K.* K is the write's (R1955), so the first page, taken by itself, seems to get the read's
+curve from something of the write's. It need not. The other way round puts in no K: where a third is possible and reads
+close, let moves that keep a weight take any place to any other, and the Cauchy follows, with room on it for every K
+(R1904; argued, on Salzmann's theorem). So the density stands with nothing laid on it, and the write's K places are laid
+on it. The first page's way is a swap for this one, and neither saves a premise; what does the work on the first page is
+the move, which is of the whole relation space, and not the count.
 
 **The relation space is the unit.** It is given whole and is indivisible: no part of it is that relation space, for a
 piece loses home or the horizon, and with them the exchange that fixes the nexus (R1643). The K slots laid on it are
@@ -1935,12 +1935,12 @@ is home's own other side (§5, "No join is put in"), and any law cut into K equa
 shared among them is the Cauchy's. And infinity is reached, not resolved: past the last edge, distance is a writer's
 to count (R1630). K is how finely the write is laid.
 
-**A write's K places are a ring of K pointers.** The capacity is K pointers, each to the next and the last to the
-first (how the ring closes is §5), and it is the single vantage's (R1703); the map has no pointers and makes none.
-Each pointer points at whatever shows up there. What a write lays is that ring, K places and no more; the read has no
-pointers and no K, only the density (R1955). Joined, the ring has no first place, no last and no gap, and that is the
-continuity it has; the continuum is the relation space's, the map's and the paint's (R1707). The map is the one on
-which such a ring lies evenly, each slot the last one turned (R1706).
+**A write's K places are a ring of K pointers.** The capacity is K pointers, each to the next and the last to the first
+(how the ring closes is §5), and it is the single vantage's (R1703); the map has no pointers and makes none. Each
+pointer points at whatever shows up there. What a write lays is that ring, K places and no more; the read has no
+pointers and no K, and presents only the density (R1955). Joined, the ring has no first place, no last and no gap, and
+it is still K places, discrete; the continuum is the relation space's, the map's and the paint's, what the read presents
+(R1707, R1971, R1974). The map is the one on which such a ring lies evenly, each slot the last one turned (R1706).
 
 **The read by itself.** The whole of a read can be put as two facts, and a capacity for the write that lays slots on
 it (R1955), with nothing said of what is read (R1751). *It is densest at its centre*: with a side either way, the
@@ -1950,9 +1950,9 @@ they are one fact seen two ways; for other laws they come apart ("What breaks wi
 is the same for every slot, so the slots are narrow near the centre and wide far out; and the peak is no mark on a
 place, since every place has it when it is the centre.
 
-Every place is one whole, a + b = 1. No place has more in it than another; what differs from place to place is only
-the ratio of a to b, and that ratio is which place it is. So the peak can't come from the places. It is the read's,
-and it goes where the centre goes. This is the same whatever a and b are (`any-centre.html`).
+Every place is one whole, a + b = 1. No place has more in it than another; what differs from place to place is only the
+ratio of a to b, and that ratio is which place it is. So the peak can't come from the places. It is the density's, and
+it goes where the centre goes. This is the same whatever a and b are (`any-centre.html`).
 
 Let a and b recombine linearly (§2), which is what moves a centre. The densities that look the same from every centre
 are then 1/(1 + αs + γs²), with two numbers free. A peak at the centre needs the density level there, so α = 0, and
@@ -1993,7 +1993,7 @@ asks what falls in a slot. The paint falls in the K slots, evenly or not, and is
 can be understood completely with no idea of the paint. What is put in here, where one pair is read, is the linear rule
 or what it comes out of (R1819), that the capacity is finite, and either that going on past the last place changes
 nothing but the names, or a peak with neither a nor b preferred ("A renaming in place of the peak", above). For the
-whole relation space it is a third possible and the K places of every read, and that neither is preferred comes out
+whole relation space it is a third possible and the K places laid on every read, and that neither is preferred comes out
 (R1830). The size of K is left free, and the thumb only as a length. The price is the same fact turned round: no paint
 could show it (R1695). Checked in symbols and in fractions; the pieces are classical, and that the peak picks the turn
 was not searched for (`plans/read-alone.md`).
@@ -2035,12 +2035,12 @@ the table was not searched for. The pages that show each row are `any-centre.htm
 **Nothing picks a point.** A thing faces, and the single vantage inherently forces a selected point (R1701, R1703): one
 vantage holds one hemisphere, no size and a finite capacity, and the forcing is the vantage's, never a thing's. The
 direction faced is the orientation, and it sets which end is home, all a, and which the horizon, all b (R1744). In
-ratios the read needs nothing more: the nexus, s = 1, and the density carry no scale and no point; the density is the
-read's, had by physical space as a count of a write's places, and its law rests on what is put in for the read (§2;
-R1850, R1924, R1968). The single vantage forces *that* a point is selected: K slots must have edges, the first of them,
-at K = 2, the nexus. They leave nothing of a continuous paint unheld, so whatever arrives is in some slot, moved or
-still. That the slot it is in is *kept* is the write's, and put in beside the read (the first page; R1847). Which slot
-is kept is the play's: the write's tip comes from outside (R1669).
+ratios nothing more is needed: the nexus, s = 1, and the density carry no scale and no point; the density is what the
+read presents, had by physical space as a count of a write's places, and its law rests on what is put in for the read
+(§2; R1850, R1924, R1968). The single vantage forces *that* a point is selected: K slots must have edges, the first of
+them, at K = 2, the nexus. They leave nothing of a continuous paint unheld, so whatever arrives is in some slot, moved
+or still. That the slot it is in is *kept* is the write's, and put in beside the read (the first page; R1847). Which
+slot is kept is the play's: the write's tip comes from outside (R1669).
 
 The thumb is the gap between the pivot, where a read is taken from, and the picked point, and it is the read's unit,
 what the read is counted in (§5a, §7; R1822, R1757). As a ratio it is 1, one of a counting as one of b (§2; R1761), so
@@ -2059,20 +2059,20 @@ R1766).
 
 **The Cauchy is the read's mechanism, said as a weight** (R1878, R1702; Tom: "the cauchy is component of a large
 mechanism. it can't be pulled out as a stand alone part. it is the mechanism."). The discrete meets a continuous stream
-through a finite capacity, which is a write's (R1965). The Cauchy is not one part of the read, made by another part. The
-ratio, the join, the nexus, what lies across and the steps that keep it, of every size, come with it, all together and
-none first. The K places do not: they are the write's, laid on it, and it has even room for them at every K (R1965).
-Pulled out, as a curve on a line with two ends, no step leaves it as it was. Joined, and read as b/a, its steps are
-relations composed. It does not say which K, where home is, or what is kept.
+at a read and its write, and the finite capacity there is the write's (R1965, R1972). The Cauchy is not one part of the
+read, made by another part. The ratio, the join, the nexus, what lies across and the steps that keep it, of every size,
+come with it, all together and none first. The K places do not: they are the write's, laid on it, and it has even room
+for them at every K (R1965). Pulled out, as a curve on a line with two ends, no step leaves it as it was. Joined, and
+read as b/a, its steps are relations composed. It does not say which K, where home is, or what is kept.
 
-*Capacity, thumb and map, one package.* They come together in a write, none first (R1702, R1965). A read has the thumb
-and the map and no capacity: the density in thumbs, the same at every K and with none. The capacity is the K places,
-joined, with the steps from each to the next. The thumb is the unit they are counted in, from home to the nexus. The
-map is the weight. A single vantage that is to write has all three (R1703). The slots need the thumb: they must have
-edges, and at K = 2 the one edge is the nexus. The thumb is 1 with no slots, since neither a nor b is preferred (§2;
-R1761), but nothing selects the point where it ends except the capacity. The slots need the map, to be equal shares of
-something, and equal shares are laid about a unit, so many of them. The pattern is §5's, a bit and its relation space
-each implying the other (R1645). The package is the reading of classical quantization.
+*Capacity, thumb and map, one package.* They come together in a write, none first (R1702, R1965). A read presents the
+map in thumbs and has no capacity: the density, the same at every K and with none. The capacity is the K places, joined,
+with the steps from each to the next. The thumb is the unit they are counted in, from home to the nexus. The map is the
+weight. A single vantage that is to write has all three (R1703). The slots need the thumb: they must have edges, and at
+K = 2 the one edge is the nexus. The thumb is 1 with no slots, since neither a nor b is preferred (§2; R1761), but
+nothing selects the point where it ends except the capacity. The slots need the map, to be equal shares of something,
+and equal shares are laid about a unit, so many of them. The pattern is §5's, a bit and its relation space each implying
+the other (R1645). The package is the reading of classical quantization.
 
 Capacity alone does not say which map, since any density can be cut into K equal shares. With a third possible the K
 places laid on every read have the Cauchy at any one K (§2; R1830, R1850). A pair with no third has it where, at every
@@ -2116,9 +2116,10 @@ the thumb is, or of what lies on each side of it, the place meant is the thumb's
 **One write keeps log₂ K bits.** A write lays all of K on the read in one act (§10; R1780; R1955), so what it keeps is
 which of its K places, log₂ K bits (R1821). At K = 2 that is one bit, which side of the nexus. The same slot can be had
 by log₂ K writes at K = 2, a bit each, where K is a power of two (§4, §5); for another K by writes of its factors, one
-inside the last (§15b). A byte is one write of 256 slots or eight writes of two. The two differ in how many acts they
-take and in what each act needs held, 256 slots or 2, and not in the slot. The bits are the length of the record. How
-much of them is news about the paint is less wherever the paint leans ("The capacity is spent two ways", below).
+inside the last (§15b). A byte is one write of 256 slots or eight writes of two, each with its read. The two differ in
+how many acts they take and in what each act needs held, 256 slots or 2, and not in the slot. The bits are the length of
+the record. How much of them is news about the paint is less wherever the paint leans ("The capacity is spent two ways",
+below).
 
 **N is never read, only K.** N, how many things lie out there, never enters a read, and nor does how much there is.
 The reason is not that N is hidden. A and B are continuous streams, so there is no N in them to know: a count comes
@@ -2226,21 +2227,20 @@ paint on the stage"), and one that goes round as the places do, as a wheel does,
 this squeeze seen in one place.
 
 *An uneven one is the play's.* The stage's squeeze is even everywhere, since any place can be home (§2; R1824), so one
-that is stronger in some places than in others is always the play's. An even one may be the play's too, and no read
+that is stronger in some places than in others is always the play's. An even one may be the play's too, and no record
 tells it from the stage's. Whether an uneven one could hide, the places still seeming alike, was tried in a made-up
 world (IVG). Two things are let go together on a road. The gap between them is b, and how much it opens for a step of
 road is a. Empty road adds to b/a, and what is there takes from a/b, which draws the two together. Home is where they
-meet, and what lies across is where the gap stops opening. Let any two come home after the same length of road,
-wherever they are let go, and let what lies across be half way. Then the pull is the same everywhere (exact). From
-each place take the gap half way on of two let go there. As the place is moved that gap changes by two parts, and each
-is 0 because what lies across is half way, once on the way out and once on the way home. So it is the same from
-everywhere. How much the gap between any two opens is then a fixed number of times what it was half way back, with the
-sign turned, and a pull that does this is even. Coming home is not enough by itself. A pull twenty-five times as
-strong at one place as at another brought every two home after one length, and what lay across was then off half way
-by up to two of the sixteen places at K = 8. None of 2,000 made-up pulls hid, nor any of the ten that came nearest
-when a search pushed them. With a, b and c no half way need be asked for. If going on along every read comes home,
-what is there is even, for anything smooth (Pries 2009; Green 1963 where all come home after one length and none
-crosses itself).
+meet, and what lies across is where the gap stops opening. Let any two come home after the same length of road, wherever
+they are let go, and let what lies across be half way. Then the pull is the same everywhere (exact). From each place
+take the gap half way on of two let go there. As the place is moved that gap changes by two parts, and each is 0 because
+what lies across is half way, once on the way out and once on the way home. So it is the same from everywhere. How much
+the gap between any two opens is then a fixed number of times what it was half way back, with the sign turned, and a
+pull that does this is even. Coming home is not enough by itself. A pull twenty-five times as strong at one place as at
+another brought every two home after one length, and what lay across was then off half way by up to two of the sixteen
+places at K = 8. None of 2,000 made-up pulls hid, nor any of the ten that came nearest when a search pushed them. With
+a, b and c no half way need be asked for. If going on along every read comes home, what is there is even, for anything
+smooth (Pries 2009; Green 1963 where all come home after one length and none crosses itself).
 
 That a pair's pull has to be even is known in other words, for a pull that is nowhere 0: of all smooth round outlines
 with a centre, only an ellipse is cut into four equal parts by every two of its diameters that lie across from each
@@ -2252,17 +2252,17 @@ stage. What the squeeze may be in the world is left open. **Checked** (`runs/rea
 **Joined at any count.** Let one and the same step take each place to the next, and let the last step land on the first.
 Then the places swell on a straight line as a ring's do, whatever the count. Even steps never come back, nor do
 doublings; only a turn does. And the count needs no formula: a record that holds any four edges in a row can go on by
-the same step, out past the end of the line and in at the other, and count until the first comes round. In a read that
-is 2K: K out to what lies across, and K home. The going on and the counting are the record's; a write's places are laid
-at once (R1643, R1814, R1955). The joining by itself is not enough: a row of even marks whose last is only called next
-to its first has one step unlike the rest. A step here takes every mixture to a mixture, as a read's does (§2), and a
-line has only three kinds of it. Their fours have one number each, wherever the four begin: 4/3 for even steps, under it
-for doublings and their like (9/7 for 1, 2, 4, 8), and over it for a turn. A turn comes home after N steps at certain
-steps only, and the K places are one of these, the one that does so the first time round. What is counted is the places
-laid. How many things a stream holds never enters, and the edges are the same whatever that number is (R1730). The three
-kinds, and that a step which comes home is a turn, are classical; the use made of them here was not searched for.
-**Checked** (`runs/read-alone/joined.py`): in fractions for N = 3 to 120, and by going on from four edges for N = 4 to
-200, 997 and 1000 (`four-edges.html` shows it).
+the same step, out past the end of the line and in at the other, and count until the first comes round. For the K places
+laid on a read that is 2K: K out to what lies across, and K home. The going on and the counting are the record's; a
+write's places are laid at once (R1643, R1814, R1955). The joining by itself is not enough: a row of even marks whose
+last is only called next to its first has one step unlike the rest. A step here takes every mixture to a mixture, as a
+read's does (§2), and a line has only three kinds of it. Their fours have one number each, wherever the four begin: 4/3
+for even steps, under it for doublings and their like (9/7 for 1, 2, 4, 8), and over it for a turn. A turn comes home
+after N steps at certain steps only, and the K places are one of these, the one that does so the first time round. What
+is counted is the places laid. How many things a stream holds never enters, and the edges are the same whatever that
+number is (R1730). The three kinds, and that a step which comes home is a turn, are classical; the use made of them here
+was not searched for. **Checked** (`runs/read-alone/joined.py`): in fractions for N = 3 to 120, and by going on from
+four edges for N = 4 to 200, 997 and 1000 (`four-edges.html` shows it).
 
 **Four edges tell where the vantage stands.** Two places side by side on a line look alike only from where the
 distances to their two outer edges are as the two widths, and those places make a circle (Apollonius's). Three places
@@ -2406,14 +2406,14 @@ read, as if it read or owned the relation space, is the confusion this division 
 
 **What counts as a write.** A write is what the reads do not hold, kept in the world whether or not anyone knows it
 (R1746). A stone is one: a thing with a size is a write, whether or not it is measured (R896). What living things do,
-consciousness, ideas, mathematics as something people do, love, is out of scope, and nothing here is said of it
-(R1747). A number in a unit is an amount and never a write; a count gives a size and does not write one; and a
-convention or a frame is never a write (R1421, R1176, R1175). The slot a cycle keeps (R1664) is a write when something
-in the world keeps it, as a scattered photon keeps which path an atom took (§15). Where nothing does, it is the
-mathematics of what a write would have to keep, and the bits this paper takes from data by running the cycle on them
-are bookkeeping about the data. A write need not have mass (R1463), and there is no write without a read: the pair is
-read–write (R1128). What making a write does is below (R1748); what does the keeping is known only where the other
-party can be named, and what rests on it stands provisionally (R1713).
+consciousness, ideas, mathematics as something people do, love, is out of scope, and nothing here is said of it (R1747).
+A number in a unit is an amount and never a write; a count gives a size and does not write one; and a convention or a
+frame is never a write (R1421, R1176, R1175). The slot a cycle keeps (R1664) is a write when something in the world
+keeps it, as a scattered photon keeps which path an atom took (§15). Where nothing does, it is the mathematics of what a
+write would have to keep, and the bits this paper takes from data by running the cycle on them are bookkeeping about the
+data. A write need not have mass (R1463), and there is no write without a read, nor a read without its write: the pair
+is read–write (R1128, R1972). What making a write does is below (R1748); what does the keeping is known only where the
+other party can be named, and what rests on it stands provisionally (R1713).
 
 **What the reads do not hold** is of two kinds (`plans/what-is-a-write.md`). One is *which one of K*. The handover lands
 s and s ⊕ 1 on one ratio (§5), so the next read is of that ratio, and not of which of the two it came from. The other is
@@ -2449,16 +2449,16 @@ as you like, and so a stone, met more often than can be counted, is written whol
 made, with many things each holding part of the same record. Nothing jumps when a part is kept; the jump is where the
 photon is read and one of two answers is left, and how one comes to be left is not said here.
 
-**Reads are synthesized into writes.** A write, where it is a slot kept, one of K, holds log₂ K bits. It can be laid
-in one act, and it can be put together from log₂ K acts at K = 2, a bit each: a byte, a write of 256 slots, is one act
-of 256 or a synthesis of eight (R1664, R1821). Two ways of synthesis give the same write bit for bit (BYS run 1): the
-**pivot moved**, each new read taken from the middle of what the kept places leave so far (R1836), as parallax moves a
-standpoint; and the **paint moved**, the handover laying the kept slot over the whole relation space again (§5). The
-first is a move and the second a stretch, put in where it is used (R1831). Against a moving stream they part. With the
-same reads and the same count the pivot moved holds deeper, on the first-passage law, and its misses come less in
-bursts, while the fixed slots of the paint moved are left and entered again at their edges; what the pivot moved gives
-up is the address, its write the record of its moves (`runs/rtm/rtm.py`; on the wind at Jena by a tenth of a bit,
-`rtm2.py`). The way is named, and nothing is said about what does the synthesizing (R1332).
+**Reads are synthesized into writes.** A write, where it is a slot kept, one of K, holds log₂ K bits. It can be laid in
+one act, and it can be put together from log₂ K acts at K = 2, a bit each: a byte, a write of 256 slots, is one act of
+256 or a synthesis of eight read–write pairs at K = 2 (R1664, R1821, R1972). Two ways of synthesis give the same write
+bit for bit (BYS run 1): the **pivot moved**, each new read taken from the middle of what the kept places leave so far
+(R1836), as parallax moves a standpoint; and the **paint moved**, the handover laying the kept slot over the whole
+relation space again (§5). The first is a move and the second a stretch, put in where it is used (R1831). Against a
+moving stream they part. With the same reads and the same count the pivot moved holds deeper, on the first-passage law,
+and its misses come less in bursts, while the fixed slots of the paint moved are left and entered again at their edges;
+what the pivot moved gives up is the address, its write the record of its moves (`runs/rtm/rtm.py`; on the wind at Jena
+by a tenth of a bit, `rtm2.py`). The way is named, and nothing is said about what does the synthesizing (R1332).
 
 **Three kinds of synthesis.** A write: one slot kept of K, a place among K slots, with no total. Parallax or a carried
 link: a scale, in thumbs. The dual vantage: every read joined into one figure with B = A declared, the whole, π at the
@@ -2575,17 +2575,16 @@ edges take only square roots at K = 2, 4, 8 … and at every other K whose 2K-go
 5, 6, 10 …), and higher roots at the rest, is a fact of that arithmetic and gives no K a place: every K is free alike
 (R1801).
 
-**Relation space is the read, physical space the write** (R1939; Tom: "I don't think the thumb has any thing to do
-with k."). The read presents every way a and b stand, with no size; what is kept, and every value, is physical
-space's. Two settings come from physical space, neither tied to the other. One is the thumb's value: there relation
-space meets physical space, the thumb 1 to the read and a length to the write (§9; R1766). The other is the
-resolution, K, turned finer or coarser and never chosen. How a read behaves at each resolution is relation space's,
-and is worked out before any resolution is set. Laid as boxes all one width w, the first centred at home and each as
-tall as the Cauchy at its middle, they leave w/(2π) of the weight inside them at any count; for N boxes the best width
-is 2√2/√N, leaving 2√2/(π√N); and at resolution w the count past which more boxes stop helping is 8/w² and one more,
-the gap left about w/π (`plans/box-count.md`, three predictions written first, all held). The thumb's value enters
-none of it. The boxes are the write's, a proposal of Tom's; how they stand to the K places of equal weight is not
-worked.
+**Relation space is the read, physical space the write** (R1939; Tom: "I don't think the thumb has any thing to do with
+k."). The read presents every way a and b stand, with no size; what is kept, and every value, is physical space's. Two
+settings come from physical space, neither tied to the other. One is the thumb's value: there relation space meets
+physical space, the thumb 1 to the read and a length to the write (§9; R1766). The other is the resolution, K, turned
+finer or coarser and never chosen. How the density lies under the places at each resolution is relation space's, and is
+worked out before any resolution is set. Laid as boxes all one width w, the first centred at home and each as tall as
+the Cauchy at its middle, they leave w/(2π) of the weight inside them at any count; for N boxes the best width is
+2√2/√N, leaving 2√2/(π√N); and at resolution w the count past which more boxes stop helping is 8/w² and one more, the
+gap left about w/π (`plans/box-count.md`, three predictions written first, all held). The thumb's value enters none of
+it. The boxes are the write's, a proposal of Tom's; how they stand to the K places of equal weight is not worked.
 
 **The noise hypothesis, retired** (R1940, R1945; retired 30 December 2026, Tom: "retire our fisheye hypothesis if a
 better theory is available"). It held that physical space finds K indirectly: things aggregate finely enough that the
@@ -2617,13 +2616,13 @@ physical space does not set K, and what it comes out of is physical space's situ
 with a handed count, and no measured system was tried (`plans/nfm-plan.md`).
 
 **K is a setting from physical space.** It is not where relation space meets physical space: that is where the thumb is
-given a value, and K, the resolution, is a second setting, not tied to it (R1939). It is the write's, and the read has
-no concept of it (R1955). Because it is a count, with no unit, it can be measured for a thing with no size brought in:
-only when routes sharing no premise agree on one thing's K, from its parts (about √(πen/2) for n independent ones), its
-nexus step (π/K) or its reach ((2K/π)²), step and reach tied (range about 4/w²). One route is a reading; disagreement
-shows where the stage stops. What they measure is the K that has come out for that thing, not a fixed property.
-"Setting" is R1939's noun for what is given: physical space gives K and does not set it (above, R1958), and what it
-comes out of, parts or mass, stays open (R1659).
+given a value, and K, the resolution, is a second setting, not tied to it (R1939). It is the write's, laid where the
+discrete meets the continuous, at each read–write pair, and the read has no concept of it (R1955, R1972). Because it is
+a count, with no unit, it can be measured for a thing with no size brought in: only when routes sharing no premise agree
+on one thing's K, from its parts (about √(πen/2) for n independent ones), its nexus step (π/K) or its reach ((2K/π)²),
+step and reach tied (range about 4/w²). One route is a reading; disagreement shows where the stage stops. What they
+measure is the K that has come out for that thing, not a fixed property. "Setting" is R1939's noun for what is given:
+physical space gives K and does not set it (above, R1958), and what it comes out of, parts or mass, stays open (R1659).
 
 **What K's routes give** (R1802). No number of the series' own. Relation space names no K (above, R1801), so each route
 takes it from physical space, and where two routes agree on a thing the law tying them is physics' own. K from a bin's
@@ -2637,60 +2636,60 @@ routes met it that physics does not already tie, and whose tie hangs on no crite
 cycle could predict a number the classical account does not. None is known, and a thing's K is inferred by logic for
 now.
 
-**Any K, and no size** (R1803). Any K works: every whole K of 2 or more holds the whole relation space in K even
-slots, and the slot is told by signs at each (above, R1796); nothing breaks at any K and nothing prefers one. And a
-relation has no size: scaling a and b alike leaves it where it was (§1; R1681), so nothing in it is small or large,
-and a minimum size means nothing there. The smallest a relation space has is a slot, 1/K of the weight, a count and
-never a size; the near end is near home, not small, and is held with the same weight as any other slot. A minimum
-size, where the world has one, is an amount physical space inserts, as the parts K comes out of are (above, R1801),
-never the relation's. So the series names no K and no smallest size: what it says, it says at every K and every scale,
-and where it has content of its own it is there.
+**Any K, and no size** (R1803). Any K works: every whole K of 2 or more holds the whole relation space in K even slots,
+and the slot is told by signs at each (above, R1796); nothing breaks at any K and nothing prefers one. And a relation
+has no size: scaling a and b alike leaves it where it was (§1; R1681), so nothing in it is small or large, and a minimum
+size means nothing there. The smallest a write lays on a relation space is a slot, 1/K of the weight, a count and never
+a size; the near end is near home, not small, and is held with the same weight as any other slot. A minimum size, where
+the world has one, is an amount physical space inserts, as the parts K comes out of are (above, R1801), never the
+relation's. So the series names no K and no smallest size: what it says, it says at every K and every scale, and where
+it has content of its own it is there.
 
-**The quantization loss** (R1804, R1851). What a write of K even slots misses of the whole is 1 − sinc²(π/2K) (§3,
-"What K slots hold of the whole"): greatest at K = 2, 1 − 8/π² = 0.189, falling as π²/(12K²), each bit taking three
-quarters of what is left, and 0 only in the limit. It is the steps home has still to take (§5, "The loss is the steps
-still to come"; R1853). *Quantization loss* is the standard name for this, the information lost by telling something
-in slots and not exactly; here it is given as a share. Some fields give it in decibels, or give what is kept, the
-quantization efficiency. This is where the place is kept sharply. No K places all leaning alike miss less, and one
-that leans misses more: a half by one photon's law at K = 2 (R1848). What more is the lean's own part (§5, "A lean and
-the next places"). Its leading term is the variance of a relation lumped into its slot: on the stage the turn is even,
-so the lumping is an error even over one slot of the turn, and its variance is (π/K)²/12 (Bennett 1948; Widrow 1956;
-that the loss falls exponentially in bits, Farias and Brossier 2013). Before the limit the discrete and the continuous
-are nonetheless exactly the same, at the slot edges: each edge is exactly the quantile j/K of the map at every K, the
-nexus first, at K = 2, and only between the edges does the loss lie. And the loss does not show at the K that has it:
-it stays below one slot at every K, 38% of a slot at K = 2 and 4% at K = 21, falling as 0.82/K (a share of information
-set against a share of weight, so a reading). The loss is noticed only against a finer write, one whose slots fall
-inside the coarser one's; how much finer counts as noticing is a criterion, the comparer's, never the read's or the
-relation space's. The loss is the same for every assembly of facings, each being one relation to a read (§2, "One
-relation"; R1807), and what an assembly costs is paid in kept reads, which tell the count of facings only as finely as
-the loss allows.
+**The quantization loss** (R1804, R1851). What a write of K even slots misses of the whole is 1 − sinc²(π/2K) (§3, "What
+K slots hold of the whole"): greatest at K = 2, 1 − 8/π² = 0.189, falling as π²/(12K²), each bit taking three quarters
+of what is left, and 0 only in the limit. It is the steps home has still to take (§5, "The loss is the steps still to
+come"; R1853). *Quantization loss* is the standard name for this, the information lost by telling something in slots and
+not exactly; here it is given as a share. Some fields give it in decibels, or give what is kept, the quantization
+efficiency. This is where the place is kept sharply. No K places all leaning alike miss less, and one that leans misses
+more: a half by one photon's law at K = 2 (R1848). What more is the lean's own part (§5, "A lean and the next places").
+Its leading term is the variance of a relation lumped into its slot: on the stage the turn is even, so the lumping is an
+error even over one slot of the turn, and its variance is (π/K)²/12 (Bennett 1948; Widrow 1956; that the loss falls
+exponentially in bits, Farias and Brossier 2013). Before the limit the slot edges are nonetheless exact: each edge is
+exactly the quantile j/K of the map at every K, the nexus first, at K = 2. The loss lies between the edges, and it is
+how the discrete and the continuous interlock, imperfectly: they fit exactly at no K, neither being said in the other's
+terms (R1974). And the loss does not show at the K that has it: it stays below one slot at every K, 38% of a slot at K =
+2 and 4% at K = 21, falling as 0.82/K (a share of information set against a share of weight, so a reading). The loss is
+noticed only against a finer write, one whose slots fall inside the coarser one's; how much finer counts as noticing is
+a criterion, the comparer's, never the read's or the relation space's. The loss is the same for every assembly of
+facings, each being one relation to a read (§2, "One relation"; R1807), and what an assembly costs is paid in kept
+reads, which tell the count of facings only as finely as the loss allows.
 
-*Two distortions.* A toolbar over an array of N does what the read does, very differently (`two-toolbars.html`). There K
-is the bar's width over a button's, each item stands at its own turn, exact, and what lies past the bar's ends is not
-shown: the array cuts, and its quantization loss is 0. Its distortion is the count's: the spacing at the bar's ends is 1
-+ (πK/2N)² times the spacing at its middle, 3.2 times at N = 22 and K = 21, and past seeing by N = 1,000, so the bar is
-smooth because N is large beside K. A bar of K even slots over a relation space never asks N: it holds every item, the
-end slots out to the horizon, and lumps, so its loss is above 0 at every K and only K brings it down. A thing of few
-parts is distorted by its parts, never by the relation space, which has no N. So there are two distortions, the write's,
-by K, which is the quantization loss (R1955), and the count's, by N, and only the first is a relation space's. The
-fisheye next to home (§3) is not a third: it goes by K alone, as the loss does. The loss is what the K places miss, and
-the fisheye is how unlike the two halves of one place are on a straight line. The array lays an index to a pixel by one
-tangent and back by one arctangent; a pixel's slot is found by division, in physical space (R1957), with one tangent a
-layout, and no arctangent.
+*Two distortions.* A toolbar over an array of N does what a read and its write do, very differently
+(`two-toolbars.html`). There K is the bar's width over a button's, each item stands at its own turn, exact, and what
+lies past the bar's ends is not shown: the array cuts, and its quantization loss is 0. Its distortion is the count's:
+the spacing at the bar's ends is 1 + (πK/2N)² times the spacing at its middle, 3.2 times at N = 22 and K = 21, and past
+seeing by N = 1,000, so the bar is smooth because N is large beside K. A bar of K even slots over a relation space never
+asks N: it holds every item, the end slots out to the horizon, and lumps, so its loss is above 0 at every K and only K
+brings it down. A thing of few parts is distorted by its parts, never by the relation space, which has no N. So there
+are two distortions, the write's, by K, which is the quantization loss (R1955), and the count's, by N, and only the
+first is a relation space's. The fisheye next to home (§3) is not a third: it goes by K alone, as the loss does. The
+loss is what the K places miss, and the fisheye is how unlike the two halves of one place are on a straight line. The
+array lays an index to a pixel by one tangent and back by one arctangent; a pixel's slot is found by division, in
+physical space (R1957), with one tangent a layout, and no arctangent.
 
 *Alike in purpose* (R1949, R1953, R1954; Tom: "they are similar in purpose, not function."). The arctangent and the
-Cauchy are alike in purpose, not in function. The Cauchy is the simpler. It reads by K places of equal weight, their
-edges laid by tangent addition and a slot found by division, which needs K only, with no arctangent and no π: the
+Cauchy are alike in purpose, not in function. The Cauchy is the simpler. A write lays K places of equal weight on it,
+their edges laid by tangent addition and a slot found by division, which needs K only, with no arctangent and no π: the
 single vantage's way, the relation-space toolbar. The arctangent gives out a turn for each item of an array of N, and
 its modifications to the Cauchy are the N relation space's: N, the whole round, π, and the turn as the coordinate: the
 dual vantage's way, the array's toolbar. `two-toolbars.html` sets the two side by side, and only for this comparison.
-That arctan(t)/π + ½ is the Cauchy's weight out to t is classical arithmetic, and not their likeness. The relation
-space is the mathematical space of the relation pair a and b: it comes with them, and is not created, built or gone
-through (R1953, R1684, R1679; Tom: "the k relation space just exists, it does not need to be created"). a and b are a
-relation pair, not points: together they are a mathematical space (R1954). The relation space has no facing, no size
-and no resolution of its own; physical space gives it all three: a facing, which way home looks; a size, the scale the
-thumb is laid at; and a resolution, K. What is built is the arctangent's array of N, from N and the whole round. To
-browse is a person's doing, and no part of a read. Nor does the read take an arctangent.
+That arctan(t)/π + ½ is the Cauchy's weight out to t is classical arithmetic, and not their likeness. The relation space
+is the mathematical space of the relation pair a and b: it comes with them, and is not created, built or gone through
+(R1953, R1684, R1679; Tom: "the k relation space just exists, it does not need to be created"). a and b are a relation
+pair, not points: together they are a mathematical space (R1954). The relation space has no facing, no size and no
+resolution of its own; physical space gives it all three: a facing, which way home looks; a size, the scale the thumb is
+laid at; and a resolution, K. What is built is the arctangent's array of N, from N and the whole round. The read takes
+no arctangent.
 
 *Told afresh, or already built* (R1952, R1953). This is where the two part. With the Cauchy nothing stands ready. A
 home is all it takes: from it the whole is laid out anew, home to the horizon, its nexus one thumb off and coming with
@@ -2704,21 +2703,22 @@ is no nexus that the rest is laid about. That is why it needs N and π and the C
 beforehand has to be built whole. One item more in the list, and every turn but the first has to be given out again.
 
 *Told afresh* is said of how everything stands from home, at each read, and home can be anywhere, with no steps between
-homes. The relation space is not made or changed by it: it is every way a and b stand, given whole (R1643). Between
-reads nothing is laid out (R1620). And classical arithmetic gets the same ratios from a table of turns by taking one
-from another, so this is a difference in what is needed and what is kept, and not in a number (`runs/rebuilt/check.py`).
+homes. The relation space is not made or changed by it: it is every way a and b stand, given whole (R1643). Between a
+read and the next there is only the first one's write (R1620, R1971). And classical arithmetic gets the same ratios from
+a table of turns by taking one from another, so this is a difference in what is needed and what is kept, and not in a
+number (`runs/rebuilt/check.py`).
 
-*The buttons' heights* (R1941; Tom: "to be accurate, the toolbar buttons would need to vary in height not width. but
-we clip the buttons height to equal it's width, but this is just a physical space concern."). The read's boxes are all
-one width and differ in height: each holds 1/K of the weight, and drawn as tall as the span of slopes it holds, home's
-the unit, it grows nearly as 1 + t², t the slope at its middle (`runs/button-heights/check.py`, checked against the
-page's own edges). On a bar of 41 the button next to home is 1.006 as tall as home's, the one half way out 1.9, the
+*The buttons' heights* (R1941; Tom: "to be accurate, the toolbar buttons would need to vary in height not width. but we
+clip the buttons height to equal it's width, but this is just a physical space concern."). The boxes laid on the read
+are all one width and differ in height: each holds 1/K of the weight, and drawn as tall as the span of slopes it holds,
+home's the unit, it grows nearly as 1 + t², t the slope at its middle (`runs/button-heights/check.py`, checked against
+the page's own edges). On a bar of 41 the button next to home is 1.006 as tall as home's, the one half way out 1.9, the
 one three quarters out 6.0 and the last before the end 85; the end buttons hold everything out to the horizon and have
-no top. A toolbar that draws them square has clipped them. The clipping is physical space's, the write's display, and
-it hides the swelling: next to home it is too small to notice from a few dozen buttons on, and toward the horizon no
-count makes it small (R1870). `two-toolbars.html` draws the same buttons unclipped under the bar. These boxes are
-equal in the read's weight, each 1/K of it; the box figures of "Relation space is the read, physical space the write"
-are for boxes equal in the ratio, a different layout. The clipped buttons are not the read.
+no top. A toolbar that draws them square has clipped them. The clipping is physical space's, the write's display, and it
+hides the swelling: next to home it is too small to notice from a few dozen buttons on, and toward the horizon no count
+makes it small (R1870). `two-toolbars.html` draws the same buttons unclipped under the bar. These boxes are equal in the
+read's weight, each 1/K of it; the box figures of "Relation space is the read, physical space the write" are for boxes
+equal in the ratio, a different layout. The clipped buttons are not the read.
 
 *The toolbar as a picture of the cycle* (R1942; Tom: "the distortion is because discreteness is fixed at K and N grows
 the width, but our width is clamped at discrete k."). The two bars carry one curve, 1 + t², in different places. The
@@ -2999,12 +2999,13 @@ thing with no place of the K kept, and a ridge keeps one, once (R1833, R1835). O
 would make the next places, or home's next step, as large as they should be (R1855, R1858, R1859, R1861, R1865).
 
 Four things hold of all these passages and are not said again in each. A read here is the act done from physical space,
-and a write is laid on it. So where a read is said to have places so wide, to leave or bring a bit, or to tell
-something, the places, the bits and what is kept are the write's, and the read itself presents only the density (R1955,
-R1957, R1958). What the read presents is the same every time; what differs from one act to the next is where it is done
-from and what the write lays (R1970). The streams their figures were worked on were made for them, and are no evidence
-about the world. And there is no new number (R1698). And a letter holds only for the passage that says what it is: s is
-home's step in most of them and b/a in the rest, and σ, r, e, w and q each stand for more than one thing in the section.
+and its write is laid on it, the two a read–write pair, neither had without the other (R1972). So where a read is said
+to have places so wide, to leave or bring a bit, or to tell something, the places, the bits and what is kept are the
+write's, and the read itself presents only the density (R1955, R1957, R1958). What the read presents is the same every
+time; what differs from one act to the next is where it is done from and what the write lays (R1970). The streams their
+figures were worked on were made for them, and are no evidence about the world. And there is no new number (R1698). And
+a letter holds only for the passage that says what it is: s is home's step in most of them and b/a in the rest, and σ,
+r, e, w and q each stand for more than one thing in the section.
 
 **A bit and its relation space imply each other.** A write leaves which place was kept, a bit at K = 2, and the next
 read is taken from it (R1831). A bit's two values, named, are two ends, and every way those relate is a relation space
@@ -3088,9 +3089,9 @@ does; a step of σ leaves it 0.394 m, as the record's best guess does, but now a
 (computed, `runs/section-5-cold/check.py`, `third.py`). With no step chosen, home at the middle of the last kept place,
 the step is half a slot and the thing is told to 1/2 + m, within twice the best from m = 1/6, and from half a slot on no
 rule for homes does better at the widest than leaving home where it is, though on the mean a cycle still gains, 0.197 of
-a slot against 0.289 for reads that stand alone, for even moves up to half a slot (`runs/moving-record/average.py`). So
-what a cycle gains is most from what is slow against the slots: without end from a thing that holds still, and down to
-2m, at the widest, from one that moves.
+a slot against 0.289 for read–write pairs whose homes nothing kept sets, for even moves up to half a slot
+(`runs/moving-record/average.py`). So what a cycle gains is most from what is slow against the slots: without end from a
+thing that holds still, and down to 2m, at the widest, from one that moves.
 
 *One rule for the step* (R1847), where K stays as it is. The still thing and the moving one need not be two cases.
 Before a read all the kept places leave the thing within a width W, with home at the middle. The next middle is W/4
@@ -3138,11 +3139,12 @@ step still to come: at K = 2, cos²(π/8) cos²(π/16) … = 8/π², or 0.811.
 from the place's edge: √2 − 1 at K = 2. Each next t is half the last by one square root, t/(1 + √(1 + t²)). So no
 factor has π in it, and only all of them together do.
 
-*Why they multiply.* Where a thing stands in its place is the sum of the steps still to come, each one way or the
-other. If it is as likely anywhere in the place, the sides are even and say nothing of each other: they are bits. A
-step whose side is not told keeps its cosine, and bits that say nothing of each other multiply. So the read and the
-write meet here. Each further bit is a whole bit, and each brings about a quarter of what the last one did. The bits
-have no end, and what they bring adds up to the loss. For a fine read the loss is the sum of the squares of the steps.
+*Why they multiply.* Where a thing stands in its place is the sum of the steps still to come, each one way or the other.
+If it is as likely anywhere in the place, the sides are even and say nothing of each other: they are bits. A step whose
+side is not told keeps its cosine, and bits that say nothing of each other multiply. So what the read presents and what
+the write lays meet here. Each further bit is a whole bit, and each brings about a quarter of what the last one did. The
+bits have no end, and what they bring adds up to the loss. For a fine read the loss is the sum of the squares of the
+steps.
 
 *The count over the whole.* What is held is also (K sin(π/2K))² over (π/2)², the total squared: 2 over it at K = 2, 9/4
 over it at K = 3, and from either by square roots at each doubling. The top is the count's, and the bottom is the same
@@ -3160,22 +3162,22 @@ for a phase told in 2K places. That the loss is the steps not yet taken was not 
 `runs/halvings/check.py`; `plans/halvings.md`).
 
 **K from home's last step** (R1854, R1862). The place kept says how far home has to go. So the step home has just taken
-can set the next read's places, and the first page's clause is the plainest way: *they are no wider than that step*. It
-is a comparison, with no ratio to pick, and home and its last step are all that is kept. With a step of s, once right
-round being 2π, places f times as wide ask for a K of π/(fs), a whole number and 2 at least. The part f may be another
-at every read. So long as none is over one line F, itself under 2, a thing that holds still is closed in on, and home
-cannot run away from one that moves. That the places are kept so is put in. In the world a layer of rock that breaks has
-them just as wide as that step, for a thing that holds still, and nothing was found that keeps them so for one that
-moves (§15a; R1855, R1895).
+can set the places the next write lays, and the first page's clause is the plainest way: *they are no wider than that
+step*. It is a comparison, with no ratio to pick, and home and its last step are all that is kept. With a step of s,
+once right round being 2π, places f times as wide ask for a K of π/(fs), a whole number and 2 at least. The part f may
+be another at every read. So long as none is over one line F, itself under 2, a thing that holds still is closed in on,
+and home cannot run away from one that moves. That the places are kept so is put in. In the world a layer of rock that
+breaks has them just as wide as that step, for a thing that holds still, and nothing was found that keeps them so for
+one that moves (§15a; R1855, R1895).
 
-*Why one step* (R1900). The read by itself does not ask for the clause. All that is put in for the read is said of one
-read, and with K held all of it stands and the clause is broken, a step beside home being half a place (exact). But the
-clause can be said in the read's own terms. Home's last step tells that a thing that holds still is within that step of
-home, to either side, and it is off by just that where it was at the end of a place beside home. Home is an edge between
-places. So the next write lays two places or more within the step, one or more to each side, just where a place is no
-wider than the step (exact), and two is the fewest any write lays. The clause then says that the next read is a read of
-what was kept, which is home and its last step, and not only one laid over the whole. That is put in, and no premise is
-saved.
+*Why one step* (R1900). One read–write pair by itself does not ask for the clause. All that is put in for the read is
+said of one pair, and with K held all of it stands and the clause is broken, a step beside home being half a place
+(exact). But the clause can be said in the read's own terms. Home's last step tells that a thing that holds still is
+within that step of home, to either side, and it is off by just that where it was at the end of a place beside home.
+Home is an edge between places. So the next write lays two places or more within the step, one or more to each side,
+just where a place is no wider than the step (exact), and two is the fewest any write lays. The clause then says that
+the next read is a read of what was kept, which is home and its last step, and not only one laid over the whole. That is
+put in, and no premise is saved.
 
 *The two lines.* A line under twice the step closes in on such a thing as well. The line at one step is where places
 that wide stop bringing a whole bit. With places f steps wide, f from 1 to 2, a write brings log₂(2/f) of a bit, some of
@@ -3383,23 +3385,24 @@ is that first count, and for a small step what is too small to matter is an eigh
 round being 2π (§3, "K is when the fisheye stops mattering"). Held against a share that stays put instead, K has a
 most ("A most to K", below); held against the step's length and not its square, K stops as well.
 
-For a thing that holds still the fisheye never stops mattering. By places as wide as the step, the next read's two
-places beside home are the two halves of the place just kept, unlike as seen from the old home and alike from the new
-(exact). For a thing that moves the fisheye settles at about a seventh of what the move takes by places as wide as the
-step, and at about a thirtieth by places half as wide (computed). The step comes of the thing's moves, so what matters
-is still the world's (R1810), and that the places are held against it is still put in. Every K has one fisheye next to
-home, so any rule for K can be said in its words; what is found is what it may be held against. The reading was not
-searched for (`runs/k-two-ways/check.py`; `plans/k-two-ways.md`). `fisheye.html` shows it for a thing that holds
+For a thing that holds still the fisheye never stops mattering. By places as wide as the step, the two places the next
+write lays beside home are the two halves of the place just kept, unlike as seen from the old home and alike from the
+new (exact). For a thing that moves the fisheye settles at about a seventh of what the move takes by places as wide as
+the step, and at about a thirtieth by places half as wide (computed). The step comes of the thing's moves, so what
+matters is still the world's (R1810), and that the places are held against it is still put in. Every K has one fisheye
+next to home, so any rule for K can be said in its words; what is found is what it may be held against. The reading was
+not searched for (`runs/k-two-ways/check.py`; `plans/k-two-ways.md`). `fisheye.html` shows it for a thing that holds
 still: held against home's last step K doubles at each read, and held against a share that stays put K stops.
 
 **The step lays the places** (R1967; Tom, of the wording offered: "yes, record the ruling and add it to section 5"). A
 write lays its K places alike in weight, which is alike by the Cauchy, and physical space does not know the Cauchy
-(R1958). Home's last step is enough to lay them. Each edge of the next read stands to the one before as home now stands
-to where it was, out to either side, until what lies across is reached, and K is how many that takes. With the step a
-pair of whole numbers (p, q), the edge after (a, b) is (ap − bq, bp + aq), and the places end where a is no longer above
-0. So whole numbers and one sign do it, with no weight, no total, no π and no count beforehand (exact). That the places
-come out alike is a result. How many it takes is the K of the passage above, the first count whose places are no wider
-than the step, at every step (exact). No width is held against the step, since the step is the width.
+(R1958). Home's last step is enough to lay them. Each edge the next write lays stands to the one before as home now
+stands to where it was, out to either side, until what lies across is reached, and K is how many that takes. With the
+step a pair of whole numbers (p, q), the edge after (a, b) is (ap − bq, bp + aq), and the places end where a is no
+longer above 0. So whole numbers and one sign do it, with no weight, no total, no π and no count beforehand (exact).
+That the places come out alike is a result. How many it takes is the K of the passage above, the first count whose
+places are no wider than the step, at every step (exact). No width is held against the step, since the step is the
+width.
 
 *What it costs.* The step seldom goes a whole number of times, and then the place that ends at what lies across is
 short, the places are not all alike, and K steps do not come to the place across, as the first page's do. A step in
@@ -3438,12 +3441,12 @@ least whole number that is large enough, up to the most. The width's root mean s
 narrowest places or more the loss is little more than it was with no most, at two it is half again as much or three
 quarters, and at one place and under it is mostly the floor (computed).
 
-*The floor is home's and not K's.* It comes of home going to the middle of a kept place. With the same most, a home
-that can step less than half a place goes under it: to the middle of what all the kept places leave together, by which
-a still thing is told by a bit a read without end (exact; R1836), or by a step as large as the thing's own move, or
-one that grows and shrinks by shares (R1852). There K only tells the side. Each does less well than the write with K
-free, 0.59 and 1.08 M off by the last two against 0.022 M (computed, by a bell's moves), and each has its price: the
-whole record, or the size of the move, or two shares and the last side. The handover goes under the floor too, by a
+*The floor is home's and not K's.* It comes of home going to the middle of a kept place. With the same most, a home that
+can step less than half a place goes under it: to the middle of what all the kept places leave together, by which a
+still thing is told by a bit a read without end (exact; R1836), or by a step as large as the thing's own move, or one
+that grows and shrinks by shares (R1852). There the kept place tells only the side. Each does less well than the write
+with K free, 0.59 and 1.08 M off by the last two against 0.022 M (computed, by a bell's moves), and each has its price:
+the whole record, or the size of the move, or two shares and the last side. The handover goes under the floor too, by a
 stretch and no move (R1831).
 
 *After a rest* the price of the most shows even so. Let the thing hold still for some reads and then go on evenly. With
@@ -3451,9 +3454,10 @@ K free home is never more than about 0.3 of a move off after a read. With the mo
 is about 6 moves after 10 reads at rest and 63 after 160 (computed), and it goes on growing, as "K from home's last
 step" says has to happen.
 
-The most is put in, and so is the half. Whether a thing has a most to its K, and which side of the floor its moves
-are, is the thing's. Nothing was found that keeps by the places while its moves are large and by the step when they
-are small. 1/12 is the classical number for an even place (`runs/most-k/check.py`; `plans/most-k.md`).
+The most is put in, and so is the half. Whether a write on a thing has a most to K is physical space's, and which side
+of the floor the thing's moves are is the thing's. Nothing was found that keeps by the places while its moves are large
+and by the step when they are small. 1/12 is the classical number for an even place (`runs/most-k/check.py`;
+`plans/most-k.md`).
 
 **One write under a most.** Is there one rule that keeps by the places while the moves are large, and by home's step
 when they are small? Yes, at a price. Take the first page's write up to the most, and add one thing. Where home's last
@@ -3740,9 +3744,9 @@ still no write is off by less than 1 then, and the first page's is off by 1.0 ho
 this question a record adds next to nothing.
 
 *Where the thing is from something that stays.* Let there be a start that is not knocked, and put home to its place
-against that start at each act, one knock off. The first page's write is still off by 1, since its last read is all it
-has. The record of a thing that holds still, at K = 2, is off by 0.63 after ten reads, 0.14 after a hundred and 0.04
-after a thousand, falling, in the end, as one over the root of the reads (computed).
+against that start at each act, one knock off. The first page's write is still off by 1, since home and its last step
+are all it keeps. The record of a thing that holds still, at K = 2, is off by 0.63 after ten reads, 0.14 after a hundred
+and 0.04 after a thousand, falling, in the end, as one over the root of the reads (computed).
 
 *What the record asks for.* A start that is knocked less than home, which the next paragraphs take up. It asks also
 how large the knocks are, for its places have to be weighed. Taken each as sure, one place kept wrongly is never put
@@ -3781,11 +3785,11 @@ K of them, and that is the handover of the turn, with no place stretched. Read f
 goes, each time from a fresh start, the places kept are the digits of the turn: log₂ 2K bits at the first read, counted
 right round, and log₂ K more at each after it. What is put in there is the start, that the goes are alike, which no
 record tells and which is declared (R1788), and the waits. With sharp reads the kept place tells which of K and sets
-nothing, so these are reads that stand alone, and they go deep since each waits longer than the last. The photon sent
-again and again through one plate is the case measured (§15, HND), though its one answer is not a sharp read, and there
-the digits kept do move its homes. A place that is only held has nothing that goes through a turn again, and for it the
-handover stays put in. A thing doubled at every cycle is §15a's ("The stretch in the world"). *The same tap again*
-(`same-tap.html`) shows it, and what goes when the start, the likeness or the waits are taken away.
+nothing, so these are read–write pairs whose kept places set no home, and they go deep since each waits longer than the
+last. The photon sent again and again through one plate is the case measured (§15, HND), though its one answer is not a
+sharp read, and there the digits kept do move its homes. A place that is only held has nothing that goes through a turn
+again, and for it the handover stays put in. A thing doubled at every cycle is §15a's ("The stretch in the world"). *The
+same tap again* (`same-tap.html`) shows it, and what goes when the start, the likeness or the waits are taken away.
 
 *What a kept place saves.* After j goes the writes have laid 2Kj edges right round, so the places kept by writes with
 homes set beforehand, each from a fresh start, tell at most as many parts as 2K times all their goes together. At K = 2,
@@ -3846,8 +3850,8 @@ of the three ways on (R1831, R1896). The focused half, from home to the nexus, i
 home and the old nexus goes to the horizon. The diffuse half, from the nexus to the horizon, is laid by s ↦ ½(s − 1/s):
 the old nexus becomes home and the horizon stays the horizon. Either way the kept half's own middle, √2 − 1 or √2 + 1,
 is the new nexus. Each is a rational map (R1653), the first s ⊕ s and the second (s ⊕ s) ⊕ ∞. This is the baker's fold:
-stretch, fold, and the slab is a slab again, even, ready for the next (essay 42). The kept half's bit is recorded; the
-relation space is renewed.
+stretch, fold, and the slab is a slab again, even, ready for the next (essay 42). The kept half's bit is recorded, and
+the next read presents the whole again, as every read does.
 
 **The same on both sides of home.** From here to the end of "With no density asked" the slots are laid on both sides of
 home, from one horizon through home to the other, and a ratio has a sign that says which side. The one edge a write at K
@@ -3858,8 +3862,8 @@ bits are the fraction's binary digits in both (on 2,000 places at K = 128 both g
 **One write, two routes: a guarantee.** A write of K slots can be had two ways.
 - **Held whole.** Every two neighbouring spans of equal weight are a balance that rests level (§5a), K − 1 balances in a
   tree. With the paint in the slots, all of them tip at once, and the write is the path down them.
-- **Read at K = 2, log₂ K times.** Each read splits only at home. Between reads, the handover lays the kept half over
-  the whole relation space by s ↦ ½(s − 1/s).
+- **Read at K = 2, log₂ K times.** Each read's write lays one edge, at home. Between reads, the handover lays the kept
+  half over the whole relation space by s ↦ ½(s − 1/s).
 
 The two routes keep the same slot for every paint and every K = 2ⁿ. The relation space's own arithmetic guarantees it,
 with no angle:
@@ -3901,17 +3905,17 @@ proof in `papers/cauchy-note.pdf` for the handover's other form, s ↦ 2s/(1 −
 Ten web searches did not find it stated, and it may well be known.
 
 **The Cauchy as a number system.** On ratios the cycle is arithmetic (R1649). With a ratio written w = (1 + is)/(1 −
-is), eight cycles read a byte, w ↦ ±w²⁵⁶; tangent addition adds positions mod 1 with carries; w ↦ ±wᵏ multiplies by k;
-radices mix. The arithmetic is exact under every law, and the Cauchy is the one law it leaves unchanged (Haar measure
-through the Cayley map), which also makes the bits fair and independent. So the premise moves, to the law that adding
-and doubling leave unchanged; it is not removed. Checked (CBU run 5): the arithmetic exact in fractions under every law;
-the half-Cauchy unchanged by adding a ratio, to 5·10⁻³⁸ in 50 digits; rival laws moved by 0.13 to 0.46 and their bytes
-leaning, 7.50 to 7.97 bits; every LIGO and KiDS byte exact. On the pair's ring (CBU run 6), where w and −w are one
-place, home is zero, the exchange negation, the nexus of order 2 and the K slots Z/K, and the only rational edges are
-home and the nexus; halving and division by k need a root of degree k and a k-way choice, a write; a product of two
-numbers is no continuous map; floating-point chains lose half a bit per doubling. On a plane two ratios as two bytes
-lean, by 0.0817 bits, and a word of a face, a ring and a bearing (§10, "The sky word, read by the closure") is
-equal-area with no root (CBU run 7).
+is), eight cycles, eight read–write pairs, keep a byte, w ↦ ±w²⁵⁶; tangent addition adds positions mod 1 with carries; w
+↦ ±wᵏ multiplies by k; radices mix. The arithmetic is exact under every law, and the Cauchy is the one law it leaves
+unchanged (Haar measure through the Cayley map), which also makes the bits fair and independent. So the premise moves,
+to the law that adding and doubling leave unchanged; it is not removed. Checked (CBU run 5): the arithmetic exact in
+fractions under every law; the half-Cauchy unchanged by adding a ratio, to 5·10⁻³⁸ in 50 digits; rival laws moved by
+0.13 to 0.46 and their bytes leaning, 7.50 to 7.97 bits; every LIGO and KiDS byte exact. On the pair's ring (CBU run 6),
+where w and −w are one place, home is zero, the exchange negation, the nexus of order 2 and the K slots Z/K, and the
+only rational edges are home and the nexus; halving and division by k need a root of degree k and a k-way choice, a
+write; a product of two numbers is no continuous map; floating-point chains lose half a bit per doubling. On a plane two
+ratios as two bytes lean, by 0.0817 bits, and a word of a face, a ring and a bearing (§10, "The sky word, read by the
+closure") is equal-area with no root (CBU run 7).
 
 **The cycle as a system.** (CNS runs 1 and 2.) The kept bit undoes the handover in fractions: with y the handover of a
 fraction, on either half 1 + y² is a rational square, and 4,000 ratios were handed over and written back exactly.
@@ -3989,13 +3993,13 @@ where home and the horizon meet (R1736), and they meet by composition alone. The
 exact at K = 2 to 64). So K places hold the whole with nothing added. Pieces with ends on the line leave some of the
 weight unheld however far out the ends go (R1630; classically the line with one point added is covered by finitely many
 pieces, and the open line by none with ends). The last place laid on the read is no piece with an end: it is home's own
-other side, as seen from the horizon, and nothing more is needed for the discrete to meet the continuous. How the whole
-is shared among the places is the map's (R1700, R1702). What the first conjecture rested on stays, said of kept places.
-The bit, the slot and a count are crossings of where home and the horizon meet (§4), and a contact cannot happen without
-one (§14; R1748). A path bends under a pull by crossings as small as you like (§13; R1749). The times round, which a
-ring cannot hold, are had as a record ("A second ratio, to hold the crossing", "From the single vantage"); that only a
-record can is not shown (C5.8). A stone's size, not counted, is a write with no crossing (R1746), and a crossing is no
-write until something in the world keeps it.
+other side, as seen from the horizon, and nothing more is needed for the discrete to meet the continuous, which they do
+at the read–write pair, and never exactly (R1972, R1974). How the whole is shared among the places is the map's (R1700,
+R1702). What the first conjecture rested on stays, said of kept places. The bit, the slot and a count are crossings of
+where home and the horizon meet (§4), and a contact cannot happen without one (§14; R1748). A path bends under a pull by
+crossings as small as you like (§13; R1749). The times round, which a ring cannot hold, are had as a record ("A second
+ratio, to hold the crossing", "From the single vantage"); that only a record can is not shown (C5.8). A stone's size,
+not counted, is a write with no crossing (R1746), and a crossing is no write until something in the world keeps it.
 
 *The join is in relation space only* (R1946; Tom: "there is no join. in physical space, only in relational space.").
 It names where home and the horizon meet, and those are places on a read. Nothing in physical space is joined there.
@@ -4007,23 +4011,23 @@ balls meet no join. (The word has another use in §2, where a read *joins* two p
 through both.)
 
 **A second ratio, to hold the crossing** (`plans/keeper.md`). The record of crossings has a plain form in ratios. What
-one relation space drops by crossing its join, a second can hold as a side of its nexus. The handover takes s and s ⊕ 1,
-one on each side of the nexus, to one place, and which side it was is dropped; let a second ratio t be halved to the
-side s stood on. Then nothing is dropped from the two together, and the step undoes itself, the two exchanged (69,458
-pairs in fractions, none wrong): one act is a crossing on one ring and a place on another, times round, which the first
-cannot hold, and a side. With K places the crossings in K steps on the one ring are the place among K on the other; a
-keeper of K places, K a power of two, holds the last log₂ K bits, the next pushing the oldest out, and a row of rings,
-each moved on when the one before crosses, is one bigger ring whose crossings none in the row holds, so there is no last
-keeper. *The baker's fold* shows it with dough, raisins had back from where they lie along it and how high, and lost
-once there are more folds than log₂ K (`bakers-fold.html`, `runs/bakers-fold/fold.py`); the dough is an aid, its two
-ends lengths of one stuff.
+one ratio drops by crossing its join, a second ratio, kept, can hold as a side of its nexus. The handover takes s and s
+⊕ 1, one on each side of the nexus, to one place, and which side it was is dropped; let a second ratio t be halved to
+the side s stood on. Then nothing is dropped from the two together, and the step undoes itself, the two exchanged
+(69,458 pairs in fractions, none wrong): one act is a crossing on one ring and a place on another, times round, which
+the first cannot hold, and a side. With K places the crossings in K steps on the one ring are the place among K on the
+other; a keeper of K places, K a power of two, holds the last log₂ K bits, the next pushing the oldest out, and a row of
+rings, each moved on when the one before crosses, is one bigger ring whose crossings none in the row holds, so there is
+no last keeper. *The baker's fold* shows it with dough, raisins had back from where they lie along it and how high, and
+lost once there are more folds than log₂ K (`bakers-fold.html`, `runs/bakers-fold/fold.py`); the dough is an aid, its
+two ends lengths of one stuff.
 
-This is a form for the record of crossings, and no proof that only a record can hold them. The second relation space is
-put in, by asking that nothing be dropped. In the world one act of this form is found, in a kick and in any meeting that
-keeps the speed (§14), given the laws of motion, and a row of kicks does not repeat it on what it leaves, as the cycle
-does. The step is the baker's map, and that its two numbers are the least that make the doubling lossless, and the only
-such up to renaming, is classical (Rokhlin 1961, as Bruin and Kalle 2014 give it); the statement in the join and the
-nexus was not found, on one search.
+This is a form for the record of crossings, and no proof that only a record can hold them. The second ratio, and its
+keeping, are put in, by asking that nothing be dropped. In the world one act of this form is found, in a kick and in any
+meeting that keeps the speed (§14), given the laws of motion, and a row of kicks does not repeat it on what it leaves,
+as the cycle does. The step is the baker's map, and that its two numbers are the least that make the doubling lossless,
+and the only such up to renaming, is classical (Rokhlin 1961, as Bruin and Kalle 2014 give it); the statement in the
+join and the nexus was not found, on one search.
 
 **What the rings write.** The sieve is the join at work on a row of places, and it asks nothing of what the places hold.
 There are three acts and no other. A ring is begun at a place past the first that nothing is written on, with a place
@@ -4099,13 +4103,13 @@ line laid round the circle; Eratosthenes' sieve, Euler's, found again by Gries a
 
 **Three members close about one.** With three members the closing is not a ring (R1737). The octant a, b, c ≥ 0, total
 π/2, is laid once over the sphere by exactly three groups of eight of the cube's turns, each built on the quarter turns
-about one member. Every turn keeps its axis (Euler), so no closure of a sphere by turns leaves every place moved, as
-the ring's does. Closed about c, the quarter turn joins all a to all b and the a–c edge to the b–c edge, which is the
-pair's ring made as for two, and a half turn folds the a–b edge at the pair's nexus. Three places stay unmoved: all c
-by four turns, the pair's join and the pair's nexus by two each. The eighth turn about c, s ⊕ 1 on the pair, swaps the
-pair's join and nexus and keeps the closure, so the stage tells all c from them and not the two apart, as for two
-members. The triple nexus a = b = c is an ordinary place on the closed stage. Closing so keeps the quarter turns about c
-and loses the steps about a and b, so it closes what one pair reads. The relation space of three keeps all the steps
+about one member. Every turn keeps its axis (Euler), so no closure of a sphere by turns leaves every place moved, as the
+ring's does. Closed about c, the quarter turn joins all a to all b and the a–c edge to the b–c edge, which is the pair's
+ring made as for two, and a half turn folds the a–b edge at the pair's nexus. Three places stay unmoved: all c by four
+turns, the pair's join and the pair's nexus by two each. The eighth turn about c, s ⊕ 1 on the pair, swaps the pair's
+join and nexus and keeps the closure, so the stage tells all c from them and not the two apart, as for two members. The
+triple nexus a = b = c is an ordinary place on the closed stage. Closing so keeps the quarter turns about c and loses
+the steps about a and b, so it closes what a read of one pair presents. The relation space of three keeps all the steps
 and is four such octants, not one (§2, "Which side each stands on"; R1827).
 
 **The axis** is the member outside the read's pair (R1738). Closed about c, the stage is the a–b ring at every share of
@@ -4138,13 +4142,13 @@ that keep the octant keep which way round a, b and c run, and the mirrors turn i
 carried from read to read. That an asymmetry in an effect is found in its causes is classical (Curie 1894), and relation
 space, the composition and the cycle are each the same in a mirror, so none of them can make one.
 
-A read alone cannot tell its orientation. Read with home all b, the same paint falls in slot K − 1 − j where it fell in
-j, and a paint mirrored and read the other way round leaves the very same record. The records of two reads of one paint,
-if it is not the same in a mirror, tell whether their orientations are the same or opposite, and not which: it is told
-only against another, as a strength (R1709) and a ratio (R1758) are, and it is what R1759 has to match between two
-pairs. At the prime 2 it has nothing to hold, since there −1 = 1 and the exchange is a turn (§15b; R1782). Checked in
-fractions, the mirrored record in floats (`plans/orientation.md`, `runs/orientation/check.py`); the pieces are
-classical, and the reading was not searched for.
+The kept places of one read–write pair cannot tell the read's orientation. Read with home all b, the same paint falls in
+slot K − 1 − j where it fell in j, and a paint mirrored and read the other way round leaves the very same record. The
+records of two reads of one paint, if it is not the same in a mirror, tell whether their orientations are the same or
+opposite, and not which: it is told only against another, as a strength (R1709) and a ratio (R1758) are, and it is what
+R1759 has to match between two pairs. At the prime 2 it has nothing to hold, since there −1 = 1 and the exchange is a
+turn (§15b; R1782). Checked in fractions, the mirrored record in floats (`plans/orientation.md`,
+`runs/orientation/check.py`); the pieces are classical, and the reading was not searched for.
 
 **Where it was given** (R1771). By itself, nowhere. Since nothing kept, and no record, can tell it, a read's orientation
 by itself is no fact, and it was never given, as the thumb's length never was (§2). What is fixed is how orientations
@@ -4161,15 +4165,15 @@ classical; checked exactly over the signed permutations (`plans/orientation.md`,
 reading was not searched for.
 
 **What the world gives two reads** (R1773). A paint that is not the same in a mirror. Paints known only to follow one
-law tell it after enough draws, and neither read need know the law. A law the same as its mirror, s as likely as 1/s,
-tells nothing however long the record: the stage's own weight is one (§2), and so is any paint balanced about the nexus,
-as a beam is at rest (§5a). A law that is not tells at a pace set by D, the divergence of its slot weights from their
+law tell it after enough draws, and the law need not be known. A law the same as its mirror, s as likely as 1/s, tells
+nothing however long the record: the stage's own weight is one (§2), and so is any paint balanced about the nexus, as a
+beam is at rest (§5a). A law that is not tells at a pace set by D, the divergence of its slot weights from their
 reverse: about 1.9μ² near the nexus for a lognormal paint of spread 1 with its median at e^μ, so a paint leaning a
 little tells slowly. Two records of n draws each, taken as same when the other's counts lie nearer their own than
 reversed, are wrong half the time at the nexus for every n, and elsewhere nearly by n·D alone, about a fifth of the time
 at n·D = 4.8 with nearer told by each two counts' squared difference over their sum and one time in a thousand from
-about 50. So what tells two reads how they face is how the paint leans, and that is the world's, the play's, and never
-the stage's. Hypothesis testing's rate is classical (Chernoff 1952). Checked with K = 8, by simulation; the figures for
+about 50. So what tells how two reads face is how the paint leans, and that is the world's, the play's, and never the
+stage's. Hypothesis testing's rate is classical (Chernoff 1952). Checked with K = 8, by simulation; the figures for
 other spreads and comparers are in `plans/orientation.md` (`runs/orientation/shared.py`,
 `runs/section-5-cold/fourth.py`); the reading was not searched for. `which-way-round.html` shows this passage and the
 two before it by a sign on a glass door, read from either face.
@@ -4240,7 +4244,8 @@ whole numbers (Poincaré 1895); and the carry, the classical name for the crossi
 takes the circle, or the plane it lies in, as given; the chain builds the ring up from the capacity. Where classical
 does build a circle, it builds it from the whole numbers already had (as the Z-torsors, Bezem, Buchholtz, Grayson and
 Shulman 2021; as the completion of the finite rings at a prime, Prüfer's group); it was not found building it before
-them (R1717). It is new as an assembly and a derivation, on a thin search, and not as a number (R1698, R1806).
+them (R1717). It is new as an assembly and a derivation, on a thin search, and not as a number, nor as an account of
+what the continuous or the discrete is (R1698, R1806, R1973).
 
 **The cycle closed, with no ledger.** Run on a page (`browse-cycle.html`), the cycle needs nothing beside the read and
 the write:
@@ -4272,7 +4277,7 @@ world of cycles is a reading, and no run is planned on it (R1698).
 
 ## 5a. A mechanism
 
-A read is whole by itself (§3), and where its thumb goes is not the read's to say (R1701). This section gives one thing
+A read presents the whole (§3), and where its thumb goes is not the read's to say (R1701). This section gives one thing
 that says it: a mechanism that drives the thumb to the nexus. It comes to the mechanism by way of a balance beam, says
 how a plate does for three members what a plank does for two, says what it does not set and what it is for, and says
 what was found of it. Neither the read nor the cycle rests on it.
@@ -4285,27 +4290,30 @@ level, its place divides the beam's fixed length between them, and that length i
 them must act on both alike, as gravity does on weight; two streams of different kinds need something else that acts on
 both. The lever's law is classical, and the reading is the series' (`tipping.html`).
 
-**Where relation space and the world meet** (R1765). Relation space makes no choices, so it can meet the world only at a
-place that both can find without being told (Tom: "that's why the Nexus is so remarkable, it's the hook into physical
-space"). The nexus is that place. Relation space singles it out: exchange a and b and it stays where it is, with no
-size, unit or direction. And a balance finds it, by which way the two tip, with no size known. What it finds is where
-the two are equal, and the one edge of the simplest read is half way from home; for a pair these are one place (§2, "Two
-facts at one place"). Any other place takes more than that: to say that a is three of b takes something to count in, and
-to say that they are level takes nothing. The exchange leaves the join unmoved as well (§5), but there one of the two is
-empty and there is nothing to set against the other; so of the two places the nexus is the one a balance can settle on.
+**Where relation space and the world meet** (R1765). Relation space is mathematics and makes no choices, so a thing in
+physical space can settle only on a place that the mathematics singles out and a balance finds without being told (Tom:
+"that's why the Nexus is so remarkable, it's the hook into physical space"). The nexus is that place. Relation space
+singles it out: exchange a and b and it stays where it is, with no size, unit or direction. And a balance finds it, by
+which way the two tip, with no size known. What it finds is where the two are equal, and the one edge of the simplest
+read is half way from home; for a pair these are one place (§2, "Two facts at one place"). Any other place takes more
+than that: to say that a is three of b takes something to count in, and to say that they are level takes nothing. The
+exchange leaves the join unmoved as well (§5), but there one of the two is empty and there is nothing to set against the
+other; so of the two places the nexus is the one a balance can settle on.
 
 It carries a ratio and never a length: where the support stands when the two are level is how a stands to b, shown as a
 place along the beam, and a size takes something carried from place to place (§9). Something has to act on both alike,
-which relation space cannot supply; that is the world's half of the meeting, and why there is a pull is not said (§13).
-K is a setting from physical space as well (§4), and the two do different work: the nexus is where the two sides meet,
-and K is how finely. The lever's law and the exchange are classical, and the reading is the series'.
+which relation space, being mathematics, cannot supply; that is physical space's, and why there is a pull is not said
+(§13). K is a setting from physical space as well (§4), and the two do different work: the nexus is where a balance
+settles, and K is how finely a write lays places. The lever's law and the exchange are classical, and the reading is the
+series'.
 
 **The balance beam.** A beam is a picture of how a thumb can be driven (R1654, R1655). Its reading, (A − B)/(A + B), is
-a − b on the chord, level at the nexus. Its tilt is the sign of that and no more, the bit of a K = 2 read. The support
-is moved toward level by that bit, as a bismar's is, the balance whose support slides, and no quotient is formed. Its
-one choice is the step rule, to halve the step, to keep it or to gear it (§15, "The beam, measured"). What tips it need
-not be gravity: the tilt is the sign of a − b for any two members. *The Balance* (`papers/archive/the-balance.md`), an
-earlier paper on it, is retired, and its numbers are to be run again before one is cited.
+a − b on the chord, level at the nexus. Its tilt is the sign of that and no more, the bit a write at K = 2 keeps. The
+support is moved toward level by that bit, as a bismar's is, the balance whose support slides, and no quotient is
+formed. Its one choice is the step rule, to halve the step, to keep it or to gear it (§15, "The beam, measured"). What
+tips it need not be gravity: the tilt is the sign of a − b for any two members. *The Balance*
+(`papers/archive/the-balance.md`), an earlier paper on it, is retired, and its numbers are to be run again before one is
+cited.
 
 **A plank on a log.** The step rule need not be chosen (Tom: "without knowing anything about the size of a and b, we
 know their combined Nexus with the help of gravity. with that we drive the thumb"; R1755). Lay a thin plank across a
@@ -4330,11 +4338,11 @@ corners of a light three-cornered plate and hold it up at one point. It tips no 
 point is on the plate is how the three stand, their shares, with no size known. All equal, it is the plate's middle
 (classical: Möbius 1827). The plate is the triangle a + b + c = 1 (§1), as the plank is the chord. Laid on a ball, and
 not held at a point, it rests with that place on the ball and no other, and stably, as the plank does on its log, if it
-does not slip and the tilt it needs is under a right angle. So a balance tells three at once, where a read has one
-relation and takes them pair by pair (§2, "The nexus with three"). What it gives is two ratios and no size, and
+does not slip and the tilt it needs is under a right angle. So a balance tells three at once, where a read presents one
+relation, and three are read pair by pair (§2, "The nexus with three"). What it gives is two ratios and no size, and
 something must act on all three alike. That the plate has no weight of its own is put in, as for the plank: with one it
-rests nearer its middle, less so the larger the three are, so their size comes in. Exact
-(`runs/nexus-facts/check.py`); `plate.html` shows it. The reading is the series', and was not searched for.
+rests nearer its middle, less so the larger the three are, so their size comes in. Exact (`runs/nexus-facts/check.py`);
+`plate.html` shows it. The reading is the series', and was not searched for.
 
 **One mechanism.** The whole assembly is one mechanism (Tom: "this assembly seems like a mechanism, just plug in a and
 b"; R1756). Plug in any two continuous things that something acts on alike, tied so that a + b = 1, and all goes as on
@@ -4361,14 +4369,14 @@ another place; and the two, done in the other order, do not come to the same (`r
 
 **The thumb is the unit.** The thumb is the read's unit, and not its centre (R1757). What drives it says how a stands to
 b, one number, and leaves the two ends alone, all a and all b; and a linear recombination that keeps both ends is a
-change of unit and nothing else. So that is the one thing in the read that amounts can move; with none laid on, it stays
-at 1 (§2; R1761). Half of the read lies on each side of where the thumb ends, at every share: from home to there, and
-from there to all b. Stood on that place as a centre, the read would have 2 atan(b/a)/π of its weight on a's side, 0.156
-at eight parts to two, and a half only at a = b; and it would have to be told that one of a counts as one of b before
-anything was level. The read's centre is home, which the orientation gives (R1744), not a and b. So what drives the
-thumb sets how far, and the orientation from where: the pivot and the picked point of R1633, the thumb the gap between
-them. Any place can still be home (§3); two streams do not say which (`plans/centre-or-unit.md`,
-`runs/read-alone/centre-unit.py`).
+change of unit and nothing else. So the thumb's value is the one thing amounts can move, and it is physical space's
+(R1970); with none laid on, it stays at 1 (§2; R1761). Half of the read lies on each side of where the thumb ends, at
+every share: from home to there, and from there to all b. Stood on that place as a centre, the read would have 2
+atan(b/a)/π of its weight on a's side, 0.156 at eight parts to two, and a half only at a = b; and it would have to be
+told that one of a counts as one of b before anything was level. The read's centre is home, which the orientation gives
+(R1744), not a and b. So what drives the thumb sets how far, and the orientation from where: the pivot and the picked
+point of R1633, the thumb the gap between them. Any place can still be home (§3); two streams do not say which
+(`plans/centre-or-unit.md`, `runs/read-alone/centre-unit.py`).
 
 **What it is for.** The level sets the unit, and by itself the mechanism tells nothing more (R1758). Its own ring says
 nothing of a and b, the thumb being half way round it whatever they are; what they did is in where the thumb went, a
@@ -4392,14 +4400,15 @@ the other two (§1; R1721). `plank.html` shows two pairs, each on a plank or in 
 
 **It calibrates itself.** Pass in streams of unknown size and one thing alone need be set by hand, said below (Tom:
 "just pass in streams of unknown sizes and it calibrates itself."). Three tools do it, each with one job, and only the
-second is relation space's. Something outside drives the thumb to where a and b are level. Another pair's ratio is read
-in that thumb, in K slots. And K is found by reading the same ratio again: where the second reading falls in the slot
-that was kept, the slot holds and K goes up by one, and where it does not, it misses and K goes down by one. That is one
-of the paint's ways to a K (§4; R1874). It is not the first page's, since home stays where it is throughout. The
-quantization loss comes with K. On synthetic streams with sizes over 24 powers of ten, each stream jittering by a share
-j of itself, K comes to rest at about 1.08/j for a ratio near the nexus, wherever it starts, and follows when the jitter
-changes. Sizes drop out exactly. The jitter's law moves K by less than a tenth over the three laws tried, and the
-thumb's own jitter not at all where both readings share it.
+second is relation space's, in what its read presents; its slots are the write's. Something outside drives the thumb to
+where a and b are level. Another pair's ratio is read in that thumb, and a write lays K slots on it. And K is found by
+reading the same ratio again: where the second reading falls in the slot that was kept, the slot holds and K goes up by
+one, and where it does not, it misses and K goes down by one. That is one of the paint's ways to a K (§4; R1874). It is
+not the first page's, since home stays where it is throughout. The quantization loss comes with K. On synthetic streams
+with sizes over 24 powers of ten, each stream jittering by a share j of itself, K comes to rest at about 1.08/j for a
+ratio near the nexus, wherever it starts, and follows when the jitter changes. Sizes drop out exactly. The jitter's law
+moves K by less than a tenth over the three laws tried, and the thumb's own jitter not at all where both readings share
+it.
 
 *What is left to choose.* How a hold is weighed against a miss, and relation space cannot say. The stage is continuous
 and the K slots are discrete, two different things, and relation space makes no test of one against the other (Tom:
@@ -4421,12 +4430,12 @@ neither weight known are an old trade (Ward 1988 names several). The nearest thi
 tracking resolver converter: two signals go in, a loop is driven by which way they are out until nothing is left over,
 only their ratio counts, and the answer is one of K equal steps of a turn.
 
-It is the same balance. Each holds a pair (p, q) and is moved by the sign of b p − a q, the converter on the arc and
-the plank on the chord, and they are level at the same ratio. They part in what the ratio is for. The converter asks
-which slot of a ring already there the ratio falls in, and so must be told the unit beforehand; its ring is the whole
-turn, closed from outside, a read's slots one quarter of it. The driven thumb makes the ratio the unit, and need not
-be told. A change of unit carries the one to the other, and the converter's answer is where one driven thumb falls on
-another's ring (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in fractions).
+It is the same balance. Each holds a pair (p, q) and is moved by the sign of b p − a q, the converter on the arc and the
+plank on the chord, and they are level at the same ratio. They part in what the ratio is for. The converter asks which
+slot of a ring already there the ratio falls in, and so must be told the unit beforehand; its ring is the whole turn,
+closed from outside, the slots a write lays on a read one quarter of it. The driven thumb makes the ratio the unit, and
+need not be told. A change of unit carries the one to the other, and the converter's answer is where one driven thumb
+falls on another's ring (`plans/resolver-and-thumb.md`, `runs/read-alone/resolver.py`, in fractions).
 
 ## 6. The two vantages
 
@@ -4439,10 +4448,10 @@ readings from the pages.
 **Sizes or none.** The two vantages differ on one question: does the relation get sizes? (R1674, R1681)
 
 - The **single vantage** (SHV) gives a and b no size. It reads how they stand, the ratio s = b/a or the chord's a = 1/(1
-  + s), held in K slots, half the weight each side of the nexus whatever N. It declares nothing beside what the first
-  page puts in (R1885). What stands for where a thing is, is the middle of the place that was kept, and that is put in
-  with the write. The nexus does not stand for the thing: it is the stage's median, and that is a result (§2). That a
-  point is selected at all is forced and not declared (§3; R1743).
+  + s), and its write lays K slots on it, half the weight each side of the nexus whatever N. It declares nothing beside
+  what the first page puts in (R1885). What stands for where a thing is, is the middle of the place that was kept, and
+  that is put in with the write. The nexus does not stand for the thing: it is the stage's median, and that is a result
+  (§2). That a point is selected at all is forced and not declared (§3; R1743).
 - The **dual vantage** (DHV) gives a and b sizes, A and B. That they are equal is not its to declare: with neither
   preferred, one of a already counts as one of b (§2; R1761). It declares one thing more, that the 1 is a length,
   written B = A (R1766, R1885). That buys a closed figure, the sphere held whole, with a total 2A, scale, positions, a
@@ -4482,10 +4491,11 @@ circle as it was is classical.)
 
 **A way to meet the paint, built in.** The single vantage has one, the nexus. That something in the world stands at a
 place on the read is put in (the first page). Where on the read to tell it from is not. A vantage that faces has a home,
-and with home it has a nexus. At K = 2 the nexus is the edge between the read's two places, so a thing is on home's side
-of it or on the far side, and which of the two is what is kept, one bit. No size and no unit has entered, and nothing is
-given but the facing and the count. At every even K the nexus is an edge so. At an odd K it lies inside a place, and
-other edges tell. The nexus gives the meeting, and K how finely (§5a, "Where relation space and the world meet"; R1765).
+and with home it has a nexus. At K = 2 the nexus is the edge between the write's two places, so a thing is on home's
+side of it or on the far side, and which of the two is what is kept, one bit. No size and no unit has entered, and
+nothing is given but the facing and the count. At every even K the nexus is an edge so. At an odd K it lies inside a
+place, and other edges tell. The nexus gives the meeting, and K how finely (§5a, "Where relation space and the world
+meet"; R1765).
 
 The dual vantage has none built in. Draw two axes on it, and a thing is on one side or the other of the line half way
 between them, with no size asked there either. But the axes are names, put on it. What it brings to the paint of its own
@@ -4505,8 +4515,8 @@ the vantage, their ring closing where home and the horizon meet (R1955, R1938) (
 only by places kept, a record of writes. Laid one at a time, four kept edges show less of it the larger K is, yet the
 last place still lands on the first. The dual vantage knows the circle by its curve, declared. A record knows the ring
 by its coming home, and that shows plainly at any K. Four edges held exactly tell a record the ring and its K too (§3,
-"The stretch tells K"), but they have to be held the more finely the larger K is. A read has the ring whole and tells
-neither.
+"The stretch tells K"), but they have to be held the more finely the larger K is. One write lays the ring whole, its
+places at once, and the place it keeps tells neither.
 
 Three marks on the circle, with their lengths, give the dual vantage its one over the radius at any count, and as right
 as the length it declared. The single vantage has no lengths, so a record of its places takes four edges, and what they
@@ -4547,7 +4557,7 @@ that is the same whatever N (§3). It has the median, the nexus, ratios and the 
 position. The dual vantage's side is the **N relation space**: the whole, declared (B = A, with π where N is endless),
 at a cost paid once. It has the mean, scale, positions and mass. A record can have the whole too, counted and with no
 size declared, at a cost that grows with N (R1658, R1814; "One look, and once round" below). How many facings there are
-is the whole's (§2; R1764, R1769). So the read's is the K relation space, and the record's the N.
+is the whole's (§2; R1764, R1769). So the read–write pair's is the K relation space, and the record's the N.
 
 The two names are for what each vantage has. The relation space itself is one and the same under both. Its total, once
 completed, is π/2, and an equal-weight slot has π/2K of it; no read has the total (§2; R1639, R1728). The contrast is
@@ -4606,13 +4616,13 @@ transcendental calls at each (OCT).
 route, as in the classical account (Robbins–Monro, Kesten). It hangs on what the write remembers, above all on whether
 its step has a *gear*, growing while the kept side repeats and shrinking when it turns. It hangs on how many places the
 write keeps among as well, and these are laid against the map whatever the paint (R1699, R1700); that layout and its
-cost, fixed from K, are the read's part. The dual vantage's route was a filter that takes in the whole distance at each
-read, as a float and its logarithm. With no gear on either side the filter beats every way that keeps one of K places, K
-= 2 to 128 (BTL runs 1, 2 and 4), and it takes four to five times as long as a way that keeps one bit and has a gear
-(run 3). Given the gear, the filter settles sooner and overshoots less (run 4). With the gear on both, one of 128 places
-kept at each read, with no transcendental call, brings home back at the filter's pace. It settles within 28% of the
-filter's time, and overshoots as far on the LIGO stream; on the KiDS one that was not settled (run 5, killed there on
-its bands).
+cost are fixed from K, laid on what the read presents, whatever the paint. The dual vantage's route was a filter that
+takes in the whole distance at each read, as a float and its logarithm. With no gear on either side the filter beats
+every way that keeps one of K places, K = 2 to 128 (BTL runs 1, 2 and 4), and it takes four to five times as long as a
+way that keeps one bit and has a gear (run 3). Given the gear, the filter settles sooner and overshoots less (run 4).
+With the gear on both, one of 128 places kept at each read, with no transcendental call, brings home back at the
+filter's pace. It settles within 28% of the filter's time, and overshoots as far on the LIGO stream; on the KiDS one
+that was not settled (run 5, killed there on its bands).
 
 *On the sky.* On the sky's equal-area grid the routes part by input and shape (HPX runs 2 and 4): from a vector, the
 root-free word needs no transcendental call to HEALPix's 2.34 and is 4 bits deeper at edges; from angles HEALPix needs
@@ -4640,13 +4650,13 @@ turns of the rings and stands off it otherwise, by a ratio that tends to 2e^(−
 of the row is in play (classical; Mertens). A known number reached by the read's route still counts by that agreement,
 never by the single vantage beating the dual (R1651).
 
-**One look, and once round.** The page *K on a straight relation space* (`k-chord.html`) draws one look from the
-pivot, which is the single vantage's and half of the whole (§3; R1813): K pointers, each pointing at whatever is
-there, nothing kept from one look to the next. The page's K counts one look, so a read there has 2K places, sixteen at
-K = 8. The page can also turn the pivot once round, a slot at a time, and store what the centre found at each step: 2K
-finds, evenly in weight (at K = 8, from 50 : 50 toward all a, through one join, and back from all b), the turn ending
-where it began. The 2K finds are the relation space once, home to the horizon. They are not the 2K places right round
-of the first page, which go on past the horizon and home again.
+**One look, and once round.** The page *K on a straight relation space* (`k-chord.html`) draws one look from the pivot,
+which is the single vantage's and half of the whole (§3; R1813): K pointers, each pointing at whatever is there, nothing
+kept from one look to the next. The page's K counts one look, so a write there lays 2K places, sixteen at K = 8. The
+page can also turn the pivot once round, a slot at a time, and store what the centre found at each step: 2K finds,
+evenly in weight (at K = 8, from 50 : 50 toward all a, through one join, and back from all b), the turn ending where it
+began. The 2K finds are the relation space once, home to the horizon. They are not the 2K places right round of the
+first page, which go on past the horizon and home again.
 
 That is a record of the whole at the slots' resolution, counted find by find, with no π and nothing declared (R1607).
 It is not the dual vantage, which holds the whole as the declared circle (R1814): every read joined into one sphere by
@@ -4658,11 +4668,11 @@ circle, since however many finds are kept, none declares a length. The two typic
 **Swap what is pointed at.** On the same page the paint can be swapped: the colours, a continuum with no count; ten
 fruit laid along the chord; or a million things numbered. The pointers, the slots, the turn, the join and the record do
 not change, since they are laid from the map and K alone; only what shows up at each pointer does, and a record made
-over one paint reads over another unchanged in its places (checked on the page: the sixteen stored places identical
-before and after each swap). Singling out one thing among N takes about log of N to the base K reads by the handover,
-which is put in (§5, "What the next read is"): 2 for ten at K = 8, 7 for a million, 4 for a million at K = 64. By moves,
-which leave one bit a read after the first, a million takes 18 at K = 8 and 15 at K = 64. Either count is the record's,
-never the read's (R1730, R1831). What is swapped is the paint: the relation space is the same in each (R1728).
+over one paint is unchanged in its places over another (checked on the page: the sixteen stored places identical before
+and after each swap). Singling out one thing among N takes about log of N to the base K reads by the handover, which is
+put in (§5, "What the next read is"): 2 for ten at K = 8, 7 for a million, 4 for a million at K = 64. By moves, which
+leave one bit a read after the first, a million takes 18 at K = 8 and 15 at K = 64. Either count is the record's, never
+the read's (R1730, R1831). What is swapped is the paint: the relation space is the same in each (R1728).
 
 ## 6a. Whole numbers in the same terms
 
@@ -4686,12 +4696,12 @@ it (§5, "What a row takes"; R1834), and the composition stands on what the dens
 K-fold composed with the L-fold is the (K + L)-fold, and one after the other is the KL-fold: the K-folds of a relation
 space add and multiply as the whole numbers do (exact in pairs on 33,744 cases).
 
-A read of one place has the whole in it and leaves nothing told; the least that leaves a bit is 2, the pair. The ratios
-that the K-fold sends to the join, home or the horizon, are the edges of K slots, and laying them exactly costs Euler's
-φ(K), the degree of the edges as algebraic numbers (Lehmer 1933; Niven 1956; found so for K = 2 to 13): 1 at K = 2, the
-one capacity laid in fractions; 2 at K = 3, 4 and 6, one square root, √2 laying four slots and √3 six; and at K = 7, 9,
-11 and 13 no power of 2, so no chain of square roots lays them (Gauss 1801; Wantzel 1837). The most slots for a cost of
-1, 2, 4, 8, 16, 32 are 2, 6, 12, 30, 60, 120.
+One place laid is the whole, and keeping it tells nothing; the least that keeps a bit is 2, the pair. The ratios that
+the K-fold sends to the join, home or the horizon, are the edges of K slots, and laying them exactly costs Euler's φ(K),
+the degree of the edges as algebraic numbers (Lehmer 1933; Niven 1956; found so for K = 2 to 13): 1 at K = 2, the one
+capacity laid in fractions; 2 at K = 3, 4 and 6, one square root, √2 laying four slots and √3 six; and at K = 7, 9, 11
+and 13 no power of 2, so no chain of square roots lays them (Gauss 1801; Wantzel 1837). The most slots for a cost of 1,
+2, 4, 8, 16, 32 are 2, 6, 12, 30, 60, 120.
 
 No whole K finishes a fraction: a fraction other than home and the nexus has an endless address at every K (Niven), and
 the nexus has one at every odd K. So what a count names exactly and what a capacity lays exactly meet only at home, at
@@ -4723,40 +4733,41 @@ either way one closes, 1 along and 1 up, eight to a round. The nearest of the ot
 a round and is not there. With the squares √3 as tall as wide two close, six and twelve to a round; √2 as tall, none;
 twice as tall, one, 2 along and 1 up.
 
-**The sign no read sees** (R1798). It is the record's. On the line a read holds a place on the ring, and the ring is the
-circle folded by the quarter turn (§5, R1735), so a relation shares its place with itself turned by any whole number of
-quarter turns: (a, b) and (−a, −b), two quarter turns apart, are one place. No read tells them apart, nor does relating,
-nor a record of places: over 368 relations the place and the slot of every K to 16 are the same, the place of a product
-is the same whichever sign each part has, and eight relatings with each step's sign at random read the same places. The
-crossings of the join tell it (§5, "What crosses the join"), if the steps all go one way round and each turns less than
-a quarter, or if they go either way and each turns less than an eighth and is taken the near way. Then the relation is
-its place turned on by the crossings, and it is the negative exactly when they come to 2 or 3 past a multiple of 4
-(2,000 records of steps one way, none wrong; 4,000 of each kind again, none wrong); (3, 4) related with itself four
-times is (−527, −336), after two crossings. Steps that go either way and turn up to a quarter lose the count: (1, 3),
-(2, 1), (1, 3), (2, 1) and (1, 3), (1, −2), (1, 3), (1, −2) leave the same four places and end at (−48, −14) and (48,
-14) (`runs/section-6-cold/check.py`). So does one step of a quarter turn or more, (1, 1) and its quarter turn leaving
-one place. At three members the directions' turn is the same for a relation and its negative (2,400 relations), so no
-read of the directions tells them apart: a half turn about a member twice, or the renaming of the members three times
-(§15b, R1791), brings the directions home and the relation turned round, and twice as many bring it back. A record of
-the directions tells it, if each step turns them less than a half turn and is taken the near way: the sign read back
-from the directions alone, with no root, is the relation's in 1,000 records; with half turns allowed, (0; 1, 0, 0) twice
-and (0; 1, 0, 0) then (0; −1, 0, 0) turn the directions alike and end at −1 and +1. The stage never has the sign, since
-(a, b) and (−a, −b) are one place on it. A part of a place that is negative, as one can be with three members, says a
-side of home, and is another sign (§2; R1820, R1827). So the sign is kept where the whole turns are, in the record of
-how a relation got where it is (R1704), and never in where it is. Classical: the turns of three as quadruples cover the
-directions' turns twice (the half angle, Rodrigues 1840; the quadruples, Hamilton 1843, who does not yet turn a
-direction with one), and a path of small steps lifts one way; the reading is the series' (`runs/unseen-sign/check.py`).
+**The sign no read sees** (R1798). It is the record's. On the line a kept place is a place on the ring, and the ring is
+the circle folded by the quarter turn (§5, R1735), so a relation shares its place with itself turned by any whole number
+of quarter turns: (a, b) and (−a, −b), two quarter turns apart, are one place. No kept place tells them apart, nor does
+relating, nor a record of places: over 368 relations the place and the slot of every K to 16 are the same, the place of
+a product is the same whichever sign each part has, and eight relatings with each step's sign at random read the same
+places. The crossings of the join tell it (§5, "What crosses the join"), if the steps all go one way round and each
+turns less than a quarter, or if they go either way and each turns less than an eighth and is taken the near way. Then
+the relation is its place turned on by the crossings, and it is the negative exactly when they come to 2 or 3 past a
+multiple of 4 (2,000 records of steps one way, none wrong; 4,000 of each kind again, none wrong); (3, 4) related with
+itself four times is (−527, −336), after two crossings. Steps that go either way and turn up to a quarter lose the
+count: (1, 3), (2, 1), (1, 3), (2, 1) and (1, 3), (1, −2), (1, 3), (1, −2) leave the same four places and end at (−48,
+−14) and (48, 14) (`runs/section-6-cold/check.py`). So does one step of a quarter turn or more, (1, 1) and its quarter
+turn leaving one place. At three members the directions' turn is the same for a relation and its negative (2,400
+relations), so no place kept of the directions tells them apart: a half turn about a member twice, or the renaming of
+the members three times (§15b, R1791), brings the directions home and the relation turned round, and twice as many bring
+it back. A record of the directions tells it, if each step turns them less than a half turn and is taken the near way:
+the sign read back from the directions alone, with no root, is the relation's in 1,000 records; with half turns allowed,
+(0; 1, 0, 0) twice and (0; 1, 0, 0) then (0; −1, 0, 0) turn the directions alike and end at −1 and +1. The stage never
+has the sign, since (a, b) and (−a, −b) are one place on it. A part of a place that is negative, as one can be with
+three members, says a side of home, and is another sign (§2; R1820, R1827). So the sign is kept where the whole turns
+are, in the record of how a relation got where it is (R1704), and never in where it is. Classical: the turns of three as
+quadruples cover the directions' turns twice (the half angle, Rodrigues 1840; the quadruples, Hamilton 1843, who does
+not yet turn a direction with one), and a path of small steps lifts one way; the reading is the series'
+(`runs/unseen-sign/check.py`).
 
 **What the primes changed** (R1800). No premise. Tested against the primes over R1775 to R1799, no premise was added,
 withdrawn or moved. What changed is what the premises were seen to hold: three members have the nexus as a turn, the
 renaming at norm 1 (§15b, R1791, R1794); the slot is told with no angle at every K, not only at 2ⁿ (§15b, R1795; §4,
 R1796); and the sign is the record's (above, R1798). Five limits are recorded and kept, none closed: 3 on the line
-(§15b, R1789), the half points at eight (§15b, R1793), which K it is (§4, R1796), a read telling a three-member turn
-apart (§15b, R1797), and the laws that do not commute (§15b, R1799). The stage and the handover were left as they
-were, and so were the linear rule, the thumb at 1 and the pair, which were premises then and are results now (the
-first page; R1819, R1830). Where the premises reach the primes they agree with the classical results, and that
-agreement is about the mathematics, not the world (R1652). The primes are counted, not made (R1790), so they give the
-series no origin of its own and no new number (R1698). Every check of the arc, twenty, reproduces
+(§15b, R1789), the half points at eight (§15b, R1793), which K it is (§4, R1796), kept places telling a three-member
+turn apart (§15b, R1797), and the laws that do not commute (§15b, R1799). The stage and the handover were left as they
+were, and so were the linear rule, the thumb at 1 and the pair, which were premises then and are results now (the first
+page; R1819, R1830). Where the premises reach the primes they agree with the classical results, and that agreement is
+about the mathematics, not the world (R1652). The primes are counted, not made (R1790), so they give the series no
+origin of its own and no new number (R1698). Every check of the arc, twenty, reproduces
 (`runs/prime-guidepost/reproduce.sh`; the map, `plans/prime-guidepost.md`).
 
 ---
@@ -4785,14 +4796,14 @@ where the thumb laid from home ends (§3). The density map is centred at home, t
 point (R1889). What is had is never one point in a relation space. It is the whole **relation space**, with its density
 map on it (R1590, R1881).
 
-**The thumb.** The gap from the pivot to the point picked is the **thumb**, the one length given (R1154). As a ratio
-it is 1 already, one of a counting as one of b (§2; R1761); what is given here is a length. It is the read's unit
-(§5a; R1757), and neither measured nor chosen: the single vantage forces that a point is selected (R1701, R1703), and
-whatever is selected is one thumb off. As a length the thumb is named A, a writer's name (R1633); the read has a pivot
-and a picked point, nothing more, and no A or B. The thumb is a reference, not a write: one read's thumb scales with
-the world. A link carried between pivots, whose size scaling moves, is a write (R1639; §9). Through Part II a pivot
-moved is called a write, and by §4's wording it is one only where something in the world keeps it (R1746); what does
-the keeping is provisional (R1713).
+**The thumb.** The gap from the pivot to the point picked is the **thumb**, the one length given (R1154). As a ratio it
+is 1 already, one of a counting as one of b (§2; R1761); what is given here is a length. It is the read's unit (§5a;
+R1757), and neither measured nor chosen: the single vantage forces that a point is selected (R1701, R1703), and whatever
+is selected is one thumb off. As a length the thumb is named A, a writer's name (R1633); what the read presents has a
+pivot and a picked point, nothing more, and no A or B. The thumb is a reference, not a write: one read's thumb scales
+with the world. A link carried between pivots, whose size scaling moves, is a write (R1639; §9). Through Part II a pivot
+moved is called a write, and by §4's wording it is one only where something in the world keeps it (R1746); what does the
+keeping is provisional (R1713).
 
 **The orientation gives home.** From the pivot alone every direction is alike, so which direction is all a takes one
 thing more: the direction faced, the **orientation** (R1624, R1744). Home is the direction faced and the horizon the one
@@ -4823,8 +4834,8 @@ here OFS, Proposition 3(g); R263, R547). So the premise is a rigid motion that r
 both of its free numbers set. There, with no length kept, a and b recombine linearly, which leaves the thumb and α free
 (R1887), and a round drawing whose legs are square has the thumb at 1 and α at 0. The linear rule comes out in turn of
 two conditions (R1741, R1742). The rigid motion is the first of those, that any place can be home and any across, which
-the K places of every read give (R1830), said of directions, and drawing it as one length turned declares that the 1 is
-a length, B = A (R1766). The premise is moved here as it is there, and not removed.
+the K places laid on every read give (R1830), said of directions, and drawing it as one length turned declares that the
+1 is a length, B = A (R1766). The premise is moved here as it is there, and not removed.
 
 Other measures taken as the length kept (the sum, a + b = 1, the thumb's end on a straight edge; the largest component,
 on a square) give other densities; only the round one gives the Cauchy (§2's four fills, FRM). Every rational direction
@@ -4841,9 +4852,9 @@ central projection are classical; that they are one cost is the paper's reading.
 **The exchange, the corner, the horizon.** Laid on the other leg's line the slope is 1/s, the exchange, and the density
 is the same read either way, so as much lies below s = 1 as above: the **corner** halves the weight with no total (G6).
 The density thins to nothing while the slope runs on: the **horizon**, s = ∞ in the slope chart, a = 0 on the chord, an
-end. Weighted by the density, s·ds/(1 + s²) never closes: a median and no mean (G7). On one side of home, where a read's
-K places are laid, the quartiles are √2 − 1 and √2 + 1, one square root (§6a); with the corner they are the edges of
-four slots.
+end. Weighted by the density, s·ds/(1 + s²) never closes: a median and no mean (G7). On one side of home, where a
+write's K places are laid, the quartiles are √2 − 1 and √2 + 1, one square root (§6a); with the corner they are the
+edges of four slots.
 
 **The total and the one constant.** On the chord the total is a proper integral, ∫₀¹ da/(a² + b²), both ends reached;
 its value, 1.5707963…, is a completion, named π/2 in the angle's chart (R1633, R1639; §2). Dividing by it is the only
@@ -4927,11 +4938,11 @@ Density maps have no boundary, so they add without reconciling: readings added g
 z₂); maps overlaid are two peaks where their centres lie more than 2/√3 ≈ 1.155 widths apart, and one peak where they
 lie nearer (two alike). Averaging n readings gives the same Cauchy, no narrower; the median gains.
 
-**Gradients** (R1597). A read has rates exactly: density 1/(1 + s²), gradient −2s/(1 + s²)², had over the whole map at
-once. A potential is a total from the far end of distance, fixed up to a constant, which no finite span reaches;
-physics measures gradients and carries potentials as bookkeeping. A gradient belongs to a chart: per slope it is zero
-at home and steepest at s = 1/√3, −9/(8√3) ≈ −0.6495; per ln s, density ½ sech(ln s), it is zero at the corner. The
-stage's gradient is the same for every read; the paint's tells reads apart. Following a gradient moves the pivot, a
+**Gradients** (R1597). What a read presents has rates exactly: density 1/(1 + s²), gradient −2s/(1 + s²)², had over the
+whole map at once. A potential is a total from the far end of distance, fixed up to a constant, which no finite span
+reaches; physics measures gradients and carries potentials as bookkeeping. A gradient belongs to a chart: per slope it
+is zero at home and steepest at s = 1/√3, −9/(8√3) ≈ −0.6495; per ln s, density ½ sech(ln s), it is zero at the corner.
+The stage's gradient is the same for every read; the paint's tells reads apart. Following a gradient moves the pivot, a
 write: finding by gradient is read, step, read.
 
 **Calculus.** The pivot carries the rate, 1/(1 + s²), a fraction at every fractional s with no limit taken: the
@@ -4954,12 +4965,12 @@ lands on the equator, Euler's plane is its Mercator chart, d ↦ A²/d reflectio
 larger is the boost of rapidity ln k applied to distance (§8). Jaynes's dθ·dκ/κ, his κ a scale, is the plane's area.
 **Checked** to thirty digits (`euler.html`).
 
-**π with direction, e with distance.** A read's two ignorances (Jaynes 1968) are turns and rescalings, each with an
-exponential map. Turns close, so they have a period (2π oriented, π for a line's direction); rescalings never close, so
-they have only a base. π is a period forced; e is a base chosen (counting in thumbs serves as well). Both are the
-dual vantage's; a read meets the closing and the openness and states neither. They meet at e^(iπ) = −1, where (a +
-ib)² sends the horizon, which a read holds as the finite pair [0 : 1]. π is transcendental (Lindemann 1882). The
-assignment is a **reading**.
+**π with direction, e with distance.** The two ignorances of what a read presents (Jaynes 1968) are turns and
+rescalings, each with an exponential map. Turns close, so they have a period (2π oriented, π for a line's direction);
+rescalings never close, so they have only a base. π is a period forced; e is a base chosen (counting in thumbs serves as
+well). Both are the dual vantage's; what a read presents has the closing and the openness and states neither. They meet
+at e^(iπ) = −1, where (a + ib)² sends the horizon, which a read presents as the finite pair [0 : 1]. π is transcendental
+(Lindemann 1882). The assignment is a **reading**.
 
 **Read geometry and write geometry.** Read geometry has no length: directions, shares, corner, horizon, Cauchy, order.
 Its neighbours: projective geometry seen from a standpoint (Klein 1872; von Staudt 1847 from incidence and order),
@@ -4969,8 +4980,8 @@ named; oriented projective geometry (Stolfi 1991), which keeps front and back. N
 place with the Cauchy as its stage.
 
 Write geometry is a thing's own, shape with size, moved by scaling: the apple's roundness, a black hole's spacetime with
-its horizon at 2GM/c² (R1636). Physical space enters with the write: a unit's bearer is a write carried in. The two are
-orthogonal; physical space assigns amounts and moves no read.
+its horizon at 2GM/c² (R1636). Physical space's amounts enter with the write: a unit's bearer is a write carried in. The
+two are orthogonal; physical space assigns amounts and moves no read.
 
 A measured number can carry three things, the standpoint's geometry, the thing's and what the thing sends. On M87\*
 (EHO, Event Horizon Telescope data) the standpoint's part came off exactly and was negligible (the ring moved at most
@@ -4992,9 +5003,10 @@ eight (R1116, R1117). The density in distance, (1/π)·sech(ln(d/A)), splits hal
 two thumbs, 0.47 at four, 0.25 at eight, and the share beyond is 0.295, 0.156, 0.079. Joined to the near field at one
 thumb, the far field can be laid in two ways: by doublings, at 1 + ln(d/A), which has no end, or by what is read, at 2 −
 A/d, which ends at 2. The Cauchy of directions has no length in it, and so no near and far of this kind: the split in
-distance is an overlay the thumb lays on it, and its law is a chart chosen (R703). Counted per doubling of distance, the
-read is finest at the point picked, the focus at the corner (R500, R701); another selected point moves the split, no law
-moving with it (R1107). Per ln s the density is ab = ½·sech(ln s), a and b the arc's shares, the same at s and 1/s.
+distance is an overlay the thumb lays on it, and its law is a chart chosen (R703). Counted per doubling of distance,
+what the read presents is densest at the point picked, the focus at the corner (R500, R701); another selected point
+moves the split, no law moving with it (R1107). Per ln s the density is ab = ½·sech(ln s), a and b the arc's shares, the
+same at s and 1/s.
 
 **The crosshairs.** The pivot's two legs crossed at one thumb are the crosshairs: the corner is their diagonal, √2
 thumbs in the plane and √3 in space. In the 2D Cauchy the share within one thumb of the centre is 1 − 1/√2 = 0.293, the
@@ -5002,12 +5014,12 @@ dense spot. Laid flat on Lambert's equal-area map about the centre, a reading r 
 so equal rings hold equal shares; its radial scale is off by 0.9%, 3.4% and 7.6% at what the dual vantage calls 15°,
 30° and 45° (`crosshairs.html`). Three thumbs at the crosshair: THM.
 
-**A is a zoom.** The read is counted in the thumb, from where the orientation gives (R1757), and K sets how finely it
-is laid (R1661), the thumb and K coming together with the map in a write (§3; R1702, R1965): a small thumb is fine
-near, a large one fine far, and re-sizing is not zooming. The cull's span is about (2K/π)², 0.4·K², for a large K,
-8.80 in ln at K = 128; at K = 2, with one edge, it is 1. A toolbar is the case in use (`ring.html`): in a bar 1,200
-pixels wide with the thumb at 8 tools, the ring shows 23 at every N, and the line chart, s/(1 + |s|), which keeps a
-place for every tool however far off, tells 27 apart.
+**A is a zoom.** The read is counted in the thumb, from where the orientation gives (R1757), and K sets how finely the
+write's places are laid on it (R1661), the thumb and K coming together with the map in a write (§3; R1702, R1965): a
+small thumb is fine near, a large one fine far, and re-sizing is not zooming. The cull's span is about (2K/π)², 0.4·K²,
+for a large K, 8.80 in ln at K = 128; at K = 2, with one edge, it is 1. A toolbar is the case in use (`ring.html`): in a
+bar 1,200 pixels wide with the thumb at 8 tools, the ring shows 23 at every N, and the line chart, s/(1 + |s|), which
+keeps a place for every tool however far off, tells 27 apart.
 
 **Where K goes** (KAL, runs 1 and 2; R1628). Even slots, each with 1/K of the weight, hold the most, log₂ K bits. Slots
 laid all but one in the near field hold 1 + ½·log₂(K − 1) bits, with an error in ln r of at least 0.375. The least error
@@ -5020,10 +5032,10 @@ more bits there and err 1.83 times as much.
 **Something to read in every doubling.** The density at 2^k thumbs is sech(k ln 2): there is something to read at every
 scale (R1957), a decimal digit per 3⅓ doublings. With each doubling given its share, all of them together, without end
 either way, cost about 4.5 times what the middle one does as measured on the walk, against π/ln 2 ≈ 4.53 (TWK runs 4 and
-5). *A shelf for every size* (`shelf-every-size.html`) shows it. As a control, the read is a dial: s = sinh ζ, the
-corner at ζ = 0.881, a turn of the dial a scale (`dial.js`, in the calendar's repository; Shepard 1964 for a scale that
-never ends). A record at the size of what it records is a map at full scale (Carroll 1893, Borges 1946); a circle that
-cycles is N known (R1289; PYT, BLD).
+5). *A shelf for every size* (`shelf-every-size.html`) shows it. As a control, the read's chart is a dial: s = sinh ζ,
+the corner at ζ = 0.881, a turn of the dial a scale (`dial.js`, in the calendar's repository; Shepard 1964 for a scale
+that never ends). A record at the size of what it records is a map at full scale (Carroll 1893, Borges 1946); a circle
+that cycles is N known (R1289; PYT, BLD).
 
 **Density and paint.** The density is the read's; the **paint** is what arrives, coloured light, a count, a state
 (R1560). No colour carries distance: the *of* is the paint, the *per* the read (Gibson 1979 for the hand's case). The
@@ -5092,13 +5104,13 @@ is the write; a new pick from the same pivot moves none and is a new relation sp
 chain of pivots: the relation space at each is the read's, continuous and scale-free, ending on the next pivot as a
 direction; the link between them, with a size and no face, is the write.
 
-Each link is told by the read that ends on it. Walked back, the pair is turned over, z to 1/z. As one slope it changes
-sign, s to −s, and it is 1/s only where a and b change names (R1890). The unit circle is at each pivot, never round the
-whole shape; the one-pivot round is a chain of one. For a closed chain the interior is the near field, the exterior the
-far, the outline the corner all round, with the reach to the outline as the thumb (R1484, R1398). A shape has no face,
-so the next pivot may lie back past square, as at a star's tip: a pair's sign says so where a single slope cannot. Read,
-write, read, write: the cycle drawn as a shape. That the world is made of such cycles is the separate hypothesis (§5,
-§15; R1745), not a result.
+Each link is told by the place kept at the read that ends on it. Walked back, the pair is turned over, z to 1/z. As one
+slope it changes sign, s to −s, and it is 1/s only where a and b change names (R1890). The unit circle is at each pivot,
+never round the whole shape; the one-pivot round is a chain of one. For a closed chain the interior is the near field,
+the exterior the far, the outline the corner all round, with the reach to the outline as the thumb (R1484, R1398). A
+shape has no face, so the next pivot may lie back past square, as at a star's tip: a pair's sign says so where a single
+slope cannot. Read, write, read, write: the cycle drawn as a shape. That the world is made of such cycles is the
+separate hypothesis (§5, §15; R1745), not a result.
 
 **Checked** exactly (CHN): with the read at a pivot defined as the next link against the last, n pivots are 2n − 4
 fractions, unmoved by place, turn and size; the outline is rebuilt exactly; walked back each read is the reciprocal
@@ -5211,10 +5223,10 @@ ring (HPX run 2), and rings with different numbers of bearings mend them (run 4)
 **Two thumbs crossed.** Space is the one thumb crossed with itself, not Cartesian: the law's dimension is the number of
 thumbs square to the read's direction (R1633), one in the plane and two in space. One thumb gives the 1D Cauchy, the two
 crossed the 2D. A writer's B = C = A says that the 1 is one length every way (R1766); the right angle is unmoved by
-scaling. The Cartesian frame, X = A·cos α·cos ψ, is the dual vantage's cube. Sweeping the thumbs one after another by
-angle piles directions up (b < a for 0.343 of readings, not ½; near field 0.233, not ⅓); swept together the fill is
-even, Haar's measure (SWP). A linear map gives an elliptical Cauchy, the standpoint 5 numbers in space against the
-plane's m + iγ.
+scaling. The Cartesian frame, X = A·cos α·cos ψ, is the dual vantage's cube. Laying the thumbs one after another by
+angle piles directions up (b < a for 0.343 of readings, not ½; near field 0.233, not ⅓); laid together the fill is even,
+Haar's measure (SWP). A linear map gives an elliptical Cauchy, the standpoint 5 numbers in space against the plane's m +
+iγ.
 
 *A globe and its dots* shows it (`globe-dots.html`, worked out in `runs/swp/globe.py`). Put a dot on a globe by two even
 turns, one round and one from pole to pole, and the dots lie thickest at the poles: at the middle they are 2/π as thick
@@ -5242,8 +5254,8 @@ Together does not mean averaged. Averaged evenly round the ring the reads keep t
 up at home without end. Taken together they are the one density that gives every one of them. Two of them place a
 direction, the two thumbs crossed, above; it takes them all to give the weight.
 
-One vantage, then, has many reads at once in space, and in the plane it has two, one to each side of home (R1624).
-**Checked** in symbols and with two million draws (`runs/space-read/check.py`).
+One vantage, then, has many reads at once in space, as lines in the mathematics and not as acts, and in the plane it has
+two, one to each side of home (R1624). **Checked** in symbols and with two million draws (`runs/space-read/check.py`).
 
 *Sparks over a floor* shows it (`sparks.html`, `runs/sparks/sparks.py`). A firework one height above a floor throws
 sparks alike every way. By how far along a line they fall, half are within one height, whichever way the line is laid;
@@ -5252,20 +5264,20 @@ be far along the other. Turn it evenly and tip it evenly instead, which is the r
 out, but along any line half are then within 0.55, and no line has the Cauchy.
 
 *One K, and a ring of reads.* One act is one read, and the write on it has all of K (R1780, R1955). K is not divided
-among a vantage's reads: they are taken in turn, an act each. A vantage has one capacity, and K slots for each of
-endlessly many reads would be no finite capacity. The write on one read uses all of K and has nothing over: its K slots,
-with the third share left free, are K slices round the axis, each 1/K of the weight, and together they are every
-direction the wedge holds. K joined places, each the last one turned, go round one axis, so a ring of K is always one
-write's, laid on one read.
+among a vantage's reads: they are taken in turn, each an act with its write. A vantage has one capacity, and K slots for
+each of endlessly many reads would be no finite capacity. The write on one read uses all of K and has nothing over: its
+K slots, with the third share left free, are K slices round the axis, each 1/K of the weight, and together they are
+every direction the wedge holds. K joined places, each the last one turned, go round one axis, so a ring of K is always
+one write's, laid on one read.
 
 Were K divided, K₁ slots toward b and K₁ toward c in one act, it would be two rings, and they would overlap, having home
 in common. Both ratios are nearer than a thumb for a third of the weight, not a quarter, and what is held falls short of
-what is paid for by 0.0817 bits at 2 × 2, rising to (ln 8π − 3)/ln 2 = 0.3234. Taken in turn, a read an act with all of
-K, they lose nothing. The handover (§5) about one axis leaves the third share where it was and lays the kept slot evenly
-over the whole, so the next read, toward any place across, says nothing the last one said: log₂ K bits every act. Read
-always toward b, the acts never place a direction. Read toward b and c in turn they do, in the middle case to about 4°
-after 16 acts at K = 2 and 0.12° after 32 (27° and 3.8° in the worst of those drawn), with no root needed, the parts
-held as squares.
+what is paid for by 0.0817 bits at 2 × 2, rising to (ln 8π − 3)/ln 2 = 0.3234. Taken in turn, each read with a write of
+all of K, they lose nothing. The handover (§5) about one axis leaves the third share where it was and lays the kept slot
+evenly over the whole, so what the next write keeps, toward any place across, repeats nothing the last one kept: log₂ K
+bits every act. Read always toward b, the acts never place a direction. Read toward b and c in turn they do, in the
+middle case to about 4° after 16 acts at K = 2 and 0.12° after 32 (27° and 3.8° in the worst of those drawn), with no
+root needed, the parts held as squares.
 
 *A star by either-or questions* is the case at K = 2 (`find-star.html`, worked out in `runs/sharing-k/star.py`). In a
 quarter of the sky, home is north, and a question is whether the star is nearer north or nearer east, or whether it is
@@ -5278,7 +5290,7 @@ star in the middle case, where two places drawn with no answers at all are 37 ap
 in.
 
 So the ring of reads is all there at once in the mathematics, and each read a vantage does, with its write, is one of
-them. That K is what one act holds is put in, and which place lies across in a given act is taken up next. The pieces
+them. That K is what one write lays is put in, and which place lies across in a given act is taken up next. The pieces
 are classical; the reading was not searched for. **Checked** (`runs/sharing-k/check.py`; `plans/sharing-k.md`).
 
 *What sets the place across.* Nothing in relation space does, and under the handover no record can tell what did
@@ -5355,10 +5367,11 @@ room is left between the two (§5, "A lean and the next places"). Closing in on 
 (Kaczmarz 1937). The rest was not searched for. **Checked** (`runs/turned-line/check.py`; `plans/turned-line.md`).
 
 A screen of half-width slope 1.2 on a 16:9 window takes about 1.78 of the 2π in front, some 28% of directions and
-weight; no flat screen reaches the horizon (`sky-city.html`). An equal-area disc reads as a ball and gives the read a
-false shape. In a cube of dots read from one of them (`heat-cube.html`, 12 a side), 436 lie nearer than one thumb and
-1,291 farther. Along a direction without end each field holds half the weight; the box ends, and by distance its nearer
-dots hold a quarter of the dots' weight (`runs/part-2-cold/check.py`). The box closes, the density map is open.
+weight; no flat screen reaches the horizon (`sky-city.html`). An equal-area disc reads as a ball and gives what the read
+presents a false shape. In a cube of dots read from one of them (`heat-cube.html`, 12 a side), 436 lie nearer than one
+thumb and 1,291 farther. Along a direction without end each field holds half the weight; the box ends, and by distance
+its nearer dots hold a quarter of the dots' weight (`runs/part-2-cold/check.py`). The box closes, the density map is
+open.
 
 **The sphere without B, and the cone.** A, B and C held as amounts make the dual vantage's sphere. With B unknown two
 things go: the sign (the sphere folds onto the projective plane) and the closing (the great circle square to home goes
@@ -5471,7 +5484,7 @@ points, not the route's. A leftover past a quarter turn is kept as the pair, not
 slope where only the pair keeps it). A reproduction of Helmholtz–Lie, Beltrami and Gauss–Bonnet; the reading, the
 curve the relation's, is the series'.
 
-**The fisheye is the curve on one read** (MCV, R1937). One read alone has no curve: a line has none of its own, and its
+**The fisheye is the curve on one read** (MCV, R1937). One line read has no curve: it has none of its own, and its
 weight, dt/(1 + t²), is by itself only a way to count along it. The curve is three members'. Laid on any read through
 home, the curve above is dt/(1 + t²), the read's own weight, whose K shares are the places widening out to the horizon;
 so the fisheye (§3, "K is when the fisheye stops mattering") is what that curve leaves on one read. It asks nothing of
@@ -5480,8 +5493,8 @@ the curve's (R1870). It is the same from every home because the curve is the sam
 pair of length one keeps the curve, and on the read it is s ⊕ e. With the bend the other way the same steps give dt/(1 −
 t²), and flat, dt. Only the turn's has every two reads crossing (R1827): bent the other way, about a third of pairs
 never meet inside its edge, and flat, parallel ones never meet. At the far end the fisheye's last place has no end, and
-the read whose home is the horizon, s ↦ −1/s, keeps the weight: home and the horizon are each the other's horizon, and K
-steps further come home (`plans/horizon-home.md`). **Computed** exactly at the three bends
+the line read with the horizon as home, s ↦ −1/s, has the same weight: home and the horizon are each the other's
+horizon, and K steps further come home (`plans/horizon-home.md`). **Computed** exactly at the three bends
 (`runs/mutual-curve/check.py`; its move as first written left c unscaled and failed; `move.py`, written after the run,
 takes the pair of length one). The pieces are classical (Beltrami 1865, Klein 1871); the reading, the fisheye the
 curve's trace on one read, is the series'.
@@ -5497,9 +5510,9 @@ corner do not meet at 1 (1.1107 and 0.9003). The read's s and 1/s multiply to 1 
 (R1043).
 
 **Tangent addition is read geometry's; tan and arctan the dual vantage's.** Read geometry composes readings by ⊕, turns
-s to 1/s and puts them in order. A read itself does none of the three: it leaves only which slot was kept (R1872).
-Trigonometry is the dual vantage's for §7's reason, and the arctangent for one more: it names a single place as if it
-could be had apart from the whole density map (R1584), so it is kept to the dual vantage's formulas.
+s to 1/s and puts them in order. A read itself does none of the three, and its write leaves only which slot was kept
+(R1872). Trigonometry is the dual vantage's for §7's reason, and the arctangent for one more: it names a single place as
+if it could be had apart from the whole density map (R1584), so it is kept to the dual vantage's formulas.
 
 **Run as code.** A turn is a half-slope p/q, giving ((q² − p²)/(q² + p²), 2pq/(q² + p²)); a heading is whole steps;
 1/(2π) cancels; √cosh(ln ρ) = √((ρ + 1/ρ)/2). Beside that root one remains, √(1 + s²), to normalize a direction. Gains:
@@ -5532,8 +5545,8 @@ the plane it takes three vantages to come down to four. The count is classical, 
 kept, as finely as their slots go, so long as they are reads of the same things (§5; R1771). One vantage leaves each
 thing's distance free, and so do two at one place. In space a second standing apart gives them, in thumbs (§9); in the
 plane a third does, or the second where each reads the other. Kept reads, from one home or many, tell how many facings
-there are, which no one read can: n facings take at least n reads, told only as finely as their quantization loss allows
-(§2; R1764, R1807).
+there are, which no one kept place can: n facings take at least n reads, told only as finely as their quantization loss
+allows (§2; R1764, R1807).
 
 A record needs its key as well. One record under two keys is two places, so the key is kept with it: K, since one act at
 K = 4 keeps the very slot that two acts at K = 2 toward the same place keep; which way the next read is taken, with K
@@ -5610,11 +5623,11 @@ the reading was not searched for. **Checked** (`runs/even-acts/check.py`).
 
 **The spacing given back, on a synthetic stream** (UTS, `plans/uts-plan.md`). Take acts spaced unevenly in a way we
 choose, so that the true times are known, and look for the spacing in the record. This shows what follows from the
-premises and nothing of whether the world does so. The record alone gives none of it: four different spacings leave
-one record. Put a second thing in the record, turning steadily and read in K even slots, and with its rounds counted
-the spacing comes back to a slot: each act's time to 1/(K√12) of the second thing's round, the last of 20,000 as well
-as the first. With the rounds not counted, a gap of a round or more is lost. A law put in gives it back slowly: from a
-thing that wanders, the time 100 even acts took is told to about 14%, and one gap hardly at all.
+premises and nothing of whether the world does so. The record alone gives none of it: four different spacings leave one
+record. Put a second thing in the record, turning steadily and kept in K even slots, and with its rounds counted the
+spacing comes back to a slot: each act's time to 1/(K√12) of the second thing's round, the last of 20,000 as well as the
+first. With the rounds not counted, a gap of a round or more is lost. A law put in gives it back slowly: from a thing
+that wanders, the time 100 even acts took is told to about 14%, and one gap hardly at all.
 
 The dual vantage's clock is itself a second thing, declared even and given a pace. At the same fineness neither route
 was the better: the clock's errors on single gaps ran from 0.96 to 1.17 of the second thing's, by where the gaps
@@ -5654,11 +5667,11 @@ at once (DBR, `dial-bridge.html`). **Checked** (`tb_algebra.md` and `tb_spectral
 1973, Orszag 1974).
 
 **What the read alone holds: what is rational in its slopes** (RAH). The read alone is here one vantage's reads taken
-together (§10; R1772), against both hemispheres. Of the 84 monomials a^p b^q c^r to degree 6, the 50 of even degree
-are rational in the slopes and the 34 of odd degree carry √(1 + s₁² + s₂²). The read alone holds the 50 to 4·10⁻¹³
-with no trig and none of the 34 exactly (those with a^p reached as N^(−p), those without a never); both hemispheres
-hold all 84 (6·10⁻¹⁵). Rational in the slopes, even on the sphere, held by the read alone: one class. The halving's
-root marks where the second hemisphere is needed.
+together (§10; R1772), against both hemispheres. Of the 84 monomials a^p b^q c^r to degree 6, the 50 of even degree are
+rational in the slopes and the 34 of odd degree carry √(1 + s₁² + s₂²). The single vantage alone holds the 50 to 4·10⁻¹³
+with no trig and none of the 34 exactly (those with a^p reached as N^(−p), those without a never); both hemispheres hold
+all 84 (6·10⁻¹⁵). Rational in the slopes, even on the sphere, held by the read alone: one class. The halving's root
+marks where the second hemisphere is needed.
 
 On measured lists (MSR): WikiText-103's ranks from about 300 to 30,000 are held in ratios with 6 leaves at every
 centre, while its head needs 32 and 16, not ratio content; the San Francisco tide's 12.42 h cycle needs 48 leaves in a
@@ -5669,20 +5682,21 @@ thumbs gives rational multiples of the thumb, and read geometry's operations (re
 direction rational; the corner is 1, met whole. √2 is the diagonal of [1 : 1] and needs two axes held at once; halving a
 ratio is read geometry's, halving a turn, (√(1 + s²) − 1)/s, the dual vantage's; straightedge and compass give nested
 square roots only (Wantzel 1837). A transcendental is reached as a value only through a limit, though it may have a
-finite exact definition (tan 1, Ω = 2·arctan 1); a read meets tan 1 whole and does not make it. `with-a-stick.html`
-shows the three, on a plank, the brace of a gate and a wheel rolled once.
+finite exact definition (tan 1, Ω = 2·arctan 1); tan 1 is met whole in what a read presents, and no read makes it.
+`with-a-stick.html` shows the three, on a plank, the brace of a gate and a wheel rolled once.
 
 Ω completes the relation space: Ω/2 = 1 − 1/3 + 1/5 − … (Madhava, Gregory, Leibniz); Machin's 1/5 composed four times by
 ⊕ is 120/119, taken back by 1/239 to exactly 1, the corner, rational; Viète's 1/Ω is a product of nested roots. e
-completes the scale: a read reads one in eight as a ratio; ln 2 is a series. Three grades: free, a square root, a limit.
-Counted, Ω comes as fractions (11/7, 355/226); Niven (1956): the rational slopes at rational angles are 0 and 1 only,
-and the horizon.
+completes the scale: one in eight is a ratio in what a read presents; ln 2 is a series. Three grades: free, a square
+root, a limit. Counted, Ω comes as fractions (11/7, 355/226); Niven (1956): the rational slopes at rational angles are 0
+and 1 only, and the horizon.
 
 **Euler's formula as a count of reads** (ELM). n reads [1 : θ/n] composed by ⊕ give (1 + iθ/n)ⁿ, exact at every n and
 rational when θ/n is, tending to e^(iθ). At finite n the turn falls short by θ − n·arctan(θ/n), about θ³/(3n²), and the
 length stretches by (1 + θ²/n²)^(n/2), about θ²/(2n), which no reading sees: a thousand reads of π/1000 land at −1.005.
 Normalized, each factor read, kept and read again, the limit-free form is i × i = −1; e^(iπ) = −1 is the cycle's limit,
-the dual vantage's (Euler 1748; Trotter 1959). The finite count a read, the limit the dual vantage's: our reading.
+the dual vantage's (Euler 1748; Trotter 1959). The finite count of reads, each with its write, the limit the dual
+vantage's: our reading.
 
 *Round a pole* shows it (`round-a-pole.html`, `runs/round-a-pole/pole.py`). Walk round a pole in n straight steps, each
 setting off square to the line to the pole and θ/n as long as you are far off. In 24 steps you come 0.022 of the way
@@ -5711,10 +5725,10 @@ close a turn. With §7's κ (PYK), 1 for turns, −1 for boosts and 0 for Galile
 κt²)/(1 − κst)², the read's form of γ² − (γβ)² = 1; only the turn has a total, π; the boost has no corner, its exchange
 s ↦ −s fixing rest and the light cone s = ±1 never reached.
 
-**Four identities, one exchange.** a² + b² = 1, e^(iπ) = −1, Ω · 1/Ω = 1 and (1/Ω)∫₀^∞ ds/(1 + s²) = 1 are each the
-dual vantage's completion of a rational fact about s ↔ 1/s: 1/(1 + s²) + s²/(1 + s²) = 1; w(s)·w(1/s) = −1; s · 1/s =
-1; ∫₀¹ ds/(1 + s²) = ∫₁^∞ ds/(1 + s²). The first is held by one read; the other three need the horizon declared, or on
-the chord a completion (R1633, R1639). And w = (a + ib)² = (a² − b²) + 2i·ab: a² − b² and 2ab are the double slit's
+**Four identities, one exchange.** a² + b² = 1, e^(iπ) = −1, Ω · 1/Ω = 1 and (1/Ω)∫₀^∞ ds/(1 + s²) = 1 are each the dual
+vantage's completion of a rational fact about s ↔ 1/s: 1/(1 + s²) + s²/(1 + s²) = 1; w(s)·w(1/s) = −1; s · 1/s = 1; ∫₀¹
+ds/(1 + s²) = ∫₁^∞ ds/(1 + s²). The first holds on what one read presents; the other three need the horizon declared, or
+on the chord a completion (R1633, R1639). And w = (a + ib)² = (a² − b²) + 2i·ab: a² − b² and 2ab are the double slit's
 predictability and visibility, and |w| = 1 their bound (Part III).
 
 **What the one pole carried, and the rest of the count.** Reads add as z₁ + z₂, parallax depth, read every way round, is
@@ -5748,8 +5762,8 @@ none (R1105, R1114). tan 1 = 1.5574… is the dual vantage's account of where a 
 Geometry is a and b as directions. Physical space meets a and b in other stuff, read the same way (R1693): the two
 components of a measured direction, an oscillation's height and rate, a spin's two amplitudes with the phase held, the
 distance along an axis and the reach across it. It meets buckets and boosts beside them, which are not relation spaces
-(R1692), and it puts through the read's machinery much that is not claimed to be one: two detectors' ratio, the slots of
-a stream, a cluster's members against its field.
+(R1692), and it puts through the machinery of reads and writes much that is not claimed to be one: two detectors' ratio,
+the slots of a stream, a cluster's members against its field.
 
 The part goes in seven sections: directions in data (§12); spin, light and a pull (§13); the engines (§14); the cycle
 put to work (§15); what in the world does part or all of the write (§15a); the primes, with a and b whole numbers, which
@@ -5761,12 +5775,12 @@ as in Part II, provisional until what does the keeping is known (§4; R1713, R17
 
 ## 12. Directions in data
 
-**What these runs test.** The section reads directions taken from measured parts, then sets beside them the same law
-in other roles, how it is misread, and a sort of plays by whether they turn. The stage is the read's weight, a premise
+**What these runs test.** The section reads directions taken from measured parts, then sets beside them the same law in
+other roles, how it is misread, and a sort of plays by whether they turn. The stage is the read's weight, a premise
 (§2); no stream measured can confirm it, since whatever a stream does is paint (R1695). The runs below asked measured
-streams whether they fall as the Cauchy. What they show is how each play paints: an even turn's paint fills the
-stage's equal-weight slots alike, and a paint that is not even does not. They are reproductions about the plays (a
-galaxy's shape is isotropic, a tide's phase goes evenly in time), kept as such; the read itself is tested where a
+streams whether they fall as the Cauchy. What they show is how each play paints: an even turn's paint fills the stage's
+equal-weight slots alike, and a paint that is not even does not. They are reproductions about the plays (a galaxy's
+shape is isotropic, a tide's phase goes evenly in time), kept as such; the read–write pair itself is tested where a
 stream is put through K slots, the cycle or the two vantages' routes (§15; `plans/stage-audit.md`).
 
 **A ratio of two channels carries the turn's weight** (FWD). Every weight the exchange leaves alone has its median at
@@ -6001,10 +6015,10 @@ of derivation persuades and is not evidence (R1240, R1343). It is **a way to thi
 
 The passages sit in four homes (R1485; physics §6.4.1–6.4.4):
 
-- *Write geometry and the stepped pull.* A point mass laid on a plane is 2πGM × the 2D Cauchy of scale d: half the
-  pull crosses any plane, half of that within √3·d (GRV, FCL). Distance alone culls a pull round a bounded cluster,
-  and over a sheet only the part of it square to the sheet, never through evenly filled space (R1576, R1908; Seeliger
-  1895). A read's halves add, a pull's subtract. Motion stepped as read, write, read is a symplectic splitting:
+- *Write geometry and the stepped pull.* A point mass laid on a plane is 2πGM × the 2D Cauchy of scale d: half the pull
+  crosses any plane, half of that within √3·d (GRV, FCL). Distance alone culls a pull round a bounded cluster, and over
+  a sheet only the part of it square to the sheet, never through evenly filled space (R1576, R1908; Seeliger 1895). The
+  halves of what a read presents add, a pull's subtract. Motion stepped as read, write, read is a symplectic splitting:
   momentum and angular momentum exact at every step, energy in a band over 10⁴ orbits, Newton's ellipse the limit (RWC
   runs 1 and 2).
 - *Read geometry reading gravity.* Faced parts summed give Newton's field and Poisson's equation with no inverse square
@@ -6048,12 +6062,12 @@ The passages sit in four homes (R1485; physics §6.4.1–6.4.4):
   and not the one the pull at a place is, over the directions there (GSH; R1917). A smear and a row of N like rods seen
   end on part at a K in proportion to N, 4.807·N for the layout tried first and from 2.5·N to 38·N over six, each
   foretold within 0.4%. It is where |x/sinh x − 1| = 1 for the complex number x = (K/N)·ℓ·u/2, with ℓ the row's length
-  and u the rate, at the row's slower end, of ln q along it, q the factor by which the read's error falls with each
-  place more. These are the first numbers here worked out ahead rather than recovered, and they come from the classical
-  pull (§16); the closed form was not found in a snippet-depth search (ACT; Trefethen and Weideman 2014). S2 about Sgr
-  A\* gives 8.6 kpc, within 4% of the published distance, and 4.6·10⁶ suns, within 4% of what the published S2 orbit
-  implies there and 8% above the 4.28·10⁶ published from all the stars, the period in the observer's years from the
-  reads alone (KPL; Gillessen et al. 2017).
+  and u the rate, at the row's slower end, of ln q along it, q the factor by which the error falls with each place more.
+  These are the first numbers here worked out ahead rather than recovered, and they come from the classical pull (§16);
+  the closed form was not found in a snippet-depth search (ACT; Trefethen and Weideman 2014). S2 about Sgr A\* gives 8.6
+  kpc, within 4% of the published distance, and 4.6·10⁶ suns, within 4% of what the published S2 orbit implies there and
+  8% above the 4.28·10⁶ published from all the stars, the period in the observer's years from the kept reads alone (KPL;
+  Gillessen et al. 2017).
 
 *Two vantages, checked.* A ball lying across the plane between two opposite vantages gives each of them half its pull,
 with sideways parts that cancel, and the two halves add to Newton's M/D² (SHF, to 10⁻¹⁶). Which way the two face makes
@@ -6109,12 +6123,12 @@ This section holds the pool engine (its contacts, its arithmetic, its one top, a
 flight, the swarm engine, and what an engine keeps.
 
 **The pool engine is the single vantage in code** (R1604). A collision sorts in four steps. Before contact there are
-only reads: from the first ball the second is read as b = r₂/d, and a = r₁/d is told; the product r₁·r₂/d² is shared,
-the ratio b/a = r₂/r₁ is the sizes, and they touch where the sum a + b = 1, equal balls at the corner; all three are
-unmoved by scaling. The last read before the push is the one at a + b = 1. The push's direction is a read; its share a
-read only under a carried premise, one material, the mass ratio (b/a)³. Restitution, cloth grip, gravity and speeds are
-numbers put in, amounts and ratios of amounts; the write is the push that leaves each ball its new motion, not the
-numbers it is worked from (R1421).
+only reads, with no push written between them, so this does not sort as the cycle does: from the first ball the second
+is read as b = r₂/d, and a = r₁/d is told; the product r₁·r₂/d² is shared, the ratio b/a = r₂/r₁ is the sizes, and they
+touch where the sum a + b = 1, equal balls at the corner; all three are unmoved by scaling. The last read before the
+push is the one at a + b = 1. The push's direction is a read; its share a read only under a carried premise, one
+material, the mass ratio (b/a)³. Restitution, cloth grip, gravity and speeds are numbers put in, amounts and ratios of
+amounts; the write is the push that leaves each ball its new motion, not the numbers it is worked from (R1421).
 
 When, for all balls at once, is the dual vantage's: the world frame, and which event comes first over the whole table.
 "Where and which way is read, how much is written, and when is the double vantage's." The engine goes from event to
@@ -6136,10 +6150,10 @@ kick again undoes it. The kick's size is not made by it: each ball changes by tw
 
 While they touch, the rate of pressing and how far they are pressed are a and b, a thing's rate and the thing (R1692).
 Their ratio b/a starts at home, with nothing pressed; runs out to the horizon at the deepest press, where the rate is
-nought; and comes back in from the other side to home. A read of the ratio finds nothing changed, and what changed is
-the times round, by one. It is one for any push that only pushes back and loses nothing, since the rate can only fall
-and so passes nought once. A ball rolled at a soft lump comes back, with one crossing, or goes over, with none; stopping
-exactly on top is the tie (R1715).
+nought; and comes back in from the other side to home. The ratio is as it was, and what changed is the times round, by
+one. It is one for any push that only pushes back and loses nothing, since the rate can only fall and so passes nought
+once. A ball rolled at a soft lump comes back, with one crossing, or goes over, with none; stopping exactly on top is
+the tie (R1715).
 
 Put a wall behind the light ball and two kicks, ball then wall, make a turn by the handover of √(m/M); the kicks
 counted until they stop are 3, 31, 314, 3141 as the heavy ball is 1, 100, 10,000 and 1,000,000 times the light one,
@@ -6153,18 +6167,18 @@ approach as home, and let m be the slope of the push, the line of centres at con
 lost and no spin, each ball leaves on the line m ⊕ m, which is the handover, and what each gained lies along m (4,000
 kicks, any two masses, exact in fractions).
 
-The pushes m and −1/m, one on each side of the corner, give the same leaving line. They differ in which way along it
-the ball goes: back when |m| < 1, on when it is past the corner. So a read of the leaving line drops whether the ball
-came back or went on, and the slope of the other ball's gain holds it, as the side of the corner it is on. A ball that
-was at rest leaves along m itself.
+The pushes m and −1/m, one on each side of the corner, give the same leaving line. They differ in which way along it the
+ball goes: back when |m| < 1, on when it is past the corner. So the leaving line, taken as a ratio, does not keep
+whether the ball came back or went on, and the slope of the other ball's gain holds it, as the side of the corner it is
+on. A ball that was at rest leaves along m itself.
 
 Contact is not needed: whatever keeps a thing's speed gives it a gain whose line, added to itself, is its new line, so
 a pull does the same (§13), and so does light off a mirror.
 
-The fit is not whole. The ball's own motion still has the bit, and only a read of its line as a ratio lacks it; the
-other's gain holds all of m and not the side alone, and shows it only if how that ball stood before is known; and the
-leaving line is m ⊕ m in the pair's own frame only. Where the closing rate comes back at a part e of itself, back and on
-part at |m| = √e and not at the corner.
+The fit is not whole. The ball's own motion still has the bit, and only its line taken as a ratio lacks it; the other's
+gain holds all of m and not the side alone, and shows it only if how that ball stood before is known; and the leaving
+line is m ⊕ m in the pair's own frame only. Where the closing rate comes back at a part e of itself, back and on part at
+|m| = √e and not at the corner.
 
 Nor does a row of kicks repeat the step. A ball on the line s, pushed along n off something heavy, leaves on (n ⊕ n) ⊖
 s: the push is doubled and not what the last act left. The stretching known in such rows comes of the flights between
@@ -6189,7 +6203,7 @@ places. No new number (R1698).
 **Audited** (ENG). Every arithmetic call counted over 60 shots: contact, push direction and mass ratio use no angle and
 no trig function; trig entered once a shot, the aim turned to a direction, 12 or 13 calls whatever the shot did. The
 dual vantage sat in the integrator and in two jobs not predicted, the stop and the order of pairs; both come off: with
-no sweep over all balls the original to the bit on 60 of 60 shots, and with every pair resolved together from the tick's
+no pass over all balls the original to the bit on 60 of 60 shots, and with every pair resolved together from the tick's
 start, independent of numbering, 60 of 60 within 10⁻⁹ and all 15 challenges solved, parting only where contacts chain
 within one tick. Five predictions were killed. Since PSV the aim and the white's leaving direction are held as pairs,
 divided once: zero trig calls against 13 a shot, an angle only where a writer writes one, the 15 reference shots solved
@@ -6237,8 +6251,8 @@ at −s; g only writes how far and how long. With air the shape depends only on 
 the launch and L the drag length: any (v₀, g, L) that share it fly one shape to 10⁻¹¹, the best slope falls below the
 corner, and the flat shot of each pair carries farther.
 
-A real flight has many writers (gravity, air, wind with height, spin, the surface), each adding a ratio, and one read of
-the path cannot sort which did what. Pool is the clean case, little written between contacts; a flight the opposite.
+A real flight has many writers (gravity, air, wind with height, spin, the surface), each adding a ratio, and the path
+alone cannot tell which did what. Pool is the clean case, little written between contacts; a flight the opposite.
 Checked one write at a time (CNB runs 1 and 2, exact).
 
 **The swarm engine** (VSK; `swarm-engine.js`). Vicsek et al.'s flock (1995): N points at one speed, each taking the mean
@@ -6273,7 +6287,7 @@ the edge between a direction and an amount of turn never settled (DVB to DVJ).
 
 The runs here put the cycle to work, in five groups: when a write lands and what it takes (TCK, ZNO, DCH, QND, ERA, HND,
 SFT); what a pass holds and forgets (OBP); what a cycle keeps of a turn or a stream (KSC, SWN, SWB, and the beam's
-loops), how deep it settles on one (MBY, MBM, NTS, BYT), and where a browse of one goes (KSW, LBR, TRV); streams and
+loops), how deep it settles on one (MBY, MBM, NTS, BYT), and where the cycle goes on one (KSW, LBR, TRV); streams and
 catalogues read by address, pairs and votes; and the cycle on whole numbers (GPD to EUC). Each long passage gives its
 result first.
 
@@ -6386,11 +6400,11 @@ party not looked at, the pair's contrast is multiplied by a = 1/√(1 + s²), an
 weight (R1558); what the third party alone can tell of the path is b, so the contrast and the knowledge lie on the arc
 (Englert 1996); meetings compose as products.
 
-**The arithmetic.** Exactly, in fractions at twelve Pythagorean slopes and on the joint state built to ten meetings:
-for the pair, a meeting of overlap a is a whole write landing with chance 1 − a; at the corner 0.7071 of the contrast
-is kept and the best K = 2 read of the third party holds 0.3991 bits (Helstrom 1976); at home both go by s², 1/ln 2 =
-1.4427 bits for each unit of contrast lost; and the record's bits do not add (64 meetings at s = 1/8 hold 0.520 bits,
-not 0.712).
+**The arithmetic.** Exactly, in fractions at twelve Pythagorean slopes and on the joint state built to ten meetings: for
+the pair, a meeting of overlap a is a whole write landing with chance 1 − a; at the corner 0.7071 of the contrast is
+kept and the record of the best K = 2 read of the third party holds 0.3991 bits (Helstrom 1976); at home both go by s²,
+1/ln 2 = 1.4427 bits for each unit of contrast lost; and the record's bits do not add (64 meetings at s = 1/8 hold 0.520
+bits, not 0.712).
 
 **A photon's kick.** For a photon scattered the overlap is the characteristic function of its kick at the paths'
 separation (Stern, Aharonov and Imry 1990), g(x) = (3/2)[sin x/x + cos x/x² − sin x/x³] for the dipole's pattern, x the
@@ -6419,18 +6433,18 @@ series of four, and one series scatters past its allowance (19 of 26 points). An
 gases are 0.50 to 0.86 of the bare formula's, 6 of 9 within 30%, the paper's own plotted theory standing at 0.80 to
 0.85 of it. The ratios of the rates for each photon between separations held (4.05 and 7.26).
 
-**In part, or now and then** (R1750; `runs/record-in-part/check.py`). On the pair alone a meeting of overlap a
-cannot be told from a whole write landing with chance 1 − a. On the pair and the third party both it can. Whole
-writes by chance f leave a contrast of at most 1 − f and tell the way at most f, so a + b ≤ 1, the chord; a write in
-part has a² + b² = 1, the arc, where a + b reaches √2 at the corner (R1618's two ways for parts to stand, end to end
-and square). The points of Schwindt, Kwiat and Englert (1999), as ERA read them from the figure, pass 1 by more than
-0.03 at six settings of seven and reach 1.397. So the part is a part each time. The chord comes back in the reading:
-a read of the third party that is never wrong, and sometimes gives no answer, answers with chance 1 − a exactly
-(Ivanovic 1987; Dieks and Peres 1988), so a record can be read all or nothing and is not kept so. After the meeting
-the two are left equally mixed, each alone short of the same amount, and together short of nothing (741 slopes,
-exact). A thousand meetings at a = 99/101 leave 2·10⁻⁹ of the contrast, never nought (Zurek's many holders
-of one record, 2003). Quantum mechanics is put in, the seven points are one experiment's, and the chord against the arc as the
-test was looked for in two searches and not found, which is thin.
+**In part, or now and then** (R1750; `runs/record-in-part/check.py`). On the pair alone a meeting of overlap a cannot be
+told from a whole write landing with chance 1 − a. On the pair and the third party both it can. Whole writes by chance f
+leave a contrast of at most 1 − f and tell the way at most f, so a + b ≤ 1, the chord; a write in part has a² + b² = 1,
+the arc, where a + b reaches √2 at the corner (R1618's two ways for parts to stand, end to end and square). The points
+of Schwindt, Kwiat and Englert (1999), as ERA read them from the figure, pass 1 by more than 0.03 at six settings of
+seven and reach 1.397. So the part is a part each time. The chord comes back in the reading: a read of the third party
+whose write is never wrong, and sometimes keeps no answer, keeps one with chance 1 − a exactly (Ivanovic 1987; Dieks and
+Peres 1988), so a record can be read all or nothing and is not kept so. After the meeting the two are left equally
+mixed, each alone short of the same amount, and together short of nothing (741 slopes, exact). A thousand meetings at a
+= 99/101 leave 2·10⁻⁹ of the contrast, never nought (Zurek's many holders of one record, 2003). Quantum mechanics is put
+in, the seven points are one experiment's, and the chord against the arc as the test was looked for in two searches and
+not found, which is thin.
 
 **What follows.** So on these measurements a write lands at a meeting, by the count of meetings, and no tick is needed
 to say when; its size is 1 − a, a share set by the slope at which the third party is left; and it starts level because
@@ -6440,26 +6454,27 @@ three predictions killed. Nothing here says whether a record never read is a wri
 contrast by selecting on the photon). By the wording of §4 it is one, kept in the world whether or not anyone reads it
 (R1746); that is the wording's doing and not a measurement's. The reading is ours and was not searched for.
 
-**One write by many reads** (QND). A write of one slot in eight was synthesized from 110 reads holding 0.176 bits each,
-the pivot moved between them, and it came out as the arithmetic says with nothing fitted. Nothing was killed.
+**One write by many reads** (QND). A write of one slot in eight was synthesized from 110 reads, each write keeping 0.176
+bits, the pivot moved between them, and it came out as the arithmetic says with nothing fitted. Nothing was killed.
 
 DCH measured what a pair loses at a meeting and never which slot was kept. §5 says a write of K slots can be held whole
 or synthesized from reads at K = 2, and a measured play does the second (Guerlin et al. 2007). A field of a few photons
 stands in one of eight slots. Atoms cross it one at a time; each leaves at a half-slope s from a pivot, set by the
 slot, and is read at K = 2 with the density 1/(1 + s²) as its chance.
 
-**The arithmetic.** Exactly: two slots at half-slopes s and t from the pivot give records of overlap (1 +
-|s||t|)/√((1 + s²)(1 + t²)), the overlap a of the two slopes' sizes subtracted by tangent addition. So a read holds a
-slope's size from its pivot and not its side: a slot and its mirror image in the pivot are not told apart, and with one
-pivot the eight slots are five classes however many reads (2.25 of log₂ 5 = 2.32 bits at 64 reads). The play moves the
-pivot (R1665); four pivots an eighth of a turn apart tell every two slots apart, neighbours at the pair's own overlap.
-No read tells two slots apart at less than their own overlap (Fuchs and Caves 1995): the loss DCH measured and the
+**The arithmetic.** Exactly: two slots at half-slopes s and t from the pivot give records of overlap (1 + |s||t|)/√((1 +
+s²)(1 + t²)), the overlap a of the two slopes' sizes subtracted by tangent addition. So what is kept holds a slope's
+size from its pivot and not its side: a slot and its mirror image in the pivot are not told apart, and with one pivot
+the eight slots are five classes however many reads (2.25 of log₂ 5 = 2.32 bits at 64 reads). The play moves the pivot
+(R1665); four pivots an eighth of a turn apart tell every two slots apart, neighbours at the pair's own overlap. No kept
+place tells two slots apart at less than their own overlap (Fuchs and Caves 1995): the loss DCH measured and the
 record's gain are two sides of one meeting, and the gain is never the faster.
 
-**What a read holds.** One read holds 0.45 bits at full contrast and c²/(4 ln 2) at small contrast c, the level start
-again; bits do not add (a cycle of four holds 1.40, not 1.80); and the chance that the kept slot is wrong falls, late,
-by the neighbours' overlap a read (its logarithm by 0.0834 a read against the overlap's 0.0792, at full contrast). From
-a flat start, 100,000 simulated sequences keep each slot as often as the paint weights it, within 1.9 standard errors.
+**What a write keeps.** One read's write keeps 0.45 bits at full contrast and c²/(4 ln 2) at small contrast c, the level
+start again; bits do not add (a cycle of four holds 1.40, not 1.80); and the chance that the kept slot is wrong falls,
+late, by the neighbours' overlap a read (its logarithm by 0.0834 a read against the overlap's 0.0792, at full contrast).
+From a flat start, 100,000 simulated sequences keep each slot as often as the paint weights it, within 1.9 standard
+errors.
 
 **The field measured.** On the measurement, at the paper's stated numbers (contrast 0.674, a photon's turn 0.233π, four
 pivots in random order, 110 atoms in 0.0256 s, the cavity's time 0.130 s, a mean of 3.82 photons, 2,000 sequences) and
@@ -6470,7 +6485,7 @@ follow the paint as it stood at the middle of the reading (a mean of 3.46 agains
 and the paper's own account). In the simulation the number of photons changed by itself, by one lost or gained, in half
 the sequences while it was read.
 
-**What the write cost.** A read there holds 0.176 bits, so 3 bits need at least 18 reads and the play used 110; the
+**What the write cost.** A write there keeps 0.176 bits, so 3 bits need at least 18 reads and the play used 110; the
 record holds 1.14 bits at 10 reads and 2.74 at 110. The reads a write costs were tested only weakly (the paper's "after
 ~50 atoms" of two sequences against a simulated median of 49). Two predictions could not be tested: the paper draws the
 same slot read again and the stream's own steps down, and states no number for either.
@@ -6482,9 +6497,9 @@ providing a bit", the fewest atoms: that is the handover's route (§5), not take
 reproduction (R1598) with nothing killed; the plan's first clause on the two routes was misstated and is recorded so.
 The reading, one route of a write by two on a measured play, is ours and was not searched for.
 
-**What a later read sorts** (ERA). A read of the third party afterwards sorts the pair and moves nothing: each half
-stands on the arc again, and the pair unsorted is as the meeting left it, whatever is read later. On two experiments
-the halves follow the rule. Two predictions were killed.
+**What a later read sorts** (ERA). A read of the third party afterwards, with its write, sorts the pair and moves
+nothing: each half stands on the arc again, and the pair unsorted is as the meeting left it, whatever is read later. On
+two experiments the halves follow the rule. Two predictions were killed.
 
 DCH closed on a record never read and QND on one write by many reads. Between them stands what the eraser experiments
 ask (Scully and Drühl 1982): a pair is met by a third party at overlap a, and the third party is read later, at K = 2.
@@ -6496,13 +6511,14 @@ and D = 2tφ/(1 + tφ²), and let the read's pivot stand at slope τ from the mi
 contrast (1 − t²)/(1 + t²) and lean 2t/(1 + t²) at t = tφ·τ, the product of the meeting's half-slope and the pivot's;
 the second half is the first at the pivot −1/τ. The halves' contrasts are a ⊞ c and a ⊟ c, where x ⊞ y = (x + y)/(1 +
 xy), in shares (1 ± c·a)/2, and their signed sum by share is a at every pivot: no later read moves the pair as DCH left
-it, wherever the pivot stands. The meeting is the loss; the later read sorts.
+it, wherever the pivot stands. The meeting is the loss; the later read–write pair sorts, and what is given back below is
+that sort's, by what is kept.
 
-**What one read tells and gives back.** These pivots all lie on one ring, the one through the third party's two states
-(§13). There one read tells I = D·w of the way (the papers' K, a letter kept here for the capacity) and gives back E =
-max(|c|, a) of the contrast, and E² + I² = 1 only at the midline (nothing told, everything given back, as two halves
-half a period apart), at the corner pivot (D told, nothing given back) or when a is 0 or 1; between them it falls short
-by a²w² or D²c² (Englert 1996; Björk and Karlsson 1998; Englert and Bergou 2000).
+**What is told and given back at one read.** These pivots all lie on one ring, the one through the third party's two
+states (§13). There the place kept at one read tells I = D·w of the way (the papers' K, a letter kept here for the
+capacity), and E = max(|c|, a) of the contrast is given back, and E² + I² = 1 only at the midline (nothing told,
+everything given back, as two halves half a period apart), at the corner pivot (D told, nothing given back) or when a is
+0 or 1; between them it falls short by a²w² or D²c² (Englert 1996; Björk and Karlsson 1998; Englert and Bergou 2000).
 
 **Off that ring** (R1839). A pure third party can be read with nothing lost at every share of telling, and not at the
 ends alone: E² + I² = 1 at every read whose two answers come evenly, on the ring or off it, from D told to nothing
@@ -6559,10 +6575,10 @@ product of two half-slopes and an eraser a pivot at the midline; it was not sear
 the pair alone says whether a record never read is a write. The wording of §4 says it is (R1746), and no measurement
 does.
 
-**The handover's route, measured** (HND). On the handover's route a read holds a digit. With the paint on an edge the
-slot is kept exactly; off an edge the chance is the product of the densities along the handover's orbit. One read a
-digit then has the limit's median and not its mean, and repeats buy the mean at the median's cost. Every point drawn
-lies in its band; nothing was killed.
+**The handover's route, measured** (HND). On the handover's route each read's write keeps a digit. With the paint on an
+edge the slot is kept exactly; off an edge the chance is the product of the densities along the handover's orbit. One
+read a digit then has the limit's median and not its mean, and repeats buy the mean at the median's cost. Every point
+drawn lies in its band; nothing was killed.
 
 QND measured one of §4's two ways reads are synthesized into a write, the pivot moved, and the paper it read names the
 other. Higgins, Berry, Bartlett, Wiseman and Pryde (2007) take it: a photon, a pair on two ways, is sent p times
@@ -6574,10 +6590,10 @@ turn; the passes doubled is t ↦ t ⊕ t, the handover on the focused slot (§5
 the pivot moved. Both ways stand in one scheme, each with its part. A slope read by its sign is certain everywhere, so
 §5's digits come first digit first with no pivot moved. A share is certain only at home and at the horizon. With the
 paint on an edge of L = 2^n slots even in the writer's turn, the most stretched read stands at home or at the horizon
-and holds the last digit; with the pivot moved by the digits kept, so does every later read: n reads, n bits, exactly,
-on every edge to L = 1024. With no pivot moved the same reads hold 1.5 bits of 2 and 3.28 of 6, and first digit first
-holds no more with the best pivot at each read. The goes doubled stretch no place: they are one turn gone through again
-(§5; R1832).
+and its write keeps the last digit; with the pivot moved by the digits kept, so does every later read: n reads, n bits,
+exactly, on every edge to L = 1024. With no pivot moved the same reads' writes keep 1.5 bits of 2 and 3.28 of 6, and
+first digit first holds no more with the best pivot at each read. The goes doubled stretch no place: they are one turn
+gone through again (§5; R1832).
 
 **The chance of a slot.** Off an edge, with the paint a leftover half-slope u from it, the chance that the edge's slot
 is kept is the product of the densities along the handover's orbit, Π 1/(1 + u_j²) with u_(j+1) = u_j ⊕ u_j, equal in
@@ -6596,7 +6612,7 @@ a digit the deviation settles at 1.56π/N (simulated at N = 3,066) and the media
 read's. The repeats buy the mean and cost the median.
 
 **What the record holds.** The record of n single reads holds n − 1.22 bits about the slot, 0.88 of a bit a read at L =
-1024, where QND's reads held 0.176 (0.45 at full contrast).
+1024, where QND's writes kept 0.176 (0.45 at full contrast).
 
 **The deviations measured.** On the measurement, Fig. 4's points taken from its file as coordinates, each against a
 band from simulated whole samples of 1,000 estimates (R1668) running from full contrast to the lowest the paper states,
@@ -6637,7 +6653,7 @@ nearest slot in 0.6998 of the records. Mixed over the paints the four outputs ar
 ideal, and the compiled circuit's amplitudes give the same.
 
 **The pivot set wrong.** The experiment then sets the pivot wrong on purpose. With the pivot off by a half-slope f the
-read parts in two: on the half of the records where the pair arrives whole its shares are the density 1/(1 + f²) and
+records part in two: on the half of the records where the pair arrives whole its shares are the density 1/(1 + f²) and
 f²/(1 + f²), and on the other half they are a half each, whatever the pivot. Where the pair arrives whole its slot is
 kept in 1/(1 + f²) of the records, half of them at f = 1.
 
@@ -6694,7 +6710,7 @@ the middle of home's slot (K = 256 here), and above it the drift is linear; the 
 keeps the whole exactly in 29 bits (KSC run 1). Laid about the kept frame at the step's own scale (the scale is the
 slope that is counted as the read's 1), the slots keep a turn at every K, and from K = 8 up the drift falls by one to
 three orders at the same K; at K = 2 it falls by half and at 4 to between a quarter and a fifth. With the scale geared
-by the one-bit read, K = 2 and no call, the drift stops at a leftover slope of 0.0026, paid for by a scale that gains a
+by the one-bit write, K = 2 and no call, the drift stops at a leftover slope of 0.0026, paid for by a scale that gains a
 bit each step (KSC run 2).
 
 **Memory in the gear.** When the step varies, the count's shortcut is gone and the one-bit cycle follows only with
@@ -6711,11 +6727,11 @@ the kept pair keeps its sign (KSC runs 5 and 6).
 
 **A step at random, a zoom, a period.** With the step drawn at random, a one-bit gear keeps the median and the whole
 drifts from it by the mean's excess; its memory pays only on a play with memory of its own, and a play with none is kept
-only by holding more of each step in the read (KSC run 7). A floor carried as an amount ties the gear to one zoom of the
-play; for a gear with no amount, a ratio floor or the gear in the log of the scale, a zoom is only a move of its start
-(KSC run 8, R1449, R1635). On a periodic play a gear whose moves up and down undo each other falls into an exact cycle
-and carries its start for ever as which cycle, its record bounded; a ratio floor never repeats, pays about six bits an
-act, and still keeps part of its start (KSC run 9).
+only by keeping more of each step in the write (KSC run 7). A floor carried as an amount ties the gear to one zoom of
+the play; for a gear with no amount, a ratio floor or the gear in the log of the scale, a zoom is only a move of its
+start (KSC run 8, R1449, R1635). On a periodic play a gear whose moves up and down undo each other falls into an exact
+cycle and carries its start for ever as which cycle, its record bounded; a ratio floor never repeats, pays about six
+bits an act, and still keeps part of its start (KSC run 9).
 
 **The same write, against a mean carried** (SWN). On a measured stream, the solar wind's density, the one-bit write
 keeps home at the stream's median by a count, half the hours above it, where a mean carried at the same rate has 43%
@@ -6758,10 +6774,10 @@ do, but only while home is nearly right. This is what a kept place saves (§5, "
 measured thing. A swing's height and rate go round the read's ring once a crossing of its middle, so home can stay at
 the middle of the path, and waiting does the turning. Take K = 2 and eight reads, and let each wait be a crossing and as
 much more or less as brings the middle of what the kept places leave to home. On a made swing that never dies down, its
-pace known, that leaves one of the 256 places from home to what lies across, and the first read tells which half of the
-ring as well: one place of 512 right round. With the waits set beforehand, whatever they are, no more than 32 of those
-can be told apart (exact; `runs/swing-byte/check.py`). So the swing turns by itself, and it is the keeping that tells it
-so finely.
+pace known, that leaves one of the 256 places from home to what lies across, and the place kept at the first read tells
+which half of the ring as well: one place of 512 right round. With the waits set beforehand, whatever they are, no more
+than 32 of those can be told apart (exact; `runs/swing-byte/check.py`). So the swing turns by itself, and it is the
+keeping that tells it so finely.
 
 *The pace.* A measured swing gives no pace, so one has to be taken from its own crossings, and every wait is reckoned
 by it. If home is a little off the middle, crossings go long and short by turns, and a pace taken from the last one
@@ -6827,46 +6843,46 @@ fact, on swings all read before, so it is no test (`runs/swb/both-sides.txt`). E
 be the same next time: every crossing, each side of home, or how the round changes. No place kept says which, so it is
 put in.
 
-*What it leaves out.* No measured swing has given a whole byte even half the time, and no other from past 90 degrees
-has been read. The reads were made afterward on recordings and are bookkeeping about them, not writes (R1746), and
-what in the world would set a wait by the place kept is not said. The usual account of a clock and an uneven beat
-gives every figure here. So none of it speaks for the series over that account, and no number is the series' own
-(R1698; `plans/swb-plan.md`).
+*What it leaves out.* No measured swing has given a whole byte even half the time, and no other from past 90 degrees has
+been read. The reads and their writes were made afterward on recordings and are bookkeeping about them, not writes in
+the world (R1746), and what in the world would set a wait by the place kept is not said. The usual account of a clock
+and an uneven beat gives every figure here. So none of it speaks for the series over that account, and no number is the
+series' own (R1698; `plans/swb-plan.md`).
 
 **The browse, run on a page** (`browse-cycle.html`; §5, "The cycle closed, with no ledger"). Each write takes the paint
-over a quarter of the next read about its pivot, by the page's rule, which is a play's. What that does to the browse,
+over a quarter of the next read about its pivot, by the page's rule, which is a play's. What that does to the cycle,
 over 2,000 acts with the stream not changing:
 - with the writes not written, the balance comes to rest at a bright moment, at every K: 1,981 to 1,991 acts at the
   finest grain;
-- with them written, the browse keeps moving by itself, with nothing outside changing. At K = 8, 16, 32, 64 and 128 the
-  acts at the finest grain are 1,200, 520, 128, 56 and 15.
+- with them written, home keeps moving by itself, with nothing outside changing. At K = 8, 16, 32, 64 and 128 the acts
+  at the finest grain are 1,200, 520, 128, 56 and 15.
 
 At K = 4 it rests with the writes written as it does without them: its two far slots reach the horizon and hold the
 stream's level.
 
 **How much a write takes** (KSW runs 1 to 4, five streams, every prediction written first; `plans/ksw-plan.md`). The
-share of the next read a write darkens is what sets whether the browse keeps moving; K does not. Say the browse is
-*freed* at a K when, with the writes written, it rests at the finest grain for at most half the acts it does without
-them. A write that takes only its own slot darkens a share of the next read that falls as about 1/K, and the browse
-comes to rest again past K = 16 (run 1, where that kill stands). A fixed share holds K = 64 and 128 at the K = 16 level,
-but half the next read is too much at K = 8 (run 3, KSL killed). Of six shares from 1/64 to 1/2, each laid evenly about
-the pivot, a quarter leaves the browse least at rest at every K from 8 to 128; that the best share grows with K was
-foretold and killed (KSP). It frees every K from 16 up, and none of the six frees K = 8 (KSR) (run 4). In run 1 K = 8
-was freed, by a write that takes only its own slot, which lies to one side of the pivot and is 0.24 of the next read
-there. A finer grain at which the thumb stops could not be tested, since float blurs the slots there (void, KSJ). That a
-quarter is best is placed only between neighbours a factor of two apart, and it is not explained. The page checks on its
-own code that the read and both routes call no angle, trigonometric function or π. It is a demonstration on a made-up
-stream, not evidence about any play.
+share of the next read a write darkens is what sets whether home keeps moving; K does not. Say the cycle is *freed* at a
+K when, with the writes written, it rests at the finest grain for at most half the acts it does without them. A write
+that takes only its own slot darkens a share of the next read that falls as about 1/K, and home comes to rest again past
+K = 16 (run 1, where that kill stands). A fixed share holds K = 64 and 128 at the K = 16 level, but half the next read
+is too much at K = 8 (run 3, KSL killed). Of six shares from 1/64 to 1/2, each laid evenly about the pivot, a quarter
+leaves home least at rest at every K from 8 to 128; that the best share grows with K was foretold and killed (KSP). It
+frees every K from 16 up, and none of the six frees K = 8 (KSR) (run 4). In run 1 K = 8 was freed, by a write that takes
+only its own slot, which lies to one side of the pivot and is 0.24 of the next read there. A finer grain at which the
+thumb stops could not be tested, since float blurs the slots there (void, KSJ). That a quarter is best is placed only
+between neighbours a factor of two apart, and it is not explained. The page checks on its own code that the read and
+both routes call no angle, trigonometric function or π. It is a demonstration on a made-up stream, not evidence about
+any play.
 
-**Where the browse goes is the stream's** (LBR runs 1 to 5 on LIGO strain, TRV run 1 on exact streams, every
-prediction written first; `plans/lbr-plan.md`, `plans/trv-plan.md`). The page's stream has the same amplitude at every
-scale, and on it the browse keeps moving. On 508 s of LIGO strain from each of two detectors it rests at one sample on
-whitened power, with or without the writes, and on unwhitened power it moves only milliseconds to tens of
-milliseconds. It finds GW150914 in one detector only, from 0.5 s and 4 s before the merger, and not the record's loud
-places, which a full scan of every sample does. On exact streams the browse's thumb settles where the amplitude lies,
-and how far it travels follows the thumb; equal amplitude at every scale is not needed for it. And a write steers only
-by darkening part of the next read: a mark wider than the next read's near field takes the same from every slot on
-both sides of home, which cancels in the beams.
+**Where the browse goes is the stream's** (LBR runs 1 to 5 on LIGO strain, TRV run 1 on exact streams, every prediction
+written first; `plans/lbr-plan.md`, `plans/trv-plan.md`). The page's stream has the same amplitude at every scale, and
+on it home keeps moving. On 508 s of LIGO strain from each of two detectors it rests at one sample on whitened power,
+with or without the writes, and on unwhitened power it moves only milliseconds to tens of milliseconds. It finds
+GW150914 in one detector only, from 0.5 s and 4 s before the merger, and not the record's loud places, which a full scan
+of every sample does. On exact streams the cycle's thumb settles where the amplitude lies, and how far it travels
+follows the thumb; equal amplitude at every scale is not needed for it. And a write steers only by darkening part of the
+next read: a mark wider than the next read's near field takes the same from every slot on both sides of home, which
+cancels in the beams.
 
 **The lean read from how a reading is taken** (FDD, FDC, GRC). Whitened LIGO H over L as a ratio of totals of d squared
 samples has law F(d, d): Jeffreys at 1, Bayes–Laplace at 2, and the ratio itself, not squared, the Cauchy. In all, d = 3
@@ -6914,10 +6930,10 @@ against the Voigt fit's 90.765 GeV, the quartiles' half-width 1.698 against the 
 the PDG's (ZBW, 2,304 CMS dimuons).
 
 **Air showers.** Cosmic rays: a dipole within 0.1 to 0.4σ of Rayleigh, variance ratio 0.80 to 0.83 against 8/π² = 0.811
-(AUG); the spectral index within 1σ in three windows, the ankle at 5.4σ. One read holds about ¾ of the information in a
-narrow window and half in the wide one read blind, and six hold all of it; the blind index is 3.267 ± 0.051 by reads and
-3.296 ± 0.037 by the likelihood, against the published 3.31 (CRS; a second knee by reads was killed). Λ is 49.6 ± 4.0
-against 47.9 ± 2.9 g/cm² (XTL; the price of a bit was killed there, 0.530 for 0.480).
+(AUG); the spectral index within 1σ in three windows, the ankle at 5.4σ. One read's write keeps about ¾ of the
+information in a narrow window and half in the wide one read blind, and six keep all of it; the blind index is 3.267 ±
+0.051 by reads and 3.296 ± 0.037 by the likelihood, against the published 3.31 (CRS; a second knee by reads was killed).
+Λ is 49.6 ± 4.0 against 47.9 ± 2.9 g/cm² (XTL; the price of a bit was killed there, 0.530 for 0.480).
 
 **The beam, measured** (R1654). On the beam the reading is x = a − b = (1 − s)/(1 + s), the density over its travel 1/(1
 + x²); and the bench's own rule goes next to √2 − 1 after bit 0 and to 1 + √2 after bit 1. That rule is chosen, and it
@@ -6958,8 +6974,9 @@ side of the corner, is exact under all four, for pairs and for triples.
 A pair of whole numbers in lowest terms, b/a, is the direction of a point of the whole-number grid, its two components
 with the size removed, a and b themselves (R1692, R1693): the rational slopes are a discrete count, N points laid on the
 relation space. The Cauchy is the density map over it. A write lays its K slots on the map, of equal weight from home to
-the horizon, fixed from K alone (R1955), and on the map a write culls N into K: it is how the discrete meets the
-continuous (R1687).
+the horizon, fixed from K alone (R1955), and on the map a write culls N into K (R1687). The discrete meets the
+continuous at the read–write pair, the read presenting the density and its write laying the K places on it, and they
+meet imperfectly, with a loss at every K (R1971, R1972, R1974).
 
 **Three sizes, three paints.** Counting the points needs a declared size, and the size sets how the paint falls on the
 map, never the map. Sized by the length, √(a² + b²), the root of Part I's norm (the Gaussian integers), the paint
@@ -7123,11 +7140,11 @@ parts are all alike, and what is kept makes the next of its kind less likely. In
 of what charges a grain is another thing, light that knocks electrons out of it, and it stands at about +5 volts (Srama
 and others 2011, a review of Cassini's dust instrument, as a search gave it). That case was not worked.
 
-*An answer by shares.* A sharp read says the side for certain, and an arrival only leans to it. Say it comes from the
-thing's side with the share (1 + d/ρ)/2, d being how far off the thing is and ρ the distance at which it would be
-certain. For a thing whose moves have the spread σ, small against ρ, a step of s keeps the mean of d² at ρσ · (s/σ +
-σ/s)/2, exactly while d stays under ρ. That is least at s = σ, where it is ρσ, and the whole record gives ρσ too, to
-within a hundredth (computed). So here too one step the size of σ does as well as the whole record. It does so for a
+*An answer by shares.* A sharp read's kept place says the side for certain, and an arrival only leans to it. Say it
+comes from the thing's side with the share (1 + d/ρ)/2, d being how far off the thing is and ρ the distance at which it
+would be certain. For a thing whose moves have the spread σ, small against ρ, a step of s keeps the mean of d² at ρσ ·
+(s/σ + σ/s)/2, exactly while d stays under ρ. That is least at s = σ, where it is ρσ, and the whole record gives ρσ too,
+to within a hundredth (computed). So here too one step the size of σ does as well as the whole record. It does so for a
 thing that mostly rests as well, since by so wide a lean home comes up with it over many reads, and its rests and moves
 even out (computed, ρ = 30 σ, `runs/moving-record/jumps.py`). And it goes deeper than one act: from a level that stays
 put home stands √(ρ/2) steps (root mean square). At a level of 1,000 electrons, where one arrival leans to a side by one
@@ -7169,11 +7186,12 @@ off the middle while its pieces are longer than twice that reach, and at the mid
 length nothing breaks. So each act leaves its bit, or nearly, and the acts come to an end (R1893). Nor are layers so
 tidy: where the soft rock grips hard for the layer's strength, some new cracks start close to the old ones, and others
 still at the middle (in models, Schöpfer and others 2011). And it is not the read. A layer's two parts are two lengths
-of one stuff (R1688), and after the first break, at a = b, its breaks are at even lengths, 1/4 and 3/4, where the read's
-edges are at 0.293 and 0.707. It keeps every grain's place at once and reads no one of them. That new cracks come half
-way between old ones is what the plain account of cracked layers says (Price 1966, as cited in Schöpfer and others 2011,
-read in part; for a fibre the drag that adds up from the ends is Kelly and Tyson's, 1965, cited there too). The reading
-as a cycle was not searched for (`runs/halving-world/check.py`, on layers made for it; `plans/halving-world.md`).
+of one stuff (R1688), and after the first break, at a = b, its breaks are at even lengths, 1/4 and 3/4, where the edges
+a write lays on the read's density are at 0.293 and 0.707. It keeps every grain's place at once and reads no one of
+them. That new cracks come half way between old ones is what the plain account of cracked layers says (Price 1966, as
+cited in Schöpfer and others 2011, read in part; for a fibre the drag that adds up from the ends is Kelly and Tyson's,
+1965, cited there too). The reading as a cycle was not searched for (`runs/halving-world/check.py`, on layers made for
+it; `plans/halving-world.md`).
 
 *For a thing that moves* nothing was found that does it so, though each half of the rule is met by itself. Two like
 things that share evenly, one holding s and one m, come to (s + m)/2, which is the step. And a piece that grows by m at
@@ -7230,8 +7248,8 @@ hardly more often than by chance. And the push has to be more than the knocks: i
 is always kept, and it need not be the thing's. Knocked by as much as it is pushed, it goes right 73 times in a hundred
 with two hollows, 52 with four and 31 with eight (computed, for a round top, `runs/ridge/miss.py`). And nothing in what
 is kept says whether it is the right one: the ball lies in the wrong hollow just as it would in the thing's own. Only
-something beside it can tell, such as another read. *A ball on a hilltop* (`on-a-hilltop.html`) shows both, with a wind
-for the push.
+something beside it can tell, such as another read and its write. *A ball on a hilltop* (`on-a-hilltop.html`) shows
+both, with a wind for the push.
 
 For another act a ridge must stand where it came to rest, as where a valley's floor forks; lifted back to the first
 ridge it has lost the place. And the push goes as what is left over, about half as much at each fork in two. On the
@@ -7241,9 +7259,9 @@ on flat ground before each fork, four times as long as before the last.
 *A picture of the whole cycle* is an ideal stream, forking evenly with nothing mixing. What floats goes one way of two
 at each fork, and its branch is the next stream, so its share of the flow is doubled, less one if it went past the tip:
 the kept half is taken as the whole. That is the handover's doubling on another law. Apart from the nexus its edges are
-not the read's, and two flows are two lots of one stuff (R1688). So it is not a read. The stream was not found so read
-in one search, and the rest was not searched for (`runs/ridge/check.py`; `plans/ridge.md`). *A leaf on a stream that
-forks* (`leaf-stream.html`) shows it, and what stirring the water does to it.
+not those a write lays on the read's density, and two flows are two lots of one stuff (R1688). So it is not a read. The
+stream was not found so read in one search, and the rest was not searched for (`runs/ridge/check.py`; `plans/ridge.md`).
+*A leaf on a stream that forks* (`leaf-stream.html`) shows it, and what stirring the water does to it.
 
 **What gives way** (R1862). Is there something in the world that holds while a thing goes on, and gives way when it has
 gone one place (§5, "When the thing has gone a place")? Yes: a home held in one of a row of like hollows and tied to the
@@ -7332,13 +7350,13 @@ the step, hopping by whole spacings of the crystal and no other way (Knorr and o
 their hops lean toward a distance, a ring four or five hops round the other atom, and not toward each other (worked out
 from their curve, `runs/two-atoms/check.py`; `plans/two-atoms.md`).
 
-*The thing pushing on the ends.* Say each read parts a piece at its middle and keeps the half the thing is in, and
+*The thing pushing on the ends.* Say each write parts a piece at its middle and keeps the half the thing is in, and
 between reads the thing pushes along any end it meets. The piece then always holds the thing and settles at a width of
 about 0.59 σ, with nothing told and no shares put in. After a read its middle is 0.32 σ from the thing, where sides
 alone, by the step σ, give 0.77 σ. Before the next read the thing is 1.05 σ from that middle, against 1.26 σ, and 0.65 σ
-from the middle of the piece as pushed, where the read will part it (computed; `runs/section-15a-cold/check.py`). It
-does better because it is more than a read: a pushed end keeps how far the thing has gone. Nothing was found that parts
-a piece at its middle again and again with the thing loose in it (`runs/fit-step/check.py`; `plans/fit-step.md`).
+from the middle of the piece as pushed, where the next write will part it (computed; `runs/section-15a-cold/check.py`).
+It does better because it is more than the write: a pushed end keeps how far the thing has gone. Nothing was found that
+parts a piece at its middle again and again with the thing loose in it (`runs/fit-step/check.py`; `plans/fit-step.md`).
 
 **Ripples under a wave** (R1855). The layer's places are kept no wider than home's last step, for a thing that holds
 still. Is there anything in the world whose places are kept so for one that moves? §5's "K from home's last step" asks
@@ -7489,8 +7507,8 @@ with the height above the disc, so it tells how far as well as which side.
 
 *It is not the cycle.* No place of the K is kept, and no width gets narrower. The pull never stops, so there are no
 separate reads, and the read in the figures is a length of time put in. And home goes on between, which is the other
-home of the first page's table (R1863). So the three parts are enough to follow a thing, and they are not a read or a
-write. What is not found is still something that does all of the write's rule for a thing that moves (R1895). This rests
+home of the first page's table (R1863). So the three parts are enough to follow a thing, and they are not a read–write
+pair. What is not found is still something that does all of the write's rule for a thing that moves (R1895). This rests
 on eight searches and no paper read whole, which is thin. The mechanics is classical (`runs/two-parts/check.py`;
 `plans/two-parts.md`). *A marble in a folded card* (`folded-card.html`) shows the fall: a slope as steep all the way for
 the sheet's pull, and felt in the fold for what it takes.
@@ -7672,21 +7690,21 @@ ring as the fruit would be.
 *A ring of K* is its primes' rings, side by side and one after another, in one way: a ring of six places is a ring of
 two and a ring of three turned together, so which K split is the rings' own.
 
-*Packaging adds and the cycle multiplies* (R1795). Members packaged as one member of another add: m members in a
-package that is one of n make m + n − 1, and N members always make N − 1 relations of two, however they are packaged
-(§2), so the primes have nothing to say of it. Writes taken one inside another multiply. A write of K₁ slots whose
-kept slot is laid out as a whole, which is the relation related with itself K₁ times, then laid in K₂ slots, is a
-write of K₁K₂ slots, for any factoring, and the order goes into the record as digits: (7, 5) is in slot 2 of 6,
-recorded (0, 2) read two then three and (1, 0) read three then two. The same slot is had in no order exactly when the
-parts share no factor, as a ring of six is rings of two and three turned together (above): K₁ slots of the relation
-related with itself K₂ times, and K₂ slots of it related K₁ times, each give the slot's remainder, and together the
-slot, one way. The finest split in no order is into K's prime powers, one way; a prime power can be had only in order,
-so a byte is eight reads of two, each of the next fold. The cost of laying the edges exactly splits the same way, φ(K)
-the product of its prime powers' costs. A read is still one act (R1780): in no order means across acts taken in any
-order, never at once. Checked exactly in pairs, the slot counted as crossings (§5, "What crosses the join"), with no
-angle: 400 relations, K = 2 to 60, every factoring (`runs/prime-share/packaging.py`). This is classical (the Chinese
-remainder theorem; Gauss 1801); the reading is the series'. `two-dials.html` shows both: two dials on a chain whose
-places tell a third, in no order or one inside the other, beside a package opened in one of its members alone.
+*Packaging adds and the cycle multiplies* (R1795). Members packaged as one member of another add: m members in a package
+that is one of n make m + n − 1, and N members always make N − 1 relations of two, however they are packaged (§2), so
+the primes have nothing to say of it. Writes taken one inside another multiply. A write of K₁ slots whose kept slot is
+laid out as a whole, which is the relation related with itself K₁ times, then laid in K₂ slots, is a write of K₁K₂
+slots, for any factoring, and the order goes into the record as digits: (7, 5) is in slot 2 of 6, recorded (0, 2) read
+two then three and (1, 0) read three then two. The same slot is had in no order exactly when the parts share no factor,
+as a ring of six is rings of two and three turned together (above): K₁ slots of the relation related with itself K₂
+times, and K₂ slots of it related K₁ times, each give the slot's remainder, and together the slot, one way. The finest
+split in no order is into K's prime powers, one way; a prime power can be had only in order, so a byte is eight
+read–write pairs at K = 2, each of the next fold. The cost of laying the edges exactly splits the same way, φ(K) the
+product of its prime powers' costs. A read is still one act (R1780): in no order means across acts taken in any order,
+never at once. Checked exactly in pairs, the slot counted as crossings (§5, "What crosses the join"), with no angle: 400
+relations, K = 2 to 60, every factoring (`runs/prime-share/packaging.py`). This is classical (the Chinese remainder
+theorem; Gauss 1801); the reading is the series'. `two-dials.html` shows both: two dials on a chain whose places tell a
+third, in no order or one inside the other, beside a package opened in one of its members alone.
 
 *A prime needs no number either.* On a row it is a place no shorter ring lands on (§5, "The tie"; R1715). By itself it
 is a ring of places on which every turning other than none takes one place through every place, so fruit of several
@@ -7786,9 +7804,9 @@ is no relating, so turn and mirror stay two classes and the orientation survives
 meaning nothing at a prime. At 2 the exchange is the horizon's quarter turn, (0, 1): every mirror is a turn, all six
 invertible 2 × 2 tables there have determinant 1, and on the ratios at 2, 0, 1 and ∞, the exchange s to 1/s and the
 horizon s to −1/s are one map. A ring of places has a reversal that is a turn only when it has 1 or 2 places (every ring
-up to 200), so a ring of 2 places run backward is the same ring run on. This is the prime 2, not K = 2: a read with two
+up to 200), so a ring of 2 places run backward is the same ring run on. This is the prime 2, not K = 2: a write of two
 slots has home marked, below the nexus or above, and the reverse read moves every ratio but the nexus to the other slot,
-so it still holds its orientation. Classical: in characteristic 2 a determinant's sign is trivial and a reflection is a
+so the read's orientation stays. Classical: in characteristic 2 a determinant's sign is trivial and a reflection is a
 rotation.
 
 *Why 2 is a square at 8k ± 1.* Because the line counts eight turns (R1779). The root of the nexus's norm, √2, is the
@@ -7867,8 +7885,8 @@ The checks are in `runs/prime-share/` (`check.py`, `no-share.py`, `horizon.py`, 
 
 **With three members and more.** What the primes ask for once there are more members than two: the renaming of the
 members as a turn, how far composition goes, and how a prime splits at three. The sign of a relation, which no read
-sees, is §6a's (R1798). That the cycle stays a pair's there, and why, is §5's ("With three members the cycle is still a
-pair's").
+presents, is §6a's (R1798). That the cycle stays a pair's there, and why, is §5's ("With three members the cycle is
+still a pair's").
 
 *Three members have a nexus of their own* (R1791). With three members the renaming a to b to c is a turn, about the
 triple nexus, where with two the renaming a ↔ b is a mirror (§5). A renaming that prefers no member changes no norm, so
@@ -7911,16 +7929,16 @@ octaves, seven of them about the whole octets (Coxeter 1946; Conway and Smith 20
 *Why three* (R1794). Three is the one count of members at which the renaming of the members is a turn and the turns are
 relations. The renaming a to b to … to a, as a table on the legs, keeps the sense exactly when the count is odd (2 to 9
 members, by its determinant). The turns compose as relations, a sphere that keeps the norm, only where their free
-directions, n(n − 1)/2, match a composing sphere's, 0, 1 or 3, the 7 of eight parts left out because it does not
-bracket freely (above): at two members and three, and checked at three on 500 random whole quadruples, each a turn of
-the legs and composing as they compose. So three alone has a nexus the premises give (above): at two the renaming is a
-mirror, from four on the turns are not relations (the directions of four compose, §5, their turns do not), and at seven
-the renaming is no relation. As two alone keeps the stage under the handover (§5), three alone has the nexus as a turn.
+directions, n(n − 1)/2, match a composing sphere's, 0, 1 or 3, the 7 of eight parts left out because it does not bracket
+freely (above): at two members and three, and checked at three on 500 random whole quadruples, each a turn of the legs
+and composing as they compose. So three alone has a nexus the premises give (above): at two the renaming is a mirror,
+from four on the turns are not relations (the directions of four compose, §5, their turns do not), and at seven the
+renaming is no relation. As two alone keeps the stage under the handover (§5), three alone has the nexus as a turn.
 Three renamings bring every leg home and the relation turned round (above), as a full round about a leg does: the sign
-by which (a, b) and (−a, −b) are one ratio on the line (§5), kept by a turn and not seen by a read (§6a, R1798). This
-says why three in the series, not why space has three dimensions. Classical: the turns of three by their half angles
-(Rodrigues 1840), the quadruples and their product (Hamilton 1843), the composing sizes (Hurwitz 1898); the reading is
-the series' (`runs/pair-three-parties/why-three.py`).
+by which (a, b) and (−a, −b) are one ratio on the line (§5), kept by a turn and not presented by a read (§6a, R1798).
+This says why three in the series, not why space has three dimensions. Classical: the turns of three by their half
+angles (Rodrigues 1840), the quadruples and their product (Hamilton 1843), the composing sizes (Hurwitz 1898); the
+reading is the series' (`runs/pair-three-parties/why-three.py`).
 
 *How a prime splits at three members* (R1797). Every prime splits there. Up to a turn of norm 1 taken after it, each odd
 prime p is a norm in p + 1 ways (all below 50, out of its 24(p + 1) turns, above), and 2 in one way, which holds the
@@ -7931,13 +7949,13 @@ three-member relation is a table of two rows and two columns, one of norm p send
 line is a ratio at p, home and the horizon included; each way names one ratio and the ways name them all. A split prime
 is a turn of the three-member directions in whole numbers over p, keeping the norm and not mirroring, 12(p + 1) of them;
 (1; 1, 1, 0) turns the legs to (1/3, 2/3, −2/3), (2/3, 1/3, 2/3) and (2/3, −2/3, −1/3). On the line a turn over p comes
-only at the primes 4k + 1. That a read tells such a turn apart is not shown. A norm factors one way once the order of
-its primes is chosen, and the other order gives other factors: (1; 1, 1, 0)(1; 2, 0, 0) = (−1; 3, 1, −2) is (−3/2; −1/2,
-1/2, −1/2) then (1/2; −3/2, 1/2, 3/2) with 3 first, and (−2; 0, 0, 1) then (0; −1, −1, 1) with 5 first (seven orders
-checked, from 3·5 to 13·5, each one way). That is reading in order (above, R1795), at three members; a whole number is
-not one way, every way of 3 dividing 3 itself. Classical: the primes of the three-member relations and their factoring
-in order (Hurwitz 1919: p + 1 for an odd p, one for 2, and one factoring for each order of the primes; Conway and Smith
-2003, not opened); the reading is the series' (`runs/pair-three-parties/primes.py`).
+only at the primes 4k + 1. That kept places tell such a turn apart is not shown. A norm factors one way once the order
+of its primes is chosen, and the other order gives other factors: (1; 1, 1, 0)(1; 2, 0, 0) = (−1; 3, 1, −2) is (−3/2;
+−1/2, 1/2, −1/2) then (1/2; −3/2, 1/2, 3/2) with 3 first, and (−2; 0, 0, 1) then (0; −1, −1, 1) with 5 first (seven
+orders checked, from 3·5 to 13·5, each one way). That is reading in order (above, R1795), at three members; a whole
+number is not one way, every way of 3 dividing 3 itself. Classical: the primes of the three-member relations and their
+factoring in order (Hurwitz 1919: p + 1 for an odd p, one for 2, and one factoring for each order of the primes; Conway
+and Smith 2003, not opened); the reading is the series' (`runs/pair-three-parties/primes.py`).
 
 ## 16. The ground checked
 
@@ -8021,15 +8039,16 @@ Beside the flaws, its contribution: it gives mass a geometry (R1640, R1641).
 `plans/stock-take-2-dec-2026.md`). Three conditions, all from one thing, the read's having no total, mean or declared
 B:
 
-- *The carried route declares what it cannot check* (a prior on distance, every quoted σ). The read's parallax interval
-  held 65.6% to 69.3% against a nominal 68.3% at fractional errors from 0.2 up, where Bailer-Jones et al.'s held 25.2%
-  to 52.4% from 1 up (SPX); across 32 globular clusters (175,368 members) the read held 66.6% to 69.3% at every
-  fractional error above a half, its misses even (65.3% from 0.2 to 0.5 and 53.5% below 0.2, where the error of the
-  cluster's own distance and the survey's small faults count), while the prior held 51.6%, 28.6% and 6.7% at fractional
-  errors of 1 to 2, 2 to 5 and past 5, short in all 26 clusters at 6 kpc or more (GCP). Huchra's 583 values of the
-  Hubble constant: median 68, inverse-variance mean 66.4 with one stray entry left out, eight formal errors below, 25%
-  of entries beyond 2σ (HMD). On 46 trials of G, the proton radius and the neutron lifetime the order interval holds
-  0.848 against a nominal 0.751, the weighted mean 0.370, Birge-scaled 0.478, at 3.5 to 9.3 times the width (CCV).
+- *The carried route declares what it cannot check* (a prior on distance, every quoted σ). The parallax interval by the
+  read's route held 65.6% to 69.3% against a nominal 68.3% at fractional errors from 0.2 up, where Bailer-Jones et al.'s
+  held 25.2% to 52.4% from 1 up (SPX); across 32 globular clusters (175,368 members) the read's route held 66.6% to
+  69.3% at every fractional error above a half, its misses even (65.3% from 0.2 to 0.5 and 53.5% below 0.2, where the
+  error of the cluster's own distance and the survey's small faults count), while the prior held 51.6%, 28.6% and 6.7%
+  at fractional errors of 1 to 2, 2 to 5 and past 5, short in all 26 clusters at 6 kpc or more (GCP). Huchra's 583
+  values of the Hubble constant: median 68, inverse-variance mean 66.4 with one stray entry left out, eight formal
+  errors below, 25% of entries beyond 2σ (HMD). On 46 trials of G, the proton radius and the neutron lifetime the order
+  interval holds 0.848 against a nominal 0.751, the weighted mean 0.370, Birge-scaled 0.478, at 3.5 to 9.3 times the
+  width (CCV).
 - *The sample is contaminated.* A convergent point at 0.74° with a tenth field stars against least squares' 17.65°
   (CPV); on two dwarf spheroidals of four, those with about a tenth foreground, the quartiles 7% to 10% off and the
   likelihood 66% to 73% high, while on the two with 2 and 3 in a hundred the likelihood was nearer, and three
@@ -8038,14 +8057,14 @@ B:
 - *The arithmetic is the question*: CBU, HPX, DRN, PSV, VSK, the dial in integers.
 
 Where the errors are honest and the sample clean the carried route matched or won: EXM's core (nearer in 0.544, 1σ
-holding 0.722), DSV's clean members, OCB's six open clusters (the prior 73.9% to 78.8% against the read's 67.7% to
-71.3%), the bit's price in AUG, CRS and XTL. It did on KNV's 172 particle-physics quantities as well, scored against
+holding 0.722), DSV's clean members, OCB's six open clusters (the prior 73.9% to 78.8% against the read's route's 67.7%
+to 71.3%), the bit's price in AUG, CRS and XTL. It did on KNV's 172 particle-physics quantities as well, scored against
 values known later, where the errors are not honest. The weighted mean is the nearer in 0.628. Its 1σ interval holds
 0.471 against a nominal 0.683, and the median's own 0.599 against 0.821, short by as much; that the median would hold
-where the mean fails was predicted, and killed. GCP and OCB are the cleanest pair: the read held 67% to 71% in halo and
-disc alike, while at fractional errors of 2 to 5 the prior held 29% and 74%, by where its length lay. Each win is
-classical in theory (Neyman, Huber, Boscovich); the series' part is that the three conditions follow from one thing, the
-K relation space against the N relation space.
+where the mean fails was predicted, and killed. GCP and OCB are the cleanest pair: the read's route held 67% to 71% in
+halo and disc alike, while at fractional errors of 2 to 5 the prior held 29% and 74%, by where its length lay. Each win
+is classical in theory (Neyman, Huber, Boscovich); the series' part is that the three conditions follow from one thing,
+the K relation space against the N relation space.
 
 **What stays a reading.** What K comes out of, for a thing (R1659, R1958): shot noise was reproduced (KMS, Fermi GBM,
 entropy within 0.014 bits of the binomial's, K_eff = √(πen/2) to 0.71%), and a Fabry–Pérot cavity's finesse is K,
@@ -8058,10 +8077,10 @@ The weight on the relation space is the stage, a premise; no data settle it (R16
 
 **How much the reproductions persuade.** Plainly: they show the single vantage's math consistent with known physics in
 many unrelated fields, on published measurements, every prediction written first and its kills kept. They do not yet
-show it doing work the dual vantage's does not: several agree by construction, the precision promised mostly failed,
-and the three conditions where the read wins are each classical in theory. What would persuade a reader not already
-inclined is a place where the numbers differ and the data choose, or a derivation measurably simpler (R918); neither
-has been found.
+show it doing work the dual vantage's does not: several agree by construction, the precision promised mostly failed, and
+the three conditions where the read's route wins are each classical in theory. What would persuade a reader not already
+inclined is a place where the numbers differ and the data choose, or a derivation measurably simpler (R918); neither has
+been found.
 
 **The cycle's own claims** (R1698; `plans/stock-take-3-dec-2026.md`). Sorted by what could show it false, every claim
 tested so far is an identity of the construction (no call, cost from K alone, the read's balance a count of steps, the
@@ -8089,11 +8108,12 @@ large body of work (R1650): its failed mean and its median (Poisson 1824; Cauchy
 (Knight 1976; Letac 1977; McCullagh 1992, 1996), the lighthouse, harmonic measure.
 
 **What is ours** is the framing, and first the assembly: relation space prior to geometry (R1682), a read as one
-relation with its thumb at 1, however many facings there are (§2; R1761, R1764), read and write as the two acts on it,
-the Cauchy as the stage, the weight a write's K places are laid on (§3; R1878; R1955), held as a read's where classical
-takes it as the law of a record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The
-stage is configured, by the shape held whole in how many facings there are and by the read in K, and the paint is the
-same under every configuration (§2; R1732, R1769).
+relation with its thumb at 1, however many facings there are (§2; R1761, R1764), read and write as the words for the one
+interface where the discrete meets the continuous, a read–write pair, neither had without the other (R1972), the Cauchy
+as the stage, the weight a write's K places are laid on (§3; R1878; R1955), held as a read's where classical takes it as
+the law of a record (§2; R1699), and the K relation space against the N relation space (R1658, R1666). The stage is
+configured, by the shape held whole in how many facings there are and by the write in K, and the paint is the same under
+every configuration (§2; R1732, R1769).
 
 Then comes a chain from the single vantage and what the first page puts in (§5; R1716, R1719). The vantage's finite
 capacity closes into a ring from inside, where home and the horizon meet, with no total and no N (R1704, R1711). The
@@ -8102,7 +8122,9 @@ K places laid on it, neither made by the other (on the first page's way it is ha
 It is what the read presents, said as a weight, and it stands with no K laid on it (§3; R1878, R1955, R1957, R1965). The
 order is the reverse of the classical one, which takes the circle as given or builds it from the whole numbers already
 had (R1717). The chain is not from nothing, and §5 names what it puts in, a third possible and K places on every read
-(R1819, R1830). Every piece is classical; as an assembly and a derivation it is new, on a thin search (R1806).
+(R1819, R1830). Every piece is classical; as an assembly and a derivation it is new, on a thin search (R1806). What it
+works out is how the discrete and the continuous meet, imperfectly, with a loss at every K, and not what either is
+(R1973, R1974).
 
 There is a mechanism besides, for driving the thumb (§5a; R1756): any a and b that something acts on alike, tied so
 that a + b = 1, a thumb driven by which way they tip to where they are level, and the ring of K counted in it, with no
@@ -8161,8 +8183,8 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   the framing it can be another cycle at the same vantage, whose leavings bring the first's reads (§5; R1925, R1933).
   What makes acts even, where they are, is a part that comes back or many meetings counted, and nothing in a cycle
   (§11; R1788).
-- *What sets which place lies across* from one act to the next, for a thing in the world. It is not in the relation
-  space, and for a thing that moves not in the record either; for one that holds still, read by the first page's
+- *What sets which place lies across* from one act to the next, for a thing in the world. It is not the relation
+  space's, and for a thing that moves not in the record either; for one that holds still, read by the first page's
   write, kept places tell most of it (§10; R1739, R1783, R1919). Within the framing, where two cycles at one vantage,
   one reading a moving thing and one a still one, are tied by one rule that rolls the place across for both, the still
   one's kept places tell most of it for both (§10; R1931, R1933).
@@ -8211,7 +8233,7 @@ first test; Leibniz's order of coexistences, Kant and Rovelli are echoes; Klein'
   relation with photons at unequal shares; and the change of units generalised as a test for convention.
 - *Left by single runs:* posits and Schwartz's map against the slots; the gravitational energy reading; why cluster
   edges are not reproduced (BLC); where the primes' switch to chance lies (GPD); a clean single-mode cavity for FPK; a
-  carried interval widened to match the read's (CCV).
+  carried interval widened to match the read's route's (CCV).
 - *Why the cycle should yield the most*, a whole bit a pass (§15).
 
 **Code and data.** Every check cited is in this repository (reportbase/wander). A code XXX names a run, its plan written
