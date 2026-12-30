@@ -1,3 +1,7 @@
+*`plans/step-again.md`, `runs/step-again/` (30 Dec 2026; Tom: "yes, go back to the paper").* How a write can lay its places
+without knowing the Cauchy (R1958): by home's last step, each edge standing to the one before as home does to where it was,
+K being how many that takes; the same K as R1871's (exact), with the last place short. A note, not ruled.
+
 *`plans/fhp-plan.md`, `runs/fhp/` (29 Dec 2026; Tom: "Speed up the heaps").* Heaps on a slope in `pool-engine.js` take about
 a third of the time (0.14 s in the middle, 1.4 s at worst): the solves on plain numbers (`room`), longer pieces while
 nothing changes (`longer`, `RATIO.long`), no meetings at the speed of rounding (`NEAR1`), over-relaxation (`PAST`). Three of
