@@ -3670,3 +3670,6 @@ changed.*
 
 *30 December 2026, the same day: `middle-ball.html` for §6.5's best point, two ways to it side by side (Tom: "yes, build
 the middle ball demo"). The passage names the page. No figure, verdict or ruling is changed.*
+
+*30 December 2026, the same day: `bad-link.html` for §7.3's loops of links, two ways to the wrong one side by side (Tom:
+"yes, build the bad link demo"). The passage names the page. No figure, verdict or ruling is changed.*

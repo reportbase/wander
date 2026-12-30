@@ -1093,6 +1093,17 @@ The peak then stops half way back from the centre to that place, its height chan
 The record's tiles now point to the side that was down, and each beam has a chord in its own names. On `plank.html` what acts on a pair can act twice as hard on one of the two (more pull on a, or a's gas twice as hot): the thumb rests at b/(2a + b) and off the gold, at any size. Arrows show how hard it acts on one of each. On `join.html` the join can be cut: K things are laid, and the next is drawn pale past the last place, with nowhere to go.
 Each opens as asked from its card (`?count=2&swap=1`, `?acts=2&by=tube`, `?join=cut`), and each has a hook (`window.__tip`, `window.__plank`, `window.__join`). Checks in `runs/read-alone/unequal.py` (output `unequal.txt`). Three of the four rows that said "nothing yet" in the list of claims (the entry below, merged while this was made) open broken now; that no place is preferred is the one left. No ruling, and nothing in the paper changed.
 
+*`bad-link.html`, which card is wrong? (30 Dec 2026, Tom: "yes, build the bad link demo").* `plans/physics-demos.md`,
+section 5; *Reads and Writes in Physics* §7.3 (CHN, LTR). Three, four or five sticks, and a card to every two that says
+how many times as long the one is as the other; a card pressed is told too long, then too short, then right. Two ways to
+the wrong one, from the cards alone: in one unit, the lengths that suit all the cards best (least squares on how many
+times off) and the one card that, put right, suits every other; by loops of three, a stick against what it comes back
+as. One card wrong is named with four or five sticks and never with three. With four, two wrong cards that agree make
+both ways name a good one; a stick's cards all wrong alike close every loop. Under them every one card and every two
+wrong, with three sticks, four and five. `?sticks=4|3|5`; `?wrong=one|two|agree|stick|none`; `?cards=1,0,-1,…` in the
+order of `cards(n)`; `?by=`, 1.1 to 2. `window.__cards` (`state`, `cards`, `loops`, `kinds`, `says`, `byUnit`, `byLoop`,
+`verdict`, `mix`, `place`, `LEN`). It links to the physics paper.
+
 *`middle-ball.html`, a ball in the middle (30 Dec 2026, Tom: "yes, build the middle ball demo").*
 `plans/physics-demos.md`, section 4; *Reads and Writes in Physics* §6.5, known since Huygens. A ball rolls at a middle
 one, which hits a last one, and a bar shows what each has of what the first came with. Two ways to what the last ends

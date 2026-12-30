@@ -2013,7 +2013,8 @@ flow. A loop that should have closed did not, a third kill, and it was seen afte
 drifts by more than 0.016 mag a magnitude. Why the 58 do was not tested. [data]
 
 A loop that does not close says that a link is wrong and not which (CHN). If one alone is wrong, loops that share links
-can name it: in exact arithmetic four methods did so every time, and three never (LTR). [exact]
+can name it: in exact arithmetic four methods did so every time, and three never (LTR). (*Which card is wrong?*,
+`bad-link.html`, shows it on sticks and cards, by loops and by the lengths that suit every card in one unit.) [exact]
 
 In a simulation of our own (STC) 20 landmarks were read by 16 to 4,096 standpoints, each direction off by a Gaussian
 error, with one length carried in at 1%. A first fit, least squares on the lines, improved the shape only as N^(−0.39)
