@@ -46,6 +46,8 @@ quoted; the rest is Claude's working, marked so where it is a reading.
 
 ## A and B known but different: an elliptical relation space
 
+*Corrected by "Anchored: A = B is required" below: for an anchored pair A = B always, and what follows here holds only as A = B drawn in other units (R1614).*
+
 Tom: "look what happens A and B are known but different. an elliptical relation space". Claude's working:
 
 - **The working.** The ring as directions at an even turn θ: with equal units the slope is s = tan θ, Cauchy of scale 1,
@@ -67,6 +69,8 @@ Tom: "look what happens A and B are known but different. an elliptical relation 
   ruled.
 
 ## One relation space, understood relative to A and B
+
+*Corrected by "Anchored: A = B is required" below: for an anchored pair A = B always, and what follows here holds only as A = B drawn in other units (R1614).*
 
 Tom: "so we have a relation space, and different ways it can be understood, relative to A and B. A=B is what geometry
 states for example." Claude's working:
@@ -94,6 +98,8 @@ states for example." Claude's working:
 
 ## The same relation space, different ways to know it
 
+*Corrected by "Anchored: A = B is required" below: for an anchored pair A = B always, and what follows here holds only as A = B drawn in other units (R1614).*
+
 Tom: "you forget if A is known, B is not. and both A and B are not known. in these cases, all you have is a and b. but
 notice, in all the different situations, the relation space it self is in unchanged, these are just different ways to
 know it". Claude's working:
@@ -116,6 +122,36 @@ know it". Claude's working:
   agree at the corner. This sharpens the sections above: "an elliptical relation space" is the one relation space known
   through A ≠ B.
 
+## Anchored: A = B is required
+
+Tom: "in a relation space, A and B are in fact anchored, so the do have the same size. In fact that is a requirement to
+be anchored. geometrys declaration that H=V is vindicated." Claude's working:
+
+- **Why anchoring needs A = B.** To be anchored is for one of a to count as one of b, the thumb (R1761). R1766 already
+  has it: "B = A declares no equality: facings already make one of a count as one of b." Members counted in one thumb
+  are the same size, so A = B is not geometry's choice but what being in one relation space at all requires, and
+  geometry's H = V is right because anchoring demands it.
+- **What the sections above got wrong** (Claude's error). They took A ≠ B as another way to know an anchored relation
+  space; R1614 already rules "an ellipse at c ≠ 1 is B = A in other units", which Claude missed. So the ellipse is A = B
+  drawn in other units on one axis, a change of drawing that "costs the structure" (R1766), not the space known through
+  A ≠ B. For an anchored space κ = (A/B)² is 1; other values are units, not knowing. The boost's opposite sign is a
+  separate question that anchoring does not settle, and stays open. "A known, B not" does not hold for anchored
+  members: knowing A is knowing B.
+- **Two ways, not four.** What is known of an anchored pair is either its size, A = B, so amounts can be said, or
+  nothing but a and b: the read's case, where R1976's stripping ends.
+- **What stands**: the relation space unchanged whatever is known; relation space adding nothing to A and B; the chord
+  stripping the scale, which with A = B puts a = ½ at the corner, why the corner is at 1; the horizon known as a place
+  and not as a measure.
+- **R1766's "declares".** The equality is required by anchoring, and what is still declared is only that the 1 is a
+  length.
+
+Draft sentence for the ruling, not ruled:
+
+> A and B are anchored in a relation space, and to be anchored they are the same size: one of a counts as one of b
+> (R1761, R1766). So geometry's H = V is not an arbitrary declaration but what anchoring requires; A ≠ B is the same
+> space in other units (R1614), not another way to know it. What is known of an anchored pair is either its size, A = B,
+> or nothing but a and b.
+
 ## Open
 
 - Whether to rule the draft (R1979 was free on 30 Dec 2026; check again before taking it).
@@ -128,4 +164,6 @@ know it". Claude's working:
   declaration is to be said in the physics paper.
 - Whether the draft ruling should say the relation space is one and the rows are ways to know it, and whether "A, not B"
   needs more than a row (what of the corner when only one member is sized).
+- Whether the boost's sign, which anchoring does not settle, is a declaration of physical space or something else.
+- Whether R1766's "declares" is to be narrowed: the equality required by anchoring, only the 1 as a length declared.
 - The rewrite of *Reads and Writes* on R1970 to R1978 and this, held until this is settled.
