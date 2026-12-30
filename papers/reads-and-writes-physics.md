@@ -287,9 +287,9 @@ the read's unit (R1757); it picks no H (a picked H would imply a missing V) and 
 from the pivot, [h : v], h and v being a and b with the thumb valued, charted as the ratio v/h, which returns b/a
 (R1961). Neither share, a or b, can pass 1, so every relation turns over at one point, v = h, the *corner*, the one
 reading the reciprocal x ↦ 1/x leaves where it is. At one end is *home*, v/h = 0, the direction faced; at the other the
-*horizon*, [0 : 1], which no slope reaches and the pair does (R1736). V\*, the other member's breadth, never enters a
-read: every reading is a ratio of the thumb's own shares, and nothing is put in V\*'s place (what stands for where a
-thing is, is in §1.3).
+*horizon*, [0 : 1], which no slope reaches and the pair of members does (R1736). V\*, the other member's breadth, never
+enters a read: every reading is a ratio of the thumb's own shares, and nothing is put in V\*'s place (what stands for
+where a thing is, is in §1.3).
 
 **The heat.** Turned uniformly, the thumb's readings follow the Cauchy law. On the relation space from h to v, one
 side of home, normalized over the DHV's quarter turn, the density in v/h is (2/π)/(1 + (v/h)²), its median at the
@@ -529,11 +529,11 @@ named.
   slopes unchanged and the ticks doubled at k = 4). (*How high does it bounce?*, `how-high.html`, shows it on two balls
   and a film of each, by a tape and by the ticks.)
 - **The clock is a synthesis.** A clock's one job is to bridge the continuous and the discrete (R1498). One look holds
-  no time; what joins the looks is a clock. What counts time on the read's side is the cycles, between acts, since a
-  read has no duration (R1620); a record of them gives their order and not how they are spaced (R1788). A clock that
-  steps by one and the same slope each time, a fraction other than 1 or −1, never lands exactly on the corner or the
-  horizon (Niven 1956) [exact: CLK]. A dial, a law, an equation and a system's own cycle can each be a clock, each its
-  own synthesis; the coordinate time t is the completed one, the DHV's.
+  no time; what joins the looks is a clock. What counts time on the single vantage's side is the cycles, between acts,
+  since a read has no duration (R1620); a record of them gives their order and not how they are spaced (R1788). A clock
+  that steps by one and the same slope each time, a fraction other than 1 or −1, never lands exactly on the corner or
+  the horizon (Niven 1956) [exact: CLK]. A dial, a law, an equation and a system's own cycle can each be a clock, each
+  its own synthesis; the coordinate time t is the completed one, the DHV's.
 
 The corners of motion come in two kinds. A quantity unchanged when its pair swaps, f(k) = f(1/k), is stationary at the
 corner if it is smooth there: a launch's range at a fixed speed U, (2U²/g)·k/(1 + k²), k the launch's slope, longest at
@@ -1368,7 +1368,7 @@ r²)^(3/2)). Exactly: the two densities compose to one, heights added (P_d ∗ P
 mass); the heat-weighted reading of the paint is the pull at the vantage's own place, every component; on the line it is
 the Cauchy at (x₁ − x₂) + i(d + h₁ + h₂), feet subtracting and heights adding: x₁ and x₂ the feet of the vantage and of
 the matter, d the vantage's height over the plane, h₁ the plane's over the ground and h₂ the matter's depth under it (a
-relay of standpoints, one the matter's). Three things stop it. The identity is a sum, a write's statistic: the median of
+relay of standpoints, one the matter's). Three things stop it. The identity is a sum, a write's statistic; the median of
 the painted pulls, the statistic of what a read presents, misses, in the case worked, by 59% in the part square to the
 plane, and by more or less as the matter lies nearer or deeper. It holds only with nothing on the vantage's side: in the
 cases worked, a mass between it and the plane puts the reading off by 100%, and one above it by 109%. And what lies on
@@ -1957,11 +1957,12 @@ cluster's faint stars' offset, +0.038 mas, would come back. It was −0.030. So 
 that differs from field to field, a few hundredths of a mas, and each bin's median keeps to its cluster's to about 0.04
 mas from f = 1 up: a tenth of the one parallax and a sixth of the other. [data]
 
-**One star's distance** (SPX, GCP and OCB, `plans/spx-plan.md`, `plans/gcp-plan.md`, `plans/ocb-plan.md`). The read's
-interval is ϖ ± 1.1σ_ϖ, the factor fixed beforehand from known scales of Gaia's errors, carried through the exchange
-onto the line closed through ∞. The prior's is Bailer-Jones et al.'s from 16% to 84%, which its declared prior makes
-finite. How often each holds the cluster's distance, in per cent, the read's first and then the prior's; the nominal
-rate is 68.3:
+**One star's distance** (SPX, GCP and OCB, `plans/spx-plan.md`, `plans/gcp-plan.md`, `plans/ocb-plan.md`). The interval
+by the read's route (worked as the single vantage works, in ratios with no total and no prior; a read itself computes
+nothing, R1970) is ϖ ± 1.1σ_ϖ, the factor fixed beforehand from known scales of Gaia's errors, carried through the
+exchange onto the line closed through ∞. The prior's is Bailer-Jones et al.'s from 16% to 84%, which its declared prior
+makes finite. How often each holds the cluster's distance, in per cent, by the read's route first and then by the prior;
+the nominal rate is 68.3:
 
 | f | NGC 6397 | 47 Tucanae | 32 globular clusters | six open clusters |
 | --- | --- | --- | --- | --- |
@@ -1973,28 +1974,28 @@ rate is 68.3:
 | 2–5 | past 2: 69.3, 52.4 | past 2: 67.7, 25.2 | 67.9, 28.6 | 71.3, 73.9 |
 | past 5 | | | 69.3, 6.7 | |
 
-On the two clusters the read's interval reaches ∞, "no upper bound", within 3 points of the share that the error model
-gives: 6–8% at f 0.2–0.5, 60–64% at 1–2, 73–76% past 2. At the brightest both fall short, where the survey's small
-faults and the error of the cluster's own distance are as large as the stars' errors. From f = 1 up 94% to 99% of the
-prior's misses are to the prior's side, too far in the one cluster and too near in the other. Where the read's interval
-is finite it is the wider in all but one bin (NGC 6397 at f 0.2–0.5, 0.701 against 0.735 in ln d), and there the prior
-covers less all the same: its coverage falls by where its prior puts it, and not only by its narrowness. That it is not
-for members of clusters is its authors' own caveat. [data]
+On the two clusters the interval by the read's route reaches ∞, "no upper bound", within 3 points of the share that the
+error model gives: 6–8% at f 0.2–0.5, 60–64% at 1–2, 73–76% past 2. At the brightest both fall short, where the survey's
+small faults and the error of the cluster's own distance are as large as the stars' errors. From f = 1 up 94% to 99% of
+the prior's misses are to the prior's side, too far in the one cluster and too near in the other. Where the interval by
+the read's route is finite it is the wider in all but one bin (NGC 6397 at f 0.2–0.5, 0.701 against 0.735 in ln d), and
+there the prior covers less all the same: its coverage falls by where its prior puts it, and not only by its narrowness.
+That it is not for members of clusters is its authors' own caveat. [data]
 
 The 32 globular clusters are all at |b| ≥ 15° that pass the selection, 175,368 members in all, 28.5% of them 47
-Tucanae's over again, scored against Harris's (1996) distances, made before Gaia. The read's interval reaches ∞ as the
-error model has it, and past f = 1 misses to both sides alike, 49.6% too near. One prediction was killed: past f = 5 it
-covered 69.3% against a band up to 68.4%, the band set too narrowly about a mean error scale of 1.15 where the faintest
-stars' is nearer 1.08. The prior's interval falls to 6.7%, and in each of the 26 clusters at 6 kpc or more at least
-99.5% of its misses from f = 1 up are short. [data]
+Tucanae's over again, scored against Harris's (1996) distances, made before Gaia. The interval by the read's route
+reaches ∞ as the error model has it, and past f = 1 misses to both sides alike, 49.6% too near. One prediction was
+killed: past f = 5 it covered 69.3% against a band up to 68.4%, the band set too narrowly about a mean error scale of
+1.15 where the faintest stars' is nearer 1.08. The prior's interval falls to 6.7%, and in each of the 26 clusters at 6
+kpc or more at least 99.5% of its misses from f = 1 up are short. [data]
 
 In the disc there are six open clusters at 3 to 4 kpc, chosen by a rule fixed first (Hunt and Reffert 2023), with 7,304
 faint members. Each cluster's place is from its own bright members, so a fault of Gaia's that they share would not show.
-The read's interval keeps its rate, inside bands so wide that this is a weak test, and its misses are even. The prior's
-was foretold to cover badly at f from 2 to 5, and to miss to one side in every cluster. Both were killed: it covers
-better than the read, for the clusters lie near the prior's length, and a prior that is right helps a weak parallax. At
-f from 2 to 5 it holds 74% here and 29% over the globular clusters, by where its prior lies against the truth, which one
-star does not tell. The read's is the same in both. [data]
+The interval by the read's route keeps its rate, inside bands so wide that this is a weak test, and its misses are even.
+The prior's was foretold to cover badly at f from 2 to 5, and to miss to one side in every cluster. Both were killed: it
+covers better than the read, for the clusters lie near the prior's length, and a prior that is right helps a weak
+parallax. At f from 2 to 5 it holds 74% here and 29% over the globular clusters, by where its prior lies against the
+truth, which one star does not tell. The read's route gives the same in both. [data]
 
 A standard candle gives distance as a bounce gives size (§4.1), by an amount carried in: the luminosity L, as the pull g
 there. The light that comes through a collector of known area in a counted time is a flux F, and d = √(L/4πF), for a
@@ -2248,13 +2249,13 @@ home, the arctangent, which needs π. In calculus' terms (R1593) Born's weight i
 the arctangent its integral, whose total the fundamental theorem puts at the far end. The identity is per slope, on a
 line: over the plane of complex ζ the weight has no finite total, and an even spread of states there has the form of its
 square (§8.1, PFL). Taking the total for the weight would make a singlet's correlation linear in φ, the angle between
-the analysers on the Bloch sphere: E = −w·(1 − 2φ/π), w the visibility. The read's share gives E = −w·(1 − t²)/(1 +
-t²) = −w·cos φ, with t = tan(φ/2). The two agree at 0°, 90° and 180° and part at CHSH's 45° and 135°, where the linear
-share bounds |S| by 2 for any w ≤ 1.
+the analysers on the Bloch sphere: E = −w·(1 − 2φ/π), w the visibility. The share of what the read presents gives E =
+−w·(1 − t²)/(1 + t²) = −w·cos φ, with t = tan(φ/2). The two agree at 0°, 90° and 180° and part at CHSH's 45° and 135°,
+where the linear share bounds |S| by 2 for any w ≤ 1.
 
 - **Weihs et al. 1998**, counts as tabulated by Gill (2023), 14,573 coincidences: S = 2.728 ± 0.024. The linear share
-  needs w = 1.365 ± 0.012, 30σ past 1, and is killed. The read's share needs w = 0.965, the mean of the four
-  correlations over cos 45°; that it gives S = 2.729 back is arithmetic and no test.
+  needs w = 1.365 ± 0.012, 30σ past 1, and is killed. That share needs w = 0.965, the mean of the four correlations over
+  cos 45°; that it gives S = 2.729 back is arithmetic and no test.
 - **Two predictions on them killed.** One visibility for all four setting pairs: χ² 40.1 on 3, one pair at 0.87. And
   each side's share of outcomes, taken from coincidences, the same whatever the other side's setting: it moves with it,
   by up to 7.9 errors. Both were my set-up: only about one pair in 400 is detected at both sides, and such a selection
@@ -2878,13 +2879,13 @@ the likelihood's 3.20, 2.59 and 3.15, within 1σ, and both breaks, the ankle at 
 pay the price worked out before the run (variance ratios 0.69 to 0.78): on a clean power law the likelihood is
 efficient, its mean of ln E settling. A reproduction.
 
-*What a word's writes keep.* How much the writes of a word keep is a curve (CRS run 2). Read the same events in K slots
-equal in the ratio, by comparisons with the slots' edges, a word of log₂ K reads an event and no logarithm, and fit the
-index to the counts. The index agrees with the likelihood's at every K, and the information held climbs as the grouped
-Fisher information says, worked out first: about three quarters at one read, 0.93 at two, 0.98 at three, all of it at
-six. One cell of fifteen missed its band, set too narrow for the bootstrap's own spread. This is the trade-off between
-the K and N relation spaces (R1662) measured: the word's first bit keeps most, each further bit less, and a few bits
-keep what a logarithm an event keeps. A reproduction (Sheppard; Fisher).
+*What a word's kept places tell.* How much the kept places of a word tell is a curve (CRS run 2). Read the same events
+in K slots equal in the ratio, by comparisons with the slots' edges, a word of log₂ K reads an event and no logarithm,
+and fit the index to the counts. The index agrees with the likelihood's at every K, and the information held climbs as
+the grouped Fisher information says, worked out first: about three quarters at one read, 0.93 at two, 0.98 at three, all
+of it at six. One cell of fifteen missed its band, set too narrow for the bootstrap's own spread. This is the trade-off
+between the K and N relation spaces (R1662) measured: the word's first bit keeps most, each further bit less, and a few
+bits keep what a logarithm an event keeps. A reproduction (Sheppard; Fisher).
 
 *Run blind.* The routes then ran blind (CRS run 3). Frozen as runs 1 and 2 left them and taken unchanged to the 54,473
 events of Auger's denser array, read only after the predictions were committed, they give the index above the second
@@ -2944,14 +2945,14 @@ the crossover, near 5 to 10% contamination, is where the simulation put it.
 spectrum that overlap are a sum of two Cauchys (§4.3), and so is the pull of two rods along one profile (§6.4.3). Each
 has a place m and a half-width γ, together a point z = m + iγ of the half-plane, as a standpoint is, and it has an
 amount, its area. With no noise both come back exactly (Prony's method). With noise, the Cramér–Rao bound says how
-closely the split of the whole between them can be told. Where the noise is that of counting what arrives, the bound
-for two given shares hangs on one thing more, the half-plane distance of the two, cosh d = 1 + |z₁ − z₂|²/(2γ₁γ₂), and
-not on how much wider the one is (one bound at every ratio of widths tried, to 10⁻²⁵). Noise alike on every channel is
-an amount, and the channels are a chart, and then it hangs on more. With channels even in frequency, pairs at one
-distance were 20 to 29% apart. With channels even in the turn about one standpoint, pairs near it were 0.6 to 4%
-apart, where over 5% had been foretold, and one carried off by three half-widths by a factor of three. No chart of the
-line is kept by every map that keeps the distance. McCullagh's equivariance (1996) and the bound are classical, stated
-from no standpoint. What the read's terms add is the one distance in place of two places and two widths (R1281)
+closely the split of the whole between them can be told. Where the noise is that of counting what arrives, the bound for
+two given shares hangs on one thing more, the half-plane distance of the two, cosh d = 1 + |z₁ − z₂|²/(2γ₁γ₂), and not
+on how much wider the one is (one bound at every ratio of widths tried, to 10⁻²⁵). Noise alike on every channel is an
+amount, and the channels are a chart, and then it hangs on more. With channels even in frequency, pairs at one distance
+were 20 to 29% apart. With channels even in the turn about one standpoint, pairs near it were 0.6 to 4% apart, where
+over 5% had been foretold, and one carried off by three half-widths by a factor of three. No chart of the line is kept
+by every map that keeps the distance. McCullagh's equivariance (1996) and the bound are classical, stated from no
+standpoint. What the single vantage's terms add is the one distance in place of two places and two widths (R1281)
 [reading].
 
 Two measured spectra. Ethanol's protons (BMRB bmse000297): a fit of Cauchys gave the areas of its two groups as 0.675 to
@@ -3774,10 +3775,11 @@ data: OCT]
 ## 13. Where the vantages part [exact, data, simulation]
 
 The paper began by asking where the single hemispherical vantage (SHV) and the dual one (DHV) overlap: known results got
-again by the read's math, from one standpoint, slopes and the even turn, with no V (R1598; §12.3, §12.4). With the
-numbers reproduced, the more telling question is where they part (R1606, R1612). The answer is mapped by what each needs
-(a total, π, a V, a record). The paper takes the SHV's side (R1625): the numbers are expected mostly to agree (R1615),
-so the argument for the SHV is in what it needs less of and where that shows as a measured win, stated at its size.
+again by the single vantage's mathematics, from one standpoint, slopes and the even turn, with no V (R1598; §12.3,
+§12.4). With the numbers reproduced, the more telling question is where they part (R1606, R1612). The answer is mapped
+by what each needs (a total, π, a V, a record). The paper takes the SHV's side (R1625): the numbers are expected mostly
+to agree (R1615), so the argument for the SHV is in what it needs less of and where that shows as a measured win, stated
+at its size.
 
 ### 13.1 Three kinds of seam
 
@@ -3842,7 +3844,7 @@ for bit the handover's (BYS run 1). Parallax, the pivot moved and a link carried
 
 The kinds are §13.1's: N for what each route needs, Q for two questions, # for a number, which no row has. A word after a kind (measured, meeting, limit, open) says how far that row goes. A row marked only reproduction, reading or data is not a seam; it is kept beside them for what it shows.
 
-| Question | The read (SHV) | The carried view (DHV) | Kind | Where found |
+| Question | The single vantage (SHV) | The carried view (DHV) | Kind | Where found |
 | --- | --- | --- | --- | --- |
 | A direction's middle on the line | the median, slope 1, fixed by the exchange s ↔ 1/s; no total | the mean angle π/4, a sum normalized; needs π; its slope is 1 | Q, meeting | SHX |
 | The middle on the sphere | the median cap slope √3, algebraic; the mean cosine ½ meets it | the mean polar angle 1 radian, slope tan 1 = 1.557, 10% off | Q | SHS |
@@ -3854,7 +3856,7 @@ The kinds are §13.1's: N for what each route needs, Q for two questions, # for 
 | The total in space, evaluated | the half-slope chart, 4 dt₁ dt₂/(1 + t²)², or Archimedes' uniform share: no root, no transcendental call; the octant's total a rational 1 times the line's; rounding at 12 to 13 nodes a dimension; the chord h + v + v₂ = 1 pays a root (odd dimensions) and takes 23 | spherical coordinates, sin θ dθ dφ: rounding at 7 nodes a dimension, a transcendental call a node, π in the limits | N; fewer nodes on the DHV's route | OCT |
 | The bits a write of K slots keeps | K slots of equal heat carry log₂ K by their equality, a ratio, no total; the Cauchy's slots fixed by K reach it on data (within 3·10⁻⁵ to 2.6·10⁻⁴ bits); the chord's rational slots cost 0.031 at most; for K = 2ⁿ the edges laid from the corner by half-angle steps, no π | the entropy of a normalized density, the total declared to normalize; equal-angle slots laid by jπ/2K, π at every edge | N | BIT, R1644 |
 | A write's slots, found bit by bit | the corner's bit, then 2s/(1 − s²) or ½(s − 1/s): rational, no root, no call, no table; every slot of 2.68 million LIGO and KiDS slopes off the corner's ties; depth 38 to 41 bits in 10⁵, set by the first steps' rounding; 3 to 4 bits deeper than the float64 arctangent | the index ⌊K·(2/π)·arctan s⌋, a transcendental call and π a slope; or edges laid beforehand | N | CBU, R1646 |
-| Arithmetic on slopes | eight cycles a byte; tangent addition adds mod 1 with carries, w ↦ ±wᵏ multiplies: rational, exact under every law; the Cauchy the one law it leaves unchanged, so the one carrying 8 bits a byte (rivals 7.50 to 7.97); every byte of LIGO and KiDS exact; halving and division need a root and a choice (CBU run 6); on a plane two slopes lean (0.0817 bits) and the word (face, ring by q against rational edges, bearing by the bit cycle) is equal-area with no root, every GBM burst's word exact (CBU run 7); against HEALPix on the same sky, both exact and equal-area, the word 0 calls a point from a vector to HEALPix's 2.34 and 50 bits deep at cells' edges to its 46, HEALPix 1.33 from the catalog's angles to the word's 4; the word's equal bearings made polar wedges (4.3 √Ω against HEALPix's 1.03, run 2), and with rings carrying 4·2^m bearings, edges still rational, its cells are level with HEALPix's (largest 1.022, median 0.750, against 1.031 and 0.758; HPX runs 3 and 4); the sum of slopes tends to the Cauchy as |c₁|ⁿ, the writer's to the normal as 1/√n, and the kept bit runs the cycle backwards in fractions (CNS) | angles added and multiplied, digits of the angle by the arctangent; π a slope | N | CBU run 5, R1649, HPX |
+| Arithmetic on slopes | eight cycles a byte; tangent addition adds mod 1 with carries, w ↦ ±wᵏ multiplies: rational, exact under every law; the Cauchy the one law it leaves unchanged, so the one carrying 8 bits a byte (rivals 7.50 to 7.97); every byte of LIGO and KiDS exact; halving and division need a root and a choice (CBU run 6); on a plane two slopes lean (0.0817 bits) and the word (face, ring by q against rational edges, bearing by the bit cycle) is equal-area with no root, every GBM burst's word exact (CBU run 7); against HEALPix on the same sky, both exact and equal-area, the word 0 calls a point from a vector to HEALPix's 2.34 and 50 bits deep at cells' edges to its 46, HEALPix 1.33 from the catalog's angles to the word's 4; the word's equal bearings made polar wedges (4.3 √Ω against HEALPix's 1.03, run 2), and with rings carrying 4·2^m bearings, edges still rational, its cells are level with HEALPix's (largest 1.022, median 0.750, against 1.031 and 0.758; HPX runs 3 and 4); the sum of slopes tends to the Cauchy as |c₁|ⁿ, the writer's sum to the normal as 1/√n, and the kept bit runs the cycle backwards in fractions (CNS) | angles added and multiplied, digits of the angle by the arctangent; π a slope | N | CBU run 5, R1649, HPX |
 | A scale held across a stream (§9.4) | one bit a cycle and a counter, no float read and no transcendental call: ties the log filter at equal response; after a jump slower, unless the write has a gear | the log-domain filter: a float and one logarithm a cycle; reads the error's size, so recovers faster after a jump than any read whose write keeps no memory | N; after a jump the write's gear and the K slots it keeps among decide, on either route | BTL |
 | The read–write cycle's bits and bookkeeping | the handover 2s/(1 − s²) or ½(s − 1/s): every step rational, no call, no π; one bit a pass and ln 2 a pass held as identities under the heat (the stretch 2(1 + T²)/(1 + s²)) | the angle doubling φ ↦ 2φ mod π/2: one bit and ln 2 a pass pointwise, the chart flattening the weight; an arctangent a reading and π; the same bits on 6.4 million slopes but for 4 within an ulp of an edge, the same lean | N | VCY |
 | Setting the next pivot in real time | the beam: one comparison (two with a hold band) and a multiplication by a table built once a cycle, no call; settles on the median; a band and a gear settle below either and follow a jump in 40 to 66 cycles on LIGO and KiDS | a carried log mean or a float filter on ln x: a logarithm a cycle; the log mean within the law's spread of the median | N | RTD, TOB, BGR (BTL) |
@@ -3883,8 +3885,8 @@ The kinds are §13.1's: N for what each route needs, Q for two questions, # for 
 | An estimate when most of V lies far out | the median, at the corner whatever V (the exchange); the far field held at once in ratios | the mean, governed by the tails; with no finite first moment it never settles | Q | R1609, R1461 |
 | One cluster's distance from noisy parallaxes | the median parallax, negatives kept as slopes past the vertical; the same at every f to about 0.04 mas from f = 1 up, no prior declared (it leans on Gaia's zero-point correction, as both routes do) | the standard route (average the parallaxes, invert once) meets it; a per-star distance with a mean needs a declared prior, and where the parallax is weak the prior sets it, in the prior's direction (4.6 kpc against 2.4; 2.0 against 4.55); dropping ϖ ≤ 0 and averaging the inverses overshoots | N for the cluster, Q per star | PLX |
 | One star's distance from its own parallax | the interval ϖ ± kσ through the exchange, reaching ∞ where the parallax gives no upper bound; it holds the truth at its nominal rate at every f from 0.2 up (65.6–69.3% against 68.3%), short at the brightest in one cluster (55.9% at f < 0.1 in 47 Tuc), declaring no prior (it takes the quoted σ, times 1.1) | a finite interval from a declared prior; at its nominal rate only where the parallax dominates, 25–52% at f ≥ 1, missing toward the prior | Q | SPX |
-| The same in every globular cluster (32, 175,368 members, Harris's distances) | the read's interval; 66.6–69.3% at every f from 0.5 to past 5, its misses even (49.6% too near); 53.5% below f = 0.2, the prior's 52.3% there | the prior's finite interval; 51.6%, 28.6%, 6.7% at f 1–2, 2–5, past 5, short in all 26 far clusters | Q | GCP |
-| The same in open clusters in the disc, blind (6, 7,304 faint members) | the read's interval; 67.7–71.3% at f 0.5–5, its misses even | the prior's finite interval; 73.9–78.8%, better than the read where its prior lies near the truth; at f 2–5, 74% here and 29% in GCP, by where the prior lies | Q | OCB |
+| The same in every globular cluster (32, 175,368 members, Harris's distances) | the interval by the read's route; 66.6–69.3% at every f from 0.5 to past 5, its misses even (49.6% too near); 53.5% below f = 0.2, the prior's 52.3% there | the prior's finite interval; 51.6%, 28.6%, 6.7% at f 1–2, 2–5, past 5, short in all 26 far clusters | Q | GCP |
+| The same in open clusters in the disc, blind (6, 7,304 faint members) | the interval by the read's route; 67.7–71.3% at f 0.5–5, its misses even | the prior's finite interval; 73.9–78.8%, better than the read's route where its prior lies near the truth; at f 2–5, 74% here and 29% in GCP, by where the prior lies | Q | OCB |
 | One quantity from many published values (H₀) | the median, 68 (95% range 66–69) on Huchra's 583 values, declaring nothing of the quoted errors; within 1 when any large method group is dropped | the inverse-variance mean, declaring every σ: 66.4 with one stray entry struck out afterward, eight formal errors below the median, with a quarter of entries beyond 2σ; that entry, quoted at σ 0.03, takes it to 20 | Q | HMD |
 | The same, scored against values known later (172 PDG quantities) | the median nearer in 0.372; where the weighted mean misses by 3σ, the median misses by as much; its order interval holds in 0.599 against 0.821 | the weighted mean nearer in 0.628; its 1σ interval holds in 0.471 against 0.683, 14% beyond 3σ | Q, measured | KNV |
 | The same on exoplanet masses, against the latest solution (252 planets) | the median nearer in 0.456; beyond 3σ (20 planets) nearer in 14; its order interval holds in 0.591, inside its simulated band | the weighted mean nearer in 0.544; its 1σ interval holds in 0.722, inside the honest band; 0.079 beyond 3σ against 0.003 | Q, measured | EXM |
@@ -3902,7 +3904,7 @@ The kinds are §13.1's: N for what each route needs, Q for two questions, # for 
 | A prime ideal's slot on a totally real cubic field (Z[2cos(2π/7)]), two scales | the dial in integers on a domain of two rectangles, edges at the units' coordinates; the size test by bounds on θ certified in integers; 9.27 tests a digit; exact | the two scales as logarithms of the embeddings in the units' basis, modulo 1, needing the logarithm; agrees on all 5.76 million in float64, checked at 50 digits to 10⁷ | N | TRC |
 | A dipole in arrival directions | two bits an event, which side of two meridians; no trigonometric call, π once at the share's conversion; variance 1.20 to 1.26 times Rayleigh's | Rayleigh's sums of cos α and sin α, two calls an event, π in every angle; 8/π² of the bits' variance | N, meeting | AUG |
 | A power law's index (cosmic rays) | one bit an event, above the window's geometric middle; one logarithm a window; variance 1.28 to 1.46 times the likelihood's, as the formula says; both breaks seen | the truncated likelihood, ln E of every event, a mean (of ln E, which settles); efficient on a clean power law | N, meeting | CRS |
-| How much a word of K slots keeps | K slots equal in the ratio, comparisons only; 0.69–0.78 at one read, 0.98–0.99 at three, 1.000 at six, the grouped information worked out first | the likelihood, a logarithm an event: the whole, 1 | N, meeting | CRS run 2 |
+| How much a word of K slots tells | K slots equal in the ratio, comparisons only; 0.69–0.78 at one read, 0.98–0.99 at three, 1.000 at six, the grouped information worked out first | the likelihood, a logarithm an event: the whole, 1 | N, meeting | CRS run 2 |
 | An exponential tail's slope (shower depth, Λ_η) | one bit an event at a pivot moved to the tail's median, Λ = median/ln 2; about half the information | the tail's mean, every event summed; efficient on a clean exponential | N, meeting | XTL |
 | What quantum mechanics calls weird | the stage read: Born's weight the heat at one slope, a state, with the phase held, the whole sweep about its pick, no value without a total, the outcome the cycle's write, the pivot a choice, the ray's one free factor the carried thumb (R1631) | a held whole expected: a point with a value, a carried mean, a total; the stage met in that frame looks strange; Bell's correlations stand in both | reading | R1557, R1590, R1605, R1620, R1626, R1631, R1839; TSR, BNT |
 
@@ -3994,9 +3996,9 @@ negatives kept, finds the cluster at every error level and meets a distance meas
 eclipsing binaries); from f = 1 up the mean of the reciprocal does not settle. A per-star distance with a mean needs a
 declared prior, and where the parallax is weak the prior sets the answer, longer in one cluster and shorter in the
 other. The DHV's standard route for a cluster stays with the parallax and meets the median: kind N for the cluster, Q
-for the per-star distance. Star by star (SPX) the read's interval, reaching ∞ where it must, holds the truth at its
-nominal rate at every f from 0.2 up in both clusters; the prior's finite interval holds it for 25–52% of members at f ≥
-1, missing toward the prior. [data]
+for the per-star distance. Star by star (SPX) the interval by the read's route, reaching ∞ where it must, holds the
+truth at its nominal rate at every f from 0.2 up in both clusters; the prior's finite interval holds it for 25–52% of
+members at f ≥ 1, missing toward the prior. [data]
 
 *What quantum mechanics calls weird.* A reading, not a result. Held against the rulings, much of what quantum mechanics
 calls weird is the read's Cauchy met by a vantage that expects a held whole. Born's rule, probability as amplitude
@@ -4070,12 +4072,11 @@ prediction is written first and the literature searched before it is called new.
   observation is on a continuous map, has no scale and has one hemisphere (what is discrete there is a write's K places,
   laid on it; R1707, R1955). The DHV holds both by declaring the 1 a length (V = H): the read is given a scale (the unit
   circle, π, totals), things are given a continuum (the angle laid over every point), and the two hemispheres are joined
-  into the sphere held whole. That is a declaration and not a fit: the discrete is still not said in the continuous's
-  terms, nor the continuous in the discrete's (R1974). The SHV keeps them apart and joins them only by a bridge that
-  names what it carries in (R1634). Merging stage and play is one case of it. [reading] Its case for itself, in geometry
-  (R1635): one read has no scale, and the SHV builds scale from several reads (parallax, a carried link); the DHV has
-  scale by definition, the radius V = H of one figure held whole, so one figure does what the SHV needs several reads
-  for. The scale is defined, not read, off by V\*/H until a bridge. [reading]
+  into the sphere held whole. The SHV keeps them apart and joins them only by a bridge that names what it carries in
+  (R1634). Merging stage and play is one case of it. [reading] Its case for itself, in geometry (R1635): one read has no
+  scale, and the SHV builds scale from several reads (parallax, a carried link); the DHV has scale by definition, the
+  radius V = H of one figure held whole, so one figure does what the SHV needs several reads for. The scale is defined,
+  not read, off by V\*/H until a bridge. [reading]
 - **It gives mass a geometry** (R1640, R1641, R1642). The read is the baseline and reads synthesized give scale in
   thumbs with no mass; writes measured directly bypass the read, and that has mass and two hemispheres (the
   measurement needs the mass; a write need not have one, R1463). Mass is a payload's faces summed until they cancel
@@ -4135,9 +4136,9 @@ the EIH equations come out exactly and the double pulsar at +0.49σ.
 
 In all three the routes share the physics and its premises (general relativity's source, put in) and so are expected to
 share the result; what differs is the mathematics that carries it and the conception behind it, the sphere held whole
-against one hemisphere at a time in slopes. The agreement says the read's mathematics carries the computation, not
-something new about the universe (R1652). [exact: GEQ, TNS, SHF, QFC, PRH, TWB, PSL, GWR, TWP; data: the ephemerides,
-the double pulsar, B1913+16; the assessment R1622's]
+against one hemisphere at a time in slopes. The agreement says the single vantage's mathematics carries the computation,
+not something new about the universe (R1652). [exact: GEQ, TNS, SHF, QFC, PRH, TWB, PSL, GWR, TWP; data: the
+ephemerides, the double pulsar, B1913+16; the assessment R1622's]
 
 *Where the SHV is the preferred path* (R1627). The series' assessment, each part measured. The SHV is the preferred
 path wherever directions are computed, estimated from data, or given their even weight; elsewhere it ties, or loses
@@ -4226,23 +4227,23 @@ Two stock-takes sorted every run with a number against the carried route (`plans
 CRS and XTL; `plans/stock-take-2-dec-2026.md`, after FPK). The second checked the first's pattern on the runs aimed by
 it and found nothing outside it. The read does better, at a measured size, in three conditions and only there.
 
-| Condition | Why the read holds | Measured |
+| Condition | Why the read's route holds | Measured |
 | --- | --- | --- |
-| The carried route declares what it cannot check (a prior, every quoted σ) | the read declares less, no prior (SPX, GCP) and no σ (HMD, CCV), so a wrong one cannot move it; what it still assumes is the parallax's error law, or that the values are exchangeable; it has no total to complete (R1607) | SPX; GCP: the read's interval 66.6–69.3% at every fractional error above 0.5 in 32 globular clusters, the prior's 6.7% past f = 5; HMD; CCV: 0.848 against 0.751 nominal, the weighted mean 0.370, Birge-scaled 0.478 |
+| The carried route declares what it cannot check (a prior, every quoted σ) | the read's route declares less, no prior (SPX, GCP) and no σ (HMD, CCV), so a wrong one cannot move it; what it still assumes is the parallax's error law, or that the values are exchangeable; it has no total to complete (R1607) | SPX; GCP: the interval by the read's route 66.6–69.3% at every fractional error above 0.5 in 32 globular clusters, the prior's 6.7% past f = 5; HMD; CCV: 0.848 against 0.751 nominal, the weighted mean 0.370, Birge-scaled 0.478 |
 | The sample is contaminated (field stars, stray entries, foreground) | the median and the votes have bounded influence, the mean none | CPV: 0.74° at a tenth of field stars against least squares' 17.65°; HMD; DSV: the quartiles 7–10% off on the two dwarfs with about a tenth foreground, the likelihood 66–73%, and the likelihood nearer on the two with 2 and 3 in a hundred; EXM: beyond 3σ the median nearer in 14 of 20, which does not clear chance (0.058) |
 | The arithmetic is the question | the single vantage's operations close without π or a transcendental call, and the bit cycle without a root (R1602) | CBU, HPX (3 to 4 bits deeper in float64); DRN, PSV, VSK (no call a step); the dial in six rings, every slot exact in integers (GPD, EIS, CLS, RQF, CUB, TRC) |
 
-Where the errors are honest, the sample clean and the law fully specified, the carried route matched or won, as it
-must where the likelihood is efficient by theorem: the bit's price (AUG, CRS, XTL), the point estimate (KNV, where the
+Where the errors are honest, the sample clean and the law fully specified, the carried route matched or won, as it must
+where the likelihood is efficient by theorem: the bit's price (AUG, CRS, XTL), the point estimate (KNV, where the
 median's own interval fell as far short of its rate as the weighted mean's, 0.599 against 0.821 and 0.471 against
-0.683), the exoplanets' core (EXM), a dispersion on clean members (DSV), a prior whose length lies near the truth
-(OCB: 74–79% against the read's 68–71%). The read pays in width where it holds its rate (CCV, 3.5 to 9.3 times). GCP
-and OCB are the cleanest pair: one design, the read's coverage 67–71% in halo and disc alike from f = 0.5 to 5, the
-prior's at f from 2 to 5 29% and 74%, by where its length lies, which one star cannot tell. Each win is classical in
-its theory (Neyman's intervals and Huber's robustness, named and not cited; Wildberger's π-free arithmetic): the
-series' part is that all three follow from one thing, the read's having no total, mean or declared V (the K relation
-space, R1658). Kind # is empty so far; the premises are shared, though the two need not ask the same question (R1652,
-R1710).
+0.683), the exoplanets' core (EXM), a dispersion on clean members (DSV), a prior whose length lies near the truth (OCB:
+74–79% against the read's route's 68–71%). The read's route pays in width where it holds its rate (CCV, 3.5 to 9.3
+times). GCP and OCB are the cleanest pair: one design, the coverage by the read's route 67–71% in halo and disc alike
+from f = 0.5 to 5, the prior's at f from 2 to 5 29% and 74%, by where its length lies, which one star cannot tell. Each
+win is classical in its theory (Neyman's intervals and Huber's robustness, named and not cited; Wildberger's π-free
+arithmetic): the series' part is that all three follow from one thing, the read's having no total, mean or declared V
+(the K relation space, R1658). Kind # is empty so far; the premises are shared, though the two need not ask the same
+question (R1652, R1710).
 
 A third stock-take (`plans/stock-take-3-dec-2026.md`, after SWN) asked a narrower question of the cycle's own runs:
 which of them could have failed because the hypothesis was wrong. None could. Each was an identity of the
@@ -4268,8 +4269,8 @@ usual physics (stock-take 2). None could; each is held as a reading, named here 
   routes parted. Any data test found reproduces the play's physics.
 - **Energy not at a point** (R1607): a reading inside the quasi-local debate of general relativity; no measurement
   separates its readings.
-- **How much of V is counted** (R1608): the read's ln V, the holographic bound's area, ordinary matter's volume, kept
-  apart; no data in reach.
+- **How much of V is counted** (R1608): the single vantage's ln V, the holographic bound's area, ordinary matter's
+  volume, kept apart; no data in reach.
 - **Facts relative to an observer**: the SHV's reads, one standpoint each, against the DHV's one frame; a construction
   could put it to Frauchiger and Renner's setup, exact, but not a measurement.
 - **The weight on the sweep** (SPN §14): the stage, a premise; no data settle it (R1695). The runs once cited (ISO, SMN,
