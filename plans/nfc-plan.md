@@ -340,8 +340,9 @@ an amount, where the clock washes out 6 to 12 places.
 - **On this model C4.47 as said fails.** Under the σ declared beforehand and as an amount, the count at which q even
   places pass for continuous goes as one over the noise, q·s* ≈ 3.7 to 4.0. That is the width of a place against the
   spread, and not the fisheye next to home. Where the clock washes out 6 to 12 places, the hypothesis gives 1 to 2.
-- **The re-reading named beforehand.** With σ = s*², the exponent would be −1, with the hypothesis's count 1.6 to 3.3,
-  still under the clock's at every q. It does not change the verdict.
+- **The re-reading named beforehand.** With σ = s*², the exponent would be −1, with the hypothesis's count 1.7 to 3.6
+  (π/√8 over s*; given as 1.6 to 3.3 until 30 Dec 2026, corrected after a cold read), still under half of q at every q.
+  It does not change the verdict.
 - **Its limits.** It is one model, a simulation with a classical law (José et al. 1977) and a handed q. It is no
   evidence about the world, and it says nothing of whether anything finds a K. Never say from it that a magnet finds
   or sets K.
