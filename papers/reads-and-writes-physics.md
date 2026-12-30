@@ -15,10 +15,11 @@ with no length (R1961). H and V are the same two given lengths, and V\* is the t
 corner *is the nexus, where the two are equal; the* sweep *is the relation space; the* heat *is the density, the weight
 per unit. A* read *presents that weight, from one standpoint, and a* write *lays K places on it in one act (R1955); the
 two come as a read–write pair, the one interface of the discrete with the continuous, told apart because the read
-computes nothing (R1972). The* single *hemispherical vantage (SHV) is one read's: ratios, and no size. The* dual *one
-(DHV) holds the whole shape at once. It gives h and v sizes and declares that the 1 is a length, which is written V = H
-(R1766). So an angle, a trigonometric function or a carried mean here is the DHV speaking, and what is worked from a
-read alone is rational in the slope s = v/h.*
+computes nothing (R1972). The* single *hemispherical vantage (SHV) is one read's: ratios, and no size; a write takes
+them at its own scale, and switching between the two perspectives has a cost (R1975). The* dual *one (DHV) holds the
+whole shape at once. It gives h and v sizes and declares that the 1 is a length, which is written V = H (R1766). So an
+angle, a trigonometric function or a carried mean here is the DHV speaking, and what is worked from a read alone is
+rational in the slope s = v/h.*
 
 *How it is kept. A tag such as R1530 is a ruling, given with Tom's words in `papers/serial-parallel-nowhere.md` (SPN).
 Three capital letters, such as FWD, name a run: its plan is `plans/fwd-plan.md` and its scripts and results are in

@@ -3307,6 +3307,13 @@ may". So the few dozen sentences left for Tom after the fourth cold read stand a
 sits with R1872, which forbids a read telling what only places side by side can tell (K, steps, counts, comparisons),
 not a read giving the one value it is done for.*
 
+*30 December 2026: R1975 recorded (Tom: "yes, the change in perspective has a cost."). The read gives no value: it
+presents ratios with no scale, and the write is a perspective with a scale of its own, taking the read at it; switching
+between the two perspectives is a change of description, not an act, and costs the quantization loss one way and the
+scale the other. Said in §1 after R1974 and in the physics front note at the single vantage. It replaces the note above
+that a read may give a measured value: a read gives one only as a ratio. Sentences in which a read gives an amount ("a
+read gives x = S/d" gives a ratio, and stands) are not yet reworded.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;
