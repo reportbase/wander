@@ -3103,6 +3103,18 @@ read" as a rate, a count of acts the tables of §5 use too; "how often it is rea
 "read at the parts' own K" and "read finely enough" in the aggregate passages, R1804's words, where the K is a write's.
 No ruling is made.*
 
+*30 December 2026: fixes after a cold read (6/10) of R1968's fixes and of §3 and §4. A read holds no ratio: what is read
+is the ratio and no size (§4). The laws of §3 no longer have or keep K places: a write's K places are alike on each, on
+two buckets too, and claim C3.12 follows; the one edge at K = 2 is a write's, twice. The toolbar's first write lays the
+coarse bar, against the one it was given, as `runs/toolbar-moves/check.py` measures. The aggregate passages are sorted
+after all: written at the parts' own K, its parts' places laid √m finer or finely enough. The places of b : c are such
+places, not a read (R1947); the places three members' reads cut out together are never alike, and C2.42 follows.
+Relation space's density, ratios and composition stay rational, with the nexus that comes with home. On a read from a
+the overlap has its value. Computing by ratios is from one standpoint (physics §10), and run 5's two halves are both the
+write's in this paper's terms, with the read the density (physics §9.4). C4.51 says what is read. The last note's four
+"not sorting cleanly" were wrong as labels: "bits a read" and "how often it is read" sort as physical space's, a count
+of acts and a rate, and stay as worded; "counted in" stays as R1757 words it. No ruling is made.*
+
 ## *Reads and Writes in Physics*
 
 The dated notes that stood at the front of the physics paper until 27 December 2026, moved here word for word (R1901;

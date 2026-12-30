@@ -556,9 +556,9 @@ may be natural, as it is for a and b above, where more of one already is less of
 something outside the two that forces the sum, as a scroll bar does with two colours. Two buckets are not a relation
 space by themselves (R1681), and a conserved total does not make them a natural one (R1689); tied by such a third thing
 they can be read as a made one. The same density, home, horizon and nexus are presented either way, and a write lays the
-same K slots on them. What differs is what they tell. In a natural one a = b is a fact about the two by themselves. In a
-made one it says how the two compare there, under the third thing, and nothing of whether they were related before (§5a;
-R1756). Natural ones are rare.
+same K slots on the density. What differs is what they tell. In a natural one a = b is a fact about the two by
+themselves. In a made one it says how the two compare there, under the third thing, and nothing of whether they were
+related before (§5a; R1756). Natural ones are rare.
 
 **A new nexus.** A stream's own median is the nexus of the two parts a cut makes of it: what lies below the cut and
 what lies above are one whole, a made relation space, equal where the cut stands at the median (R1754). Bringing two
@@ -720,13 +720,13 @@ decimals does not remove π: evaluating the total is a completion, by a limit or
 total that brings π in, and nothing else does (R1633, R1639). Declaring B = A is one way to have a total: the 1 is then
 a length, and π/2 is the length of the quarter arc (§1, "π, the sum of the weights"; R1960, R1964). Summing the weight
 along the chord, as here, is another, and declares no length. Either way the summing is physical space's and never the
-read's (R1957). The π in the quantization loss of K places is this one, a place being the total over K. The read's own
-operations, the density, its ratios, the nexus and the composition of ratios ("Where the weight comes from", below),
-stay rational. The total has two routes and one number: integrated on the chord, each point a fraction, float64 rounding
-is reached at 20 Gauss–Legendre points (12 when split at the nexus), exact Simpson error falling as m⁻⁶; by the round
-trip through a hemisphere's arc it is still off by 1.4 parts in a hundred at 40 points, falling about as 1/n (SWD run
-1). The result does not change, only the route. A pair's relation space, whole, totals this one number, whatever the two
-things are and whatever it points at (R1728).
+read's (R1957). The π in the quantization loss of K places is this one, a place being the total over K. Relation space's
+density, its ratios and the composition of ratios, with the nexus that comes with home ("Where the weight comes from",
+below), stay rational. The total has two routes and one number: integrated on the chord, each point a fraction, float64
+rounding is reached at 20 Gauss–Legendre points (12 when split at the nexus), exact Simpson error falling as m⁻⁶; by the
+round trip through a hemisphere's arc it is still off by 1.4 parts in a hundred at 40 points, falling about as 1/n (SWD
+run 1). The result does not change, only the route. A pair's relation space, whole, totals this one number, whatever the
+two things are and whatever it points at (R1728).
 
 **Charts.** The same weight in other coordinates: per unit of s it is 1/(1 + s²), steepest descent at s = 1/√3; per unit
 of ln s, which is the log-odds of b's share, it is the hyperbolic secant, greatest at the nexus, and Jeffreys's prior,
@@ -1356,11 +1356,11 @@ Three are for the read. How the members stand is how much there is of each to th
 other as of the other at the one, with nothing added but which side of home. Any way they can stand can be home, by a
 move that keeps how much there is of every place at every other and takes reads to reads. And a way that no read rules
 out is a way to stand, so there is no gap: where any finite number of the places that could be kept, from any homes,
-share a way, their ends counted in, some way is in them all. A read of b : c, with a left to run, is such a place too:
-all the ways a, b and c stand that have b : c in it (R1947). Two are for the write (§5, "Why the parts of the write").
-Which of the K places is kept hangs on which of them a thing stands in: had it stood in another, that one would have
-been kept, or kept more often. And the next read is a read of the place that was kept. One is for size, that the 1 is a
-length. They do not ask less than the first page, since they say that *any* place can be home.
+share a way, their ends counted in, some way is in them all. The places of b : c, with a left to run, are such places
+too: all the ways a, b and c stand that have b : c in them (R1947). Two are for the write (§5, "Why the parts of the
+write"). Which of the K places is kept hangs on which of them a thing stands in: had it stood in another, that one would
+have been kept, or kept more often. And the next read is a read of the place that was kept. One is for size, that the 1
+is a length. They do not ask less than the first page, since they say that *any* place can be home.
 
 None of the six follows from the other five. For the first there are two cases, one a clause. Take a ring on which how
 much there is of home falls to none over a third of the way round and comes back over the rest: any place can be home,
@@ -1753,8 +1753,9 @@ reads to reads and the set of places to itself (R1826). Then either every place 
 is so preferred, or there are 3, 4, 6, 10, 12, 15, 24, 30 or 60 of them and no other count (the finite turns: Klein
 1884). A write on each pair's read gives two of these: at K = 1 four places, on which side of home a place stands for
 each member, and at K = 2 twenty-four, the sides and the order, six of them in the triangle with none negative. Past K =
-2 the places kept on such reads tell three members as finely as one likes, and are never alike. So a K that can be any
-whole number is had only where one number tells, and that is a reason three members are read pair by pair.
+2 the places kept on such reads, taken together, tell three members as finely as one likes, and the places of three
+members they cut out together are never alike. So a K that can be any whole number is had only where one number tells,
+and that is a reason three members are read pair by pair.
 
 *Past K = 2 the places left are of many kinds.* Two places are of one kind where a move of the whole that takes the
 reads to themselves takes one to the other. From K = 2 on there are 24 such moves, the renamings of a, b and c with
@@ -1950,22 +1951,22 @@ the same recombination, take home to the horizon. Together they take (a, b) to (
 that a change of names and nothing else, b for a and a for b, the sign saying which way round. So if going on past the
 last place changes nothing but the names, the law is the Cauchy and no peak is asked for. That a ring closes is not
 enough. Every α closes if what lies past the horizon is put back at home by undoing the K steps, but elsewhere the
-putting back mixes a with b. At α = 2 it takes away a whole, which is the two buckets, and above 2 it is a boost. All of
-them have K like places and their median at the nexus. A peak alone leaves γ free, which the renaming fixes. So the
-renaming, and the peak with neither name preferred, are two ways of saying one condition, and one of them is put in.
-Checked in symbols and to rounding (`runs/one-page/check.py`, `runs/one-page/drop.py`). The laws and their three kinds
-are classical (Coleman and McGuinness 1991), and this use of the renaming was not searched for.
+putting back mixes a with b. At α = 2 it takes away a whole, which is the two buckets, and above 2 it is a boost. On all
+of them a write's K places are alike, and their median is at the nexus. A peak alone leaves γ free, which the renaming
+fixes. So the renaming, and the peak with neither name preferred, are two ways of saying one condition, and one of them
+is put in. Checked in symbols and to rounding (`runs/one-page/check.py`, `runs/one-page/drop.py`). The laws and their
+three kinds are classical (Coleman and McGuinness 1991), and this use of the renaming was not searched for.
 
 *What α is.* Take two unit parts, and let them overlap by half of α. The square of a of the one with b of the other is
 then a² + α·ab + b², so α is twice how far a and b are the same stuff. At 0 they share nothing; at 2 they are one stuff
 in two lots, the two buckets. So *different* (§1; R1689) is α = 0, and the laws between run from the one to the other.
-Each keeps its K like places, its nexus the median, and a cycle with fair bits and a handover of its own that leaves it
-unchanged (§5's is the one at α = 0). So the cycle does not pick the Cauchy among them. A third member does, nearly. Let
-three overlap alike and read from a toward the place (βb, γc): that read comes to α(β + γ)/√(β² + γ² + αβγ), which is α
-toward every place only at α = 0 or 2. So where a read is the same toward any place across (§2; R1764), a and b are
-wholly different or not at all, and nothing between. That gives the quarter turn between members too. At 2 it is the law
-that is the same every way and not the reach, which leaves 2 out as well (§2, "One premise in place of two"). Exact
-(`runs/between-laws/check.py`, `plans/between-laws.md`); not searched for.
+On each a write's K places stay alike, its nexus is the median, and it has a cycle with fair bits and a handover of its
+own that leaves it unchanged (§5's is the one at α = 0). So the cycle does not pick the Cauchy among them. A third
+member does, nearly. Let three overlap alike and read from a toward the place (βb, γc): on that read the overlap is α(β
++ γ)/√(β² + γ² + αβγ), which is α toward every place only at α = 0 or 2. So where a read is the same toward any place
+across (§2; R1764), a and b are wholly different or not at all, and nothing between. That gives the quarter turn between
+members too. At 2 it is the law that is the same every way and not the reach, which leaves 2 out as well (§2, "One
+premise in place of two"). Exact (`runs/between-laws/check.py`, `plans/between-laws.md`); not searched for.
 
 The capacity does the rest. K places with no last one close into a ring, the last slot turned into the first. The edges,
 the nexus with its exchange, the far end reached in K steps, the bit and the want of a mean all follow, and none of them
@@ -1980,8 +1981,9 @@ was not searched for (`plans/read-alone.md`).
 
 **What breaks with what.** The facts above are said one after another, and it is easy to take them for one. For a pair
 by itself they come apart. Below, five things are changed one at a time, and each is held against the same six
-statements. The K places in the table are the relation's own, the K equal parts of the way from home to the horizon.
-Two buckets have K like places too, laid elsewhere ("What α is", above), and so does the pair with a name preferred.
+statements. The K places in the table are a write's, laid as the K equal parts of the way from home to the horizon. On
+two buckets a write's K places are alike too, laid elsewhere ("What α is", above), and so does the pair with a name
+preferred.
 
 | Changed | The law, per unit of s | The names swapped, nothing changes | Half the weight on each side of the nexus | Steps that recombine a and b, and keep the weight, take any place to any other | Densest at the centre, wherever the centre is | The K places weigh alike | Past the last place, only the names change |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1997,8 +1999,8 @@ The relation's own law, joined, keeps all six. No row loses one thing alone, and
   places (the first page). In a pair either can go without the other: the second row prefers a name and no place, and
   the third a place and no name.
 - *The nexus says least of the law.* Half the weight lies on each side of it in four rows of the five, as it does under
-  every weight the exchange keeps whose whole is finite (§2, "The nexus is the stage's median"). The K = 2 read's one
-  edge is the nexus, so three of the four other laws pass there.
+  every weight the exchange keeps whose whole is finite (§2, "The nexus is the stage's median"). The one edge a write at
+  K = 2 lays is the nexus, so three of the four other laws pass there.
 - *The last statement goes in every row.* It has to. That K steps change nothing but the names is what is put in for a
   pair, with mixture (the first page), and those two leave the relation's law and no other. The K places at every K
   leave no other either, but one K does not show it: the wave passes there at 2, 4 and 8, and in the last column at 2
@@ -2085,7 +2087,7 @@ put in as before (R1850, R1695). Physical space has the weight as a count of tho
 thumb. Laid from home it ends at the nexus, a = b, s = 1, which is the stage's median (R1580, R1822): half the weight
 falls where b stands below a and half where it stands above, whatever N. So the thumb is a gap and the nexus a place,
 the one at the other's end. The nexus has no unit, needs no B = A, and is unmoved by the exchange; and "nearer than a
-thumb, or farther" is one bit, the K = 2 read, whose single edge is the nexus (R1644, R1677). A cycle that reads in
+thumb, or farther" is one bit, a write at K = 2, whose single edge is the nexus (R1644, R1677). A cycle that reads in
 halvings, its first slot the whole with its edge at the join, meets the nexus again and again: a share crossing it is
 missed far more often than one crossing another place, 0.016 to 0.026 of crossings against 0.006 or less, and a cycle
 whose first slot's edge is elsewhere marks that place instead, at the same depth (`runs/nts/nts3.py`, `nts4.py`). Two
@@ -2396,7 +2398,7 @@ party can be named, and what rests on it stands provisionally (R1713).
 
 **What the reads do not hold** is of two kinds (`plans/what-is-a-write.md`). One is *which one of K*. The handover lands
 s and s ⊕ 1 on one ratio (§5), so the next read is of that ratio, and not of which of the two it came from. The other is
-*the size*. A ratio is the same for two amounts, A and B, and for every multiple of the two together, so a read holds
+*the size*. A ratio is the same for two amounts, A and B, and for every multiple of the two together, so what is read is
 the ratio and no size.
 
 The first has to jump. Go once round the ring of ratios handed on, and the ratio before has gone one K-th of the way
@@ -2718,14 +2720,14 @@ button's middle, and lays the bar again at the same scale, is the move with K he
 a few reads, 0.00 bits a read from the tenth on at every count from 4 to 40 (R1836). The same tap, with the next bar
 laid so the buttons next to home are as wide as the step just taken, is the first page's write. The count stays clamped,
 and the bar narrows by what each button holds, which stands in for K only near home. A still thing is then told one bit
-a read at every count, 0.98 to 1.02: with the count clamped, more buttons buy nothing per read (R1898). Its second write
-can lay coarser places than its first, as wide as a long first step, the more so the more buttons. Opening a stacked
-button, so its items are laid over the whole bar, is the handover: log₂ K bits a read (4.45 at 22), by a stretch that is
-put in. The moves need home at an edge: on a bar with a button centred at home, a thing in that button gives a step of
-nothing. On the same panel a thing can wander instead: the first page's write follows it, the scale held stays at a
-level its own scale sets, and the handover loses it, as R1854, R1857 and R1845 have it; the figures
-(`runs/toolbar-moves/check.py`) are distances, not the quantization loss. A picture, never the thing (R1672). A toolbar
-does not read, and its scale is not K.
+a read at every count, 0.98 to 1.02: with the count clamped, more buttons buy nothing per read (R1898). The bar its
+first write lays can be coarser than the one it was given, its places as wide as a long first step, the more so the more
+buttons. Opening a stacked button, so its items are laid over the whole bar, is the handover: log₂ K bits a read (4.45
+at 22), by a stretch that is put in. The moves need home at an edge: on a bar with a button centred at home, a thing in
+that button gives a step of nothing. On the same panel a thing can wander instead: the first page's write follows it,
+the scale held stays at a level its own scale sets, and the handover loses it, as R1854, R1857 and R1845 have it; the
+figures (`runs/toolbar-moves/check.py`) are distances, not the quantization loss. A picture, never the thing (R1672). A
+toolbar does not read, and its scale is not K.
 
 *Where the toolbar picture breaks* (R1944). It holds for one act, the read in the heights and the write's discreteness
 in the clamped width (R1942), and for the write's three ways on a still thing (R1943). The page sets the thumb on its
@@ -2745,19 +2747,19 @@ well.
 
 *The loss in an aggregate.* Composed, lumped parts carry their errors with them, and the errors add: m lumped parts
 composed carry m times one part's loss (to 1% at K = 16 and 64, m to 64; `runs/which-k/aggregate.py`). So an aggregate
-read at the parts' own K falls in another slot a third to a half of the time with two to five parts and 0.83 of it with
-64, whatever K, and holds its slot only if its parts are read about √m finer than it is (wrong a steady 0.22 of the time
-with the parts at 8√m against 8, m = 1 … 256, and 0.87, nothing told, with the parts held at 8). With K growing as √m
-the aggregate's whole loss, m times one part's, stays level at every size, at π/(6e) = 0.193 by entropy or 1/12 with
-neighbours a standard deviation apart (the level the criterion's, R1802, the √m not); K growing as m^0.4 or log m lets
-it pile up without bound (13 and 2,154 at m = 2²⁰). So aggregates that hold are those whose K grows at least as √m, the
-root of counting by parts (R1659), and nothing has to decide it: one whose K grows more slowly does not hold. This is
-Schrödinger's √n law (1944), the laws of n cooperating parts true only to about 1/√n, said of a read. It assumes the
-parts are composed as lumped values with their errors independent, which is physical space's question; reads taken one
-inside another lose nothing (R1795). That 0.193 lies near the loss at K = 2, 0.189, is not taken as anything. The pieces
-are classical (Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the assembly is classical too, error
-budgeting for independent quantizers, whose losses add so that each step must go as 1/√m (an outside reading, 29
-December 2026, called it standard; no source is named); the reading is the series'.
+written at the parts' own K falls in another slot a third to a half of the time with two to five parts and 0.83 of it
+with 64, whatever K, and holds its slot only if its parts' places are laid about √m finer than its own (wrong a steady
+0.22 of the time with the parts at 8√m against 8, m = 1 … 256, and 0.87, nothing told, with the parts held at 8). With K
+growing as √m the aggregate's whole loss, m times one part's, stays level at every size, at π/(6e) = 0.193 by entropy or
+1/12 with neighbours a standard deviation apart (the level the criterion's, R1802, the √m not); K growing as m^0.4 or
+log m lets it pile up without bound (13 and 2,154 at m = 2²⁰). So aggregates that hold are those whose K grows at least
+as √m, the root of counting by parts (R1659), and nothing has to decide it: one whose K grows more slowly does not hold.
+This is Schrödinger's √n law (1944), the laws of n cooperating parts true only to about 1/√n, said of a read. It assumes
+the parts are composed as lumped values with their errors independent, which is physical space's question; reads taken
+one inside another lose nothing (R1795). That 0.193 lies near the loss at K = 2, 0.189, is not taken as anything. The
+pieces are classical (Schrödinger 1944; Bennett 1948; Widrow 1956; Gray and Neuhoff 1998); the assembly is classical
+too, error budgeting for independent quantizers, whose losses add so that each step must go as 1/√m (an outside reading,
+29 December 2026, called it standard; no source is named); the reading is the series'.
 
 *The loss and the count of facings* (R1808). Kept reads from one home are not an aggregate in this sense. A further read
 is a mix of the kept reads whose weights' squares sum to 1, so their lumping averages and does not pile up: a complete
@@ -2838,10 +2840,10 @@ drawn too: the waves round the axis of a flow between two spheres, 3 or 4, which
 up slowly, its past when quicker, and, it seems, chance when quicker still (Zhilenko and others 2018). So one thing's
 count can be told in more than one way (`plans/kinds-of-count.md`).
 
-*The coarse end can be the loss's.* A thing of m parts holds as a whole only if its parts are read finely enough (above,
-"The loss in an aggregate"), so the loss presses the parts' K from below while the jitter presses it from above. How
-large the loss is, is relation space's; that the whole then fails is the world's (R1810). On parts made for it, with σ
-the jitter in turns of the ring and the whole read in Kw slots, the two failures are equally common at K = √(0.23√m ·
+*The coarse end can be the loss's.* A thing of m parts holds as a whole only if its parts' places are laid finely enough
+(above, "The loss in an aggregate"), so the loss presses the parts' K from below while the jitter presses it from above.
+How large the loss is, is relation space's; that the whole then fails is the world's (R1810). On parts made for it, with
+σ the jitter in turns of the ring and the whole read in Kw slots, the two failures are equally common at K = √(0.23√m ·
 Kw/(1.128σ)): one over the root of the jitter, where a push and one end give one over the jitter (`runs/tek/tek.py`;
 four predictions written first, all held). What K does between them turns on what it takes to move it. Where K moves at
 every failure it rests at that one point and forgets its past. Where it moves only when failures pass a fifth, every K
