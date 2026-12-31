@@ -28,12 +28,13 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   approved in T101: it can be defined because the reader knows its own read; it does not know the relation space's
   start, end or size (reading, from T87 and T89); its start and end are its own places counted, its first and last, 1 to
   K, T103; T87 and T89 say it does not know where a = b is or what a and b are.) Relative to the location of the
-  discrete thing, not the relation space (T61; T60 said relative to the read), created by the choice of a thumb; the
-  thumb and the median are the same idea (T32; reading: T32's median taken as the reader's, which T99 leaves open, §4);
-  the write sets it (T39). (Reading: so the thing need not know where it is (T59) to place it. Notation: γ, the way (1,
-  γ), where this median would fall in the note's coordinates, a description from outside, T101's approved reading;
-  reading, from T87: one the read cannot make; how the read's choice of a thumb shows to the read, its median being
-  always its middle place (T103), is open, §4.)
+  discrete thing, not the relation space (T61; T60 said relative to the read; reading: T61's and T39's median, said
+  before T99, taken as the reader's, §4), created by the choice of a thumb; the thumb and the median are the same idea
+  (T32; reading: T32's median taken as the reader's, which T99 leaves open, §4); the write sets it (T39). (Reading: so
+  the thing need not know where it is (T59) to place it. Notation: γ, the way (1, γ), where this median would fall in
+  the note's coordinates, a description from outside, T101's approved reading; reading, from T87: one the read cannot
+  make; how the read's choice of a thumb shows to the read, its median being the middle of its places counted 1 to K
+  (reading, from T103; for even K an edge between two places, F2, and which split is open, §4), is open, §4.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -119,18 +120,18 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   space (T62). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint (S10), are
   cases of it.)
 - **S13. Choosing the median.** How the median is chosen is unknown (T50) (in part answered by T90, below; how a small
-  or large median shows to the read, whose median is always its middle place, is open, §4). A discrete thing is embedded
-  in an environment that extends unknowably far away from it, and has only a discrete capacity to read it (T50, S12).
-  Its immediate environment has the most impact, so its read capacity must be focused there: the proportional near field
-  (T50). The far field becomes logarithmically less impactful (T51). A discrete thing can optimize its discrete read
-  capacity by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors
-  known only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after;
-  T52 says a smaller median gives more of the read capacity to the near field and serves as a zoom. The embedded reader
-  chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it, a
-  large median on things far from it (T90). (Reading: the embedded reader chooses the median and sets it by its write,
-  T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each side of the median for even K, the stage's split being
-  open, §4; in a band of fixed size about the median a smaller median puts more places, in a band in proportion to it
-  the same, F2; which "close" is, is open, §4.)
+  or large median shows to the read, whose median is the middle of its places counted 1 to K (reading), is open, §4). A
+  discrete thing is embedded in an environment that extends unknowably far away from it, and has only a discrete
+  capacity to read it (T50, S12). Its immediate environment has the most impact, so its read capacity must be focused
+  there: the proportional near field (T50). The far field becomes logarithmically less impactful (T51). A discrete thing
+  can optimize its discrete read capacity by laying more of it in the near field and less in the far field. This is a
+  dynamic choice, based on factors known only to the discrete thing (T51). The discrete read capacity is split at the
+  median, half before and half after; T52 says a smaller median gives more of the read capacity to the near field and
+  serves as a zoom. The embedded reader chooses a median that reflects its situation: a small median focuses its
+  discrete capacity on things close to it, a large median on things far from it (T90). (Reading: the embedded reader
+  chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each side of
+  the median for even K, the stage's split being open, §4; in a band of fixed size about the median a smaller median
+  puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
@@ -159,8 +160,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   open, §4. With the thumb γ (that premise, with D5, the read is Cauchy, and D6, its median at the thumb) the density is
   2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median (D6) falls in the note's coordinates, so choosing
   the thumb places the reader's median there (D6, taken as given, not derived here); the read does not know s = γ
-  (T101's approved reading; T87). Swapping a and b takes thumb γ to 1/γ; it fixes the law's median only at γ = 1, where
-  it falls on the relation space's (D14).
+  (T101's approved reading: a description from outside; that the read does not know it is a reading, from T87). Swapping
+  a and b takes thumb γ to 1/γ; it fixes the law's median only at γ = 1, where it falls on the relation space's (D14).
 - **F2. The places need the median** (S7, S8, D8, F1; D5 and D6 through F1). K is given (a premise) and the median
   splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
   finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
@@ -195,17 +196,18 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   `runs/fdk/check.py` (FDK): at S = 896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula
   87.4, 174.8, 552.8: in K at a given G the formula runs above the page by 0.5%, 2.2% and 3.1%; in G at a given K, by
   about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above it at small K (29% at K = 40; S8: 340 against 226 at K =
-  30), so the excess is not steady in K. Its own error against FDK's continuous form (K = 84, 173, 550 at these G; in G
-  at K = 87, 171, 536 the formula is 9%, 3% and 1.2% above it, the higher orders falling) then levels off:
-  `runs/fdk/check.py`'s next term, −π²S/(3K²), is of the same order in 1/K as the first and smaller only by the fixed
-  ratio 4w²/S², about 1% in G here, so the level it settles to is set by n = S/w, not by K. The series behind it, in X =
-  S·tan(π/K)/(2w) (about πS/(2wK)), converges only for X ≤ 1, here K ≥ 33; at any K, X − X³/3 ≤ arctan X ≤ X − X³/3 +
-  X⁵/5 bounds the continuous form, so at S8's K = 30 the continuous form lies between 104 and 340 (it is 207.5); the
-  first-order formula is close to that upper bound (339.5 against 340.0 at K = 30, but 280.6 against 280.5 at K = 33, so
-  the bound does not dominate it) and lies above the continuous form at every K from 3 to 4999 here, checked
-  numerically, not by the inequality; most of the 3.1% in K at G = 1 is the page's counting of whole and part buttons at
-  the bar's ends (at G = 40 the 0.5% is two larger errors cancelling: the formula 4% above the continuous form in K, the
-  page 3.6%). Exact mathematics on a made-up layout, never evidence about the world.
+  30), so the excess is not steady in K. Its own error against FDK's continuous form, G = S − (2wK/π)·arctan X with X
+  below (K = 84, 173, 550 at these G; in G at K = 87, 171, 536 the formula is 9%, 3% and 1.2% above it, the higher
+  orders falling) then levels off: `runs/fdk/check.py`'s next term, −π²S/(3K²) (from expanding tan(π/K) inside the first
+  term, not from the series' X⁵ term, which is of order 1/K⁴), is of the same order in 1/K as the first and smaller only
+  by the fixed ratio 4w²/S², about 1% in G here, so the level it settles to is set by n = S/w, not by K. The series
+  behind it, in X = S·tan(π/K)/(2w) (about πS/(2wK)), converges only for X ≤ 1, here K ≥ 33; at any K, X − X³/3 ≤ arctan
+  X ≤ X − X³/3 + X⁵/5 bounds the continuous form, so at S8's K = 30 the continuous form lies between 104 and 340 (it is
+  207.5); the first-order formula is close to that upper bound (339.5 against 340.0 at K = 30, but 280.6 against 280.5
+  at K = 33, so the bound does not dominate it) and lies above the continuous form at every K from 3 to 4999 here,
+  checked numerically, not by the inequality; most of the 3.1% in K at G = 1 is the page's counting of whole and part
+  buttons at the bar's ends (at G = 40 the 0.5% is two larger errors cancelling: the formula 4% above the continuous
+  form in K, the page 3.6%). Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10, D10, F3; the seam as F6 names it). Each read lays the K boxes afresh about its focus F
   (T81); what follows is one read's laying, and which box is which from one read to the next is a labelling, kept below
   and on the page. The paint is a function p(u, t) of u, a position along a line with no end (the unwrapped turn, not
@@ -291,9 +293,9 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   Claude's reading, not a contradiction; and with it, who knows the relation space's start, end and size, which D14
   needs (T100), if not the embedded read.
 - Answered by T103: the reader's start and end are its own places counted, 1 to K, not the relation space's ends at s =
-  0 and ∞, where F2 and F3 lay the first and last place. Still open: over its own K, the reader's median is always the
-  middle place: what is small or large when the reader chooses a median (S13, T90) is then seen only as γ, which D6 says
-  the read cannot make.
+  0 and ∞, where F2 and F3 lay the first and last place. Still open: over its own K, counted 1 to K, the reader's median
+  is the middle of its places (reading; for even K an edge between two, the split itself open, above): what is small or
+  large when the reader chooses a median (S13, T90) is then seen only as γ, which D6 says the read cannot make.
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
   sense.
 - Whether the relation space has a size in T100's sense: in s its range, 0 to ∞, has no finite size; D14 takes s = 1
