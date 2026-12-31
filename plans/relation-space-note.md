@@ -100,8 +100,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   gives the classical uniqueness).
 - **S12. Embedding.** Every discrete thing is embedded in a continuous environment, and must read that continuity in its
   own discrete terms (T49). The relation space's interaction with the larger environment is unique to each relation
-  space (T62). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint (S10, F5),
-  are cases of it.)
+  space (T62). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint (S10), are
+  cases of it.)
 - **S13. Choosing the median.** How the median is chosen is unknown (T50) (in part answered by T90, below). A discrete
   thing is embedded in an environment that extends unknowably far away from it, and has only a discrete capacity to read
   it (T50, S12). Its immediate environment has the most impact, so its read capacity must be focused there: the
@@ -168,9 +168,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   Its own error against FDK's continuous form (K = 84, 173, 550 at these G; in G at K = 87, 171, 536 the formula is 9%,
   3% and 1.2% above it, the higher orders falling) then levels off: `runs/fdk/check.py`'s next term, −π²S/(3K²), is of
   the same order in 1/K as the first and smaller only by the fixed ratio 4w²/S², about 1% in G here, so the level it
-  settles to is set by n = S/w, not by K. The series behind it, in the half-bar's x ≈ πS/(2wK), converges only for x ≤
-  1, here K at or above about 32, so at S8's K = 30 the first-order 340, a truncation defined at any K, has no remainder
-  bound, not only that it is high; most of the 3% is the page's counting of whole and part buttons at the bar's ends.
+  settles to is set by n = S/w, not by K. The series behind it, in X = S·tan(π/K)/(2w) (about πS/(2wK)), converges only
+  for X ≤ 1, here K ≥ 33; at any K, X − X³/3 ≤ arctan X ≤ X − X³/3 + X⁵/5 bounds the continuous form, and the
+  first-order formula is its upper bound, so at S8's K = 30 the continuous form lies between 104 and 340 (it is 207.5),
+  and 340 is a bounded overestimate; most of the 3% is the page's counting of whole and part buttons at the bar's ends.
   Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10, D10, F3; the seam as F6 names it). Each read lays the K boxes afresh about its focus F
   (T81); what follows is one read's laying, and which box is which from one read to the next is a labelling, kept below
