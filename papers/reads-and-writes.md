@@ -48,23 +48,25 @@ this is the places' split or the stage's is open, §8). Tom does not think the m
 a median is absolutely required somehow (reading: this median taken as the reader's; which Tom meant is open, §8). The
 embedded reader's median and the relation space's are different. A median can only be defined about something you know
 about, its start, its end, its size (reading, which Tom approved: the reader knows its own read; reading, from Tom's
-words that it has no idea where a = b is: it does not know the relation space's start, end or size). The read's start
-and end are its own places counted, its first and last, 1 to K (Tom, T103 in the note); its median is then the middle of
-those places (reading; for even K an edge between two), and what a small or large median is in its own terms is how much
-of its K it lays near home (below, and Tom: the embedded read has no idea about the relation space, only its own K and
-how it laid it over the Cauchy density; it adds no questions about the relation space and is only concerned how to lay
-its K). The reader's median is relative to the location of the discrete thing, not to the relation space, and is created
-by the choice of a thumb: the thumb and the median are the same idea (reading: Tom's median here taken as the reader's,
-open, §8). (Reading: so the thing need not know where it is to place it.) [S7, S16, D6, D14, §4]
+words that it has no idea where a = b is, and that it has no idea about the relation space: it does not know the
+relation space's start, end or size). The read's start and end are its own places counted, its first and last, 1 to K
+(Tom, T103 in the note), not the relation space's ends at s = 0 and ∞ where §3 lays the first and last place; its median
+is then the middle of those places (reading; for even K an edge between two), and what a small or large median is in its
+own terms is, as a reading, how much of its K it lays near home, which needs a scale outside the read (open, §8) (below,
+and Tom: the embedded read has no idea about the relation space, only its own K and how it laid it over the Cauchy
+density; it adds no questions about the relation space and is only concerned how to lay its K). The reader's median is
+relative to the location of the discrete thing, not to the relation space, and is created by the choice of a thumb: the
+thumb and the median are the same idea (reading: Tom's median here taken as the reader's, open, §8). (Reading: so the
+thing need not know where it is to place it.) [S7, S16, D6, D14, §4]
 
 **The relation space's median.** It is a different median. Where it is (reading, which Tom approved as "at a = b", known
 from outside, not to the embedded read): the relation space's own ends, the two extremes of the ratio, are swapped by
 the exchange that turns the ratio over (the pair, the ends and the exchange, §6), and the one way the exchange leaves
 fixed, where a = b, is the middle between them (in s, §3, s = 1). In what sense it is the middle is Claude's mathematics
 (reading: beyond what Tom approved, "at a = b"): it is a median of every weight the exchange leaves unchanged, and the
-median if the weight has mass in every neighbourhood of a = b; a median of the range itself, with no weight, is not
-defined in s. Whether the relation space has a size in the sense a median needs, and who knows its start, end and size
-if not the embedded read, are open (§8). [D14, S11, §4]
+median if the weight has mass in every neighbourhood of a = b or at a = b itself; a median of the range itself, with no
+weight, is not defined in s. Whether the relation space has a size in the sense a median needs, and who knows its start,
+end and size if not the embedded read, are open (§8). [D14, S11, §4]
 
 **The mean.** The mean can be known only if one knows the history, which is different from knowing the start, end and
 size. It has an additional constraint: over what period it is calculated. The mean is not operational but retrospective:
@@ -75,15 +77,15 @@ taken as the embedded read's). [S16]
 reader chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it,
 a large median on things far from it. The K capacity sits on top of the Cauchy density; at home, where the read is
 embedded (reading: Tom's "we're" as "where"), the density is at its maximum (reading: in the read's own coordinate, the
-stage's tangent x about the focus, §3; in s the law is largest at s = 0; home taken as the focus), so putting most of
-the K capacity near where the embedded read is located is zooming the near field. Tom says a smaller median gives more
-of the read capacity to the near field and serves as a zoom (Tom's word); whether a smaller median puts more of its
-places close depends on where "close" is counted from, and §3 (the places) works this out; which "close" is, is open
-(§8) [F2, §4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom approved this reading.
-Reading: the near field is a region of fixed size about the discrete thing, its immediate environment, and the far field
-the rest; where it sits is open, §8.) How the median is chosen is otherwise unknown, and open (§8; reading: Tom's
-"dynamic choice", said of how capacity is laid between the near and far fields, taken for the median). [D6, D7, S7, S13,
-§4]
+stage's tangent x about the focus, §3; in s the law is largest at s = 0, the seam; home taken as the focus), so putting
+most of the K capacity near where the embedded read is located is zooming the near field. Tom says a smaller median
+gives more of the read capacity to the near field and serves as a zoom (Tom's word); whether a smaller median puts more
+of its places close depends on where "close" is counted from, and §3 (the places) works this out; which "close" is, is
+open (§8) [F2, §4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom approved this
+reading. Reading: the near field is a region of fixed size about the discrete thing, its immediate environment, and the
+far field the rest; where it sits is open, §8.) How the median is chosen is otherwise unknown, and open (§8; reading:
+Tom's "dynamic choice", said of how capacity is laid between the near and far fields, taken for the median). [D6, D7,
+S7, S13, §4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -97,10 +99,11 @@ thing. [S13, D13]
 
 What follows in this section is mathematics from §1 and §2 [F1–F3, with F4 and F5 where it points to §4 and §5]; in
 §4–§6 a paragraph cites an F for any part of it that is derived, and the rest of it is definitions and statements drawn
-from Tom's words (some, like §5's stage and play, stated and not derived). The mathematics is Claude's derivation, with
-the classical piece named where there is one. The law is classical; the ergodicity behind the weight is classical, and
-the uniqueness from it a standard step taken here (§6 [F7]); the stage's tangent identity is exact and also checked
-numerically, the page's run of boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
+from Tom's words and reports of the page's code (some, like §5's stage and play, stated and not derived). The
+mathematics is Claude's derivation, with the classical piece named where there is one. The law is classical; the
+ergodicity behind the weight is classical, and the uniqueness from it a standard step taken here (§6 [F7]); the stage's
+tangent identity is exact and also checked numerically, the page's run of boxes where §5 reports it, and the gaps by
+`runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
@@ -112,13 +115,13 @@ size; how that stands to a median needing a known start, end and size is open (�
 with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone do not
 fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
 premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median falls in the
-paper's coordinates, a description from outside (reading: to the read, γ is how widely it lays its K about home, not a
-place in the relation space); so choosing the thumb places the reader's median there (that the thumb and the median are
-one idea is taken as given from D6; that the law's median is at s = γ follows under the premise). The stage below rests
-on the even turn (reading: at thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it
-cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the law's median only at γ = 1, where it falls on
-the relation space's. Here s and γ are the paper's coordinates on the relation space, not anything the read knows. [F1,
-D5, D6, S6, D14]
+paper's coordinates, a description from outside (reading: to the read, γ is not a place in the relation space; in the
+read's own coordinate, x about home, the density has no γ in it, so what γ is to the read is open, §8); so choosing the
+thumb places the reader's median there (that the thumb and the median are one idea is taken as given from D6; that the
+law's median is at s = γ follows under the premise). The stage below rests on the even turn (reading: at thumb 1).
+Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b
+takes thumb γ to 1/γ, and fixes the law's median only at γ = 1, where it falls on the relation space's. Here s and γ are
+the paper's coordinates on the relation space, not anything the read knows. [F1, D5, D6, S6, D14]
 
 **The places.** Given K and the reader's median, K places holding equal shares (a premise; the stage below lays such
 places) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the reader's median is chosen. This is K
@@ -299,9 +302,13 @@ questions about the relation space, not the embedded read's: it adds none, and i
   proportion to it it does not, in a band of fixed size it does; the read knows only where it stands, and Tom's words
   weigh against a fixed place in the relation space.
 - Over its own K, counted 1 to K, the reader's median is the middle of its places (reading; for even K an edge between
-  two, the split itself open, above). Answered by Tom: what is small or large is how much of the K capacity is put near
-  home, where the density is at its maximum in the read's own coordinate (§2); the read is only concerned how to lay its
-  K (reading: γ, to the read, how widely it lays it, not a place).
+  two, the split itself open, above). In part answered by Tom: the read is only concerned how to lay its K; reading:
+  what is small or large is how much of the K capacity is put near home, where the density is at its maximum in the
+  read's own coordinate (§2). Open: in that coordinate the density has no γ, so a small or large median needs a scale
+  outside the read; whether it is the scale between the read's places and the paint (on the toolbar P), Claude's
+  reading.
+- The density's maximum at home holds in the read's own coordinate, x about the focus; in s the law is largest at s = 0,
+  the seam, and at the focus, s = 1, is half that; how this stands to where home is.
 - How the law's median stands to the relation space's, beyond falling at one point.
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
