@@ -14,7 +14,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 
 - **D1. Relation space.** Two relations, and the set of all the ways the two can stand relative to each other, from all
   of one and none of the other to the inverse (T24). A way is written as a pair (a, b), a, b ≥ 0, not both 0, taken up
-  to a common factor: from (1, 0) to (0, 1) (reading: homogeneous coordinates, which T27 calls classical).
+  to a common factor: from (1, 0) to (0, 1) (reading: homogeneous coordinates, classical; a, b ≥ 0 from T24's range, all
+  of one to all of the other).
 - **D2. a and b.** The pair saying how much of the one relation and how much of the other (T26). a and b carry no scale
   (T4).
 - **D3. A and B.** The relations' scales (T26). They are written in capitals because A/B = 1 (T28).
@@ -23,7 +24,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D6. The median.** A position in the relation space, created by the write's choice of a thumb; the thumb and the
   median are the same idea (T32). Written γ: the way (1, γ).
 - **D7. Near field and far field.** The two sides of the median (T39).
-- **D8. K.** The count of places the read has; it follows from the median (T33). (Reading: Tom's "k" is K.)
+- **D8. K.** What follows from the median (T33). (Reading: Tom's "k" is K, the count of the read's places, as in F3.)
 - **D9. The error dial.** The write's second dial: the error at which the write would break down (T33).
 - **D10. The stage.** What the toolbar lays out (T43): K places, place k at the turn kπ/K from the focus, laid on a line
   by its tangent (`fisheye-dial.html`, as draw's toolbars lay them).
@@ -44,44 +45,51 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   being the assumption that they are known (T10, T14).
 - **S5. The two reads.** The outside read is the Gaussian mean, the inside read the Cauchy median; both assume A = B, to
   get the unit circle (T29). A = B gives the unit circle and geometry (T14).
-- **S6. Inside.** Inside, A and B exist but are neither known nor knowable, and are not considered: there are only a and
-  b (T13). One stands on a particular (a, b) with no idea which (T23). The read from inside has a single vantage, and
-  that brings the Cauchy mechanism (T21).
-- **S7. The median.** The median is not forced, but it is needed for K and is absolutely required (T32). Half the read's
-  capacity lies before it and half after (T16). The preferred position is the unique one where a = b (T15, T16). The
-  write sets the median, and so defines the near field and the far field for the read (T39).
-- **S8. K and the error dial.** With a median, K follows (T33). The fisheye distortion factors into the error dial
-  (T34). Breaking down means K is not laid seamlessly over the read's horizon (T35); the write does not break down, it
-  has gaps, and in them may write nonsense (T37). On the toolbar, at about 30 buttons the fisheye distortion is not
+- **S6. Inside.** A and B are not in the single vantage's vocabulary, only a and b; they still exist, in the background,
+  neither known nor knowable to a single vantage, and are not considered (T13; reading: T13's "shv" is the single
+  vantage). From inside, one stands on a particular (a, b) with no idea which (T23). If the read is from inside and A =
+  B is assumed, even though neither A nor B is known, the read has a single vantage, and that brings the Cauchy
+  mechanism (T21).
+- **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
+  somehow (T32). Half the read's capacity lies before it and half after (T16). The preferred position is the unique one
+  where a = b (T16); T15 has it when A = B is not assigned (§4). The write sets the median, and so defines the near
+  field and the far field for the read (T39).
+- **S8. K and the error dial.** With a median, K follows (T33). The fisheye distortion factors in somehow (T34).
+  Breaking down means K is not laid seamlessly over the read's horizon (T35); the write does not break down, it has
+  gaps, and in them may write nonsense (T37). On the toolbar, at about 30 buttons the fisheye distortion is not
   noticeable (T36); the toolbar could be used to derive K (T41).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and the stage connects the start and end of
   any play. The play is continuous, so its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
   circle: that is the interlock (T44). The K buttons are reused, being discrete, and loop around continuously to capture
-  the complete system (T47). The paint does not move with the buttons; it is locked in place (T45). The paint changes
-  when the buttons are moved (T44). Each part of the continuous paint is given a button, but not literally, because K is
-  discrete (T46).
+  the complete system (T47). The paint does not move with the buttons; it is locked in place (T45). Asked whether each
+  button's paint should travel with the button, Tom said yes (T45). (Reading, F6: the paint is fixed along the line, and
+  each button holds its stretch until it comes round.) The paint changes when the buttons are moved (T44). Each part of
+  the continuous paint is given a button, but not literally, because K is discrete (T46).
 
 ## 3. What follows
 
 Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling.
 
-- **F1. The Cauchy** (S6, S7). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform. Then s = b/a has
-  density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ the density
-  is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6). The median needs no
-  division: s = 1 is where a = b, found by order. Swapping a and b takes thumb γ to 1/γ; it fixes the median only at γ =
-  1.
-- **F2. The two reads from one fact** (S5). Two independent Gaussian amounts with the same spread, A = B: their mean is
-  0, and their ratio is exactly Cauchy, unsigned median 1 (classical). With unequal spreads the ratio is Cauchy with
-  scale B/A; that B/A is the amounts', never the pair's. The points (A cos θ, B sin θ) form a circle when A = B and an
-  ellipse when A ≠ B (S2).
-- **F3. K from the median** (S7, S8). K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be
-  placed only once the median is chosen. K/2 lie in each field for even K. With the thumb at 1 a place at s is about
-  (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at the median, π/K.
+- **F1. The Cauchy** (S6, S7; an assumption, §4). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, and assume θ
+  uniform: no S says which measure, and uniform in s or in a would give another law. F3 and F4 rest on the same
+  assumption. Then s = b/a has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical).
+  With the thumb γ the density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median
+  (D6). The median needs no division: s = 1 is where a = b, found by order. Swapping a and b takes thumb γ to 1/γ; it
+  fixes the median only at γ = 1.
+- **F2. The two reads from one fact** (S5). Two independent Gaussian amounts, centred at 0, with the same spread, A = B:
+  their mean is 0, and their ratio is exactly Cauchy, unsigned median 1 (classical). With unequal spreads the ratio is
+  Cauchy with scale B/A; that B/A is the amounts', never the pair's, which carries no scale (D2). The points (A cos θ, B
+  sin θ) form a circle when A = B and an ellipse when A ≠ B (S2).
+- **F3. The places need the median** (S7, S8). K is given; the median places it. K places holding equal shares have
+  edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen. K/2 lie in each field for even
+  K. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its
+  width over s is least at the median, π/K.
 - **F4. The stage is the Cauchy** (D10). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the slope to
-  tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So the stage's K places on a
-  half turn are F3's K places, its focus tan φ = 0 is the median a = b, and per unit of the line there are (K/π)/(1 +
-  x²) places, x the tangent: the Cauchy density, K times.
+  tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So, with the thumb at 1, the
+  stage's places hold equal shares of F3's law and its focus tan φ = 0 is the median a = b; for even K the stage's turns
+  kπ/K are F3's edges, for odd K their middles; with the thumb γ, s/γ stands for s. Per unit of the line there are
+  (K/π)/(1 + x²) places, x the tangent: the Cauchy density, K times.
 - **F5. The toolbar's gaps** (S8). Buttons of one flat size b touch at the focus, P = b/tan(π/K). The place at x spans
   about b(1 + x²), so its gap is about b·x²; over a bar of length S the total space between the buttons is G ≈
   π²S³/(12b²K²), so K ≈ (π/b)·√(S³/(12G)); in buttons, n = S/b and g = G/b, K ≈ π·√(n³/(12g)). Only equal flat cells
@@ -89,8 +97,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   896, b = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8. Exact mathematics
   on a made-up layout, never evidence about the world.
 - **F6. The interlock** (S10). The paint is a function p of u, the turn counted along a line with no end, in buttons: p
-  does not depend on the focus F, so it is locked in place. The buttons are ℤ/K, the line taken K at a time round a
-  circle: ℝ → ℝ/Kℤ, continuous, and its places ℤ/K, discrete. Button k holds the stretch [m − ½, m + ½] of the line, m
+  does not depend on the focus F, so it is locked in place. The buttons are ℤ/Kℤ, the line taken K at a time round a
+  circle: ℝ → ℝ/Kℤ, continuous, and its places ℤ/Kℤ, discrete. Button k holds the stretch [m − ½, m + ½] of the line, m
   the one of k, k ± K, k ± 2K … within half a turn of F: m = k + K·round((F − k)/K). As F moves past k ± K/2, m steps by
   K and button k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the K buttons
   hold K stretches, one run of the line about F; as F goes on, every point of the line is held in turn, by exactly one
@@ -98,10 +106,13 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   the line is not a count: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: a
   turn of 3 carries the stretches with the buttons, a turn of K gives the same places new paint.
 - **F7. The join** (S9). The stage is a circle, ℝ/Kℤ: it has no end, so it connects the start and end of any play
-  rotated through it. A continuous play marks no start, so the join is where the stage puts it, not found in the play.
+  rotated through it. A continuous play marks no start, so nothing in the play says where the join is; on the stage it
+  is the horizon, half a turn from the focus.
 
 ## 4. Open
 
+- Whether the Cauchy mechanism (T21) is an even turn: F1, F3 and F4 assume the turn uniform; uniform in the slope or in
+  a would give another law.
 - What the read, the write, capacity, the Cauchy mechanism, anchored, home and the horizon are beyond what §1 and §2 say
   (T18).
 - What the error dial measures now that the write has gaps rather than breaking down (T33, T37): whether it is how much
@@ -223,4 +234,3 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   continuously to capture the complete system." (Answering Claude's question, after a cold read, whether T45 meant the
   paint fixed in place or fixed to each button.) Then, of item 9's sentence, Claude's reading, the page's reused buttons
   and the cold read's fixes, offered by Claude: "yes".
-
