@@ -29,13 +29,14 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; }
 button { font: 500 14px var(--body); color: var(--fg); background: var(--chip); border: 1px solid var(--hair); border-radius: 9px; height: 36px; padding: 0 14px; cursor: pointer; }
 button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
 .range:focus-visible, button:focus-visible, canvas:focus-visible { outline: 2px solid var(--at); outline-offset: 2px; }
-.figs { display: grid; grid-template-columns: 1.62fr 1fr; gap: 14px; align-items: start; }
-.side { display: grid; gap: 14px; }
+.figs { display: grid; grid-template-columns: 1.62fr 1fr; gap: 14px; align-items: stretch; }
+.wide { grid-column: 1 / -1; }
+.ks { align-self: center; }
 .figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; overflow: hidden; }
 canvas { display: block; width: 100%; }
-#table { aspect-ratio: 1; touch-action: none; cursor: crosshair; }
-#near { aspect-ratio: 1; }
-#time { aspect-ratio: 10 / 5.6; }
+#table { aspect-ratio: 252 / 158; touch-action: none; cursor: crosshair; }
+#near { aspect-ratio: 252 / 158; }
+#time { height: 100%; min-height: 190px; }
 @media (max-width: 760px) { body { padding-top: 14px; } main { gap: 12px; } h1 { font-size: 24px; } .figs { grid-template-columns: 1fr; } .range { width: 100%; } .ctl { flex: 1 1 140px; } }
 </style>
 </head>
@@ -43,18 +44,17 @@ canvas { display: block; width: 100%; }
 <main>
   <h1>The big table</h1>
   <div class="controls">
-    <div class="ctl"><span id="lk">Places, K <b id="kv"></b></span><input class="range" id="K" type="range" min="5" max="22" step="1" aria-labelledby="lk"></div>
-    <div class="ctl"><span id="lt">Thumb <b id="tv"></b></span><input class="range" id="P" type="range" min="-2" max="12" step="1" aria-labelledby="lt"></div>
+    <div class="ctl"><span id="lf">Fisheye <b id="fv"></b></span><input class="range" id="F" type="range" min="2" max="98" step="1" aria-labelledby="lf"></div>
+    <div class="ctl"><span id="lb">Box <b id="bv"></b></span><input class="range" id="B" type="range" min="-12" max="1" step="1" aria-labelledby="lb"></div>
+    <div class="ctl ks"><span>K across <b id="kx"></b></span><span>K down <b id="ky"></b></span></div>
     <button id="look">Look now</button>
     <button id="again" aria-pressed="true">Keep looking</button>
     <button id="go" aria-pressed="false">Pause</button>
   </div>
   <div class="figs">
-    <div class="figure"><canvas id="table" tabindex="0" role="img" aria-label="A table of ten thousand balls, all of them moving. Blue where the last look, run on by itself, still has a ball where it is; orange where it does not. The lines are the look's places, narrow at the focus and wider going out. Press or drag to move the focus, or use the arrow keys."></canvas></div>
-    <div class="side">
-      <div class="figure"><canvas id="near" role="img" aria-label="The table close up about the focus: the balls as rings, and the look's own balls as discs, blue where they still agree and orange where they do not."></canvas></div>
-      <div class="figure"><canvas id="time" role="img" aria-label="How many of the balls next to the focus each look still has right as time goes on, the present look in blue and the ones before it in grey, with a line at half."></canvas></div>
-    </div>
+    <div class="figure wide"><canvas id="table" tabindex="0" role="img" aria-label="A table of ten thousand balls, all of them moving, with a bar of boxes across the top and a bar down the side. Blue where the last look, run on by itself, still has a ball where it is; orange where it does not. The boxes touch at the focus and stand farther apart going out. Drag a bar to move the focus across or down, press the table to move it both ways, or use the arrow keys."></canvas></div>
+    <div class="figure"><canvas id="near" role="img" aria-label="The table close up about the focus, with its two bars and the boxes they lay: the balls as rings, and the look's own balls as discs, blue where they still agree and orange where they do not."></canvas></div>
+    <div class="figure"><canvas id="time" role="img" aria-label="How many of the balls close up each look still has right as time goes on, the present look in blue and the ones before it in grey, with a line at half."></canvas></div>
   </div>
 </main>
 <script>
@@ -62,18 +62,21 @@ canvas { display: block; width: 100%; }
   'use strict';
   // THE BIG TABLE (31 Dec 2026, Tom: "let's say we just have a large pool table, with say 10000 balls. but you can only see a part of the large pool table. at at time."; "see the games
   //   toolbar for how to do it."; "the entire point is to use cauchy."; asked whether to build this page: "yes").  VPT run 2 (plans/vpt-plan.md, runs/vpt/toolbar.cpp) played live.
-  // THE TABLE runs on in full, by itself: 10,000 discs of width 1, frictionless and losing nothing, on a table 198 across; nothing the look does touches it.
-  // THE LOOK is the toolbar's (the note's F3, F4): K places share a half turn, across and down alike, place k at P*tan(k*pi/K) from the focus, P the thumb, so half the places lie within a thumb of
-  //   the focus.  A ball is kept at its place's middle, one past the last place's inner edge at that edge, and each part of its velocity in K places from -3 to 3.  The look is then run on by the same laws.
-  // Blue: the look still has that ball to within half a ball.  The curve: of the balls now in the ten-wide square about the focus, how many it has.
+  // THE TABLE runs on in full, by itself: 10,000 discs of width 1, frictionless and losing nothing, on a table 252 by 156; nothing the look does touches it.
+  // TWO BARS, A K FOR EACH (the same day, Tom: "there would be a vertical k and a horizontal k, not just one box.  see recent demos for how this works."), as fisheye-dial.html: a bar across and a bar
+  //   down, each laid by tangents, place k at P*tan(k*pi/K) from the focus, P = b/tan(pi/K), so the boxes touch at the focus and stand apart going out.  The dials are the box, b, one size both ways, and the
+  //   fisheye, the space between the boxes on a bar; here a share of the bar, one number for both.  K across and K down follow, each from its own bar's length, and so does each bar's thumb, P.  The boxes on the table are the array the two bars lay.
+  // THE LOOK: each part of the table is given its nearest box, across by the one bar and down by the other, and a ball is kept at that box's middle.  Its speed across is kept in K-across places and its
+  //   speed down in K-down ones, by tangents too, about rest, the thumb the balls' own usual speed.  The look is then run on by the same laws.  Until Tom's word the page had one K for both, and flat places for the speeds.
+  // Blue: the look still has that ball to within half a ball.  The curve: of the balls close up now, how many it has.
   // Balls kept nearer than touching pass through each other until they are apart.  A demonstration, made for it, never evidence.
   var $ = function (id) { return document.getElementById(id); }, q = new URLSearchParams(location.search);
-  var N = 10000, L = 198, CS = 1.5, G = L / CS + 2, col = {};
+  var N = 10000, LX = 252, LY = 156, CS = 1.5, GX = LX / CS + 2, G = LY / CS + 2, HX = 12, HY = HX * LY / LX, col = {};   // cells run G to a column, GX columns; close up is HX, HY to a side
   function rng(a) { return function () { a = (a + 0x6D2B79F5) | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
   // an event-driven table: each ball flies straight until it meets another, a cushion, or the edge of its cell
   function Sim(x, y, u, v) {
-    var t = new Float64Array(N), n = new Uint32Array(N), c = new Int32Array(N), head = new Int32Array(G * G).fill(-1), nx = new Int32Array(N), pv = new Int32Array(N), now = 0;
+    var t = new Float64Array(N), n = new Uint32Array(N), c = new Int32Array(N), head = new Int32Array(GX * G).fill(-1), nx = new Int32Array(N), pv = new Int32Array(N), now = 0;
     var cap = 1 << 16, ht = new Float64Array(cap), hi = new Int32Array(cap), hj = new Int32Array(cap), hn = new Uint32Array(cap), hm = new Uint32Array(cap), size = 0;
     function grow() { cap *= 2; var g = function (A, o) { var r = new A(cap); r.set(o); return r; }; ht = g(Float64Array, ht); hi = g(Int32Array, hi); hj = g(Int32Array, hj); hn = g(Uint32Array, hn); hm = g(Uint32Array, hm); }
     function put(k, a) { ht[k] = ht[a]; hi[k] = hi[a]; hj[k] = hj[a]; hn[k] = hn[a]; hm[k] = hm[a]; }
@@ -87,7 +90,7 @@ canvas { display: block; width: 100%; }
       while ((d = 2 * k + 1) < last) { if (d + 1 < last && ht[d + 1] < ht[d]) d++; if (ht[d] >= T) break; put(k, d); k = d; }
       put(k, last);
     }
-    function cell(i) { var a = Math.floor(x[i] / CS) + 1, b = Math.floor(y[i] / CS) + 1; a = a < 1 ? 1 : a > G - 2 ? G - 2 : a; b = b < 1 ? 1 : b > G - 2 ? G - 2 : b; return a * G + b; }
+    function cell(i) { var a = Math.floor(x[i] / CS) + 1, b = Math.floor(y[i] / CS) + 1; a = a < 1 ? 1 : a > GX - 2 ? GX - 2 : a; b = b < 1 ? 1 : b > G - 2 ? G - 2 : b; return a * G + b; }
     function enter(i, k) { c[i] = k; pv[i] = -1; nx[i] = head[k]; if (head[k] >= 0) pv[head[k]] = i; head[k] = i; }
     function leave(i) { if (pv[i] >= 0) nx[pv[i]] = nx[i]; else head[c[i]] = nx[i]; if (nx[i] >= 0) pv[nx[i]] = pv[i]; }
     function sync(i) { var d = now - t[i]; x[i] += u[i] * d; y[i] += v[i] * d; t[i] = now; }
@@ -96,8 +99,8 @@ canvas { display: block; width: 100%; }
       var A = Math.floor(c[i] / G), C = c[i] % G, X0 = (A - 1) * CS, Y0 = (C - 1) * CS, te = 1e9, U = u[i], V = v[i], px = x[i], py = y[i], kind = -1, w;
       if (U) { w = ((U > 0 ? X0 + CS : X0) - px) / U; if (w < te) te = w; } if (V) { w = ((V > 0 ? Y0 + CS : Y0) - py) / V; if (w < te) te = w; }
       te = Math.max(te, 0) + 1e-9;
-      if (A <= 1 || A >= G - 2) { w = U > 0 ? (L - 0.5 - px) / U : U < 0 ? (0.5 - px) / U : 1e9; if (w <= te) { te = Math.max(w, 0); kind = -2; } }
-      if (C <= 1 || C >= G - 2) { w = V > 0 ? (L - 0.5 - py) / V : V < 0 ? (0.5 - py) / V : 1e9; if (w <= te) { te = Math.max(w, 0); kind = -3; } }
+      if (A <= 1 || A >= GX - 2) { w = U > 0 ? (LX - 0.5 - px) / U : U < 0 ? (0.5 - px) / U : 1e9; if (w <= te) { te = Math.max(w, 0); kind = -2; } }
+      if (C <= 1 || C >= G - 2) { w = V > 0 ? (LY - 0.5 - py) / V : V < 0 ? (0.5 - py) / V : 1e9; if (w <= te) { te = Math.max(w, 0); kind = -3; } }
       push(now + te, i, kind, n[i], 0);
       for (var a = -G; a <= G; a += G) for (var b = -1; b <= 1; b++) for (var j = head[c[i] + a + b]; j >= 0; j = nx[j]) {
         if (j === i || (half && j < i)) continue;
@@ -128,87 +131,105 @@ canvas { display: block; width: 100%; }
 
   // the table, from rows to mixed
   var full = (function () {
-    var r = rng(+q.get('seed') || 1), x = new Float64Array(N), y = new Float64Array(N), u = new Float64Array(N), v = new Float64Array(N), g = (L - 1) / 99, E = 0, i, a, b, k, f;
-    for (i = 0; i < N; i++) { do { a = 2 * r() - 1; b = 2 * r() - 1; k = a * a + b * b; } while (k >= 1 || k === 0); f = Math.sqrt(-Math.log(k) / k); u[i] = a * f; v[i] = b * f; x[i] = 0.5 + (i % 100) * g; y[i] = 0.5 + Math.floor(i / 100) * g; E += u[i] * u[i] + v[i] * v[i]; }
+    var r = rng(+q.get('seed') || 1), x = new Float64Array(N), y = new Float64Array(N), u = new Float64Array(N), v = new Float64Array(N), E = 0, i, a, b, k, f;
+    for (i = 0; i < N; i++) { do { a = 2 * r() - 1; b = 2 * r() - 1; k = a * a + b * b; } while (k >= 1 || k === 0); f = Math.sqrt(-Math.log(k) / k); u[i] = a * f; v[i] = b * f; x[i] = 0.5 + (i % 126) * (LX - 1) / 125; y[i] = 0.5 + Math.floor(i / 126) * (LY - 1) / 79; E += u[i] * u[i] + v[i] * v[i]; }
     E = Math.sqrt(E / N); for (i = 0; i < N; i++) { u[i] /= E; v[i] /= E; }
     var s = new Sim(x, y, u, v); s.run(15); s.all(); return s;
   })();
 
   var num = function (k, d, lo, hi) { var z = q.has(k) ? +q.get(k) : d; return isFinite(z) ? Math.max(lo, Math.min(hi, z)) : d; };
-  var st = { lk: Math.round(num('k', 12, 5, 22)), lp: Math.round(num('thumb', 4, -2, 12)), fx: 99, fy: 99, go: q.get('go') !== '0', again: q.get('again') !== '0' };   // k as doublings; the thumb by half doublings, 2^(lp/2)
-  var held = null, t0 = 0, curve = [], past = [], told = new Uint8Array(N), share = 1;
-  function K() { return Math.pow(2, st.lk); }
-  function P() { return Math.pow(2, st.lp / 2); }
+  var st = { f: Math.round(num('fisheye', 90, 2, 98)), lb: Math.round(num('box', -6, -12, 1)), fx: LX / 2, fy: LY / 2, go: q.get('go') !== '0', again: q.get('again') !== '0' };   // the fisheye in hundredths of a bar; the box by doublings of a ball
+  var held = null, t0 = 0, curve = [], past = [], told = new Uint8Array(N), share = 1, bx, by;
+  // one bar: its length, a box, and the share of it that is space.  With many boxes the boxes cover 2P*atan(S/2P) of a bar S long (runs/fdk), so the share gives P, and K is the least count that lays it.
+  function bar(S, b, f) {
+    var lo = 1e-6 * S, hi = 1e6 * S; for (var i = 0; i < 90; i++) { var m = Math.sqrt(lo * hi); if (2 * m * Math.atan(S / 2 / m) < (1 - f) * S) lo = m; else hi = m; }
+    var K = Math.max(3, Math.ceil(Math.PI / Math.atan(b / hi))); return { K: K, P: b / Math.tan(Math.PI / K), b: b, S: S };
+  }
+  function bars() { var b = Math.pow(2, st.lb), f = st.f / 100; bx = bar(LX, b, f); by = bar(LY, b, f); }
+  function keep(d, k, p) { var m = Math.round(Math.atan(d / p) * k / Math.PI); return Math.abs(m) >= k / 2 - 0.25 ? (d < 0 ? -1 : 1) * p * Math.tan((k / 2 - 0.5) * Math.PI / k) : p * Math.tan(m * Math.PI / k); }   // the middle of the box d is nearest to by the turn; past the last box's inner edge, that edge
   function look() {
     if (curve.length > 3) { past.push(curve); if (past.length > 8) past.shift(); }
-    full.all(); var k = K(), p = P(), top = p * Math.tan((k / 2 - 0.5) * Math.PI / k), s = 6 / k;
-    var place = function (z, f) { var d = z - f, m = Math.round(Math.atan(d / p) * k / Math.PI); d = Math.abs(m) >= k / 2 - 0.25 ? (d < 0 ? -top : top) : p * Math.tan(m * Math.PI / k); return Math.min(L - 0.5, Math.max(0.5, d + f)); };
-    var part = function (w) { return (Math.floor(w / s) + 0.5) * s; };
+    bars(); full.all(); var inside = function (z, S) { return Math.min(S - 0.5, Math.max(0.5, z)); };
     var x = new Float64Array(N), y = new Float64Array(N), u = new Float64Array(N), v = new Float64Array(N);
-    for (var i = 0; i < N; i++) { x[i] = place(full.x[i], st.fx); y[i] = place(full.y[i], st.fy); u[i] = part(full.u[i]); v[i] = part(full.v[i]); }
+    for (var i = 0; i < N; i++) { x[i] = inside(st.fx + keep(full.x[i] - st.fx, bx.K, bx.P), LX); y[i] = inside(st.fy + keep(full.y[i] - st.fy, by.K, by.P), LY); u[i] = keep(full.u[i], bx.K, 1); v[i] = keep(full.v[i], by.K, 1); }
     held = new Sim(x, y, u, v); t0 = full.now(); curve = []; compare();
   }
   function compare() {
     full.all(); held.all(); var ok = 0, a = 0;
     for (var i = 0; i < N; i++) {
       var X = full.x[i], Y = full.y[i], dx = held.x[i] - X, dy = held.y[i] - Y; told[i] = dx * dx + dy * dy < 0.25 ? 1 : 0;
-      if (Math.abs(X - st.fx) < 5 && Math.abs(Y - st.fy) < 5) { a++; ok += told[i]; }
+      if (Math.abs(X - st.fx) < HX && Math.abs(Y - st.fy) < HY) { a++; ok += told[i]; }
     }
     share = a ? ok / a : 0; curve.push([held.now(), share]);
   }
   function step(d) { var T = full.now() + d; full.run(T); held.run(T - t0); compare(); if (st.again && share < 0.5) look(); }
 
   function ctx(id) { var c = $(id), r = c.getBoundingClientRect(), d = Math.min(3, window.devicePixelRatio || 1), w = Math.round(r.width * d), h = Math.round(r.height * d); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; } var g = c.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, r.width, r.height); return { g: g, w: r.width, h: r.height }; }
-  function colours() { var cs = getComputedStyle(document.documentElement); ['panel', 'fg', 'muted', 'hair', 'edge', 'at', 'lost'].forEach(function (k) { col[k] = cs.getPropertyValue('--' + k).trim(); }); }
-  // the edges of the places, wherever two of them stand far enough apart to be drawn (4 px); nearer in they are finer than the screen
-  function places(g, f, z, o, w) {
-    var k = K(), p = P(), a, x, sides = [-1, 1];
-    var m0 = Math.max(0, Math.floor(k / Math.PI * Math.atan(Math.sqrt(Math.max(0, (4 / z) * k / Math.PI * p - p * p)) / p) - 1));
-    g.beginPath();
-    sides.forEach(function (sg) { for (a = m0; a <= k / 2 - 1; a++) { x = (f + sg * p * Math.tan((a + 0.5) * Math.PI / k) - o) * z; if (x < 0 || x > w) break; g.moveTo(x, 0); g.lineTo(x, w); } });
-    g.stroke();
+  function colours() { var cs = getComputedStyle(document.documentElement); ['panel', 'fg', 'muted', 'hair', 'chip', 'edge', 'at', 'lost'].forEach(function (k) { col[k] = cs.getPropertyValue('--' + k).trim(); }); }
+  // the first box out from the focus whose next stands at least px pixels off it; nearer in they are closer than that
+  function first(q, z, px) { var r = px / z * q.K / Math.PI / q.P - 1; return r <= 0 ? 0 : Math.ceil(q.K / Math.PI * Math.atan(Math.sqrt(r))); }
+  function each(q, f, o, z, w, m0, off, fn) { [-1, 1].forEach(function (sg) { for (var m = m0; m + off < q.K / 2; m++) { if (sg < 0 && !m && !off) continue; var x = (f + sg * q.P * Math.tan((m + off) * Math.PI / q.K) - o) * z; if (sg < 0 ? x < -q.b * z : x > w + q.b * z) break; fn(x); } }); }
+  // one bar of boxes, along g's x: where they stand closer than can be drawn apart they run together, and the gaps open going out
+  function strip(g, q, f, o, z, w, t) {
+    var m0 = first(q, z, 3), h = Math.max(1.6, q.b * z);
+    g.save(); g.beginPath(); g.rect(0, 0, w, t); g.clip(); g.fillStyle = col.edge; g.beginPath();
+    if (m0) { var X = q.P * Math.tan(Math.min(m0 - 0.5, q.K / 2 - 0.5) * Math.PI / q.K) * z; g.rect((f - o) * z - X, 0, 2 * X, t); }
+    each(q, f, o, z, w, m0, 0, function (x) { g.rect(x - h / 2 + (q.b * z > 5 ? 0.5 : 0), 0, h - (q.b * z > 5 ? 1 : 0), t); }); g.fill();
+    g.fillStyle = col.at; h = Math.max(4, h); g.fillRect((f - o) * z - h / 2, 0, h, t); g.restore();
   }
-  function grid(g, z, ox, oy, w) {
-    g.lineWidth = 1; g.strokeStyle = col.hair; places(g, st.fx, z, ox, w);
-    g.save(); g.transform(0, 1, 1, 0, 0, 0); places(g, st.fy, z, oy, w); g.restore();
+  // a picture of the table from (ox, oy) at z pixels a ball: the two bars, the boxes they lay, and what is drawn on them
+  function scene(id, ox, oy, span, paint) {
+    var c = ctx(id), g = c.g, t = 12, m = t + 6, w = c.w - m, h = c.h - m, z = w / span;
+    g.save(); g.translate(m, 0); strip(g, bx, st.fx, ox, z, w, t); g.restore();
+    g.save(); g.transform(0, 1, 1, 0, 0, m); strip(g, by, st.fy, oy, z, h, t); g.restore();
+    g.save(); g.translate(m, m); g.beginPath(); g.rect(0, 0, w, h); g.clip();
+    if (bx.b * z >= 6) { var xs = [], b = bx.b * z; each(bx, st.fx, ox, z, w, 0, 0, function (x) { xs.push(x); }); g.fillStyle = col.chip; each(by, st.fy, oy, z, h, 0, 0, function (y) { xs.forEach(function (x) { g.fillRect(x - b / 2 + 0.5, y - b / 2 + 0.5, b - 1, b - 1); }); }); }
+    else { g.strokeStyle = col.hair; g.lineWidth = 1; g.beginPath(); each(bx, st.fx, ox, z, w, first(bx, z, 5), 0.5, function (x) { g.moveTo(x, 0); g.lineTo(x, h); }); each(by, st.fy, oy, z, h, first(by, z, 5), 0.5, function (y) { g.moveTo(0, y); g.lineTo(w, y); }); g.stroke(); }
+    paint(g, z, w, h); g.restore(); return { m: m, z: z };
   }
+  var geo = null;
   function draw() {
-    colours(); var c = ctx('table'), g = c.g, z = c.w / L, i, r = Math.max(0.5 * z, 0.9), T = Math.PI * 2;
-    grid(g, z, 0, 0, c.w);
-    for (var s = 0; s < 2; s++) { g.beginPath(); for (i = 0; i < N; i++) if (told[i] === s) { var x = full.x[i] * z, y = full.y[i] * z; g.moveTo(x + r, y); g.arc(x, y, r, 0, T); } g.fillStyle = s ? col.at : col.lost; g.fill(); }
-    g.strokeStyle = col.fg; g.lineWidth = 1.5; g.strokeRect((st.fx - 5) * z, (st.fy - 5) * z, 10 * z, 10 * z);
-    // close up, twenty across
-    c = ctx('near'); g = c.g; z = c.w / 20; var ox = st.fx - 10, oy = st.fy - 10; grid(g, z, ox, oy, c.w);
-    if (held) for (s = 0; s < 2; s++) { g.beginPath(); for (i = 0; i < N; i++) if (told[i] === s) { x = (held.x[i] - ox) * z; y = (held.y[i] - oy) * z; if (x < -z || y < -z || x > c.w + z || y > c.w + z) continue; g.moveTo(x + 0.44 * z, y); g.arc(x, y, 0.44 * z, 0, T); } g.fillStyle = s ? col.at : col.lost; g.globalAlpha = 0.75; g.fill(); g.globalAlpha = 1; }
-    g.beginPath(); for (i = 0; i < N; i++) { x = (full.x[i] - ox) * z; y = (full.y[i] - oy) * z; if (x < -z || y < -z || x > c.w + z || y > c.w + z) continue; g.moveTo(x + 0.5 * z, y); g.arc(x, y, 0.5 * z, 0, T); } g.strokeStyle = col.fg; g.lineWidth = 1.5; g.stroke();
-    g.strokeRect(5 * z, 5 * z, 10 * z, 10 * z);
-    // the share of the balls in the square that each look still has, against time
+    colours(); var i, T = Math.PI * 2, s, x, y;
+    geo = scene('table', 0, 0, LX, function (g, z) {
+      var r = Math.max(0.5 * z, 0.8);
+      for (s = 0; s < 2; s++) { g.beginPath(); for (i = 0; i < N; i++) if (told[i] === s) { x = full.x[i] * z; y = full.y[i] * z; g.moveTo(x + r, y); g.arc(x, y, r, 0, T); } g.fillStyle = s ? col.at : col.lost; g.fill(); }
+      g.strokeStyle = col.fg; g.lineWidth = 1; g.strokeRect((st.fx - HX) * z, (st.fy - HY) * z, 2 * HX * z, 2 * HY * z);
+    });
+    var ox = st.fx - HX, oy = st.fy - HY;
+    scene('near', ox, oy, 2 * HX, function (g, z, w, h) {
+      if (held) for (s = 0; s < 2; s++) { g.beginPath(); for (i = 0; i < N; i++) if (told[i] === s) { x = (held.x[i] - ox) * z; y = (held.y[i] - oy) * z; if (x < -z || y < -z || x > w + z || y > h + z) continue; g.moveTo(x + 0.44 * z, y); g.arc(x, y, 0.44 * z, 0, T); } g.fillStyle = s ? col.at : col.lost; g.globalAlpha = 0.75; g.fill(); g.globalAlpha = 1; }
+      g.beginPath(); for (i = 0; i < N; i++) { x = (full.x[i] - ox) * z; y = (full.y[i] - oy) * z; if (x < -z || y < -z || x > w + z || y > h + z) continue; g.moveTo(x + 0.5 * z, y); g.arc(x, y, 0.5 * z, 0, T); } g.strokeStyle = col.fg; g.lineWidth = 1.5; g.stroke();
+    });
+    var c, g;
+    // the share of the balls close up that each look still has, against time
     c = ctx('time'); g = c.g; var m = 14, W = c.w - 2 * m, H = c.h - 2 * m, far = 12; past.concat([curve]).forEach(function (l) { if (l.length) far = Math.max(far, l[l.length - 1][0]); });
     g.lineWidth = 1; g.strokeStyle = col.edge; g.beginPath(); g.moveTo(m, m + H); g.lineTo(m + W, m + H); g.stroke(); g.setLineDash([4, 4]); g.beginPath(); g.moveTo(m, m + H / 2); g.lineTo(m + W, m + H / 2); g.stroke(); g.setLineDash([]);
     past.concat([curve]).forEach(function (l, k) { var me = k === past.length; g.beginPath(); l.forEach(function (p, e) { var X = m + W * p[0] / far, Y = m + H * (1 - p[1]); if (e) g.lineTo(X, Y); else g.moveTo(X, Y); }); g.strokeStyle = me ? col.at : col.edge; g.lineWidth = me ? 2.5 : 1.5; g.stroke(); });
   }
   function says() {
-    $('K').value = st.lk; $('P').value = st.lp; $('kv').textContent = K().toLocaleString('en'); $('tv').textContent = +P().toFixed(1); $('K').setAttribute('aria-valuetext', K()); $('P').setAttribute('aria-valuetext', P().toFixed(1) + ' balls');
+    bars(); $('F').value = st.f; $('B').value = st.lb; $('fv').textContent = st.f + '%'; var b = st.lb < 0 ? '1/' + Math.pow(2, -st.lb) : '' + Math.pow(2, st.lb); $('bv').textContent = b;
+    $('F').setAttribute('aria-valuetext', st.f + '% of a bar is space'); $('B').setAttribute('aria-valuetext', b + ' of a ball'); $('kx').textContent = bx.K.toLocaleString('en'); $('ky').textContent = by.K.toLocaleString('en');
     $('go').textContent = st.go ? 'Pause' : 'Go'; $('again').setAttribute('aria-pressed', st.again);
   }
   var last = 0, want = false;
   function frame(T) { var d = Math.min(0.05, (T - last) / 1000); last = T; if (want) { want = false; look(); draw(); } if (st.go) { step(d); draw(); } requestAnimationFrame(frame); }
-  $('K').addEventListener('input', function () { st.lk = +this.value; says(); want = true; });
-  $('P').addEventListener('input', function () { st.lp = +this.value; says(); want = true; });
+  $('F').addEventListener('input', function () { st.f = +this.value; says(); want = true; });
+  $('B').addEventListener('input', function () { st.lb = +this.value; says(); want = true; });
   $('look').addEventListener('click', function () { want = true; });
   $('again').addEventListener('click', function () { st.again = !st.again; says(); });
   $('go').addEventListener('click', function () { st.go = !st.go; says(); });
-  var cv = $('table'), down = false;
-  function focus(x, y) { st.fx = Math.max(5, Math.min(L - 5, x)); st.fy = Math.max(5, Math.min(L - 5, y)); past = []; curve = []; want = true; }
-  function at(e) { var r = cv.getBoundingClientRect(); focus((e.clientX - r.left) * L / r.width, (e.clientY - r.top) * L / r.height); }
-  cv.addEventListener('pointerdown', function (e) { down = true; cv.setPointerCapture(e.pointerId); at(e); });
+  // a bar moves the focus along itself, dragged as the toolbars are; the table takes it to where it is pressed
+  var cv = $('table'), down = null;
+  function focus(x, y) { st.fx = Math.max(HX, Math.min(LX - HX, x)); st.fy = Math.max(HY, Math.min(LY - HY, y)); past = []; curve = []; want = true; }
+  function at(e) { var r = cv.getBoundingClientRect(), x = (e.clientX - r.left - geo.m) / geo.z, y = (e.clientY - r.top - geo.m) / geo.z; if (!down) down = { x: y < 0, y: x < 0 && y >= 0 }; focus(down.y ? st.fx : x, down.x ? st.fy : y); }
+  cv.addEventListener('pointerdown', function (e) { down = null; cv.setPointerCapture(e.pointerId); at(e); });
   cv.addEventListener('pointermove', function (e) { if (down) at(e); });
-  ['pointerup', 'pointercancel'].forEach(function (k) { cv.addEventListener(k, function () { down = false; }); });
+  ['pointerup', 'pointercancel'].forEach(function (k) { cv.addEventListener(k, function () { down = null; }); });
   cv.addEventListener('keydown', function (e) { var m = { ArrowLeft: [-5, 0], ArrowRight: [5, 0], ArrowUp: [0, -5], ArrowDown: [0, 5] }[e.key]; if (m) { e.preventDefault(); focus(st.fx + m[0], st.fy + m[1]); } });
   window.addEventListener('resize', draw);
   if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
   says(); look(); draw(); requestAnimationFrame(function (T) { last = T; requestAnimationFrame(frame); });
-  window.__bigTable = { state: st, look: look, step: step, draw: draw, says: says, share: function () { return share; }, full: full, curve: function () { return curve; } };
+  window.__bigTable = { state: st, look: look, step: step, draw: draw, says: says, share: function () { return share; }, full: full, curve: function () { return curve; }, bars: function () { return { across: bx, down: by }; } };
 })();
 </script>
 </body>
