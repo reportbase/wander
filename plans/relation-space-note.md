@@ -21,8 +21,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D3. A and B.** The relations' scales (T26). They are written in capitals because A/B = 1 (T28).
 - **D4. Outside and inside.** Outside is the scale, inside is the relation (T38).
 - **D5. The write and the read.** The outside is the write, the inside the read (T38).
-- **D6. The median.** A position in the relation space (T16), created by the choice of a thumb; the thumb and the median
-  are the same idea (T32); the write sets it (T39). (Notation: γ, the way (1, γ).)
+- **D6. The median.** A position relative to the location of the discrete thing, not the relation space (T60, T61),
+  created by the choice of a thumb; the thumb and the median are the same idea (T32); the write sets it (T39). (Reading:
+  so the thing need not know where it is (T59) to place it. Notation: γ, the way (1, γ).)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the two sides of the
   median.)
 - **D8. K.** What follows from the median (T33). (Reading: Tom's "k" is K, the count of the read's places.)
@@ -58,8 +59,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   the read is from inside and A = B is assumed, even though neither A nor B is known, the read has a single vantage, and
   that brings the Cauchy mechanism (T21).
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
-  somehow (T32). Half the read's capacity lies before it and half after (T16). The preferred position is the unique one
-  where a = b (T16). The write sets the median, and so defines the near field and the far field for the read (T39).
+  somehow (T32). Half the read's capacity lies before it and half after (T16). a = b is not preferred: the embedded
+  reader has no idea where it is located in the relation space (T59, T23). The write sets the median, and so defines the
+  near field and the far field for the read (T39).
 - **S8. K and the error dial.** With a median, K follows (T33). The fisheye distortion factors in somehow (T34). Where K
   is not laid seamlessly over the read's horizon (T35), the write has gaps, and maybe the write will write nonsense
   (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the
@@ -159,8 +161,7 @@ Illustration, not derived:
   meets it, or whether the two disagree.
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
-- To rethink (T57): what T15 and T19 were after, now that A = B holds by definition (T30) and is never assigned. They
-  are no longer cited above.
+
 - T16's "gravity can say how compared to b with out division": whether it means "we can say how a compares to b".
 - T7's cases, A known and B not, and neither known, in which all one has is a and b.
 - What the read with A ≠ B is a read of, there being no relation space (S2).
@@ -168,7 +169,8 @@ Illustration, not derived:
 - What the write writes in a gap, and whether "may write nonsense" (T37) is sometimes or always.
 - The kept rules in `docs/rules.md`: R1699 calls the near and far fields the read's and says never to read a statement
   about the paint off the stage; R1650 calls the median the read's. The note puts the median and its fields in the
-  write's hands (S7). Under the governing clause the note stands; Tom to say whether those rules give way.
+  write's hands (S7). Under the governing clause the note stands; Tom to say whether those rules give way. (Since T60
+  and T61 the median is relative to the discrete thing and set by the write; both can hold.)
 - Three members: whether the same holds for a, b and c.
 - The rewrite of the papers: what of the archived papers is compatible with this note.
 
@@ -308,3 +310,8 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   needing no assignment.)
 - **T58.** "Use the term median not nexus for now." Then, of S11: "Drop nexus completely". (S11 no longer names it; the
   word stays only in Tom's quoted words, T19 and T48.)
+- **T59.** "I don't think a = b is preferred because the embedded reader has no idea where it is located in the relation
+  space." (Asked whether a = b is preferred by its structure, or only when the write puts the median there.)
+- **T60.** "The median is relative to the read,  not the relation space."
+- **T61.** "The median is relative to the location of the discrete thing, not the relation space" Then, of D6, S7 and §4
+  as Claude offered them: "Yes".
