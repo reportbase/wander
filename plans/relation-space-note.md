@@ -58,63 +58,66 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S8. K and the error dial.** With a median, K follows (T33). The fisheye distortion factors in somehow (T34).
   Breaking down means K is not laid seamlessly over the read's horizon (T35); the write does not break down, it has
   gaps, and maybe the write will write nonsense (T37). On the toolbar, at about 30 buttons the fisheye distortion is not
-  noticeable (T36); the toolbar could be used to derive K (T41).
+  noticeable (T36); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and the stage connects the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
   circle: that is the interlock (T44). The K buttons are reused, being discrete, and loop around continuously to capture
   the complete system (T47). The paint does not move with the buttons; it is locked in place (T45). Asked whether each
-  button's paint should travel with the button, Tom said yes (T45). (Reading, F6: the paint is fixed along the line, and
+  button's paint should travel with the button, Tom said yes (T45). (Reading, F5: the paint is fixed along the line, and
   each button holds its stretch until it comes round.) The paint changes when the buttons are moved (T44). Each part of
   the continuous paint is given a button, but not literally, because K is discrete (T46).
 - **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn; it can be stated without an angle, as the
-  one weight the exchange (s → 1/s) and the doubling (a ratio composed with itself, s ⊕ s = 2s/(1 − s²)) leave
-  unchanged. The relation space's own, needing no premise, is the pair, the ends, the nexus and the exchange (T48, the
-  wording Tom said yes to; taken from the archived *Reads and Writes*, "What it rests on", F8).
+  one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s; the doubling a ratio
+  composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, F7.) The relation space's own, needing no
+  premise, is the pair, the ends, the nexus and the exchange (T48, the wording Tom said yes to; taken from the archived
+  *Reads and Writes*, "What it rests on"; the note's F7 gives the classical uniqueness).
 
 ## 3. What follows
 
 Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling.
 
 - **F1. The Cauchy** (S6, S7, S11). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
-  turn of S11; uniform in s or in a would give another law. F3 and F4 rest on the same premise. Then s = b/a has density
+  turn of S11; uniform in s or in a would give another law. F2 and F3 rest on the same premise. Then s = b/a has density
   2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ the density is
   2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6). Where a = b is found by
   order alone, with no division (on the reading of T16 that §4 leaves open); s = b/a itself is a quotient, only how the
   law is written. Swapping a and b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
-- **F3. The places need the median** (S7). K is given and the median places it; that K follows from the median (S8) is
+- **F2. The places need the median** (S7). K is given and the median places it; that K follows from the median (S8) is
   not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once
   the median is chosen. K/2 lie in each field for even K. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide:
   narrowest at s = 0, widest toward the horizon; its width over s is least at the median, π/K.
-- **F4. The stage is the Cauchy** (D10, F1). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the
+- **F3. The stage is the Cauchy** (D10, F1). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the
   slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So, with the thumb
-  at 1, the stage's places hold equal shares of F3's law and its focus tan φ = 0 is the median a = b; for even K the
-  stage's turns kπ/K are F3's edges, for odd K their middles; with the thumb γ, s/γ stands for s. Per unit of the
-  tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
-- **F5. The toolbar's gaps** (S8). Buttons of one flat size b touch at the focus, P = b/tan(π/K). The place at x spans
+  at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is the median a = b; for even K the
+  stage's turns kπ/K are F2's edges, for odd K their middles in turn (each place's median), not in slope; with the thumb
+  γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy
+  density, K times.
+- **F4. The toolbar's gaps** (S8). Buttons of one flat size b touch at the focus, P = b/tan(π/K). The place at x spans
   about b(1 + x²), so its gap is about b·x²; over a bar of length S the total space between the buttons is G ≈
   π²S³/(12b²K²), so K ≈ (π/b)·√(S³/(12G)); in buttons, n = S/b and g = G/b, K ≈ π·√(n³/(12g)). Only equal flat cells
   have gaps: places even in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S =
   896, b = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8. Exact mathematics
   on a made-up layout, never evidence about the world.
-- **F6. The interlock** (S10). The paint is a function p of u, a position along a line with no end, counted in buttons
+- **F5. The interlock** (S10). The paint is a function p of u, a position along a line with no end, counted in buttons
   (K buttons to the stage's half turn, π): p does not depend on the focus F, so it is locked in place. The buttons are
   ℤ/Kℤ, the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and its places ℤ/Kℤ, discrete. Button k holds
   the stretch [m − ½, m + ½) of the line, m the one of k, k ± K, k ± 2K … within K/2 buttons of F: m = k + K·round((F −
-  k)/K). As F moves past k ± K/2, m steps by K and button k takes a new stretch: the buttons are reused, and the paint
-  each holds changes. At any F the K buttons hold K stretches, one run of the line about F; as F goes on, every point of
-  the line is held in turn, by at most one button at a time: so, looping, the K buttons capture the whole paint; but a
-  button holds a stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec
-  2026), checked in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives
-  the same places new paint.
-- **F7. The seam** (S9, F6). With the line wrapped onto the circle as in F6, the stretch a button holds changes only at
+  k)/K), a tie at F − k = ±K/2 (the seam, F6) taken to the side ahead of F. As F moves past k ± K/2, m steps by K and
+  button k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the K buttons hold K
+  stretches, one run of the line about F; as F goes on, every point of the line is held in turn, by at most one button
+  at a time: so, looping, the K buttons capture the whole paint; but a button holds a stretch, not a part, because K is
+  discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: turning the bar by
+  3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint.
+- **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, the stretch a button holds changes only at
   F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves at one end and comes in at
   the other with the stretch K along. The circle has no end of its own, so the seam is the stage's, set by the focus,
   and not a mark in the play. That the stage connects the start and end of any play is S9 (T43), not derived here.
-- **F8. The weight's uniqueness** (S11). On the signed turn, the doubling is θ → 2θ, taken a half turn round; the
+- **F7. The weight's uniqueness** (S11). On the signed turn, the doubling is θ → 2θ, taken a half turn round; the
   doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0 alone. Among weights
-  with a density, only the even turn is unchanged by it (classical; Chin, Jung and Markowsky 2019); a weight with no
-  density, all of it at s = 0, is unchanged too, so the qualifier is needed. The archived paper says "needing no premise
+  with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019), so
+  with the exchange as well it is the one weight S11 names. Whether a weight with no density is unchanged by both is not
+  settled here; the archived paper says "the one smooth rational weight". The archived paper says "needing no premise
   about a weight" and "the weight is laid on them"; S11 keeps Tom's approved wording.
 
 Illustration, not derived:
@@ -135,9 +138,9 @@ Illustration, not derived:
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
 - What the error dial measures now that the write has gaps rather than breaking down (T33, T37): whether it is how much
-  paint one button may hold (F6), and in which measure (F3: width in the line, or width over s).
+  paint one button may hold (F5), and in which measure (F2: width in the line, or width over s).
 - What T36's "about 30 buttons" counts: draw's toolbar code calls the buttons in view K and all of them n; the note's K
-  is all of them on the half turn. On F5's 896-pixel bar a 40-pixel gap gives 87 of which about 20 are in view.
+  is all of them on the half turn. On F4's 896-pixel bar a 40-pixel gap gives 87 of which about 20 are in view.
 - Whether T15's "no preferred position" and T19's "no home, nexus or horizon", said of assigning A = B, still say
   anything now that no assignment is needed (T30).
 - T16's "gravity can say how compared to b with out division": whether it means "we can say how a compares to b".
