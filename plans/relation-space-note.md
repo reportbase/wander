@@ -479,14 +479,15 @@ mathematics inside its items is derived.
   set by n, which on the reading of §4 is the read's K, set apart from the classical by (7); its role is geometry): P
   out is σ = ±1, the place n/4 from the focus when n is a multiple of 4 and f is whole. What the engineering does not
   reveal: whether the button pressed, held under the finger (F8), is the read's home (D6, §4), and the median the write
-  sets (T39), since no control moves σ = 0 (F8). (7) K, discrete and continuous (T139, T140, laid out under T141; the
-  sorting Claude's, the mathematics derived): the law of (1) to (6) is the classical Cauchy's, which asks no count; the
-  count n in them is what the toolbar adds, the read's K on §4's reading. K is discrete: n places, a count; the turn in
-  steps of π/n, n of which close the cyclic group of (2); the numbering mod n, the wrap of (5); and flat buttons that
-  leave gaps on the curve, the tolerance selecting the count (F4). K is continuous: the places of equal share touch end
-  to end, covering the line with no gap and no overlap (F2, F4); the focus f takes every real value, the nearest
-  button's σ₀ = tan((round(f) − f)π/n) carrying the fraction (F8); and the ring turns continuously in f, by the drag and
-  the wheel (F8). Only the count is whole.
+  sets (T39), since no control moves σ = 0 (F8). (7) K, discrete and continuous (T140, laid out under T141; the sorting
+  Claude's, the mathematics derived): the law of (1) to (6) is the classical Cauchy's, which asks no count (T139); that
+  the count n in them is what the toolbar adds, the read's K on §4's reading, is Claude's reading, put to Tom as a
+  question that T140 answered with the insight, not a yes. K is discrete: n places, a count; the turn in steps of π/n, n
+  of which close the cyclic group of (2); the numbering mod n, the wrap of (5); and flat buttons that leave gaps on the
+  curve, the tolerance selecting the count (F4). K is continuous: the places of equal share touch end to end, covering
+  the line with no gap and no overlap (F2, F4); the focus f takes every value on the circle of length n (the code
+  reduces f mod n), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction (F8); and the turn itself is
+  continuous in f (the controls that move it, the drag and the wheel, are engineering, F8).
 
 ## 4. Open
 
