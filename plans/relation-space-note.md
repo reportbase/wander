@@ -151,7 +151,6 @@ Illustration, not derived:
 ## 4. Open
 
 - How the median is chosen (T50, T51: a dynamic choice, on factors known only to the discrete thing).
-
 - How the logarithmic falloff of impact (T51) stands to the stage's widths, 1 + s² (F3): places even in log s are not
   the stage's; whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read
   meets it, or whether the two disagree.
