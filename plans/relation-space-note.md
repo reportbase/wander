@@ -31,7 +31,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   created by the choice of a thumb; the thumb and the median are the same idea (T32; reading: T32's median taken as the
   reader's, which T99 leaves open, §4); the write sets it (T39). (Reading: so the thing need not know where it is (T59)
   to place it. Notation: γ, the way (1, γ), where this median would fall in the note's coordinates, a description from
-  outside that the read cannot make, T87, T100.)
+  outside that the read cannot make, T101's approved reading; T87.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -55,10 +55,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   "at a = b": a median can be defined only about what has a known start, end and size; the relation space's ends are s =
   0 and s = ∞ (S11's "the ends"), which the exchange s → 1/s swaps, and its one fixed point, s = 1, where a = b, is the
   middle between them in this sense: it is a median of every weight the exchange leaves unchanged, whatever that weight
-  (the median, if the weight has some mass about s = 1; Claude's mathematics) (S11: the pair, the ends and the exchange
-  need no premise); a median of the range itself, with no weight, is not defined in s; in s the range has no finite
-  size, so in what sense it has the size T100 asks is open, §4; known from outside, not to the embedded read, T87, T89,
-  T93; who knows it is open, §4.)
+  (the median, if the weight has mass in every neighbourhood of s = 1, on both sides; Claude's mathematics) (S11: the
+  pair, the ends and the exchange need no premise); a median of the range itself, with no weight, is not defined in s;
+  in s the range has no finite size, so in what sense it has the size T100 asks is open, §4; known from outside, not to
+  the embedded read, T87, T89, T93; who knows it is open, §4.)
 
 ## 2. What holds
 
@@ -152,8 +152,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   from the even turn, a premise. With the thumb γ (that premise, with D5, the read is Cauchy, and D6, its median at the
   thumb) the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median (D6) falls in the note's
   coordinates, so choosing the thumb places the reader's median there (D6, taken as given, not derived here); the read
-  does not know s = γ (T87, T100). Swapping a and b takes thumb γ to 1/γ; it fixes the law's median only at γ = 1, where
-  it falls on the relation space's (D14).
+  does not know s = γ (T101's approved reading; T87). Swapping a and b takes thumb γ to 1/γ; it fixes the law's median
+  only at γ = 1, where it falls on the relation space's (D14).
 - **F2. The places need the median** (S7, S8, D8, F1; D5 and D6 through F1). K is given (a premise) and the median
   splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
   finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
