@@ -70,10 +70,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
   circle: that is the interlock (T44). The K buttons are reused, being discrete, and loop around continuously to capture
-  the complete system (T47). The paint does not move with the buttons; it is locked in place (T45). Asked whether each
-  button's paint should travel with the button, Tom said yes (T45). (Reading, F5: the two fit; the paint is fixed along
-  the line, and each button holds its stretch until it comes round.) The paint changes when the buttons are moved (T44).
-  Each part of the continuous paint is given a button, but not literally, because K is discrete (T46).
+  the complete system (T47). The paint is the world's, and it can move; the buttons are boxes laid on it (T78, T79). It
+  does not move with the buttons (T45). The paint changes when the buttons are moved (T44): a box moved lies on new
+  paint (reading, F5). Each part of the continuous paint is given a button, but not literally, because K is discrete
+  (T46).
 - **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn; it can be stated without an angle, as the
   one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s; the doubling a ratio
   composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a sign so that s runs
@@ -130,16 +130,17 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   above the page as K grows, by about 3% at G = 1. Its own error, from keeping only the first term in x, falls as K
   grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's counting of whole and part buttons
   at the bar's ends. Exact mathematics on a made-up layout, never evidence about the world.
-- **F5. The interlock** (S10). The paint is a function p of u, a position along a line with no end, counted in buttons
-  (K buttons to the stage's half turn, π): p does not depend on the focus F, so it is locked in place. The buttons are
-  ℤ/Kℤ, the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and its places ℤ/Kℤ, discrete. Button k holds
-  the stretch [m − ½, m + ½) of the line, m the one of k, k ± K, k ± 2K … within K/2 buttons of F: m = k + K·round((F −
-  k)/K), a tie at F − k = ±K/2 (the seam, F6) taken to the side ahead of F. As F moves past k ± K/2, m steps by K and
-  button k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the K buttons hold K
-  stretches, one run of the line about F; as F goes on, every point of the line is held in turn, by at most one button
-  at a time: so, looping, the K buttons capture the whole paint; but a button holds a stretch, not a part, because K is
-  discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: turning the bar by
-  3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint.
+- **F5. The interlock** (S10). The paint is a function p(u, t) of u, a position along a line with no end, counted in
+  buttons (K buttons to the stage's half turn, π), and of time t: p does not depend on the focus F, so it does not move
+  with the buttons, and it can change on its own. The buttons are ℤ/Kℤ, the line taken K at a time round a circle: ℝ →
+  ℝ/Kℤ, continuous, and its places ℤ/Kℤ, discrete. Button k holds the stretch [m − ½, m + ½) of the line, m the one of
+  k, k ± K, k ± 2K … within K/2 buttons of F: m = k + K·round((F − k)/K), a tie at F − k = ±K/2 (the seam, F6) taken to
+  the side ahead of F. As F moves past k ± K/2, m steps by K and button k takes a new stretch: the buttons are reused,
+  and the paint each holds changes. At any F the K buttons hold K stretches, one run of the line about F; as F goes on,
+  every point of the line is held in turn, by at most one button at a time: so, looping, the K buttons capture the whole
+  paint; but a button holds a stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws
+  this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K
+  buttons gives the same places new paint.
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, the stretch a button holds changes only at
   F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves at one end and comes in at
   the other with the stretch K along. The circle has no end of its own, so the seam is the stage's, set by the focus,
@@ -344,3 +345,7 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   the read capacity to the near field" holds, and to fix D6's citation and F7's.)
 - **T77.** "yes" (Asked, after the eighteenth cold read found F2's zoom counted from s = 0 and not from the median,
   whether to move T52's zoom to §4 and fix S6, §5's head and D9.)
+- **T78.** "the paint is the world's, we just lay our boxes on it" (Asked whether the paint is locked to the line while
+  its stretch rides with the button, or fully locked on screen.)
+- **T79.** "no, the paint can move," (Of S10 offered as "it is locked in place".) Then, of S10 and F5 as Claude offered
+  them: "yes".
