@@ -43,8 +43,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 ## 2. What holds
 
 - **S1. A = B by definition.** The relation space being all the ways two relations stand to each other, the two are of
-  equal size by definition (T40); relations are anchored to each other, so no assignment of A = B is needed (T30).
-  (Reading: "equal size" is T26's same scale.)
+  equal size by definition (T40); relations are anchored to each other, so no assignment of A = B is needed (T30): every
+  way A stands has a B counterpart standing (T71). (Reading: "equal size" is T26's same scale.)
 - **S2. No relation space without it.** If A ≠ B there is no relation space (T9); two relations of different scales form
   an ellipse and are not a full relation (T21).
 - **S3. Knowing a and b.** If a and b are known, the complete relation space is known (T2), and with it A/B = 1: their
@@ -59,10 +59,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S6. Embedded.** A and B are not in the single vantage's vocabulary, only a and b; they still exist, in the
   background, driving the relation space, neither known nor knowable to a single vantage, and not considered (T13;
   reading: T13's "shv" is the single vantage). Embedded, one stands on a particular a/b with no idea which a or which b
-  (T23). If the read is embedded and A = B is assumed, even though neither A nor B is known, the read has a single
-  vantage, and that brings the Cauchy mechanism (T21). An embedded read has no idea about A relative to B, so A ≠ B is
-  possible; how that affects the embedded read is unknown (T64). (Reading: S2 and T30 say what a relation space is; T64
-  says what the embedded read can know.)
+  (T23). The embedded read has a single vantage, and that brings the Cauchy mechanism (T21). (T21 had it so when A = B
+  is assumed, and T29 had both reads assume A = B; those give way to T30, no assignment of A = B being needed, T71.) An
+  embedded read has no idea about A relative to B, so A ≠ B is possible; how that affects the embedded read is unknown
+  (T64). (Reading: S2 and T30 say what a relation space is; T64 says what the embedded read can know.)
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T16). a = b is not preferred: the embedded
   reader has no idea where it is located in the relation space (T59, T23). The write sets the median, and so defines the
@@ -339,3 +339,5 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
 - **T70.** "the unembeded does not read or write, it only counts.    the read is cauchy and is always embedded and only
   something embedded can write." (Asked whether to rename, and how S5 and T66 stand to D5.) Then, of D4, D5, S5, S6 and
   I1 as Claude offered them: "yes".
+- **T71.** "yes.   relations are anchored to each other meaning every way A stands has a B counterpart standing" (Asked
+  whether T21's and T29's "assume A = B" give way to T30, as T15 and T19 did.)
