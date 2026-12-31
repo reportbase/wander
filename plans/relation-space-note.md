@@ -12,8 +12,9 @@ the two differ, a later word of Tom's standing over an earlier one (§1 already 
 T22), then Claude's readings of the ones that could be read two ways, which do not outrank §1 or Tom's words. §3 is
 Claude's further readings, which are not ruled. No pictures or metaphors (Tom, T25): the note says what a thing is, not
 what it is like. §4 lists the terms not yet defined, and §5 what is open. Nothing here leans on an archived ruling, and
-no R number is cited but R1982's, to say it is archived. The working that led here, with Claude's errors, is in
-`plans/relation-space-working.md`, the record and not in force.
+no R number is cited but R1982's, to say it is archived, and R1699's and R1650's, kept rules in `docs/rules.md` that §5
+says conflict with the note. The working that led here, with Claude's errors, is in `plans/relation-space-working.md`,
+the record and not in force.
 
 ## 1. What stands
 
@@ -22,12 +23,9 @@ no R number is cited but R1982's, to say it is archived. The working that led he
    that says how much of the one and how much of the other (T26), and carry no scale (T4). A and B are the relations'
    scale, and A = B says the two have the same scale (T26). If all of a and b are known, every way they stand, the whole
    relation space is known (T2), and with it A/B = 1, which is why A and B are written in capitals (T28): their ratio,
-   never their size. Classical: a shape without a size (similar figures; homogeneous coordinates) (T3, T27). (Claude:
-   the size of A and B comes only from a scale injected or given, item 6. The definition is read under item 2, a
-   relation space being had only with A = B.)
+   never their size. Classical: a shape without a size (similar figures; homogeneous coordinates) (T3, T27).
 2. **A = B by definition.** Relations are anchored to each other, so they are equal to each other by definition: no A =
-   B assignment is even needed (T30). "The same size" in T8 is the same scale (T26), the capitals meaning A/B = 1 (T28).
-   If A ≠ B there is no relation space (T9).
+   B assignment is even needed (T30). If A ≠ B there is no relation space (T9).
 3. **Outside and inside.** Outside is the scale, inside is the relation; so outside is the write, and inside is the read
    (T38). The outside is the Gaussian mean, the inside the Cauchy median; both assume A = B, to get the unit circle
    (T29).
@@ -37,23 +35,22 @@ no R number is cited but R1982's, to say it is archived. The working that led he
    there is no relation space (T9).
 6. **Scale.** A scale is a further step: after A = B, geometry must inject one (T11). With a drawn shape the scale is
    free (T12), and where A and B are in fact known it works wonderfully (T10, T14); the cost is in assuming that A and B
-   are known (T10). (Claude: injecting a scale is outside, the write's, by item 3. This "assuming" is of A and B as
-   known; items 3 and 7's is of A = B.)
+   are known (T10).
 7. **Inside: the single vantage and the Cauchy median.** Read from inside, A = B is assumed, though neither A nor B is
    known; the read then has a single vantage, and that brings the Cauchy mechanism (T21, T29). A and B are there, in the
    background, but are not in its vocabulary, neither known nor knowable to it, and not considered: it has a and b only
    (T13). Inside, one stands on a particular a/b with no idea which a or which b (T23).
-8. **Inside: the median.** The median is not forced: it is needed for K, and it belongs to the write's toolkit. It is
-   made by the choice of a thumb; the thumb and the median are the same idea. A median is absolutely required (T32).
-   Half of the read's capacity lies before the median and half after (T16). Without knowing A and B, how a stands to b
-   is said by their relation alone, with no division (T16, with §2's reading of "gravity can say"). T15 and T16 put a
-   preferred position where a = b, "the unique position where a=b"; T32 makes the median a choice, and with the thumb at
-   1 it falls at a = b (see §3). The write defines the near field and the far field for the read by setting the median
-   (T39).
+8. **The median: set by the write, had by the read.** Tom does not think the median is forced; it is needed for K, and
+   it belongs to the write's toolkit. It is created by the choice of a thumb; the thumb and the median are the same
+   idea. A median is absolutely required, somehow (T32). Half of the read's capacity lies before the median and half
+   after (T16). Without knowing A and B, how a stands to b is said by their relation alone, with no division (T16, with
+   §2's reading of "gravity can say"). T15 and T16 put a preferred position where a = b, "the unique position where
+   a=b"; T32 makes the median a choice. The write defines the near field and the far field for the read by setting the
+   median (T39).
 9. **The write's toolkit.** Two dials. The median, made by the choice of a thumb; with a median, K follows naturally
-   (T33). And the error dial (T33), into which the fisheye distortion factors (T34). Where K is not laid seamlessly over
-   the read's horizon, the write does not break down: it has gaps, and in them it may write nonsense (T35, T37). The
-   toolbar is the example: at about 30 buttons the fisheye distortion is not noticeable (T36).
+   (T33). And the error dial (T33), into which the fisheye distortion factors somehow (T34). Where K is not laid
+   seamlessly over the read's horizon, the write does not break down: it has gaps, and in them it may write nonsense
+   (T35, T37). The toolbar is the example: at about 30 buttons the fisheye distortion is not noticeable (T36).
 
 ## 2. Tom's words
 
@@ -130,6 +127,15 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
+- Item 1: the size of A and B comes only from a scale injected or given (item 6); "scale" in T26 is read as which scale
+  the relations have, and "never their size" (T28, approved wording) as how large it is. The definition is read under
+  item 2, a relation space being had only with A = B.
+- T8's "same size" is read as T26's same scale, the capitals meaning A/B = 1 (T28).
+- Item 6: injecting a scale is outside, the write's, by item 3 (T38). Its "assuming" is of A and B as known; items 3 and
+  7's is of A = B.
+- Item 8: T32 makes the median a choice; §3 reads it as falling at a = b when the thumb is 1, which is where T15 and T16
+  put the preferred position.
+- Tom's "k" (T32, T33, T35) is read as K.
 - T25 drops the hemispheres of T20 and T21 and the apple of T22: §1 keeps of them only what is said without the picture.
 - T5 and T6 came before T8 and T9; §1 follows the later: A ≠ B is no relation space (T9, T21), not another way to know
   one. T7's cases, A known and B not, and neither known, are not superseded by T9; T7 says that in them all one has is a
@@ -178,30 +184,35 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   T19 says that with A = B defined there is no home, nexus or horizon; how that stands with T30 is open (§5).
 - **The thumb is the median.** For the Cauchy on the unsigned slope s with thumb γ, density 2γ/(π(γ² + s²)), the median
   is s = γ: choosing the thumb is choosing the median (classical, the half-Cauchy's scale). The family keeps its shape
-  under rescaling, so the law picks no γ; the swap of a and b says only that the halves about a median are equal, not
-  where it is. K places of equal share have edges γ·tan(πj/2K), j = 1 … K − 1, so K's places are placed only once a
-  median is chosen. With the thumb 1 the median is at a = b. This answers why a median is required for K, not why it is
-  required otherwise.
-- **Why the halves are equal.** Swapping the names a and b takes s to 1/s and the half before the median to the half
-  after, and leaves the law unchanged.
+  under rescaling, so the law picks no γ. Swapping a and b takes the law with thumb γ to the law with thumb 1/γ, so the
+  swap fixes the median at s = 1 only if the law is unchanged by it, that is with γ = 1; for any other thumb the halves
+  about the median are equal by the definition of a median, not by the swap. K places of equal share have edges
+  γ·tan(πj/2K), j = 1 … K − 1, so K's places are placed only once a median is chosen. With the thumb 1 the median is at
+  a = b. This answers why a median is required for K, not why it is required otherwise.
+- **Why the halves are equal.** With the thumb at 1, swapping the names a and b takes s to 1/s and the half before the
+  median to the half after, and leaves the law unchanged. With any other thumb the halves are equal by the definition of
+  a median.
 - **The first division.** The first thing a read from inside settles is which side of the median it is on: at K = 2, one
   bit. If the K places hold equal shares, K/2 lie on each side for even K, and for odd K the median lies inside the
   middle place.
 - **Near field and far field.** With the thumb γ, the near field is s below γ, toward b = 0, and the far field s above
-  γ, out to the horizon, s → ∞, a = 0. Each holds half the read's capacity (item 8), K/2 places each for even K. Places
-  are narrow near and widen far, the fisheye, so item 9's gaps open in the far field first. A larger thumb puts more of
-  the slope in the near field, a smaller one more in the far; each always holds half.
+  γ, out to the horizon, s → ∞, a = 0. Each holds half the read's capacity (item 8), K/2 places each for even K. In the
+  slope measure places are narrow near and widen far, so there item 9's gaps open in the far field first; measured
+  against where a place sits, the two fields are alike (next item). Near and far rest on taking s = b/a: with a/b they
+  change places. A larger thumb puts more of the slope in the near field, a smaller one more in the far; each always
+  holds half.
 - **Where the gaps come.** In angle K's places are even, so there is no seam in it; on the slope the last place runs to
   s = ∞ and has no finite width. Seamlessness is judged in a flat measure, where a place at s is about (π/2K)(1 + s²)
-  wide with the thumb at 1: the factor 1 + s² is the fisheye, the tangent's stretch sec²θ and the inverse of the
-  Cauchy's weight. In that measure the narrowest place is at s = 0, b = 0, not at the median, and the widest at the
-  horizon, s → ∞; a K too small for the error leaves gaps at the horizon first. Measured against where a place sits, its
-  width over s, (π/2K)(1 + s²)/s, is least at the median, π/K, and the same at s and 1/s, so the swap of a and b holds;
-  which measure the error dial takes is open (§5).
-- **About 30.** The page `all-round.html` (live, not archived) takes K as the first count at which the fisheye added
-  right round to the join, (L/2π)(8K·tan(π/4K) − 2π) pixels for L pixels round, near π²L/(48K²), is under one pixel: K >
-  π·√(L/48). For L of about 4,000 to 6,000 pixels, a few screens round, that is K of about 29 to 36, as T36 has it. A
-  check against that page, not a ruling.
+  wide with the thumb at 1: the factor 1 + s² is one fisheye, the slope's, the tangent's stretch sec²θ and the inverse
+  of the Cauchy's weight. In that measure the narrowest place is at s = 0, b = 0, not at the median, and the widest at
+  the horizon, s → ∞; a K too small for the error leaves gaps at the horizon first. Measured against where a place sits,
+  its width over s, (π/2K)(1 + s²)/s, is least at the median, π/K, and the same at s and 1/s, so the swap of a and b
+  holds; which measure the error dial takes is open (§5).
+- **About 30.** A second fisheye: how much a flat place bulges from the circle it stands on, tied to the first through
+  the tangent but not the same quantity. The page `all-round.html` (live, not archived) takes K as the first count at
+  which this fisheye added right round to the join, (L/2π)(8K·tan(π/4K) − 2π) pixels for L pixels round, near
+  π²L/(48K²), is under one pixel: K > π·√(L/48). For L of about 4,000 to 6,000 pixels, a few screens round, that is K of
+  about 29 to 36, as T36 has it. A check against that page, not a ruling.
 - **A wrong scale costs one factor.** Given A = B, a scale put in wrong puts every length off by the same factor, which
   only something measured puts right.
 
@@ -216,10 +227,11 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **The Gaussian mean** (item 3): named by Tom as the outside (T29), the write (T38); its content so far is Claude's
   reading in §3.
 - **Home and the horizon** (T18; the horizon is used in item 9). **Seamlessly**, **noticeable**, **nonsense** (item 9).
-  **The paint, physical space and the bridge.**
+  From the archived papers and the kept rules, and in no item here: **the stage**, **the paint**, **physical space**,
+  **the bridge**.
 - **The near field and the far field** (item 8, T39).
-- **Relation**, **geometry**, **vantage**, **the stage**, **the error dial**, **the fisheye distortion**, **the
-  toolbar** (items 4, 7, 9). Tom's "k" (T32, T33, T35) is read as K.
+- **Relation**, **geometry**, **vantage**, **the error dial**, **the fisheye distortion**, **the toolbar** (items 4, 7,
+  9).
 - **A full relation** (item 5, T21). **A position**; **H and V** (T8); **scale**, beyond that A and B are it (T26).
 - **T16's "this"** in "this is the median": item 8 reads it as the position T16 speaks of. **The thumb** (item 8, T32):
   the same idea as the median; what it is otherwise is not said.
@@ -238,12 +250,16 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - What the write writes in a gap, and whether "may write nonsense" (T37) means sometimes or always.
 - Whether T16's "gravity can say" meant "we can say" or gravity.
 - Whether §2's readings stand, among them T23's "a/b" as a pair.
-- Whether item 5 (A ≠ B) survives item 2 (A = B by definition), and whether T14's "stating" A = B falls with T30 as
-  assigning does.
+- Items 4 and 5 stand in §1 while §5 asks whether item 5 (A ≠ B) survives item 2 (A = B by definition), and whether
+  T14's "stating" A = B falls with T30 as assigning does.
+- What the error dial measures now that the write does not break down but has gaps (T33, T37).
 - Which measure the error dial takes: width in the slope, where b = 0 is narrowest, or width against where a place sits,
   where the median is (§3).
-- The kept rules in `docs/rules.md` call the median and the thumb "the read's" (R1699); item 8 puts them in the write's
-  toolkit (T32). Under the governing clause the note stands; Tom to say whether those rules give way.
+- The kept rules in `docs/rules.md` conflict with the note: R1699 calls the thumb derivation's near and far fields "all
+  the read's", takes classical as the Cauchy as a write, and says only the pair is the write's; R1650 calls the median
+  "the read's". The note puts the median and the thumb in the write's toolkit (T32), the near and far fields as the
+  write's setting (T39), and the write outside, the Gaussian mean (T29, T38). Under the governing clause the note
+  stands; Tom to say whether those rules give way.
 - T7's cases, A known and B not, and neither known: where they stand in §1.
 - What the Cauchy mechanism is, and whether §3's reading of it (a plane, the angle unsigned) is Tom's.
 - Names and definitions for home and the horizon, the read, the write, K and capacity.
