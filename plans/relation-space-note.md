@@ -49,7 +49,9 @@ the record and not in force.
 8. **The write's toolkit.** Two dials. The median, made by the choice of a thumb; with a median, K follows naturally
    (T33). And the error dial (T33), into which the fisheye distortion factors somehow (T34). Where K is not laid
    seamlessly over the read's horizon, the write does not break down: it has gaps, and in them it may write nonsense
-   (T35, T37). The toolbar is the example: at about 30 buttons the fisheye distortion is not noticeable (T36).
+   (T35, T37). The toolbar is the example: at about 30 buttons the fisheye distortion is not noticeable (T36). The
+   toolbar derives K: given the button and the error allowed, the total space between the buttons on the bar, K follows
+   (T41).
 
 ## 2. Tom's words
 
@@ -127,6 +129,9 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
   equal size by definition." (Asked whether items 4, A = B and the unit circle, and 5, A ≠ B and an ellipse, stand now
   that A = B holds by definition.) Then, of the changes offered by Claude (item 4 without "stating", item 5 folded into
   item 2, T40 cited there): "yes".
+- **T41.** "yes.  this demo seems solid.  it could be used to derive K" (of `fisheye-dial.html`, draw's toolbar with the
+  fisheye dial as the total space between square buttons that touch at the focus). Then, of the addition to item 8,
+  offered by Claude: "yes".
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
@@ -211,6 +216,14 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   the horizon, s → ∞; a K too small for the error leaves gaps at the horizon first. Measured against where a place sits,
   its width over s, (π/2K)(1 + s²)/s, is least at the median, π/K, and the same at s and 1/s, so the swap of a and b
   holds; which measure the error dial takes is open (§5).
+- **K from the toolbar** (item 8, T41; `fisheye-dial.html`). Buttons of size b touch at the focus and stand at
+  P·tan(kπ/K), P = b/tan(π/K), as draw lays them. A slope s out the pitch is about b(1 + s²), so the gap is about b·s²;
+  per unit of slope there are (K/π)/(1 + s²) buttons; the bar of length S ends at s = πS/(2bK). Adding the gaps to the
+  ends, the total space between the buttons is G ≈ π²S³/(12·b²·K²), so K ≈ (π/b)·√(S³/(12G)): K grows as the bar's
+  length to the 3/2, falls as 1/b, and grows as 1/√G, a quarter of the error asking twice the K. G is never nothing at
+  any K; the error dial sets K. Against the page, a bar of 896 pixels and 44-pixel buttons: G of 40 pixels gives 87 by
+  the formula and 87 on the page, 10 gives 175 and 171, 1 gives 553 and 536, the formula from the tangent's first terms
+  and the page counting whole buttons. A check against a page, not a ruling.
 - **About 30.** A second fisheye: how much a flat place bulges from the circle it stands on, tied to the first through
   the tangent but not the same quantity. The page `all-round.html` (live, not archived) takes K as the first count at
   which this fisheye added right round to the join, (L/2π)(8K·tan(π/4K) − 2π) pixels for L pixels round, near
@@ -249,7 +262,8 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - What the write is, beyond the outside, the scale (T38), with a toolkit holding the median and the error dial (T32,
   T33).
 - Why a median is required beyond K (T32: "absolutely required somehow"); §3 answers only for K.
-- What sets the error dial where there is no screen and no pixel (item 8).
+- What sets the error dial where there is no screen and no pixel (item 8), and what plays the bar's length S and the
+  button b in K ≈ (π/b)·√(S³/(12G)) (§3, T41).
 - What the write writes in a gap, and whether "may write nonsense" (T37) means sometimes or always.
 - Whether T16's "gravity can say" meant "we can say" or gravity.
 - Whether §2's readings stand, among them T23's "a/b" as a pair.
