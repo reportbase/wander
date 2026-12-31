@@ -41,7 +41,10 @@ median; it knows where it stands, not where that is in the relation space.) [S6,
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise), and the places can be laid in s, the paper's coordinate from outside, only once the reader's median
 is chosen (§3), given K and places of equal share (§3) (Tom's later words replace the earlier "with a median, k follows
-naturally"). [D8, S8, F2]
+naturally"). Tom: K capacity is laid from home to horizon; a K that collapses the fish eye distortion to b below is
+selected; the median is also set, which changes how much paint falls in each bucket (reading: "b below" as "be below" a
+limit, the gap on the error dial of §4, asked of Tom; reading: K in all on the one line from home to horizon; moving the
+median moves every edge, so each place covers another stretch of the paint). [D8, S8, F2, D6, S7]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here; for even K, whether
@@ -60,18 +63,19 @@ median along the tangent curve, Tom said yes: the embedded read splits the tange
 from edge to edge is least; how the move shows on the paint is open, §8; in s, one of the layouts open in §8). The read
 simply picks a point away from home to define the median; the Cauchy is the tangent and takes care of the rest; a closer
 picked point means more of the K capacity is closer to home (Tom; that this answers the question his "yes" was given to,
-whether the median is at home, is a reading, §8. Reading, Claude's mathematics, on the home-outward layout, whether K
-lie on each side of home or K in all being open, §8: on a line from home out, the paper's curve in §3 with m for γ and
-home where §3 has s = 0, Claude's taking this line as the paper's s, home at the stage's seam where the relation space
-has an end, would fix the reader's place in it although it has no idea where it is located; taken as the read's own
-coordinate r ≥ 0, with no link to s, the line keeps all of Tom's words and has no such clash; which is meant is open
-with the layout, the edges are at m·tan(πj/2K), m the picked point, half the places between home and m and half between
-m and the horizon; on it, holding K places, the density, (2K/π)·m/(m² + r²) at distance r from home, is largest at home
-(with K split across two sides of home, K/2 places a side, each side's density and counts are half these, its edges
-m·tan(πj/K), each place twice as wide, and the count median of all K is then at home); by count the median is the middle
-of the places 1 to K, by place the picked point, one median taken two ways; at K = 16 and m = 1, with K on the one line,
-the first place is 0.098 wide, §3). (Tom's approved reading: the reader chooses its median and sets it by its own write.
-How this stands to the read defining and picking it is open, §8.) [S7, D6, F2, §4]
+whether the median is at home, is a reading, §8. Reading, Claude's mathematics, on the home-outward layout, which Tom's
+word that K is laid from home to horizon gives: on a line from home out, the paper's curve in §3 with m for γ and home
+where §3 has s = 0, Claude's taking this line as the paper's s, home at the stage's seam where the relation space has an
+end, would fix the reader's place in it although it has no idea where it is located; taken as the read's own coordinate
+r ≥ 0, with no link to s, the line keeps all of Tom's words and has no such clash; which is meant is open, the edges are
+at m·tan(πj/2K), m the picked point, half the places between home and m and half between m and the horizon; on it,
+holding K places, the density, (2K/π)·m/(m² + r²) at distance r from home, is largest at home (were K split across two
+sides of home, K/2 a side, which Tom's word that K is laid from home to horizon sets aside, each side's density and
+counts would be half these, its edges m·tan(πj/K), each place holding two of the one-line layout's, and the count median
+of all K would be at home); by count the median is the middle of the places 1 to K, by place the picked point, one
+median taken two ways; at K = 16 and m = 1, with K on the one line, the first place is 0.098 wide, §3). (Tom's approved
+reading: the reader chooses its median and sets it by its own write. How this stands to the read defining and picking it
+is open, §8.) [S7, D6, F2, §4]
 
 **Defined, and where.** Tom does not think the median is forced; it is needed for K (how this stands to Tom's later
 "median splits K", which replaces "K follows from the median", is open, §8), and a median is absolutely required somehow
@@ -84,12 +88,12 @@ reading, from the question he answered: its first and last, 1 to K), not the rel
 §3 lays the first and last place [F2, F3]; its median is then the middle of those places (reading; for even K an edge
 between two), and what a small or large median is in its own terms is, as a reading, how much of its K it lays near home
 (Tom: the read simply picks a point away from home to define the median, the Cauchy, which is the tangent, takes care of
-the rest, and a closer picked point means more of the K capacity is closer to home) (below, and Tom: the embedded read
-has no idea about the relation space, only its own K and how it laid it over the Cauchy density; it adds no questions
-about the relation space and is only concerned how to lay its K). The reader's median is relative to the location of the
-discrete thing, not to the relation space, and is created by the choice of a thumb: the thumb and the median are the
-same idea (reading: Tom's median here taken as the reader's, open, §8). (Reading: so the thing need not know where it is
-in the relation space to place it; it knows where it stands.) [S7, S16, D6, D14, §4]
+the rest, and a closer picked point means more of the K capacity is closer to home) (Tom: the embedded read has no idea
+about the relation space, only its own K and how it laid it over the Cauchy density; it adds no questions about the
+relation space and is only concerned how to lay its K). The reader's median is relative to the location of the discrete
+thing, not to the relation space, and is created by the choice of a thumb: the thumb and the median are the same idea
+(reading: Tom's median here taken as the reader's, open, §8). (Reading: so the thing need not know where it is in the
+relation space to place it; it knows where it stands.) [S7, S16, D6, D14, §4]
 
 **The relation space's median.** It is a different median. Where it is (reading, which Tom approved as "at a = b", known
 from outside; not known to the embedded read, from Tom's words that it has no idea where a = b is): the relation space's
@@ -163,27 +167,27 @@ picked point). [F1, D5, D6, S6, D14]
 
 **The places.** Given K and the reader's median, K places holding equal shares (a premise; the stage below lays such
 places) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s only once the reader's median is chosen (in the
-stage's x, defined from s/γ, they do not depend on γ; on the read's own line from home they are laid from the point it
-picks). This is K split at its median (reading; for even K which split holds is open, §8): for even K, K/2 places lie
-on each side; for odd K the median falls inside the middle place, with (K − 1)/2 wholly on each side. Between s = 0 and
-s = r lie about K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median, the count between s/γ = 1/c and s/γ =
-c, a band in proportion to the median, is the same whatever γ is; in a band of fixed half-width d about it (d < γ) it
-is about K·(2/π)·(arctan(1 + d/γ) − arctan(1 − d/γ)) places, which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91
-at γ = 0.6, for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest
-toward s = ∞; its width over s is least at the median, π/K. On the two halves (Claude's mathematics, at K = 16, thumb
-1): the edges against their count are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a smooth rise,
-its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03, 10.2
-after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a fixed multiple of
-the last near the median (1.22 to 1.29) (reading: Tom's "logarithmic", open, §8); toward s = ∞ the rise is faster, as 1
-over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from before it (0.41 to 0.53 is
-1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one half; the halves differ in s
-from 0, a smooth rise before and a very steep one after. Counted in 1/s the half after is the mirror of the half
-before. The same curve, every other edge, runs in the read's own |x| from the focus (0, 0.20, 0.41, 0.67, 1, 1.50,
-2.41, 5.03), where |x| = 1 splits the K places laid from s = 0 into the K/2 nearest the focus and the K/2 farthest; it
-is not the reader's middle place (§2), which on the horizon-to-horizon layout this section puts at the focus, while on
-the home-outward reading of Tom's picked point it is at m, away from home (on the stage, whose places §3 centres on its
-turns, |x| = 1 is a place's centre when K is a multiple of 4); and s = 0 is the stage's seam. Which layout the two
-halves are in is open (§8). [F2, F3]
+stage's x, defined from s/γ, they do not depend on γ; on the reading of Tom's picked point, a line from home out, not s,
+they are laid from the point it picks). This is K split at its median (reading; for even K which split holds is open,
+§8): for even K, K/2 places lie on each side; for odd K the median falls inside the middle place, with (K − 1)/2 wholly
+on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median, the
+count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of fixed
+half-width d about it (d < γ) it is about K·(2/π)·(arctan(1 + d/γ) − arctan(1 − d/γ)) places, which grows as γ shrinks
+(0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide,
+narrowest at s = 0 and widest toward s = ∞; its width over s is least at the median, π/K. On the two halves (Claude's
+mathematics, at K = 16, thumb 1): the edges against their count are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1
+before the median, a smooth rise, its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22,
+1.50, 1.87, 2.41, 3.30, 5.03, 10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each
+edge is near a fixed multiple of the last near the median (1.22 to 1.29) (reading: Tom's "logarithmic", open, §8);
+toward s = ∞ the rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the
+median from before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not
+to one half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s the half
+after is the mirror of the half before. The same curve, every other edge, runs in the read's own |x| from the focus (0,
+0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03), where |x| = 1 splits the K places laid from s = 0 into the K/2 nearest the focus
+and the K/2 farthest (an edge when K is a multiple of 4); it is not the reader's middle place (§2), which on the
+horizon-to-horizon layout this section puts at the focus, while on the home-outward reading of Tom's picked point it is
+at m, away from home (on the stage, whose places §3 centres on its turns, |x| = 1 is a place's centre when K is a
+multiple of 4); and s = 0 is the stage's seam. Which layout the two halves are in is open (§8). [F2, F3]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -262,27 +266,28 @@ part. [S10, F5]
 
 **Written out.** The paint is p(u, t), u along a line with no end, the unwrapped turn (not the toolbar's tangent line of
 §3 and §4), in buttons for this read's K (K buttons to the stage's half turn, π, and K taken to be the same from read to
-read), and t time; p does not depend on the read's focus F. Each read lays its K boxes about F: box j covers [F + j − ½,
-F + j + ½), at the turn jπ/K from the focus, for the K whole numbers j from −(K − 1)/2 to (K − 1)/2 for odd K, and from
-−K/2 + 1 to K/2 for even K. The boxes are one run of the line about F; for odd K it ends at F ± K/2, the seam (reading:
-the read's horizon, which the note leaves undefined, §8), a quarter turn of the stage (π/2) from the focus, and for even
-K the box at j = K/2 is centred on the seam. Which box is which from one read to the next is a labelling. What follows
-of the page is a report of `fisheye-dial.html`'s code, checked against it, not a derivation: on the page's labelling,
-button k lies on [m − ½, m + ½) with m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie,
-when F is k + K/2 + nK, for any K, taken by the page's labelling to the side ahead of F; the page's position rule takes
-the same tie behind, at the quarter turn, where it draws no button, so a tied box is not shown); for odd K, and for even
-K with F − round(F) ≥ 0, the page's run is the read's moved back by F − round(F) (the page's centres round(F) + j, the
-read's F + j), and for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other
-end, behind; and as F moves past k + K/2 + nK for any whole n, m steps by K and button k takes a new stretch. For even K
-the read's seam box, at the quarter turn, has no place on the tangent bar; the page's box for it, moved back by F −
-round(F), is at that turn only when F is whole, where the page draws K − 1 boxes, and otherwise lies far out on the bar,
-past the window. If successive reads' F go along the line without bound both ways, each at most K from the last, every
-point is held in turn by the read's K boxes, by at most one at a time (on the page, for even K, steps of K can leave the
-undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not a mark in the play.
-`fisheye-dial.html` draws this; that its run of boxes is the read's moved back by F − round(F), with the even-K seam box
-as stated, was checked numerically for K = 3 to 6; and in a browser: turning the bar by 3 buttons carries the stretches
-with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the paint can change and the
-next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
+read, Claude's premise), and t time; p does not depend on the read's focus F. Each read lays its K boxes about F: box j
+covers [F + j − ½, F + j + ½), at the turn jπ/K from the focus, for the K whole numbers j from −(K − 1)/2 to (K − 1)/2
+for odd K, and from −K/2 + 1 to K/2 for even K. The boxes are one run of the line about F; for odd K it ends at F ± K/2,
+the seam (reading: the read's horizon, which the note leaves undefined, §8), a quarter turn of the stage (π/2) from the
+focus, and for even K the box at j = K/2 is centred on the seam. Which box is which from one read to the next is a
+labelling. What follows of the page is a report of `fisheye-dial.html`'s code, checked against it, not a derivation: on
+the page's labelling, button k lies on [m − ½, m + ½) with m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K …
+within K/2 of F (a tie, when F is k + K/2 + nK, for any K, taken by the page's labelling to the side ahead of F; the
+page's position rule takes the same tie behind, at the quarter turn, where it draws no button, so a tied box is not
+shown); for odd K, and for even K with F − round(F) ≥ 0, the page's run is the read's moved back by F − round(F) (the
+page's centres round(F) + j, the read's F + j), and for even K with F − round(F) < 0 the read's seam box, ahead of F, is
+on the page the box at the other end, behind; and as F moves past k + K/2 + nK for any whole n, m steps by K and button
+k takes a new stretch. For even K the read's seam box, at the quarter turn, has no place on the tangent bar; the page's
+box for it, moved back by F − round(F), is at that turn only when F is whole, where the page draws K − 1 boxes, and
+otherwise lies far out on the bar, past the window. If successive reads' F go along the line without bound both ways,
+each at most K from the last, every point is held in turn by the read's K boxes, by at most one at a time (on the page,
+for even K, steps of K can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not
+a mark in the play. `fisheye-dial.html` draws this; that its run of boxes is the read's moved back by F − round(F), with
+the even-K seam box as stated, was checked numerically for K = 3 to 6; and in a browser: turning the bar by 3 buttons
+carries the stretches with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the
+paint can change and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5,
+F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. On the
@@ -337,7 +342,8 @@ concerned how to lay its K) [§4, D6].
   stage's as the toolbar lays it (the median inside the focus place, K/2 − 1 places wholly before it and K/2 after, one
   the seam's): Tom's "half before and half after" and the stage's reading do not settle it; Tom's "1/2 boxes on each
   side" weighs toward the places' split, the median on an edge, without settling it.
-- How the median being "needed for K" (§2) stands to a K the error dial gives without the median's value (§4).
+- How the median being "needed for K" (§2) stands to a K the error dial gives without the median's value (§4). In part
+  answered by Tom: K is selected by the distortion, and the median is set besides.
 - How the median is chosen, beyond its reflecting the thing's situation.
 - How the logarithmic falloff of impact stands to the places' widths, 1 + s²: places even in log s are not the stage's;
   whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read meets it, or
@@ -390,10 +396,10 @@ concerned how to lay its K) [§4, D6].
   reader's place in it, against Tom's words that it has no idea where it is located, a clash that comes from Claude's
   taking the line as s, not from Tom's words; on the read's own coordinate there is none). Two of Tom's answers were to
   questions about this line (whether the halves are on the read's line from home out to the horizon; whether the read
-  counts from home out), and neither says yes or no to it. Tom puts the median at a point away from home (reading: his
-  "yes" answered a question asking whether the median is at home; his words "away from home" are taken as the answer);
-  both layouts have such a point, so his words do not choose between them. Whether K places lie out from home on each
-  side, or K in all, asked of Tom. Also open: what Tom's "other way around" turns round.
+  counts from home out), and neither says yes or no to it. Answered by Tom: K capacity is laid from home to horizon, the
+  second layout (reading: K in all on the one line; on the first, the median of all K is at the focus, home, which Tom
+  turned down by putting it at a point away from home). Still open: whether that line is the paper's s or the read's own
+  coordinate. Also open: what Tom's "other way around" turns round.
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point.
