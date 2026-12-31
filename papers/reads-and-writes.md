@@ -41,11 +41,12 @@ median; it knows where it stands, not where that is in the relation space.) [S6,
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise), and the places can be laid in s, the paper's coordinate from outside, only once the reader's median
 is chosen (§3), given K and places of equal share (§3) (Tom's later words replace the earlier "with a median, k follows
-naturally"). Tom: K capacity is laid from home to horizon; a K that collapses the fish eye distortion to b below is
-selected; the median is also set, which changes how much paint falls in each bucket Asked whether "b below" meant "be
-below", Tom: the K slots must be laid in such a way that distortion is below the tolerance (reading: the tolerance as
-the error dial, the gap of §4). There are no two sides, just home to the horizon (Tom). (Reading: moving the median
-moves every edge, so each place covers another stretch of the paint.) [D8, S8, F2, D6, S7]
+naturally"). Tom: K capacity is laid from home to horizon; a K that collapses the fish eye distortion "to b below" is
+selected; the median is also set, which changes how much paint falls in each bucket. Asked whether "b below" meant "be
+below", Tom: "yes, the k slots most be laid in such a way that distortion is below the tolerance" (reading: the
+tolerance as the error dial; the gap of §4 is that of the toolbar's flat buttons, while the read's own places touch end
+to end, so what distortion it bounds for the read is open, §8). There are no two sides, just home to the horizon (Tom).
+(Reading: moving the median moves every edge, so each place covers another stretch of the paint.) [D8, S8, F2, D6, S7]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here; for even K, whether
@@ -147,14 +148,15 @@ size; how that stands to a median needing a known start, end and size is open (�
 with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone do not
 fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
 premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median falls in the
-paper's coordinates, a description from outside (the read picks a point itself, away from home, Tom's later word; that
-the point is s = γ holds only if the read's line from home is taken as s, open, §8; as a reading, it knows its point in
-its own terms but not where it falls in s); so choosing the thumb places the reader's median there (that the thumb and
-the median are one idea is taken as given from D6; that the law's median is at s = γ follows under the premise). The
-stage below rests on the even turn (reading: at thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0
-gives none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the law's median only at γ =
-1, where it falls on the relation space's. Here s is the paper's coordinate on the relation space and γ its parameter
-(reading: not anything the read knows as γ, though it knows its own picked point). [F1, D5, D6, S6, D14]
+paper's coordinates, a description from outside (the read picks a point itself, away from home, Tom's later word; if the
+read's line from home is taken as s, the point is s = γ, the approved reading of a description from outside, given
+before Tom's word that there is just home to the horizon; whether the line is s is open, §8; as a reading, the read
+knows its point in its own terms but not where it falls in s); so choosing the thumb places the reader's median there
+(that the thumb and the median are one idea is taken as given from D6; that the law's median is at s = γ follows under
+the premise). The stage below rests on the even turn (reading: at thumb 1). Uniform in a would give another law; uniform
+in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the law's
+median only at γ = 1, where it falls on the relation space's. Here s is the paper's coordinate on the relation space and
+γ its parameter (reading: not anything the read knows as γ, though it knows its own picked point). [F1, D5, D6, S6, D14]
 
 **The places.** Given K and the reader's median, K places holding equal shares (a premise; the stage below lays such
 places) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s only once the reader's median is chosen (in the
@@ -205,6 +207,9 @@ between, the page's buttons sit F − round(F) off the stage's turns, §5), the 
 an edge. [F3, F4, F5, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
+
+(K is selected so that the distortion is below the tolerance, and the median is set besides: Tom's answer in §2; how the
+toolbar's gap below stands to the read's line from home is open, §8.) [S8, §4]
 
 **Two dials.** The median is the write's first dial (reading, from Tom's "the other dial" for the error dial, and the
 median in the write's "toolkit", Tom's word, read as the reader's median, §8) and the error dial its second: how much
@@ -308,14 +313,13 @@ the doubling a half turn round, which is mod π). Among weights with a density, 
 doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for the even turn,
 and Proposition 5, which carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on s² + 1 (both
 checked against the paper, 31 Dec 2026; the archived paper had cited Lemma 6 for the handover); uniqueness from
-ergodicity is a standard step taken here). For the handover, the conjugacy below also does this: carrying the doubling's
-uniqueness over by the conjugacy. The handover is the doubling a quarter turn on, conjugate to it by a rotation that
-keeps the even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ −
-π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is
-the one weight named above. With the exchange the density is not needed (Claude's derivation, checked by hand): a weight
-unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being
-unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the
-half turn (mod π) to two of the grid one level down, of half its length, a quarter turn apart, which that shift
+ergodicity is a standard step taken here). The handover is the doubling a quarter turn on, conjugate to it by a rotation
+that keeps the even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) =
+2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged as well, so it
+is the one weight named above. With the exchange the density is not needed (Claude's derivation, checked by hand): a
+weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so,
+being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ)
+of the half turn (mod π) to two of the grid one level down, of half its length, a quarter turn apart, which that shift
 exchanges, so each holds half its weight: every such interval holds its share, and the weight is the even turn, with or
 without a density. [S11, F7]
 
@@ -398,6 +402,11 @@ concerned how to lay its K) [§4, D6].
   point away from home agrees; reading: his "yes" answered whether the median is at home, his words "away from home"
   taken as the answer). Still open: whether that line is the paper's s or the read's own coordinate. Also open: what
   Tom's "other way around" turns round.
+- How the toolbar stands to Tom's one line from home to the horizon. The stage of §3, the gaps of §4 and the boxes of §5
+  are the toolbar's, laid on both sides of the focus with the median inside the focus button; Tom lays the read on one
+  line from home, its median away from home. Whether each side of the toolbar, from the focus out to the horizon, is a
+  read of its own, or the toolbar is other than the read, is asked of Tom; until then §3's stage, §4 and §5 describe the
+  toolbar. Likewise what distortion the tolerance bounds for the read, whose places touch end to end.
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point.
