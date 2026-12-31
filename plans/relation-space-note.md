@@ -84,9 +84,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   immediate environment has the most impact, so its read capacity must be focused there: the proportional near field
   (T50). The far field becomes logarithmically less impactful. A discrete thing optimizes its discrete read capacity by
   laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors known only
-  to the discrete thing (T51). (Reading: on the stage the places are densest at the focus and widen toward the horizon
-  (F3), a read whose capacity is focused near; the far environment, however far it extends, still gets places, only
-  wider ones.)
+  to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after; a smaller
+  median gives more of the read capacity to the near field and serves as a zoom (T52; derived in F2: K/2 places each
+  side of the median, every edge proportional to γ). (Reading: on the stage the places are densest at the focus and
+  widen toward the horizon (F3), a read whose capacity is focused near; the far environment, however far it extends,
+  still gets places, only wider ones.)
 
 ## 3. What follows
 
@@ -148,7 +150,7 @@ Illustration, not derived:
 ## 4. Open
 
 - How the median is chosen (T50, T51: a dynamic choice, on factors known only to the discrete thing).
-- Whether the proportional near field (D13) is D7's near field.
+
 - How the logarithmic falloff of impact (T51) stands to the stage's widths, 1 + s² (F3): places even in log s are not
   the stage's; whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read
   meets it, or whether the two disagree.
@@ -290,3 +292,6 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
 - **T51.** "The far field becomes logarithmically less impact full.   The way a discrete thing can optimize its discrete
   read capacity is to lay more of its capacity in the near field and less in the far field.   This is a dynamic choice,
   based on factors only know to the discreet thing." Then, of D13, S13 and §4 as Claude offered them: "Yes."
+- **T52.** "Yes.   The basic idea is that the  discreet read capacity is split at the median.   Half before and half
+  after.   A smaller median gives more of the read capacity to the near field and serves as a zoom." Then, of S13's
+  addition and §4's change as Claude offered them: "Add T52".
