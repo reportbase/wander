@@ -39,8 +39,8 @@ median; it knows where it stands, not where that is in the relation space.) [S6,
 ## 2. The read's capacity and its median
 
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
-given (a premise), and the places can be laid only once the median is chosen, given K and places of equal share (§3)
-(Tom's later words replace the earlier "with a median, k follows naturally"). [D8, S8, F2]
+given (a premise), and the places can be laid only once the reader's median is chosen, given K and places of equal share
+(§3) (Tom's later words replace the earlier "with a median, k follows naturally"). [D8, S8, F2]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here) (for even K, whether
@@ -49,19 +49,19 @@ a median is absolutely required somehow (reading: this median taken as the reade
 embedded reader's median and the relation space's are different. A median can only be defined about something you know
 about, its start, its end, its size (reading, which Tom approved: the reader knows its own read; reading, from Tom's
 words that it has no idea where a = b is: it does not know the relation space's start, end or size). The read's start
-and end are its own places counted, its first and last, 1 to K. The reader's median is relative to the location of the
-discrete thing, not to the relation space, and is created by the choice of a thumb: the thumb and the median are the
-same idea (reading: Tom's median here taken as the reader's, open, §8). (Reading: so the thing need not know where it is
-to place it.) [S7, S16, D6, D14, §4]
+and end are its own places counted, its first and last, 1 to K (Tom, asked). The reader's median is relative to the
+location of the discrete thing, not to the relation space, and is created by the choice of a thumb: the thumb and the
+median are the same idea (reading: Tom's median here taken as the reader's, open, §8). (Reading: so the thing need not
+know where it is to place it.) [S7, S16, D6, D14, §4]
 
 **The relation space's median.** It is a different median. Where it is (reading, which Tom approved as "at a = b", known
 from outside, not to the embedded read): the relation space's own ends, the two extremes of the ratio, are swapped by
 the exchange that turns the ratio over (the pair, the ends and the exchange, §6), and the one way the exchange leaves
-fixed, where a = b, is the middle between them (in s, §3, s = 1). In what sense it is the middle is Claude's
-mathematics, not what Tom approved: it is a median of every weight the exchange leaves unchanged, and the median if the
-weight has mass in every neighbourhood of a = b; a median of the range itself, with no weight, is not defined in s.
-Whether the relation space has a size in the sense a median needs, and who knows its start, end and size if not the
-embedded read, are open (§8). [D14, S11, §4]
+fixed, where a = b, is the middle between them (in s, §3, s = 1). In what sense it is the middle is Claude's mathematics
+(reading: beyond what Tom approved, "at a = b"): it is a median of every weight the exchange leaves unchanged, and the
+median if the weight has mass in every neighbourhood of a = b; a median of the range itself, with no weight, is not
+defined in s. Whether the relation space has a size in the sense a median needs, and who knows its start, end and size
+if not the embedded read, are open (§8). [D14, S11, §4]
 
 **The mean.** The mean can be known only if one knows the history, which is different from knowing the start, end and
 size. It has an additional constraint: over what period it is calculated. The mean is not operational but retrospective:
@@ -111,14 +111,15 @@ another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. 
 fixes the law's median only at γ = 1, where it falls on the relation space's. Here s and γ are the paper's coordinates
 on the relation space, not anything the read knows. [F1, D5, D6, S6, D14]
 
-**The places.** Given K and the median, K places holding equal shares (a premise; the stage below lays such places) have
-edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen. This is K split at its median
-(reading): for even K, K/2 places lie on each side; for odd K the median falls inside the middle place, with (K − 1)/2
-wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median,
-the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of
-fixed half-width d about it (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)] places, which grows as γ
-shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 +
-s²) wide, narrowest at s = 0 and widest toward the horizon; its width over s is least at the median, π/K. [F2]
+**The places.** Given K and the reader's median, K places holding equal shares (a premise; the stage below lays such
+places) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the reader's median is chosen. This is K
+split at its median (reading): for even K, K/2 places lie on each side; for odd K the median falls inside the middle
+place, with (K − 1)/2 wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) places, more as γ
+shrinks. About the median, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same
+whatever γ is; in a band of fixed half-width d about it (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)]
+places, which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5). With the thumb at 1 a place
+at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest toward the horizon; its width over s is least at the
+median, π/K. [F2]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -156,18 +157,19 @@ observation of that relation space and that toolbar, T53); the demo could be use
 leaves at K = 30 is in the next paragraph. [D9, S8, F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
-w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
-from it (the focus place itself is then a little under w; flat buttons and places agree to first order). The place at x
-(x the tangent, pixels over P, §3) spans about w(1 + x²), so its gap is about w·x². Over a bar of length S centred on
-the focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button widths, with n =
-S/w (the bar's length, not its count of buttons) and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places
-even in angle, or of equal share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44 (its bar on a
-1100-pixel test window; S depends on the window), K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives
-87.4, 174.8 and 552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1% (the 0.5% two larger errors cancelling:
-the formula 4% above the continuous form in K, the page 3.6%); in gaps at a given K it is above the page by about 1% at
-K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K = 40; 339.5 pixels against 226 at K = 30), so the
-excess is not steady in K. The 3.1% in K at G = 1 is mostly from the page's counting of whole and part buttons at the
-bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
+w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a
+width w from it (the focus place itself is then 2P·tan(π/2K), a little under w; flat buttons and places agree to
+first order). The place at x (x the tangent, pixels over P, §3) spans about w(1 + x²), so its gap is about w·x².
+Over a bar of length S centred on the focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈
+(π/w)·√(S³/(12G)); in button widths, with n = S/w (the bar's length, not its count of buttons) and g = G/w, K ≈
+π·√(n³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal share, touch end to end. On the
+page `fisheye-dial.html`, at S = 896 and w = 44 (its bar on a 1100-pixel test window; S depends on the window), K is
+87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a
+given G, by 0.5%, 2.2% and 3.1% (the 0.5% two larger errors cancelling: the formula 4% above the continuous form in
+K, the page 3.6%); in gaps at a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and
+far above at small K (29% at K = 40; 339.5 pixels against 226 at K = 30), so the excess is not steady in K. The 3.1%
+in K at G = 1 is mostly from the page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`).
+[F4, S8, D9]
 
 **The formula's own error.** A continuous form of the gaps is G = S − (2wK/π)·arctan X, with X = S·tan(π/K)/(2w)
 (`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1. In G at K = 87, 171 and 536 the formula is 9%,
@@ -227,25 +229,25 @@ along; the circle has no end of its own, so the seam is the stage's. [S9, D11, F
 
 ## 6. The weight
 
-The Cauchy mechanism can be stated without an angle, as the one weight the exchange and the doubling leave unchanged
-(below). The relation space's own, needing no premise, is the pair, the ends and the exchange (wording Tom approved,
-taken from the archived paper's "What it rests on" with one word dropped at Tom's later word and a reading added).
-(Reading: the exchange s → 1/s, the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²).) The doubling sends s >
-1 below 0, so it needs the signed slope over the whole line, more than the quarter turn of §1, which Tom's approved
-words do not give (reading). There the even turn is uniform on the signed half turn (θ from −π/2 to π/2), and the
-doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every equation below is mod π. Among weights with a density,
-only the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6,
-the doubling ergodic for the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s −
-1/s), Newton's method on s² + 1, a side remark here, the doubling alone sufficing; uniqueness from ergodicity is a
-standard step taken here). The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the
-even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so
-uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is the one
-weight named above. With the exchange the density is not needed (Claude's derivation, checked by hand): a weight
-unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being
-unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the
-half turn (mod π) to two of the grid one level down, of half its length, a quarter turn apart, which that shift
-exchanges, so each holds half its weight: every such interval holds its share, and the weight is the even turn, with or
-without a density. [S11, F7]
+The Cauchy mechanism, which rests on the even turn (reading: at thumb 1, §1), can be stated without an angle, as the one
+weight the exchange and the doubling leave unchanged (below). The relation space's own, needing no premise, is the pair,
+the ends and the exchange (wording Tom approved, taken from the archived paper's "What it rests on" with one word
+dropped at Tom's later word and a reading added). (Reading: the exchange s → 1/s, the doubling a ratio composed with
+itself, s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs the signed slope over the whole line, more
+than the quarter turn of §1, which Tom's approved words do not give (reading). There the even turn is uniform on the
+signed half turn (θ from −π/2 to π/2), and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every
+equation below is mod π. Among weights with a density, only the even turn is unchanged by the doubling (classical: Chin,
+Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for the even turn, and Proposition 5, which
+carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on s² + 1, a side remark here, the doubling
+alone sufficing; uniqueness from ergodicity is a standard step taken here). The handover is the doubling a quarter turn
+on, conjugate to it by a rotation that keeps the even turn and takes weights with a density to weights with a density
+(with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the
+even turn unchanged as well, so it is the one weight named above. With the exchange the density is not needed (Claude's
+derivation, checked by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by
+D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes
+back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the grid one level down, of half its length,
+a quarter turn apart, which that shift exchanges, so each holds half its weight: every such interval holds its share,
+and the weight is the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 
