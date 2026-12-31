@@ -160,14 +160,15 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   are both discrete and continuous, and are how the two worlds are bridged (T116); the same K slots are reused in such a
   way that they seem to be continuous (T117); the read's K places and the toolbar's K slots are the same K slots (T117,
   Tom's "yes" to whether they are one set seen from the discrete side and the continuous side); the wrap around is the
-  discrete meeting the continuous (T115); the wrap around is the gift of geometry: if it did not wrap, the discrete and
-  the continuous would never be bridged, the discrete would not interface with the continuous (T121; "would" supplied).
-  (Reading: discrete as K counted; whether they are continuous, T44 and T116, or seem so by their reuse, T117, is open,
-  §4.) The K buttons are reused, being discrete, and loop around continuously to capture the complete system (T47). The
-  paint is continuous (T44). It is the world's, and it can move; the buttons are boxes laid on it (T78, T79), re-laid in
-  every read (T81). There are two freedoms, the paint and the boxes laid on it; each can be moved relative to the other
-  (T80). The paint changes when the buttons are moved (T44; reading: the paint a box holds changes when the boxes are
-  re-laid, T81). Each part of the continuous paint is given a button, but not literally, because K is discrete (T46).
+  discrete meeting the continuous (T115); the geometry is universal, so where the wrap falls is not a detail of each
+  relation space (T127); the wrap around is the gift of geometry: if it did not wrap, the discrete and the continuous
+  would never be bridged, the discrete would not interface with the continuous (T121; "would" supplied). (Reading:
+  discrete as K counted; whether they are continuous, T44 and T116, or seem so by their reuse, T117, is open, §4.) The K
+  buttons are reused, being discrete, and loop around continuously to capture the complete system (T47). The paint is
+  continuous (T44). It is the world's, and it can move; the buttons are boxes laid on it (T78, T79), re-laid in every
+  read (T81). There are two freedoms, the paint and the boxes laid on it; each can be moved relative to the other (T80).
+  The paint changes when the buttons are moved (T44; reading: the paint a box holds changes when the boxes are re-laid,
+  T81). Each part of the continuous paint is given a button, but not literally, because K is discrete (T46).
 - **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn (reading: at thumb 1); it can be stated
   without an angle, as the one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s;
   the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a
@@ -236,42 +237,43 @@ the same across reads; F2's K given and places of equal share) it says so, and w
   (T101's approved reading: a description from outside; that the read does not know it is a reading, from T87); it knows
   the point it picks, m, but not where m falls in s, as γ if the line is s (reading, D6). Swapping a and b takes thumb γ
   to 1/γ; it fixes the law's median only at γ = 1, where it falls on the relation space's (D14).
-- **F2. The places need the median** (S7, S8, D8, F1, D6, S13; D5 through F1). K is given (a premise) and the median
-  splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
-  finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s, the
-  note's coordinate from outside, only once the reader's median (D6) is chosen (in F3's x, defined from s/γ, they do not
-  depend on γ; on D6's reading of T111, a line from home out, not s, they are laid from the point the read picks). This
-  is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K the median falls
-  inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) of
-  them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s, the count
-  between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of fixed
-  half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ
-  shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put more places. With
-  the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞; its width over s is
-  least at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1): the edges against
-  their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a smooth rise, its
-  widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03, 10.2
-  after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a fixed multiple of
-  the last near the median (1.22, 1.23, 1.25, 1.29) (reading: T106's and T108's "logarithmic", open, §4); toward s = ∞
-  the rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from
+- **F2. The places and the median, in the half-Cauchy's case** (T125: the details differ between relation spaces) (S7,
+  S8, D8, F1, D6, S13; D5 through F1). K is given (a premise) and the median splits it (S7, S8). K places holding
+  equal shares (a premise here; F3 derives the stage's places from D10 and F1 and finds them such, using F2 only to
+  name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s, the note's coordinate from outside,
+  only once the reader's median (D6) is chosen (in F3's x, defined from s/γ, they do not depend on γ; on D6's reading
+  of T111, a line from home out, not s, they are laid from the point the read picks). This is K split at its median
+  (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K the median falls inside the middle
+  place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) of them (the
+  half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s, the count between
+  s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of fixed half-width
+  d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ shrinks (0.52
+  of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put more places. With the thumb
+  at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞; its width over s is least
+  at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1): the edges against their
+  count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a smooth rise, its widths
+  growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03, 10.2 after
+  it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a fixed multiple of the
+  last near the median (1.22, 1.23, 1.25, 1.29) (reading: T106's and T108's "logarithmic", open, §4); toward s = ∞ the
+  rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from
   before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one
-  half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s, denominator and
-  numerator switched (T107), the half after is the mirror of the half before. This curve runs from s = 0; the same
-  curve, every other edge, runs in the stage's |x| from the focus (the toolbar's, §4), tan(πk/K) = 0, 0.20, 0.41, 0.67,
-  1, 1.50, 2.41, 5.03, where |x| = 1, the points of this curve at s = √2 − 1 and √2 + 1, F2's edges j = K/4 and j = 3K/4
-  when K is a multiple of 4, both needed for the split, splits F2's K/2 places nearest the focus from the K/2 farthest,
-  not D6's median (an edge between two places for even K), which on the line from home out (T114) is at m, away from
-  home (when K is a multiple of 4 the two points s = √2 ∓ 1 are both edges of F2's places, j = K/4 and 3K/4, and centres
-  of the stage's places k = ∓K/4, which F3 centres on the turns kπ/K: the two sets of places differ); and s = 0 is the
-  stage's seam (F3). On D6's line from home (Claude's mathematics, under F2's premise of places of equal share and a
-  premise of Claude's own, F1's even turn carried over to r/m, which T111's "the cautchy takes care of the rest" does
-  not fix, r the distance from home and m the picked point): the places' edges are m·tan(πj/2K), half the places between
-  home and m for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²), is largest at
-  home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, T111's closer point. Taken as
-  F2's s, home at s = 0, where F3 puts the stage's seam and the relation space has an end, this would fix the reader's
-  place in it against T59, T61 and T89 (Claude's identification, not T111's or T112's); as the read's own coordinate r ≥
-  0, with no link to s, there is no such clash. T114 sets aside any second side: the K places are this one line, on
-  which T106's halves lie (reading of T114).
+  half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s, denominator
+  and numerator switched (T107), the half after is the mirror of the half before. This curve runs from s = 0; the same
+  curve, every other edge, runs in the stage's |x| from the focus (the toolbar's, §4), tan(πk/K) = 0, 0.20, 0.41,
+  0.67, 1, 1.50, 2.41, 5.03, where |x| = 1, the points of this curve at s = √2 − 1 and √2 + 1, F2's edges j = K/4 and
+  j = 3K/4 when K is a multiple of 4, both needed for the split, splits F2's K/2 places nearest the focus from the K/2
+  farthest, not D6's median (an edge between two places for even K), which on the line from home out (T114) is at m,
+  away from home (when K is a multiple of 4 the two points s = √2 ∓ 1 are both edges of F2's places, j = K/4 and 3K/4,
+  and centres of the stage's places k = ∓K/4, which F3 centres on the turns kπ/K: the two sets of places differ); and
+  s = 0 is the stage's seam (F3). On D6's line from home (Claude's mathematics, under F2's premise of places of equal
+  share and a premise of Claude's own, F1's even turn carried over to r/m, which T111's "the cautchy takes care of the
+  rest" does not fix, r the distance from home and m the picked point): the places' edges are m·tan(πj/2K), half the
+  places between home and m for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²),
+  is largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, T111's closer
+  point. Taken as F2's s, home at s = 0, where F3 puts the stage's seam and the relation space has an end, this would
+  fix the reader's place in it against T59, T61 and T89 (Claude's identification, not T111's or T112's); as the read's
+  own coordinate r ≥ 0, with no link to s, there is no such clash. T114 sets aside any second side: the K places are
+  this one line, on which T106's halves lie (reading of T114).
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -376,7 +378,9 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   side" weighs toward F2's split, the median on an edge, without settling it.
 - How the median being "needed for K" (T32, S7) stands to a K the error dial gives without the median's value (F4, S8).
   In part answered by T112 and T113: a K is selected, the slots are laid so that the distortion is below the tolerance,
-  and the median is set besides (reading: K selected by the distortion, joining T112 and T113).
+  and the median is set besides (reading: K selected by the distortion, joining T112 and T113). T124 orders it: first
+  the slots are laid so that they seem continuous, then the median is set; T125: conceptually, the details differing
+  between relation spaces.
 - How the median is chosen (T50, T51; reading: T51's "dynamic choice", said of how capacity is laid between the near and
   far fields, taken for the median: a dynamic choice, on factors known only to the discrete thing). In part answered by
   T90: it reflects the thing's situation, small to focus near, large to focus far.
@@ -423,7 +427,8 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   seam, and at the focus, s = 1, is half that; T114 puts home at the start of a line out to the horizon, below.
 - Who sets the median: the write sets it (T39), the embedded read defines it (T109) and picks a point away from home to
   define it (T111); D5 and S5 keep the read and the write apart, and T92 approved the reader (not the read) setting it
-  by its write. How the read's defining and picking stand to the write's setting is open.
+  by its write. How the read's defining and picking stand to the write's setting is open; T124 tells the embedded
+  vantage to set the median, second, after laying its slots.
 - Claude's premises in §3: F1's even turn in s/γ, on which the thumb-γ law, F2 and F3's match to F2 rest; the same even
   turn carried over to r/m on D6's line from home, on which F2's edges m·tan(πj/2K) and density there rest; F3's stage
   linear in θ; F5's K taken the same across reads. None is in Tom's words.
@@ -458,16 +463,18 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   whether the K slots are continuous or seem so (S10). What distortion T113's tolerance bounds is answered by T122 and
   T123: the gap between the discrete and the continuous, F4's gap between the flat buttons and the curve (S8); whether
   that gap falls on the read's slots is the item on the read's gaps above (reading: places even in angle touch end to
-  end, which is the continuous side, and their swelling, 1 + (r/m)², is not a gap; if the read's slots had no gap at any
-  K, T113 would bound nothing and T112's selected K would select nothing, so the reading that the read's slots have no
-  gap is not taken). Tensions not settled: F6 puts the wrap at the toolbar's seam, a quarter turn from the focus, while
-  this item's reading puts it on the line from home, and home need not be the focus; T117 makes the read's places the
-  toolbar's slots while T120 gives the reader no ideas about the array of buttons (reading: it lays the slots without
-  knowing the array); T120's "all it has to do is lay down k slots" beside T111's picked point and T90's chosen median,
-  answered by T124: they are different, first the slots are laid, then the median is set; T124's order is conceptual and
-  the precise details differ between relation spaces (T125), so F2's edges m·tan(πj/2K), which depend on m, are one
-  case's details, not a conflict with the order (reading); the toolbar is another (T126); and if T119's "no" denied the
-  wrap, it would stand against T121.
+  end, which is the continuous side, and their swelling, 1 + (r/m)², is not a gap; under T123 the gap is between the
+  flat drawing and the curve, which exists at every K whatever the read's slots are, so T113 bounds it either way).
+  Tensions not settled: F6 puts the wrap at the toolbar's seam, a quarter turn from the focus, while this item's reading
+  puts it on the line from home, and home need not be the focus; T127 says where the wrap falls is not a detail of each
+  relation space: the geometry is universal (reading, asked of Tom: the wrap always at the horizon, a quarter turn from
+  home, so the two differ only in which point is measured from); T117 makes the read's places the toolbar's slots while
+  T120 gives the reader no ideas about the array of buttons (reading: it lays the slots without knowing the array);
+  T120's "all it has to do is lay down k slots" beside T111's picked point and T90's chosen median, answered by T124:
+  they are different, first the slots are laid, then the median is set; T124's order is conceptual and the precise
+  details differ between relation spaces (T125), so F2's edges m·tan(πj/2K), which depend on m, are one case's details,
+  not a conflict with the order (reading); the toolbar is another (T126); and if T119's "no" denied the wrap, it would
+  stand against T121.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
@@ -780,3 +787,5 @@ are withdrawn. T1 to T4 are from before the note was begun.
   different between different relation spaces" (To Claude's question: are the slots laid evenly first, with the median
   then setting how far out they reach?)
 - **T126.** "yes" (To Claude's question: is the toolbar on the page one such case, with its own details?)
+- **T127.** "no, the geometry is universal" (To Claude's question: is where the wrap falls also a detail of each relation
+  space?)
