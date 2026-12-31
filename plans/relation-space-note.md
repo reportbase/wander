@@ -74,6 +74,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   over the whole line: more than D1, which T48 does not give; F7.) The relation space's own, needing no premise, is the
   pair, the ends, the nexus and the exchange (T48, the wording Tom said yes to; taken from the archived *Reads and
   Writes*, "What it rests on"; the note's F7 gives the classical uniqueness).
+- **S12. Embedding.** Every discrete thing is embedded in a continuous environment, and must read that continuity in
+  its own discrete terms (T49). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the
+  paint (S10, F5), are cases of it.)
 
 ## 3. What follows
 
@@ -267,3 +270,5 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   one weight the exchange and the doubling leave unchanged. The relation space's own, needing no premise, is the pair,
   the ends, the nexus and the exchange.": "yes". ("weve next discussed that.  you added it", of the archived paper's
   handover, which Claude had put into S11 afterwards; taken out.)
+- **T49.** "every discrete thing is embedded in  continuous environment.   it must read that continuity in its own
+  discrete terms." Then, of S12 as Claude offered it: "yes".
