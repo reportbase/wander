@@ -67,19 +67,18 @@ vocabulary rule is the note's head and T25; where the paper uses "paint" in its 
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise of §3's; Tom's "a K … is selected" is below), and the places can be laid in s, the paper's coordinate
 from outside, only once the reader's median is chosen (§3), given K and places of equal share (§3) (Tom's later words
-replace the earlier "with a median, k follows naturally"). Tom: K capacity is laid from home to horizon (the paper's
-note: the horizon is not read here; home is given only as below); a K that collapses the fish eye distortion "to b
-below" is selected; the median is also set, which changes how much paint falls in each bucket. Asked whether "b below"
-meant "be below", Tom: "yes, the k slots most be laid in such a way that distortion is below the tolerance" (reading:
-the tolerance as the error dial; the gap of §4 is that of the toolbar's flat buttons, while the stage's places, even in
-angle, touch end to end, so what distortion it bounds for the read is answered in part, below; Tom: "that is the
-continuous k slots", reading: "that" taken as the toolbar (it could name the side from home to the horizon instead, §8);
-with the read's places being the toolbar's slots, whether those places have the gaps of §4, or touch end to end, is
-open, §8). Tom: distortion means the discrete and continuous have a gap; a gap means that the discrete is not
-continuously drawn; asked whether a K is selected so that the total gap between the flat buttons and the curve stays
-below the tolerance, "yes" (reading: the gap of §4, measured on one bar from its middle, is that gap on the toolbar).
-(Reading, under the premises of §3: moving the median moves every edge, so each place covers another stretch of the
-paint.) [D8, S8, F2, D6, S7]
+replace the earlier "with a median, k follows naturally"). Tom: K capacity is laid from home to horizon (home is given
+only as below); a K that collapses the fish eye distortion "to b below" is selected; the median is also set, which
+changes how much paint falls in each bucket. Asked whether "b below" meant "be below", Tom: "yes, the k slots most be
+laid in such a way that distortion is below the tolerance" (reading: the tolerance as the error dial; the gap of §4 is
+that of the toolbar's flat buttons, while the stage's places, even in angle, touch end to end, so what distortion it
+bounds for the read is answered in part, below; Tom: "that is the continuous k slots", reading: "that" taken as the
+toolbar (it could name the side from home to the horizon instead, §8); with the read's places being the toolbar's slots,
+whether those places have the gaps of §4, or touch end to end, is open, §8). Tom: distortion means the discrete and
+continuous have a gap; a gap means that the discrete is not continuously drawn; asked whether a K is selected so that
+the total gap between the flat buttons and the curve stays below the tolerance, "yes" (reading: the gap of §4, measured
+on one bar from its middle, is that gap on the toolbar). (Reading, under the premises of §3: moving the median moves
+every edge, so each place covers another stretch of the paint.) [D8, S8, F2, D6, S7]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here; for even K, whether
@@ -255,7 +254,7 @@ turn, as the page lays them) hold equal shares of the law, as any K places of eq
 places above: they are centred on their edges, below), and the focus is s = 1 by the premise, in the paper's
 coordinates, which the read does not know [S6]; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per
 pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/π)/(1 + x²) places: the Cauchy density, K
-times. For even K the stage's turns are the edges of the places of the law above (F2), all but the seam's turn, which is
+times. For even K the stage's turns are the edges of the places of the law above [F2], all but the seam's turn, which is
 the range's end; for odd K, their middles in angle (each place's median), not in slope. The toolbar lays out the stage
 (the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons are the
 stage's K places as drawn (reading), flat, agreeing with the places to first order (§4), and for even K, on the page,
@@ -272,21 +271,22 @@ turn (k − f)π/K), the median inside the focus button and not on an edge. [F3,
 besides, §2; Tom said yes to a K selected so that the total gap stays below the tolerance (§2); how the toolbar's gap
 below stands to the read's line from home is open, §8.) [S8, §4]
 
-**Two dials.** The median is the write's first dial (reading, from Tom's "the other dial" for the error dial, and the
-median in the write's "toolkit", Tom's word, read as the reader's median, §8) and the error dial its second: how much
-distortion the write allows (Claude's wording). The toolbar works fine with distortions; it is just not uniform. On a
-toolbar of square buttons the distortion would be the total space between the buttons. For the toolbar how much to allow
-is an aesthetic question; for other relation spaces it may be functional. Where K is not laid seamlessly over the read's
-horizon, the write has gaps (Claude's joining of Tom's condition, K not laid seamlessly over the read's horizon, to his
-words that the write just has gaps), and maybe the write will write nonsense. Which way of laying cells to take (Tom,
-T42 in the note: "you have various options to create sells l seamless tiles"; the note's §5 reading: "sells l" as "cells
-or") is "the dials question" (T65's word; reading: the write takes it; one dial or both, from the page's two dials),
-unique to each relation space and embedded read; how distortion affects the embedded read and write is unique to each.
-The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an
-observation of that relation space and that toolbar, T53); the demo could be used to derive K (reading: the demo is
-`fisheye-dial.html`, its toolbar). Reading: the 30 is of the toolbar Tom speaks of, not of that page; what that page
-leaves at K = 30, counted over its half turn (its bar then shows about 15.6 buttons; whether Tom's 30 were those in view
-or all round is left open), is in the next paragraph. [D9, S8, F4]
+**Two dials.** The median is the write's first dial (reading, from Tom's "the other dial" for the error dial, the
+sentence of his that his later words leave standing, and the median in the write's "toolkit", Tom's word, read as the
+reader's median, §8) and the error dial its second: how much distortion the write allows (Claude's wording). The toolbar
+works fine with distortions; it is just not uniform. On a toolbar of square buttons the distortion would be the total
+space between the buttons. For the toolbar how much to allow is an aesthetic question; for other relation spaces it may
+be functional. Where K is not laid seamlessly over the read's horizon, the write has gaps (Claude's joining of Tom's
+condition, K not laid seamlessly over the read's horizon, to his words that the write just has gaps), and maybe the
+write will write nonsense. Which way of laying cells to take (Tom, T42 in the note: "you have various options to create
+sells l seamless tiles"; the note's §5 reading: "sells l" as "cells or") is "the dials question" (T65's word; reading:
+the write takes it; one dial or both, from the page's two dials), unique to each relation space and embedded read; how
+distortion affects the embedded read and write is unique to each. The fisheye distortion factors in somehow; on the
+toolbar, at about 30 buttons it is not noticeable (Tom, T36; an observation of that relation space and that toolbar,
+T53); the demo could be used to derive K (reading: the demo is `fisheye-dial.html`, its toolbar). Reading: the 30 is of
+the toolbar Tom speaks of, not of that page; what that page leaves at K = 30, counted over its half turn (its bar then
+shows about 15.6 buttons; whether Tom's 30 were those in view or all round is left open), is in the next paragraph. [D9,
+S8, F4]
 
 **The gaps, counted.** (K in this section is the page's count of buttons over its half turn, which is the array's n of
 §5, the read's K by Claude's reading, open, §8; the count the bar shows is engineering [S8, S18].) Buttons of one flat
@@ -339,26 +339,26 @@ geometry is universal (T127, §2). [S10, F5]
 
 **Written out.** The paint is p(u, t), u along a line with no end, the unwrapped turn (not the toolbar's tangent line of
 §3 and §4), in buttons for this read's K (K buttons to the stage's half turn, π, and K taken to be the same from read to
-read, Claude's premise), and t time; p does not depend on the read's focus F (the page's focus is f, button k at the
-turn (k − f)π/K, so that its boxes sit f − round(f) behind the read's, with the even-K exception below). Each read lays
-its K boxes about F: box j covers [F + j − ½, F + j + ½), at the turn jπ/K from the focus, for the K whole numbers j
-from −(K − 1)/2 to (K − 1)/2 for odd K, and from −K/2 + 1 to K/2 for even K. The boxes are one run of the line about F;
-for odd K it ends at F ± K/2, the seam, a quarter turn of the stage (π/2) from the focus (in this model, by
-construction; where the geometry's seam falls is open, §8), and for even K the box at j = K/2 is centred on the seam.
-Which box is which from one read to the next is a labelling. What follows of the page is a report of
-`fisheye-dial.html`'s code, checked against it, not a derivation: on the page's labelling, button k lies on [c − ½, c +
-½) with c = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, when F is k + K/2 + nK, for
-any K, taken by the page's labelling to the side ahead of F; the page's position rule takes the same tie behind, at the
-quarter turn, where it draws no button, so a tied box is not shown); for odd K, and for even K with F − round(F) ≥ 0,
-the page's run is the read's moved back by F − round(F) (the page's centres round(F) + j, the read's F + j), and for
-even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end, behind; and as F
-moves past k + K/2 + nK for any whole n, c steps by K and button k takes a new stretch. For even K the read's seam box,
-at the quarter turn, has no place on the tangent bar; the page's box for it, moved back by F − round(F), is at that turn
-only when F is whole, where the page draws K − 1 boxes, and otherwise, for K above about π√(S/4w), 7 at S = 896 and w =
-44, lies past the bar's ends; at smaller K it can stand inside the bar, at P·cot((F − round F)π/K) from the middle, 183
-px at K = 4, F = 0.3. If successive reads' F go along the line without bound both ways, each at most K from the last,
-every point is held in turn by the read's K boxes, by at most one at a time (on the page, for even K, steps of K can
-leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not a mark in the play.
+read, Claude's premise), and t time; p does not depend on the read's focus F (the page's focus is f, a number apart from
+the read's F, button k at the turn (k − f)π/K, so that its boxes sit f − round(f) behind the read's, with the even-K
+exception below). Each read lays its K boxes about F: box j covers [F + j − ½, F + j + ½), at the turn jπ/K from the
+focus, for the K whole numbers j from −(K − 1)/2 to (K − 1)/2 for odd K, and from −K/2 + 1 to K/2 for even K. The boxes
+are one run of the line about F; for odd K it ends at F ± K/2, the seam, a quarter turn of the stage (π/2) from the
+focus (in this model, by construction; where the geometry's seam falls is open, §8), and for even K the box at j = K/2
+is centred on the seam. Which box is which from one read to the next is a labelling. What follows of the page is a
+report of `fisheye-dial.html`'s code, checked against it, not a derivation: on the page's labelling, button k lies on [c
+− ½, c + ½) with c = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, when F is k + K/2 +
+nK, for any K, taken by the page's labelling to the side ahead of F; the page's position rule takes the same tie behind,
+at the quarter turn, where it draws no button, so a tied box is not shown); for odd K, and for even K with F − round(F)
+≥ 0, the page's run is the read's moved back by F − round(F) (the page's centres round(F) + j, the read's F + j), and
+for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end, behind; and
+as F moves past k + K/2 + nK for any whole n, c steps by K and button k takes a new stretch. For even K the read's seam
+box, at the quarter turn, has no place on the tangent bar; the page's box for it, moved back by F − round(F), is at that
+turn only when F is whole, where the page draws K − 1 boxes, and otherwise, for K above about π√(S/4w), 7 at S = 896 and
+w = 44, lies past the bar's ends; at smaller K it can stand inside the bar, at P·cot((F − round F)π/K) from the middle,
+183 px at K = 4, F = 0.3. If successive reads' F go along the line without bound both ways, each at most K from the
+last, every point is held in turn by the read's K boxes, by at most one at a time (on the page, for even K, steps of K
+can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not a mark in the play.
 `fisheye-dial.html` draws this; that its run of boxes is the read's moved back by F − round(F), with the even-K seam box
 as stated, was checked numerically for K = 3 to 6; and in a browser: turning the bar by 3 buttons carries the stretches
 with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the paint can change and the
@@ -434,47 +434,49 @@ horizon to horizon above does not settle, having been said of the viewport; read
 and the tolerance selects this K, §8). [S18, F8, §4]
 
 **The geometry the toolbar reveals.** Tom: the engineering is to be separated from the underlying geometry, and the
-question to ask is what geometry is revealed by the engineering (T132, T135). After Claude's answer to T138 called this
-geometry classical, Tom said the classical does not ask about K (T139), and that the fact that K is both discrete and
-continuous is the insight (T140); (7) lays this out at his yes (T141). What follows is Claude's answer, a reading, open
-to Tom. Set aside as engineering the even row when the buttons fit, the pitch and its 16 pixels, the inset, the
-viewport's arbitrary width and the count it shows, buttons partly shown, floating point at the horizon, the pointer's
-window x, the throw and the wheel. What is left, geometry by Claude's reading except where (5) to (7) say it is open
-(§8): (1) n equal shares of a half turn, button k at the turn (k − f)π/n and the place σ = tan((k − f)π/n); equal shares
-of a turn carried by the tangent are the places of the Cauchy, (n/π)/(1 + σ²) buttons per unit σ, so the button centres
-stand at the n points of equal turn, each in one of the n places of equal share of a Cauchy in σ (the buttons themselves
-are flat, §3, §4), its median at the focus, σ = 0, and its quartiles at σ = ±1 (under §3's premise s = √2 ± 1, σ = +1
-the larger, §3's edge 3n/4 when 4 divides n; when n is a multiple of 4 and f is whole, the buttons n/4 from the focus):
-the toolbar lays places as a Cauchy read lays them (reading: the read is said to be Cauchy, not how a read lays its
-places; that the toolbar is a read is not said, Tom's reader is the finger; its places are two-sided about its focus,
-its median there, where the read lies on one line from home with its median at a picked point, open, §8). (2) One
-tangent makes all the places: from τ = tan(π/n), each next by tangent addition, (Claude's abstraction; the code takes at
-most n/2 steps each way and never passes σ = ∞, so at a tie, where the orbit's point is ∞, it gives a large finite slope
-or none, as §5 reports) the orbit of σ₀ under the cyclic group of order n generated by the turn π/n acting on σ, with no
-angle computed beyond τ and the nearest button's own tangent. (3) The spacing grows as 1 + σ², the tangent's derivative:
-even in the turn, widening in σ (§3's widths, §4's gaps). (4) A place is read back by one arctangent, and turning the
-ring changes f alone: the Cauchy's median stays at σ = 0, the bar's middle, and its scale P does not change; which
-button stands there changes. (5) The half turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2 (that
-it is the geometry's horizon a reading of Tom's short answers; asked it, he did not understand the question, and asked
-whether the point is part of the geometry, he did not know), where the numbering mod n meets itself, the code's wrap
-(that the wrap is geometry is Tom's; that it falls here in the geometry is the same reading, left open when he was
-asked); that point is the seam of §5 and §3's s = 0 or ∞, and σ with it is a circle (the projective line). (6) P plays
-the Cauchy's scale (its value, pitch/tan(π/n), is the pitch, engineering, over a factor set by n, which on the reading
-of §8 is the read's K, which (7) sorts from the classical (reading); its role is geometry): P out is σ = ±1, the place
-n/4 from the focus when n is a multiple of 4 and f is whole. What the engineering does not reveal: whether the button
-pressed, held under the finger, is the read's home, and the median the write sets, since no control moves σ = 0. (7) K,
-discrete and continuous (the sorting Claude's, the mathematics derived): the density's shape, its median, quartiles and
-scale in (1) to (6) are the classical Cauchy's (the classical asks no count, Tom; how this stands to n places of equal
-share and the group of order n being classical objects too is open, §8), and the count n and the group of order n in
-them are what (7) assigns to K; that the count n in them is what the toolbar adds, the read's K on §8's reading, is
-Claude's reading, put to Tom as a question that he answered with the insight, not a yes. K is discrete: n places, a
-count; the turn in steps of π/n, n of which close the cyclic group of (2); the numbering mod n, the wrap of (5); and
-flat buttons that leave gaps on the curve, the tolerance selecting the count (§2, §4). K is continuous: the places of
-equal share touch end to end, covering the line closed by (5)'s point with no gap and no overlap (§3, §4; that the point
-is the geometry's is (5)'s reading, open); the focus f takes every real value, as Tom approved (Claude's narrowing from
-the code: it reduces f mod n, so f takes every value on the circle of length n; the page's focus in §5 runs on the
-unbounded line, which the circle is taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction;
-and the turn itself is continuous in f (the controls that move it, the drag and the wheel, are engineering). [S19, F9,
+question to ask is what geometry is revealed by the engineering (T132, T135). After Claude's answer to T138 called
+this geometry classical, Tom said the classical does not ask about K (T139), and that the fact that K is both discrete
+and continuous is the insight (T140); (7) lays this out at his yes (T141). Asked then which classical he meant, he
+said the read has no idea of N (T142). What follows is Claude's answer, a reading, open to Tom. Set aside as
+engineering, by Claude's sorting (Tom ruled only the viewport's width and, by reading, its count), the even row when
+the buttons fit, the pitch and its 16 pixels, the inset, the viewport's arbitrary width and the count it shows,
+buttons partly shown, floating point at the horizon, the pointer's window x, the throw and the wheel. What is left,
+geometry by Claude's reading except where (5) to (7) say it is open (§8): (1) n equal shares of a half turn, button k
+at the turn (k − f)π/n and the place σ = tan((k − f)π/n); equal shares of a turn carried by the tangent are the places
+of the Cauchy, (n/π)/(1 + σ²) buttons per unit σ, so the button centres stand at the n points of equal turn, each in
+one of the n places of equal share of a Cauchy in σ (the buttons themselves are flat, §3, §4), its median at the
+focus, σ = 0, and its quartiles at σ = ±1 (under §3's premise s = √2 ± 1, σ = +1 the larger, §3's edge 3n/4 when 4
+divides n; when n is a multiple of 4 and f is whole, the buttons n/4 from the focus): the toolbar lays places as a
+Cauchy read lays them (reading: the read is said to be Cauchy, not how a read lays its places; that the toolbar is a
+read is not said, Tom's reader is the finger; its places are two-sided about its focus, its median there, where the
+read lies on one line from home with its median at a picked point, open, §8). (2) One tangent makes all the places:
+from τ = tan(π/n), each next by tangent addition, (Claude's abstraction; the code takes at most n/2 steps each way and
+never passes σ = ∞, so at a tie, where the orbit's point is ∞, it gives a large finite slope or none, as §5 reports)
+the orbit of σ₀ under the cyclic group of order n generated by the turn π/n acting on σ, with no angle computed beyond
+τ and the nearest button's own tangent. (3) The spacing grows as 1 + σ², the tangent's derivative: even in the turn,
+widening in σ (§3's widths, §4's gaps). (4) A place is read back by one arctangent, and turning the ring changes f
+alone: the Cauchy's median stays at σ = 0, the bar's middle, and its scale P does not change; which button stands
+there changes. (5) The half turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2 (that it is the
+geometry's horizon a reading of Tom's short answers; asked it, he did not understand the question, and asked whether
+the point is part of the geometry, he did not know), where the numbering mod n meets itself, the code's wrap (that the
+wrap is geometry is Tom's; that it falls here in the geometry is the same reading, left open when he was asked); that
+point is the seam of §5 and §3's s = 0 or ∞, and σ with it is a circle (the projective line). (6) P plays the Cauchy's
+scale (its value, pitch/tan(π/n), is the pitch, engineering, over a factor set by n, which on the reading of §8 is the
+read's K, which (7) sorts from the classical (reading); its role is geometry): P out is σ = ±1, the place n/4 from the
+focus when n is a multiple of 4 and f is whole. What the engineering does not reveal: whether the button pressed, held
+under the finger, is the read's home, and the median the write sets, since no control moves σ = 0. (7) K, discrete and
+continuous (the sorting Claude's, the mathematics derived): the density's shape, its median, quartiles and its scale
+in σ in (1) to (6) are the classical Cauchy's, the scale in σ (in pixels P carries n, (6)) (the classical does not ask
+about K, Tom; how this stands to n places of equal share and the group of order n being classical objects too is open,
+§8), and the count n and the group of order n in them are what (7) assigns to K; that the count n in them is what the
+toolbar adds, the read's K on §8's reading, is Claude's reading, put to Tom as a question that he answered with the
+insight, not a yes. K is discrete: n places, a count; the turn in steps of π/n, n of which close the cyclic group of
+(2); the numbering mod n, the wrap of (5); and flat buttons that leave gaps on the curve, the tolerance selecting the
+count (§2, §4). K is continuous: the places of equal share touch end to end, covering the line closed by (5)'s point
+with no gap and no overlap (§3, §4; that the point is the geometry's is (5)'s reading, open); the focus f takes every
+real value, as laid out at Tom's yes (Claude's narrowing from the code: it reduces f mod n, so f takes every value on
+the circle of length n; the page's focus in §5 runs on the unbounded line, which the circle is taken from), the
+nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction; and the turn itself is continuous in f. [S19, F9,
 F8, D5, F3, F6, F2, F4]
 
 ## 6. The weight
@@ -484,24 +486,25 @@ weight the exchange and the doubling leave unchanged (below). The relation space
 the ends and the exchange (wording Tom approved, taken from the archived paper's "What it rests on" with one word
 dropped at Tom's later word and a reading added). (Reading: the exchange s → 1/s, the doubling a ratio composed with
 itself, s ⊕ s = 2s/(1 − s²).) [S11] The handover, s → ½(s − 1/s), is not part of the weight as Tom approved it (Tom:
-"you added it"; Claude's note in §5: it was taken out of that wording) [§5, T48]; it is the doubling a quarter turn on,
-§3's identity; below it appears in the citation, where Proposition 5 carries the doubling's ergodicity over to it, and
-in the conjugacy that follows it. [F7, S11] The doubling sends s > 1 below 0, so it needs the signed slope over the
-whole line, more than the quarter turn of §1, which Tom's approved words do not give (reading). There the even turn is
-uniform on the signed turn, and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every equation below is
-mod π (F7 takes the doubling a half turn round, which is mod π). Among weights with a density, only the even turn is
-unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for
-the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on
-s² + 1 (both checked against the paper, 31 Dec 2026; the archived paper had cited Lemma 6 for the handover); uniqueness
-from ergodicity is a standard step taken here). The handover is the doubling a quarter turn on, conjugate to it by a
-rotation that keeps the even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2,
-h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged
-as well, so it is the one weight named above. With the exchange the density is not needed (Claude's derivation, checked
-by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ),
-N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval
-[kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the grid one level down, of half its length, a quarter turn
-apart, which that shift exchanges, so each holds half its weight: by induction on the level, from the half turn's whole
-weight, every such interval holds its share, and the weight is the even turn, with or without a density. [S11, F7]
+"you added it"; Claude's note in the note's §5: it was taken out of that wording) [§5, T48]; it is the doubling a
+quarter turn on, §3's identity; below it appears in the citation, where Proposition 5 carries the doubling's ergodicity
+over to it, and in the conjugacy that follows it. [F7, S11] The doubling sends s > 1 below 0, so it needs the signed
+slope over the whole line, more than the quarter turn of §1, which Tom's approved words do not give (reading). There the
+even turn is uniform on the signed turn, and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every
+equation below is mod π (F7 takes the doubling a half turn round, which is mod π). Among weights with a density, only
+the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the
+doubling ergodic for the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s −
+1/s), Newton's method on s² + 1 (both checked against the paper, 31 Dec 2026; the archived paper had cited Lemma 6 for
+the handover); uniqueness from ergodicity is a standard step taken here). The handover is the doubling a quarter turn
+on, conjugate to it by a rotation that keeps the even turn and takes weights with a density to weights with a density
+(with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the
+even turn unchanged as well, so it is the one weight named above. With the exchange the density is not needed (Claude's
+derivation, checked by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by
+D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes
+back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the grid one level down, of half its length,
+a quarter turn apart, which that shift exchanges, so each holds half its weight: by induction on the level, from the
+half turn's whole weight, every such interval holds its share, and the weight is the even turn, with or without a
+density. [S11, F7]
 
 ## 7. Embedding and members
 
@@ -608,8 +611,9 @@ Tom says it adds none; it is only concerned how to lay its K); they are kept as 
   it, and Tom, asked, did not know.
 - How K stands to the geometry: Tom says the classical does not ask about K and makes its being both discrete and
   continuous the insight; whether K is then the geometry's is open. Open too: n places of equal share and the group of
-  order n acting on slopes are classical objects; whether Tom's "classical" means the classical Cauchy, the continuous
-  law, is not said. [§4, S19, F9]
+  order n acting on slopes are classical objects. Asked whether his "classical" means the classical Cauchy, the
+  continuous law, Tom said the read has no idea of N. Reading: the classical builds its equal-share places from a known
+  count N of items, and the read lays its K places with none; what N names is open. [§4, S19, F9]
 - Which count is K: open, asked of Tom. He made the read's K the count the viewport shows, then called that count
   engineering, which need not stop it being the read's K. Claude's reading takes the read's K as the geometry's count,
   that over the half turn, which §3's stage, §5 and the same K slots of §5 use, on the toolbar the array's n (reading:
