@@ -37,20 +37,23 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   idea about the relation space, only its own K and how it laid it over the Cauchy density; it adds no questions about
   the relation space and is only concerned how to lay its K (T105). The read simply picks a point away from home to
   define the median; the Cauchy is the tangent and takes care of the rest; a closer picked point means more of the K
-  capacity is closer to home (T111). (Reading: that T111 answers the question its "yes" was given to, whether the median
-  is at home, by its words "away from home", is open, §4. The picked point m is the read's own median, so Claude's
-  earlier reading, from T105, that the read has no γ in its own terms is withdrawn; on a line from home out, the Cauchy
-  lays the edges at m·tan(πj/2K), half the places between home and m and half between m and the horizon, F2's curve with
-  m for γ; Claude's choice to take this line as F2's s, home at s = 0, where F3 puts the stage's seam and the relation
-  space has an end, would fix the reader's place in it against T59, T61 and T89; taken as the read's own coordinate r ≥
-  0, with no link to s, the line keeps all of T111 and has no such clash; which is meant is open with the layout, §4; on
-  this line, holding K places, the density, (2K/π)·m/(m² + r²) at distance r from home, is largest at home, as T104 says
-  (with K split across two sides of home, K/2 places a side, each side's density and counts are half these, its edges
-  m·tan(πj/K), each place twice as wide, and the count median of all K is then at home); in the note's s, from outside,
-  m is γ, T101's approved reading. By count its median is the middle of its places 1 to K, T103 with T52's half before
-  and half after, for even K an edge between two places, F2, which split being open, §4; by place it is the picked
-  point, one median taken two ways, on the home-outward reading. Whether K places lie out from home on each side, or K
-  in all, is open, §4.)
+  capacity is closer to home (T111). K capacity is laid from home to horizon; a K that collapses the fish eye distortion
+  to b below is selected; the median is also set, which changes how much paint falls in each bucket (T112; reading: "b
+  below" as "be below" a limit, asked of Tom). (Reading: that T111 answers the question its "yes" was given to, whether
+  the median is at home, by its words "away from home", is open, §4. The picked point m defines the read's median,
+  T111's "to define" (reading: m is its median by place), so Claude's earlier reading, from T105, that the read has no γ
+  in its own terms is withdrawn; on a line from home out, the Cauchy lays the edges at m·tan(πj/2K), half the places
+  between home and m and half between m and the horizon, F2's curve with m for γ; Claude's choice to take this line as
+  F2's s, home at s = 0, where F3 puts the stage's seam and the relation space has an end, would fix the reader's place
+  in it against T59, T61 and T89; taken as the read's own coordinate r ≥ 0, with no link to s, the line keeps all of
+  T111 and has no such clash; which is meant is open, §4; on this line, holding K places, the density, (2K/π)·m/(m² +
+  r²) at distance r from home, is largest at home, as T104 says (reading of T112: K in all on the one line from home to
+  horizon; were K split across two sides of home, K/2 a side, each side's density and counts would be half these, its
+  edges m·tan(πj/K), each place holding two of the one-line layout's, and the count median of all K would be at home,
+  which T111 turned down); in the note's s, from outside, m is γ, T101's approved reading. By count its median is the
+  middle of its places 1 to K, T103 with T52's half before and half after, for even K an edge between two places, F2,
+  which split being open, §4; by place it is the picked point, one median taken two ways, on the home-outward layout,
+  which T112 gives.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -111,27 +114,30 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   lie on each side of the median; from outside, in the note's coordinate s (one of the layouts open in §4), the median
   shows as γ, where the curve γ·tan(πj/2K) passes s = γ; the curve has no bend there, steepening throughout, the median
   being where its ratio from edge to edge is least, F2; how the move shows on the paint is open, §4; Claude's join of
-  T110 to T111: what the read moves is the point it picks, D6.) The read picks a point away from home to define the
-  median, and a closer picked point means more of the K capacity is closer to home (T111). (Reading, T109 with T39: by
-  S13's reading approved in T92, the reader sets its median by its own write.) Tom does not think a = b is preferred:
-  the embedded reader has no idea where it is located in the relation space (T59, T87). The write sets the median, and
-  so defines the near field and the far field for the read (T39). The embedded read has no idea where a = b is: it sits
-  on the relation space, but has no idea where (T87). a = b is very important, just not to the embedded read (T93). The
-  read is all about its capacity; its median is for K: it splits K (T93).
+  T110 to T111: what the read moves is the point it picks, D6, T110's median moved and T111's point picked possibly
+  differing.) The read picks a point away from home to define the median, and a closer picked point means more of the K
+  capacity is closer to home (T111). The median is also set, which changes how much paint falls in each bucket (T112;
+  reading: moving m moves every edge m·tan(πj/2K), so each place covers another stretch of the paint). (Reading, T109
+  with T39: by S13's reading approved in T92, the reader sets its median by its own write.) Tom does not think a = b is
+  preferred: the embedded reader has no idea where it is located in the relation space (T59, T87). The write sets the
+  median, and so defines the near field and the far field for the read (T39). The embedded read has no idea where a = b
+  is: it sits on the relation space, but has no idea where (T87). a = b is very important, just not to the embedded read
+  (T93). The read is all about its capacity; its median is for K: it splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
   "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
-  distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
-  taken out by T37 and T55), the write has gaps (Claude's joining of T35's condition to T37's words), and maybe the
-  write will write nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the
-  toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space and
-  that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of `fisheye-dial.html`, where
-  at S = 896, w = 44 (the page's bar on its 1100-pixel test window; S depends on the window) the page's layout at K = 30
-  leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s `page()` evaluated at K = 30 (the script does not print it);
-  F4's first-order formula gives 339.5, too high at small K); this demo could be used to derive K (T41; reading:
-  `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials question (T65's word; reading: the
-  write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to each
-  relation space and embedded read (T65; T42 for the ways of laying cells). How distortion affects the embedded read and
-  write is unique to each (T66).
+  distortion factors in somehow (T34). A K that collapses the fish eye distortion to b below is selected (T112; reading:
+  to be below a limit, as F4's gap on the error dial; asked of Tom). Where K is not laid seamlessly over the read's
+  horizon (T35, its "breaking down" taken out by T37 and T55), the write has gaps (Claude's joining of T35's condition
+  to T37's words), and maybe the write will write nonsense (T37); the toolbar works fine with distortions, it is just
+  not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation
+  of that relation space and that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of
+  `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar on its 1100-pixel test window; S depends on the window)
+  the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s `page()` evaluated at K = 30
+  (the script does not print it); F4's first-order formula gives 339.5, too high at small K); this demo could be used to
+  derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials question
+  (T65's word; reading: the write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s
+  two dials), unique to each relation space and embedded read (T65; T42 for the ways of laying cells). How distortion
+  affects the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -209,30 +215,31 @@ the page are checks against its code, not derivations.
   median only at γ = 1, where it falls on the relation space's (D14).
 - **F2. The places need the median** (S7, S8, D8, F1; D5 and D6 through F1). K is given (a premise) and the median
   splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
-  finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s, the
-  note's coordinate from outside, only once the reader's median (D6) is chosen (in F3's x, defined from s/γ, they do not
-  depend on γ; on D6's reading of T111, a line from home out, not s, they are laid from the point the read picks). This
-  is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K the median falls
-  inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) of
-  them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s, the count
-  between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of fixed
-  half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ
-  shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put more places. With
-  the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞; its width over s is
-  least at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1): the edges against
-  their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a smooth rise, its
-  widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03, 10.2
-  after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a fixed multiple of
-  the last near the median (1.22, 1.23, 1.25, 1.29) (reading: T106's and T108's "logarithmic", open, §4); toward s = ∞
-  the rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from
-  before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one
-  half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s, denominator and
-  numerator switched (T107), the half after is the mirror of the half before. This curve runs from s = 0; the same
-  curve, every other edge, runs in the read's own |x| from the focus, tan(πk/K) = 0, 0.20, 0.41, 0.67, 1, 1.50, 2.41,
-  5.03, where |x| = 1 splits F2's K/2 places nearest the focus from the K/2 farthest, not D6's middle place on the
-  horizon-to-horizon layout, where F3 puts it at the focus, while on D6's home-outward reading of T111 it is at m, away
-  from home (on the stage, whose places F3 centres on the turns kπ/K, |x| = 1 is a place's centre when K is a multiple
-  of 4); and s = 0 is the stage's seam (F3). Which layout T106's halves are in is open, §4.
+  finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s,
+  the note's coordinate from outside, only once the reader's median (D6) is chosen (in F3's x, defined from s/γ, they
+  do not depend on γ; on D6's reading of T111, a line from home out, not s, they are laid from the point the read
+  picks). This is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K the
+  median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about
+  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
+  stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is;
+  in a band of fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)],
+  which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put
+  more places. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞;
+  its width over s is least at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1):
+  the edges against their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a
+  smooth rise, its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41,
+  3.30, 5.03, 10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a
+  fixed multiple of the last near the median (1.22, 1.23, 1.25, 1.29) (reading: T106's and T108's "logarithmic", open,
+  §4); toward s = ∞ the rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run
+  into the median from before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of
+  the curve, not to one half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted
+  in 1/s, denominator and numerator switched (T107), the half after is the mirror of the half before. This curve runs
+  from s = 0; the same curve, every other edge, runs in the read's own |x| from the focus, tan(πk/K) = 0, 0.20, 0.41,
+  0.67, 1, 1.50, 2.41, 5.03, where |x| = 1, an edge when K is a multiple of 4, splits F2's K/2 places nearest the focus
+  from the K/2 farthest, not D6's middle place on the horizon-to-horizon layout, where F3 puts it at the focus, while
+  on D6's home-outward reading of T111 it is at m, away from home (on the stage, whose places F3 centres on the turns
+  kπ/K, |x| = 1 is a place's centre when K is a multiple of 4); and s = 0 is the stage's seam (F3). Which layout T106's
+  halves are in is open, §4.
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -335,6 +342,7 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   one the seam's): S7's "half before and half after" (T52) and D10's reading do not settle it; T110's "1/2 boxes on each
   side" weighs toward F2's split, the median on an edge, without settling it.
 - How the median being "needed for K" (T32, S7) stands to a K the error dial gives without the median's value (F4, S8).
+  In part answered by T112: K is selected by the distortion and the median is set besides.
 - How the median is chosen (T50, T51; reading: T51's "dynamic choice", said of how capacity is laid between the near and
   far fields, taken for the median: a dynamic choice, on factors known only to the discrete thing). In part answered by
   T90: it reflects the thing's situation, small to focus near, large to focus far.
@@ -389,10 +397,11 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   the relation space, fixing the reader's place in it, against T59, T61 and T89, a clash that comes from Claude's taking
   the line as s, not from T111; on the read's own coordinate r ≥ 0 there is none, D6). T108 and T109 answered questions
   about this line (whether the halves are on the read's line from home out to the horizon; whether the read counts from
-  home out), but neither says yes or no to it. T111 puts the median at a point away from home (reading: its "yes"
-  answered a question asking whether the median is at home; its words "away from home" are taken as the answer); both
-  layouts have such a point, so T111 does not choose between them. Whether K places lie out from home on each side, or K
-  in all, asked of Tom. Also open: what T108's "other way around" turns round.
+  home out), but neither says yes or no to it. Answered by T112: K capacity is laid from home to horizon, the second
+  layout (reading: K in all on the one line; on the first, the median of all K is at the focus, home, which T111,
+  answering whether the median is at home, turned down by putting it at a point away from home). Still open: whether
+  that line is the note's s or the read's own coordinate (above, D6). Also open: what T108's "other way around" turns
+  round.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
@@ -668,3 +677,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T111.** "yes, I see the problem.   the cautchy is the tangent.   the read. simply picks a point away from home to
   define the median.  the cautchy takes care of the rest.   closer picked point, means more of the k capacity is closer
   to home." (To Claude's question: is the median at home, the focus button, with half the boxes on each side of it?)
+- **T112.** "k capacity is laid from home to horizon.   a k that collapses the fish eye distortion to b below is
+  selected.    the median is also set, which changes how much paint falls in each bucket." (To Claude's question: does
+  the read lay K places out from home on each side, or K in all?)
