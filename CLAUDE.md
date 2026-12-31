@@ -243,6 +243,9 @@ it are working rules, kept.
 ### Re-ruled
 None in force: R1982 was archived the same day it was re-ruled (30 Dec 2026, Tom: "ok"); what stood of it is the note's S7.
 
+### The read (31 Dec 2026)
+- **A read is laid by the Cauchy, from the start** (31 Dec 2026, Tom: "the entire point is to use cauchy.   I always fight with you about this."; the note's D5, the read is Cauchy): in a run, a page or the engine a look is K places by tangents about a focus, with a thumb, as the toolbars lay them (`fisheye-dial.html`). Never a flat grid by default, and never the Cauchy put up as one of several ways for a run to choose between; another layout only where Tom asks for it. What a run measures is still recorded as it came, misses too.
+
 ### Wording (kept)
 - The classical Cauchy is the baseline: a statement of ours that contradicts it is a fault to find first. What the series claims on it is the derivation and the framing; cite the classical piece for each fact, and never read a statement about the paint off the stage. (R1699) Where R1699 or R1650 calls the fields or the median the read's, the note governs (its T67).
 - The Cauchy is a large body of work, classical and current: never present a fact of it as ours or as neglected; cite the piece and claim the reading. (R1650)
