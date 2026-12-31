@@ -244,7 +244,7 @@ it are working rules, kept.
 None in force: R1982 was archived the same day it was re-ruled (30 Dec 2026, Tom: "ok"); what stood of it is the note's S7.
 
 ### Wording (kept)
-- The classical Cauchy is the baseline: a statement of ours that contradicts it is a fault to find first. What the series claims on it is the derivation and the framing; cite the classical piece for each fact, and never read a statement about the paint off the stage. (R1699)
+- The classical Cauchy is the baseline: a statement of ours that contradicts it is a fault to find first. What the series claims on it is the derivation and the framing; cite the classical piece for each fact, and never read a statement about the paint off the stage. (R1699) Where R1699 or R1650 calls the fields or the median the read's, the note governs (its T67).
 - The Cauchy is a large body of work, classical and current: never present a fact of it as ours or as neglected; cite the piece and claim the reading. (R1650)
 - Classical does not mean well known: name each piece's source, and say whether the assembly was found stated; where the pieces are trivial and the package obscure, claim the assembly only. (R1619)
 - Say what the framing makes simpler to build or check, and where it wins, at the size measured; the method is the referee. (R918, R1625)
