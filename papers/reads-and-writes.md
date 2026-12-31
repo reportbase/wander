@@ -112,12 +112,12 @@ it; it knows where it stands.) [S7, S16, D6, D14, §4]
 from outside; not known to the embedded read, from Tom's words that it has no idea where a = b is): the relation space's
 own ends, the two extremes of the ratio, are swapped by the exchange that turns the ratio over (the pair, the ends and
 the exchange, §6), and the one way the exchange leaves fixed on the quarter turn, a, b ≥ 0, where a = b, is the middle
-between them (on §6's signed slope s = −1 is also fixed) (in s, §3, s = 1). In what sense it is the middle is Claude's
-mathematics (reading: beyond what Tom approved, "at a = b"): it is a median of every weight the exchange leaves
-unchanged, and the median if the weight has mass in every neighbourhood of a = b, which mass at a = b itself gives; mass
-at the ends is swapped by the exchange and leaves this as it is; a median of the range itself, with no weight, is not
-defined in s. Whether the relation space has a size in the sense a median needs, and who knows its start, end and size
-if not the embedded read, are open (§8). [D14, S11, §4]
+between them  (in s, §3, s = 1). In what sense it is the middle is Claude's mathematics (reading: beyond what Tom
+approved, "at a = b"): it is a median of every weight the exchange leaves unchanged, and the median if the weight has
+mass in every neighbourhood of a = b, which mass at a = b itself gives; mass at the ends is swapped by the exchange and
+leaves this as it is; a median of the range itself, with no weight, is not defined in s. Whether the relation space has
+a size in the sense a median needs, and who knows its start, end and size if not the embedded read, are open (§8). [D14,
+S11, §4]
 
 **The mean.** The mean can be known only if one knows the history, which is different from knowing the start, end and
 size. It has an additional constraint: over what period it is calculated. The mean is not operational but retrospective:
@@ -200,18 +200,19 @@ median from before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so the
 to one half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s the half
 after is the mirror of the half before. The same curve, every other edge, runs in the stage's |x| (the toolbar's, §8)
 from the focus (0, 0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03), where |x| = 1 splits the K places laid from s = 0 into the
-K/2 nearest the focus and the K/2 farthest (a point of this curve, an edge of the places above, when K is a multiple of
-4); it is not the reader's median (§2; an edge between two places for even K), which on the line from home out is at m,
-away from home (when K is a multiple of 4 the same point is both an edge of the places above and the centre of one of
-the stage's places, which §3 centres on its turns: the two sets of places differ); and s = 0 is the stage's seam. On the
-read's line from home (Claude's mathematics, under the premise of places of equal share and a premise of Claude's own,
-the even turn carried over to r/m, which Tom's "the Cauchy takes care of the rest" does not fix, here in r/m, r the
-distance from home and m the picked point): the places' edges are m·tan(πj/2K), half the places between home and m and
-half between m and the horizon for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²),
-is largest at home; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, Tom's closer point. Taken as the
-paper's s, home at s = 0, where the stage has its seam and the relation space an end, this would fix the reader's place
-in it, which it has no idea of (Claude's identification, not Tom's words); as the read's own coordinate r ≥ 0, with no
-link to s, it would not. The two halves are on this line (reading of Tom's "just home to the horizon"). [F2, F3]
+K/2 nearest the focus and the K/2 farthest (the points of this curve at s = √2 − 1 and √2 + 1, the edges j = K/4 and j =
+3K/4 of the places above when K is a multiple of 4, both needed for the split); it is not the reader's median (§2; an
+edge between two places for even K), which on the line from home out is at m, away from home (when K is a multiple of 4
+the same point is both an edge of the places above and the centre of one of the stage's places, which §3 centres on its
+turns: the two sets of places differ); and s = 0 is the stage's seam. On the read's line from home (Claude's
+mathematics, under the premise of places of equal share and a premise of Claude's own, the even turn carried over to
+r/m, which Tom's "the Cauchy takes care of the rest" does not fix, here in r/m, r the distance from home and m the
+picked point): the places' edges are m·tan(πj/2K), half the places between home and m and half between m and the horizon
+for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²), is largest at home; within r
+of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, Tom's closer point. Taken as the paper's s, home at s = 0,
+where the stage has its seam and the relation space an end, this would fix the reader's place in it, which it has no
+idea of (Claude's identification, not Tom's words); as the read's own coordinate r ≥ 0, with no link to s, it would not.
+The two halves are on this line (reading of Tom's "just home to the horizon"). [F2, F3]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -228,8 +229,9 @@ stage's K places as drawn (reading), flat, agreeing with the places to first ord
 one fewer when the focus is whole (the seam's box is then at the quarter turn, otherwise past the window, §5). On the
 page each button is centred on its turn, so for odd K the buttons are centred on the places' medians, their middles in
 turn (flat, so not the places themselves), and for even K they stand half a place off them (with the focus whole;
-between, the page's buttons sit F − round(F) off the stage's turns, F the read's focus as §5 defines it, which the note
-writes f where it speaks of the page), the median inside the focus button and not on an edge. [F3, F4, F5, D10, D12]
+between, the page's buttons sit F − round(F) off the stage's turns, F the read's focus as §5 defines it; reading: the
+paper takes it as the quantity the note writes f where it speaks of the page), the median inside the focus button and
+not on an edge. [F3, F4, F5, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
@@ -289,14 +291,14 @@ There are two freedoms, the paint and the boxes, and each can be moved relative 
 in count and continuous, because they loop around into a continuous circle: that is the interlock. Tom: K slots are the
 interlock between the continuous and the discrete; they are both discrete and continuous, and are how the two worlds are
 bridged; the same K slots are reused in such a way that they seem to be continuous (Tom, answering "yes" when asked
-whether the read's K places and the toolbar's K slots are the same K slots); the wrap around is the gift of geometry: if
-it did not wrap, the discrete and the continuous would never be bridged, the discrete would not interface with the
-continuous (Tom). The read's K places and the toolbar's K slots are the same K slots. (Reading: discrete as K counted;
-whether they are continuous or seem so by their reuse is open, §8; reading: the formalism below does not decide it.)
-Written as mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a circle, ℝ → ℝ/Kℤ, is continuous, and
-its places, ℤ/Kℤ, discrete. The K buttons are reused, being discrete, and loop around continuously to capture the
-complete system. Each part of the paint is given a button, but not literally, because K is discrete: a button holds a
-stretch, not a part. [S10, F5]
+whether the read's K places and the toolbar's K slots are the same K slots, seen from the discrete side and the
+continuous side); the wrap around is the gift of geometry: if it did not wrap, the discrete and the continuous would
+never be bridged, the discrete would not interface with the continuous (Tom; "would" supplied). The read's K places and
+the toolbar's K slots are the same K slots. (Reading: discrete as K counted; whether they are continuous or seem so by
+their reuse is open, §8.) Written as mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a circle, ℝ →
+ℝ/Kℤ, is continuous, and its places, ℤ/Kℤ, discrete. The K buttons are reused, being discrete, and loop around
+continuously to capture the complete system. Each part of the paint is given a button, but not literally, because K is
+discrete: a button holds a stretch, not a part. [S10, F5]
 
 **Written out.** The paint is p(u, t), u along a line with no end, the unwrapped turn (not the toolbar's tangent line of
 §3 and §4), in buttons for this read's K (K buttons to the stage's half turn, π, and K taken to be the same from read to
@@ -380,7 +382,9 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
 - How the median being "needed for K" (§2) stands to a K the error dial gives without the median's value (§4). In part
   answered by Tom: a K is selected, the slots are laid so that the distortion is below the tolerance, and the median is
   set besides (reading: K selected by the distortion, joining the two).
-- How the median is chosen, beyond its reflecting the thing's situation.
+- How the median is chosen, beyond its reflecting the thing's situation (reading: Tom's "dynamic choice", said of how
+  capacity is laid between the near and far fields, taken for the median: a dynamic choice, on factors known only to the
+  discrete thing).
 - How the logarithmic falloff of impact stands to the places' widths, 1 + s²: places even in log s are not the stage's;
   whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read meets it, or
   whether the two disagree.
@@ -463,13 +467,15 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   answered by Tom: the gap between the discrete and the continuous, the gap of §4 between the flat buttons and the curve
   (§2); whether that gap falls on the read's slots is the item on the read's gaps above (reading: places even in angle
   touch end to end, which is the continuous side, and their swelling, 1 + (r/m)², is not a gap; if the read's slots had
-  no gap at any K, the tolerance would bound nothing and the selected K would select nothing, so that reading is not
-  taken). Tensions not settled: the seam of §5 puts the wrap a quarter turn from the toolbar's focus, while the reading
-  above puts it on the line from home, and home need not be the focus; the read's places being the toolbar's slots,
-  while the reader has no ideas about the array of buttons (reading: it lays the slots without knowing the array); "all
-  it has to do is lay down k slots" beside the read's picked point and chosen median, answered by Tom: they are
-  different, first the slots are laid, then the median is set; and if Tom's "no" denied the wrap, it would stand against
-  his word that the wrap is geometry's gift.
+  no gap at any K, the tolerance would bound nothing and the selected K would select nothing, so the reading that the
+  read's slots have no gap is not taken). Tensions not settled: the seam of §5 puts the wrap a quarter turn from the
+  toolbar's focus, while the reading above puts it on the line from home, and home need not be the focus; the read's
+  places being the toolbar's slots, while the reader has no ideas about the array of buttons (reading: it lays the slots
+  without knowing the array); "all it has to do is lay down k slots" beside the read's picked point and chosen median,
+  answered by Tom: they are different, first the slots are laid, then the median is set; how this order stands to §3,
+  where every edge m·tan(πj/2K) depends on m and the places are laid only once the median is chosen, and to "the Cauchy
+  takes care of the rest", is open (reading, Claude's: the slots laid even in turn first, and the median then setting
+  the scale m); and if Tom's "no" denied the wrap, it would stand against his word that the wrap is geometry's gift.
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point.
