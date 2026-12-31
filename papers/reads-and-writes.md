@@ -301,17 +301,17 @@ in K. The 3.1% in K at G = 1 is mostly from the page's counting of whole and par
 (`runs/fdk/check.py`). [F4, S8, D9]
 
 **The formula's own error.** A continuous form of the gaps is G = S − (2wK/π)·arctan X, with X = S·tan(π/K)/(2w)
-(`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1. In G at K = 87, 171 and 536 the formula is 9%,
-3% and 1.2% above it. Expanding it in 1/K (the arctan series in X, with tan(π/K) expanded inside its first term) gives
-the formula and then a next term −π²S/(3K²), from that expansion of tan(π/K), not from the series' X⁵ term, which is of
-order 1/K⁴; it is of the same order in 1/K as the first, with a fixed share 4w²/S², about 1% here; so the formula's
-error falls and then levels off at a share set by the button and bar, not by K. The series converges only for X ≤ 1,
-here from K = 33. At any K, X − X³/3 ≤ arctan X ≤ X − X³/3 + X⁵/5 bounds the continuous form: at K = 30 it lies between
-104 and 340 pixels (207.5), where the page leaves about 226 and the formula gives 339.5, under that bound there (340.0)
-but not at every K: at K = 33 the formula gives 280.6 and the bound 280.5; numerically the formula is above the
-continuous form at every K from 3 to 4999 here. This K comes from the dial, the button size and the bar's length, not
-from the median's value; how this stands to the median "needed for K" is open (§8). Exact mathematics on a made-up
-layout, never evidence about the world. [F4, S8, §4]
+(`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1, the least whole K, from roots 83.5, 172.2 and
+549.6. In G at K = 87, 171 and 536 the formula is 9%, 3% and 1.2% above it. Expanding it in 1/K (the arctan series in X,
+with tan(π/K) expanded inside its first term) gives the formula and then a next term −π²S/(3K²), from that expansion of
+tan(π/K), not from the series' X⁵ term, which is of order 1/K⁴; it is of the same order in 1/K as the first, with a
+fixed share 4w²/S², about 1% here; so the formula's error falls and then levels off at a share set by the button and
+bar, not by K. The series converges only for X ≤ 1, here from K = 33. At any K, X − X³/3 ≤ arctan X ≤ X − X³/3 + X⁵/5
+bounds the continuous form: at K = 30 it lies between 104 and 340 pixels (207.5), where the page leaves about 226 and
+the formula gives 339.5, under that bound there (340.0) but not at every K: at K = 33 the formula gives 280.6 and the
+bound 280.5; numerically the formula is above the continuous form at every K from 3 to 4999 here. This K comes from the
+dial, the button size and the bar's length, not from the median's value; how this stands to the median "needed for K" is
+open (§8). Exact mathematics on a made-up layout, never evidence about the world. [F4, S8, §4]
 
 ## 5. The interlock: the paint and the boxes
 
@@ -373,7 +373,7 @@ share a half turn (the code's own comment names K the window's count: past the s
 turning (the window, K chips whatever n)"; that count is engineering, Tom, and the paper's K elsewhere is the count over
 the half turn, here n), button k at the turn (k − f)π/n from the focus f (k − f taken mod n to its nearest
 representative), at the bar's middle, (W − inset)/2 from the strip's left edge, W its width and the inset the pinned
-menu button's room, each drawn flat at its own width P·σ pixels from the middle, σ = tan((k − f)π/n), P =
+menu button's room, each drawn flat at its own width, P·σ pixels from the middle, σ = tan((k − f)π/n), P =
 pitch/tan(π/n), the pitch the widest button as measured, cached (a button not shown measures 0, so the pitch, and with
 it P, can come out narrower), and 16 pixels, so the focus's neighbours stand a pitch apart. The slopes come from one
 tangent, τ = tan(π/n): the nearest button's own, σ₀ = tan((round(f) − f)π/n), then out by tangent addition, σ′ = (σ +
@@ -409,21 +409,21 @@ the note and the toolbars differ on what the toolbars do, the toolbars are corre
 §8.) The slopes were checked by running draw's code at n = 12 and 13, f = 0 and 0.3: they equal tan((k − f)π/n) but for
 the button at the horizon at n = 12, f = 0. [S17, S18, F8, F3, F4, F6, D6]
 
-**The viewport and K.** Tom: the read's K seems to span horizon to horizon, as the toolbar's buttons do ("it seems so",
-said when the viewport was his horizon, since taken back, as below, a reading; against the one line from home of §2,
-open, §8). The viewport has an arbitrary width with no horizon, and its width and the count of buttons it shows are
-engineering (Tom, T133, T134, short answers to two-part questions; reading: that "engineering" answers this part, and
-whether it also answers the other, the horizon at π/2 in the geometry, is not said; asked whether π/2 is the geometry's
-horizon, Tom did not understand the question, T136, and asked whether the 90° point, where the tangent runs off and the
-numbering wraps, is part of the geometry, he did not know, and said an arbitrary viewport width is fine, it works, T137;
-reading: since that question named the point as where the numbering wraps, where the wrap falls is left open too; T133
-read, a reading, as taking back T130's viewport as horizon, though as an answer to "is the horizon π/2, as draw's code
-names it" it may also deny π/2, which the paper then calls only the code's horizon; the count is T131's, which called it
-the read's K). Whether that count is still the read's K, or the read's K is the count over the half turn, on the toolbar
-the whole array's n, is open, §8 (Claude's reading: the latter, which the horizon to horizon above does not settle,
-having been said of the viewport; reading: the reused slots of §5 are these, and the tolerance selects this K, §8). The
-engineering is to be separated from the geometry, and the question to ask is what geometry the engineering reveals (Tom,
-T132, T135; §5). [S18, S19, F8, §4]
+**The viewport and K.** Asked whether the read's K spans horizon to horizon, as the toolbar's buttons do, Tom said "yes
+it seems so" (said when the viewport was his horizon, since taken back, as below, a reading; against the one line from
+home of §2, open, §8). The viewport has an arbitrary width with no horizon, and its width and the count of buttons it
+shows are engineering (Tom, T133, T134, short answers to two-part questions; reading: that "engineering" answers this
+part, and whether it also answers the other, the horizon at π/2 in the geometry, is not said; asked whether π/2 is the
+geometry's horizon, Tom did not understand the question, T136, and asked whether the 90° point, where the tangent runs
+off and the numbering wraps, is part of the geometry, he did not know, and said it seems like an arbitrary viewport
+width is fine, it works, T137; reading: since that question named the point as where the numbering wraps, where the wrap
+falls is left open too; T133 read, a reading, as taking back T130's viewport as horizon, though as an answer to "is the
+horizon π/2, as draw's code names it" it may also deny π/2, which the paper then calls only the code's horizon; the
+count is T131's, which called it the read's K). Whether that count is still the read's K, or the read's K is the count
+over the half turn, on the toolbar the whole array's n, is open, §8 (Claude's reading: the latter, which the horizon to
+horizon above does not settle, having been said of the viewport; reading: the reused slots of §5 are these, and the
+tolerance selects this K, §8). The engineering is to be separated from the geometry, and the question to ask is what
+geometry the engineering reveals (Tom, T132, T135; §5). [S18, S19, F8, §4]
 
 **The geometry the toolbar reveals.** Tom: the engineering is to be separated from the underlying geometry, and the
 question to ask is what geometry is revealed by the engineering. What follows is Claude's answer, a reading, open to
@@ -593,7 +593,8 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
 - How the toolbar stands to Tom's one line from home to the horizon. In part answered by Tom: the read's K seems to span
   horizon to horizon, as the toolbar's buttons do ("it seems so"), (reading: home to the horizon is then one half, from
   home out to one end; Tom has since taken back the viewport as the horizon, the toolbar's horizon being then the
-  code's, at π/2, §5). The stage of §3, the gaps of §4, the boxes of §5 and the seam of §5 are the toolbar's, laid on
+  code's, at π/2, §5; that it is the geometry's his answers did not say, and asked, he did not understand the question,
+  then did not know). The stage of §3, the gaps of §4, the boxes of §5 and the seam of §5 are the toolbar's, laid on
   both sides of the focus with the median inside the focus button and its two ends meeting at the seam; Tom lays the
   read on one line from home, its median away from home. In part answered by Tom: each side is not a read of its own;
   "that is the continuous k slots" (reading: "that" taken as the toolbar; it could name the side, home to horizon,
