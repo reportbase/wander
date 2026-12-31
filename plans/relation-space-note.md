@@ -63,8 +63,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   so defines the near field and the far field for the read (T39). The embedded read has no idea where a = b is: it sits
   on the relation space, but has no idea where (T87). a = b is very important, just not to the embedded read. The read
   is all about its capacity; its median is for K: it splits K (T93).
-- **S8. K and the error dial.** With a median, K follows (T33). (F4, which does not use the median, gives K from the
-  error dial, the button size and the bar's length; that K follows from the median is not derived, F2.) The fisheye
+- **S8. K and the error dial.** With a median, K follows (T33). (F4, which does not use the median's value, gives K from
+  the error dial, the button size and the bar's length; that K follows from the median is not derived, F2.) The fisheye
   distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
   taken out by T37 and T55), the write has gaps, and maybe the write will write nonsense (T37); the toolbar works fine
   with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not
@@ -146,23 +146,24 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   laying, and which box is which from one read to the next is a labelling, kept below and on the page. The paint is a
   function p(u, t) of u, a position along a line with no end (the unwrapped turn, not the toolbar's tangent line of F3
   and F4), and of time t; the paint is given on the turn, the world's, and written here in buttons for this read's K (K
-  buttons to the stage's half turn, π): p does not depend on the focus F, so it does not move with the buttons, and it
-  can change on its own. The buttons are ℤ/Kℤ, the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and its
-  places ℤ/Kℤ, discrete. The read lays its K boxes about F (D10, F3): box j covers [F + j − ½, F + j + ½), its turn jπ/K
-  from the focus, for the K whole numbers j from −(K − 1)/2 to (K − 1)/2 for odd K, and from −K/2 + 1 to K/2 for even K.
-  They are one run of the line about F: for odd K it ends at F ± K/2, the seam (F6); for even K the box at j = K/2,
-  ahead of F, is centred on the seam. On the page's labelling, button k lies on the whole-number stretch [m − ½, m + ½),
-  m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, for even K, taken to the side ahead
-  of F); over successive reads, as F moves past k ± K/2, m steps by K and button k takes a new stretch: the buttons are
-  reused, and the paint each holds changes. At any F the K buttons hold K stretches, one run of the line about F; if
-  successive reads' F go along the line without bound both ways, each at most K from the last, every point of it is held
-  in turn, by at most one button at a time: so, looping, the K buttons capture the whole paint; but a button holds a
-  stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked
-  in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places
-  new paint; the page keeps a box on its stretch from one turn to the next until the seam, which is that labelling, and
-  draws the boxes on the whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit f −
-  round(f) off the read's. (Reading: between two reads the paint can change, p(u, t), and the next F can be anywhere, so
-  a box can sit anywhere against the paint: the two freedoms of S10.)
+  buttons to the stage's half turn, π; across reads K is taken to be the same): p does not depend on the focus F, so it
+  does not move with the buttons, and it can change on its own. The buttons are ℤ/Kℤ, the line taken K at a time round a
+  circle: ℝ → ℝ/Kℤ, continuous, and its places ℤ/Kℤ, discrete. The read lays its K boxes about F (D10, F3): box j covers
+  [F + j − ½, F + j + ½), its turn jπ/K from the focus, for the K whole numbers j from −(K − 1)/2 to (K − 1)/2 for odd
+  K, and from −K/2 + 1 to K/2 for even K. They are one run of the line about F: for odd K it ends at F ± K/2, the seam
+  (F6); for even K the box at j = K/2, ahead of F, is centred on the seam. On the page's labelling, button k lies on the
+  whole-number stretch [m − ½, m + ½), m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie,
+  for even K, taken to the side ahead of F); over successive reads, as F moves past k ± K/2, m steps by K and button k
+  takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the K buttons hold K
+  stretches, one run of the line about F; if successive reads' F go along the line without bound both ways, each at most
+  K from the last, every point of it is held in turn, by at most one button at a time: so, looping, the K buttons
+  capture the whole paint; but a button holds a stretch, not a part, because K is discrete: not literally (T46).
+  `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches
+  with the buttons, by K buttons gives the same places new paint; the page keeps a box on its stretch from one turn to
+  the next until the seam, which is that labelling, and draws the boxes on the whole-number grid, button k at the turn
+  (k − f)π/K, so that between whole f its boxes sit f − round(f) off the read's. (Reading: between two reads the paint
+  can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms of
+  S10.)
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a
   button holds changes only at F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves
   at one end and comes in at the other with the stretch K along. The circle has no end of its own, so the seam is the
@@ -182,6 +183,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 
 ## 4. Open
 
+- That K follows from the median (T33): stated, not derived (S8, F2).
 - How the median is chosen (T50, T51: a dynamic choice, on factors known only to the discrete thing). In part answered
   by T90: it reflects the thing's situation, small to focus near, large to focus far.
 - How the logarithmic falloff of impact (T51) stands to the places' widths, 1 + s² (F2): places even in log s are not
