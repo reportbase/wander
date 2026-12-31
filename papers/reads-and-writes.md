@@ -1,11 +1,12 @@
 # Reads and Writes
 
 *First draft, 31 December 2026, begun from `plans/relation-space-note.md`. The note governs: where this paper and the
-note differ, the note is correct, and this paper is changed to match. Every statement here cites the note's item in
-square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by mathematics; Tom's own words are
-in the note's §5, by T number. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`) except where
-the note itself cites them. The reader of this paper is an AI model that evaluates it or iterates on it: each section
-says what is put in, what follows, and where it stops.*
+note differ, the note is correct, and this paper is changed to match; within the note, where its §1 or §2 differ from
+Tom's words in its §5, §5 stands, and Tom's later word stands over his earlier. Every statement here cites the note's
+item in square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by mathematics; Tom's own
+words are in the note's §5, by T number. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`)
+except where the note itself cites them. The reader of this paper is an AI model that evaluates it or iterates on it:
+each section says what is put in, what follows, and where it stops.*
 
 ## 1. What is put in
 
@@ -45,10 +46,10 @@ D6]
 
 **Who sets it.** The write sets the median, and so defines the near field and the far field for the read. The embedded
 reader chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it,
-a large median on things far from it. A smaller median gives more of the read capacity to the near field and serves as a
-zoom (Tom's words, T52); whether a smaller median puts more of its places close depends on where "close" is counted
-from, and §3 (the places) works this out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses
-the median and sets it by its write. Reading: the near field is a region of fixed size about the discrete thing, its
+a large median on things far from it. Tom says (T52) a smaller median gives more of the read capacity to the near field
+and serves as a zoom; whether a smaller median puts more of its places close depends on where "close" is counted from,
+and §3 (the places) works this out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses the
+median and sets it by its write. Reading: the near field is a region of fixed size about the discrete thing, its
 immediate environment, and the far field the rest; where it sits is open, §8.) How the median is chosen is otherwise
 unknown, and open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the near and far fields,
 may be taken for the median). [D6, D7, S7, S13, §4]
@@ -64,9 +65,10 @@ D13]
 ## 3. The read laid out: the Cauchy
 
 What follows in this section is mathematics from §1 and §2 [F1–F3]; in §4–§6 the paragraphs cited to an F are
-mathematics too, and the rest are definitions and statements: Claude's derivations, with the classical piece named where
-there is one. The law and the ergodicity behind the weight are classical, the uniqueness from it a standard step; the
-stage's identity and the page's run of boxes (K = 3 to 6) were checked numerically, and the gaps by `runs/fdk/check.py`.
+mathematics too, and the rest are definitions and statements drawn from Tom's words. The mathematics is Claude's
+derivation, with the classical piece named where there is one. The law and the ergodicity behind the weight are
+classical, the uniqueness from it a standard step; the stage's identity and the page's run of boxes (K = 3 to 6) were
+checked numerically, and the gaps by `runs/fdk/check.py`.
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
@@ -75,7 +77,7 @@ thumb, not on the even turn alone (it is an even turn in s/γ, and the places be
 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (taken as given, not derived
 here). The stage below rests on the even turn, and so on the thumb at 1. Uniform in a would give another law; uniform in
 s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the median only
-at γ = 1. Here s and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D6, S6]
+at γ = 1. Here s and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D5, D6, S6]
 
 **The places.** Given K and the median, K places holding equal shares (a premise; the stage below lays such places) have
 edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen. This is K split at its median
@@ -105,12 +107,12 @@ The toolbar works fine with distortions; it is just not uniform. On a toolbar of
 the total space between the buttons. For the toolbar how much to allow is an aesthetic question; for other relation
 spaces it may be functional. Where K is not laid seamlessly over the read's horizon, the write has gaps (Claude's
 joining of the two), and maybe the write will write nonsense. Which way of laying cells the write takes is the dials
-question (reading: one dial or both), unique to each relation space and embedded read, and so is how distortion affects
-the embedded read and write. The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not
-noticeable (Tom: an observation of that relation space and that toolbar, T53); the demo could be used to derive K
-(reading: `fisheye-dial.html`, its toolbar; reading: the 30 is of the toolbar Tom speaks of, not of that page, where at
-S = 896, w = 44 the page's K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; the first-order formula below
-gives 340, too high at small K). [D9, S8]
+question (reading: one dial or both), unique to each relation space and embedded read; how distortion affects the
+embedded read and write is unique to each. The fisheye distortion factors in somehow; on the toolbar, at about 30
+buttons it is not noticeable (Tom: an observation of that relation space and that toolbar, T53); the demo could be used
+to derive K (reading: `fisheye-dial.html`, its toolbar; reading: the 30 is of the toolbar Tom speaks of, not of that
+page, where at S = 896, w = 44 the page's K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; the
+first-order formula below gives 340, too high at small K). [D9, S8]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
@@ -119,11 +121,12 @@ spans about w(1 + x²), so its gap is about w·x². Over a bar of length S centr
 total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, with n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only
 equal flat cells have gaps: places even in angle, or of equal share, touch end to end. On the page `fisheye-dial.html`,
 at S = 896 and w = 44, K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, above
-the page by 0.5%, 2.2% and 3.1% (at small K it is far above it, 340 pixels against 226 at K = 30, so the excess is not
-steady in K); the formula's own first-term error, against a continuous form (84, 173, 550), falls as K grows, and the 3%
-is mostly from the page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`). This K comes from
-the dial, the button size and the bar's length, not from the median's value; how this stands to the median "needed for
-K" is open (§8). Exact mathematics on a made-up layout, never evidence about the world. [F4, S8, §4]
+the page in K, at a given G, by 0.5%, 2.2% and 3.1%; in gaps at a given K it is far above the page at small K (340
+pixels against 226 at K = 30), so the excess is not steady in K; the formula's own first-term error, against a
+continuous form (84, 173, 550), falls as K grows, and the 3% is mostly from the page's counting of whole and part
+buttons at the bar's ends (`runs/fdk/check.py`). This K comes from the dial, the button size and the bar's length, not
+from the median's value; how this stands to the median "needed for K" is open (§8). Exact mathematics on a made-up
+layout, never evidence about the world. [F4, S8, §4]
 
 ## 5. The interlock: the paint and the boxes
 
@@ -206,7 +209,7 @@ Open, as the note lists them [§4]:
   is, nor what a and b are.
 - How a read whose median is laid where it is stands to a weight left unchanged only at thumb 1.
 - How this geometry would be reflected in physical systems.
-- What of the archived papers is compatible with this one.
+- What of the archived papers is compatible with the note.
 
 ## 9. Not in this draft
 
