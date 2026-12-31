@@ -59,7 +59,7 @@ canvas.held { cursor: grabbing; }
   // A demonstration, never evidence.  Nothing here is a ruling.
   var $ = function (id) { return document.getElementById(id); }, q = new URLSearchParams(location.search);
   var cv = $('c'), g = cv.getContext('2d'), dpr = 1, W = 0, H = 0, col = {};
-  var GAP = 8, st = { G: 40, w: 44, h: 44, fx: 0, fy: 0 };
+  var GAP = 8, st = { G: 40, w: 44, h: 44, fx: 0, fy: 0, ux: 0, uy: 0 }, lastF = [0, 0];
   if (q.get('gap')) st.G = Math.max(0.1, Math.min(4000, +q.get('gap') || 40));
   if (q.get('size')) st.w = st.h = Math.max(12, Math.min(120, +q.get('size') || 44));
 
@@ -96,26 +96,27 @@ canvas.held { cursor: grabbing; }
   function slope(k, f, K) { var d = k - f; d -= K * Math.round(d / K); var t = d * Math.PI / K; return Math.abs(t) >= Math.PI / 2 - 1e-9 ? null : Math.tan(t); }
   function nearest(f, K) { return Math.round(f) % K; }
 
-  // the paint (31 Dec 2026, Tom: "the buttons are continuous because they loop around into a continuous circle but are
-  // distrete in count.  the paint is changes when move the buttons."; then: "the paint does not move with the buttons, it
-  // l is locked in place.   see the button array in the toolbars", and, asked whether each button's paint travels with
-  // it as draw's icons do, "yes"): one continuous paint, made up, laid round the loop of K buttons, button k holding the
-  // stretch from k − ½ to k + ½, joined where the last meets the first and marking no start. A button carries its own
-  // paint round as it turns, as draw's chips carry their icons; the stage, the places by tangent, stays. ?paint=0 the
-  // plain buttons.
-  var PAINT = q.get('paint') !== '0', STOPS = 8;
-  function paintAt(u, ph) { var v = 0; for (var n = 1; n <= 5; n++) v += Math.sin(2 * n * u + ph * n * n + n) / n; return v; }
-  function paintCol(u, ph) { var v = paintAt(u, ph); return 'hsl(' + Math.round(205 + 70 * v) + ',55%,' + Math.round(52 + 14 * Math.sin(2 * u + ph)) + '%)'; }
-  // button k's own stretch of the paint, laid across it (dir 1) or down it (dir 0), u the turn round the loop, period pi
-  function stretch(c0, c1, k, K, ph, dir, a, b0, b1) {
+  // the paint (31 Dec 2026, Tom: "the paint does not move with the buttons, it l is locked in place.   see the button
+  // array in the toolbars"; then: "that is the interlock, the k buttons are reused as they are discrete, but the k buttons
+  // loop around continuously to capture the complete system."; offered, "yes"): one continuous paint, made up, endless and
+  // never repeating, locked in place along the turn, counted in buttons from where the page began. The K buttons are
+  // reused: button k holds the stretch m − ½ to m + ½, m the one of k, k ± K, k ± 2K … within a half turn of the focus,
+  // and keeps it while it is in view; turned round the back past the horizon it comes in at the other end holding the
+  // stretch K along. So K buttons, looping, cover a paint with no count and no end (note §1 item 9, T45 to T47); the
+  // stage, the places by tangent, stays. In the gaps no button holds any. ?paint=0 the plain buttons.
+  var PAINT = q.get('paint') !== '0', STOPS = 8, W1 = [0.31, 0.53, 0.89, 1.37, 2.03];
+  function paintAt(x, ph) { var v = 0; for (var n = 0; n < W1.length; n++) v += Math.sin(W1[n] * x * Math.SQRT2 + ph * (n + 1) + n) / (n + 1); return v * 0.6; }
+  function paintCol(x, ph) { var v = paintAt(x, ph); return 'hsl(' + Math.round(205 + 80 * v) + ',55%,' + Math.round(52 + 14 * Math.sin(0.23 * x + ph)) + '%)'; }
+  function lapOf(k, U, K) { return k + K * Math.round((U - k) / K); }   // the stretch button k holds: the one within a half turn of the focus
+  function stretch(c0, c1, m, ph, dir, a, b0, b1) {
     var gr = dir ? g.createLinearGradient(c0, 0, c1, 0) : g.createLinearGradient(0, c0, 0, c1);
-    for (var i = 0; i <= STOPS; i++) gr.addColorStop(i / STOPS, paintCol((k - 0.5 + i / STOPS) * Math.PI / K, ph));
+    for (var i = 0; i <= STOPS; i++) gr.addColorStop(i / STOPS, paintCol(m - 0.5 + i / STOPS, ph));
     g.globalAlpha = a; g.fillStyle = gr; if (dir) g.fillRect(c0, b0, c1 - c0, b1 - b0); else g.fillRect(b0, c0, b1 - b0, c1 - c0); g.globalAlpha = 1;
   }
   function paintChip(cx, cy, w, h, kx, Kx, ky, Ky) {
     var x0 = cx - w / 2 + 0.5, y0 = cy - h / 2 + 0.5, x1 = x0 + w - 1, y1 = y0 + h - 1;
-    if (kx !== null) stretch(x0, x1, kx, Kx, 0, 1, 1, y0, y1);
-    if (ky !== null) stretch(y0, y1, ky, Ky, 2.1, 0, kx !== null ? 0.5 : 1, x0, x1);
+    if (kx !== null) stretch(x0, x1, lapOf(kx, st.ux, Kx), 0, 1, 1, y0, y1);
+    if (ky !== null) stretch(y0, y1, lapOf(ky, st.uy, Ky), 2.1, 0, kx !== null ? 0.5 : 1, x0, x1);
   }
   function edges(cs, w, h, atIdx) {
     cs.forEach(function (c, i) { g.beginPath(); g.rect(c[0] - w / 2 + 0.5, c[1] - h / 2 + 0.5, w - 1, h - 1); g.lineWidth = i === atIdx ? 2 : 1; g.strokeStyle = i === atIdx ? col.at : col.edge; g.stroke(); });
@@ -128,7 +129,8 @@ canvas.held { cursor: grabbing; }
     var pad = 14, top = pad + st.h + 4 * GAP, left = pad + st.w + 4 * GAP;
     var spanX = W - left - pad, spanY = H - top - pad;
     bx = ring(spanX, st.w, st.G); by = ring(spanY, st.h, st.G);
-    st.fx = wrap(st.fx, bx.K); st.fy = wrap(st.fy, by.K);
+    st.ux += st.fx - lastF[0]; st.uy += st.fy - lastF[1];             // the whole turn, unwrapped, for the paint
+    st.fx = wrap(st.fx, bx.K); st.fy = wrap(st.fy, by.K); lastF = [st.fx, st.fy];
     var mx = left + spanX / 2, my = top + spanY / 2, yBar = pad + st.h / 2, xBar = pad + st.w / 2;
     geo = { left: left, top: top, mx: mx, my: my, spanX: spanX, spanY: spanY };
     var ax = nearest(st.fx, bx.K), ay = nearest(st.fy, by.K), k, s, xs = [], ys = [];
