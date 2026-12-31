@@ -142,7 +142,7 @@ written before: the idea is old (Lagrange 1772, Heggie 1974, Barbour 2003) and h
 *`papers/pool-engine.md` (29 Dec 2026; Tom: "also start a paper that explains the pool engine."; a first draft).* What the
 pool engine asks of two things and how: contact at a + b = 1 (when) and the cut (how it is shared, the one relation pair of
 the two), the cloth, the strike, the cushion, no angles, one size at the top, events against steps, the engine that keeps
-relations only (RLE), how it stands to measured shots (MPD), what is put in and what is open. Its numbers are the runs';
+relations only (RLE), how it stands to measured shots (MPD), places in the play and a look at part of a table (its §12, 31 Dec 2026, Tom: "add what you have learned to the pool paper": PRW, VPT and the K with no seams, K = π/atan(√(b·g)/h), of `big-table.html`), what is put in and what is open. Its numbers are the runs';
 change it when the engine changes. Linked from `demos.html`, at the top and on the pool pages' cards ("add paper to
 wander.").
 

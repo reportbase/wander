@@ -8,10 +8,11 @@ the engine is `pool-engine.js`, and each number here is from a run named beside 
 The pool engine plays pool: a white struck by a cue, balls that slide, roll, spin, meet, bounce off cushions, jump and
 drop. Its mechanics is classical. What is its own is how it is written. Every question it asks of two things is asked of
 how they stand to each other, with no unit: two balls touch when their sizes, as shares of the distance between them,
-add to 1. A direction is held as a pair of numbers and never as an angle. Every constant is a pure number, and the engine
-has one size and one pull at its top, so a table four times as large plays the same game to the last digit. A second
-engine, which keeps no place, size or speed at all but only how each two things stand and how that is changing, plays the
-same game.
+add to 1. A direction is held as a pair of numbers and never as an angle. Every constant is a pure number, and the
+engine has one size and one pull at its top, so a table four times as large plays the same game to the last digit. A
+second engine, which keeps no place, size or speed at all but only how each two things stand and how that is changing,
+plays the same game. Two simpler tables, made beside it, show what is lost when the play goes on from a finite number of
+places, and how long a look at part of a table lasts (§12).
 
 Against five measured shots the struck ball's speed is right to within 4%, and the white's to within 3% on four of the
 five. Its cushion gives back less the harder it is met, in the way measured on a snooker table (§10).
@@ -399,7 +400,78 @@ games 64 and 80. With nothing met after the first ball two widths are kept 90 ti
 another ball 41. The slip in the aim does the most harm, and that is the part the player chose. Other strikes that reach the same
 places are spoilt about as much. Whether the aid helps a person win was not measured.
 
-## 12. What is put in
+## 12. Places in the play, and a look at part of a table
+
+The engine runs on without a break, and what is told of a table comes in a finite number of places. Two made tables were run
+to see what that costs, and one was drawn. The balls are equal discs that lose nothing, with no cloth and no spin, so these
+tables are simpler than the engine's, and each has a small program of its own. What they show follows from laws put in
+by us, and is no evidence about the world.
+
+**Going on from the place, or keeping a record beside.** At a contact, how the two balls stand is one of 2K places, K to
+each side of a full hit (PRW). Either the balls run on as they were and the place is only written down, or they part as if
+struck at the middle of the kept place.
+
+Beside the running table the record never runs dry. A ball among fixed ones brings 1.54 bits a contact at K = 2 and 1.59
+at K = 4 and 8. The bits come from the balls being round, which makes a small difference in where they meet about three
+times as large at each contact (Sinai 1970): measured with no record, that growth is itself 1.593 bits. That the two
+agree is known (Pesin 1977). So a larger K brings hardly any more.
+
+With the balls going on from the kept place, the growth is gone. Every strike within one place turns a ball by the same
+amount, so two like starts are drawn together. The whole record then holds 5.2 bits at K = 2 and 9.2 at K = 4, and
+stops. Momentum and energy balance exactly all the same, and the play runs backward exactly. By this rule a table can
+have the growth, or go on from its places, and not both. Two things foretold were wrong: paths took longer to close into
+a round than was said, and forty balls together, expected to stop closing up, did not.
+
+**A look at part of a large table.** Ten thousand balls run on in full, and nothing about a look touches them. A look is
+taken once and run on by itself by the same laws. The question is how long it has half of its balls to within half a
+ball's width (VPT; time is in ball widths at the balls' usual speed).
+
+Two things end it. One is what comes in from outside, which the look never had. A square view 20 across is its own for
+3.7, one 80 across for 8.9, and no finer look makes that longer. The other is the width of the places: each doubling of
+K adds a steady 0.4 or so, until the first takes over. So a view with edges has a finite K that is as good, to any set
+error, as a look with no places at all. That such a time has an end however fine the look was argued for the weather by
+Lorenz (1969).
+
+**The look laid by the Cauchy** has no edge. K places share a half turn evenly, and place k lies at
+
+x = P·tan(kπ/K)
+
+from the focus, so they are finest there and the last ones reach as far as the table does. P is the *thumb*: half the
+places lie within P of the focus. With the same places at the focus as a view 20 across, and asked about the ten in the
+middle:
+
+| K, each way | The view with edges | Laid by the Cauchy |
+| --- | --- | --- |
+| 2⁸ | 3.07 | 2.79 |
+| 2¹² | 4.54 | 4.75 |
+| 2¹⁶ | 5.33 | 6.34 |
+| 2²⁰ | 5.45 | 8.17 |
+| 2²⁶ | 5.45 | 10.80 |
+
+The view with edges stops at 5.45 and the other goes on, by about 0.4 a doubling. It was foretold to do no worse at any
+K, and that failed: with few places it is 9% behind, since some of them are spent far away. Against places of one width
+over the whole table, which have no edge either, it gives the same time with an eighth to a quarter of the places. Of
+the thumbs tried, half a ball to 64 balls, the best was 4 balls at both K tried, and any from 2 to 16 did nearly as
+well. That may go with having asked about the middle ten.
+
+**How many places it takes to show no seam.** Lay the places as square boxes on a screen, each holding the next piece of
+the table at one scale, a bar of them across and a bar down, with a K for each. Boxes of width b touch at the focus when
+P = b/tan(π/K), and open out from it. The space between two of them at x is about b·(x/P)²: the table is not stretched,
+and all of the unevenness is in the spaces. A seam is seen only where a space is as wide as a pixel, g. So for none to
+show in a view reaching h each side of the focus, it is enough that the last one is under g:
+
+**K = π/atan(√(b·g)/h)**.
+
+Only how h and g stand to b counts, so the rule has no unit, and nothing past the view comes into it. With 48-pixel
+boxes on a view 1,028 by 514 pixels it gives 234 across and 117 down, and the last space comes to 0.96 of a pixel.
+Counted on the drawn page, at six sizes of box and four kinds of screen, no seam was found. A view twice as wide asks for about twice the K, and boxes four times as large
+for about half. A larger K does not end the unevenness. It moves it out past the edge
+of the view. The rule is short geometry and is not offered as new.
+
+That is a K for the eye, and the one before it is a K for how long a look lasts. They answer different questions, and
+neither is a K the table has.
+
+## 13. What is put in
 
 - **Laws:** Newton's push with a part lost; a cloth whose grip does not hang on the slip's speed; Han's cushion;
   Alciatore's grip and squirt.
@@ -409,8 +481,9 @@ places are spoilt about as much. Whether the aid helps a person win was not meas
 - **Taken as so:** balls perfectly round and of one stuff; contacts that take no time; a table that does not turn; no air;
   contacts at the same moment shared out by one rule, not by how the balls give; no grip between balls when one is in the air.
 
-## 13. What is open
+## 14. What is open
 
+- Whether the best thumb goes with how much is asked about, how the looks of §12 fare on the engine's own table, with cloth, spin and loss, and a look taken by one of the balls.
 - A heap leaning on a slope. Its grips drag where they should hold, so the last of its creep is stopped by a rule (§8) and not by
   the contacts themselves.
 - A pool cushion measured at several speeds. How the engine's falls off is a snooker cushion's, and the number for it is told
@@ -422,13 +495,15 @@ places are spoilt about as much. Whether the aid helps a person win was not meas
 ## Where it is kept
 
 `pool-engine.js` is the source; the games page carries it word for word. The runs: ENG, PEX, EVT, PEB, PSV, MPD and RLE,
-each `plans/<code>-plan.md` and `runs/<code>/`. §11's are `plans/aim-write.md`,
-`plans/place-white.md` and `plans/place-hand.md`, and the games' own trials and the player's aid are in the games repo's `docs/tables.md`. *Reads and Writes* §14 has the engine's place in that paper.
+each `plans/<code>-plan.md` and `runs/<code>/`. §11's are `plans/aim-write.md`, `plans/place-white.md` and
+`plans/place-hand.md`. §12's are PRW and VPT, and its table is drawn on `big-table.html`. The games' own trials and the
+player's aid are in the games repo's `docs/tables.md`. *Reads and Writes* §14 has the engine's place in that paper.
 
 ## References
 
-The two papers of Mathavan and others were read for MPD. Anderson, and Rose and Dullin, were opened in part. None of the rest
-was opened for this draft: what §9 says of Lagrange, Albouy and Chenciner, Heggie and Barbour is from papers that cite them.
+Sinai, Pesin and Lorenz were checked against their catalogue entries and abstracts and not opened. The two papers of
+Mathavan and others were read for MPD. Anderson, and Rose and Dullin, were opened in part. None of the rest was opened
+for this draft: what §9 says of Lagrange, Albouy and Chenciner, Heggie and Barbour is from papers that cite them.
 
 - Albouy, A. and Chenciner, A. (1998). Le problème des n corps et les distances mutuelles. *Inventiones Mathematicae* 131,
   151–184.
@@ -454,13 +529,17 @@ was opened for this draft: what §9 says of Lagrange, Albouy and Chenciner, Hegg
 - Lagrange, J.-L. (1772). *Essai sur le problème des trois corps.*
 - Leckie, W. and Greenspan, M. (2006). An event-based pool physics simulator. *Advances in Computer Games*, Lecture Notes
   in Computer Science 4250, 247–262.
+- Lorenz, E. N. (1969). The predictability of a flow which possesses many scales of motion. *Tellus* 21(3), 289–307.
 - Mathavan, S., Jackson, M. R. and Parkin, R. M. (2009). Application of high-speed imaging to determine the dynamics of
   billiards. *American Journal of Physics* 77(9), 788–794.
 - Mathavan, S., Jackson, M. R. and Parkin, R. M. (2014). Numerical simulations of the frictional collisions of solid balls
   on a rough surface. *Sports Engineering*. doi:10.1007/s12283-014-0158-y.
 - Newton, I. (1687). *Philosophiæ Naturalis Principia Mathematica.* London.
+- Pesin, Ya. B. (1977). Characteristic Lyapunov exponents and smooth ergodic theory. *Russian Mathematical Surveys* 32(4), 55–114.
 - Poincaré, H. (1902). *La Science et l'hypothèse.* Flammarion, Paris.
 - Rose, D. and Dullin, H. R. (2013). A symplectic integrator for the symmetry reduced and regularised planar 3-body problem
   with vanishing angular momentum. arXiv:1302.0912.
+- Sinai, Ya. G. (1970). Dynamical systems with elastic reflections. Ergodic properties of dispersing billiards. *Russian Mathematical
+  Surveys* 25(2), 137–189.
 - Smith, B., Kaufman, D. M., Vouga, E., Tamstorf, R. and Grinspun, E. (2012). Reflections on simultaneous impact. *ACM
   Transactions on Graphics* 31(4), 106. Opened in part.
