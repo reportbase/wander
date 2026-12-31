@@ -41,10 +41,12 @@ no R number is cited but R1982's, to say it is archived. The working that led he
    known; the read then has a single vantage, and that brings the Cauchy mechanism (T21, T29). A and B are there, in the
    background, but are not in its vocabulary, neither known nor knowable to it, and not considered: it has a and b only
    (T13). Inside, one stands on a particular a/b with no idea which a or which b (T23).
-8. **Inside: the nexus.** One position is preferred, the nexus, where a = b, and it is preferred because it is the one
-   position where a = b (T15, T16). Without knowing A and B, how a stands to b is said by their relation alone, with no
-   division (T16, with §2's reading of "gravity can say"). The nexus is the median: half of the read's capacity lies
-   before it and half after (T16, T29).
+8. **Inside: the median.** The median is not forced: it is needed for K, and it belongs to the write's toolkit. It is
+   made by the choice of a thumb; the thumb and the median are the same idea. A median is absolutely required (T32).
+   Half of the read's capacity lies before the median and half after (T16, T29). Without knowing A and B, how a stands
+   to b is said by their relation alone, with no division (T16, with §2's reading of "gravity can say"). T15 and T16 put
+   a preferred position where a = b, "the unique position where a=b"; T32 makes the median a choice, and a = b is where
+   it falls with the thumb at 1 (§3).
 
 ## 2. Tom's words
 
@@ -102,6 +104,10 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
   even needed"
 - **T31.** "ok" (Asked whether to archive R1982, whose split between assigning A = B and not assigning it fell with T30,
   and leave item 8 as the record.)
+- **T32.** "just call it the median for now. what forces the median? I dont think it's forced, but the median is needed
+  for k. so the median is in the write toolkit. it's created by the choice of a thumb. the thumb and the median are the
+  same idea. but a median is absolutely required somehow." (Asked whether the inside read's nexus still holds.) Then, of
+  item 8's wording, offered by Claude: "yes".
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
@@ -114,7 +120,7 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   all of them.
 - T15 ("when you assign A=B, there is no preferred position") and T19 ("if you define A=B, there is no home Nexus or
   horizon") are said of assigning A = B, which T30 makes unneeded; §1 does not carry them into the outside read (§5).
-  The nexus stands with the inside read, as the Cauchy median (T16, T29).
+  The median stands with the inside read (T16, T29); T32 calls it the median, not the nexus, and makes it a choice.
 - T16's "gravity can say" is read as "we can say", and "how compared to b" as "how a compares to b".
 - T13's "shv" is read as the single vantage, as T21 says it; "driving" is not carried into §1.
 - T23's "yes" answered Claude's question whether, from inside, one stands on one a/b without knowing which; the words
@@ -137,9 +143,10 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **The two reads, from one classical fact.** Take two amounts, independent Gaussians centred at 0 with the same spread,
   which is A = B; these carry scale, and the pair a, b of T26 is how they stand, which carries none. Their directions
   come out alike all round (Herschel 1850, Maxwell 1860). Their mean is 0, the centre: where a mean sits, not yet what
-  the outside read reads. Their ratio is exactly Cauchy; unsigned, its median is 1, the nexus, the inside read's. With
-  unequal spreads the ratio is Cauchy with scale B/A: signed, median 0; unsigned, median B/A. That B/A is the amounts'
-  and not the pair's (next item). A reading of how T29's two reads stand, not a proof of what they are.
+  the outside read reads. Their ratio is exactly Cauchy; unsigned, its median is 1, where a = b, the inside read's with
+  the thumb at 1. With unequal spreads the ratio is Cauchy with scale B/A: signed, median 0; unsigned, median B/A. That
+  B/A is the amounts' and not the pair's (next item). A reading of how T29's two reads stand, not a proof of what they
+  are.
 - **Circle and ellipse from the scales.** With the pair a = cos θ, b = sin θ given the scales, the points (A cos θ, B
   sin θ) for every way the two stand form a circle when A = B and an ellipse with half-axes A and B when A ≠ B: items 4
   and 5, and T8's H = V. The amounts' slope is then (B/A)·(b/a); the pair's own slope b/a carries no scale, and is never
@@ -149,10 +156,16 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   equal halves. The quotient is only how the law is written.
 - **The marked places, from inside.** All of a and none of b, b = 0; none of a and all of b, a = 0; between them, a = b.
   T19 says that with A = B defined there is no home, nexus or horizon; how that stands with T30 is open (§5).
-- **Why the halves are equal.** Swapping the names a and b takes s to 1/s and the half before the nexus to the half
+- **The thumb is the median.** For the Cauchy on the unsigned slope s with thumb γ, density 2γ/(π(γ² + s²)), the median
+  is s = γ: choosing the thumb is choosing the median (classical, the half-Cauchy's scale). The family keeps its shape
+  under rescaling, so the law picks no γ; the swap of a and b says only that the halves about a median are equal, not
+  where it is. K places of equal share have edges γ·tan(πk/2K), k = 1 … K − 1, so K's places are placed only once a
+  median is chosen. With the thumb 1 the median is at a = b. This answers why a median is required for K, not why it is
+  required otherwise.
+- **Why the halves are equal.** Swapping the names a and b takes s to 1/s and the half before the median to the half
   after, and leaves the law unchanged.
-- **The first division.** The first thing a read from inside settles is which side of the nexus it is on: at K = 2, one
-  bit. If the K places hold equal shares, K/2 lie on each side for even K, and for odd K the nexus lies inside the
+- **The first division.** The first thing a read from inside settles is which side of the median it is on: at K = 2, one
+  bit. If the K places hold equal shares, K/2 lie on each side for even K, and for odd K the median lies inside the
   middle place.
 - **A wrong scale costs one factor.** Given A = B, a scale put in wrong puts every length off by the same factor, which
   only something measured puts right.
@@ -166,19 +179,20 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   is not said.
 - **Assume** (items 3, 7): both reads assume A = B (T29), which holds by definition (T30).
 - **The Gaussian mean** (item 3): named by Tom as the outside read; its content so far is Claude's reading in §3.
-- **Home and the horizon** (T18). **The thumb, the paint, physical space and the bridge.**
+- **Home and the horizon** (T18). **The paint, physical space and the bridge.**
 - **A full relation** (item 5, T21). **A position**; **H and V** (T8); **scale**, beyond that A and B are it (T26).
-- **T16's "this"** in "this is the median": item 8 reads it as the nexus.
+- **T16's "this"** in "this is the median": item 8 reads it as the position T16 speaks of. **The thumb** (item 8, T32):
+  the same idea as the median; what it is otherwise is not said.
 
 ## 5. Open
 
 - Whether T15's "no preferred position" and T19's "no home, nexus or horizon", said of assigning A = B, hold of the
   outside read, the Gaussian mean.
 - What the read with A ≠ B (item 5) is a read of, there being no relation space (T9).
-- How a read from inside, knowing neither which a nor which b (T23), finds that it is at the nexus (item 8). §3's
-  reading: by order alone.
-- Whether T15's preferred position "when you don't assign A equals to B" holds for the inside read, which assumes A = B
-  (T29): whether to assume and to assign differ, now that T30 makes assigning unneeded. Item 8 keeps the nexus inside.
+- How a read from inside, knowing neither which a nor which b (T23), finds where it stands against the median (item 8).
+  §3's reading: by order alone.
+- What the write is, now that the median belongs to its toolkit (T32), and what else is in it.
+- Why a median is required beyond K (T32: "absolutely required somehow"); §3 answers only for K.
 - Whether T16's "gravity can say" meant "we can say" or gravity.
 - Whether §2's readings stand, among them T23's "a/b" as a pair.
 - T7's cases, A known and B not, and neither known: where they stand in §1.
