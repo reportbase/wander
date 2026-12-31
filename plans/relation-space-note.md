@@ -227,6 +227,15 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   any K; the error dial sets K. Against the page, a bar of 896 pixels and 44-pixel buttons: G of 40 pixels gives 87 by
   the formula and 87 on the page, 10 gives 175 and 171, 1 gives 553 and 536, the formula from the tangent's first terms
   and the page counting whole buttons. A check against a page, not a ruling.
+- **The toolbar is the Cauchy density map** (T41; Tom asked how the Cauchy density map shows up here). Buttons at equal
+  turns kπ/K, laid at x = P·tan, hold equal shares of the Cauchy: per unit of slope there are (K/π)/(1 + s²) of them,
+  the Cauchy's density times K, the second way of laying cells below. Each is drawn the same flat b, the third way. The
+  room a button has is the inverse of the density, b(1 + s²); it fills b, so its gap is b·s², and the total space is
+  b·s² weighed by the Cauchy, G ≈ (bK/π)∫ s²/(1 + s²) ds to the bar's ends, which gives π²S³/(12·b²·K²). The toolbar
+  places by the Cauchy and draws equal cells; the fisheye dial measures how far the two are apart. Equal cells fit only
+  where the density is flat, at the focus; a larger K takes a smaller slice of the Cauchy onto the bar, nearer its top,
+  and the gaps close without ever being nothing. The page's array is the Cauchy across times the Cauchy down, two
+  one-dimensional maps multiplied, not the two-dimensional Cauchy, which is round.
 - **No screen needed** (T42). Measured in buttons, n = S/b buttons span the bar and g = G/b is the error allowed, a
   share of a button: K ≈ π·√(n³/(12g)). The pixel drops out; a screen only gives n and g.
 - **Ways to lay seamless cells** (T42). Even in angle, K places of π/2K, as on the ring: seamless at every K, no gap, no
