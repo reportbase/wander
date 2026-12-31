@@ -31,6 +31,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   place k at the turn kπ/K from the focus, laid on a line by its tangent.)
 - **D11. The play.** What is rotated through the stage (T43). **The paint** is continuous (T44).
 - **D12. The buttons.** The K buttons (T44, T47). (Reading: the stage's K places as drawn on the toolbar.)
+- **D13. The proportional near field.** The immediate environment of a discrete thing, where its read capacity must be
+  focused, because it has the most impact (T50).
 
 ## 2. What holds
 
@@ -74,9 +76,17 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   over the whole line: more than D1, which T48 does not give; F7.) The relation space's own, needing no premise, is the
   pair, the ends, the nexus and the exchange (T48, the wording Tom said yes to; taken from the archived *Reads and
   Writes*, "What it rests on"; the note's F7 gives the classical uniqueness).
-- **S12. Embedding.** Every discrete thing is embedded in a continuous environment, and must read that continuity in
-  its own discrete terms (T49). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the
-  paint (S10, F5), are cases of it.)
+- **S12. Embedding.** Every discrete thing is embedded in a continuous environment, and must read that continuity in its
+  own discrete terms (T49). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint
+  (S10, F5), are cases of it.)
+- **S13. Choosing the median.** How the median is chosen is unknown (T50). A discrete thing is embedded in an
+  environment that extends unknowably far away from it, and has only a discrete capacity to read it (T50, S12). Its
+  immediate environment has the most impact, so its read capacity must be focused there: the proportional near field
+  (T50). The far field becomes logarithmically less impactful. A discrete thing optimizes its discrete read capacity by
+  laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors known only
+  to the discrete thing (T51). (Reading: on the stage the places are densest at the focus and widen toward the horizon
+  (F3), a read whose capacity is focused near; the far environment, however far it extends, still gets places, only
+  wider ones.)
 
 ## 3. What follows
 
@@ -137,11 +147,11 @@ Illustration, not derived:
 
 ## 4. Open
 
-
-
-- T16 says the position where a = b "is the median"; T32 makes the median the write's choice of a thumb, any thumb (D6,
-  F1). The two agree only with the thumb at 1: whether T16's median is the thumb at 1, or a = b is the preferred
-  position whatever the median.
+- How the median is chosen (T50, T51: a dynamic choice, on factors known only to the discrete thing).
+- Whether the proportional near field (D13) is D7's near field.
+- How the logarithmic falloff of impact (T51) stands to the stage's widths, 1 + s² (F3): places even in log s are not
+  the stage's; whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read
+  meets it, or whether the two disagree.
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
 - What the error dial measures now that the write has gaps rather than breaking down (T33, T37): whether it is how much
@@ -272,3 +282,11 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   handover, which Claude had put into S11 afterwards; taken out.)
 - **T49.** "every discrete thing is embedded in  continuous environment.   it must read that continuity in its own
   discrete terms." Then, of S12 as Claude offered it: "yes".
+- **T50.** "The question of how the median is chosen is unknown.    What does a discrete thing have available to it to
+  make that choose.   It is embedded in an environment that extends unknowably far away from it.    It has only discrete
+  capacity to read it.    Its immediate environment  has the most impact so it's read capacity must be focused there.
+  This is called the proportional near field." (Asked whether T16's median is the thumb at 1, or a = b the preferred
+  position whatever the thumb.)
+- **T51.** "The far field becomes logarithmically less impact full.   The way a discrete thing can optimize its discrete
+  read capacity is to lay more of its capacity in the near field and less in the far field.   This is a dynamic choice,
+  based on factors only know to the discreet thing." Then, of D13, S13 and §4 as Claude offered them: "Yes."
