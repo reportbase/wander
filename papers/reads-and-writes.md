@@ -6,7 +6,8 @@ Tom's words in its §5, §5 stands, and Tom's later word stands over his earlier
 item in square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by mathematics; Tom's own
 words are in the note's §5, by T number. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`)
 except where the note itself cites them. The reader of this paper is an AI model that evaluates it or iterates on it: in
-each paragraph what is put in cites a D or an S, what follows cites an F, and where it stops is §8 and §9.*
+each paragraph what is put in cites a D or an S, what follows cites an F, a citation of §4 marks what is open, and where
+it stops is §8 and §9.*
 
 ## 1. What is put in
 
@@ -23,9 +24,9 @@ only something embedded can write. Unembedded is the scale, embedded is the rela
 what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
-premise, the even turn (θ uniform; reading: at thumb 1); with a thumb other than 1 the thumb-γ law rests instead on a
-premise of Claude's, an even turn in s/γ (s = b/a and the thumb γ, both defined in §3); how such a read stands to the
-weight of §6 is open (§8). [D5, S11, F1, §4]
+premise, the even turn (θ, the way's angle, uniform; §3; reading: at thumb 1, the thumb defined in §2); with a thumb
+other than 1 the thumb-γ law rests instead on a premise of Claude's, an even turn in s/γ (s = b/a and the thumb γ, both
+defined in §3); how such a read stands to the weight of §6 is open (§8). [D5, S11, F1, §4]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b (s = 1 in the paper's
@@ -107,9 +108,9 @@ turn, which is the range's end; for odd K, their middles in angle (each place's 
 out the stage (the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons
 are the stage's K places as drawn (reading), flat and agreeing with the places to first order (§4), and for even K, on
 the page, one fewer when the focus is whole (the seam's box is then at the quarter turn, otherwise past the window, §5).
-On the page each button is centred on its turn, so for odd K the buttons are centred on the places (flat, so not the
-places themselves), and for even K they stand half a place off them, the median inside the focus button and not on an
-edge. [F3, F4, F5, D10, D12]
+On the page each button is centred on its turn, so for odd K the buttons are centred on the places' medians, their
+middles in turn (flat, so not the places themselves), and for even K they stand half a place off them, the median inside
+the focus button and not on an edge. [F3, F4, F5, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
@@ -117,27 +118,28 @@ edge. [F3, F4, F5, D10, D12]
 median in the write's "toolkit", Tom's word) and the error dial its second: how much distortion the write allows
 (Claude's wording). The toolbar works fine with distortions; it is just not uniform. On a toolbar of square buttons the
 distortion would be the total space between the buttons. For the toolbar how much to allow is an aesthetic question; for
-other relation spaces it may be functional. Where K is not laid seamlessly over the read's horizon, the write has gaps
-(Claude's joining of Tom's condition, K not laid seamlessly over the read's horizon, to his words that the write just
-has gaps), and maybe the write will write nonsense. Which way of laying cells to take (T42's ways of laying cells) is
-"the dials question" (T65's words; reading: the write takes it; one dial or both, from the page's two dials), unique to
-each relation space and embedded read; how distortion affects the embedded read and write is unique to each. The fisheye
-distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an observation of
-that relation space and that toolbar, T53); the demo could be used to derive K (reading: the demo is
+other relation spaces it may be functional. Where K is not laid seamlessly over the read's horizon (undefined, §8), the
+write has gaps (Claude's joining of Tom's condition, K not laid seamlessly over the read's horizon, to his words that
+the write just has gaps), and maybe the write will write nonsense. Which way of laying cells to take (T42's ways of
+laying cells) is "the dials question" (T65's words; reading: the write takes it; one dial or both, from the page's two
+dials), unique to each relation space and embedded read; how distortion affects the embedded read and write is unique to
+each. The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an
+observation of that relation space and that toolbar, T53); the demo could be used to derive K (reading: the demo is
 `fisheye-dial.html`, its toolbar). Reading: the 30 is of the toolbar Tom speaks of, not of that page; what that page
 leaves at K = 30 is in the next paragraph. [D9, S8, F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
 from it (the focus place itself is then a little under w; flat buttons and places agree to first order). The place at x
-spans about w(1 + x²), so its gap is about w·x². Over a bar of length S centred on the focus, as the page lays it, the
-total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button widths, with n = S/w (the bar's length, not its
-count of buttons) and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal
-share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44, K is 87, 171 and 536 for G = 40, 10 and
-1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1%; in gaps at
-a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K =
-40; 339.5 pixels against 226 at K = 30), so the excess is not steady in K. The 3.1% in K at G = 1 is mostly from the
-page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
+(x the tangent, pixels over P, §3) spans about w(1 + x²), so its gap is about w·x². Over a bar of length S centred on
+the focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button widths, with n =
+S/w (the bar's length, not its count of buttons) and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places
+even in angle, or of equal share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44 (its bar on a
+1100-pixel test window; S depends on the window), K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives
+87.4, 174.8 and 552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1%; in gaps at a given K it is above the
+page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K = 40; 339.5 pixels against 226
+at K = 30), so the excess is not steady in K. The 3.1% in K at G = 1 is mostly from the page's counting of whole and
+part buttons at the bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
 
 **The formula's own error.** A continuous form of the gaps is G = S − (2wK/π)·arctan X, with X = S·tan(π/K)/(2w)
 (`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1. In G at K = 87, 171 and 536 the formula is 9%,
@@ -154,11 +156,11 @@ layout, never evidence about the world. [F4, S8, §4]
 
 ## 5. The interlock: the paint and the boxes
 
-**What is laid on what.** The paint is continuous; it is the world's, and it can move. The read's buttons are boxes laid
-on it, re-laid in every read; the paint changes when the buttons are moved (Tom's words); the paint a box holds changes
-when the boxes are re-laid (reading). The paint itself, given on the turn, does not depend on where the boxes are
-(below). There are two freedoms, the paint and the boxes, and each can be moved relative to the other. The buttons are
-discrete in count and continuous, because they loop around into a continuous circle: that is the interlock. Written as
+**What is laid on what.** The paint is continuous; it is the world's, and it can move. The buttons are boxes laid on it,
+re-laid in every read; the paint changes when the buttons are moved (Tom's words); the paint a box holds changes when
+the boxes are re-laid (reading). The paint itself, given on the turn, does not depend on where the boxes are (below).
+There are two freedoms, the paint and the boxes, and each can be moved relative to the other. The buttons are discrete
+in count and continuous, because they loop around into a continuous circle: that is the interlock. Written as
 mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a circle, ℝ → ℝ/Kℤ, is continuous, and its places,
 ℤ/Kℤ, discrete. The K buttons are reused, being discrete, and loop around continuously to capture the complete system.
 Each part of the paint is given a button, but not literally, because K is discrete: a button holds a stretch, not a
@@ -183,10 +185,11 @@ it, moved back by F − round(F), is at that turn only when F is whole, where th
 lies far out on the bar, past the window. If successive reads' F go along the line without bound both ways, each at most
 K from the last, every point is held in turn by the read's K boxes, by at most one at a time (on the page, for even K,
 steps of K can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not a mark in
-the play. `fisheye-dial.html` draws this; its run of boxes was checked numerically for K = 3 to 6, and in a browser:
-turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint.
-(Reading: between two reads the paint can change and the next F can be anywhere, so a box can sit anywhere against the
-paint: the two freedoms.) [F5, F6]
+the play. `fisheye-dial.html` draws this; that its run of boxes is the read's moved back by F − round(F), with the
+even-K seam box as stated, was checked numerically for K = 3 to 6; and in a browser: turning the bar by 3 buttons
+carries the stretches with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the
+paint can change and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5,
+F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. On the
