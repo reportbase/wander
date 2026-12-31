@@ -101,6 +101,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   still gets places, only wider ones.)
 - **S14. Ways to know it.** Whether A and B are both known, one known, or neither, the relation space itself is
   unchanged; these are just different ways to know it. When A or B is not known, all you have is a and b (T7).
+- **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68;
+  from the archived *Reads and Writes* §2, "K is a read's, and not three members' at once",
+  `papers/archive/rw-2026-12-30/reads-and-writes.md`, checked by `runs/k-for-three/check.py`).
 
 ## 3. What follows
 
@@ -171,7 +174,6 @@ Illustration, not derived:
   the larger environment, which is unique to each relation space (T62).
 - How A ≠ B affects the embedded read (T64).
 - How T64's "A ≠ B is possible" stands to S2's "no relation space" and T30's "equal by definition".
-- Three members: whether the same holds for a, b and c.
 - The rewrite of the papers: what of the archived papers is compatible with this note.
 
 ## 5. Tom's words
@@ -328,3 +330,4 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   offered: "yes".
 - **T67.** "yes" (Asked whether the kept rules R1699 and R1650, which call the near and far fields and the median the
   read's, give way to the note.) Their lines in `docs/rules.md` and `CLAUDE.md` now say so.
+- **T68.** "three members.  the archived paper discussed this" Then, of S15 as Claude offered it: "yes".
