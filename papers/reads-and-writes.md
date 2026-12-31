@@ -13,17 +13,17 @@ each section says what is put in, what follows, and where it stops.*
 **A relation space.** Two relations, and every way the two can stand relative to each other, from all of the one and
 none of the other to the inverse. A way is a pair (a, b), a, b ≥ 0, not both 0, taken up to a common factor, from (1, 0)
 to (0, 1) (reading: homogeneous coordinates, classical; a, b ≥ 0 from the range, all of one to all of the other). a and
-b say how much of the one relation and how much of the other; they carry no scale. The relation space is all the ways
-two relations stand to each other, and the relations are anchored to each other. If a and b are known, the complete
-relation space is known. [D1, D2, S1, S3]
+b say how much of the one relation and how much of the other (reading); they carry no scale (reading of Tom's words on a
+and b, taken on their own). The relation space is all the ways two relations stand to each other, and the relations are
+anchored to each other. If a and b are known, the complete relation space is known. [D1, D2, S1, S3]
 
 **Unembedded and embedded.** The unembedded does not read or write; it only counts. The read is always embedded, and
 only something embedded can write. Unembedded is the scale, embedded is the relation; "the scale" is Tom's word, and
 what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
-premise, the even turn (reading: at thumb 1, by F1); with a thumb γ the law rests on the read being Cauchy with its
-median at the thumb (§3). [D5, S11, F1]
+premise, the even turn (reading: at thumb 1); with a thumb γ the law rests on the read being Cauchy with its median at
+the thumb (§3). [D5, S11, F1]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
@@ -58,17 +58,17 @@ may be taken for the median). [D6, D7, S7, S13, §4]
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
 the proportional near field (reading: in Tom's "Its immediate environment has the most impact so it's read capacity must
 be focused there. This is called the proportional near field.", "This" taken as the environment, not the focusing). The
-far field becomes logarithmically less impactful. A discrete thing can optimize its capacity by laying more of it in the
-near field and less in the far field. This is a dynamic choice, on factors known only to the discrete thing. [S12, S13,
-D13]
+far field becomes logarithmically less impactful. A discrete thing can optimize its discrete read capacity by laying
+more of it in the near field and less in the far field. This is a dynamic choice, on factors known only to the discrete
+thing. [S12, S13, D13]
 
 ## 3. The read laid out: the Cauchy
 
-What follows in this section is mathematics from §1 and §2 [F1–F3]; in §4–§6 the paragraphs cited to an F are
-mathematics too, and the rest are definitions and statements drawn from Tom's words. The mathematics is Claude's
-derivation, with the classical piece named where there is one. The law and the ergodicity behind the weight are
-classical, the uniqueness from it a standard step; the stage's identity and the page's run of boxes (K = 3 to 6) were
-checked numerically, and the gaps by `runs/fdk/check.py`.
+What follows in this section is mathematics from §1 and §2 [F1–F3]; in §4–§6 a paragraph cites an F for any part of it
+that is derived, and the rest of it is definitions and statements drawn from Tom's words (some, like §5's stage and
+play, stated and not derived). The mathematics is Claude's derivation, with the classical piece named where there is
+one. The law and the ergodicity behind the weight are classical, the uniqueness from it a standard step; the stage's
+identity and the page's run of boxes (K = 3 to 6) were checked numerically, and the gaps by `runs/fdk/check.py`.
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
@@ -90,14 +90,15 @@ narrowest at s = 0 and widest toward the horizon; its width over s is least at t
 
 **The stage.** φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b). So,
 with the thumb at 1, the stage's K places (reading: place k at the turn kπ/K from the focus, laid on a line by its
-tangent) hold equal shares of the law, and the focus is s = 1 in the paper's coordinates, which the read does not know;
-with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by P, the tangent line's pixels per
-unit of x, §4) there are (K/π)/(1 + x²) places: the Cauchy density, K times. For even K the stage's turns are the
-places' edges, all but the seam's turn, which is the range's end; for odd K, their middles in angle (each place's
-median), not in slope. The toolbar lays out the stage (the definition; reading: of Tom's "what you have created is the
-stage", said of the demo); its K buttons are the stage's K places as drawn (reading). On the page each button is centred
-on its turn, so for odd K the buttons are the places, and for even K they stand half a place off them, the median inside
-the focus button and not on an edge. [F3, D10, D12]
+tangent, each π/K of turn and centred on its turn) hold equal shares of the law, as any K places of equal turn do, and
+the focus is s = 1 in the paper's coordinates, which the read does not know; with the thumb γ, s/γ stands for s. Per
+unit of the tangent x (per pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/π)/(1 + x²)
+places: the Cauchy density, K times. For even K the stage's turns are the places' edges, all but the seam's turn, which
+is the range's end; for odd K, their middles in angle (each place's median), not in slope. The toolbar lays out the
+stage (the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons are the
+stage's K places as drawn (reading). On the page each button is centred on its turn, so for odd K the buttons are the
+places, and for even K they stand half a place off them, the median inside the focus button and not on an edge. [F3,
+D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
@@ -111,18 +112,19 @@ question (reading: one dial or both), unique to each relation space and embedded
 embedded read and write is unique to each. The fisheye distortion factors in somehow; on the toolbar, at about 30
 buttons it is not noticeable (Tom: an observation of that relation space and that toolbar, T53); the demo could be used
 to derive K (reading: `fisheye-dial.html`, its toolbar; reading: the 30 is of the toolbar Tom speaks of, not of that
-page, where at S = 896, w = 44 the page's K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; the
+page, where at S = 896, w = 44 the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; the
 first-order formula below gives 340, too high at small K). [D9, S8]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
 from it (the focus place itself is then a little under w; flat buttons and places agree to first order). The place at x
 spans about w(1 + x²), so its gap is about w·x². Over a bar of length S centred on the focus, as the page lays it, the
-total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, with n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only
-equal flat cells have gaps: places even in angle, or of equal share, touch end to end. On the page `fisheye-dial.html`,
-at S = 896 and w = 44, K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, above
-the page in K, at a given G, by 0.5%, 2.2% and 3.1%; in gaps at a given K it is far above the page at small K (340
-pixels against 226 at K = 30), so the excess is not steady in K; the formula's own first-term error, against a
+total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button widths, with n = S/w (the bar's length, not its
+count of buttons) and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal
+share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44, K is 87, 171 and 536 for G = 40, 10 and
+1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1%; in gaps at
+a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K =
+40; 340 pixels against 226 at K = 30), so the excess is not steady in K; the formula's own first-term error, against a
 continuous form (84, 173, 550), falls as K grows, and the 3% is mostly from the page's counting of whole and part
 buttons at the bar's ends (`runs/fdk/check.py`). This K comes from the dial, the button size and the bar's length, not
 from the median's value; how this stands to the median "needed for K" is open (§8). Exact mathematics on a made-up
@@ -149,9 +151,10 @@ K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie,
 the side ahead of F); for odd K, and for even K with F − round(F) ≥ 0, the page's run is the read's moved back by F −
 round(F) (the page's centres round(F) + j, the read's F + j), and for even K with F − round(F) < 0 the read's seam box,
 ahead of F, is on the page the box at the other end, behind; and as F moves past k + K/2 + nK for any whole n, m steps
-by K and button k takes a new stretch. If successive reads' F go along the line without bound both ways, each at most K
-from the last, every point is held in turn, by at most one button at a time. The seam is the stage's, set by the focus,
-not a mark in the play. `fisheye-dial.html` draws this, checked in a browser: turning the bar by 3 buttons carries the
+by K and button k takes a new stretch. For even K the seam box, at a quarter turn, has no place on the tangent bar, and
+the page draws K − 1 boxes. If successive reads' F go along the line without bound both ways, each at most K from the
+last, every point is held in turn, by at most one button at a time. The seam is the stage's, set by the focus, not a
+mark in the play. `fisheye-dial.html` draws this, checked in a browser: turning the bar by 3 buttons carries the
 stretches with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the paint can
 change and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
 
@@ -191,8 +194,8 @@ Open, as the note lists them [§4]:
   whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read meets it, or
   whether the two disagree.
 - What a member is: not defined here.
-- Where the read itself can have gaps: the stage's places are of equal share and touch end to end, so gaps come only
-  from flat buttons laid on them.
+- Whether the read itself can have gaps (the note gives them to the write): the stage's places are of equal share and
+  touch end to end, so gaps come only from flat buttons laid on them.
 - What the read, the write, capacity, the Cauchy mechanism beyond §6, anchored, home and the horizon are beyond what §1
   and §2 say.
 - Gravity, and how a relation space interacts with the larger environment; a reading of Tom's word on gravity ("gravity
