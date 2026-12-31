@@ -1,0 +1,5 @@
+P3 K 2 contacts 4 mean -0.2839 sd as part of D 0.085
+P3 K 4 contacts 11 mean -0.0918 sd as part of D 0.088
+P3 K 8 contacts 36 mean -0.0275 sd as part of D 0.084
+P7 tables 1 sd as part of mean 0.00935
+P7 tables 200 sd as part of mean 0.00076

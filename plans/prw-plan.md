@@ -81,6 +81,17 @@ K = 2, 4, 8, 16, 32 and the ordinary table; 400 starts each).
 - **P8.** Open, and weakly held: whether forty balls close up as one ball does. I expect not within 10,000 contacts a ball
   at K = 4, since each contact mixes two balls' motions.
 
+**Settled before the run (31 Dec 2026), no table yet made.** Lattice spacing 2.2 of the contact radius (no way through is open
+below 4/√3). "At first", in P3, is the first 1/D contacts. Samples of the plan's sizes were simulated without a table
+(`runs/prw/bands.py`): 400 starts stray by 8 to 9% of D, too much for a band of 20%, so P3 has 4,000; P7 takes 200 tables, which
+stray by 0.08%. P2 has 4,000 starts, and its figure is the slope over K = 2 to 32, with larger K shown beside it and not
+counted. P3's gap is followed by its own exact factor and, as a check, by pairs at quadruple precision. In P4 "one closed path" is
+the same places, turns and point on a ball coming round again; whether the ball also comes back to where it was or goes off
+along the lattice, repeating, is told apart. P5 counts different records along lines of starts, by halving wherever two
+neighbours differ, and the bits are of the records weighed by the length of line that leaves them; "toward none" is under
+a tenth of the first contact's bits by 100/D contacts at K = 2 and 4. P6 is met if the fourth moment of the speeds is the
+ordinary table's to within three times its spread between tables. P8 is told by whether the mean closing a contact goes on.
+
 **What kills it.** P3 or P4 failing means the write in the play does not draw starts together, and the account in 5 and 6
 is wrong or not enough. P5 failing at K = 2 to 8 kills the claim that going on from the kept place costs the record its
 bits. P2 failing alone kills only the first life's length. A band here is one I have set, not one sized from samples: at run
