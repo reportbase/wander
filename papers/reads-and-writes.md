@@ -46,12 +46,12 @@ D6]
 **Who sets it.** The write sets the median, and so defines the near field and the far field for the read. The embedded
 reader chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it,
 a large median on things far from it. A smaller median gives more of the read capacity to the near field and serves as a
-zoom (Tom's words, T52); counted from s = 0 a smaller median does put more places within a given s, and about the median
-so it does in a band of fixed size, but not in a band in proportion to the median (§3, the places); which "close" is, is
-open (§8) [F2, §4]. (Reading: the embedded reader chooses the median and sets it by its write. Reading: the near field
-is a region of fixed size about the discrete thing, its immediate environment, and the far field the rest; where it sits
-is open, §8.) How the median is chosen is otherwise unknown, and open (§8; reading: Tom's "dynamic choice", said of how
-capacity is laid between the near and far fields, may be taken for the median). [D6, D7, S7, S13, §4]
+zoom (Tom's words, T52); whether a smaller median puts more of its places close depends on where "close" is counted
+from, and §3 (the places) works this out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses
+the median and sets it by its write. Reading: the near field is a region of fixed size about the discrete thing, its
+immediate environment, and the far field the rest; where it sits is open, §8.) How the median is chosen is otherwise
+unknown, and open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the near and far fields,
+may be taken for the median). [D6, D7, S7, S13, §4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -63,19 +63,19 @@ D13]
 
 ## 3. The read laid out: the Cauchy
 
-What follows is mathematics from §1 and §2 [F1–F7]: Claude's derivations, with the classical piece named where there is
-one. The law and the ergodicity behind the weight are classical, the uniqueness from it a standard step; the stage's
-identity and the page's run of boxes (K = 3 to 6) were checked numerically, and the gaps by `runs/fdk/check.py`.
+What follows here and in §4–§6 is mathematics from §1 and §2 [F1–F7]: Claude's derivations, with the classical piece
+named where there is one. The law and the ergodicity behind the weight are classical, the uniqueness from it a standard
+step; the stage's identity and the page's run of boxes (K = 3 to 6) were checked numerically, and the gaps by
+`runs/fdk/check.py`.
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
 the way (1, γ), in the paper's coordinates, not the read's), which rests on the read being Cauchy with its median at the
 thumb, not on the even turn alone (it is an even turn in s/γ, and §3's places rest on it too), the density is 2γ/(π(γ² +
-s²)) and the median is s = γ, so choosing the thumb is choosing the median (taken as given, not derived here); in these
-coordinates, which the read does not know, a thumb γ ≠ 1 puts the median off a = b (it follows from the median at s =
-γ). The stage below rests on the even turn, and so on the thumb at 1. Uniform in s, or in a, would give another law.
-Swapping a and b takes thumb γ to 1/γ, and fixes the median only at γ = 1. Here s and γ are the paper's coordinates on
-the relation space, not anything the read knows. [F1, D6, S6]
+s²)) and the median is s = γ, so choosing the thumb is choosing the median (taken as given, not derived here). The stage
+below rests on the even turn, and so on the thumb at 1. Uniform in a would give another law; uniform in s on s ≥ 0 gives
+none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the median only at γ = 1. Here s
+and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D6, S6]
 
 **The places.** Given K and the median, K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can
 be placed only once the median is chosen. This is K split at its median (reading): for even K, K/2 places lie on each
@@ -152,7 +152,8 @@ stretches with the buttons, by K buttons gives the same places new paint. (Readi
 change and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
-play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. [S9, D11]
+play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived; the circle
+has no end of its own, so the seam is the stage's. [S9, D11, F6]
 
 ## 6. The weight
 
@@ -185,10 +186,12 @@ Open, as the note lists them [§4]:
 - How the logarithmic falloff of impact stands to the places' widths, 1 + s²: places even in log s are not the stage's;
   whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read meets it, or
   whether the two disagree.
+- What a member is: not defined here.
 - What the read, the write, capacity, the Cauchy mechanism beyond §6, anchored, home and the horizon are beyond what §1
   and §2 say.
-- Gravity, and how a relation space interacts with the larger environment; a reading of Tom's word on gravity, a = b
-  found by order alone with no division (s = b/a itself is a quotient, only how the law is written), is also open.
+- Gravity, and how a relation space interacts with the larger environment; a reading of Tom's word on gravity ("gravity
+  can say how compared to b with out division"), a = b found by order alone with no division (s = b/a itself is a
+  quotient, only how the law is written), is also open.
 - How the weight's signed slope, which Tom's approved words do not give, stands to the quarter turn, a, b ≥ 0.
 - What "the scale" of the unembedded names, now that a and b carry no scale.
 - How a near field of fixed size stands to the proportional near field, and where it sits; how "close" stands to the
