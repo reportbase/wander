@@ -102,7 +102,7 @@ canvas.held { cursor: grabbing; }
   // never repeating, locked in place along the turn, counted in buttons from where the page began. The K buttons are
   // reused: button k holds the stretch m − ½ to m + ½, m the one of k, k ± K, k ± 2K … within a half turn of the focus,
   // and keeps it while it is in view; turned round the back past the horizon it comes in at the other end holding the
-  // stretch K along. So K buttons, looping, cover a paint with no count and no end (note S10, F6, T45 to T47); the
+  // stretch K along. So K buttons, looping, cover a paint with no count and no end (note S10, F5, T45 to T47); the
   // stage, the places by tangent, stays. In the gaps no button holds any. ?paint=0 the plain buttons.
   var PAINT = q.get('paint') !== '0', STOPS = 8, W1 = [0.31, 0.53, 0.89, 1.37, 2.03];
   function paintAt(x, ph) { var v = 0; for (var n = 0; n < W1.length; n++) v += Math.sin(W1[n] * x * Math.SQRT2 + ph * (n + 1) + n) / (n + 1); return v * 0.6; }
