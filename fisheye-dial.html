@@ -51,7 +51,8 @@ canvas.held { cursor: grabbing; }
   // THE FISHEYE DIAL (31 Dec 2026, Tom: "create a demo the has a dial for the fish eye."; "the button width and button height are the dials."; "see the toolbars in draw.";
   //   the note, plans/relation-space-note.md, §1 item 8, the write's toolkit: the error dial, into which the fisheye distortion factors (T33, T34), and the toolbar at about 30 buttons (T36)).
   // THE BAR IS DRAW'S (draw.html, makeRing and RING_CAUCHY, 7 Dec 2026): K buttons share a half turn, button k stands at the turn (k - f)*pi/K from the focus f and is laid on the bar by its
-  //   slope, x = P*tan, at full size, P = pitch / tan(pi/K), so the focus's neighbours are a pitch apart.  The gap between buttons a slope s out is 1 + s^2 the gap at the focus: the fisheye.
+  //   slope, x = P*tan, at full size, P = pitch / tan(pi/K), so the focus's neighbours are a pitch apart.  The pitch is the button itself, no margin between buttons (31 Dec 2026, Tom: "we didn't
+//   want a margin between the buttons."): at the focus they touch, and the fisheye opens gaps between them going out.  The gap between buttons a slope s out is 1 + s^2 the gap at the focus: the fisheye.
   // THE DIAL.  The fisheye dial is that stretch at the bar's end, s_end = half the bar / P.  Given it and the button's width (across) or height (down), P follows, and K = pi / atan(pitch / P),
   //   the first whole K at or past it.  So a smaller fisheye gives a larger K, and a wider button a smaller K for the same bar.  The two bars, across by the width and down by the height,
   //   share the one dial; the array between them is laid by both.
@@ -69,7 +70,7 @@ canvas.held { cursor: grabbing; }
   function fToDial(F) { return Math.round(1000 * (Math.log(F - 1) - FLO) / (FHI - FLO)); }
 
   function ring(span, size, F) {                                          // one bar: its span in px, a button's size along it, the fisheye at its end
-    var pitch = size + GAP, sEnd = Math.sqrt(F - 1), P = (span / 2) / sEnd;
+    var pitch = size, sEnd = Math.sqrt(F - 1), P = (span / 2) / sEnd;
     var K = Math.max(3, Math.min(2000, Math.ceil(Math.PI / Math.atan(pitch / P) - 1e-9)));
     P = pitch / Math.tan(Math.PI / K);                                      // as draw lays it, from the whole K
     var s = (span / 2) / P;
