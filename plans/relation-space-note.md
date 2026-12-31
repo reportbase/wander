@@ -57,7 +57,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   driving the relation space, neither known nor knowable to a single vantage, and not considered (T13; reading: T13's
   "shv" is the single vantage). From inside, one stands on a particular a/b with no idea which a or which b (T23). If
   the read is from inside and A = B is assumed, even though neither A nor B is known, the read has a single vantage, and
-  that brings the Cauchy mechanism (T21).
+  that brings the Cauchy mechanism (T21). An embedded read has no idea about A relative to B, so A ≠ B is possible; how
+  that affects the embedded read is unknown (T64). (Reading: S2 and T30 say what a relation space is; T64 says what the
+  embedded read can know.)
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T16). a = b is not preferred: the embedded
   reader has no idea where it is located in the relation space (T59, T23). The write sets the median, and so defines the
@@ -167,7 +169,8 @@ Illustration, not derived:
 
 - Gravity (T16, "gravity can say how compared to b with out division"), left open: how a relation space interacts with
   the larger environment, which is unique to each relation space (T62).
-- What the read with A ≠ B is a read of, there being no relation space (S2).
+- How A ≠ B affects the embedded read (T64).
+- How T64's "A ≠ B is possible" stands to S2's "no relation space" and T30's "equal by definition".
 - Which way of laying cells the write takes (T42).
 - What the write writes in a gap, and whether "may write nonsense" (T37) is sometimes or always.
 - The kept rules in `docs/rules.md`: R1699 calls the near and far fields the read's and says never to read a statement
@@ -321,3 +324,6 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
 - **T62.** "leave gravity as an open question, the relation spaces interaction with the larger environment is unique to
   each relation space." (Asked whether T16's "gravity" was "we can say", or gravity as a balance.)
 - **T63.** "ok" (Asked whether to add T7 as S14, "Ways to know it", and close its open question.)
+- **T64.** "an embedded read has no idea about A relative to B, so A != B is possible.  how that affects the embedded
+  read is unknown" (Asked whether A ≠ B is outside the relation space, or the same relation space seen as an ellipse.)
+  Then, of S6's addition and §4 as Claude offered them: "yes".
