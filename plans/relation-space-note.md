@@ -18,7 +18,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   of one to all of the other).
 - **D2. a and b.** The pair (T26: "how much of a and how much of b"; reading: how much of the one relation and how much
   of the other). a and b carry no scale (T4, its part on a and b; reading: that part read on its own, its contrast
-  withdrawn with §5's head).
+  withdrawn with §5's head, so what survives does not say it outright).
 - **D3.** Removed (T74, T75).
 - **D4. Unembedded and embedded.** Unembedded is the scale, embedded is the relation (T38; named in T69, where T38 said
   outside and inside; "the scale" is T38's word, and what it names now is open, §4).
@@ -48,7 +48,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   whether the line is s is open, §4). There are no two sides: it is just home to the horizon (T114), so K places in all
   lie on one line from home to the horizon (reading of T112 with T114). Whether that line is the note's s or the read's
   own coordinate is open, §4. By count its median is the middle of its places 1 to K, T103 with T52's half before and
-  half after, for even K an edge between two places, F2, which split being open, §4; by place it is the picked point.)
+  half after, for even K an edge between two places, F2, which split being open, §4; by place it is the picked point;
+  the two agree under F2's premise of places of equal share.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -167,15 +168,16 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   of it in the near field and less in the far field. This is a dynamic choice, based on factors known only to the
   discrete thing (T51). The discrete read capacity is split at the median, half before and half after; T52 says a
   smaller median gives more of the read capacity to the near field and serves as a zoom (T77 moved T52's zoom to §4; T90
-  and T104 speak to it, reading, and this is said under them). The embedded reader chooses a median that reflects its
-  situation: a small median focuses its discrete capacity on things close to it, a large median on things far from it
-  (T90). The K capacity sits on top of the Cauchy density; at home, where the read is embedded (reading: T104's "we're"
-  as "where"), the density is at its maximum (reading: on D6's reading of T111, home at the start of a line laid from
-  home out, the density is largest at home, F2, the line from home that T114 gives, §4), so putting most of the K
-  capacity near where the embedded read is located is zooming the near field (T104). (Reading: the embedded reader
-  chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each side of
-  the median for even K, the stage's split being open, §4; in a band of fixed size about the median a smaller median
-  puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
+  and T104 speak to it, reading, and T111 gives it in its own words, a closer picked point meaning more of the K
+  capacity closer to home, on T114's one line from home; this is said under them). The embedded reader chooses a median
+  that reflects its situation: a small median focuses its discrete capacity on things close to it, a large median on
+  things far from it (T90). The K capacity sits on top of the Cauchy density; at home, where the read is embedded
+  (reading: T104's "we're" as "where"), the density is at its maximum (reading: on D6's reading of T111, home at the
+  start of a line laid from home out, the density is largest at home, F2, the line from home that T114 gives, §4), so
+  putting most of the K capacity near where the embedded read is located is zooming the near field (T104). (Reading: the
+  embedded reader chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places
+  each side of the median for even K, the stage's split being open, §4; in a band of fixed size about the median a
+  smaller median puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
@@ -422,7 +424,8 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
 - Where a near field of fixed size sits (T76), and how T90's "close" stands to the note's coordinates: counted from s =
   0, a smaller median puts more places within r (F2); about the median, in a band in proportion to it it does not, in a
   band of fixed size it does (F2); the read knows only where it stands (T89), and T59 and T61 weigh against a fixed
-  place in the relation space.
+  place in the relation space. Answered in part by T111 and T114: counted from home on the one line, a closer picked
+  point puts more of K near home (F2); which "close" T90 means is still open.
 - How the reader's median (D6) and the relation space's (D14) are related, if at all. Answered in part by T99 and T100:
   they are different medians; the reader's is over its own K, which it knows, and s = γ is the note's description of
   where it falls, from outside; the relation space's is at a = b, which the read does not know (T87, T89, T93). Also
