@@ -17,7 +17,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   to a common factor: from (1, 0) to (0, 1) (reading: homogeneous coordinates, classical; a, b ≥ 0 from T24's range, all
   of one to all of the other).
 - **D2. a and b.** The pair saying how much of the one relation and how much of the other (T26). a and b carry no scale
-  (T4, what remains of it once its A and B part is withdrawn).
+  (T4, its part on a and b).
 - **D3.** Removed (T74, T75).
 - **D4. Unembedded and embedded.** Unembedded is the scale, embedded is the relation (T38; named in T69, where T38 said
   outside and inside).
@@ -37,7 +37,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D10. The stage.** What the toolbar lays out (T43; reading: T43 says of the demo, "what you have created is the
   stage"). (Reading, from `fisheye-dial.html` and draw's toolbars: K places, place k at the turn kπ/K from the focus,
   laid on a line by its tangent.)
-- **D11. The play.** Any play can be rotated through the stage (T43).
+- **D11. The play.** Defined only by its use: any play can be rotated through the stage (T43, S9).
 - **D12. The buttons.** The K buttons (T44, T47). (Reading: the stage's K places as drawn on the toolbar.)
 - **D13. The proportional near field.** The immediate environment of a discrete thing, where its read capacity must be
   focused, because it has the most impact (T50).
@@ -49,9 +49,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S2.** Removed (T74, T75).
 - **S3. Knowing a and b.** If a and b are known, the complete relation space is known (T2).
 - **S4.** Removed (T74, T75).
-- **S5. Counting and reading.** The unembedded counts; the read is always embedded (T70). (T29 had the outside read as
-  the Gaussian mean and the inside read as the Cauchy median. Under T70 the first is a count, not a read; Claude's
-  reading is that the Gaussian mean is the unembedded's count.)
+- **S5. Counting and reading.** The unembedded counts; the read is always embedded (T70).
 - **S6. Embedded.** Embedded, one stands on a particular a/b with no idea which a or which b (T23). The read is Cauchy
   and is always embedded (T70).
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
@@ -92,7 +90,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors known
   only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after; T52
   says a smaller median gives more of the read capacity to the near field and serves as a zoom; F2 gives K/2 places each
-  side of the median, and whether the zoom follows is open (§4).
+  side of the median for even K, and whether the zoom follows is open (§4).
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68;
   from the archived *Reads and Writes* §2, "K is a read's, and not three members' at once",
@@ -122,11 +120,11 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   each button is centred on its turn, so for odd K the buttons are F2's places, and for even K they stand half a place
   off them, the median inside the focus button and not on an edge; with the thumb γ, s/γ stands for s. Per unit of the
   tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
-- **F4. The toolbar's gaps** (S8, D9, D10). Buttons of one flat size b touch at the focus, P = b/tan(π/K). The place at
-  x spans about b(1 + x²), so its gap is about b·x²; over a bar of length S the total space between the buttons is G ≈
-  π²S³/(12b²K²), so K ≈ (π/b)·√(S³/(12G)); in buttons, n = S/b and g = G/b, K ≈ π·√(n³/(12g)). Only equal flat cells
+- **F4. The toolbar's gaps** (S8, D9, D10). Buttons of one flat width w touch at the focus, P = w/tan(π/K). The place at
+  x spans about w(1 + x²), so its gap is about w·x²; over a bar of length S the total space between the buttons is G ≈
+  π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells
   have gaps: places even in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S =
-  896, b = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: the formula runs
+  896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: the formula runs
   above the page as K grows, by about 3% at G = 1. Its own error, from keeping only the first term in x, falls as K
   grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's counting of whole and part buttons
   at the bar's ends. Exact mathematics on a made-up layout, never evidence about the world.
@@ -136,24 +134,26 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   and F4), and of time t; the paint is given on the turn, the world's, and written here in buttons for this read's K (K
   buttons to the stage's half turn, π): p does not depend on the focus F, so it does not move with the buttons, and it
   can change on its own. The buttons are ℤ/Kℤ, the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and its
-  places ℤ/Kℤ, discrete. The read lays the boxes about F (D10, F3): with n = round(F) and δ = F − n, button k is given m
-  = k + K·round((n − k)/K), the one of k, k ± K, k ± 2K … within K/2 of n (a tie, for even K, taken to the side ahead of
-  F), and covers the stretch [m + δ − ½, m + δ + ½), centred at F + j with j = m − n, its turn jπ/K from the focus. The
-  K boxes are one run of the line about F: for odd K it ends at F ± K/2, the seam (F6); for even K the box at j = K/2,
-  ahead of F, is centred on the seam. Over successive reads, as F moves past k ± K/2, m steps by K and button k takes a
-  new stretch: the buttons are reused, and the paint each holds changes. At any F the K buttons hold K stretches, one
-  run of the line about F; if successive reads' F go along the line, every point of it is held in turn, by at most one
-  button at a time: so, looping, the K buttons capture the whole paint; but a button holds a stretch, not a part,
-  because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser:
-  turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint; the
-  page keeps a box on its stretch from one turn to the next until the seam, which is that labelling, and draws the boxes
-  on the whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit δ off the read's.
-  (Reading: between two reads the paint can change, p(u, t), and the next F can be anywhere, so with δ a box can sit
-  anywhere against the paint: the two freedoms of S10.)
-- **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, the stretch a button holds changes only at
-  F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves at one end and comes in at
-  the other with the stretch K along. The circle has no end of its own, so the seam is the stage's, set by the focus,
-  and not a mark in the play. That the stage connects the start and end of any play is S9 (T43), not derived here.
+  places ℤ/Kℤ, discrete. The read lays its K boxes about F (D10, F3): box j covers [F + j − ½, F + j + ½), its turn jπ/K
+  from the focus, for the K whole numbers j from −(K − 1)/2 to (K − 1)/2 for odd K, and from −K/2 + 1 to K/2 for even K.
+  They are one run of the line about F: for odd K it ends at F ± K/2, the seam (F6); for even K the box at j = K/2,
+  ahead of F, is centred on the seam. On the page's labelling, button k lies on the whole-number stretch [m − ½, m + ½),
+  m = k + K·round((n − k)/K) with n = round(F), the one of k, k ± K, k ± 2K … within K/2 of n (a tie, for even K, taken
+  to the side ahead of F); over successive reads, as F moves past k ± K/2, m steps by K and button k takes a new
+  stretch: the buttons are reused, and the paint each holds changes. At any F the K buttons hold K stretches, one run of
+  the line about F; if successive reads' F go along the line, every point of it is held in turn, by at most one button
+  at a time: so, looping, the K buttons capture the whole paint; but a button holds a stretch, not a part, because K is
+  discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: turning the bar by
+  3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint; the page keeps a box
+  on its stretch from one turn to the next until the seam, which is that labelling, and draws the boxes on the
+  whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit f − round(f) off the read's.
+  (Reading: between two reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere
+  against the paint: the two freedoms of S10.)
+- **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a
+  button holds changes only at F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves
+  at one end and comes in at the other with the stretch K along. The circle has no end of its own, so the seam is the
+  stage's, set by the focus, and not a mark in the play. That the stage connects the start and end of any play is S9
+  (T43), not derived here.
 - **F7. The weight's uniqueness** (S11). On the signed turn, the doubling is θ → 2θ, taken a half turn round; the
   doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0 alone. Among weights
   with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019, Lemma
@@ -230,11 +230,10 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T25.** "drop the apple and hemisphere pictures, apparently metaphor is not allowed."
 - **T26.** "No, A and B are the relations scale. A = B says they have the same scale. a and b are a pair that says how
   much of a and how much of b"
-- **T27.** "this is standard stuff from classical." (Of a question that named an A or a B, withdrawn.)
-- **T28.** "A and B are uppercase because A/B=1". Then, of wording Claude offered that named an A and a B, withdrawn:
-  "yes".
+- **T27.** "this is standard stuff from classical." (Of a question since withdrawn.)
+- **T28.** "A and B are uppercase because A/B=1". Then, of wording Claude offered, since withdrawn: "yes".
 - **T29.** "no. the outside read is the gaussian mean. the inside read is cauchy median. both assume A=B, to get the
-  unit circle." (Of a question that named an A or a B, withdrawn.)
+  unit circle." (Of a question since withdrawn.)
 - **T30.** "relations are anchored to each other, so they are equal to each other by definition. no A=B assignment is
   even needed"
 - **T31.** "ok" (Asked whether to archive R1982, which fell with T30, and leave item 7 as the record.)
@@ -255,8 +254,8 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T39.** "the write defines the near field and the far field for the read by setting the median," (Asked whether the
   write chooses the median and the read has it.) Then, of item 7's added sentence, offered by Claude: "yes".
 - **T40.** "a relation space is all the ways to relations stand to each other, which means that the two relations are of
-  equal size by definition." (Asked whether items 4 and 5 stand; the question named an A or a B, withdrawn.) Then, of
-  the changes offered by Claude (item 4 without "stating", item 5 folded into item 2, T40 cited there): "yes".
+  equal size by definition." (Asked whether items 4 and 5 stand, a question since withdrawn.) Then, of the changes
+  offered by Claude (item 4 without "stating", item 5 folded into item 2, T40 cited there): "yes".
 - **T41.** "yes.  this demo seems solid.  it could be used to derive K" (of `fisheye-dial.html`, draw's toolbar with the
   fisheye dial as the total space between square buttons that touch at the focus). Then, of the addition to item 8,
   offered by Claude: "yes".
@@ -322,8 +321,7 @@ are withdrawn. T1 to T4 are from before the note was begun.
   each relation space." (Asked whether T16's "gravity" was "we can say", or gravity as a balance.)
 - **T63.** "ok" (Asked whether to add T7 as S14, "Ways to know it", and close its open question.)
 - **T64.** "an embedded read has no idea about A relative to B, so A != B is possible.  how that affects the embedded
-  read is unknown" (Of a question that named an A or a B, withdrawn.) Then, of S6's addition and §4 as Claude offered
-  them: "yes".
+  read is unknown" (Of a question since withdrawn.) Then, of S6's addition and §4 as Claude offered them: "yes".
 - **T65.** "this is the dials question, and it's unique to each relation space and emdedded read." (Of T42, which way of
   laying cells the write takes.) Then, of S8's addition and §4 as Claude offered them: "yes".
 - **T66.** "how distortion affects the embedded read and write is unique to each." (Asked whether the write's nonsense
@@ -367,3 +365,5 @@ are withdrawn. T1 to T4 are from before the note was begun.
   proposed.)
 - **T85.** "yes and run the cold read" (Asked, after the twenty-third cold read, 8 of 10, whether to fix F5, three
   citations, §5's context notes and D8 as Claude proposed.)
+- **T86.** "yes" (Asked, after the twenty-fourth cold read, 7.5 of 10, whether to fix F5 and F6, D2, §5's notes, S5,
+  S13, F4 and D11 as Claude proposed.)
