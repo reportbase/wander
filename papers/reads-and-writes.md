@@ -56,11 +56,12 @@ fish eye, gift of geometry, stage, play, toolbar, boxes, home, horizon, the two 
 quoted, and the paper claims no picture by them; the paper's own terms for the toolbar (wrap, seam, window, interlock)
 are defined in §5. The read's K seems to span horizon to horizon, as the toolbar's buttons do ("it seems so"; against
 the one line from home below, open, §8). The viewport has an arbitrary width with no horizon, and its width and the
-count of buttons it shows are engineering (Tom, T133, T134, taking back T130's viewport as horizon; the count is
-T131's); the geometry's K is the count over the half turn, on the toolbar the whole array's n (§5; reading: the reused
-slots of §5 are these, and the tolerance selects this K, §8). The engineering is to be separated from the geometry, and
-the question to ask is what geometry the engineering reveals (Tom, T132, T135; §5). The vocabulary rule is the note's
-head and T25; where the paper uses "paint" in its own voice it is p(u, t) of §5. [D6, S10, S18, §4]
+count of buttons it shows are engineering (Tom, T133, T134, both short answers to two-part questions, read, a reading,
+as taking back T130's viewport as horizon; the count is T131's, which called it the read's K, and under T134 it is not);
+the geometry's K is the count over the half turn, on the toolbar the whole array's n (§5; reading: the reused slots of
+§5 are these, and the tolerance selects this K, §8). The engineering is to be separated from the geometry, and the
+question to ask is what geometry the engineering reveals (Tom, T132, T135; §5). The vocabulary rule is the note's head
+and T25; where the paper uses "paint" in its own voice it is p(u, t) of §5. [D6, S10, S18, S19, §4]
 
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise of §3's; Tom's "a K … is selected" is below), and the places can be laid in s, the paper's coordinate
@@ -176,13 +177,13 @@ thing. [S13, D13]
 
 What follows in this section is mathematics from §1 and §2, with Claude's premises marked where they enter (an even turn
 in s/γ, and carried over to r/m on the read's line from home; the stage linear in θ; K given and places of equal share;
-in §5, K taken the same across reads) [F1–F5]; F4 and F5 are stated in this paper's sections 4 and 5, F6 and F8, the
-toolbar as draw lays it, in section 5, and F7 in section 6; in §4–§6 a paragraph cites an F for any part of it that is
-derived, and the rest of it is definitions and statements drawn from Tom's words and reports of the page's code (some,
-like §5's stage and play, stated and not derived). The mathematics is Claude's derivation, with the classical piece
-named where there is one. The law is classical; the ergodicity behind the weight is classical, and the uniqueness from
-it a standard step taken here (§6 [F7]); the stage's tangent identity is checked numerically, the page's run of boxes
-where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
+in §5, K taken the same across reads) [F1–F5]; F4 and F5 are stated in this paper's sections 4 and 5, F6, F8, the
+toolbar as draw lays it, and F9, the geometry it reveals, in section 5, and F7 in section 6; in §4–§6 a paragraph cites
+an F for any part of it that is derived, and the rest of it is definitions and statements drawn from Tom's words and
+reports of the page's code (some, like §5's stage and play, stated and not derived). The mathematics is Claude's
+derivation, with the classical piece named where there is one. The law is classical; the ergodicity behind the weight is
+classical, and the uniqueness from it a standard step taken here (§6 [F7]); the stage's tangent identity is checked
+numerically, the page's run of boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
@@ -252,7 +253,7 @@ the range's end; for odd K, their middles in angle (each place's median), not in
 (the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons are the
 stage's K places as drawn (reading), flat, agreeing with the places to first order at the focus (§4), and for even K, on
 the page, one fewer box shown when the focus is whole, the seam's box then standing at the quarter turn (when the focus
-is not whole that box is also off the window, between the ends, §5). On the page each button is centred on its turn, so
+is not whole that box lies far out on the bar, past the window, §5). On the page each button is centred on its turn, so
 for odd K the buttons are centred on the places' medians, their middles in turn (flat, so not the places themselves),
 and for even K they stand half a place off them (with the focus whole; between, the page's buttons sit f − round(f) off
 the stage's turns, f the page's focus, button k at the turn (k − f)π/K), the median inside the focus button and not on
@@ -280,20 +281,20 @@ observation of that relation space and that toolbar, T53); the demo could be use
 leaves at K = 30 is in the next paragraph. [D9, S8, F4]
 
 **The gaps, counted.** (K in this section is the page's count of buttons over its half turn, which is the array's n of
-§5; the read's K is what the bar shows [S18].) Buttons of one flat width w meet about the focus, the focus button
-centred on it, at P = w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's
-neighbours sit a width w from it (the focus place itself is then 2P·tan(π/2K), a little under w; flat buttons and places
-agree to first order). The place at x (x the tangent, pixels over P, §3) spans about w(1 + x²), so its gap is about
-w·x². Over a bar of length S centred on the focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈
-(π/w)·√(S³/(12G)); in button widths, with n = S/w (the bar's length, not its count of buttons) and g = G/w, K ≈
-π·√(n³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal share, touch end to end. On the page
-`fisheye-dial.html`, at S = 896 and w = 44 (its bar on a 1100-pixel test window; S depends on the window), K is 87, 171
-and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a given G, by
-0.5%, 2.2% and 3.1% (the 0.5% two larger errors cancelling: the formula 4% above the continuous form below in K, the
-page 3.6%); in gaps at a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above at
-small K (29% at K = 40; 339.5 pixels against 226 at K = 30, the 226 from the script's page() evaluated at K = 30, which
-it does not print), so the excess is not steady in K. The 3.1% in K at G = 1 is mostly from the page's counting of whole
-and part buttons at the bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
+§5, the read's K (reading of Tom's "engineering"); the count the bar shows is engineering [S8, S18].) Buttons of one
+flat width w meet about the focus, the focus button centred on it, at P = w/tan(π/K), P the tangent line's pixels per
+unit of x, as the page sets it so that the focus's neighbours sit a width w from it (the focus place itself is then
+2P·tan(π/2K), a little under w; flat buttons and places agree to first order). The place at x (x the tangent, pixels
+over P, §3) spans about w(1 + x²), so its gap is about w·x². Over a bar of length S centred on the focus, as the page
+lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button widths, with n = S/w (the bar's length,
+not its count of buttons) and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places even in angle, or of
+equal share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44 (its bar on a 1100-pixel test
+window; S depends on the window), K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and
+552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1% (the 0.5% two larger errors cancelling: the formula 4%
+above the continuous form below in K, the page 3.6%); in gaps at a given K it is above the page by about 1% at K = 87,
+5% at 171 and 6.5% at 536, and far above at small K (29% at K = 40; 339.5 pixels against 226 at K = 30, the 226 from the
+script's page() evaluated at K = 30, which it does not print), so the excess is not steady in K. The 3.1% in K at G = 1
+is mostly from the page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
 
 **The formula's own error.** A continuous form of the gaps is G = S − (2wK/π)·arctan X, with X = S·tan(π/K)/(2w)
 (`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1. In G at K = 87, 171 and 536 the formula is 9%,
@@ -394,27 +395,29 @@ the stage's seam, s = 0 or ∞, is σ → ∓∞, the two ends of the code's hal
 P or the point σ = 0: turning the ring changes which buttons stand at the middle, and P changes only with n and the
 widest button. `fisheye-dial.html` computes the same tangents directly, with the pitch the button itself (draw adds 16
 pixels), and has a bar across and a bar down, each with its own K. (Readings: home at the start of the pan is the button
-pressed, held under the finger, while the bar stays laid about its middle; the seam above is this wrap; where the paper
-and the toolbars differ on what the toolbars do, the toolbars are correct.) The slopes were checked by running draw's
-code at n = 12 and 13, f = 0 and 0.3: they equal tan((k − f)π/n) but for a button at the horizon. [S17, S18, F8, F3, F4,
-F6, D6]
+pressed, held under the finger, while the bar stays laid about its middle; the seam above is this wrap; where the note
+and the toolbars differ on what the toolbars do, the toolbars are correct, a reading stronger than Tom's words, §8.) The
+slopes were checked by running draw's code at n = 12 and 13, f = 0 and 0.3: they equal tan((k − f)π/n) but for a button
+at the horizon. [S17, S18, F8, F3, F4, F6, D6]
 
 **The geometry the toolbar reveals.** Tom: the engineering is to be separated from the underlying geometry, and the
 question to ask is what geometry is revealed by the engineering. What follows is Claude's answer, a reading, open to
-Tom. Set aside as engineering the even row when the buttons fit, the pitch and its 16 pixels, the inset, the viewport's
-arbitrary width and the count it shows, buttons partly shown, floating point at the horizon, the pointer's window x and
-the throw. What is left: (1) n equal shares of a half turn, button k at the turn (k − f)π/n and the place σ = tan((k −
-f)π/n); equal shares of a turn carried by the tangent are the places of the Cauchy, (n/π)/(1 + σ²) buttons per unit σ,
-so the buttons are the n places of equal share of a Cauchy in σ, its median at the focus, σ = 0, and its quartiles at σ
-= ±1 (under §3's premise s = √2 ± 1): the toolbar is a Cauchy read. (2) One tangent makes all the places: from t =
-tan(π/n), each next by tangent addition, the orbit of one turn of a cyclic group of order n acting on σ, with no angle
-computed beyond t. (3) The spacing grows as 1 + σ², the tangent's derivative: even in the turn, widening in σ (§3's
-widths, §4's gaps). (4) A place is read back by one arctangent, and turning the ring changes f alone: the median moves
-with the focus and the scale does not change. (5) The half turn closes: σ → +∞ and σ → −∞ are one point, the code's
-horizon at π/2, where the numbering mod n meets itself, the wrap; σ with that point is a circle (the projective line),
-the seam of §5 and §3's s = 0 or ∞. (6) P is the Cauchy's scale: P out is σ = ±1, the place n/4 from the focus when n is
-a multiple of 4. What the engineering does not reveal: where home is, other than the focus, and the median the write
-sets, since no control moves σ = 0. [S19, F9, F8, D5, F3, F6]
+Tom. Set aside as engineering the even row when the buttons fit, the pitch and its 16 pixels, the inset, the
+viewport's arbitrary width and the count it shows, buttons partly shown, floating point at the horizon, the pointer's
+window x and the throw. What is left: (1) n equal shares of a half turn, button k at the turn (k − f)π/n and the place
+σ = tan((k − f)π/n); equal shares of a turn carried by the tangent are the places of the Cauchy, (n/π)/(1 + σ²)
+buttons per unit σ, so the buttons are the n places of equal share of a Cauchy in σ, its median at the focus, σ = 0,
+and its quartiles at σ = ±1 (under §3's premise s = √2 ± 1; when n is a multiple of 4 and f is whole, the buttons n/4
+from the focus): the toolbar is a Cauchy read. (2) One tangent makes all the places: from t = tan(π/n), each next by
+tangent addition, the orbit of one turn of a cyclic group of order n acting on σ, with no angle computed beyond t and
+the nearest button's own tangent. (3) The spacing grows as 1 + σ², the tangent's derivative: even in the turn,
+widening in σ (§3's widths, §4's gaps). (4) A place is read back by one arctangent, and turning the ring changes f
+alone: the Cauchy's median stays at σ = 0, the bar's middle, and its scale P does not change; which button stands
+there changes. (5) The half turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2 (that it is the
+geometry's horizon a reading of Tom's short answers), where the numbering mod n meets itself, the wrap; σ with that
+point is a circle (the projective line), the seam of §5 and §3's s = 0 or ∞. (6) P is the Cauchy's scale: P out is σ =
+±1, the place n/4 from the focus when n is a multiple of 4. What the engineering does not reveal: where home is, other
+than the focus, and the median the write sets, since no control moves σ = 0. [S19, F9, F8, D5, F3, F6]
 
 ## 6. The weight
 
@@ -543,12 +546,13 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   it shows are engineering, and the question is what geometry the engineering reveals. §5's "The geometry the toolbar
   reveals" is Claude's answer, a reading, open to Tom; that the wrap's place, π/2 from the focus, is geometry rests on
   it.
-- Which count is K: answered by Tom: the count the viewport shows is engineering; the geometry's count is that over the
-  half turn, which §3's stage, §5 and the same K slots of §5 use, on the toolbar the array's n (reading: the reused
-  slots are these, and the tolerance selects this K, through §4 the page's count). §4 also writes n = S/w for the bar's
-  length in widths, not §5's n.
-- How the wrap stands to the horizon: answered by Tom: the viewport has no horizon; the code's horizon is at π/2, where
-  the wrap is (§5). How the wrap as the discrete meeting the continuous stands to it is open.
+- Which count is K: answered by Tom, read (a reading of a one-word answer to a two-part question): the count the
+  viewport shows is engineering; the geometry's count is that over the half turn, which §3's stage, §5 and the same K
+  slots of §5 use, on the toolbar the array's n (reading: the reused slots are these, and the tolerance selects this K,
+  through §4 the page's count). §4 also writes n = S/w for the bar's length in widths, not §5's n.
+- How the wrap stands to the horizon: answered in part by Tom: the viewport has no horizon; the code's horizon is at
+  π/2, where the wrap is (§5); that this is the geometry's horizon is a reading of his short answers, which did not say
+  it. How the wrap as the discrete meeting the continuous stands to it is open.
 - How the toolbar stands to Tom's one line from home to the horizon. In part answered by Tom: the read's K spans horizon
   to horizon, as the toolbar's buttons do ("it seems so"), (reading: home to the horizon is then one half, from home out
   to one end; Tom has since taken back the viewport as the horizon, the toolbar's horizon being then the code's, at π/2,
