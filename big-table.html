@@ -143,13 +143,10 @@ canvas { display: block; width: 100%; touch-action: none; }
   }
   function ring(span, b, G) { var K = 3, r = gaps(span, b, K); while (r.G > G && K < 20000) { K++; r = gaps(span, b, K); } return { K: K, P: r.P, b: b, span: span, G: r.G }; }
 
-  // THE K WITH NO SEAMS IN VIEW (Tom, the same day: "add a button to calculate the k that removes the seems in the viewport."): the least K at which the box farthest out in view stands less than half a screen pixel
-  //   from where touching boxes would put it, so every box in view lands on the pixel that touches its neighbour.  Past the edge of the view the space opens as before; a wider view, a smaller box or a finer screen asks more
-  function seamless(span, b, d) {
-    var x = span / 2 + b / 2, off = function (K) { var t = Math.PI / K, P = b / Math.tan(t); return x - b * Math.atan(x / P) / t; }, lo = 2, hi = 4, m;
-    while (off(hi) >= 0.5 / d) { lo = hi; hi *= 2; } while (hi - lo > 1) { m = (lo + hi) >> 1; if (off(m) >= 0.5 / d) lo = m; else hi = m; }
-    var g = gaps(span, b, hi); return { K: hi, P: g.P, b: b, span: span, G: g.G };
-  }
+  // THE K WITH NO SEAMS IN VIEW (Tom, the same day: "add a button to calculate the k that removes the seems in the viewport."; then "only the seems in the viewport need to be removed.   would be nice if there was a clean
+  //   way to do that."): the space between two boxes at x from the focus is b*(x/P)^2, P = b/tan(pi/K), so the last one in view, at half the bar h, is under a pixel when tan(pi/K) is under sqrt(b * pixel)/h.  That is K, with
+  //   nothing searched for; what lies past the view is not asked about
+  function seamless(span, b, d) { var K = Math.ceil(Math.PI / Math.atan(Math.sqrt(b / d) / (span / 2))), g = gaps(span, b, K); return { K: K, P: g.P, b: b, span: span, G: g.G }; }
 
   function ctx(id) { var c = $(id), r = c.getBoundingClientRect(), d = Math.min(3, window.devicePixelRatio || 1), w = Math.round(r.width * d), h = Math.round(r.height * d); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; } var g = c.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, r.width, r.height); return { g: g, w: r.width, h: r.height, d: d }; }
   function colours() { var cs = getComputedStyle(document.documentElement); ['panel', 'fg', 'muted', 'hair', 'chip', 'edge', 'at', 'at-fg'].forEach(function (k) { col[k] = cs.getPropertyValue('--' + k).trim(); }); }
@@ -193,20 +190,21 @@ canvas { display: block; width: 100%; touch-action: none; }
     geo.left = left; geo.top = top; geo.w = w; geo.h = h; geo.p = p;
     var u = st.fx / p, v = st.fy / p, X = held(bx, u, 0, px), Y = held(by, v, 0, px), ax = Math.floor(u), ay = Math.floor(v);
     // the table under all the boxes in view, once, and each box takes its own piece of it
-    var x0 = X[0].m, y0 = Y[0].m, uw = X.length * b, uh = Y.length * b, W = Math.round(uw * c.d), H = Math.round(uh * c.d); if (under.width !== W || under.height !== H) { under.width = W; under.height = H; }
-    var o = under.getContext('2d'); o.setTransform(c.d, 0, 0, c.d, 0, 0); bed(o, x0 * p, y0 * p, BALL, uw, uh); balls(o, x0 * p, y0 * p, BALL, uw, uh);
+    var x0 = X[0].m, y0 = Y[0].m, uw = X.length * b, uh = Y.length * b, e = st.seam ? 1 / c.d : 0, W = Math.round((uw + e) * c.d), H = Math.round((uh + e) * c.d); if (under.width !== W || under.height !== H) { under.width = W; under.height = H; }
+    var o = under.getContext('2d'); o.setTransform(c.d, 0, 0, c.d, 0, 0); bed(o, x0 * p, y0 * p, BALL, uw + e, uh + e); balls(o, x0 * p, y0 * p, BALL, uw + e, uh + e);
     g.save(); g.beginPath(); g.rect(left, top, w, h); g.clip();
-    X.forEach(function (i) { Y.forEach(function (j) { g.drawImage(under, (i.m - x0) * b * c.d, (j.m - y0) * b * c.d, b * c.d, b * c.d, px(left + i.x - b / 2), px(top + j.x - b / 2), b, b); }); });   // no line round a box (Tom, the same day: "remove the colored border between the k slots."), and each on a whole pixel, so two that touch show no seam
+    // e: with no seams asked for, a space the screen cannot show, under one pixel, takes the table's own next pixel; the next box is laid over it
+    X.forEach(function (i) { Y.forEach(function (j) { g.drawImage(under, (i.m - x0) * b * c.d, (j.m - y0) * b * c.d, (b + e) * c.d, (b + e) * c.d, px(left + i.x - b / 2), px(top + j.x - b / 2), b + e, b + e); }); });   // no line round a box (Tom, the same day: "remove the colored border between the k slots."), and each on a whole pixel, so two that touch show no seam
     g.restore();
     g.save(); g.beginPath(); g.rect(left, 0, w, top); g.clip(); X.forEach(function (i) { chip(g, left + i.x, pad + b / 2, i.k, i.m === ax); }); g.restore();
     g.save(); g.beginPath(); g.rect(0, top, left, h); g.clip(); Y.forEach(function (j) { chip(g, pad + b / 2, top + j.x, j.k, j.m === ay); }); g.restore();
     // the whole table, and on it the K by K pieces, those in view outlined
     c = ctx('table'); g = c.g; var z = c.w / (LX + 2 * RAIL); geo.z = z; bed(g, -RAIL, -RAIL, z, c.w, c.h); balls(g, -RAIL, -RAIL, z, c.w, c.h);
     var A = held(bx, u, 1), D = held(by, v, 1), S = function (m) { return (m * p + RAIL) * z; }, xa = S(A[0].m), xb = S(A[A.length - 1].m + 1), ya = S(D[0].m), yb = S(D[D.length - 1].m + 1), i;
-    if (p * z > 3) { g.strokeStyle = 'rgba(255,255,255,.34)'; g.lineWidth = 0.75; g.beginPath(); for (i = 1; i < A.length; i++) { g.moveTo(S(A[i].m), ya); g.lineTo(S(A[i].m), yb); } for (i = 1; i < D.length; i++) { g.moveTo(xa, S(D[i].m)); g.lineTo(xb, S(D[i].m)); } g.stroke(); }
+    if (p * z > 3 && !st.seam) { g.strokeStyle = 'rgba(255,255,255,.34)'; g.lineWidth = 0.75; g.beginPath(); for (i = 1; i < A.length; i++) { g.moveTo(S(A[i].m), ya); g.lineTo(S(A[i].m), yb); } for (i = 1; i < D.length; i++) { g.moveTo(xa, S(D[i].m)); g.lineTo(xb, S(D[i].m)); } g.stroke(); }
     g.strokeStyle = 'rgba(255,255,255,.85)'; g.lineWidth = 1.5; g.strokeRect(xa, ya, xb - xa, yb - ya);
     g.strokeStyle = '#ffd84a'; g.lineWidth = 2.5; g.strokeRect(S(x0), S(y0), X.length * p * z, Y.length * p * z);
-    $('kx').textContent = bx.K; $('ky').textContent = by.K; $('fv').textContent = st.seam ? '< 1 px' : Math.round(st.gap) + ' px'; $('bv').textContent = st.b + ' px';
+    if (st.seam) $('F').value = Math.round(1000 * Math.log(Math.max(1, bx.G, by.G)) / FHI); $('kx').textContent = bx.K; $('ky').textContent = by.K; $('fv').textContent = st.seam ? Math.round(Math.max(bx.G, by.G)) + ' px' : Math.round(st.gap) + ' px'; $('bv').textContent = st.b + ' px';
   }
 
   var last = 0, dirty = false;
@@ -215,7 +213,7 @@ canvas { display: block; width: 100%; touch-action: none; }
   $('F').value = Math.round(1000 * Math.log(st.gap) / FHI); $('B').value = st.b;
   $('F').addEventListener('input', function () { st.gap = Math.exp(FHI * this.value / 1000); st.seam = false; says(); dirty = true; });
   $('B').addEventListener('input', function () { st.b = +this.value; dirty = true; });
-  function says() { $('seam').setAttribute('aria-pressed', st.seam); $('F').value = st.seam ? 0 : Math.round(1000 * Math.log(st.gap) / FHI); $('go').textContent = st.go ? 'Pause' : 'Go'; }
+  function says() { $('seam').setAttribute('aria-pressed', st.seam); $('F').value = Math.round(1000 * Math.log(st.gap) / FHI); $('go').textContent = st.go ? 'Pause' : 'Go'; }
   $('go').addEventListener('click', function () { st.go = !st.go; says(); });
   $('seam').addEventListener('click', function () { st.seam = !st.seam; says(); dirty = true; });
   // a drag turns the bars, the piece pressed staying under the finger; on a bar, that bar alone.  Read back by one arctangent, as draw's
