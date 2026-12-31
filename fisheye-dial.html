@@ -38,8 +38,7 @@ canvas.held { cursor: grabbing; }
   <h1>The fisheye dial</h1>
   <div class="controls">
     <div class="ctl"><span id="lf">Fisheye <b id="fv"></b></span><input class="range" id="F" type="range" min="0" max="1000" step="1" aria-labelledby="lf"></div>
-    <div class="ctl"><span id="lw">Button width <b id="wv"></b></span><input class="range" id="Wd" type="range" min="16" max="120" step="1" aria-labelledby="lw"></div>
-    <div class="ctl"><span id="lh">Button height <b id="hv"></b></span><input class="range" id="Hd" type="range" min="16" max="120" step="1" aria-labelledby="lh"></div>
+    <div class="ctl"><span id="lw">Button <b id="wv"></b></span><input class="range" id="Wd" type="range" min="12" max="120" step="1" aria-labelledby="lw"></div>
     <div class="ctl"><span>K across <b id="kx"></b></span></div>
     <div class="ctl"><span>K down <b id="ky"></b></span></div>
   </div>
@@ -53,30 +52,36 @@ canvas.held { cursor: grabbing; }
   // THE BAR IS DRAW'S (draw.html, makeRing and RING_CAUCHY, 7 Dec 2026): K buttons share a half turn, button k stands at the turn (k - f)*pi/K from the focus f and is laid on the bar by its
   //   slope, x = P*tan, at full size, P = pitch / tan(pi/K), so the focus's neighbours are a pitch apart.  The pitch is the button itself, no margin between buttons (31 Dec 2026, Tom: "we didn't
 //   want a margin between the buttons."): at the focus they touch, and the fisheye opens gaps between them going out.  The gap between buttons a slope s out is 1 + s^2 the gap at the focus: the fisheye.
-  // THE DIAL.  The fisheye dial is that stretch at the bar's end, s_end = half the bar / P.  Given it and the button's width (across) or height (down), P follows, and K = pi / atan(pitch / P),
-  //   the first whole K at or past it.  So a smaller fisheye gives a larger K, and a wider button a smaller K for the same bar.  The two bars, across by the width and down by the height,
-  //   share the one dial; the array between them is laid by both.
+  // SQUARE BUTTONS, AND THE FISHEYE AS THE SPACE BETWEEN THEM (31 Dec 2026, Tom: "yes but square buttons.   so the distortion would be the total space between the buttons").  One button size,
+  //   width and height alike.  With no margin the buttons touch at the focus, and every gap going out is the fisheye: the dial is the total space between the buttons on a bar, in pixels,
+  //   G = the bar's length less what its buttons cover (a button part on the bar covers that part), the focus at a button.  K is the least count whose G is at or under the dial: a larger K takes a smaller slice
+  //   of the half turn onto the bar, nearer flat, and the gaps close.  The first build (the same day) dialled the stretch at the bar's end, with a width and a height dial.
   // A demonstration, never evidence.  Nothing here is a ruling.
   var $ = function (id) { return document.getElementById(id); }, q = new URLSearchParams(location.search);
   var cv = $('c'), g = cv.getContext('2d'), dpr = 1, W = 0, H = 0, col = {};
-  var GAP = 8, BAR = 0, st = { F: 1.5, w: 44, h: 32, fx: 0, fy: 0 };
-  if (q.get('fisheye')) st.F = Math.max(1.001, Math.min(20, +q.get('fisheye') || 1.5));
-  if (q.get('w')) st.w = Math.max(16, Math.min(120, +q.get('w') || 44));
-  if (q.get('h')) st.h = Math.max(16, Math.min(120, +q.get('h') || 32));
+  var GAP = 8, st = { G: 40, w: 44, h: 44, fx: 0, fy: 0 };
+  if (q.get('gap')) st.G = Math.max(0.1, Math.min(4000, +q.get('gap') || 40));
+  if (q.get('size')) st.w = st.h = Math.max(12, Math.min(120, +q.get('size') || 44));
 
-  // the dial is read on a log scale, from a stretch of 1.001 to 20
-  var FLO = Math.log(0.001), FHI = Math.log(19);
-  function dialToF(v) { return 1 + Math.exp(FLO + (FHI - FLO) * v / 1000); }
-  function fToDial(F) { return Math.round(1000 * (Math.log(F - 1) - FLO) / (FHI - FLO)); }
+  // the dial is read on a log scale, from a tenth of a pixel to 4000 pixels of space between the buttons
+  var FLO = Math.log(0.1), FHI = Math.log(4000);
+  function dialToF(v) { return Math.exp(FLO + (FHI - FLO) * v / 1000); }
+  function fToDial(G) { return Math.round(1000 * (Math.log(G) - FLO) / (FHI - FLO)); }
 
-  function ring(span, size, F) {                                          // one bar: its span in px, a button's size along it, the fisheye at its end
-    var pitch = size, sEnd = Math.sqrt(F - 1), P = (span / 2) / sEnd;
-    var K = Math.max(3, Math.min(2000, Math.ceil(Math.PI / Math.atan(pitch / P) - 1e-9)));
-    P = pitch / Math.tan(Math.PI / K);                                      // as draw lays it, from the whole K
-    var s = (span / 2) / P;
-    return { K: K, P: P, pitch: pitch, size: size, span: span, Fact: 1 + s * s };
+  function gaps(span, size, K) {                                          // the bar's length not covered by a button, the focus at a button: the total space between them
+    var P = size / Math.tan(Math.PI / K), h = span / 2, cover = 0;
+    for (var k = -Math.floor((K - 1) / 2); k <= Math.floor(K / 2); k++) {
+      var t = k * Math.PI / K; if (Math.abs(t) >= Math.PI / 2 - 1e-12) continue;
+      var x = P * Math.tan(t), lo = Math.max(-h, x - size / 2), hi = Math.min(h, x + size / 2);
+      if (hi > lo) cover += hi - lo;
+    }
+    return { P: P, G: Math.max(0, span - cover) };
   }
-
+  function ring(span, size, G) {                                          // one bar: its span in px, a button's size, the space allowed between its buttons
+    var K = 3, r = gaps(span, size, K);
+    while (r.G > G && K < 20000) { K++; r = gaps(span, size, K); }
+    return { K: K, P: r.P, size: size, span: span, G: r.G };
+  }
   function colours() { var cs = getComputedStyle(document.documentElement); ['panel', 'fg', 'muted', 'hair', 'chip', 'chip2', 'edge', 'at', 'at-fg'].forEach(function (k) { col[k] = cs.getPropertyValue('--' + k).trim(); }); }
   function size() { var r = cv.getBoundingClientRect(); dpr = window.devicePixelRatio || 1; W = r.width; H = r.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
 
@@ -97,7 +102,7 @@ canvas.held { cursor: grabbing; }
     g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H); g.fillStyle = col.panel; g.fillRect(0, 0, W, H);
     var pad = 14, top = pad + st.h + 4 * GAP, left = pad + st.w + 4 * GAP;
     var spanX = W - left - pad, spanY = H - top - pad;
-    bx = ring(spanX, st.w, st.F); by = ring(spanY, st.h, st.F);
+    bx = ring(spanX, st.w, st.G); by = ring(spanY, st.h, st.G);
     st.fx = wrap(st.fx, bx.K); st.fy = wrap(st.fy, by.K);
     var mx = left + spanX / 2, my = top + spanY / 2, yBar = pad + st.h / 2, xBar = pad + st.w / 2;
     geo = { left: left, top: top, mx: mx, my: my, spanX: spanX, spanY: spanY };
@@ -118,8 +123,9 @@ canvas.held { cursor: grabbing; }
     g.save(); g.beginPath(); g.rect(0, top - GAP / 2, left - 2 * GAP, spanY + GAP); g.clip();
     for (j = 0; j < by.K; j++) if (ys[j] !== null) chip(xBar, ys[j], st.w, st.h, j, j === ay);
     g.restore();
-    $('fv').textContent = '×' + (Math.min(bx.Fact, by.Fact) === Math.max(bx.Fact, by.Fact) ? bx.Fact.toFixed(3) : bx.Fact.toFixed(3) + ' · ' + by.Fact.toFixed(3));
-    $('wv').textContent = st.w; $('hv').textContent = st.h; $('kx').textContent = bx.K; $('ky').textContent = by.K;
+    function px(v) { return v < 10 ? v.toFixed(1) : Math.round(v); }
+    $('fv').textContent = px(bx.G) + ' · ' + px(by.G) + ' px';
+    $('wv').textContent = st.w; $('kx').textContent = bx.K; $('ky').textContent = by.K;
   }
 
   // turning: a drag on the bar across or the array turns the bar across; on the bar down or the array, the bar down. A drag is read back by one arctangent, as draw's.
@@ -146,10 +152,9 @@ canvas.held { cursor: grabbing; }
     e.preventDefault(); st.fx += m[0]; st.fy += m[1]; draw();
   });
 
-  $('F').value = fToDial(st.F); $('Wd').value = st.w; $('Hd').value = st.h;
-  $('F').addEventListener('input', function () { st.F = dialToF(+this.value); draw(); });
-  $('Wd').addEventListener('input', function () { st.w = +this.value; draw(); });
-  $('Hd').addEventListener('input', function () { st.h = +this.value; draw(); });
+  $('F').value = fToDial(st.G); $('Wd').value = st.w;
+  $('F').addEventListener('input', function () { st.G = dialToF(+this.value); draw(); });
+  $('Wd').addEventListener('input', function () { st.w = st.h = +this.value; draw(); });
   window.addEventListener('resize', function () { size(); draw(); });
   if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
   size(); draw();
