@@ -45,11 +45,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   "to define" (reading: m is its median by place), so Claude's earlier reading, from T105, that the read has no γ in its
   own terms is withdrawn. How the Cauchy lays the places from m, and the density this gives, is F2's, under its
   premises; if the line is taken as the note's s, from outside m is γ (T101's approved reading, given before T114;
-  whether the line is s is open, §4). There are no two sides: it is just home to the horizon (T114), so K places in all
-  lie on one line from home to the horizon (reading of T112 with T114). Whether that line is the note's s or the read's
-  own coordinate is open, §4. By count its median is the middle of its places 1 to K, T103 with T52's half before and
-  half after, for even K an edge between two places, F2, which split being open, §4; by place it is the picked point;
-  the two agree under F2's premise of places of equal share.)
+  whether the line is s is open, §4). Home is where your finger is (T118), at the start of the pan (T119; reading: on
+  `fisheye-dial.html`, the point pressed when the drag begins). There are no two sides: it is just home to the horizon
+  (T114), so K places in all lie on one line from home to the horizon (reading of T112 with T114). Whether that line is
+  the note's s or the read's own coordinate is open, §4. By count its median is the middle of its places 1 to K, T103
+  with T52's half before and half after, for even K an edge between two places, F2, which split being open, §4; by place
+  it is the picked point; the two agree under F2's premise of places of equal share.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -126,10 +127,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   below", T113); the K slots must be laid in such a way that distortion is below the tolerance (T113; reading: the
   tolerance as the error dial; F4's gap is that of the toolbar's flat buttons, while the read's own places touch end to
   end, F4, so what distortion T113 means for the read is open, §4; T115: "that is the continuous k slots", reading:
-  "that" taken as the toolbar, so the gap is the K slots'; T116: the K slots are both discrete and continuous). Where K
-  is not laid seamlessly over the read's horizon (T35, its "breaking down" taken out by T37 and T55), the write has gaps
-  (Claude's joining of T35's condition to T37's words), and maybe the write will write nonsense (T37); the toolbar works
-  fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not
+  "that" taken as the toolbar; T116: the K slots are both discrete and continuous; with T117 the read's places are the
+  toolbar's slots, so whether those places have F4's gaps, or touch end to end, is open, §4). Where K is not laid
+  seamlessly over the read's horizon (T35, its "breaking down" taken out by T37 and T55), the write has gaps (Claude's
+  joining of T35's condition to T37's words), and maybe the write will write nonsense (T37); the toolbar works fine with
+  distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not
   noticeable (T36; an observation of that relation space and that toolbar implementation, T53; reading: the 30 is of the
   toolbar T53 speaks of, not of `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar on its 1100-pixel test
   window; S depends on the window) the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s
@@ -143,13 +145,15 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
   circle: that is the interlock (T44). K slots are the interlock between the continuous and the discrete (T115); they
   are both discrete and continuous, and are how the two worlds are bridged (T116); the same K slots are reused in such a
-  way that they seem to be continuous (T117; reading: discrete as K counted, continuous in seeming, by their reuse,
-  T47's looping around). The K buttons are reused, being discrete, and loop around continuously to capture the complete
-  system (T47). The paint is continuous (T44). It is the world's, and it can move; the buttons are boxes laid on it
-  (T78, T79), re-laid in every read (T81). There are two freedoms, the paint and the boxes laid on it; each can be moved
-  relative to the other (T80). The paint changes when the buttons are moved (T44; reading: the paint a box holds changes
-  when the boxes are re-laid, T81). Each part of the continuous paint is given a button, but not literally, because K is
-  discrete (T46).
+  way that they seem to be continuous (T117); the read's K places and the toolbar's K slots are the same K slots (T117,
+  Tom's "yes" to whether they are one set seen from the discrete side and the continuous side); the wrap around is the
+  discrete meeting the continuous (T115). (Reading: discrete as K counted; whether they are continuous, T44 and T116, or
+  seem so by their reuse, T117, is open, §4.) The K buttons are reused, being discrete, and loop around continuously to
+  capture the complete system (T47). The paint is continuous (T44). It is the world's, and it can move; the buttons are
+  boxes laid on it (T78, T79), re-laid in every read (T81). There are two freedoms, the paint and the boxes laid on it;
+  each can be moved relative to the other (T80). The paint changes when the buttons are moved (T44; reading: the paint a
+  box holds changes when the boxes are re-laid, T81). Each part of the continuous paint is given a button, but not
+  literally, because K is discrete (T46).
 - **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn (reading: at thumb 1); it can be stated
   without an angle, as the one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s;
   the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a
@@ -240,18 +244,19 @@ the same across reads; F2's K given and places of equal share) it says so, and w
   half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s, denominator and
   numerator switched (T107), the half after is the mirror of the half before. This curve runs from s = 0; the same
   curve, every other edge, runs in the stage's |x| from the focus (the toolbar's, §4), tan(πk/K) = 0, 0.20, 0.41, 0.67,
-  1, 1.50, 2.41, 5.03, where |x| = 1, an edge when K is a multiple of 4, splits F2's K/2 places nearest the focus from
-  the K/2 farthest, not D6's median (an edge between two places for even K), which on the line from home out (T114) is
-  at m, away from home (on the stage, whose places F3 centres on the turns kπ/K, |x| = 1 is a place's centre when K is a
-  multiple of 4); and s = 0 is the stage's seam (F3). On D6's line from home (Claude's mathematics, under F2's premise
-  of places of equal share and a premise of Claude's own, F1's even turn carried over to r/m, which T111's "the cautchy
-  takes care of the rest" does not fix, r the distance from home and m the picked point): the places' edges are
-  m·tan(πj/2K), half the places between home and m for even K (for odd K, m falls inside the middle place); the density,
-  (2K/π)·m/(m² + r²), is largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more as m
-  shrinks, T111's closer point. Taken as F2's s, home at s = 0, where F3 puts the stage's seam and the relation space
-  has an end, this would fix the reader's place in it against T59, T61 and T89 (Claude's identification, not T111's or
-  T112's); as the read's own coordinate r ≥ 0, with no link to s, there is no such clash. T114 sets aside any second
-  side: the K places are this one line, on which T106's halves lie (reading of T114).
+  1, 1.50, 2.41, 5.03, where |x| = 1, an edge of this curve when K is a multiple of 4, splits F2's K/2 places nearest
+  the focus from the K/2 farthest, not D6's median (an edge between two places for even K), which on the line from home
+  out (T114) is at m, away from home (on the stage, whose places F3 centres on the turns kπ/K, |x| = 1 is instead the
+  centre of one of the stage's places when K is a multiple of 4); and s = 0 is the stage's seam (F3). On D6's line from
+  home (Claude's mathematics, under F2's premise of places of equal share and a premise of Claude's own, F1's even turn
+  carried over to r/m, which T111's "the cautchy takes care of the rest" does not fix, r the distance from home and m
+  the picked point): the places' edges are m·tan(πj/2K), half the places between home and m for even K (for odd K, m
+  falls inside the middle place); the density, (2K/π)·m/(m² + r²), is largest at home, as T104 says; within r of home
+  lie K·(2/π)·arctan(r/m) places, more as m shrinks, T111's closer point. Taken as F2's s, home at s = 0, where F3 puts
+  the stage's seam and the relation space has an end, this would fix the reader's place in it against T59, T61 and T89
+  (Claude's identification, not T111's or T112's); as the read's own coordinate r ≥ 0, with no link to s, there is no
+  such clash. T114 sets aside any second side: the K places are this one line, on which T106's halves lie (reading of
+  T114).
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -364,7 +369,9 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   meets it, or whether the two disagree.
 - What a member is (S15, T68): the note does not define it.
 - Whether the read itself can have gaps (S8 gives them to the write): the stage's places are of equal share and touch
-  end to end (F3, F4), so on the toolbar gaps come only from flat buttons laid on them.
+  end to end (F3, F4), so on the toolbar gaps come only from flat buttons laid on them. With T117 the read's places and
+  the toolbar's slots are the same K slots, so whether the read's places have F4's gaps, or the gaps belong to the flat
+  buttons the page draws on them, is open.
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
 - Gravity (T16, "[…] gravity can say how compared to b with out division", cut before "gravity" where T16 names what
@@ -421,13 +428,14 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   from home to the horizon, its median away from home. In part answered by T115 and T116: each side is not a read of its
   own; "that is the continuous k slots" (reading: "that" taken as the toolbar; it could name the side, home to horizon,
   instead); K slots are the interlock between the continuous and the discrete; the wrap around is the discrete meeting
-  the continuous; the K slots are both discrete and continuous, how the two worlds are bridged (reading, Claude's: F3–F6
-  describe the K slots, not a two-sided read, and the read's K places and the toolbar's K slots are the same K slots,
-  reused so that they seem continuous, T117, given in answer to whether they are one set seen from the discrete side and
-  the continuous side; T115 and T116 say nothing of the median, so whether the focus button's median stands against T111
-  and T114 is not settled by them). Open: whether the toolbar's focus is the read's home, asked of Tom; and what
-  distortion T113's tolerance bounds (reading: the K slots', F4's gaps being theirs; on F2's line from home the read's
-  places touch end to end, and their swelling, 1 + (r/m)², does not change with K).
+  the continuous; the K slots are both discrete and continuous, how the two worlds are bridged; the read's K places and
+  the toolbar's K slots are the same K slots, reused so that they seem continuous (T117). (Reading, Claude's: F3–F6
+  describe the K slots, not a two-sided read; T115 to T117 say nothing of the median, so whether the focus button's
+  median stands against T111 and T114 is not settled by them). In part answered by T118 and T119: home is where the
+  finger is at the start of the pan (reading: the toolbar's focus while that pan lasts). Open: whether the line from
+  home wraps round to meet itself, asked of Tom; whether the K slots are continuous or seem so (S10); and what
+  distortion T113's tolerance bounds, F4's gaps or the read's places, which on F2's line from home touch end to end,
+  their swelling, 1 + (r/m)², not changing with K.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
@@ -716,5 +724,10 @@ are withdrawn. T1 to T4 are from before the note was begun.
   focus out to the horizon, a read of its own?)
 - **T116.** "notice, the k slots are both discrete and continuos, they are how the two worlds are bridged." (After
   Claude reported T115 recorded and asked: is the toolbar's focus the same point as the read's home?)
-- **T117.** "yes, the same k slots are reused in such a way  that seem to be continuous." (To Claude's question: are
-  the read's K places and the toolbar's K slots the same K slots, seen from the discrete side and the continuous side?)
+- **T117.** "yes, the same k slots are reused in such a way  that seem to be continuous." (To Claude's question: are the
+  read's K places and the toolbar's K slots the same K slots, seen from the discrete side and the continuous side?)
+- **T118.** "home is where your finger is" (To Claude's question: where on the toolbar is home, at the focus button, or
+  at one end of the bar?)
+- **T119.** "no, it's where your finger is at the start of the pan." (To Claude's question: is it one line from your
+  finger out to the horizon, wrapping round so its far end meets the finger again?, after Claude read T118 as home
+  moving with the finger)
