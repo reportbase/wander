@@ -217,20 +217,20 @@ of the last near the median (1.22 to 1.29) (reading: Tom's "logarithmic", open, 
 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one half; the halves differ in s
 from 0, a smooth rise before and a very steep one after. Counted in 1/s the half after is the mirror of the half before.
 The same curve, every other edge, runs in the stage's |x| (the toolbar's, open, §8) from the focus (0, 0.20, 0.41, 0.67,
-1, 1.50, 2.41, 5.03), where |x| = 1 splits the K places laid from s = 0 into the K/2 nearest the focus and the K/2
-farthest (the points of this curve at s = √2 − 1 and √2 + 1, the edges j = K/4 and j = 3K/4 of the places above when K
-is a multiple of 4, both needed for the split); it is not the reader's median (§2; an edge between two places for even
-K), which on the line from home out is at m, away from home (when K is a multiple of 4 the two points s = √2 ∓ 1 are
-both edges of the places above and centres of the stage's places, which §3 centres on its turns: the two sets of places
-differ); and s = 0 is the stage's seam. On the read's line from home (Claude's mathematics, under the premise of places
-of equal share and a premise of Claude's own, the even turn carried over to r/m, which Tom's "the cautchy takes care of
-the rest" does not fix, here in r/m, r the distance from home and m the picked point): the places' edges are
-m·tan(πj/2K), half the places between home and m for even K (for odd K, m falls inside the middle place); the density,
-(2K/π)·m/(m² + r²), is largest at home; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, Tom's closer
-point. Taken as the paper's s, home at s = 0, where the stage has its seam and the relation space an end, this would fix
-the reader's place in it, which it has no idea of (Claude's identification, not Tom's words); as the read's own
-coordinate r ≥ 0, with no link to s, it would not. The two halves are on this line (reading of Tom's "just home to the
-horizon"). [F2, F3]
+1, 1.50, 2.41, 5.03), where, when K is a multiple of 4, |x| = 1 splits the K places laid from s = 0 into the K/2 nearest
+the focus and the K/2 farthest (the points of this curve at s = √2 − 1 and √2 + 1, the edges j = K/4 and j = 3K/4 of the
+places above when K is a multiple of 4, both needed for the split); it is not the reader's median (§2; an edge between
+two places for even K), which on the line from home out is at m, away from home (when K is a multiple of 4 the two
+points s = √2 ∓ 1 are both edges of the places above and centres of the stage's places, which §3 centres on its turns:
+the two sets of places differ); and s = 0 is the stage's seam. On the read's line from home (Claude's mathematics, under
+the premise of places of equal share and a premise of Claude's own, the even turn carried over to r/m, which Tom's "the
+cautchy takes care of the rest" does not fix, here in r/m, r the distance from home and m the picked point): the places'
+edges are m·tan(πj/2K), half the places between home and m for even K (for odd K, m falls inside the middle place); the
+density, (2K/π)·m/(m² + r²), is largest at home; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks,
+Tom's closer point. Taken as the paper's s, home at s = 0, where the stage has its seam and the relation space an end,
+this would fix the reader's place in it, which it has no idea of (Claude's identification, not Tom's words); as the
+read's own coordinate r ≥ 0, with no link to s, it would not. The two halves are on this line (reading of Tom's "just
+home to the horizon"). [F2, F3]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -261,15 +261,15 @@ median in the write's "toolkit", Tom's word, read as the reader's median, §8) a
 distortion the write allows (Claude's wording). The toolbar works fine with distortions; it is just not uniform. On a
 toolbar of square buttons the distortion would be the total space between the buttons. For the toolbar how much to allow
 is an aesthetic question; for other relation spaces it may be functional. Where K is not laid seamlessly over the read's
-horizon (reading: the toolbar's, its viewport, §5; beyond that open, §8), the write has gaps (Claude's joining of Tom's
-condition, K not laid seamlessly over the read's horizon, to his words that the write just has gaps), and maybe the
-write will write nonsense. Which way of laying cells to take (Tom, T42 in the note: "you have various options to create
-sells l seamless tiles"; the note's §5 reading: "sells l" as "cells or") is "the dials question" (T65's word; reading:
-the write takes it; one dial or both, from the page's two dials), unique to each relation space and embedded read; how
-distortion affects the embedded read and write is unique to each. The fisheye distortion factors in somehow; on the
-toolbar, at about 30 buttons it is not noticeable (Tom, T36; an observation of that relation space and that toolbar,
-T53); the demo could be used to derive K (reading: the demo is `fisheye-dial.html`, its toolbar). Reading: the 30 is of
-the toolbar Tom speaks of, not of that page; what that page leaves at K = 30 is in the next paragraph. [D9, S8, F4]
+horizon (which of the two places the word names, §5, open, §8), the write has gaps (Claude's joining of Tom's condition,
+K not laid seamlessly over the read's horizon, to his words that the write just has gaps), and maybe the write will
+write nonsense. Which way of laying cells to take (Tom, T42 in the note: "you have various options to create sells l
+seamless tiles"; the note's §5 reading: "sells l" as "cells or") is "the dials question" (T65's word; reading: the write
+takes it; one dial or both, from the page's two dials), unique to each relation space and embedded read; how distortion
+affects the embedded read and write is unique to each. The fisheye distortion factors in somehow; on the toolbar, at
+about 30 buttons it is not noticeable (Tom, T36; an observation of that relation space and that toolbar, T53); the demo
+could be used to derive K (reading: the demo is `fisheye-dial.html`, its toolbar). Reading: the 30 is of the toolbar Tom
+speaks of, not of that page; what that page leaves at K = 30 is in the next paragraph. [D9, S8, F4]
 
 **The gaps, counted.** (K in this section is the page's count of buttons over its half turn, which is the array's n of
 §5; the read's K is what the bar shows [S18].) Buttons of one flat width w meet about the focus, the focus button
@@ -361,32 +361,33 @@ flat at its own width P·σ pixels from the middle, σ = tan((k − f)π/n), P =
 and 16 pixels, so the focus's neighbours stand a pitch apart. The slopes come from one tangent, t = tan(π/n): the
 nearest button's own, σ₀ = tan((round(f) − f)π/n), then out by tangent addition, σ′ = (σ + t)/(1 − σt) one way and (σ −
 t)/(1 + σt) the other, for at most n/2 steps each way, stopping early where the denominator is at or below 0. Buttons
-are numbered mod n, so the wrap is at the turn π/2 from the focus, where the code's half turn ends and its two far ends
-meet (the code's comment calls it "the horizon"; Tom calls the viewport the horizon, so the word names two places,
-open, §8) (for even n with whole f the one n/2 ahead is the one n/2 behind and stands there; otherwise the wrap falls
-between two buttons unless f puts one there); a button there gets in floating point a slope of order 10¹⁵, none, or a
-large one labelled ahead (which `fisheye-dial.html` labels behind), and, like any button past the bar's ends, is not
-drawn, its place lying off the bar. A press reads the button under the finger back by one arctangent, i₀ = f +
-(n/π)·arctan(d/P), d the press's place from the bar's middle (in the code, the window x less the middle measured from
-the strip's left edge, so this holds when the strip starts at the window's left edge); a drag sets f = i₀ −
-(n/π)·arctan(d/P), so that button stays under the finger and the ring turns under it; a throw turns on and slows. The
-viewport, the bar's two ends, is the toolbar's horizon (Tom): with no inset it ends at the turn arctan(W/2P) each way
-from the middle, W the bar's width (with an inset the ends are uneven, and a button partly shown is shown), so it shows
-about K = (2n/π)·arctan(W/2P) of the n buttons by their centres, the read's K (17 counting buttons partly shown; for
-large n the count tends to W/pitch, 18.7 here, whatever n) (n = 40, pitch 48 pixels, W = 896: about 36° each way, K ≈
-16); the wrap, at π/2, lies past the viewport, which as a finite bar never reaches it. The flat buttons' spacing grows
-as 1 + σ² out from the focus (n = 40, pitch 48 pixels: 48.0, 48.6, 49.8, 51.7, 54.5, 58.1), the gap of §4. In §3's
-terms, under its premise, σ = ½(s − 1/s): the focus is s = 1, the law's median, inside the focus button when f is whole
-(at f = k + ½ between two buttons), with the buttons split about it as §3 says; σ = ±1, P pixels out, is s = √2 ± 1,
-and when n is a multiple of 4 and f is whole it is the button n/4 from the focus and an edge of §3's places; and the
-stage's seam, s = 0 or ∞, is σ → ∓∞, the two ends of the code's half turn, which meet at the wrap. No control moves P
-or the point σ = 0: turning the ring changes which buttons stand at the middle, and P changes only with n and the
-widest button. `fisheye-dial.html` computes the same tangents directly, with the pitch the button itself (draw adds 16
-pixels), and has a bar across and a bar down, each with its own K. (Readings: home at the start of the pan is the
-button pressed, held under the finger, while the bar stays laid about its middle; the seam above is this wrap; where
-the paper and the toolbars differ on what the toolbars do, the toolbars are correct.) The slopes were checked by
-running draw's code at n = 12 and 13, f = 0 and 0.3: they equal tan((k − f)π/n) but for a button at the horizon. [S17,
-S18, F8, F3, F4, F6, D6]
+are numbered mod n, so there is a wrap, and since the n buttons share a half turn it is at the turn π/2 from the focus,
+where the code's half turn ends and its two far ends meet (the code's comment calls it "the horizon"; Tom calls the
+viewport the horizon, so the word names two places, open, §8) (for even n with whole f the one n/2 ahead is the one n/2
+behind and stands there; otherwise the wrap falls between two buttons unless f puts one there); a button there gets in
+floating point a slope of order 10¹⁵ (n = 12, f = 0), none (n = 40, f = 0), or a large one labelled ahead (n = 13, f =
+0.5, button 7, which `fisheye-dial.html` labels behind), and, like any button past the bar's ends, is not drawn, its
+place lying off the bar. A press reads the button under the finger back by one arctangent, i₀ = f + (n/π)·arctan(d/P),
+d the press's place from the bar's middle (in the code, the window x less the middle measured from the strip's left
+edge, so this holds when the strip starts at the window's left edge); a drag sets f = i₀ − (n/π)·arctan(d/P), so that
+button stays under the finger and the ring turns under it; a throw turns on and slows. The viewport, the bar's two
+ends, is the toolbar's horizon (Tom): with no inset it ends at the turn arctan(W/2P) each way from the middle, W the
+bar's width (with an inset the ends are uneven, and a button partly shown is shown), so it shows about K =
+(2n/π)·arctan(W/2P) of the n buttons by their centres, the read's K (17 counting buttons partly shown; for large n the
+count tends to W/pitch, 18.7 here, which the code's "whatever n" gives as if exact) (n = 40, pitch 48 pixels, W = 896:
+about 36° each way, K ≈ 16); the wrap, at π/2, lies past the viewport, which as a finite bar never reaches it. The flat
+buttons' spacing grows as 1 + σ² out from the focus (n = 40, pitch 48 pixels: 48.0, 48.6, 49.8, 51.7, 54.5, 58.1), the
+gap of §4. In §3's terms, under its premise, σ = ½(s − 1/s): the focus is s = 1, the law's median, inside the focus
+button when f is whole (at f = k + ½ between two buttons), with the buttons split about it as §3 says; σ = ±1, P pixels
+out, is s = √2 ± 1, and when n is a multiple of 4 and f is whole it is the button n/4 from the focus and an edge of
+§3's places; and the stage's seam, s = 0 or ∞, is σ → ∓∞, the two ends of the code's half turn, which meet at the wrap.
+No control moves P or the point σ = 0: turning the ring changes which buttons stand at the middle, and P changes only
+with n and the widest button. `fisheye-dial.html` computes the same tangents directly, with the pitch the button itself
+(draw adds 16 pixels), and has a bar across and a bar down, each with its own K. (Readings: home at the start of the
+pan is the button pressed, held under the finger, while the bar stays laid about its middle; the seam above is this
+wrap; where the paper and the toolbars differ on what the toolbars do, the toolbars are correct.) The slopes were
+checked by running draw's code at n = 12 and 13, f = 0 and 0.3: they equal tan((k − f)π/n) but for a button at the
+horizon. [S17, S18, F8, F3, F4, F6, D6]
 
 ## 6. The weight
 
@@ -511,6 +512,11 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   agrees; reading: his "yes" answered whether the median is at home, his words "away from home" taken as the answer).
   Still open: whether that line is the paper's s or the read's own coordinate. Also open: what Tom's "other way around"
   turns round.
+- Which of §5's toolbar is geometry and which engineering (Tom: separate the engineering from the underlying geometry):
+  the wrap's place, π/2 from the bar's middle, is taken from the code as the geometry by a reading, though it rests also
+  on the code's choices; which parts are the underlying geometry (tangents over a half turn, read back by one
+  arctangent, the swelling 1 + σ²) and which engineering (the pitch, the inset, part-shown buttons, floating point, the
+  throw) is open, asked of Tom.
 - Which count is K: §3's stage, §5 and the same K slots of §5 use K for all the slots sharing the half turn, which loop
   round, on the toolbar the array's n; the read's K is the buttons the viewport shows (about 16 of 40, §5); so which
   count the reused slots are, and which K the tolerance selects (through §4 the page's count, n), is open, asked of Tom.
