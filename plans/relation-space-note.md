@@ -37,9 +37,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   idea about the relation space, only its own K and how it laid it over the Cauchy density; it adds no questions about
   the relation space and is only concerned how to lay its K (T105). (Reading, from T105: the read has no γ in its own
   terms; in the read's own coordinate, the stage's x about the focus (F3; reading: home taken as the focus), the density
-  (K/π)/(1 + x²) has no γ in it, so what γ is to the read is open, §4 (Claude's reading, asked of Tom: the scale between
-  the read's places and the paint, on the toolbar P). Its median is the middle of its places counted 1 to K, T103 with
-  T52's half before and half after, for even K an edge between two places, F2, which split being open, §4.)
+  (K/π)/(1 + x²) has no γ in it (γ is absorbed into x, which F3 defines from s/γ), so what γ is to the read is open, §4
+  (Claude's reading, asked of Tom: the scale between the read's places and the paint, on the toolbar P). Its median is
+  the middle of its places counted 1 to K, T103 with T52's half before and half after, for even K an edge between two
+  places, F2, which split being open, §4.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -160,15 +161,16 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 ## 3. What follows
 
 Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling. Where an F adds a
-premise of Claude's (F1's even turn in s/γ, F3's stage linear in θ) it says so, and what rests on it is conditional on
-it (open, §4); F4's and F5's comparisons with the page are checks against its code, not derivations.
+premise of Claude's (F1's even turn in s/γ, F3's stage linear in θ, F5's K taken the same across reads) it says so, and
+what rests on it is conditional on it (open, §4); F4's and F5's comparisons with the page are checks against its code,
+not derivations.
 
-- **F1. The Cauchy** (S11, D5, D6). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
-  turn of S11; uniform in a would give another law, and uniform in s on s ≥ 0 none, since it cannot be normalized. F3
-  rests on the same premise; the thumb-γ law below, and F2 with it, rest on a premise, Claude's: an even turn in s/γ (D5
-  and D6 alone, a Cauchy with its median at γ, do not fix it, since a Cauchy with a location off 0 cut to s ≥ 0 can have
-  its median there too). Then s = b/a has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b
-  (classical): the law's median, which falls where the relation space's median is (D14): the half-Cauchy is one of the
+- **F1. The Cauchy** (S11, D5, D6, D14). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the
+  even turn of S11; uniform in a would give another law, and uniform in s on s ≥ 0 none, since it cannot be normalized.
+  F3 rests on the same premise; the thumb-γ law below, and F2 with it, rest on a premise, Claude's: an even turn in s/γ
+  (D5 and D6 alone, a Cauchy with its median at γ, do not fix it, since a Cauchy with a location off 0 cut to s ≥ 0 can
+  have its median there too). Then s = b/a has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a =
+  b (classical): the law's median, which falls where the relation space's median is (D14): the half-Cauchy is one of the
   weights the exchange leaves unchanged, so its median at s = 1 comes from the exchange, the even turn only picking out
   this law (Claude's mathematics); how it stands to D14's median beyond falling at one point is open, §4. Here and in F2
   a median is a law's, in the statistical sense, over s ≥ 0, which has no finite size; how that stands to S16 (T100) is
@@ -323,7 +325,7 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
 - T104's maximum at home holds in the read's own coordinate, x about the focus (F3); in s, F1's law is largest at s = 0,
   the seam, and at the focus, s = 1, is half that; how this stands to where home is (undefined, above).
 - Claude's premises in §3: F1's even turn in s/γ, on which the thumb-γ law, F2 and F3's match to F2 rest; F3's stage
-  linear in θ. Neither is in Tom's words.
+  linear in θ; F5's K taken the same across reads. None is in Tom's words.
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
   sense.
 - Whether the relation space has a size in T100's sense: in s its range, 0 to ∞, has no finite size; D14 takes s = 1
