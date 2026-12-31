@@ -230,11 +230,13 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   decline the question's other part, the horizon at π/2, which the note then calls only the code's horizon); its width,
   and the count of buttons it shows, are engineering (T134, "engineering," to a two-part question; reading: that it
   answers this part; whether it also answers the other part, the horizon at π/2 in the geometry, is not said). Asked
-  that part again, whether π/2, where the tangent runs off and the numbering wraps, is part of the geometry, Tom did not
-  know, and said an arbitrary viewport width is fine, it works (T136, T137). That count, the buttons visible in the
-  viewport out of the whole array's n, is the one T131 said yes to as the read's K. T134 makes it engineering; whether
-  it is still the read's K, or the read's K is the count over the half turn, n, is open, §4 (Claude's reading: the
-  latter; T130's horizon to horizon was said with the viewport as the horizon, so it does not settle this).
+  that part again, whether π/2, where the tangent runs off and the numbering wraps, is part of the geometry, Tom first
+  did not understand the question (T136); put again, he did not know, and said an arbitrary viewport width is fine, it
+  works (T137). The question named the point as where the numbering wraps, so where the wrap falls is left open by it
+  too. That count, the buttons visible in the viewport out of the whole array's n, is the one T131 said yes to as the
+  read's K. T134 makes it engineering; whether it is still the read's K, or the read's K is the count over the half
+  turn, n, is open, §4 (Claude's reading: the latter; T130's horizon to horizon was said with the viewport as the
+  horizon, so it does not settle this).
 - **S19. What the engineering reveals.** The engineering is to be separated from the underlying geometry (T132), and the
   question to ask is what geometry is revealed by the engineering (T135).
 
@@ -372,10 +374,11 @@ what the geometry is.
   two freedoms of S10.)
 - **F6. The seam** (S9, S10, F5; S10's wrap around, T115 and T121, reading: the wrap around as this seam). With the line
   wrapped onto the circle as in F5, on the page's labelling the stretch a button holds changes only at F ± K/2 buttons,
-  a quarter turn (π/2) from the focus, where the code's half turn ends and the code puts its horizon (F8; past the
-  viewport, which has none, S18): there a button leaves at one end and comes in at the other with the stretch K along.
-  The circle has no end of its own, so the seam is the stage's, set by the focus, and not a mark in the play. That the
-  stage connects the start and end of any play is S9 (T43), not derived here.
+  a quarter turn (π/2) from the focus, where the code's half turn ends and the code puts its horizon (whether the
+  geometry's seam falls there too Tom did not know, T137, open, §4) (F8; past the viewport, which has none, S18): there
+  a button leaves at one end and comes in at the other with the stretch K along. The circle has no end of its own, so
+  the seam is the stage's, set by the focus, and not a mark in the play. That the stage connects the start and end of
+  any play is S9 (T43), not derived here.
 - **F7. The weight's uniqueness** (S11). On the signed turn, the doubling is θ → 2θ, taken a half turn round; the
   doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0 alone. Among weights
   with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019, arXiv
@@ -446,27 +449,29 @@ what the geometry is.
 - **F9. The geometry the toolbar reveals** (S19, F8; D5, F1, F2, F3, F4, F6; Claude's answer to T135's question, a
   reading, open to Tom). Set aside what F8 shows to be engineering: the even row when the buttons fit, the pitch and its
   16 px, the inset, the viewport's arbitrary width and the count it shows (T133, T134), buttons partly shown, floating
-  point at the horizon, the pointer's `clientX`, the throw and the wheel. What is left is geometry. (1) n equal shares
-  of a half turn: button k at the turn (k − f)π/n, its place σ = tan((k − f)π/n). Equal shares of a turn carried by the
-  tangent are the places of the Cauchy: per unit σ there are (n/π)/(1 + σ²) buttons, so the button centres stand at the
-  n points of equal turn, each in one of the n places of equal share of a Cauchy in σ (the buttons themselves are flat,
-  F3, F4), its median at the focus, σ = 0, its quartiles at σ = ±1 (under F3's premise s = √2 ± 1, and when n is a
-  multiple of 4 and f is whole F2's edges 3n/4 and n/4, σ = +1 the first); the toolbar lays the places a Cauchy read
-  lays (D5 says a read is Cauchy; that the toolbar is a read is not said, and in T120 the reader is the finger). (2) One
-  tangent makes all the places: from τ = tan(π/n), each next place by tangent addition, so the places are (Claude's
-  abstraction; the code takes at most n/2 steps each way and never passes σ = ∞, where at a tie the orbit's point is ∞
-  and the code gives a large finite slope) the orbit of σ₀ under the cyclic group of order n generated by the turn π/n
-  acting on σ, and in the layout no angle is computed beyond τ and the nearest button's own tangent σ₀ (F8). (3) The
-  spacing grows as 1 + σ², the tangent's derivative: the places are even in the turn and widen in σ (F2's widths, F4's
-  gaps). (4) A place is read back by one arctangent, and turning the ring changes f alone: the Cauchy's median stays at
-  σ = 0, the bar's middle, and its scale P does not change; which button stands there changes. (5) The half turn closes:
-  σ → +∞ and σ → −∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon a reading, which T137,
-  asked it, neither gives nor denies: "I don't know"), where the numbering mod n meets itself, the wrap; σ with that
-  point is a circle (the projective line), which is F6's seam and F3's s = 0 or ∞. (6) P plays the Cauchy's scale (its
-  value, pitch/tan(π/n), is the pitch, engineering, over a factor set by n, which on the reading of §4 is the geometry's
-  K; its role is geometry): P out is σ = ±1, the place n/4 from the focus when n is a multiple of 4 and f is whole. What
-  the engineering does not reveal: whether the button pressed, held under the finger (F8), is the read's home (D6, §4),
-  and the median the write sets (T39), since no control moves σ = 0 (F8).
+  point at the horizon, the pointer's `clientX`, the throw and the wheel. What is left is geometry, by Claude's reading,
+  except where (5) says it is open. (1) n equal shares of a half turn: button k at the turn (k − f)π/n, its place σ =
+  tan((k − f)π/n). Equal shares of a turn carried by the tangent are the places of the Cauchy: per unit σ there are
+  (n/π)/(1 + σ²) buttons, so the button centres stand at the n points of equal turn, each in one of the n places of
+  equal share of a Cauchy in σ (the buttons themselves are flat, F3, F4), its median at the focus, σ = 0, its quartiles
+  at σ = ±1 (under F3's premise s = √2 ± 1, and when n is a multiple of 4 and f is whole F2's edges 3n/4 and n/4, σ = +1
+  the first); the toolbar lays the places a Cauchy read lays (D5 says a read is Cauchy; that the toolbar is a read is
+  not said, and in T120 the reader is the finger). (2) One tangent makes all the places: from τ = tan(π/n), each next
+  place by tangent addition, so the places are (Claude's abstraction; the code takes at most n/2 steps each way and
+  never passes σ = ∞, where at a tie the orbit's point is ∞ and the code gives a large finite slope) the orbit of σ₀
+  under the cyclic group of order n generated by the turn π/n acting on σ, and in the layout no angle is computed beyond
+  τ and the nearest button's own tangent σ₀ (F8). (3) The spacing grows as 1 + σ², the tangent's derivative: the places
+  are even in the turn and widen in σ (F2's widths, F4's gaps). (4) A place is read back by one arctangent, and turning
+  the ring changes f alone: the Cauchy's median stays at σ = 0, the bar's middle, and its scale P does not change; which
+  button stands there changes. (5) The half turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2
+  (that it is the geometry's horizon a reading, which T137, asked it, neither gives nor denies: "I don't know"), where
+  the numbering mod n meets itself, the code's wrap (that the wrap is geometry is T121 and T127; that it falls here, in
+  the geometry, is the same reading, left open by T137); σ with that point is a circle (the projective line), which is
+  F6's seam and F3's s = 0 or ∞. (6) P plays the Cauchy's scale (its value, pitch/tan(π/n), is the pitch, engineering,
+  over a factor set by n, which on the reading of §4 is the geometry's K; its role is geometry): P out is σ = ±1, the
+  place n/4 from the focus when n is a multiple of 4 and f is whole. What the engineering does not reveal: whether the
+  button pressed, held under the finger (F8), is the read's home (D6, §4), and the median the write sets (T39), since no
+  control moves σ = 0 (F8).
 
 ## 4. Open
 
@@ -558,7 +563,8 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   open: what T108's "other way around" turns round.
 - Which of F8 is geometry and which engineering (T132): answered in part by T133 to T135: the viewport's width and the
   count it shows are engineering, and the question is what geometry the engineering reveals (S19). F9 gives Claude's
-  answer, a reading, open to Tom; that the wrap's place, π/2 from the focus, is geometry rests on it.
+  answer, a reading, open to Tom; that the wrap's place, π/2 from the focus, is geometry rests on it, and T137 left it
+  open ("I don't know").
 - Which count is K: open, asked of Tom. T131 made the read's K the count the viewport shows; T134 makes that count
   engineering, which need not stop it being the read's K. Claude's reading takes the read's K as the geometry's count,
   that over the half turn, which D10, D12, F3, F5, F6 and S10's "same K slots" (T117) use, on the toolbar the array's n
@@ -592,20 +598,21 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   whether that gap falls on the read's slots is the item on the read's gaps above (reading: places even in angle touch
   end to end, which is the continuous side, and their swelling, 1 + (r/m)², is not a gap; under T123 the gap is between
   the flat drawing and the curve, which exists at every K whatever the read's slots are, so T113 bounds it either way).
-  Where the wrap falls is answered by the toolbars, the source of truth (T128, T129, F8; by S17's reading, stronger than
-  T128's words, and that the place is geometry rests on F9, a reading): at the turn π/2 from the bar's focus, where its
-  two far ends meet (the viewport has no horizon, T133); the geometry is universal (T127); F3's seam, s = 0 or ∞, is on
-  the toolbar σ → ∓∞, the ends of its half turn, past the viewport, so the reading that the wrap falls at home is not
-  taken; home at the start of the pan is the button pressed, held under the finger, while the bar stays laid about its
-  middle (F8, reading), so whether the read's one line from home is measured from the press or from the bar's middle is
-  what remains of how it stands to the bar. Tensions not settled: T117 makes the read's places the toolbar's slots while
-  T120 gives the reader no ideas about the array of buttons (reading: it lays the slots without knowing the array);
-  T120's "all it has to do is lay down k slots" beside T111's picked point and T90's chosen median, answered by T124:
-  they are different, first the slots are laid, then the median is set; T124's order is conceptual and the precise
-  details are probably very different between relation spaces (T125), so F2's edges m·tan(πj/2K) depend on m by one
-  case's detail, its scale m, not in conflict with the order (reading); the toolbar is another (T126); whether the
-  tangent layout itself is the universal geometry of T127 (with D5 and T111's "the cautchy is the tangent") or a detail
-  is open; and if T119's "no" denied the wrap, it would stand against T121.
+  Where the wrap falls on the toolbars, the source of truth (T128, T129, F8; by S17's reading, stronger than T128's
+  words): in the code at the turn π/2 from the bar's focus (whether that place is the geometry's, F9's reading, Tom,
+  asked, did not know, T137, so it is open): where its two far ends meet (the viewport has no horizon, T133); the
+  geometry is universal (T127); F3's seam, s = 0 or ∞, is on the toolbar σ → ∓∞, the ends of its half turn, past the
+  viewport, so the reading that the wrap falls at home is not taken; home at the start of the pan is the button pressed,
+  held under the finger, while the bar stays laid about its middle (F8, reading), so whether the read's one line from
+  home is measured from the press or from the bar's middle is what remains of how it stands to the bar. Tensions not
+  settled: T117 makes the read's places the toolbar's slots while T120 gives the reader no ideas about the array of
+  buttons (reading: it lays the slots without knowing the array); T120's "all it has to do is lay down k slots" beside
+  T111's picked point and T90's chosen median, answered by T124: they are different, first the slots are laid, then the
+  median is set; T124's order is conceptual and the precise details are probably very different between relation spaces
+  (T125), so F2's edges m·tan(πj/2K) depend on m by one case's detail, its scale m, not in conflict with the order
+  (reading); the toolbar is another (T126); whether the tangent layout itself is the universal geometry of T127 (with D5
+  and T111's "the cautchy is the tangent") or a detail is open; and if T119's "no" denied the wrap, it would stand
+  against T121.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
