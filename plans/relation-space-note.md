@@ -21,8 +21,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D3. A and B.** The relations' scales (T26). They are written in capitals because A/B = 1 (T28).
 - **D4. Outside and inside.** Outside is the scale, inside is the relation (T38).
 - **D5. The write and the read.** The outside is the write, the inside the read (T38).
-- **D6. The median.** A position in the relation space (T16), created by the write's choice of a thumb; the thumb and
-  the median are the same idea (T32). (Notation: γ, the way (1, γ).)
+- **D6. The median.** A position in the relation space (T16), created by the choice of a thumb; the thumb and the median
+  are the same idea (T32); the write sets it (T39). (Notation: γ, the way (1, γ).)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the two sides of the
   median.)
 - **D8. K.** What follows from the median (T33). (Reading: Tom's "k" is K, the count of the read's places.)
@@ -41,9 +41,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   an ellipse and are not a full relation (T21).
 - **S3. Knowing a and b.** If a and b are known, the complete relation space is known (T2), and with it A/B = 1: their
   ratio, never their size (T28, the wording Tom said yes to).
-- **S4. Scale.** A = B gives no scale; it says the two are equal at 1 (T17). Geometry, after A = B, must inject a scale
-  (T11); with a drawn shape you get scale for free (T12); A = B is true, but the cost is assuming that A and B are
-  known, and they often are, as with a drawn shape (T10); where they are in fact known it works wonderfully (T14).
+- **S4. Scale.** A = B gives no scale; it says the two are equal at 1 (T17). Geometry, after declaring A = B, must
+  inject a scale (T11); with a drawn shape you get scale for free (T12); A = B is true, but the cost is assuming that A
+  and B are known, and they often are, as with a drawn shape (T10); where they are in fact known it works wonderfully
+  (T14).
 - **S5. The two reads.** The outside read is the Gaussian mean, the inside read the Cauchy median; both assume A = B, to
   get the unit circle (T29). A = B gives the unit circle and geometry (T14).
 - **S6. Inside.** A and B are not in the single vantage's vocabulary, only a and b; they still exist, in the background,
@@ -69,9 +70,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   the continuous paint is given a button, but not literally, because K is discrete (T46).
 - **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn; it can be stated without an angle, as the
   one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s; the doubling a ratio
-  composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, F7.) The relation space's own, needing no
-  premise, is the pair, the ends, the nexus and the exchange (T48, the wording Tom said yes to; taken from the archived
-  *Reads and Writes*, "What it rests on"; the note's F7 gives the classical uniqueness).
+  composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a sign so that s runs
+  over the whole line: more than D1, which T48 does not give; F7.) The relation space's own, needing no premise, is the
+  pair, the ends, the nexus and the exchange (T48, the wording Tom said yes to; taken from the archived *Reads and
+  Writes*, "What it rests on"; the note's F7 gives the classical uniqueness).
 
 ## 3. What follows
 
@@ -80,9 +82,9 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - **F1. The Cauchy** (S6, S7, S11). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
   turn of S11; uniform in s or in a would give another law. F2 and F3 rest on the same premise. Then s = b/a has density
   2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ the density is
-  2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6). Where a = b is found by
-  order alone, with no division (on the reading of T16 that §4 leaves open); s = b/a itself is a quotient, only how the
-  law is written. Swapping a and b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
+  2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6). (Not derived here: on the
+  reading of T16 that §4 leaves open, a = b is found by order alone, with no division; s = b/a itself is a quotient,
+  only how the law is written.) Swapping a and b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
 - **F2. The places need the median** (S7). K is given and the median places it; that K follows from the median (S8) is
   not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once
   the median is chosen. K/2 lie in each field for even K. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide:
@@ -90,15 +92,17 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - **F3. The stage is the Cauchy** (D10, F1). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the
   slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So, with the thumb
   at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is the median a = b; for even K the
-  stage's turns kπ/K are F2's edges, for odd K their middles in turn (each place's median), not in slope; with the thumb
-  γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy
-  density, K times.
-- **F4. The toolbar's gaps** (S8). Buttons of one flat size b touch at the focus, P = b/tan(π/K). The place at x spans
-  about b(1 + x²), so its gap is about b·x²; over a bar of length S the total space between the buttons is G ≈
+  stage's turns kπ/K are F2's edges, for odd K their middles in turn (each place's median), not in slope. On the page
+  each button is centred on its turn, so for odd K the buttons are F2's places, and for even K they stand half a place
+  off them, the median inside the focus button and not on an edge; with the thumb γ, s/γ stands for s. Per unit of the
+  tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
+- **F4. The toolbar's gaps** (S8, D10). Buttons of one flat size b touch at the focus, P = b/tan(π/K). The place at x
+  spans about b(1 + x²), so its gap is about b·x²; over a bar of length S the total space between the buttons is G ≈
   π²S³/(12b²K²), so K ≈ (π/b)·√(S³/(12G)); in buttons, n = S/b and g = G/b, K ≈ π·√(n³/(12g)). Only equal flat cells
   have gaps: places even in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S =
-  896, b = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8. Exact mathematics
-  on a made-up layout, never evidence about the world.
+  896, b = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: the formula keeps
+  only the first term in x and runs above the page as K grows, by about 3% at G = 1 (FDK puts the rest down to counting
+  whole and part buttons at the bar's ends). Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10). The paint is a function p of u, a position along a line with no end, counted in buttons
   (K buttons to the stage's half turn, π): p does not depend on the focus F, so it is locked in place. The buttons are
   ℤ/Kℤ, the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and its places ℤ/Kℤ, discrete. Button k holds
