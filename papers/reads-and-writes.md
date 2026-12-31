@@ -34,8 +34,8 @@ that is in the relation space.) [S6, S7]
 ## 2. The read's capacity and its median
 
 **K.** (Reading: K is the read's discrete capacity, the count of its places.) Its median splits it; K is given (a
-premise), and §3 places it once the median is chosen (Tom's later words replace the earlier "with a median, K follows").
-[D8, S8, S13, F2]
+premise), and the median places the K places once it is chosen (§3) (Tom's later words replace the earlier "with a
+median, K follows"). [D8, S8, S13, F2]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K, half before and half
 after. Tom does not think the median is forced; it is needed for K, and a median is absolutely required somehow. The
@@ -50,7 +50,8 @@ zoom (Tom's words, T52); counted from s = 0 a smaller median does put more place
 so it does in a band of fixed size, but not in a band in proportion to the median (§3, the places); which "close" is, is
 open (§8) [F2, §4]. (Reading: the embedded reader chooses the median and sets it by its write. Reading: the near field
 is a region of fixed size about the discrete thing, its immediate environment, and the far field the rest; where it sits
-is open, §8.) How the median is chosen is otherwise unknown: a dynamic choice, on factors known only to the discrete
+is open, §8.) How the median is chosen is otherwise unknown (reading: Tom's "dynamic choice", said of how capacity is
+laid between the near and far fields, taken for the median): a dynamic choice, on factors known only to the discrete
 thing. [D6, D7, S7, S13]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
@@ -67,14 +68,14 @@ one. The law and the ergodicity behind the weight are classical, the uniqueness 
 identity and the page's run of boxes (K = 3 to 6) were checked numerically, and the gaps by `runs/fdk/check.py`.
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
-density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ
-(notation: the way (1, γ), in the paper's coordinates, not the read's), which rests on the read being Cauchy with its
-median at the thumb, not on the even turn alone (it is an even turn in s/γ, and §3's places rest on it too), the
-density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median; in these coordinates,
-which the read does not know, a thumb γ ≠ 1 puts the median off a = b. The stage below rests on the even turn, and so
-on the thumb at 1. Uniform in s, or in a, would give another law. Swapping a and b takes thumb γ to 1/γ, and fixes the
-median only at γ = 1. Here s and γ are the paper's coordinates on the relation space, not anything the read knows. [F1,
-D6, S6]
+density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
+the way (1, γ), in the paper's coordinates, not the read's), which rests on the read being Cauchy with its median at the
+thumb, not on the even turn alone (it is an even turn in s/γ, and §3's places rest on it too), the density is 2γ/(π(γ² +
+s²)) and the median is s = γ, so choosing the thumb is choosing the median; in these coordinates, which the read does
+not know, a thumb γ ≠ 1 puts the median off a = b (it follows from the median at s = γ). The stage below rests on the
+even turn, and so on the thumb at 1. Uniform in s, or in a, would give another law. Swapping a and b takes thumb γ to
+1/γ, and fixes the median only at γ = 1. Here s and γ are the paper's coordinates on the relation space, not anything
+the read knows. [F1, D6, S6]
 
 **The places.** Given K and the median, K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can
 be placed only once the median is chosen. This is K split at its median: for even K, K/2 places lie on each side; for
@@ -135,15 +136,15 @@ F + j + ½), at the turn jπ/K from the focus, for the K whole numbers j from �
 −K/2 + 1 to K/2 for even K. The boxes are one run of the line about F; for odd K it ends at F ± K/2, the seam, the
 read's horizon, a quarter turn from the focus, and for even K the box at j = K/2 is centred on the seam. Which box is
 which from one read to the next is a labelling; on the page's labelling, button k lies on [m − ½, m + ½) with m = k +
-K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, for even K, taken to the side ahead of F); for
-odd K, and for even K with F − round(F) ≥ 0, the page's run is the read's moved back by F − round(F) (the page's centres
-round(F) + j, the read's F + j), and for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page
-the box at the other end, behind; and as F moves past k + K/2 + nK for any whole n, m steps by K and button k takes a
-new stretch. If successive reads' F go along the line without bound both ways, each at most K from the last, every point
-is held in turn, by at most one button at a time. The seam is the stage's, set by the focus, not a mark in the play.
-`fisheye-dial.html` draws this, checked in a browser: turning the bar by 3 buttons carries the stretches with the
-buttons, by K buttons gives the same places new paint. (Reading: between two reads the paint can change and the next F
-can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
+K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, when F is k + K/2 + nK, for any K, taken to
+the side ahead of F); for odd K, and for even K with F − round(F) ≥ 0, the page's run is the read's moved back by F −
+round(F) (the page's centres round(F) + j, the read's F + j), and for even K with F − round(F) < 0 the read's seam box,
+ahead of F, is on the page the box at the other end, behind; and as F moves past k + K/2 + nK for any whole n, m steps
+by K and button k takes a new stretch. If successive reads' F go along the line without bound both ways, each at most K
+from the last, every point is held in turn, by at most one button at a time. The seam is the stage's, set by the focus,
+not a mark in the play. `fisheye-dial.html` draws this, checked in a browser: turning the bar by 3 buttons carries the
+stretches with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the paint can
+change and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. [S9, D11]
@@ -174,6 +175,7 @@ checked by `runs/k-for-three/check.py`). [S12, S15]
 
 Open, as the note lists them [§4]:
 
+- How the median being "needed for K" (§2) stands to a K the error dial gives without the median's value (§4).
 - How the median is chosen, beyond its reflecting the thing's situation.
 - How the logarithmic falloff of impact stands to the places' widths, 1 + s²: places even in log s are not the stage's;
   whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read meets it, or
