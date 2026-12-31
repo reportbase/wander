@@ -8,7 +8,7 @@ goes at the top of "Re-ruled", in full, with Tom's words and the archived ruling
 or two for each. The groups after it are working rules, kept.
 
 ## The read (31 Dec 2026)
-- **A read is laid by the Cauchy, from the start** (31 Dec 2026, Tom: "the entire point is to use cauchy.   I always fight with you about this."; the note's D5, the read is Cauchy): in a run, a page or the engine a look is K places by tangents about a focus, with a thumb, as the toolbars lay them (`fisheye-dial.html`). Never a flat grid by default, and never the Cauchy put up as one of several ways for a run to choose between; another layout only where Tom asks for it. What a run measures is still recorded as it came, misses too.
+- **A read is laid by the Cauchy, from the start** (31 Dec 2026, Tom: "the entire point is to use cauchy.   I always fight with you about this."; the note's D5, the read is Cauchy): in a run, a page or the engine a look is K places by tangents about a focus, with a thumb, as the toolbars lay them (`fisheye-dial.html`), and in two directions a bar for each with a K of its own, never one K for both (Tom, the same day: "there would be a vertical k and a horizontal k, not just one box.  see recent demos for how this works."). Never a flat grid by default, and never the Cauchy put up as one of several ways for a run to choose between; another layout only where Tom asks for it. What a run measures is still recorded as it came, misses too.
 The occasion: VPT run 1 (`plans/vpt-plan.md`) looked at a table of 10,000 balls through a flat grid cut off at its edges, and run 2 laid the look as the toolbar
 but set it against two flat ones as if the read's layout were in question.
 
