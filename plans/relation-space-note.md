@@ -58,10 +58,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   "at a = b": a median can be defined only about what has a known start, end and size; the relation space's ends are s =
   0 and s = ∞ (S11's "the ends"), which the exchange s → 1/s swaps, and its one fixed point, s = 1, where a = b, is the
   middle between them in this sense: it is a median of every weight the exchange leaves unchanged, whatever that weight
-  (the median, if the weight has mass in every neighbourhood of s = 1, which the exchange then puts on both sides;
-  Claude's mathematics) (S11: the pair, the ends and the exchange need no premise); a median of the range itself, with
-  no weight, is not defined in s; in s the range has no finite size, so in what sense it has the size T100 asks is open,
-  §4; known from outside, not to the embedded read, T87, T89; who knows it is open, §4.)
+  (the median, if the weight has mass in every neighbourhood of s = 1, or at s = 1 itself; Claude's mathematics) (S11:
+  the pair, the ends and the exchange need no premise); a median of the range itself, with no weight, is not defined in
+  s; in s the range has no finite size, so in what sense it has the size T100 asks is open, §4; known from outside, not
+  to the embedded read, T87, T89; who knows it is open, §4.)
 
 ## 2. What holds
 
@@ -128,10 +128,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   dynamic choice, based on factors known only to the discrete thing (T51). The discrete read capacity is split at the
   median, half before and half after; T52 says a smaller median gives more of the read capacity to the near field and
   serves as a zoom. The embedded reader chooses a median that reflects its situation: a small median focuses its
-  discrete capacity on things close to it, a large median on things far from it (T90). (Reading: the embedded reader
-  chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each side of
-  the median for even K, the stage's split being open, §4; in a band of fixed size about the median a smaller median
-  puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
+  discrete capacity on things close to it, a large median on things far from it (T90). The K capacity sits on top of the
+  Cauchy density; at home, where the read is embedded, the density is at its maximum, so putting most of the K capacity
+  near where the embedded read is located is zooming the near field (T104). (Reading: the embedded reader chooses the
+  median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each side of the median for
+  even K, the stage's split being open, §4; in a band of fixed size about the median a smaller median puts more places,
+  in a band in proportion to it the same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
@@ -294,13 +296,17 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   needs (T100), if not the embedded read.
 - Answered by T103: the reader's start and end are its own places counted, 1 to K, not the relation space's ends at s =
   0 and ∞, where F2 and F3 lay the first and last place. Still open: over its own K, counted 1 to K, the reader's median
-  is the middle of its places (reading; for even K an edge between two, the split itself open, above): what is small or
-  large when the reader chooses a median (S13, T90) is then seen only as γ, which D6 says the read cannot make.
+  is the middle of its places (reading; for even K an edge between two, the split itself open, above). In part answered
+  by T104: what is small or large is how much of the K capacity is put near home, where the density is at its maximum
+  (S13). Open: whether γ is then a width about home rather than a place in the relation space (Claude's reading, asked
+  of Tom).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
   sense.
 - Whether the relation space has a size in T100's sense: in s its range, 0 to ∞, has no finite size; D14 takes s = 1
   from the ends and the exchange alone.
 - How D7's near field of fixed size (T76) stands to D13's "proportional near field" (T50).
+- How D9's two dials (the median and the error dial) stand to `fisheye-dial.html`'s two (the fisheye and the button
+  size), which S8's reading draws on.
 - Where a near field of fixed size sits (T76), and how T90's "close" stands to the note's coordinates: counted from s =
   0, a smaller median puts more places within r (F2); about the median, in a band in proportion to it it does not, in a
   band of fixed size it does (F2); the read knows only where it stands (T89), and T59 and T61 weigh against a fixed
@@ -544,3 +550,7 @@ are withdrawn. T1 to T4 are from before the note was begun.
   (Unprompted, 31 Dec 2026, while the thirty-eighth cold reads' fixes were being merged.)
 - **T103.** "it's own places counted." (To Claude's question whether the read's start and end are its own places
   counted, 1 to K, or where those places sit in the relation space, s = 0 to ∞.)
+- **T104.** "the k capacity sits on top of the cautchy density.   at home, we're the the read is embedded, the density
+  is at it's maximum, so if you put most of your k capacity near where your embedded read is located, your zooming your
+  near field." (To Claude's question: if the reader's median is always its middle place, what is small or large when it
+  chooses one?)
