@@ -5,8 +5,8 @@ note differ, the note is correct, and this paper is changed to match; within the
 Tom's words in its §5, §5 stands, and Tom's later word stands over his earlier. Every statement here cites the note's
 item in square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by mathematics; Tom's own
 words are in the note's §5, by T number. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`)
-except where the note itself cites them. The reader of this paper is an AI model that evaluates it or iterates on it:
-what is put in is §1 and §2, what follows is §3 to §7, and where it stops is §8 and §9.*
+except where the note itself cites them. The reader of this paper is an AI model that evaluates it or iterates on it: in
+each paragraph what is put in cites a D or an S, what follows cites an F, and where it stops is §8 and §9.*
 
 ## 1. What is put in
 
@@ -23,8 +23,8 @@ only something embedded can write. Unembedded is the scale, embedded is the rela
 what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
-premise, the even turn (θ uniform; reading: at thumb 1); with a thumb other than 1 it rests on a further premise of
-Claude's, given with the notation in §3. [D5, S11, F1]
+premise, the even turn (θ uniform; reading: at thumb 1); with a thumb other than 1 that premise is replaced by one of
+Claude's, an even turn in s/γ, given with the notation in §3. [D5, S11, F1]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
@@ -51,10 +51,10 @@ reader chooses a median that reflects its situation: a small median focuses its 
 a large median on things far from it. Tom says a smaller median gives more of the read capacity to the near field and
 serves as a zoom (Tom's word); whether a smaller median puts more of its places close depends on where "close" is
 counted from, and §3 (the places) works this out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader
-chooses the median and sets it by its write. Reading: the near field is a region of fixed size about the discrete thing,
-its immediate environment, and the far field the rest; where it sits is open, §8.) How the median is chosen is otherwise
-unknown, and open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the near and far fields,
-taken for the median). [D6, D7, S7, S13, §4]
+chooses the median and sets it by its write; Tom approved this reading. Reading: the near field is a region of fixed
+size about the discrete thing, its immediate environment, and the far field the rest; where it sits is open, §8.) How
+the median is chosen is otherwise unknown, and open (§8; reading: Tom's "dynamic choice", said of how capacity is laid
+between the near and far fields, taken for the median). [D6, D7, S7, S13, §4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -79,10 +79,11 @@ the way (1, γ), in the paper's coordinates, not the read's), the law rests on a
 together with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone
 do not fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
 premise too. Under it the density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the
-median (taken as given, not derived here). The stage below rests on the even turn (reading: at thumb 1). Uniform in a
-would give another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b takes thumb γ
-to 1/γ, and fixes the median only at γ = 1. Here s and γ are the paper's coordinates on the relation space, not anything
-the read knows. [F1, D5, D6, S6]
+median (that the thumb and the median are one idea is taken as given from D6; that the median is at s = γ follows under
+the premise). The stage below rests on the even turn (reading: at thumb 1). Uniform in a would give another law; uniform
+in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the median
+only at γ = 1. Here s and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D5, D6,
+S6]
 
 **The places.** Given K and the median, K places holding equal shares (a premise; the stage below lays such places) have
 edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen. This is K split at its median
@@ -121,8 +122,8 @@ The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons i
 observation of that relation space and that toolbar, T53); the demo could be used to derive K (reading:
 `fisheye-dial.html`, its toolbar; reading: the 30 is of the toolbar Tom speaks of, not of that page, where at S = 896,
 w = 44 the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; the first-order formula
-below gives 340, too high at small K, and at K = 30 outside the range where its series converges, K above about 32
-here). [D9, S8, F4]
+below gives 340, too high at small K, and at K = 30 outside the range where its series converges (K at or above about
+32), so the truncation has no remainder bound there). [D9, S8, F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
@@ -134,12 +135,12 @@ share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44,
 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1%; in gaps at
 a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K =
 40; 340 pixels against 226 at K = 30), so the excess is not steady in K; the formula's own error against a continuous
-form (K = 84, 173, 550 at these G; in G at K = 87, 171, 536 the formula is 9%, 3% and 1.2% above it, the higher orders
-falling) then levels off at a share set by the button and bar, not by K, since the next term is of the same order in 1/K
-and its share is fixed at 4w²/S², about 1% here; the 3.1% in K at G = 1 is mostly from the page's counting of whole and
-part buttons at the bar's ends (`runs/fdk/check.py`). This K comes from the dial, the button size and the bar's length,
-not from the median's value; how this stands to the median "needed for K" is open (§8). Exact mathematics on a made-up
-layout, never evidence about the world. [F4, S8, §4]
+form, G = S − (2wK/π)·arctan(S·tan(π/K)/(2w)) (`runs/fdk/check.py`), (K = 84, 173, 550 at these G; in G at K = 87, 171,
+536 the formula is 9%, 3% and 1.2% above it, the higher orders falling) then levels off at a share set by the button and
+bar, not by K, since the next term is of the same order in 1/K and its share is fixed at 4w²/S², about 1% here; the 3.1%
+in K at G = 1 is mostly from the page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`). This
+K comes from the dial, the button size and the bar's length, not from the median's value; how this stands to the median
+"needed for K" is open (§8). Exact mathematics on a made-up layout, never evidence about the world. [F4, S8, §4]
 
 ## 5. The interlock: the paint and the boxes
 
@@ -233,6 +234,8 @@ Open, as the note lists them [§4]:
   only how the law is written), is also open.
 - How the weight's signed slope, which Tom's approved words do not give, stands to the quarter turn, a, b ≥ 0.
 - What "the scale" of the unembedded names, now that a and b carry no scale.
+- What the unembedded is, which only counts, given that every discrete thing is embedded (Claude's reading of a tension,
+  not a contradiction).
 - How a near field of fixed size stands to the proportional near field, and where it sits; how "close" stands to the
   paper's coordinates: counted from s = 0 a smaller median puts more places within r; about the median, in a band in
   proportion to it it does not, in a band of fixed size it does; the read knows only where it stands, and Tom's words

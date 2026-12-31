@@ -168,10 +168,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   Its own error against FDK's continuous form (K = 84, 173, 550 at these G; in G at K = 87, 171, 536 the formula is 9%,
   3% and 1.2% above it, the higher orders falling) then levels off: `runs/fdk/check.py`'s next term, −π²S/(3K²), is of
   the same order in 1/K as the first and smaller only by the fixed ratio 4w²/S², about 1% in G here, so the level it
-  settles to is set by n = S/w, not by K. The series behind it, in the half-bar's x ≈ πS/(2wK), converges only for x <
-  1, here K above about 32, so at S8's K = 30 the first-order 340 is outside its range, not only high; most of the 3% is
-  the page's counting of whole and part buttons at the bar's ends. Exact mathematics on a made-up layout, never evidence
-  about the world.
+  settles to is set by n = S/w, not by K. The series behind it, in the half-bar's x ≈ πS/(2wK), converges only for x ≤
+  1, here K at or above about 32, so at S8's K = 30 the first-order 340, a truncation defined at any K, has no remainder
+  bound, not only that it is high; most of the 3% is the page's counting of whole and part buttons at the bar's ends.
+  Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10, D10, F3; the seam as F6 names it). Each read lays the K boxes afresh about its focus F
   (T81); what follows is one read's laying, and which box is which from one read to the next is a labelling, kept below
   and on the page. The paint is a function p(u, t) of u, a position along a line with no end (the unwrapped turn, not
@@ -253,6 +253,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - How S11's weight, which needs the signed slope over the whole line, stands to D1's quarter turn, a, b ≥ 0; T48 does
   not give the signed slope.
 - What D4's "the scale" (T38) names, now that a and b carry no scale (D2).
+- What the unembedded is (D4, S5's "only counts", T70), given S12's every discrete thing embedded (T49): a tension,
+  Claude's reading, not a contradiction.
 - How D7's near field of fixed size (T76) stands to D13's "proportional near field" (T50).
 - Where a near field of fixed size sits (T76), and how T90's "close" stands to the note's coordinates: counted from s =
   0, a smaller median puts more places within r (F2); about the median, in a band in proportion to it it does not, in a
