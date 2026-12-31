@@ -72,8 +72,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   circle: that is the interlock (T44). The K buttons are reused, being discrete, and loop around continuously to capture
   the complete system (T47). The paint is the world's, and it can move; the buttons are boxes laid on it (T78, T79). It
   does not move with the buttons (T45). The paint changes when the buttons are moved (T44): a box moved lies on new
-  paint (reading, F5). Each part of the continuous paint is given a button, but not literally, because K is discrete
-  (T46).
+  paint (reading, F5). There are two freedoms, the paint and the boxes laid on it; each can be moved relative to the
+  other (T80). (Reading, F5: the paint moves with t, the boxes with F.) Each part of the continuous paint is given a
+  button, but not literally, because K is discrete (T46).
 - **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn; it can be stated without an angle, as the
   one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s; the doubling a ratio
   composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a sign so that s runs
@@ -349,3 +350,5 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   its stretch rides with the button, or fully locked on screen.)
 - **T79.** "no, the paint can move," (Of S10 offered as "it is locked in place".) Then, of S10 and F5 as Claude offered
   them: "yes".
+- **T80.** "so we have two freedoms, the paints and the boxes laid on top, both can be moved relative to each other."
+  Then, of S10's addition as Claude offered it: "yes".
