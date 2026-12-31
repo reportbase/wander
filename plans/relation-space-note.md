@@ -30,10 +30,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits is open, §4.)
 - **D8. K.** With a median, K follows (T33). (Reading: Tom's "k" is K, the count of the read's places.)
-- **D9. The error dial.** The write's second dial (T33): how much distortion the write allows (Claude's wording, from
-  the question put in T56; T55 took out "break down"). The toolbar works fine with distortions; it is just not uniform
-  (T55). On a toolbar of square buttons the distortion is the total space between the buttons (T54). For the toolbar,
-  how much distortion to allow is an aesthetic question; for other relation spaces it may be functional (T56).
+- **D9. The error dial.** The write's second dial (T33; the median the first, T32): how much distortion the write allows
+  (Claude's wording, from the question put in T56; T55 took out "break down"). The toolbar works fine with distortions;
+  it is just not uniform (T55). On a toolbar of square buttons the distortion is the total space between the buttons
+  (T54). For the toolbar, how much distortion to allow is an aesthetic question; for other relation spaces it may be
+  functional (T56).
 - **D10. The stage.** What the toolbar lays out (T43; reading: T43 says of the demo, "what you have created is the
   stage"). (Reading, from `fisheye-dial.html` and draw's toolbars: K places, place k at the turn kπ/K from the focus,
   laid on a line by its tangent.)
@@ -53,8 +54,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S5. Counting and reading.** The unembedded counts; the read is always embedded (T70).
 - **S6. Embedded.** Embedded, one stands on a particular a/b with no idea which a or which b (T23). The read is Cauchy
   and is always embedded (T70). a = b is of no concern to the embedded user: it has no idea what a and b are, and knows
-  only where it is standing (T89). (Reading: what the embedded read has is its capacity, K, split at its median, T93,
-  not a place in the relation space, T59.)
+  only where it is standing (T89). (Reading: what the embedded read has is its capacity, K, split at its median (T93);
+  it knows where it stands (T89), not where that is in the relation space (T87).)
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T52). Tom does not think a = b is preferred:
   the embedded reader has no idea where it is located in the relation space (T59, T23). The write sets the median, and
@@ -118,7 +119,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   once the median is chosen. This is K split at its median (T93): K/2 lie on each side of the median for even K; for odd
   K the median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie
   K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
-  stands for s (F3), the count within a given turn is the same whatever γ is. With the thumb at 1 a place at s is about
+  stands for s, the count within a given turn is the same whatever γ is. With the thumb at 1 a place at s is about
   (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at the median, π/K.
 - **F3. The stage is the Cauchy** (D10, F1). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the
   slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So, with the thumb
@@ -405,3 +406,5 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T93.** "a=b is very important just not to the embedded read.  it's all about the reads capacity, all about it.   the
   reads median is for k, it  splits k.   I don't think you understand that." (After the twenty-ninth cold read, 8.5 of
   10, and Claude's proposals on F1 and S6.) Then, of S6, S7, F1, F2, §4 and three fixes as Claude offered them: "yes".
+- **T94.** "yes" (Asked, after the thirtieth cold read, 9 of 10, whether to reword S6's reading, drop F2's citation of
+  F3 and cite T32 in D9, as Claude proposed.)
