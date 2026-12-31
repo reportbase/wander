@@ -48,7 +48,8 @@ no R number is cited but R1982's, to say it is archived. The working that led he
    Half of the read's capacity lies before the median and half after (T16). Without knowing A and B, how a stands to b
    is said by their relation alone, with no division (T16, with §2's reading of "gravity can say"). T15 and T16 put a
    preferred position where a = b, "the unique position where a=b"; T32 makes the median a choice, and with the thumb at
-   1 it falls at a = b (see §3).
+   1 it falls at a = b (see §3). The write defines the near field and the far field for the read by setting the median
+   (T39).
 9. **The write's toolkit.** Two dials. The median, made by the choice of a thumb; with a median, K follows naturally
    (T33). And the error dial (T33), into which the fisheye distortion factors (T34). Where K is not laid seamlessly over
    the read's horizon, the write does not break down: it has gaps, and in them it may write nonsense (T35, T37). The
@@ -124,6 +125,8 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
 - **T38.** "outside is the scale, inside is the relation. so outside is the write, inside is the read." (Asked what
   inside and outside a relation space mean, now the hemispheres are dropped.) Then, of item 3's wording, offered by
   Claude: "yes".
+- **T39.** "the write defines the near field and the far field for the read by setting the median," (Asked whether the
+  write chooses the median and the read has it.) Then, of item 8's added sentence, offered by Claude: "yes".
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
@@ -184,6 +187,10 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **The first division.** The first thing a read from inside settles is which side of the median it is on: at K = 2, one
   bit. If the K places hold equal shares, K/2 lie on each side for even K, and for odd K the median lies inside the
   middle place.
+- **Near field and far field.** With the thumb γ, the near field is s below γ, toward b = 0, and the far field s above
+  γ, out to the horizon, s → ∞, a = 0. Each holds half the read's capacity (item 8), K/2 places each for even K. Places
+  are narrow near and widen far, the fisheye, so item 9's gaps open in the far field first. A larger thumb puts more of
+  the slope in the near field, a smaller one more in the far; each always holds half.
 - **Where the gaps come.** In angle K's places are even, so there is no seam in it; on the slope the last place runs to
   s = ∞ and has no finite width. Seamlessness is judged in a flat measure, where a place at s is about (π/2K)(1 + s²)
   wide with the thumb at 1: the factor 1 + s² is the fisheye, the tangent's stretch sec²θ and the inverse of the
@@ -210,6 +217,7 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   reading in §3.
 - **Home and the horizon** (T18; the horizon is used in item 9). **Seamlessly**, **noticeable**, **nonsense** (item 9).
   **The paint, physical space and the bridge.**
+- **The near field and the far field** (item 8, T39).
 - **Relation**, **geometry**, **vantage**, **the stage**, **the error dial**, **the fisheye distortion**, **the
   toolbar** (items 4, 7, 9). Tom's "k" (T32, T33, T35) is read as K.
 - **A full relation** (item 5, T21). **A position**; **H and V** (T8); **scale**, beyond that A and B are it (T26).
@@ -225,8 +233,6 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   §3's reading: by order alone.
 - What the write is, beyond the outside, the scale (T38), with a toolkit holding the median and the error dial (T32,
   T33).
-- The median: in the write's toolkit (T32), and the inside's, the read's (T29, T38). Claude's reading: the write chooses
-  the median, through the thumb, and the read has it.
 - Why a median is required beyond K (T32: "absolutely required somehow"); §3 answers only for K.
 - What sets the error dial where there is no screen and no pixel (item 9).
 - What the write writes in a gap, and whether "may write nonsense" (T37) means sometimes or always.
