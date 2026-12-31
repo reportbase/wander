@@ -270,10 +270,11 @@ None in force: R1982 was archived the same day it was re-ruled (30 Dec 2026, Tom
 - The swarm engine is VSK's model held as pairs: a heading a pair, the noise a turn drawn as a pair within a bound given as a slope (or a writer's angle turned to a pair once); change `swarm-engine.js` here, then copy it into games; check with `runs/vsk/engine-check.mjs`. (VSK run 3)
 - For crowds, name each shortcut no nature allows and keep one top. (R1481)
 
-## Read this first: keep the case of a, b, A, B
-a and b carry no scale; A and B have scale (the note, Tom: "A and B have scale, a and b don't"). Never read b as B or
-b/a as B/A. What A and B are, and what is said of them, is the note's (`plans/relation-space-note.md`). The section as
-it stood is archived in `docs/archive/rules-2026-12-30.md`, and its October text in `docs/keep-the-case.md`.
+## Read this first: there is no A or B
+There is no A or B (31 Dec 2026, Tom: "there is no A or B"; "any mention of an A or B is wrong, there is no such thing";
+the note's T74, T75): a and b carry no scale, and nothing in the note or new writing names an A or a B. The section as
+it stood ("keep the case of a, b, A, B") is archived in `docs/archive/rules-2026-12-30.md`, and its October text in
+`docs/keep-the-case.md`.
 
 ## Read this first: check draw's labs before new work
 Since 17 Oct 2026 (SPN R342; Tom: "they are your tests from another session."): before planning any new work on readers,
@@ -293,7 +294,7 @@ interesting. we should do the correct physics testing, UI is secondary or even n
 - **Synthetic data may be made as needed** (24 Dec 2026, Tom: "this is still theoretical. we can create synthetic data as
   needed."): a stream made with its truth known measures what the read, the write or a record keeps and loses. It shows
   what follows from the premises and is never evidence about the world: say so where it is written up (UTS).
-- **Prediction first, from the theory alone**, with the bridge from unit relations to amounts named (see "keep the case").
+- **Prediction first, from the theory alone**, with the bridge from unit relations to amounts named (see "there is no A or B").
 - **No page needed.** A test is a plan, a script and an entry in the papers; a demo only where it helps to see.
 - **A band on a statistic of draws is sized from simulated whole samples** (17 Dec 2026, R1668; Tom: "write the
   stock-take page and the band rule"): a mean of draws, a variance ratio or a coverage is banded by its spread across
