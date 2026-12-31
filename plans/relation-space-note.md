@@ -79,9 +79,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a sign so that s runs
   over the whole line: more than D1, which T48 does not give; F7.) The relation space's own, needing no premise, is the
   pair, the ends and the exchange (T48, T58, the wording Tom said yes to; taken from the archived *Reads and Writes*,
-  "What it rests on"; the note's F7 gives the classical uniqueness). (Claude's reading: S11's weight is the relation
-  space's, with its median at a = b; the read, not knowing where a = b is (T87), lays its median where it is (D6), and
-  F1's γ is that place seen from a = b, which the read does not know.)
+  "What it rests on"; the note's F7 gives the classical uniqueness).
 - **S12. Embedding.** Every discrete thing is embedded in a continuous environment, and must read that continuity in its
   own discrete terms (T49). The relation space's interaction with the larger environment is unique to each relation
   space (T62). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint (S10, F5),
@@ -110,12 +108,12 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   reading of T16 that §4 leaves open, "gravity can say how compared to b with out division", a = b is found by order
   alone, with no division; s = b/a itself is a quotient, only how the law is written.) Swapping a and b takes thumb γ to
   1/γ; it fixes the median only at γ = 1.
-- **F2. The places need the median** (S7). K is given and the median places it; that K follows from the median (S8) is
-  not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once
-  the median is chosen. K/2 lie on each side of the median for even K. Between s = 0 and s = r lie K·(2/π)·arctan(r/γ)
-  of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s (F3), the
-  count within a given turn is the same whatever γ is. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide:
-  narrowest at s = 0, widest toward the horizon; its width over s is least at the median, π/K.
+- **F2. The places need the median** (S7, F1). K is given and the median places it; that K follows from the median (S8)
+  is not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
+  once the median is chosen. K/2 lie on each side of the median for even K. Between s = 0 and s = r lie
+  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
+  stands for s (F3), the count within a given turn is the same whatever γ is. With the thumb at 1 a place at s is about
+  (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at the median, π/K.
 - **F3. The stage is the Cauchy** (D10, F1). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the
   slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So, with the thumb
   at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is the median a = b; for even K the
@@ -161,7 +159,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0 alone. Among weights
   with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019, Lemma
   6, state it for the handover s → ½(s − 1/s), which is the doubling a quarter turn on, since tan(2θ − π/2) = ½(s −
-  1/s), F3), so with the exchange as well it is the one weight S11 names. Whether a weight with no density is unchanged
+  1/s), F3; a quarter-turn rotation leaves the even turn unchanged, so the lemma carries from the handover to the
+  doubling), so with the exchange as well it is the one weight S11 names. Whether a weight with no density is unchanged
   by both is not settled here; the archived paper says "the one smooth rational weight". The archived paper says
   "needing no premise about a weight" and "the weight is laid on them"; S11 keeps Tom's approved wording.
 
@@ -183,6 +182,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   space.
 - How the median, relative to the discrete thing (D6, T61), stands to F1 and F2, which place it at s = γ on the slope.
   In part answered by T87: the read has no idea where a = b is, and lays its median where it is.
+- S11's weight is left unchanged by the exchange and the doubling only at thumb 1 (F1, F7); how a read whose median is
+  laid where it is (D6, T87) stands to that weight is open.
 - The rewrite of the papers: what of the archived papers is compatible with this note.
 
 ## 5. Tom's words
@@ -374,3 +375,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T87.** "no, the embedded read has no idea where a=b is.   it sitting on the relation space, but no idea where."
   (Asked, after the twenty-fifth cold read, whether to add to §4 that S11's weight has its median at a = b against the
   chosen median.) Then, of S7, S11's reading, §4 and three fixes as Claude offered them: "yes".
+- **T88.** "yes. always run the cold read." (Of running the cold read after T87.) Then "yes" (Asked, after the
+  twenty-sixth cold read, 8 of 10, whether to drop S11's reading, add its thumb-1 tension to §4, add F1 to F2's
+  citations and the rotation step to F7, and leave D2.)
