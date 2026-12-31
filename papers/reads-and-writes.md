@@ -4,13 +4,14 @@
 note differ, the note is correct, and this paper is changed to match; within the note, where its §1 or §2 differ from
 Tom's words in its §5, §5 stands, and Tom's later word stands over his earlier. Every statement here cites the note's
 item in square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by mathematics; Tom's own
-words are in the note's §5, by T number, and a statement that rests on his words alone says so, "(Tom)", in the
-bracketed D or S that records them, where its T number is found; a T number is given in the text only where a paragraph
-names one. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`) except where the note itself
-cites them. The reader of this paper is an AI model that evaluates it or iterates on it: in each paragraph what is put
-in cites a D or an S, what follows cites an F, a citation of §4 inside square brackets is the note's §4 and marks what
-is open (outside brackets §4 is this paper's), where the note keeps mathematics inside a D the paper cites that D and
-marks it as Claude's, and where it stops is §8 and §9.*
+words are in the note's §5, by T number, and a statement drawn from his words cites, in square brackets, the D or S that
+records them, where its T number is found; "Tom:" or "(Tom)" marks a statement given in his words, and a T number is
+given in the text only where a paragraph names one; what is not so marked and cites only a D or an S is the note's
+formalizing of his words. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`) except where the
+note itself cites them. The reader of this paper is an AI model that evaluates it or iterates on it: in each paragraph
+what is put in cites a D or an S, what follows cites an F, a citation of §4 inside square brackets is the note's §4 and
+marks what is open (outside brackets §4 is this paper's), where the note keeps mathematics inside a D the paper cites
+that D and marks it as Claude's, and where it stops is §8 and §9.*
 
 ## 1. What is put in
 
@@ -54,15 +55,17 @@ falls is not a detail of each relation space (T127; the wrap is read as the seam
 toolbars in §5, by a reading stronger than Tom's words, §8). Tom's words here and below (finger, paint, zoom, bucket,
 fish eye, gift of geometry, stage, play, toolbar, boxes, home, horizon, the two worlds bridged) are his vocabulary,
 quoted, and the paper claims no picture by them; the paper's own terms for the toolbar (wrap, seam, interlock) are
-defined in §5, and the window is the buttons the bar shows, those whose places lie between its ends. The read's K seems
-to span horizon to horizon, as the toolbar's buttons do ("it seems so"; against the one line from home below, open, §8).
-The viewport has an arbitrary width with no horizon, and its width and the count of buttons it shows are engineering
-(Tom, T133, T134, short answers to two-part questions; T133 read, a reading, as taking back T130's viewport as horizon;
-the count is T131's, which called it the read's K). Whether that count is still the read's K, or the read's K is the
-count over the half turn, on the toolbar the whole array's n, is open, §8 (Claude's reading: the latter; reading: the
-reused slots of §5 are these, and the tolerance selects this K, §8). The engineering is to be separated from the
-geometry, and the question to ask is what geometry the engineering reveals (Tom, T132, T135; §5). The vocabulary rule is
-the note's head and T25; where the paper uses "paint" in its own voice it is p(u, t) of §5. [D6, S10, S18, S19, §4]
+defined in §5, and the window is the buttons the bar shows, those whose places lie between its ends. Tom: the read's K
+seems to span horizon to horizon, as the toolbar's buttons do ("it seems so", said when the viewport was his horizon,
+since taken back below; against the one line from home below, open, §8). The viewport has an arbitrary width with no
+horizon, and its width and the count of buttons it shows are engineering (Tom, T133, T134, short answers to two-part
+questions; T133 read, a reading, as taking back T130's viewport as horizon; the count is T131's, which called it the
+read's K). Whether that count is still the read's K, or the read's K is the count over the half turn, on the toolbar the
+whole array's n, is open, §8 (Claude's reading: the latter, which the horizon to horizon above does not settle, having
+been said of the viewport; reading: the reused slots of §5 are these, and the tolerance selects this K, §8). The
+engineering is to be separated from the geometry, and the question to ask is what geometry the engineering reveals (Tom,
+T132, T135; §5). The vocabulary rule is the note's head and T25; where the paper uses "paint" in its own voice it is
+p(u, t) of §5. [D6, S10, S18, S19, §4]
 
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise of §3's; Tom's "a K … is selected" is below), and the places can be laid in s, the paper's coordinate
@@ -287,8 +290,8 @@ S18].) Buttons of one flat width w meet about the focus, the focus button centre
 tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w from it (the focus
 place itself is then 2P·tan(π/2K), a little under w; flat buttons and places agree to first order). The place at x (x
 the tangent, pixels over P, §3) spans about w(1 + x²), so its gap is about w·x². Over a bar of length S centred on the
-focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button widths, with n = S/w
-(the bar's length, not its count of buttons) and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places
+focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button widths, with L = S/w
+(the bar's length, not its count of buttons) and g = G/w, K ≈ π·√(L³/(12g)). Only equal flat cells have gaps: places
 even in angle, or of equal share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44 (its bar on a
 1100-pixel test window; S depends on the window), K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives
 87.4, 174.8 and 552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1% (the 0.5% two larger errors cancelling:
@@ -552,8 +555,8 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
 - Which count is K: open, asked of Tom. He made the read's K the count the viewport shows, then called that count
   engineering, which need not stop it being the read's K. Claude's reading takes the read's K as the geometry's count,
   that over the half turn, which §3's stage, §5 and the same K slots of §5 use, on the toolbar the array's n (reading:
-  the reused slots are these, and the tolerance selects this K, through §4 the page's count). §4 also writes n = S/w for
-  the bar's length in widths, not §5's n.
+  the reused slots are these, and the tolerance selects this K, through §4 the page's count). §4 writes the bar's length
+  in widths as L = S/w, not §5's n.
 - How the wrap stands to the horizon: answered in part by Tom: the viewport has no horizon; the code's horizon is at
   π/2, where the wrap is (§5); that this is the geometry's horizon is a reading of his short answers, which did not say
   it. How the wrap as the discrete meeting the continuous stands to it is open.
