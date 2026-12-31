@@ -56,7 +56,8 @@ the record and not in force.
    connects the start and end of any play. The play is continuous, which means its start and end are unknowable (T43).
    The buttons are continuous, because they loop around into a continuous circle, and discrete in count; that is the
    interlock. The paint changes when the buttons are moved (T44). Each button's paint is locked to it, as an icon is to
-   its button on draw's toolbars (T45).
+   its button on draw's toolbars (T45). Each part of the continuous paint is given a button, but not literally, because
+   K is discrete (T46).
 
 ## 2. Tom's words
 
@@ -152,6 +153,9 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
 - **T45.** "the paint does not move with the buttons, it l is locked in place.   see the button array in the toolbars"
   (of `fisheye-dial.html`, whose paint then held still under the buttons). Asked whether each button's paint should
   travel with the button, as draw's icons do: "yes".
+- **T46.** "that's literally what is going on, your giving a button to each part of the continuous paint, but you can't
+  literally do that because k is discrete,." (Of `fisheye-dial.html` with each button carrying its own paint.) Of item
+  9's sentence and Claude's reading, offered by Claude: "yes".
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
@@ -270,6 +274,12 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   being the buttons'. Claude reads T45's "does not move with the buttons" as of the places, the paint being locked to
   the button and not to the screen; Tom's "yes" was to that. Claude's earlier line here, that the page's buttons are the
   play, is withdrawn: they are the stage's.
+- **Not literally** (item 9, T46). A button holds a stretch of the paint, not a part of it: the paint has no count and
+  the buttons are K. How long a stretch is is set by K, not by anything in the paint. Within a button the paint is not
+  told apart: the page draws it across the button, but a read keeps only which of the K it is. A larger K makes the
+  stretches shorter and never one to a part, since the paint has no parts to count; so the interlock, continuous as a
+  loop and discrete in count, is never one to one with the paint. This may be what the error dial (T33) measures, how
+  much paint one button may hold; left open in §5.
 - **K from the toolbar, checked** (item 8, T41; `runs/fdk/`, FDK). The page's gap sum, the buttons taken as the Cauchy
   density, and its series π²S³/(12b²K²) − π²S/(3K²) agree; the series' second term is checked against the density to
   O(1/K⁴), and the page's sum stays within what the bar's two ends can hold. K for a given dial: 87, 171, 536 by the
@@ -327,7 +337,8 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - What the write writes in a gap, and whether "may write nonsense" (T37) means sometimes or always.
 - Whether T16's "gravity can say" meant "we can say" or gravity.
 - Whether §2's readings stand, among them T23's "a/b" as a pair.
-- What the error dial measures now that the write does not break down but has gaps (T33, T37).
+- What the error dial measures now that the write does not break down but has gaps (T33, T37), and whether it is how
+  much paint one button may hold (T46, §3 "Not literally").
 - Which measure the error dial takes: width in the slope, where b = 0 is narrowest, or width against where a place sits,
   where the median is (§3).
 - The kept rules in `docs/rules.md` conflict with the note: R1699 calls the thumb derivation's near and far fields "all
