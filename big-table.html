@@ -186,10 +186,9 @@ canvas { display: block; width: 100%; touch-action: none; }
     // the table under all the boxes in view, once, and each box takes its own piece of it
     var x0 = X[0].m, y0 = Y[0].m, uw = X.length * b, uh = Y.length * b, W = Math.ceil(uw * c.d), H = Math.ceil(uh * c.d); if (under.width !== W || under.height !== H) { under.width = W; under.height = H; }
     var o = under.getContext('2d'); o.setTransform(c.d, 0, 0, c.d, 0, 0); bed(o, x0 * p, y0 * p, BALL, uw, uh); balls(o, x0 * p, y0 * p, BALL, uw, uh);
+    var px = function (q) { return Math.round(q * c.d) / c.d; };
     g.save(); g.beginPath(); g.rect(left, top, w, h); g.clip();
-    X.forEach(function (i) { Y.forEach(function (j) { g.drawImage(under, (i.m - x0) * b * c.d, (j.m - y0) * b * c.d, b * c.d, b * c.d, left + i.x - b / 2, top + j.x - b / 2, b, b); }); });
-    g.lineWidth = 1; g.strokeStyle = 'rgba(255,255,255,.38)'; g.beginPath(); X.forEach(function (i) { Y.forEach(function (j) { g.rect(left + i.x - b / 2 + 0.5, top + j.x - b / 2 + 0.5, b - 1, b - 1); }); }); g.stroke();
-    X.forEach(function (i) { Y.forEach(function (j) { if (i.m === ax && j.m === ay) { g.strokeStyle = col.at; g.lineWidth = 3; g.strokeRect(left + i.x - b / 2 + 1.5, top + j.x - b / 2 + 1.5, b - 3, b - 3); } }); });
+    X.forEach(function (i) { Y.forEach(function (j) { g.drawImage(under, (i.m - x0) * b * c.d, (j.m - y0) * b * c.d, b * c.d, b * c.d, px(left + i.x - b / 2), px(top + j.x - b / 2), b, b); }); });   // no line round a box (Tom, the same day: "remove the colored border between the k slots."), and each on a whole pixel, so two that touch show no seam
     g.restore();
     g.save(); g.beginPath(); g.rect(left, 0, w, top); g.clip(); X.forEach(function (i) { chip(g, left + i.x, pad + b / 2, i.k, i.m === ax); }); g.restore();
     g.save(); g.beginPath(); g.rect(0, top, left, h); g.clip(); Y.forEach(function (j) { chip(g, pad + b / 2, top + j.x, j.k, j.m === ay); }); g.restore();
