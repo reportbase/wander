@@ -56,10 +56,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   "at a = b": a median can be defined only about what has a known start, end and size; the relation space's ends are s =
   0 and s = ∞ (S11's "the ends"), which the exchange s → 1/s swaps, and its one fixed point, s = 1, where a = b, is the
   middle between them in this sense: it is a median of every weight the exchange leaves unchanged, whatever that weight
-  (the median, if the weight has mass in every neighbourhood of s = 1, on both sides; Claude's mathematics) (S11: the
-  pair, the ends and the exchange need no premise); a median of the range itself, with no weight, is not defined in s;
-  in s the range has no finite size, so in what sense it has the size T100 asks is open, §4; known from outside, not to
-  the embedded read, T87, T89, T93; who knows it is open, §4.)
+  (the median, if the weight has mass in every neighbourhood of s = 1, which the exchange then puts on both sides;
+  Claude's mathematics) (S11: the pair, the ends and the exchange need no premise); a median of the range itself, with
+  no weight, is not defined in s; in s the range has no finite size, so in what sense it has the size T100 asks is open,
+  §4; known from outside, not to the embedded read, T87, T89, T93; who knows it is open, §4.)
 
 ## 2. What holds
 
@@ -91,11 +91,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space and
   that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of `fisheye-dial.html`, where
   at S = 896, w = 44 (the page's bar on its 1100-pixel test window; S depends on the window) the page's layout at K = 30
-  leaves about 226 pixels of gaps, by `runs/fdk/check.py`; F4's first-order formula gives 339.5, too high at small K);
-  this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells to
-  take is the dials question (T65's word; reading: the write takes it, from Claude's question in T65; one dial or both,
-  from `fisheye-dial.html`'s two dials), unique to each relation space and embedded read (T65; T42 for the ways of
-  laying cells). How distortion affects the embedded read and write is unique to each (T66).
+  leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s `page()` evaluated at K = 30 (the script does not print it);
+  F4's first-order formula gives 339.5, too high at small K); this demo could be used to derive K (T41; reading:
+  `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials question (T65's word; reading: the
+  write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to each
+  relation space and embedded read (T65; T42 for the ways of laying cells). How distortion affects the embedded read and
+  write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
