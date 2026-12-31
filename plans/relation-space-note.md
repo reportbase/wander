@@ -59,8 +59,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   that brings the Cauchy mechanism (T21).
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T16). The preferred position is the unique one
-  where a = b (T16); T15 has it when A = B is not assigned (§4). The write sets the median, and so defines the near
-  field and the far field for the read (T39).
+  where a = b (T16). The write sets the median, and so defines the near field and the far field for the read (T39).
 - **S8. K and the error dial.** With a median, K follows (T33). The fisheye distortion factors in somehow (T34). Where K
   is not laid seamlessly over the read's horizon (T35), the write has gaps, and maybe the write will write nonsense
   (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the
@@ -160,8 +159,8 @@ Illustration, not derived:
   meets it, or whether the two disagree.
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
-- Whether T15's "no preferred position" and T19's "no home, nexus or horizon", said of assigning A = B, still say
-  anything now that no assignment is needed (T30).
+- To rethink (T57): what T15 and T19 were after, now that A = B holds by definition (T30) and is never assigned. They
+  are no longer cited above.
 - T16's "gravity can say how compared to b with out division": whether it means "we can say how a compares to b".
 - T7's cases, A known and B not, and neither known, in which all one has is a and b.
 - What the read with A ≠ B is a read of, there being no relation space (S2).
@@ -305,3 +304,5 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
 - **T56.** "For the toolbar, the question is easthetic.   For other relation spaces, it may be functional." (Of the
   error dial, how much distortion the write allows.) Then, of D9's addition and the §4 question as Claude offered them:
   "Yes".
+- **T57.** "This is a problem. Remove it and let's rethink it." (Of T15 and T19, said of assigning A = B, with T30
+  needing no assignment.)
