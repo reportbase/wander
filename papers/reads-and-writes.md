@@ -45,24 +45,26 @@ given (a premise), and the places can be laid only once the reader's median is c
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here); before the median
 it is proportional in terms of home, after it logarithmic in terms of the horizon, and after the median the denominator
-and numerator switch places (Tom; reading: past the median the read counts in a/b, 1/s; what "logarithmic" measures is
-open, §8) (for even K, whether this is the places' split or the stage's is open, §8). Tom does not think the median is
-forced; it is needed for K (how this stands to Tom's later "median splits K", which replaces "K follows from the
-median", is open, §8), and a median is absolutely required somehow (reading: this median taken as the reader's; which
-Tom meant is open, §8). The embedded reader's median and the relation space's are different. Tom: a median can only be
-defined about something you know about, its start, its end, its size. The reader's median can be defined because the
-reader knows its own read (reading, which Tom approved; reading, from Tom's words that it has no idea where a = b is,
-and that it has no idea about the relation space: it does not know the relation space's start, end or size). The read's
-start and end are its own places counted (Tom, T103 in the note; reading, from the question he answered: its first and
-last, 1 to K), not the relation space's ends at s = 0 and ∞ where §3 lays the first and last place [F2, F3]; its median
-is then the middle of those places (reading; for even K an edge between two), and what a small or large median is in its
-own terms is, as a reading, how much of its K it lays near home, which, since the read's own coordinate has no γ, would
-need a scale outside the read (open, §8) (below, and Tom: the embedded read has no idea about the relation space, only
-its own K and how it laid it over the Cauchy density; it adds no questions about the relation space and is only
-concerned how to lay its K). The reader's median is relative to the location of the discrete thing, not to the relation
-space, and is created by the choice of a thumb: the thumb and the median are the same idea (reading: Tom's median here
-taken as the reader's, open, §8). (Reading: so the thing need not know where it is in the relation space to place it; it
-knows where it stands.) [S7, S16, D6, D14, §4]
+and numerator switch places; before the median it is a smooth proportional curve, after it a very steep logarithmic
+curve (Tom; reading: the curve of where the places' edges fall against their count 1 to K, §3; switching read as the
+exchange, s counted past the median as 1/s in the paper's coordinate; what the read itself counts there, and the word
+"logarithmic", are open, §8) (for even K, whether this is the places' split or the stage's is open, §8). Tom does not
+think the median is forced; it is needed for K (how this stands to Tom's later "median splits K", which replaces "K
+follows from the median", is open, §8), and a median is absolutely required somehow (reading: this median taken as the
+reader's; which Tom meant is open, §8). The embedded reader's median and the relation space's are different. Tom: a
+median can only be defined about something you know about, its start, its end, its size. The reader's median can be
+defined because the reader knows its own read (reading, which Tom approved; reading, from Tom's words that it has no
+idea where a = b is, and that it has no idea about the relation space: it does not know the relation space's start, end
+or size). The read's start and end are its own places counted (Tom, T103 in the note; reading, from the question he
+answered: its first and last, 1 to K), not the relation space's ends at s = 0 and ∞ where §3 lays the first and last
+place [F2, F3]; its median is then the middle of those places (reading; for even K an edge between two), and what a
+small or large median is in its own terms is, as a reading, how much of its K it lays near home, which, since the read's
+own coordinate has no γ, would need a scale outside the read (open, §8) (below, and Tom: the embedded read has no idea
+about the relation space, only its own K and how it laid it over the Cauchy density; it adds no questions about the
+relation space and is only concerned how to lay its K). The reader's median is relative to the location of the discrete
+thing, not to the relation space, and is created by the choice of a thumb: the thumb and the median are the same idea
+(reading: Tom's median here taken as the reader's, open, §8). (Reading: so the thing need not know where it is in the
+relation space to place it; it knows where it stands.) [S7, S16, D6, D14, §4]
 
 **The relation space's median.** It is a different median. Where it is (reading, which Tom approved as "at a = b", known
 from outside; not known to the embedded read, from Tom's words that it has no idea where a = b is): the relation space's
@@ -87,12 +89,13 @@ where the read is embedded (reading: Tom's "we're" as "where"), the density is a
 own coordinate, the stage's tangent x about the focus, §3; in s the law is largest at s = 0, the seam; home taken as the
 focus), so putting most of the K capacity near where the embedded read is located is zooming the near field. Tom says a
 smaller median gives more of the read capacity to the near field and serves as a zoom (Tom's word; an earlier word of
-his moved it to the open list, and his later words bring it back); whether a smaller median puts more of its places
-close depends on where "close" is counted from, and §3 (the places) works this out; which "close" is, is open (§8) [F2,
-§4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom approved this reading. Reading: the
-near field is a region of fixed size about the discrete thing, its immediate environment, and the far field the rest;
-where it sits is open, §8.) How the median is chosen is otherwise unknown, and open (§8; reading: Tom's "dynamic
-choice", said of how capacity is laid between the near and far fields, taken for the median). [D6, D7, S7, S13, §4]
+his, after the zoom was first said, moved it to the open list, and his later words bring it back); whether a smaller
+median puts more of its places close depends on where "close" is counted from, and §3 (the places) works this out; which
+"close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom
+approved this reading. Reading: the near field is a region of fixed size about the discrete thing, its immediate
+environment, and the far field the rest; where it sits is open, §8.) How the median is chosen is otherwise unknown, and
+open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the near and far fields, taken for the
+median). [D6, D7, S7, S13, §4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -140,10 +143,14 @@ K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median, the count 
 proportion to the median, is the same whatever γ is; in a band of fixed half-width d about it (d < γ) it is about
 K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)] places, which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6,
 for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest toward s = ∞;
-its width over s is least at the median, π/K. On the two halves (Claude's mathematics, at K = 16, thumb 1): before the
-median the places are near even in s from home (0.098 to 0.179 wide); after it, counted in 1/s, near even from the
-horizon (0.179 to 0.098), the mirror of the half before; in s, past the median, each edge is near a fixed multiple of
-the last only near the median (1.22, 1.23, 1.25, 1.29), then not (1.37, 1.53, 2.02). [F2]
+its width over s is least at the median, π/K. On the two halves (Claude's mathematics, at K = 16, thumb 1): the edges
+against their count are 0, 0.10, 0.20, 0.30, 0.41, 0.54, 0.67, 0.82, 1 before the median, a smooth rise near in
+proportion to the count (widths 0.098 to 0.179, a factor of 1.8), and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03, 10.2 after
+it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a fixed multiple of the last
+near the median (1.22 to 1.29), the logarithmic shape; toward s = ∞ the rise is faster, as 1 over the places left (1.37,
+1.53, 2.02). Counted in 1/s the half after is the mirror of the half before. The same curve, every other edge, runs in
+the read's own |x| from the focus (0, 0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03), the median at |x| = 1, so where Tom's home
+is for the two halves, s = 0 or the focus, the curve does not decide (open, §8). [F2, F3]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -181,19 +188,19 @@ observation of that relation space and that toolbar, T53); the demo could be use
 leaves at K = 30 is in the next paragraph. [D9, S8, F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
-w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width
-w from it (the focus place itself is then 2P·tan(π/2K), a little under w; flat buttons and places agree to first
-order). The place at x (x the tangent, pixels over P, §3) spans about w(1 + x²), so its gap is about w·x². Over a bar
-of length S centred on the focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G));
-in button widths, with n = S/w (the bar's length, not its count of buttons) and g = G/w, K ≈ π·√(n³/(12g)). Only
-equal flat cells have gaps: places even in angle, or of equal share, touch end to end. On the page
-`fisheye-dial.html`, at S = 896 and w = 44 (its bar on a 1100-pixel test window; S depends on the window), K is 87,
-171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a given G,
-by 0.5%, 2.2% and 3.1% (the 0.5% two larger errors cancelling: the formula 4% above the continuous form in K, the
-page 3.6%); in gaps at a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above
-at small K (29% at K = 40; 339.5 pixels against 226 at K = 30, the 226 from the script's page() evaluated at K = 30,
-which it does not print), so the excess is not steady in K. The 3.1% in K at G = 1 is mostly from the page's counting
-of whole and part buttons at the bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
+w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a
+width w from it (the focus place itself is then 2P·tan(π/2K), a little under w; flat buttons and places agree to
+first order). The place at x (x the tangent, pixels over P, §3) spans about w(1 + x²), so its gap is about w·x².
+Over a bar of length S centred on the focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈
+(π/w)·√(S³/(12G)); in button widths, with n = S/w (the bar's length, not its count of buttons) and g = G/w, K ≈
+π·√(n³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal share, touch end to end. On the
+page `fisheye-dial.html`, at S = 896 and w = 44 (its bar on a 1100-pixel test window; S depends on the window), K is
+87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a
+given G, by 0.5%, 2.2% and 3.1% (the 0.5% two larger errors cancelling: the formula 4% above the continuous form
+below in K, the page 3.6%); in gaps at a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at
+536, and far above at small K (29% at K = 40; 339.5 pixels against 226 at K = 30, the 226 from the script's page()
+evaluated at K = 30, which it does not print), so the excess is not steady in K. The 3.1% in K at G = 1 is mostly
+from the page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
 
 **The formula's own error.** A continuous form of the gaps is G = S − (2wK/π)·arctan X, with X = S·tan(π/K)/(2w)
 (`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1. In G at K = 87, 171 and 536 the formula is 9%,
@@ -225,25 +232,24 @@ part. [S10, F5]
 read), and t time; p does not depend on the read's focus F. Each read lays its K boxes about F: box j covers [F + j − ½,
 F + j + ½), at the turn jπ/K from the focus, for the K whole numbers j from −(K − 1)/2 to (K − 1)/2 for odd K, and from
 −K/2 + 1 to K/2 for even K. The boxes are one run of the line about F; for odd K it ends at F ± K/2, the seam (reading:
-the read's horizon, which the note leaves undefined, §8), a quarter turn of the stage (π/2 in φ) from the focus, and for
-even K the box at j = K/2 is centred on the seam. Which box is which from one read to the next is a labelling. What
-follows of the page is a report of `fisheye-dial.html`'s code, checked against it, not a derivation: on the page's
-labelling, button k lies on [m − ½, m + ½) with m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of
-F (a tie, when F is k + K/2 + nK, for any K, taken by the page's labelling to the side ahead of F; the page's position
-rule takes the same tie behind, at the quarter turn, where it draws no button, so a tied box is not shown); for odd K,
-and for even K with F − round(F) ≥ 0, the page's run is the read's moved back by F − round(F) (the page's centres
-round(F) + j, the read's F + j), and for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page
-the box at the other end, behind; and as F moves past k + K/2 + nK for any whole n, m steps by K and button k takes a
-new stretch. For even K the read's seam box, at the quarter turn, has no place on the tangent bar; the page's box for
-it, moved back by F − round(F), is at that turn only when F is whole, where the page draws K − 1 boxes, and otherwise
-lies far out on the bar, past the window. If successive reads' F go along the line without bound both ways, each at most
-K from the last, every point is held in turn by the read's K boxes, by at most one at a time (on the page, for even K,
-steps of K can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not a mark in
-the play. `fisheye-dial.html` draws this; that its run of boxes is the read's moved back by F − round(F), with the
-even-K seam box as stated, was checked numerically for K = 3 to 6; and in a browser: turning the bar by 3 buttons
-carries the stretches with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the
-paint can change and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5,
-F6]
+the read's horizon, which the note leaves undefined, §8), a quarter turn of the stage (π/2) from the focus, and for even
+K the box at j = K/2 is centred on the seam. Which box is which from one read to the next is a labelling. What follows
+of the page is a report of `fisheye-dial.html`'s code, checked against it, not a derivation: on the page's labelling,
+button k lies on [m − ½, m + ½) with m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie,
+when F is k + K/2 + nK, for any K, taken by the page's labelling to the side ahead of F; the page's position rule takes
+the same tie behind, at the quarter turn, where it draws no button, so a tied box is not shown); for odd K, and for even
+K with F − round(F) ≥ 0, the page's run is the read's moved back by F − round(F) (the page's centres round(F) + j, the
+read's F + j), and for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other
+end, behind; and as F moves past k + K/2 + nK for any whole n, m steps by K and button k takes a new stretch. For even K
+the read's seam box, at the quarter turn, has no place on the tangent bar; the page's box for it, moved back by F −
+round(F), is at that turn only when F is whole, where the page draws K − 1 boxes, and otherwise lies far out on the bar,
+past the window. If successive reads' F go along the line without bound both ways, each at most K from the last, every
+point is held in turn by the read's K boxes, by at most one at a time (on the page, for even K, steps of K can leave the
+undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not a mark in the play.
+`fisheye-dial.html` draws this; that its run of boxes is the read's moved back by F − round(F), with the even-K seam box
+as stated, was checked numerically for K = 3 to 6; and in a browser: turning the bar by 3 buttons carries the stretches
+with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the paint can change and the
+next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. On the
@@ -257,12 +263,12 @@ The Cauchy mechanism, which rests on the even turn (reading: at thumb 1, §1), c
 weight the exchange and the doubling leave unchanged (below). The relation space's own, needing no premise, is the pair,
 the ends and the exchange (wording Tom approved, taken from the archived paper's "What it rests on" with one word
 dropped at Tom's later word and a reading added). (Reading: the exchange s → 1/s, the doubling a ratio composed with
-itself, s ⊕ s = 2s/(1 − s²). The handover, s → ½(s − 1/s), is the doubling a quarter turn on, the stage's step of §3; it
-enters here because the cited proof of the weight's uniqueness is stated for it.) The doubling sends s > 1 below 0, so
-it needs the signed slope over the whole line, more than the quarter turn of §1, which Tom's approved words do not give
-(reading). There the even turn is uniform on the signed half turn, and the doubling D is θ → 2θ, taken a half turn round
-(mod π) [F7]; every equation below is mod π (F7 takes the doubling a half turn round, which is mod π). Among weights
-with a density, only the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv
+itself, s ⊕ s = 2s/(1 − s²). The handover, s → ½(s − 1/s), is the doubling a quarter turn on, §3's identity; it enters
+here because Proposition 5, cited below, carries the doubling's ergodicity over to it.) The doubling sends s > 1 below
+0, so it needs the signed slope over the whole line, more than the quarter turn of §1, which Tom's approved words do not
+give (reading). There the even turn is uniform on the signed half turn, and the doubling D is θ → 2θ, taken a half turn
+round (mod π) [F7]; every equation below is mod π (F7 takes the doubling a half turn round, which is mod π). Among
+weights with a density, only the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv
 1908.04006, Lemma 6, the doubling ergodic for the even turn, and Proposition 5, which carries that ergodicity over to
 the handover s → ½(s − 1/s), Newton's method on s² + 1; uniqueness from ergodicity is a standard step taken here). For
 the handover, an alternative to Proposition 5, Claude's step: carrying the doubling's uniqueness over by the conjugacy.
@@ -328,8 +334,11 @@ concerned how to lay its K) [§4, D6].
   the seam, and at the focus, s = 1, is half that; how this stands to where home is.
 - Claude's premises in §3: the even turn in s/γ, on which the thumb-γ law, the laying of places and the stage's match to
   them rest; the stage linear in θ; K taken the same across reads in §5. None is in Tom's words.
-- What Tom's "logarithmic in terms of the horizon" measures: counted in 1/s from the horizon the half after the median
-  is proportional, the mirror of the half before; in s it is near logarithmic only near the median (§3).
+- Tom's "logarithmic": past the median the edges' curve is near a fixed multiple per place only near the median, and
+  toward the horizon rises faster, as 1 over the places left (§3); whether the word stays with that caution. Where home
+  is for the two halves, s = 0 or the focus: the curve is the same in both (§3).
+- What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
+  that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point.
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
