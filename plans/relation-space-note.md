@@ -28,7 +28,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D8. K.** What follows from the median (T33). (Reading: Tom's "k" is K, the count of the read's places.)
 - **D9. The error dial.** The write's second dial (T33): how much distortion the write allows. The toolbar works fine
   with distortions; it is just not uniform (T55). On a toolbar of square buttons the distortion is the total space
-  between the buttons (T54).
+  between the buttons (T54). For the toolbar, how much distortion to allow is an aesthetic question; for other relation
+  spaces it may be functional (T56).
 - **D10. The stage.** What the toolbar lays out (T43). (Reading, from `fisheye-dial.html` and draw's toolbars: K places,
   place k at the turn kπ/K from the focus, laid on a line by its tangent.)
 - **D11. The play.** What is rotated through the stage (T43). **The paint** is continuous (T44).
@@ -153,6 +154,7 @@ Illustration, not derived:
 ## 4. Open
 
 - How the median is chosen (T50, T51: a dynamic choice, on factors known only to the discrete thing).
+- Which relation spaces' distortion is functional, and what it then costs (T56).
 - How the logarithmic falloff of impact (T51) stands to the stage's widths, 1 + s² (F3): places even in log s are not
   the stage's; whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read
   meets it, or whether the two disagree.
@@ -300,3 +302,6 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   `fisheye-dial.html` was built; recorded with it in `docs/files.md`, brought here with T55).
 - **T55.** "Remove break down.   The toolbar works fine with distortions.   It's just not uniform." (Asked whether the
   error dial is the gap the write allows, the total space between the buttons.)
+- **T56.** "For the toolbar, the question is easthetic.   For other relation spaces, it may be functional." (Of the
+  error dial, how much distortion the write allows.) Then, of D9's addition and the §4 question as Claude offered them:
+  "Yes".
