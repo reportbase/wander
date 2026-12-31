@@ -132,31 +132,31 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   (T87). a = b is very important, just not to the embedded read (T93). The read is all about its capacity; its median is
   for K: it splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity. On the page, the K the dial sets is the count of
-  buttons sharing its half turn, which is the array's n of F8, the read's K under T134 (reading); the count its bar
-  shows is engineering, S18; the note keeps the page's name.) Its median splits it (T93, replacing T33's "with a median,
-  k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye distortion
-  factors in somehow (T34). A K that collapses the fish eye distortion "to b below" is selected (T112; "be below",
-  T113); the K slots must be laid in such a way that distortion is below the tolerance (T113; reading: the tolerance as
-  the error dial; F4's gap is that of the toolbar's flat buttons, while the stage's places, even in angle, touch end to
-  end, F4, so what distortion T113 means for the read is answered in part by T122 and T123, below, and whether the gap
-  falls on the read's slots is open, §4; T115: "that is the continuous k slots", reading: "that" taken as the toolbar,
-  the side home to horizon being the other reading, §4; T116: the K slots are both discrete and continuous; with T117
-  the read's places are the toolbar's slots, so whether those places have F4's gaps, or touch end to end, is open, §4).
-  Distortion means the discrete and continuous have a gap (T122); a gap means that the discrete is not continuously
-  drawn (T123); a K is selected so that the total gap between the flat buttons and the curve stays below the tolerance
-  (T123, "yes" to Claude's question in those words; reading: F4's G, measured on one bar from its middle, is that gap on
-  the toolbar). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down" taken out by T37 and
-  T55), the write has gaps (Claude's joining of T35's condition to T37's words), and maybe the write will write nonsense
-  (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the
-  fisheye distortion is not noticeable (T36; an observation of that relation space and that toolbar implementation, T53;
-  reading: the 30 is of the toolbar T53 speaks of, not of `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar
-  on its 1100-pixel test window; S depends on the window) the page's layout at K = 30 leaves about 226 pixels of gaps,
-  by `runs/fdk/check.py`'s `page()` evaluated at K = 30 (the script does not print it); F4's first-order formula gives
-  339.5, too high at small K); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar).
-  Which way of laying cells to take is the dials question (T65's word; reading: the write takes it, from Claude's
-  question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to each relation space and embedded
-  read (T65; T42 for the ways of laying cells). How distortion affects the embedded read and write is unique to each
-  (T66).
+  buttons sharing its half turn, which is the array's n of F8, the read's K by Claude's reading of T134, open, §4; the
+  count its bar shows is engineering, S18; the note keeps the page's name.) Its median splits it (T93, replacing T33's
+  "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
+  distortion factors in somehow (T34). A K that collapses the fish eye distortion "to b below" is selected (T112; "be
+  below", T113); the K slots must be laid in such a way that distortion is below the tolerance (T113; reading: the
+  tolerance as the error dial; F4's gap is that of the toolbar's flat buttons, while the stage's places, even in angle,
+  touch end to end, F4, so what distortion T113 means for the read is answered in part by T122 and T123, below, and
+  whether the gap falls on the read's slots is open, §4; T115: "that is the continuous k slots", reading: "that" taken
+  as the toolbar, the side home to horizon being the other reading, §4; T116: the K slots are both discrete and
+  continuous; with T117 the read's places are the toolbar's slots, so whether those places have F4's gaps, or touch end
+  to end, is open, §4). Distortion means the discrete and continuous have a gap (T122); a gap means that the discrete is
+  not continuously drawn (T123); a K is selected so that the total gap between the flat buttons and the curve stays
+  below the tolerance (T123, "yes" to Claude's question in those words; reading: F4's G, measured on one bar from its
+  middle, is that gap on the toolbar). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
+  taken out by T37 and T55), the write has gaps (Claude's joining of T35's condition to T37's words), and maybe the
+  write will write nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the
+  toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space and
+  that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of `fisheye-dial.html`, where
+  at S = 896, w = 44 (the page's bar on its 1100-pixel test window; S depends on the window) the page's layout at K = 30
+  leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s `page()` evaluated at K = 30 (the script does not print it);
+  F4's first-order formula gives 339.5, too high at small K); this demo could be used to derive K (T41; reading:
+  `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials question (T65's word; reading: the
+  write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to each
+  relation space and embedded read (T65; T42 for the ways of laying cells). How distortion affects the embedded read and
+  write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -228,9 +228,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   two-part question, taken here, a reading, as taking back T130's "the toolbars viewport is it's horizon"); its width,
   and the count of buttons it shows, are engineering (T134, "engineering," to a two-part question; reading: that the
   horizon is π/2 in the geometry, the question's other part, is not said); the count of buttons visible in the viewport,
-  n the whole array (T131, "yes" to Claude's question in those words, which called it the read's K), is that count, so
-  under T134 it is not the read's K (reading: the read's K is the count over the half turn, n, which spans horizon to
-  horizon as T130 says, §4).
+  n the whole array (T131, "yes" to Claude's question in those words, which called it the read's K), is that count. T134
+  makes that count engineering; whether it is still the read's K, or the read's K is the count over the half turn, n, is
+  open, §4 (Claude's reading: the latter; T130's horizon to horizon was said with the viewport as the horizon, so it
+  does not settle this).
 - **S19. What the engineering reveals.** The engineering is to be separated from the underlying geometry (T132), and the
   question to ask is what geometry is revealed by the engineering (T135).
 
@@ -410,29 +411,30 @@ what the geometry is.
   button whose place lies past the bar's ends; so the bar shows a window of the n. The viewport, the bar's two ends,
   has an arbitrary width and no horizon (T133): with no inset it ends at the turn arctan(W/2P) each way from the
   middle, W the bar's width (with an inset the two ends are uneven, and a button partly shown is shown), so it shows
-  about K = (2n/π)·arctan(W/2P) of the n buttons by their centres, T131's count, engineering (S18, T134; counting
-  buttons partly shown, 17 at n = 40, f = 0; for large n, P ≈ pitch·n/π and the count tends to W/pitch, 18.7 here, the
-  code's comment's "whatever n" holding only in that limit; n = 40, pitch 48 px, W = 896 px: P ≈ 610 px, about 36° each
-  way, K ≈ 16); the wrap, at π/2, lies past the viewport, which as a finite bar never reaches it. A press reads the
-  button under the finger back by one arctangent, i₀ = f + (n/π)·arctan(d/P), d the press's place from the bar's middle
-  (in the code, the pointer's window x, `clientX`, less the middle, which is measured from the strip's left edge, so d
-  is the place from the middle when the strip starts at the window's left edge); a drag sets f = i₀ − (n/π)·arctan(d/P)
-  at the finger's d, so that button stays under the finger and the ring turns under it; a throw turns on and slows. The
-  centres stand P·σ from the middle, so the spacing of the flat buttons grows as 1 + σ² out from the focus (n = 40,
-  pitch 48 px: 48.0, 48.6, 49.8, 51.7, 54.5, 58.1 px), F4's gap between the flat buttons and the curve. In F3's terms
-  (its premise, the stage linear in θ), σ = ½(s − 1/s): the focus, σ = 0, is s = 1, the law's median, inside the focus
-  button when f is whole (at f = k + ½ between two buttons: in draw in the gap between them, about 16 px (15.9 at n =
-  40 for the widest buttons, more for narrower ones), on `fisheye-dial.html` on their shared edge), with the buttons
-  split about it as F3 says; σ = ±1, P pixels out, is s = √2 ± 1, and when n is a multiple of 4 and f is whole it is
-  the button n/4 from the focus and F2's edges j = 3n/4 and n/4 in F2's count over the half turn; and F3's seam, s = 0
-  or ∞, is σ → ∓∞, the two ends of the code's half turn, which meet at the wrap. No control moves P or the point σ = 0:
-  turning the ring changes f, which buttons stand at the bar's middle, and P changes only with n and the widest button.
-  (Readings: home at the start of the pan, D6 and T119, is the button pressed, held under the finger, while the bar
-  stays laid about its middle; F6's seam is this wrap; T129 read as: where the note and the toolbars differ on what the
-  toolbars do, the toolbars are correct.) Checked by running draw's slope code: the slopes equal tan((k − f)π/n) at n =
-  12 with f = 0 and 0.3, and at n = 13 with f = 0 and 0.3, but for a button at the horizon; and against
-  `fisheye-dial.html`, whose `slope` computes the same tangents directly and `chipsAt` reads a press back by the same
-  arctangent, with the pitch the button itself (no 16 px), and a bar across and a bar down, each with its own K.
+  about (2n/π)·arctan(W/2P) of the n buttons, T131's count, engineering (S18, T134; at n = 40, f = 0 this gives 16.1,
+  and the buttons whose centres lie inside are 17, k = −8 to 8, the 8th at 36° inside 36.3°, none more partly shown;
+  for large n, P ≈ pitch·n/π and the count tends to W/pitch, 18.7 here, the code's comment's "whatever n" holding only
+  in that limit; n = 40, pitch 48 px, W = 896 px: P ≈ 610 px, about 36° each way); the wrap, at π/2, lies past the
+  viewport, which as a finite bar never reaches it. A press reads the button under the finger back by one arctangent,
+  i₀ = f + (n/π)·arctan(d/P), d the press's place from the bar's middle (in the code, the pointer's window x,
+  `clientX`, less the middle, which is measured from the strip's left edge, so d is the place from the middle when the
+  strip starts at the window's left edge); a drag sets f = i₀ − (n/π)·arctan(d/P) at the finger's d, so that button
+  stays under the finger and the ring turns under it; a throw turns on and slows. The centres stand P·σ from the
+  middle, so the spacing of the flat buttons grows as 1 + σ² out from the focus (n = 40, pitch 48 px: 48.0, 48.6, 49.8,
+  51.7, 54.5, 58.1 px), F4's gap between the flat buttons and the curve. In F3's terms (its premise, the stage linear
+  in θ), σ = ½(s − 1/s): the focus, σ = 0, is s = 1, the law's median, inside the focus button when f is whole (at f =
+  k + ½ between two buttons: in draw in the gap between them, about 16 px (15.9 at n = 40 for the widest buttons, more
+  for narrower ones), on `fisheye-dial.html` on their shared edge), with the buttons split about it as F3 says; σ = ±1,
+  P pixels out, is s = √2 ± 1, and when n is a multiple of 4 and f is whole it is the button n/4 from the focus and
+  F2's edges j = 3n/4 and n/4 in F2's count over the half turn; and F3's seam, s = 0 or ∞, is σ → ∓∞, the two ends of
+  the code's half turn, which meet at the wrap. No control moves P or the point σ = 0: turning the ring changes f,
+  which buttons stand at the bar's middle, and P changes only with n and the widest button. (Readings: home at the
+  start of the pan, D6 and T119, is the button pressed, held under the finger, while the bar stays laid about its
+  middle; F6's seam is this wrap; T129 read as: where the note and the toolbars differ on what the toolbars do, the
+  toolbars are correct.) Checked by running draw's slope code: the slopes equal tan((k − f)π/n) at n = 12 with f = 0
+  and 0.3, and at n = 13 with f = 0 and 0.3, but for a button at the horizon; and against `fisheye-dial.html`, whose
+  `slope` computes the same tangents directly and `chipsAt` reads a press back by the same arctangent, with the pitch
+  the button itself (no 16 px), and a bar across and a bar down, each with its own K.
 - **F9. The geometry the toolbar reveals** (S19, F8; D5, F1, F2, F3, F4, F6; Claude's answer to T135's question, a
   reading, open to Tom). Set aside what F8 shows to be engineering: the even row when the buttons fit, the pitch and its
   16 px, the inset, the viewport's arbitrary width and the count it shows (T133, T134), buttons partly shown, floating
@@ -440,7 +442,8 @@ what the geometry is.
   turn: button k at the turn (k − f)π/n, its place σ = tan((k − f)π/n). Equal shares of a turn carried by the tangent
   are the places of the Cauchy: per unit σ there are (n/π)/(1 + σ²) buttons, so the buttons are the n places of equal
   share of a Cauchy in σ, its median at the focus, σ = 0, its quartiles at σ = ±1 (under F3's premise s = √2 ± 1, and
-  when n is a multiple of 4 and f is whole F2's edges n/4 and 3n/4); the toolbar is a Cauchy read (D5). (2) One tangent
+  when n is a multiple of 4 and f is whole F2's edges n/4 and 3n/4); the toolbar lays the places a Cauchy read lays (D5
+  says a read is Cauchy; that the toolbar is a read is not said, and in T120 the reader is the finger). (2) One tangent
   makes all the places: from t = tan(π/n), each next place by tangent addition, so the places are the orbit of one turn
   of a cyclic group of order n acting on σ, and no angle is computed beyond t and the nearest button's own tangent σ₀
   (F8). (3) The spacing grows as 1 + σ², the tangent's derivative: the places are even in the turn and widen in σ (F2's
@@ -449,8 +452,8 @@ what the geometry is.
   half turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon a
   reading of T133 and T134), where the numbering mod n meets itself, the wrap; σ with that point is a circle (the
   projective line), which is F6's seam and F3's s = 0 or ∞. (6) P is the Cauchy's scale: P out is σ = ±1, the place n/4
-  from the focus when n is a multiple of 4. What the engineering does not reveal: where home is, other than the focus
-  (D6, §4), and the median the write sets (T39), since no control moves σ = 0 (F8).
+  from the focus when n is a multiple of 4 and f is whole. What the engineering does not reveal: where home is, other
+  than the focus (D6, §4), and the median the write sets (T39), since no control moves σ = 0 (F8).
 
 ## 4. Open
 
@@ -542,11 +545,11 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
 - Which of F8 is geometry and which engineering (T132): answered in part by T133 to T135: the viewport's width and the
   count it shows are engineering, and the question is what geometry the engineering reveals (S19). F9 gives Claude's
   answer, a reading, open to Tom; that the wrap's place, π/2 from the focus, is geometry rests on it.
-- Which count is K: answered by T134, read (a reading of a one-word answer to a two-part question): the count of buttons
-  the viewport shows (T131) is engineering; the geometry's count is that over the half turn, which D10, D12, F3, F5, F6
-  and S10's "same K slots" (T117) use, on the toolbar the array's n (reading: T117's reused slots are these, and T112,
-  T113 and T123 select this K, through F4 the page's count). F4 also writes n = S/w for the bar's length in widths, not
-  F8's n.
+- Which count is K: open, asked of Tom. T131 made the read's K the count the viewport shows; T134 makes that count
+  engineering, which need not stop it being the read's K. Claude's reading takes the read's K as the geometry's count,
+  that over the half turn, which D10, D12, F3, F5, F6 and S10's "same K slots" (T117) use, on the toolbar the array's n
+  (reading: T117's reused slots are these, and T112, T113 and T123 select this K, through F4 the page's count). F4 also
+  writes n = S/w for the bar's length in widths, not F8's n.
 - How the wrap stands to the horizon: answered in part by T133: the viewport has no horizon; the code's horizon is at
   π/2, where the wrap is (F8, F9); that this is the geometry's horizon is a reading of T133 and T134, which did not say
   it. How the wrap read as the discrete meeting the continuous (T115) stands to it is open.
