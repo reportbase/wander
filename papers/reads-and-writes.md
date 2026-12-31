@@ -75,19 +75,19 @@ size. It has an additional constraint: over what period it is calculated. The me
 very useful if it can be generated, but not part of the embedded read's vocabulary (reading: Tom's "embedded reads"
 taken as the embedded read's). [S16]
 
-**Who sets it.** The write sets the median, and so defines the near field and the far field for the read. The embedded
-reader chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it,
-a large median on things far from it. The K capacity sits on top of the Cauchy density; at home, where the read is
-embedded (reading: Tom's "we're" as "where"), the density is at its maximum (reading: in the read's own coordinate, the
-stage's tangent x about the focus, §3; in s the law is largest at s = 0, the seam; home taken as the focus), so putting
-most of the K capacity near where the embedded read is located is zooming the near field. Tom says a smaller median
-gives more of the read capacity to the near field and serves as a zoom (Tom's word); whether a smaller median puts more
-of its places close depends on where "close" is counted from, and §3 (the places) works this out; which "close" is, is
-open (§8) [F2, §4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom approved this
-reading. Reading: the near field is a region of fixed size about the discrete thing, its immediate environment, and the
-far field the rest; where it sits is open, §8.) How the median is chosen is otherwise unknown, and open (§8; reading:
-Tom's "dynamic choice", said of how capacity is laid between the near and far fields, taken for the median). [D6, D7,
-S7, S13, §4]
+**Who sets it.** The write sets the median (reading: Tom's median here, said before the two were told apart, taken as
+the reader's, open, §8), and so defines the near field and the far field for the read. The embedded reader chooses a
+median that reflects its situation: a small median focuses its discrete capacity on things close to it, a large median
+on things far from it. The K capacity sits on top of the Cauchy density; at home, where the read is embedded (reading:
+Tom's "we're" as "where"), the density is at its maximum (reading: in the read's own coordinate, the stage's tangent x
+about the focus, §3; in s the law is largest at s = 0, the seam; home taken as the focus), so putting most of the K
+capacity near where the embedded read is located is zooming the near field. Tom says a smaller median gives more of the
+read capacity to the near field and serves as a zoom (Tom's word); whether a smaller median puts more of its places
+close depends on where "close" is counted from, and §3 (the places) works this out; which "close" is, is open (§8) [F2,
+§4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom approved this reading. Reading: the
+near field is a region of fixed size about the discrete thing, its immediate environment, and the far field the rest;
+where it sits is open, §8.) How the median is chosen is otherwise unknown, and open (§8; reading: Tom's "dynamic
+choice", said of how capacity is laid between the near and far fields, taken for the median). [D6, D7, S7, S13, §4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -132,8 +132,8 @@ odd K the median falls inside the middle place, with (K − 1)/2 wholly on each 
 K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median, the count between s/γ = 1/c and s/γ = c, a band in
 proportion to the median, is the same whatever γ is; in a band of fixed half-width d about it (d < γ) it is about
 K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)] places, which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6,
-for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest toward the
-horizon; its width over s is least at the median, π/K. [F2]
+for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest toward s = ∞;
+its width over s is least at the median, π/K. [F2]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -250,18 +250,19 @@ dropped at Tom's later word and a reading added). (Reading: the exchange s → 1
 itself, s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs the signed slope over the whole line, more
 than the quarter turn of §1, which Tom's approved words do not give (reading). There the even turn is uniform on the
 signed half turn (θ from −π/2 to π/2), and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every
-equation below is mod π. Among weights with a density, only the even turn is unchanged by the doubling (classical: Chin,
-Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for the even turn, and Proposition 5, which
-carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on s² + 1; uniqueness from ergodicity is a
-standard step taken here). That the doubling alone suffices, the handover following by the conjugacy, is Claude's step.
-The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn and takes weights
-with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is
-uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is the one weight named above. With
-the exchange the density is not needed (Claude's derivation, checked by hand): a weight unchanged by the doubling D and
-the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by
-N∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the
-grid one level down, of half its length, a quarter turn apart, which that shift exchanges, so each holds half its
-weight: every such interval holds its share, and the weight is the even turn, with or without a density. [S11, F7]
+equation below is mod π (the note's F7 works mod π). Among weights with a density, only the even turn is unchanged by
+the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for the even
+turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on s² + 1;
+uniqueness from ergodicity is a standard step taken here). Carrying that uniqueness over to the handover by the
+conjugacy is Claude's step. The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the
+even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so
+uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is the one
+weight named above. With the exchange the density is not needed (Claude's derivation, checked by hand): a weight
+unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being
+unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the
+half turn (mod π) to two of the grid one level down, of half its length, a quarter turn apart, which that shift
+exchanges, so each holds half its weight: every such interval holds its share, and the weight is the even turn, with or
+without a density. [S11, F7]
 
 ## 7. Embedding and members
 
@@ -274,8 +275,8 @@ is a read's, and not three members' at once", checked by `runs/k-for-three/check
 ## 8. Where it stops
 
 Open, as the note lists them [§4]. Items that ask what the relation space is, or who knows its start, end or size, are
-questions about the relation space, not ones the embedded read adds (reading: Tom says it adds none), and is only
-concerned how to lay its K [D6].
+questions about the relation space, not ones the embedded read adds (reading: Tom says it adds none; it is only
+concerned how to lay its K) [§4, D6].
 
 - Whether Tom's "equal to each other by definition" and "of equal size by definition" stand (§9).
 - For even K, whether the read's split at the median is the places' (K/2 each side, the median on an edge) or the
@@ -309,14 +310,16 @@ concerned how to lay its K [D6].
   what is small or large is how much of the K capacity is put near home, where the density is at its maximum in the
   read's own coordinate (§2). Open: in that coordinate the density has no γ, so a small or large median needs a scale
   outside the read; whether it is the scale between the read's places and the paint (on the toolbar P), Claude's
-  reading.
+  reading. With it: if the reader's median is the middle of its places, fixed by K, what the write sets, what is not
+  forced and what the reader chooses; Claude's reading: how the places lie on the paint about home, not which place is
+  the middle.
 - The density's maximum at home holds in the read's own coordinate, x about the focus; in s the law is largest at s = 0,
   the seam, and at the focus, s = 1, is half that; how this stands to where home is.
 - How the law's median stands to the relation space's, beyond falling at one point.
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
-  the relation space's is at a = b, which the read does not know. Also open: which of the two Tom's early words on the
-  median needed for his "k" (reading: k as K) meant, asked of the inside read's point where a = b.
+  the relation space's is at a = b, which the read does not know. Also open: which of the two medians Tom meant when he
+  said the median is needed for k (reading: k as K), asked about the inside read's point where a = b.
 - How a read whose own median is laid where it is stands to a weight left unchanged only at thumb 1, whose median falls
   where the relation space's is.
 - In what sense the law's medians, over s ≥ 0, a range of no finite size, are medians in the sense that needs a known

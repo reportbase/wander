@@ -26,19 +26,20 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   always embedded, and only something embedded can write (T70). (T38 had the outside as the write; T70 replaces that.)
 - **D6. The reader's median.** The embedded reader's median, not the relation space's (D14; T99). (Reading, T100,
   approved in T101: it can be defined because the reader knows its own read; it does not know the relation space's
-  start, end or size (T105; T87, T89); its start and end are its own places counted, its first and last, 1 to K, T103;
-  T87 and T89 say it does not know where a = b is or what a and b are.) Relative to the location of the discrete thing,
-  not the relation space (T61; T60 said relative to the read; reading: T61's and T39's median, said before T99, taken as
-  the reader's, §4), created by the choice of a thumb; the thumb and the median are the same idea (T32; reading: T32's
-  median taken as the reader's, which T99 leaves open, §4); the write sets it (T39). (Reading: so the thing need not
-  know where it is in the relation space (T59) to place it; it knows where it stands, T89. Notation: γ, the way (1, γ),
-  where this median would fall in the note's coordinates, a description from outside, T101's approved reading. The
-  embedded read has no idea about the relation space, only its own K and how it laid it over the Cauchy density; it adds
-  no questions about the relation space and is only concerned how to lay its K (T105). Reading, from T104 and T105: to
-  the read, γ is not a place in the relation space; in the read's own coordinate, the stage's x about home (F3), the
-  density (K/π)/(1 + x²) has no γ in it, so what γ is to the read is open, §4 (Claude's reading, asked of Tom: the scale
-  between the read's places and the paint, on the toolbar P). Its median is the middle of its places counted 1 to K,
-  T103 with T52's half before and half after, for even K an edge between two places, F2, which split being open, §4.)
+  start, end or size (T105: no idea about the relation space; T87, T89; "start, end or size" is S16's vocabulary,
+  applied as a reading); its start and end are its own places counted, its first and last, 1 to K, T103; T87 and T89 say
+  it does not know where a = b is or what a and b are.) Relative to the location of the discrete thing, not the relation
+  space (T61; T60 said relative to the read; reading: T61's and T39's median, said before T99, taken as the reader's,
+  §4), created by the choice of a thumb; the thumb and the median are the same idea (T32; reading: T32's median taken as
+  the reader's, which T99 leaves open, §4); the write sets it (T39). (Reading: so the thing need not know where it is in
+  the relation space (T59) to place it; it knows where it stands, T89. Notation: γ, the way (1, γ), where this median
+  would fall in the note's coordinates, a description from outside, T101's approved reading. The embedded read has no
+  idea about the relation space, only its own K and how it laid it over the Cauchy density; it adds no questions about
+  the relation space and is only concerned how to lay its K (T105). Reading, from T105: the read has no γ in its own
+  terms; in the read's own coordinate, the stage's x about home (F3), the density (K/π)/(1 + x²) has no γ in it, so what
+  γ is to the read is open, §4 (Claude's reading, asked of Tom: the scale between the read's places and the paint, on
+  the toolbar P). Its median is the middle of its places counted 1 to K, T103 with T52's half before and half after, for
+  even K an edge between two places, F2, which split being open, §4.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -311,7 +312,9 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   what is small or large is how much of the K capacity is put near home, where the density is at its maximum in the
   read's own coordinate (S13). Open: in that coordinate the density has no γ, so a small or large median needs a scale
   outside the read; whether it is the scale between the read's places and the paint (on the toolbar P), Claude's
-  reading, asked of Tom.
+  reading, asked of Tom. With it: if the reader's median is the middle of its places, fixed by K, what the write sets
+  (T39), what is not forced (T32) and what the reader chooses (T90); Claude's reading, asked of Tom: how the places lie
+  on the paint about home, not which place is the middle.
 - T104's maximum at home holds in the read's own coordinate, x about the focus (F3); in s, F1's law is largest at s = 0,
   the seam, and at the focus, s = 1, is half that; how this stands to where home is (undefined, above).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
