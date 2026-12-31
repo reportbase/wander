@@ -241,8 +241,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   the horizon, so it does not settle this).
 - **S19. What the engineering reveals.** The engineering is to be separated from the underlying geometry (T132), and the
   question to ask is what geometry is revealed by the engineering (T135). The classical does not ask about K (T139, said
-  to Claude's calling the geometry the toolbar reveals classical, T138); the fact that K is both discrete and continuous
-  is the insight (T140).
+  after Claude's answer to T138, which called the geometry the toolbar reveals classical); the fact that K is both
+  discrete and continuous is the insight (T140).
 
 ## 3. What follows
 
@@ -418,7 +418,7 @@ mathematics inside its items is derived.
   it is at the turn π/2 from the focus, where the code's half turn ends and its two far ends meet (the code's comment
   calls it "the horizon": the steps stop "at the horizon (the denominator at or below 0)", and a button not reached is
   "round the back of the turn"; the viewport has no horizon, T133): for even n with whole f the button n/2 ahead of the
-  focus is the one n/2 behind and stands there; otherwise the wrap falls between two buttons unless f puts one there. A
+  focus is the one n/2 behind and falls there; otherwise the wrap falls between two buttons unless f puts one there. A
   button at the horizon gets in floating point a slope of order 10¹⁵ (n = 12, f = 0), none (n = 40, f = 0, the rounded
   denominator at or below 0) or a large positive one where the tie stands a quarter turn ahead (n = 13, f = 0.5, button
   7, which `fisheye-dial.html`'s `slope` labels behind); either way its place is off the bar and it is not drawn, as for
@@ -481,15 +481,17 @@ mathematics inside its items is derived.
   engineering does not reveal: whether the button pressed, held under the finger (F8), is the read's home (D6, §4), and
   the median the write sets (T39), since no control moves σ = 0 (F8). (7) K, discrete and continuous (T140, laid out
   under T141; the sorting Claude's, the mathematics derived): the density's shape, its median, quartiles and scale in
-  (1) to (6) are the classical Cauchy's, which asks no count (T139), and the count n and the group of order n in them
-  are what (7) assigns to K; that the count n in them is what the toolbar adds, the read's K on §4's reading, is
-  Claude's reading, put to Tom as a question that T140 answered with the insight, not a yes. K is discrete: n places, a
-  count; the turn in steps of π/n, n of which close the cyclic group of (2); the numbering mod n, the wrap of (5); and
-  flat buttons that leave gaps on the curve, the tolerance selecting the count (S8, F4). K is continuous: the places of
-  equal share touch end to end, covering the line closed by (5)'s point with no gap and no overlap (F2, F4); the focus f
-  takes every value on the circle of length n (the code reduces f mod n; F5's F, on the page, runs on the unbounded
-  line, which the circle is taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction (F8);
-  and the turn itself is continuous in f (the controls that move it, the drag and the wheel, are engineering, F8).
+  (1) to (6) are the classical Cauchy's (that the classical asks no count is T139, Tom's framing, not a fact of the
+  mathematics: n places of equal share and the group of order n acting on slopes are classical objects too), and the
+  count n and the group of order n in them are what (7) assigns to K; that the count n in them is what the toolbar adds,
+  the read's K on §4's reading, is Claude's reading, put to Tom as a question that T140 answered with the insight, not a
+  yes. K is discrete: n places, a count; the turn in steps of π/n, n of which close the cyclic group of (2); the
+  numbering mod n, the wrap of (5); and flat buttons that leave gaps on the curve, the tolerance selecting the count
+  (S8, F4). K is continuous: the places of equal share touch end to end, covering the line closed by (5)'s point with no
+  gap and no overlap (F2, F4; that the point is the geometry's is (5)'s reading, open); the focus f takes every value on
+  the circle of length n (the code reduces f mod n; F5's F, on the page, runs on the unbounded line, which the circle is
+  taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction (F8); and the turn itself is
+  continuous in f (the controls that move it, the drag and the wheel, are engineering, F8).
 
 ## 4. Open
 
