@@ -127,11 +127,12 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 
 - **F1. The Cauchy** (S11, D5, D6). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
   turn of S11; uniform in a would give another law, and uniform in s on s ≥ 0 none, since it cannot be normalized. F3
-  rests on the same premise; the thumb-γ law below, and F2 with it, rest on D5 and D6, an even turn in s/γ. Then s = b/a
-  has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ (D5, the
-  read is Cauchy, with D6, its median at the thumb) the density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing
-  the thumb is choosing the median (D6, taken as given, not derived here).  Swapping a and b takes thumb γ to 1/γ; it
-  fixes the median only at γ = 1.
+  rests on the same premise; the thumb-γ law below, and F2 with it, rest on a premise, Claude's: an even turn in s/γ (D5
+  and D6 alone, a Cauchy with its median at γ, do not fix it, since a Cauchy with a location off 0 cut to s ≥ 0 can have
+  its median there too). Then s = b/a has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b
+  (classical). With the thumb γ (that premise, with D5, the read is Cauchy, and D6, its median at the thumb) the density
+  is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6, taken as given, not
+  derived here).  Swapping a and b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
 - **F2. The places need the median** (S7, S8, D8, F1; D5 and D6 through F1). K is given (a premise) and the median
   splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
   finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once
@@ -147,13 +148,13 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
   tan θ); checked numerically). So, with the thumb at 1, the stage's places, each π/K of turn and centred on its turn
-  (D10), hold equal shares of F2's law, as any K places of equal turn do and its focus tan φ = 0 is s = 1 in the
-  relation space's coordinates, which the read does not know (T87, T89); for even K the stage's turns kπ/K are F2's
-  edges, all but the seam's turn (k = K/2, s = 0 or ∞, the range's end), for odd K their middles in angle (each place's
-  median), not in slope. On the page each button is centred on its turn, so for odd K the buttons are F2's places, and
-  for even K they stand half a place off them, the median inside the focus button and not on an edge; with the thumb γ,
-  s/γ stands for s. Per unit of the tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy
-  density, K times.
+  (D10; the centring is `fisheye-dial.html`'s, a reading), hold equal shares of F2's law, as any K places of equal turn
+  do, and its focus tan φ = 0 is s = 1 in the relation space's coordinates, which the read does not know (T87, T89); for
+  even K the stage's turns kπ/K are F2's edges, all but the seam's turn (k = K/2, s = 0 or ∞, the range's end), for odd
+  K their middles in angle (each place's median), not in slope. On the page each button is centred on its turn, so for
+  odd K the buttons are F2's places, and for even K they stand half a place off them, the median inside the focus button
+  and not on an edge; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by P) there are
+  (K/π)/(1 + x²) places: the Cauchy density, K times.
 - **F4. The toolbar's gaps** (S8, D9, D10, F3). Buttons of one flat width w meet about the focus, the focus button
   centred on it, P = w/tan(π/K): the focus's neighbours a width w from it, as the page sets P (the focus place itself is
   then 2P·tan(π/2K), a little under w; flat buttons and places agree to first order). The place at x spans about w(1 +
