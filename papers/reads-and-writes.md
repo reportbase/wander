@@ -50,10 +50,10 @@ details are probably very different between different relation spaces, and the t
 such case. The geometry is universal: where the wrap falls is not a detail of each relation space (T127; the wrap is
 read as the seam, and where it falls answered by the toolbars, in §5). Tom's words here and below (finger, paint, zoom,
 bucket, fish eye, gift of geometry, stage, play, toolbar, boxes) are his vocabulary, quoted, and the paper claims no
-picture by them. The read's K spans horizon to horizon, as the toolbar's buttons do ("it seems so"); the toolbar's
-viewport is its horizon; the read's K is the number of buttons visible in the viewport, n the whole array (Tom, T130,
-T131; §5). The vocabulary rule is the note's head and T25; where the paper uses "paint" in its own voice it is p(u, t)
-of §5. [D6, S10, S18, §4]
+picture by them. The read's K spans horizon to horizon, as the toolbar's buttons do ("it seems so"; against the one line
+from home below, open, §8); the toolbar's viewport is its horizon; the read's K is the number of buttons visible in the
+viewport, n the whole array (Tom, T130, T131; §5). The vocabulary rule is the note's head and T25; where the paper uses
+"paint" in its own voice it is p(u, t) of §5. [D6, S10, S18, §4]
 
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise of §3's; Tom's "a K … is selected" is below), and the places can be laid in s, the paper's coordinate
@@ -320,32 +320,31 @@ read, Claude's premise), and t time; p does not depend on the read's focus F (th
 turn (k − f)π/K, so that its boxes sit f − round(f) behind the read's). Each read lays its K boxes about F: box j covers
 [F + j − ½, F + j + ½), at the turn jπ/K from the focus, for the K whole numbers j from −(K − 1)/2 to (K − 1)/2 for odd
 K, and from −K/2 + 1 to K/2 for even K. The boxes are one run of the line about F; for odd K it ends at F ± K/2, the
-seam (reading: the horizon, which the note leaves undefined, §8), a quarter turn of the stage (π/2) from the focus, and
-for even K the box at j = K/2 is centred on the seam. Which box is which from one read to the next is a labelling. What
-follows of the page is a report of `fisheye-dial.html`'s code, checked against it, not a derivation: on the page's
-labelling, button k lies on [m − ½, m + ½) with m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of
-F (a tie, when F is k + K/2 + nK, for any K, taken by the page's labelling to the side ahead of F; the page's position
-rule takes the same tie behind, at the quarter turn, where it draws no button, so a tied box is not shown); for odd K,
-and for even K with F − round(F) ≥ 0, the page's run is the read's moved back by F − round(F) (the page's centres
-round(F) + j, the read's F + j), and for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page
-the box at the other end, behind; and as F moves past k + K/2 + nK for any whole n, m steps by K and button k takes a
-new stretch. For even K the read's seam box, at the quarter turn, has no place on the tangent bar; the page's box for
-it, moved back by F − round(F), is at that turn only when F is whole, where the page draws K − 1 boxes, and otherwise
-lies far out on the bar, past the window. If successive reads' F go along the line without bound both ways, each at most
-K from the last, every point is held in turn by the read's K boxes, by at most one at a time (on the page, for even K,
-steps of K can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not a mark in
-the play. `fisheye-dial.html` draws this; that its run of boxes is the read's moved back by F − round(F), with the
-even-K seam box as stated, was checked numerically for K = 3 to 6; and in a browser: turning the bar by 3 buttons
-carries the stretches with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the
-paint can change and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5,
-F6]
+seam, a quarter turn of the stage (π/2) from the focus, and for even K the box at j = K/2 is centred on the seam. Which
+box is which from one read to the next is a labelling. What follows of the page is a report of `fisheye-dial.html`'s
+code, checked against it, not a derivation: on the page's labelling, button k lies on [m − ½, m + ½) with m = k +
+K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, when F is k + K/2 + nK, for any K, taken by
+the page's labelling to the side ahead of F; the page's position rule takes the same tie behind, at the quarter turn,
+where it draws no button, so a tied box is not shown); for odd K, and for even K with F − round(F) ≥ 0, the page's run
+is the read's moved back by F − round(F) (the page's centres round(F) + j, the read's F + j), and for even K with F −
+round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end, behind; and as F moves past k +
+K/2 + nK for any whole n, m steps by K and button k takes a new stretch. For even K the read's seam box, at the quarter
+turn, has no place on the tangent bar; the page's box for it, moved back by F − round(F), is at that turn only when F is
+whole, where the page draws K − 1 boxes, and otherwise lies far out on the bar, past the window. If successive reads' F
+go along the line without bound both ways, each at most K from the last, every point is held in turn by the read's K
+boxes, by at most one at a time (on the page, for even K, steps of K can leave the undrawn seam box's stretch unshown).
+The seam is the stage's, set by the focus, not a mark in the play. `fisheye-dial.html` draws this; that its run of boxes
+is the read's moved back by F − round(F), with the even-K seam box as stated, was checked numerically for K = 3 to 6;
+and in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same
+places new paint. (Reading: between two reads the paint can change and the next F can be anywhere, so a box can sit
+anywhere against the paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. On the
-page's labelling the stretch a button holds changes only at F ± K/2 buttons (the toolbar's horizon, below), a quarter
-turn of the stage from the focus: there a button leaves at one end and comes in at the other with the stretch K along;
-the circle has no end of its own, so the seam is the stage's. Tom: the wrap around is the discrete meeting the
-continuous (reading: the wrap around as this seam). [S9, S10, D11, F6]
+page's labelling the stretch a button holds changes only at F ± K/2 buttons (where the code's half turn ends, past the
+toolbar's horizon, its viewport, below), a quarter turn of the stage from the focus: there a button leaves at one end
+and comes in at the other with the stretch K along; the circle has no end of its own, so the seam is the stage's. Tom:
+the wrap around is the discrete meeting the continuous (reading: the wrap around as this seam). [S9, S10, D11, F6]
 
 **The toolbar, as draw lays it.** The toolbars are working, what they are doing is to be found by reverse engineering
 them, and they are the source of truth (Tom); what they do is read from draw's code (`makeRing` and `RING_CAUCHY` in
@@ -503,6 +502,10 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   line (his median at a point away from home agrees; reading: his "yes" answered whether the median is at home, his
   words "away from home" taken as the answer). Still open: whether that line is the paper's s or the read's own
   coordinate. Also open: what Tom's "other way around" turns round.
+- Which count is K: §3's stage, §5 and the same K slots of §5 use K for all the slots sharing the half turn, which loop
+  round, on the toolbar the array's n; the read's K is the buttons the viewport shows (about 16 of 40, §5); so which
+  count the reused slots are, and which K the tolerance selects (through §4 the page's count, n), is open, asked of Tom.
+  §4 also writes n = S/w for the bar's length in widths, not §5's n.
 - How the wrap stands to the horizon: the toolbar's horizon is its viewport, ending at the turn arctan(W/2P) from its
   middle (about 36° in §5's example), while its wrap is at π/2, past the viewport; how this stands to the universal
   geometry, and to the wrap as the discrete meeting the continuous, is open.
@@ -528,18 +531,18 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   which is the continuous side, and their swelling, 1 + (r/m)², is not a gap; the gap is between the flat drawing and
   the curve, which exists at every K whatever the read's slots are, so the tolerance bounds it either way). Where the
   wrap falls is answered by the toolbars, the source of truth (Tom; §5): at the turn π/2 from the bar's focus (the
-  toolbar's horizon being its viewport, which ends short of it, the item below); the geometry is universal (Tom); s = 0,
-  the stage's seam, is on the toolbar its horizon, so the reading that the wrap falls at home is not taken; home at the
-  start of the pan is the button pressed, held under the finger, while the bar stays laid about its middle (reading), so
-  whether the read's one line from home is measured from the press or from the bar's middle is what remains of how it
-  stands to the bar. Tensions not settled: the read's places being the toolbar's slots, while the reader has no ideas
-  about the array of buttons (reading: it lays the slots without knowing the array); "all it has to do is lay down k
-  slots" beside the read's picked point and chosen median, answered by Tom: they are different, first the slots are
-  laid, then the median is set; the order is conceptual and the precise details are probably very different between
-  relation spaces, so §3's edges m·tan(πj/2K) depend on m by one case's detail, its scale m, not in conflict with the
-  order (reading); the toolbar is another; whether the tangent layout itself is the universal geometry or a detail is
-  open; and if Tom's "no" (T119) denied the wrap, it would stand against his word that the wrap is geometry's gift
-  (T121).
+  toolbar's horizon being its viewport, which ends short of it, the item below); the geometry is universal (Tom); s = 0
+  or ∞, the stage's seam, is on the toolbar the two ends of its half turn, past the viewport, so the reading that the
+  wrap falls at home is not taken; home at the start of the pan is the button pressed, held under the finger, while the
+  bar stays laid about its middle (reading), so whether the read's one line from home is measured from the press or from
+  the bar's middle is what remains of how it stands to the bar. Tensions not settled: the read's places being the
+  toolbar's slots, while the reader has no ideas about the array of buttons (reading: it lays the slots without knowing
+  the array); "all it has to do is lay down k slots" beside the read's picked point and chosen median, answered by Tom:
+  they are different, first the slots are laid, then the median is set; the order is conceptual and the precise details
+  are probably very different between relation spaces, so §3's edges m·tan(πj/2K) depend on m by one case's detail, its
+  scale m, not in conflict with the order (reading); the toolbar is another; whether the tangent layout itself is the
+  universal geometry or a detail is open; and if Tom's "no" (T119) denied the wrap, it would stand against his word that
+  the wrap is geometry's gift (T121).
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point (from §3's law, the note's F1).
