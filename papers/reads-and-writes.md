@@ -48,13 +48,18 @@ a median is absolutely required somehow. This median is the embedded reader's, n
 different. A median can only be defined about something you know about, its start, its end, its size (reading: the
 reader knows its own read, its K from start to end, and not the relation space's start, end or size). The reader's
 median is relative to the location of the discrete thing, not to the relation space, and is created by the choice of a
-thumb: the thumb and the median are the same idea. (Reading: so the thing need not know where it is to place it.) [S7,
-S13, S16, D6]
+thumb: the thumb and the median are the same idea. (Reading: so the thing need not know where it is to place it.) Which
+median Tom's early "needed for K" meant is open (§8); it is read here as the reader's. [S7, S13, S16, D6, D14, §4]
 
-**The relation space's median.** It is a different median (reading: defined over the relation space's known ends, s = 0
-and s = ∞, a quarter turn; its middle turn is s = 1, where a = b; known from outside, not to the embedded read).
-Similarly, the mean can be known only if one knows the history, which is different from knowing the start, end and size.
-[D14, S16]
+**The relation space's median.** It is a different median (reading, which Tom approved as "at a = b": the relation
+space's own ends, the two extremes of the ratio, are swapped by the exchange that turns the ratio over (the pair, the
+ends and the exchange, §6), and the one way the exchange leaves fixed, where a = b, is the middle between them, with no
+weight laid on the space; in s, §3, that is s = 1; known from outside, not to the embedded read). Whether the relation
+space has a size in the sense a median needs, and who knows its start, end and size if not the embedded read, are open
+(§8). [D14, S11, §4]
+
+**The mean.** The mean can be known only if one knows the history, which is different from knowing the start, end and
+size. [S16]
 
 **Who sets it.** The write sets the median, and so defines the near field and the far field for the read. The embedded
 reader chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it,
@@ -84,17 +89,18 @@ the uniqueness from it a standard step taken here (§6 [F7]); the stage's tangen
 numerically, the page's run of boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
-density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the relation space's median
-(§2). With the thumb γ (notation: the way (1, γ), in the paper's coordinates, not the read's), the law rests on a
-premise, Claude's, an even turn in s/γ, together with the read being Cauchy and its median at the thumb; the read being
-Cauchy and its median at the thumb alone do not fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its
-median at γ; the places below rest on the premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ:
-where the reader's median falls in the paper's coordinates, a description from outside that the read cannot make; so
-choosing the thumb places the reader's median there (that the thumb and the median are one idea is taken as given from
-D6; that the law's median is at s = γ follows under the premise). The stage below rests on the even turn (reading: at
-thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping
-a and b takes thumb γ to 1/γ, and fixes the law's median only at γ = 1, where it is the relation space's. Here s and γ
-are the paper's coordinates on the relation space, not anything the read knows. [F1, D5, D6, S6, D14]
+density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
+falls where the relation space's median is but is not it, since it comes from the even turn, a premise (§2). With the
+thumb γ (notation: the way (1, γ), in the paper's coordinates, not the read's), the law rests on a premise, Claude's, an
+even turn in s/γ, together with the read being Cauchy and its median at the thumb; the read being Cauchy and its median
+at the thumb alone do not fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the
+places below rest on the premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the
+reader's median falls in the paper's coordinates, a description from outside that the read cannot make; so choosing the
+thumb places the reader's median there (that the thumb and the median are one idea is taken as given from D6; that the
+law's median is at s = γ follows under the premise). The stage below rests on the even turn (reading: at thumb 1).
+Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b
+takes thumb γ to 1/γ, and fixes the law's median only at γ = 1, where it falls on the relation space's. Here s and γ are
+the paper's coordinates on the relation space, not anything the read knows. [F1, D5, D6, S6, D14]
 
 **The places.** Given K and the median, K places holding equal shares (a premise; the stage below lays such places) have
 edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen. This is K split at its median
@@ -130,13 +136,13 @@ median in the write's "toolkit", Tom's word) and the error dial its second: how 
 distortion would be the total space between the buttons. For the toolbar how much to allow is an aesthetic question; for
 other relation spaces it may be functional. Where K is not laid seamlessly over the read's horizon (undefined, §8), the
 write has gaps (Claude's joining of Tom's condition, K not laid seamlessly over the read's horizon, to his words that
-the write just has gaps), and maybe the write will write nonsense. Which way of laying cells to take (T42's ways of
-laying cells) is "the dials question" (T65's words; reading: the write takes it; one dial or both, from the page's two
-dials), unique to each relation space and embedded read; how distortion affects the embedded read and write is unique to
-each. The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an
-observation of that relation space and that toolbar, T53); the demo could be used to derive K (reading: the demo is
-`fisheye-dial.html`, its toolbar). Reading: the 30 is of the toolbar Tom speaks of, not of that page; what that page
-leaves at K = 30 is in the next paragraph. [D9, S8, F4]
+the write just has gaps), and maybe the write will write nonsense. Which way of laying cells to take (Tom: there are
+various options to create cells or seamless tiles) is "the dials question" (T65's words; reading: the write takes it;
+one dial or both, from the page's two dials), unique to each relation space and embedded read; how distortion affects
+the embedded read and write is unique to each. The fisheye distortion factors in somehow; on the toolbar, at about 30
+buttons it is not noticeable (Tom, T36; an observation of that relation space and that toolbar, T53); the demo could be
+used to derive K (reading: the demo is `fisheye-dial.html`, its toolbar). Reading: the 30 is of the toolbar Tom speaks
+of, not of that page; what that page leaves at K = 30 is in the next paragraph. [D9, S8, F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
@@ -146,10 +152,11 @@ the focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K 
 S/w (the bar's length, not its count of buttons) and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places
 even in angle, or of equal share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44 (its bar on a
 1100-pixel test window; S depends on the window), K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives
-87.4, 174.8 and 552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1%; in gaps at a given K it is above the
-page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K = 40; 339.5 pixels against 226
-at K = 30), so the excess is not steady in K. The 3.1% in K at G = 1 is mostly from the page's counting of whole and
-part buttons at the bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
+87.4, 174.8 and 552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1% (the 0.5% two larger errors cancelling:
+the formula 4% above the continuous form in K, the page 3.6%); in gaps at a given K it is above the page by about 1% at
+K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K = 40; 339.5 pixels against 226 at K = 30), so the
+excess is not steady in K. The 3.1% in K at G = 1 is mostly from the page's counting of whole and part buttons at the
+bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
 
 **The formula's own error.** A continuous form of the gaps is G = S − (2wK/π)·arctan X, with X = S·tan(π/K)/(2w)
 (`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1. In G at K = 87, 171 and 536 the formula is 9%,
@@ -260,8 +267,8 @@ Open, as the note lists them [§4]:
   only how the law is written), is also open.
 - How the weight's signed slope, which Tom's approved words do not give, stands to the quarter turn, a, b ≥ 0.
 - What "the scale" of the unembedded names, now that a and b carry no scale.
-- What the unembedded is, which only counts, given that every discrete thing is embedded (Claude's reading of a tension,
-  not a contradiction).
+- What the unembedded is, which only counts, given that every discrete thing is embedded, and who, if not the embedded
+  read, knows the relation space's start, end and size (Claude's reading of a tension, not a contradiction).
 - How a near field of fixed size stands to the proportional near field, and where it sits; how "close" stands to the
   paper's coordinates: counted from s = 0 a smaller median puts more places within r; about the median, in a band in
   proportion to it it does not, in a band of fixed size it does; the read knows only where it stands, and Tom's words
@@ -270,8 +277,10 @@ Open, as the note lists them [§4]:
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
   the relation space's is at a = b, which the read does not know. Also open: which of the two Tom's early "the median is
   needed for K" meant, asked of the inside read's point where a = b.
-- How a read whose own median is laid where it is stands to a weight left unchanged only at thumb 1, whose median is the
-  relation space's.
+- How a read whose own median is laid where it is stands to a weight left unchanged only at thumb 1, whose median falls
+  where the relation space's is.
+- Whether the relation space has a size in the sense a median needs: in s its range, 0 to ∞, has no finite size; its
+  median is taken from its ends and the exchange alone.
 - How this geometry would be reflected in physical systems.
 - What of the archived papers is compatible with the note.
 

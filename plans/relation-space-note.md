@@ -24,23 +24,25 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   outside and inside; "the scale" is T38's word, and what it names now is open, §4).
 - **D5. The read and the write.** The unembedded does not read or write; it only counts. The read is Cauchy and is
   always embedded, and only something embedded can write (T70). (T38 had the outside as the write; T70 replaces that.)
-- **D6. The reader's median.** The embedded reader's median, not the relation space's (D14; T99). (Reading, T100: it can
-  be defined because the reader knows its own read, its K from start to end, and not the relation space's start, end or
-  size, T87, T89.) Relative to the location of the discrete thing, not the relation space (T61; T60 said relative to the
-  read), created by the choice of a thumb; the thumb and the median are the same idea (T32); the write sets it (T39).
-  (Reading: so the thing need not know where it is (T59) to place it. Notation: γ, the way (1, γ), where this median
-  would fall in the note's coordinates, a description from outside that the read cannot make, T87, T100.)
+- **D6. The reader's median.** The embedded reader's median, not the relation space's (D14; T99). (Reading, T100,
+  approved in T101: it can be defined because the reader knows its own read, its K from start to end, and not the
+  relation space's start, end or size; T87 and T89 say it does not know where a = b is or what a and b are.) Relative to
+  the location of the discrete thing, not the relation space (T61; T60 said relative to the read), created by the choice
+  of a thumb; the thumb and the median are the same idea (T32; reading: T32's median taken as the reader's, which T99
+  leaves open, §4); the write sets it (T39). (Reading: so the thing need not know where it is (T59) to place it.
+  Notation: γ, the way (1, γ), where this median would fall in the note's coordinates, a description from outside that
+  the read cannot make, T87, T100.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
 - **D8. K.** (Reading: the read's capacity, T52, T93.) Its median splits it (T93; it replaces T33's "with a median, k
   follows naturally", T98). (Reading: Tom's "k" is K, the count of the read's places.)
 - **D9. The error dial.** The write's second dial (T33; reading: the median the first, by T33's "other", a sentence of
-  T33 that T98 leaves standing, in the write's toolkit by T32): how much distortion the write allows (Claude's wording,
-  from the question put in T56; T55 took out "break down"). The toolbar works fine with distortions; it is just not
-  uniform (T55). On a toolbar of square buttons the distortion would be the total space between the buttons (T54). For
-  the toolbar, how much distortion to allow is an aesthetic question; for other relation spaces it may be functional
-  (T56).
+  T33 that T98 leaves standing, in the write's toolkit by T32, read as the reader's median, §4): how much distortion the
+  write allows (Claude's wording, from the question put in T56; T55 took out "break down"). The toolbar works fine with
+  distortions; it is just not uniform (T55). On a toolbar of square buttons the distortion would be the total space
+  between the buttons (T54). For the toolbar, how much distortion to allow is an aesthetic question; for other relation
+  spaces it may be functional (T56).
 - **D10. The stage.** What the toolbar lays out (T43; reading: T43 says of the demo, "what you have created is the
   stage"). (Reading, from `fisheye-dial.html` and draw's toolbars: K places, place k at the turn kπ/K from the focus,
   laid on a line by its tangent.)
@@ -49,10 +51,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D12. The buttons.** The K buttons (T44, T47). (Reading: the stage's K places as drawn on the toolbar.)
 - **D13. The proportional near field.** The immediate environment of a discrete thing, where its read capacity must be
   focused, because it has the most impact (T50; reading: T50's "this" taken as the environment, not the focusing).
-- **D14. The relation space's median.** Different from the embedded reader's (T99). (Reading, T100: a median can be
-  defined only about what has a known start, end and size; the relation space's ends are s = 0 and s = ∞ (S11's "the
-  ends"), a quarter turn of θ, and its median is the middle turn, θ = π/4, s = 1, where a = b; known from outside, not
-  to the embedded read, T87, T89, T93.)
+- **D14. The relation space's median.** Different from the embedded reader's (T99). (Reading, T100, approved in T101 as
+  "at a = b": a median can be defined only about what has a known start, end and size; the relation space's ends are s =
+  0 and s = ∞ (S11's "the ends"), which the exchange s → 1/s swaps, and its one fixed point, s = 1, where a = b, is the
+  middle between them, with no weight laid on the space (S11: the pair, the ends and the exchange need no premise); in s
+  the range has no finite size, so in what sense it has the size T100 asks is open, §4; known from outside, not to the
+  embedded read, T87, T89, T93; who knows it is open, §4.)
 
 ## 2. What holds
 
@@ -70,11 +74,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   is its capacity, K, split at its median (T93); it knows where it stands (T89), not where that is in the relation space
   (T59, T87).)
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
-  somehow (T32). Half the read's capacity lies before it and half after (T52). Tom does not think a = b is preferred:
-  the embedded reader has no idea where it is located in the relation space (T59, T87). The write sets the median, and
-  so defines the near field and the far field for the read (T39). The embedded read has no idea where a = b is: it sits
-  on the relation space, but has no idea where (T87). a = b is very important, just not to the embedded read. The read
-  is all about its capacity; its median is for K: it splits K (T93).
+  somehow (T32; reading: of the reader's median, which T99 leaves open, §4). Half the read's capacity lies before it and
+  half after (T52). Tom does not think a = b is preferred: the embedded reader has no idea where it is located in the
+  relation space (T59, T87). The write sets the median, and so defines the near field and the far field for the read
+  (T39). The embedded read has no idea where a = b is: it sits on the relation space, but has no idea where (T87). a = b
+  is very important, just not to the embedded read. The read is all about its capacity; its median is for K: it splits K
+  (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
   "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
   distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
@@ -139,11 +144,12 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   rests on the same premise; the thumb-γ law below, and F2 with it, rest on a premise, Claude's: an even turn in s/γ (D5
   and D6 alone, a Cauchy with its median at γ, do not fix it, since a Cauchy with a location off 0 cut to s ≥ 0 can have
   its median there too). Then s = b/a has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b
-  (classical): the relation space's median (D14). With the thumb γ (that premise, with D5, the read is Cauchy, and D6,
-  its median at the thumb) the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median (D6) falls
-  in the note's coordinates, so choosing the thumb places the reader's median there (D6, taken as given, not derived
-  here); the read does not know s = γ (T87, T100). Swapping a and b takes thumb γ to 1/γ; it fixes the law's median only
-  at γ = 1, where it is the relation space's (D14).
+  (classical): the law's median, which falls where the relation space's median is (D14) but is not it, since it comes
+  from the even turn, a premise. With the thumb γ (that premise, with D5, the read is Cauchy, and D6, its median at the
+  thumb) the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median (D6) falls in the note's
+  coordinates, so choosing the thumb places the reader's median there (D6, taken as given, not derived here); the read
+  does not know s = γ (T87, T100). Swapping a and b takes thumb γ to 1/γ; it fixes the law's median only at γ = 1, where
+  it falls on the relation space's (D14).
 - **F2. The places need the median** (S7, S8, D8, F1; D5 and D6 through F1). K is given (a premise) and the median
   splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
   finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
@@ -271,7 +277,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   not give the signed slope.
 - What D4's "the scale" (T38) names, now that a and b carry no scale (D2).
 - What the unembedded is (D4, S5's "only counts", T70), given S12's every discrete thing embedded (T49): a tension,
-  Claude's reading, not a contradiction.
+  Claude's reading, not a contradiction; and with it, who knows the relation space's start, end and size, which D14
+  needs (T100), if not the embedded read.
+- Whether the relation space has a size in T100's sense: in s its range, 0 to ∞, has no finite size; D14 takes s = 1
+  from the ends and the exchange alone.
 - How D7's near field of fixed size (T76) stands to D13's "proportional near field" (T50).
 - Where a near field of fixed size sits (T76), and how T90's "close" stands to the note's coordinates: counted from s =
   0, a smaller median puts more places within r (F2); about the median, in a band in proportion to it it does not, in a
@@ -282,7 +291,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   where it falls, from outside; the relation space's is at a = b, which the read does not know (T87, T89, T93). Also
   open after T99: which of the two T32's median, asked of the inside read's point where a = b, was.
 - S11's weight is left unchanged by the exchange and the doubling only at thumb 1 (F1, F7); how a read whose own median
-  (D6) is laid where it is (T87) stands to that weight, whose median is the relation space's (D14), is open.
+  (D6) is laid where it is (T87) stands to that weight, whose median falls where the relation space's is (D14), is open.
 - How this geometry would be reflected in physical systems (T91).
 - The rewrite of the papers: what of the archived papers is compatible with this note.
 
