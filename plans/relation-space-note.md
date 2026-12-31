@@ -17,7 +17,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   to a common factor: from (1, 0) to (0, 1) (reading: homogeneous coordinates, classical; a, b ≥ 0 from T24's range, all
   of one to all of the other).
 - **D2. a and b.** The pair (T26: "how much of a and how much of b"; reading: how much of the one relation and how much
-  of the other). a and b carry no scale (T4, its part on a and b).
+  of the other). a and b carry no scale (T4, its part on a and b; reading: that part read on its own, its contrast
+  withdrawn with §5's head).
 - **D3.** Removed (T74, T75).
 - **D4. Unembedded and embedded.** Unembedded is the scale, embedded is the relation (T38; named in T69, where T38 said
   outside and inside; "the scale" is T38's word, and what it names now is open, §4).
@@ -143,13 +144,13 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   there are (K/π)/(1 + x²) places: the Cauchy density, K times.
 - **F4. The toolbar's gaps** (S8, D9, D10, F3). Buttons of one flat width w meet about the focus, the focus button
   centred on it, P = w/tan(π/K). The place at x spans about w(1 + x²), so its gap is about w·x²; over a bar of length S
-  centred on the focus (as the page lays it, h = span/2) the total space between the buttons is G ≈ π²S³/(12w²K²), so K
-  ≈ (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places even
-  in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S = 896, w = 44, the page's K
-  is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: the formula runs above the page as K grows,
-  by about 3% at G = 1. Its own error, from keeping only the first term in x, falls as K grows (against FDK's continuous
-  form, 84, 173, 550); most of the 3% is the page's counting of whole and part buttons at the bar's ends. Exact
-  mathematics on a made-up layout, never evidence about the world.
+  centred on the focus (as the page lays it, its half-length from the focus each way) the total space between the
+  buttons is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only equal
+  flat cells have gaps: places even in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK):
+  at S = 896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: the formula
+  runs above the page as K grows, by about 3% at G = 1. Its own error, from keeping only the first term in x, falls as K
+  grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's counting of whole and part buttons
+  at the bar's ends. Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10). Each read lays the K boxes afresh about its focus F (T81); what follows is one read's
   laying, and which box is which from one read to the next is a labelling, kept below and on the page. The paint is a
   function p(u, t) of u, a position along a line with no end (the unwrapped turn, not the toolbar's tangent line of F3
@@ -195,6 +196,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 ## 4. Open
 
 
+- How the median being "needed for K" (T32, S7) stands to a K the error dial gives without the median's value (F4, S8).
 - How the median is chosen (T50, T51: a dynamic choice, on factors known only to the discrete thing). In part answered
   by T90: it reflects the thing's situation, small to focus near, large to focus far.
 - How the logarithmic falloff of impact (T51) stands to the places' widths, 1 + s² (F2): places even in log s are not
