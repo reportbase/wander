@@ -24,9 +24,9 @@ only something embedded can write. Unembedded is the scale, embedded is the rela
 what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
-premise, the even turn (θ, the way's angle, uniform; §3; reading: at thumb 1, the thumb defined in §2); with a thumb
-other than 1 the thumb-γ law rests instead on a premise of Claude's, an even turn in s/γ (s = b/a and the thumb γ, both
-defined in §3); how such a read stands to the weight of §6 is open (§8). [D5, S11, F1, §4]
+premise, the even turn (θ, the way's angle, uniform; §3; reading: at thumb 1, the thumb as γ defined in §3, D6); with a
+thumb other than 1 the thumb-γ law rests instead on a premise of Claude's, an even turn in s/γ (s = b/a and the thumb γ,
+both defined in §3); how such a read stands to the weight of §6 is open (§8). [D5, S11, F1, §4]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b (s = 1 in the paper's
@@ -72,8 +72,8 @@ What follows in this section is mathematics from §1 and §2 [F1–F3, with F4 a
 §4–§6 a paragraph cites an F for any part of it that is derived, and the rest of it is definitions and statements drawn
 from Tom's words (some, like §5's stage and play, stated and not derived). The mathematics is Claude's derivation, with
 the classical piece named where there is one. The law is classical; the ergodicity behind the weight is classical, and
-the uniqueness from it a standard step taken here (§6 [F7]); the stage's identity is checked numerically, the page's run
-of boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
+the uniqueness from it a standard step taken here (§6 [F7]); the stage's tangent identity is exact and also checked
+numerically, the page's run of boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
@@ -109,8 +109,9 @@ out the stage (the definition; reading: of Tom's "what you have created is the s
 are the stage's K places as drawn (reading), flat and agreeing with the places to first order (§4), and for even K, on
 the page, one fewer when the focus is whole (the seam's box is then at the quarter turn, otherwise past the window, §5).
 On the page each button is centred on its turn, so for odd K the buttons are centred on the places' medians, their
-middles in turn (flat, so not the places themselves), and for even K they stand half a place off them, the median inside
-the focus button and not on an edge. [F3, F4, F5, D10, D12]
+middles in turn (flat, so not the places themselves), and for even K they stand half a place off them (with the focus
+whole; between, the page's buttons sit F − round(F) off the stage's turns, §5), the median inside the focus button and
+not on an edge. [F3, F4, F5, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 

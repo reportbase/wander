@@ -153,9 +153,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   which the read does not know (S6); for even K the stage's turns kπ/K are F2's edges, all but the seam's turn (k = K/2,
   s = 0 or ∞, the range's end), for odd K their middles in angle (each place's median), not in slope. On the page each
   button is centred on its turn, so for odd K the buttons are centred on each of F2's places' medians, its middle in
-  turn (flat, so not the places themselves, F4), and for even K they stand half a place off them, the median inside the
-  focus button and not on an edge; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by
-  P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
+  turn (flat, so not the places themselves, F4), and for even K they stand half a place off them (all this with the
+  focus whole; between, the page's buttons sit f − round(f) off the stage's turns, F5), the median inside the focus
+  button and not on an edge; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by P)
+  there are (K/π)/(1 + x²) places: the Cauchy density, K times.
 - **F4. The toolbar's gaps** (S8, D9, D10, F3). Buttons of one flat width w meet about the focus, the focus button
   centred on it, P = w/tan(π/K): the focus's neighbours a width w from it, as the page sets P (the focus place itself is
   then 2P·tan(π/2K), a little under w; flat buttons and places agree to first order). The place at x (x the tangent,
@@ -174,8 +175,9 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   X⁵/5 bounds the continuous form, so at S8's K = 30 the continuous form lies between 104 and 340 (it is 207.5); the
   first-order formula is close to that upper bound (339.5 against 340.0 at K = 30, but 280.6 against 280.5 at K = 33, so
   the bound does not dominate it) and lies above the continuous form at every K from 3 to 4999 here, checked
-  numerically, not by the inequality; most of the 3% is the page's counting of whole and part buttons at the bar's ends.
-  Exact mathematics on a made-up layout, never evidence about the world.
+  numerically, not by the inequality; most of the 3.1% in K at G = 1 is the page's counting of whole and part buttons at
+  the bar's ends (at G = 40 the 0.5% is two larger errors cancelling: the formula 4% above the continuous form in K, the
+  page 3.6%). Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10, D10, F3; the seam as F6 names it). Each read lays the K boxes afresh about its focus F
   (T81); what follows is one read's laying, and which box is which from one read to the next is a labelling, kept below
   and on the page. The paint is a function p(u, t) of u, a position along a line with no end (the unwrapped turn, not
@@ -489,3 +491,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
   (Of the thirty-third cold read, 9 of 10, and its small fixes, offered by Claude.)
 - **T98.** "yes" (to "Does T93 replace T33's "K follows from the median"?", 31 Dec 2026; with the fourth cold reads of
   the paper, 8 of 10, and of the note, 9 of 10, and their fixes, made under T97).
+- **T99.** "it's interesting that the relation space and the embedded reader of that relation space have different
+  medians.   we have been confusing them" (Unprompted, 31 Dec 2026, after the thirty-third cold read of the paper and
+  the sixty-sixth of the note.)
