@@ -30,7 +30,7 @@ what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
 premise, the even turn (θ, the way's angle, uniform; §3; reading: at thumb 1; the thumb γ is the way (1, γ), where the
-reader's median would fall in the paper's coordinates, a description from outside, defined in §3, D6); with a thumb
+reader's median would fall in the paper's coordinates, a description from outside, defined in §3 [D6]); with a thumb
 other than 1 the thumb-γ law rests instead on a premise of Claude's, an even turn in s/γ (s = b/a and the thumb γ, both
 defined in §3); how such a read stands to the weight of §6 is open (§8). [D5, S11, F1, §4]
 
@@ -56,11 +56,12 @@ the toolbar on `fisheye-dial.html` is one such case. The geometry is universal: 
 each relation space (T127; the wrap is read as the seam, and where it falls answered by the toolbars in §5, by a reading
 stronger than Tom's words, §8). Tom's words here and below (finger, paint, zoom, bucket, fish eye, gift of geometry,
 stage, play, toolbar, boxes, home, horizon, the two worlds bridged) and draw's code's (ring, strip, chip, throw) are his
-vocabulary or the code's, quoted, and the paper claims no picture by them; the paper's own terms for the toolbar (wrap,
-seam, interlock) are defined in §5, and the shown buttons are those whose places lie between the bar's ends, in the
-viewport; "window" elsewhere is the browser's window. What the toolbar adds, the viewport, which count is K and what
-geometry the engineering reveals, is in §5, "The viewport and K", and §8. The vocabulary rule is the note's head and
-T25; where the paper uses "paint" in its own voice it is p(u, t) of §5. [D6, S10, §4]
+vocabulary or the code's, quoted, and the paper claims no picture by them; the toolbar's wrap and interlock (Tom's
+words) and the note's seam are defined in §5, and the shown buttons are those whose places lie between the bar's ends,
+in the viewport; "window" elsewhere is the browser's window, except in the code's quoted comment, where it is the shown
+buttons. What the toolbar adds, the viewport, which count is K and what geometry the engineering reveals, is in §5, "The
+viewport and K", and §8. The vocabulary rule is the note's head and T25; where the paper uses "paint" in its own voice
+it is p(u, t) of §5. [D6, S10, §4]
 
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise of §3's; Tom's "a K … is selected" is below), and the places can be laid in s, the paper's coordinate
@@ -254,11 +255,11 @@ the range's end; for odd K, their middles in angle (each place's median), not in
 (the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons are the
 stage's K places as drawn (reading), flat, agreeing with the places to first order at the focus (§4), and for even K, on
 the page, one fewer box shown when the focus is whole, the seam's box then standing at the quarter turn (when the focus
-is not whole that box lies far out on the bar, past the viewport, §5). On the page each button is centred on its turn,
-so for odd K the buttons are centred on the places' medians, their middles in turn (flat, so not the places themselves),
-and for even K they stand half a place off them (with the focus whole; between, the page's buttons sit f − round(f) off
-the stage's turns, f the page's focus, button k at the turn (k − f)π/K), the median inside the focus button and not on
-an edge. [F3, F4, F5, D10, D12]
+is not whole that box lies past the bar's ends for K above about 7 at the page's sizes, and at smaller K can stand
+inside the bar, §5). On the page each button is centred on its turn, so for odd K the buttons are centred on the places'
+medians, their middles in turn (flat, so not the places themselves), and for even K they stand half a place off them
+(with the focus whole; between, the page's buttons sit f − round(f) off the stage's turns, f the page's focus, button k
+at the turn (k − f)π/K), the median inside the focus button and not on an edge. [F3, F4, F5, D10, D12]
 
 ## 4. The error dial and the toolbar's gaps
 
@@ -345,14 +346,15 @@ at the quarter turn, where it draws no button, so a tied box is not shown); for 
 for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end, behind; and
 as F moves past k + K/2 + nK for any whole n, m steps by K and button k takes a new stretch. For even K the read's seam
 box, at the quarter turn, has no place on the tangent bar; the page's box for it, moved back by F − round(F), is at that
-turn only when F is whole, where the page draws K − 1 boxes, and otherwise lies far out on the bar, past the viewport.
-If successive reads' F go along the line without bound both ways, each at most K from the last, every point is held in
-turn by the read's K boxes, by at most one at a time (on the page, for even K, steps of K can leave the undrawn seam
-box's stretch unshown). The seam is the stage's, set by the focus, not a mark in the play. `fisheye-dial.html` draws
-this; that its run of boxes is the read's moved back by F − round(F), with the even-K seam box as stated, was checked
-numerically for K = 3 to 6; and in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K
-buttons gives the same places new paint. (Reading: between two reads the paint can change and the next F can be
-anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
+turn only when F is whole, where the page draws K − 1 boxes, and otherwise, for K above about π√(S/4w), 7 at S = 896 and
+w = 44, lies past the bar's ends; at smaller K it can stand inside the bar, at P·cot((F − round F)π/K) from the middle,
+183 px at K = 4, F = 0.3. If successive reads' F go along the line without bound both ways, each at most K from the
+last, every point is held in turn by the read's K boxes, by at most one at a time (on the page, for even K, steps of K
+can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not a mark in the play.
+`fisheye-dial.html` draws this; that its run of boxes is the read's moved back by F − round(F), with the even-K seam box
+as stated, was checked numerically for K = 3 to 6; and in a browser: turning the bar by 3 buttons carries the stretches
+with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the paint can change and the
+next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. On the
