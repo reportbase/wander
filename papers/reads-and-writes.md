@@ -125,11 +125,11 @@ t time; p does not depend on the read's focus F. Each read lays its K boxes abou
 to K/2 for even K. The boxes are one run of the line about F; for odd K it ends at F ± K/2, the seam, a quarter turn
 from the focus, and for even K the box at j = K/2 is centred on the seam. Which box is which from one read to the next
 is a labelling; on the page's labelling, button k lies on [m − ½, m + ½) with m = k + K·round((F − k)/K), the one of k,
-k ± K, k ± 2K … within K/2 of F (a tie, for even K, taken to the side ahead of F), and as F moves past the nearest of
-those stretches' ends, m steps by K and button k takes a new stretch. If successive reads' F go along the line without
-bound both ways, each at most K from the last, every point is held in turn, by at most one button at a time. The seam is
-the stage's, set by the focus, not a mark in the play. (Reading: between two reads the paint can change and the next F
-can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
+k ± K, k ± 2K … within K/2 of F (a tie, for even K, taken to the side ahead of F), and as F moves past k + K/2 + nK for
+any whole n, m steps by K and button k takes a new stretch. If successive reads' F go along the line without bound both
+ways, each at most K from the last, every point is held in turn, by at most one button at a time. The seam is the
+stage's, set by the focus, not a mark in the play. (Reading: between two reads the paint can change and the next F can
+be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. [S9, D11]
