@@ -65,13 +65,14 @@ median along the tangent curve, Tom said yes: the embedded read splits the tange
 γ, where the curve passes s = γ, with no kink or inflection there, the curve convex and steepening throughout, the
 median being where its ratio from edge to edge is least; how the move shows on the paint is open, §8; whether the line
 from home is s is open, §8). The read simply picks a point away from home to define the median; the Cauchy is the
-tangent and takes care of the rest; a closer picked point means more of the K capacity is closer to home (Tom; that this
-answers the question his "yes" was given to, whether the median is at home, is a reading, §8's layout item). There are
-no two sides: it is just home to the horizon (Tom), so the K places lie in all on one line from home to the horizon
-(reading). By count the median is the middle of the places 1 to K, by place the picked point m (reading: m defines the
-median, Tom's "to define"). How the Cauchy lays the places from m is in §3. (Tom's approved reading: the reader chooses
-its median and sets it by its own write. How this stands to the read defining and picking it is open, §8.) [S7, D6, F2,
-§4]
+tangent and takes care of the rest; a closer picked point means more of the K capacity is closer to home (Tom, whose
+words open "yes, I see the problem", answering Claude's question: is the median at home, the focus button, with half the
+boxes on each side of it?; that his words "away from home" are the answer, and not his "yes", is a reading, §8's layout
+item). There are no two sides: it is just home to the horizon (Tom), so the K places lie in all on one line from home to
+the horizon (reading). By count the median is the middle of the places 1 to K, by place the picked point m (reading: m
+defines the median, Tom's "to define"). How the Cauchy lays the places from m is in §3. (Tom's approved reading: the
+reader chooses its median and sets it by its own write. How this stands to the read defining and picking it is open,
+§8.) [S7, D6, F2, §4]
 
 **Defined, and where.** Tom does not think the median is forced; it is needed for K (how this stands to Tom's later
 "median splits K", which replaces "K follows from the median", is open, §8), and a median is absolutely required somehow
@@ -88,8 +89,9 @@ the rest, and a closer picked point means more of the K capacity is closer to ho
 about the relation space, only its own K and how it laid it over the Cauchy density; it adds no questions about the
 relation space and is only concerned how to lay its K). The reader's median is relative to the location of the discrete
 thing, not to the relation space, and is created by the choice of a thumb: the thumb and the median are the same idea
-(reading: Tom's median here taken as the reader's, open, §8). (Reading: so the thing need not know where it is in the
-relation space to place it; it knows where it stands.) [S7, S16, D6, D14, §4]
+(reading: Tom's median in both these sentences, the one relative to the discrete thing and the one that is the thumb's
+idea, taken as the reader's, open, §8). (Reading: so the thing need not know where it is in the relation space to place
+it; it knows where it stands.) [S7, S16, D6, D14, §4]
 
 **The relation space's median.** It is a different median. Where it is (reading, which Tom approved as "at a = b", known
 from outside; not known to the embedded read, from Tom's words that it has no idea where a = b is): the relation space's
@@ -133,12 +135,12 @@ thing. [S13, D13]
 
 What follows in this section is mathematics from §1 and §2, with Claude's premises marked where they enter (an even turn
 in s/γ; the stage linear in θ; K given and places of equal share; in §5, K taken the same across reads) [F1–F5; F4 and
-F5 are stated in this paper's §4 and §5]; in §4–§6 a paragraph cites an F for any part of it that is derived, and the
-rest of it is definitions and statements drawn from Tom's words and reports of the page's code (some, like §5's stage
-and play, stated and not derived). The mathematics is Claude's derivation, with the classical piece named where there is
-one. The law is classical; the ergodicity behind the weight is classical, and the uniqueness from it a standard step
-taken here (§6 [F7]); the stage's tangent identity is checked numerically, the page's run of boxes where §5 reports it,
-and the gaps by `runs/fdk/check.py` [F3, F4, F5].
+F5 are stated in this paper's §4 and §5, F6 in §5 and F7 in §6]; in §4–§6 a paragraph cites an F for any part of it that
+is derived, and the rest of it is definitions and statements drawn from Tom's words and reports of the page's code
+(some, like §5's stage and play, stated and not derived). The mathematics is Claude's derivation, with the classical
+piece named where there is one. The law is classical; the ergodicity behind the weight is classical, and the uniqueness
+from it a standard step taken here (§6 [F7]); the stage's tangent identity is checked numerically, the page's run of
+boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
@@ -210,7 +212,8 @@ an edge. [F3, F4, F5, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
-(K is selected so that the distortion is below the tolerance, and the median is set besides: Tom's answer in §2; how the
+(Tom: a K is selected, and the slots must be laid so that the distortion is below the tolerance, and the median is set
+besides, §2; that K is selected so that the distortion is below the tolerance joins these two, a reading; how the
 toolbar's gap below stands to the read's line from home is open, §8.) [S8, §4]
 
 **Two dials.** The median is the write's first dial (reading, from Tom's "the other dial" for the error dial, and the
@@ -221,7 +224,7 @@ is an aesthetic question; for other relation spaces it may be functional. Where 
 horizon (undefined, §8), the write has gaps (Claude's joining of Tom's condition, K not laid seamlessly over the read's
 horizon, to his words that the write just has gaps), and maybe the write will write nonsense. Which way of laying cells
 to take (Tom, T42 in the note: "you have various options to create sells l seamless tiles"; reading: "sells l" as "cells
-or") is "the dials question" (T65's words; reading: the write takes it; one dial or both, from the page's two dials),
+or") is "the dials question" (T65's word; reading: the write takes it; one dial or both, from the page's two dials),
 unique to each relation space and embedded read; how distortion affects the embedded read and write is unique to each.
 The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an
 observation of that relation space and that toolbar, T53); the demo could be used to derive K (reading: the demo is

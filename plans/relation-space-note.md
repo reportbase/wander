@@ -38,17 +38,17 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   the relation space and is only concerned how to lay its K (T105). The read simply picks a point away from home to
   define the median; the Cauchy is the tangent and takes care of the rest; a closer picked point means more of the K
   capacity is closer to home (T111). K capacity is laid from home to horizon; a K that collapses the fish eye distortion
-  to b below is selected; the median is also set, which changes how much paint falls in each bucket (T112). The K slots
-  must be laid in such a way that distortion is below the tolerance (T113, saying yes to T112's "b below" as "be
-  below"). (Reading: that T111 answers the question its "yes" was given to, whether the median is at home, by its words
-  "away from home", is a reading, §4's layout item. The picked point m defines the read's median, T111's "to define"
-  (reading: m is its median by place), so Claude's earlier reading, from T105, that the read has no γ in its own terms
-  is withdrawn. How the Cauchy lays the places from m, and the density this gives, is F2's, under its premises; if the
-  line is taken as the note's s, from outside m is γ (T101's approved reading, given before T114; whether the line is s
-  is open, §4). There are no two sides: it is just home to the horizon (T114), so K places in all lie on one line from
-  home to the horizon (reading of T112 with T114). Whether that line is the note's s or the read's own coordinate is
-  open, §4. By count its median is the middle of its places 1 to K, T103 with T52's half before and half after, for even
-  K an edge between two places, F2, which split being open, §4; by place it is the picked point.)
+  "to b below" is selected; the median is also set, which changes how much paint falls in each bucket (T112; "be below",
+  T113). The K slots must be laid in such a way that distortion is below the tolerance (T113, saying yes to T112's "b
+  below" as "be below"). (Reading: that T111 answers the question its "yes" was given to, whether the median is at home,
+  by its words "away from home", is a reading, §4's layout item. The picked point m defines the read's median, T111's
+  "to define" (reading: m is its median by place), so Claude's earlier reading, from T105, that the read has no γ in its
+  own terms is withdrawn. How the Cauchy lays the places from m, and the density this gives, is F2's, under its
+  premises; if the line is taken as the note's s, from outside m is γ (T101's approved reading, given before T114;
+  whether the line is s is open, §4). There are no two sides: it is just home to the horizon (T114), so K places in all
+  lie on one line from home to the horizon (reading of T112 with T114). Whether that line is the note's s or the read's
+  own coordinate is open, §4. By count its median is the middle of its places 1 to K, T103 with T52's half before and
+  half after, for even K an edge between two places, F2, which split being open, §4; by place it is the picked point.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -167,7 +167,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   of it in the near field and less in the far field. This is a dynamic choice, based on factors known only to the
   discrete thing (T51). The discrete read capacity is split at the median, half before and half after; T52 says a
   smaller median gives more of the read capacity to the near field and serves as a zoom (T77 moved T52's zoom to §4; T90
-  and T104 bring it back, and this is said under them). The embedded reader chooses a median that reflects its
+  and T104 speak to it, reading, and this is said under them). The embedded reader chooses a median that reflects its
   situation: a small median focuses its discrete capacity on things close to it, a large median on things far from it
   (T90). The K capacity sits on top of the Cauchy density; at home, where the read is embedded (reading: T104's "we're"
   as "where"), the density is at its maximum (reading: on D6's reading of T111, home at the start of a line laid from
@@ -233,16 +233,16 @@ the page are checks against its code, not derivations.
   numerator switched (T107), the half after is the mirror of the half before. This curve runs from s = 0; the same
   curve, every other edge, runs in the stage's |x| from the focus (the toolbar's, §4), tan(πk/K) = 0, 0.20, 0.41, 0.67,
   1, 1.50, 2.41, 5.03, where |x| = 1, an edge when K is a multiple of 4, splits F2's K/2 places nearest the focus from
-  the K/2 farthest, not D6's middle place, which on the line from home out (T114) is at m, away from home (on the stage,
-  whose places F3 centres on the turns kπ/K, |x| = 1 is a place's centre when K is a multiple of 4); and s = 0 is the
-  stage's seam (F3). On D6's line from home (Claude's mathematics, under F2's premise of places of equal share and F1's
-  even turn, here in r/m, r the distance from home and m the picked point): the places' edges are m·tan(πj/2K), half the
-  places between home and m for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²), is
-  largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, T111's closer
-  point. Taken as F2's s, home at s = 0, where F3 puts the stage's seam and the relation space has an end, this would
-  fix the reader's place in it against T59, T61 and T89 (Claude's identification, not T111's or T112's); as the read's
-  own coordinate r ≥ 0, with no link to s, there is no such clash. T114 sets aside any second side: the K places are
-  this one line, on which T106's halves lie (reading of T114).
+  the K/2 farthest, not D6's median (an edge between two places for even K), which on the line from home out (T114) is
+  at m, away from home (on the stage, whose places F3 centres on the turns kπ/K, |x| = 1 is a place's centre when K is a
+  multiple of 4); and s = 0 is the stage's seam (F3). On D6's line from home (Claude's mathematics, under F2's premise
+  of places of equal share and F1's even turn, here in r/m, r the distance from home and m the picked point): the
+  places' edges are m·tan(πj/2K), half the places between home and m for even K (for odd K, m falls inside the middle
+  place); the density, (2K/π)·m/(m² + r²), is largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m)
+  places, more as m shrinks, T111's closer point. Taken as F2's s, home at s = 0, where F3 puts the stage's seam and the
+  relation space has an end, this would fix the reader's place in it against T59, T61 and T89 (Claude's identification,
+  not T111's or T112's); as the read's own coordinate r ≥ 0, with no link to s, there is no such clash. T114 sets aside
+  any second side: the K places are this one line, on which T106's halves lie (reading of T114).
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
