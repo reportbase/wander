@@ -69,7 +69,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the
   fisheye distortion is not noticeable (T36; an observation of that relation space and that toolbar implementation,
   T53); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells
-  the write takes is the dials' question, unique to each relation space and embedded read (T42, T65).
+  the write takes is the dials' question, unique to each relation space and embedded read (T42, T65). How distortion
+  affects the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and the stage connects the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -161,19 +162,15 @@ Illustration, not derived:
 ## 4. Open
 
 - How the median is chosen (T50, T51: a dynamic choice, on factors known only to the discrete thing).
-- Which relation spaces' distortion is functional, and what it then costs (T56).
 - How the logarithmic falloff of impact (T51) stands to the stage's widths, 1 + s² (F3): places even in log s are not
   the stage's; whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read
   meets it, or whether the two disagree.
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
-
 - Gravity (T16, "gravity can say how compared to b with out division"), left open: how a relation space interacts with
   the larger environment, which is unique to each relation space (T62).
 - How A ≠ B affects the embedded read (T64).
 - How T64's "A ≠ B is possible" stands to S2's "no relation space" and T30's "equal by definition".
-
-- What the write writes in a gap, and whether "may write nonsense" (T37) is sometimes or always.
 - The kept rules in `docs/rules.md`: R1699 calls the near and far fields the read's and says never to read a statement
   about the paint off the stage; R1650 calls the median the read's. The note puts the median and its fields in the
   write's hands (S7). Under the governing clause the note stands; Tom to say whether those rules give way. (Since T60
@@ -330,3 +327,6 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   Then, of S6's addition and §4 as Claude offered them: "yes".
 - **T65.** "this is the dials question, and it's unique to each relation space and emdedded read." (Of T42, which way of
   laying cells the write takes.) Then, of S8's addition and §4 as Claude offered them: "yes".
+- **T66.** "how distortion affects the embedded read and write is unique to each." (Asked whether the write's nonsense
+  in a gap is sometimes, always, or unique to each.) Then, of S8's addition and closing the two §4 items as Claude
+  offered: "yes".
