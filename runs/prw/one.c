@@ -82,6 +82,11 @@ int main(int n,char**v){char m=v[1][0];int k=atoi(v[2]);int M=n>3?atoi(v[3]):400
    z=b;double l=0,a=0;for(int q=1;q<=20000;q++){step(&b,&e);l+=e.lg;a+=e.a;int same=k?(b.k==z.k):(fabs(b.ux-z.ux)+fabs(b.uy-z.uy)<1e-7);if(same&&fabs(b.nx-z.nx)+fabs(b.ny-z.ny)<1e-7){per=q;break;}}
    if(per){hit++;if(b.ci==z.ci&&b.cj==z.cj)home++;ps+=per;if(per>pmax)pmax=per;lgs+=l/per;as+=a/per;}(void)when;(void)tt;(void)an;}
   printf("P4 K %d after %ld contacts: %d of %d on a closed path, %d of them back in place; period mean %.1f most %d; closing a contact there %.4f; mean a over 2/3 there %.4f\n",k,T,hit,M,home,hit?(double)ps/hit:0,pmax,hit?lgs/hit:0,hit?as/hit*1.5:0);}
+ if(m=='o'){ // those not on a closed path: how they go on much later (looked at after P4 missed)
+  int left=0,late=0,neut=0;double top=0;for(int i=0;i<M;i++){B b=fresh();B z;int per=0;for(long T=20000;T<=640000&&!per;T*=2){for(long t=0;t<T;t++)step(&b,&e);z=b;for(long q=1;q<=T&&!per;q++){step(&b,&e);if(b.k==z.k&&fabs(b.nx-z.nx)+fabs(b.ny-z.ny)<1e-7)per=q;}}
+   if(per){double l=0;for(int q=0;q<per;q++){step(&b,&e);l+=e.lg;}if(per>20000)late++;if(fabs(l)<1e-6)neut++;}
+   else{left++;double l=0;for(long t=0;t<200000;t++){step(&b,&e);l+=e.lg;}l/=200000;if(fabs(l)>top)top=fabs(l);}}
+  printf("later K %d: of %d, never closed %d (largest closing a contact among them %.6f), closed only with a round over 20000 %d, closed with no closing left %d\n",k,M,left,top,late,neut);}
  if(m=='a'){ // the mean share and closing as time goes on
   for(long T0=1,T1=10;T1<=100000;T0=T1,T1*=10){S=99+k;double a=0,l=0;long c=0;int MM=T1>10000?M/10:M;for(int i=0;i<MM;i++){B b=fresh();for(long t=0;t<T1;t++){step(&b,&e);if(t>=T0-1){a+=e.a;l+=e.lg;c++;}}}
    printf("share K %d contacts %ld to %ld: mean a over 2/3 %.4f, closing %.4f\n",k,T0,T1,a/c*1.5,l/c);}}
