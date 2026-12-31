@@ -240,7 +240,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   the half turn, n, is open, §4 (Claude's reading: the latter; T130's horizon to horizon was said with the viewport as
   the horizon, so it does not settle this).
 - **S19. What the engineering reveals.** The engineering is to be separated from the underlying geometry (T132), and the
-  question to ask is what geometry is revealed by the engineering (T135).
+  question to ask is what geometry is revealed by the engineering (T135). The classical does not ask about K (T139).
 
 ## 3. What follows
 
@@ -248,8 +248,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 premise of Claude's (F1's even turn in s/γ, and in r/m on the line from home, F2; F3's stage linear in θ, F5's K taken
 the same across reads; F2's K given and places of equal share) it says so, and what rests on it is conditional on it
 (open, §4); F4's and F5's comparisons with the page are checks against its code, not derivations, and F8 is a report of
-draw's code (S17), not a derivation; F9 sorts F8 into engineering and geometry by Claude's reading (S19), and derives
-what the geometry is.
+draw's code (S17), not a derivation; F9 sorts F8 into engineering and geometry by Claude's reading (S19); only the
+mathematics inside its items is derived.
 
 - **F1. The Cauchy** (S11, D5, D6, D14). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the
   even turn of S11; uniform in a would give another law, and uniform in s on s ≥ 0 none, since it cannot be normalized.
@@ -318,29 +318,30 @@ what the geometry is.
   they stand half a place off them (all this with the focus whole; between, the page's buttons sit f − round(f) off the
   stage's turns, F5), the median inside the focus button and not on an edge; with the thumb γ, s/γ stands for s. Per
   unit of the tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
-- **F4. The toolbar's gaps** (S8, D9, D10, F3; K here is the page's count over its half turn, the array's n, in T131's
-  naming, S18). Buttons of one flat width w meet about the focus, the focus button centred on it, P = w/tan(π/K): the
-  focus's neighbours a width w from it, as the page sets P (the focus place itself is then 2P·tan(π/2K), a little under
-  w; flat buttons and places agree to first order). The place at x (x the tangent, pixels over P, F3) spans about w(1 +
-  x²), so its gap is about w·x²; over a bar of length S centred on the focus (as the page lays it, its half-length from
-  the focus each way) the total space between the buttons is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button
-  widths, L = S/w (the bar's length, not its count of buttons) and g = G/w, K ≈ π·√(L³/(12g)). Only equal flat cells
-  have gaps: places even in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S =
-  896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: in K at a given G
-  the formula runs above the page by 0.5%, 2.2% and 3.1%; in G at a given K, by about 1% at K = 87, 5% at 171 and 6.5%
-  at 536, and far above it at small K (29% at K = 40; S8: 339.5 against 226 at K = 30), so the excess is not steady in
-  K. Its own error against FDK's continuous form, G = S − (2wK/π)·arctan X with X below (K = 84, 173, 550 at these G; in
-  G at K = 87, 171, 536 the formula is 9%, 3% and 1.2% above it, the higher orders falling) then levels off:
-  `runs/fdk/check.py`'s next term, −π²S/(3K²) (from expanding tan(π/K) inside the first term, not from the series' X⁵
-  term, which is of order 1/K⁴), is of the same order in 1/K as the first and smaller only by the fixed ratio 4w²/S²,
-  about 1% in G here, so the level it settles to is set by L = S/w, not by K. The series behind it, in X =
-  S·tan(π/K)/(2w) (about πS/(2wK)), converges only for X ≤ 1, here K ≥ 33; at any K, X − X³/3 ≤ arctan X ≤ X − X³/3 +
-  X⁵/5 bounds the continuous form, so at S8's K = 30 the continuous form lies between 104 and 340 (it is 207.5); the
-  first-order formula is close to that upper bound (339.5 against 340.0 at K = 30, but 280.6 against 280.5 at K = 33, so
-  the bound does not dominate it) and lies above the continuous form at every K from 3 to 4999 here, checked
-  numerically, not by the inequality; most of the 3.1% in K at G = 1 is the page's counting of whole and part buttons at
-  the bar's ends (at G = 40 the 0.5% is two larger errors cancelling: the formula 4% above the continuous form in K, the
-  page 3.6%). Exact mathematics on a made-up layout, never evidence about the world.
+- **F4. The toolbar's gaps** (S8, D9, D10, F3; K here is the page's count over its half turn, the array's n,
+  Claude's name in the question T131 said yes to, S18). Buttons of one flat width w meet about the focus, the focus
+  button centred on it, P = w/tan(π/K): the focus's neighbours a width w from it, as the page sets P (the focus
+  place itself is then 2P·tan(π/2K), a little under w; flat buttons and places agree to first order). The place at x
+  (x the tangent, pixels over P, F3) spans about w(1 + x²), so its gap is about w·x²; over a bar of length S centred
+  on the focus (as the page lays it, its half-length from the focus each way) the total space between the buttons is
+  G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button widths, L = S/w (the bar's length, not its count of
+  buttons) and g = G/w, K ≈ π·√(L³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal share,
+  touch end to end. Checked by `runs/fdk/check.py` (FDK): at S = 896, w = 44, the page's K is 87, 171, 536 for G =
+  40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: in K at a given G the formula runs above the page by 0.5%, 2.2%
+  and 3.1%; in G at a given K, by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above it at small K (29% at
+  K = 40; S8: 339.5 against 226 at K = 30), so the excess is not steady in K. Its own error against FDK's continuous
+  form, G = S − (2wK/π)·arctan X with X below (K = 84, 173, 550 at these G; in G at K = 87, 171, 536 the formula is
+  9%, 3% and 1.2% above it, the higher orders falling) then levels off: `runs/fdk/check.py`'s next term, −π²S/(3K²)
+  (from expanding tan(π/K) inside the first term, not from the series' X⁵ term, which is of order 1/K⁴), is of the
+  same order in 1/K as the first and smaller only by the fixed ratio 4w²/S², about 1% in G here, so the level it
+  settles to is set by L = S/w, not by K. The series behind it, in X = S·tan(π/K)/(2w) (about πS/(2wK)), converges
+  only for X ≤ 1, here K ≥ 33; at any K, X − X³/3 ≤ arctan X ≤ X − X³/3 + X⁵/5 bounds the continuous form, so at
+  S8's K = 30 the continuous form lies between 104 and 340 (it is 207.5); the first-order formula is close to that
+  upper bound (339.5 against 340.0 at K = 30, but 280.6 against 280.5 at K = 33, so the bound does not dominate it)
+  and lies above the continuous form at every K from 3 to 4999 here, checked numerically, not by the inequality;
+  most of the 3.1% in K at G = 1 is the page's counting of whole and part buttons at the bar's ends (at G = 40 the
+  0.5% is two larger errors cancelling: the formula 4% above the continuous form in K, the page 3.6%). Exact
+  mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10, D10, F3; the seam as F6 names it). Each read lays the K boxes afresh about its focus F
   (T81); what follows is one read's laying, and which box is which from one read to the next is a labelling, kept below
   and on the page. The paint is a function p(u, t) of u, a position along a line with no end (the unwrapped turn, not
@@ -449,33 +450,34 @@ what the geometry is.
   directly, except at the horizon, where it gives none, and `chipsAt` reads a press back by the same arctangent, with
   the pitch the button itself (no 16 px), and a bar across and a bar down, each with its own K.
 - **F9. The geometry the toolbar reveals** (S19, F8; D5, F1, F2, F3, F4, F6; Claude's answer to T135's question, a
-  reading, open to Tom). Set aside what F8 shows to be engineering: the even row when the buttons fit, the pitch and its
-  16 px, the inset, the viewport's arbitrary width and the count it shows (T133, T134, the count by S18's reading of
-  T134), buttons partly shown, floating point at the horizon, the pointer's `clientX`, the throw and the wheel. What is
-  left is geometry, by Claude's reading, except where (5) says it is open. (1) n equal shares of a half turn: button k
-  at the turn (k − f)π/n, its place σ = tan((k − f)π/n). Equal shares of a turn carried by the tangent are the places of
-  the Cauchy: per unit σ there are (n/π)/(1 + σ²) buttons, so the button centres stand at the n points of equal turn,
-  each in one of the n places of equal share of a Cauchy in σ (the buttons themselves are flat, F3, F4), its median at
-  the focus, σ = 0, its quartiles at σ = ±1 (under F3's premise s = √2 ± 1, and when n is a multiple of 4 and f is whole
-  F2's edges 3n/4 and n/4, σ = +1 the first); the toolbar lays places as a Cauchy read lays them (D5 says a read is
-  Cauchy; the toolbar's are two-sided about its focus, its median there, where D6 and F2 lay the read on one line from
-  home with its median at a picked point, open, §4; that the toolbar is a read is not said, and in T120 the reader is
-  the finger). (2) One tangent makes all the places: from τ = tan(π/n), each next place by tangent addition, so the
-  places are (Claude's abstraction; the code takes at most n/2 steps each way and never passes σ = ∞, where at a tie the
-  orbit's point is ∞ and the code gives a large finite slope or none) the orbit of σ₀ under the cyclic group of order n
-  generated by the turn π/n acting on σ, and in the layout no angle is computed beyond τ and the nearest button's own
-  tangent σ₀ (F8). (3) The spacing grows as 1 + σ², the tangent's derivative: the places are even in the turn and widen
-  in σ (F2's widths, F4's gaps). (4) A place is read back by one arctangent, and turning the ring changes f alone: the
-  Cauchy's median stays at σ = 0, the bar's middle, and its scale P does not change; which button stands there changes.
-  (5) The half turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2 (that it is the geometry's
-  horizon a reading: asked it, Tom did not understand the question, T136; asked whether the point is part of the
-  geometry, he did not know, T137), where the numbering mod n meets itself, the code's wrap (that the wrap is geometry
-  is T121 and T127; that it falls here, in the geometry, is the same reading, left open by T137); σ with that point is a
-  circle (the projective line), which is F6's seam and F3's s = 0 or ∞. (6) P plays the Cauchy's scale (its value,
-  pitch/tan(π/n), is the pitch, engineering, over a factor set by n, which on the reading of §4 is the geometry's K; its
-  role is geometry): P out is σ = ±1, the place n/4 from the focus when n is a multiple of 4 and f is whole. What the
-  engineering does not reveal: whether the button pressed, held under the finger (F8), is the read's home (D6, §4), and
-  the median the write sets (T39), since no control moves σ = 0 (F8).
+  reading, open to Tom). Set aside what F8 shows to be engineering: the even row when the buttons fit, the pitch and
+  its 16 px, the inset, the viewport's arbitrary width and the count it shows (T133, T134, the count by S18's reading
+  of T134), buttons partly shown, floating point at the horizon, the pointer's `clientX`, the throw and the wheel. What
+  is left is geometry, by Claude's reading, except where (5) says it is open. (1) n equal shares of a half turn: button
+  k at the turn (k − f)π/n, its place σ = tan((k − f)π/n). Equal shares of a turn carried by the tangent are the places
+  of the Cauchy: per unit σ there are (n/π)/(1 + σ²) buttons, so the button centres stand at the n points of equal
+  turn, each in one of the n places of equal share of a Cauchy in σ (the buttons themselves are flat, F3, F4), its
+  median at the focus, σ = 0, its quartiles at σ = ±1 (under F3's premise s = √2 ± 1, and when n is a multiple of 4 and
+  f is whole F2's edges 3n/4 and n/4, σ = +1 the first); the toolbar lays places as a Cauchy read lays them (reading:
+  D5 says only that the read is Cauchy, not how a read lays its places; the toolbar's are two-sided about its focus,
+  its median there, where D6 and F2 lay the read on one line from home with its median at a picked point, open, §4;
+  that the toolbar is a read is not said, and in T120 the reader is the finger). (2) One tangent makes all the places:
+  from τ = tan(π/n), each next place by tangent addition, so the places are (Claude's abstraction; the code takes at
+  most n/2 steps each way and never passes σ = ∞, where at a tie the orbit's point is ∞ and the code gives a large
+  finite slope or none) the orbit of σ₀ under the cyclic group of order n generated by the turn π/n acting on σ, and in
+  the layout no angle is computed beyond τ and the nearest button's own tangent σ₀ (F8). (3) The spacing grows as 1 +
+  σ², the tangent's derivative: the places are even in the turn and widen in σ (F2's widths, F4's gaps). (4) A place is
+  read back by one arctangent, and turning the ring changes f alone: the Cauchy's median stays at σ = 0, the bar's
+  middle, and its scale P does not change; which button stands there changes. (5) The half turn closes: σ → +∞ and σ →
+  −∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon a reading: asked it, Tom did not
+  understand the question, T136; asked whether the point is part of the geometry, he did not know, T137), where the
+  numbering mod n meets itself, the code's wrap (that the wrap is geometry is T121 and T127; that it falls here, in the
+  geometry, is the same reading, left open by T137); that point is F6's seam and F3's s = 0 or ∞, and σ with it is a
+  circle (the projective line). (6) P plays the Cauchy's scale (its value, pitch/tan(π/n), is the pitch, engineering,
+  over a factor set by n, which on the reading of §4 is the geometry's K; its role is geometry): P out is σ = ±1, the
+  place n/4 from the focus when n is a multiple of 4 and f is whole. What the engineering does not reveal: whether the
+  button pressed, held under the finger (F8), is the read's home (D6, §4), and the median the write sets (T39), since
+  no control moves σ = 0 (F8).
 
 ## 4. Open
 
@@ -954,3 +956,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
   again: is the 90° point, where the tangent runs off to infinity and the numbering wraps, part of the geometry?)
 - **T138.** "did you uncover any geometry" (Said while Claude's question was pending: should Claude restructure the
   paper so every term is defined before it is used?)
+- **T139.** "classical does not ask about k" (Said after Claude's answer to T138, which called the geometry the toolbar
+  reveals classical; Claude's question then pending: should Claude restructure the paper so every term is defined before
+  it is used?)
