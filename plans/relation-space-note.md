@@ -176,20 +176,21 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   rule, `slope`, takes the same tie behind, at the quarter turn, where it draws no button, so a tied box is not shown);
   over successive reads, as F moves past k + K/2 + nK for any whole n, m steps by K and button k takes a new stretch:
   the buttons are reused, and the paint each holds changes. At any F the K boxes hold K whole-number stretches of the
-  turn line (for even K the seam box, at a quarter turn, has no place on the tangent bar, and the page draws K − 1 of
-  them, `fisheye-dial.html`'s `gaps` and layout skipping it), one run of the line about F, which, for odd K and for even
-  K with F − round(F) ≥ 0, is the read's run moved back by F − round(F) (page centres round(F) + j, the read's F + j);
-  for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end, behind
-  (checked numerically, K = 3 to 6); if successive reads' F go along the line without bound both ways, each at most K
-  from the last, every point of it is held in turn by the read's K boxes, by at most one at a time (on the page, for
-  even K, steps of K can leave the undrawn seam box's stretch unshown): so, looping, the K buttons capture the whole
-  paint; but a button holds a stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws
-  this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K
-  buttons gives the same places new paint; the page keeps a box on its stretch from one turn to the next until the seam,
-  which is that labelling, and draws the boxes on the whole-number grid, button k at the turn (k − f)π/K, so that
-  between whole f its boxes sit f − round(f) behind the read's, with the even-K exception above. (Reading: between two
-  reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere against the paint: the
-  two freedoms of S10.)
+  turn line (for even K the read's seam box, at the quarter turn, has no place on the tangent bar; the page's box for
+  it, moved back by F − round(F), is at that turn only when F is whole, where `fisheye-dial.html`'s `gaps` and `slope`
+  skip it and the page draws K − 1, and otherwise lies far out on the bar, past the window), one run of the line about
+  F, which, for odd K and for even K with F − round(F) ≥ 0, is the read's run moved back by F − round(F) (page centres
+  round(F) + j, the read's F + j); for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page the
+  box at the other end, behind (checked numerically, K = 3 to 6); if successive reads' F go along the line without bound
+  both ways, each at most K from the last, every point of it is held in turn by the read's K boxes, by at most one at a
+  time (on the page, for even K, steps of K can leave the undrawn seam box's stretch unshown): so, looping, the K
+  buttons capture the whole paint; but a button holds a stretch, not a part, because K is discrete: not literally (T46).
+  `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches
+  with the buttons, by K buttons gives the same places new paint; the page keeps a box on its stretch from one turn to
+  the next until the seam, which is that labelling, and draws the boxes on the whole-number grid, button k at the turn
+  (k − f)π/K, so that between whole f its boxes sit f − round(f) behind the read's, with the even-K exception above.
+  (Reading: between two reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere
+  against the paint: the two freedoms of S10.)
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a
   button holds changes only at F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves
   at one end and comes in at the other with the stretch K along. The circle has no end of its own, so the seam is the
@@ -203,9 +204,13 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   standard step taken here; the handover is the doubling a quarter turn on, since tan(2θ − π/2) = ½(s − 1/s), F3; with
   h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2, so the handover and the doubling D are conjugate by a rotation, which takes
   weights with a density to weights with a density and keeps the even turn, so uniqueness for one is uniqueness for the
-  other), so with the exchange as well it is the one weight S11 names. Whether a weight with no density is unchanged by
-  both is not settled here; the archived paper says "the one smooth rational weight". The archived paper says "needing
-  no premise about a weight" and "the weight is laid on them"; S11 keeps Tom's approved wording.
+  other), so with the exchange as well it is the one weight S11 names. With the exchange the density is not needed
+  (Claude's derivation, checked by hand): a weight unchanged by D and by the exchange R(θ) = π/2 − θ is unchanged by
+  D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so by N, and so by N∘R(θ) = θ + π/2, a quarter turn on; D takes back each interval
+  of 2^−n of the half turn to two of half its length a quarter turn apart, which that shift exchanges, so each holds
+  half its weight, and every such interval holds its share: the even turn, of any weight, with or without a density. The
+  archived paper says "the one smooth rational weight". The archived paper says "needing no premise about a weight" and
+  "the weight is laid on them"; S11 keeps Tom's approved wording.
 
 ## 4. Open
 
@@ -224,10 +229,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   end to end (F3, F4), so on the toolbar gaps come only from flat buttons laid on them.
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
-- Gravity (T16, "gravity can say how […] compared to b with out division", cut where T16 names what §5's head
-  withdraws), left open: how a relation space interacts with the larger environment, which is unique to each relation
-  space (T62). A reading of T16, also open: a = b found by order alone, with no division; s = b/a itself is a quotient,
-  only how the law is written.
+- Gravity (T16, "[…] gravity can say how compared to b with out division", cut before "gravity" where T16 names what
+  §5's head withdraws), left open: how a relation space interacts with the larger environment, which is unique to each
+  relation space (T62). A reading of T16, also open: a = b found by order alone, with no division; s = b/a itself is a
+  quotient, only how the law is written.
 - How S11's weight, which needs the signed slope over the whole line, stands to D1's quarter turn, a, b ≥ 0; T48 does
   not give the signed slope.
 - What D4's "the scale" (T38) names, now that a and b carry no scale (D2).
