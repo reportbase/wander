@@ -42,7 +42,7 @@ error dial (§4), the stage, the play and the buttons (§3 and §5). [D7, D9, D1
 
 ## 2. The read's capacity and its median
 
-**How a read is done.** Tom: laying the slots and setting the median are different. First lay the discrete and reused K
+**How a read is done.** Tom: laying the slots and setting the median are different. First lay the discrete and reused
 slots in such a way that they seem to be continuous; second set the median, forcing the paint closer or farther away
 from the embedded vantage (reading: "it" as "or"). This is what must be done conceptually or geometrically; the precise
 details are probably very different between different relation spaces, and the toolbar on `fisheye-dial.html` is one
@@ -235,11 +235,11 @@ pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/�
 times. For even K the stage's turns are the edges of the places of the law above (F2), all but the seam's turn, which is
 the range's end; for odd K, their middles in angle (each place's median), not in slope. The toolbar lays out the stage
 (the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons are the
-stage's K places as drawn (reading), flat, agreeing with the places to first order (§4), and for even K, on the page,
-one fewer when the focus is whole (the seam's box is then at the quarter turn, otherwise past the window, §5). On the
-page each button is centred on its turn, so for odd K the buttons are centred on the places' medians, their middles in
-turn (flat, so not the places themselves), and for even K they stand half a place off them (with the focus whole;
-between, the page's buttons sit f − round(f) off the stage's turns, f the page's focus, button k at the turn (k −
+stage's K places as drawn (reading), flat, agreeing with the places to first order at the focus (§4), and for even K, on
+the page, one fewer when the focus is whole (the seam's box is then at the quarter turn, otherwise past the window, §5).
+On the page each button is centred on its turn, so for odd K the buttons are centred on the places' medians, their
+middles in turn (flat, so not the places themselves), and for even K they stand half a place off them (with the focus
+whole; between, the page's buttons sit f − round(f) off the stage's turns, f the page's focus, button k at the turn (k −
 f)π/K), the median inside the focus button and not on an edge. [F3, F4, F5, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
@@ -337,10 +337,27 @@ F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. On the
-page's labelling the stretch a button holds changes only at F ± K/2 buttons (reading: the horizon, undefined, §8), a
-quarter turn of the stage from the focus: there a button leaves at one end and comes in at the other with the stretch K
-along; the circle has no end of its own, so the seam is the stage's. Tom: the wrap around is the discrete meeting the
+page's labelling the stretch a button holds changes only at F ± K/2 buttons (the toolbar's horizon, below), a quarter
+turn of the stage from the focus: there a button leaves at one end and comes in at the other with the stretch K along;
+the circle has no end of its own, so the seam is the stage's. Tom: the wrap around is the discrete meeting the
 continuous (reading: the wrap around as this seam). [S9, S10, D11, F6]
+
+**The toolbar, as draw lays it.** The toolbars are the source of truth (Tom), and what they do is read from draw's code
+(`makeRing` and `RING_CAUCHY` in `draw.html`), which `fisheye-dial.html` follows. Buttons that fit side by side stand in
+one even row, and nothing turns. Otherwise K is the number of buttons, n: they share a half turn, button k at the turn
+(k − f)π/n from the focus f, the bar's middle, each drawn flat at its own width at x = P·tan((k − f)π/n), P =
+pitch/tan(π/n), so the focus's neighbours stand a pitch apart. The slopes come from one tangent, t = tan(π/n): the
+focus's own, then out by tangent addition, s′ = (s + t)/(1 − s·t) one way and (s − t)/(1 + s·t) the other, stopping
+where the denominator reaches 0, at the turn π/2 from the focus. Buttons are numbered mod n, so the one n/2 ahead is the
+one n/2 behind: the wrap is at the turn π/2 from the focus, the toolbar's horizon, where its two far ends meet; a button
+there, or past the bar's ends, is not drawn. A press reads the button under the finger back by one arctangent, i₀ = f +
+(n/π)·arctan(x/P); a drag sets f = i₀ − (n/π)·arctan(x/P), so that button stays under the finger and the ring turns
+under it. The flat buttons' spacing grows as 1 + s² out from the focus (n = 40, pitch 48 pixels: 48.0, 48.6, 49.8, 51.7,
+54.5, 58.1), the gap of §4. Its s = 1 is at x = P, the button n/4 from the focus, with no control to move it. On the
+toolbar x = ½(s − 1/s) (§3), so s = 0, the stage's seam, is its horizon, not its focus. (Readings: the toolbar's K is
+the number of its buttons; home at the start of the pan is the button pressed, held under the finger, while the bar
+stays laid about its middle; the seam above is this wrap; where the paper and the toolbars differ on what the toolbars
+do, the toolbars are correct.) The slopes were checked by running draw's code at n = 12 and 13. [F8, F3, F4, F6, D6]
 
 ## 6. The weight
 
@@ -441,8 +458,11 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   of a line out to the horizon, below.
 - Who sets the median: the write sets it, the embedded read defines it, and the read picks a point away from home to
   define it (all Tom's); the read and the write are kept apart, and Tom approved the reader (not the read) setting it by
-  its write. How the read's defining and picking stand to the write's setting is open; Tom tells the embedded vantage to
-  set the median, second, after laying its slots.
+  its write. How the read's defining and picking stand to the write's setting is open; Tom puts setting the median
+  second, after laying the slots (reading: by the one whose embedded vantage he names). Who sets the tolerance (the
+  error dial, the write's) and who selects K (the finger lays the slots) is open likewise.
+- How the toolbar's s = 1, at x = P, the button n/4 from its focus, fixed by n and the pitch with no control to move it
+  (§5), stands to Tom's second step, setting the median.
 - Claude's premises in §3: the even turn in s/γ, on which the thumb-γ law, the laying of places and the stage's match to
   them rest; the same even turn carried over to r/m on the read's line from home, on which its edges m·tan(πj/2K) and
   density there rest; the stage linear in θ; K taken the same across reads in §5. None is in Tom's words.
@@ -479,22 +499,21 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   buttons and the curve (§2); whether that gap falls on the read's slots is the item on the read's gaps above (reading:
   places even in angle touch end to end, which is the continuous side, and their swelling, 1 + (r/m)², is not a gap; the
   gap is between the flat drawing and the curve, which exists at every K whatever the read's slots are, so the tolerance
-  bounds it either way). Tensions not settled: the seam of §5 puts the wrap a quarter turn from the toolbar's focus,
-  while the reading above puts it on the line from home, and home need not be the focus; Tom: where the wrap falls is
-  not a detail of each relation space, the geometry is universal (reading, asked of Tom: the wrap always at the horizon,
-  a quarter turn from home, so the two differ only in which point is measured from); if the read's line is taken as s,
-  home is s = 0, which §3 makes the stage's seam and §5 reads as the wrap, so the wrap would fall at home, against that
-  reading; asked whether the wrap is always at the horizon, Tom: the toolbars are working, and what they are doing is to
-  be found by reverse engineering them (T128); the read's places being the toolbar's slots, while the reader has no
-  ideas about the array of buttons (reading: it lays the slots without knowing the array); "all it has to do is lay down
-  k slots" beside the read's picked point and chosen median, answered by Tom: they are different, first the slots are
-  laid, then the median is set; the order is conceptual and the precise details differ between relation spaces, so §3's
-  edges m·tan(πj/2K) depend on m by one case's detail, its scale m, not in conflict with the order (reading); the
-  toolbar is another; whether the tangent layout itself is the universal geometry or a detail is open; and if Tom's "no"
-  (T119) denied the wrap, it would stand against his word that the wrap is geometry's gift (T121).
+  bounds it either way). Where the wrap falls is answered by the toolbars, the source of truth (Tom; §5): at the turn
+  π/2 from the bar's focus, its horizon; the geometry is universal (Tom); s = 0, the stage's seam, is on the toolbar its
+  horizon, so the reading that the wrap falls at home is not taken; home at the start of the pan is the button pressed,
+  held under the finger, while the bar stays laid about its middle (reading), so whether the read's one line from home
+  is measured from the press or from the bar's middle is what remains of how it stands to the bar. Tensions not settled:
+  the read's places being the toolbar's slots, while the reader has no ideas about the array of buttons (reading: it
+  lays the slots without knowing the array); "all it has to do is lay down k slots" beside the read's picked point and
+  chosen median, answered by Tom: they are different, first the slots are laid, then the median is set; the order is
+  conceptual and the precise details are probably very different between relation spaces, so §3's edges m·tan(πj/2K)
+  depend on m by one case's detail, its scale m, not in conflict with the order (reading); the toolbar is another;
+  whether the tangent layout itself is the universal geometry or a detail is open; and if Tom's "no" (T119) denied the
+  wrap, it would stand against his word that the wrap is geometry's gift (T121).
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
-- How the law's median stands to the relation space's, beyond falling at one point.
+- How the law's median stands to the relation space's, beyond falling at one point (from §3's law, the note's F1).
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
   the relation space's is at a = b, which the read does not know. Also open: which of the two medians Tom meant when he
