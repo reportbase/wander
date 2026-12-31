@@ -52,6 +52,8 @@ the record and not in force.
    (T35, T37). The toolbar is the example: at about 30 buttons the fisheye distortion is not noticeable (T36). The
    toolbar derives K: given the button and the error allowed, the total space between the buttons on the bar, K follows
    (T41).
+9. **The stage.** What the toolbar lays out is the stage (T43). Any play can be rotated through the stage, and the stage
+   connects the start and end of any play. The play is continuous, which means its start and end are unknowable (T43).
 
 ## 2. Tom's words
 
@@ -135,6 +137,10 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
 - **T42.** "I don't know.  you have various options to create sells l seamless tiles" (asked what plays the bar's length
   and the button where there is no screen; "sells l" read as "cells or"). Then, of the additions, offered by Claude:
   "yes".
+- **T43.** "what you have created is the stage.   you can rotate any play though the stage and it will connect the start
+  and end of any play.  but the play is continuous which just means the start and end are unknowable." (Of
+  `fisheye-dial.html`, after Claude's reading that the toolbar is the Cauchy density map.) Then, of item 9, offered by
+  Claude: "yes".
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
@@ -236,6 +242,13 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   where the density is flat, at the focus; a larger K takes a smaller slice of the Cauchy onto the bar, nearer its top,
   and the gaps close without ever being nothing. The page's array is the Cauchy across times the Cauchy down, two
   one-dimensional maps multiplied, not the two-dimensional Cauchy, which is round.
+- **The stage and the play** (item 9, T43). The stage is the layout, K places at equal turns laid by the tangent, the
+  Cauchy density map: neither the buttons nor what is drawn, and the same whatever goes through it. A play is whatever
+  is turned through it: the page's buttons, a drawing, any array. draw's toolbar code says the same (`draw.html`,
+  `makeRing`, 7 Dec 2026: "the array of buttons ... the play laid on the Cauchy's stage"). On the page a button that
+  turns off one end comes in at the other: the stage joins start and end at the horizon, the half turn, whatever the
+  play. A continuous play marks no start, so the join is not found in the play; it is only where the stage puts it.
+  `all-round.html` is a play with ends, meeting at the join; `endless.html` one with none, joined all the same.
 - **No screen needed** (T42). Measured in buttons, n = S/b buttons span the bar and g = G/b is the error allowed, a
   share of a button: K ≈ π·√(n³/(12g)). The pixel drops out; a screen only gives n and g.
 - **Ways to lay seamless cells** (T42). Even in angle, K places of π/2K, as on the ring: seamless at every K, no gap, no
@@ -263,8 +276,9 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **The Gaussian mean** (item 3): named by Tom as the outside (T29), the write (T38); its content so far is Claude's
   reading in §3.
 - **Home and the horizon** (T18; the horizon is used in item 8). **Seamlessly**, **noticeable**, **nonsense** (item 8).
-  From the archived papers and the kept rules, and in no item here: **the stage**, **the paint**, **physical space**,
-  **the bridge**.
+  From the archived papers and the kept rules, and in no item here: **the paint** (whether it is the play, item 9),
+  **physical space**, **the bridge**.
+- **The stage** beyond the toolbar's layout (item 9, T43), and **the play** beyond what is turned through it.
 - **The near field and the far field** (item 7, T39).
 - **Relation**, **geometry**, **vantage**, **the error dial**, **the fisheye distortion**, **the toolbar** (items 4, 6,
   8).
