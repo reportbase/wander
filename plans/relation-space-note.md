@@ -74,11 +74,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   by T37 and T55), the write has gaps (Claude's joining of T35's condition to T37's words), and maybe the write will
   write nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about
   30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space and that toolbar
-  implementation, T53); this demo could be used to derive K (the 30 is of draw's toolbar, T53, not of
-  `fisheye-dial.html`, where by F4 K = 30 leaves about 340 pixels of gaps at S = 896, w = 44) (T41; reading:
-  `fisheye-dial.html`, its toolbar). Which way of laying cells the write takes is the dials question (T65's word;
-  reading: one dial or both), unique to each relation space and embedded read (T42, T65). How distortion affects the
-  embedded read and write is unique to each (T66).
+  implementation, T53); this demo could be used to derive K (reading: the 30 is of the toolbar T53 speaks of, not of
+  `fisheye-dial.html`, where at S = 896, w = 44 the page's K = 30 leaves about 226 pixels of gaps, by
+  `runs/fdk/check.py`; F4's first-order formula gives 340, too high at small K) (T41; reading: `fisheye-dial.html`, its
+  toolbar). Which way of laying cells the write takes is the dials question (T65's word; reading: one dial or both),
+  unique to each relation space and embedded read (T42, T65). How distortion affects the embedded read and write is
+  unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
