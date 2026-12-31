@@ -41,7 +41,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   stage (T43, S9).
 - **D12. The buttons.** The K buttons (T44, T47). (Reading: the stage's K places as drawn on the toolbar.)
 - **D13. The proportional near field.** The immediate environment of a discrete thing, where its read capacity must be
-  focused, because it has the most impact (T50).
+  focused, because it has the most impact (T50; reading: T50's "this" taken as the environment, not the focusing).
 
 ## 2. What holds
 
@@ -52,13 +52,15 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S4.** Removed (T74, T75).
 - **S5. Counting and reading.** The unembedded counts; the read is always embedded (T70).
 - **S6. Embedded.** Embedded, one stands on a particular a/b with no idea which a or which b (T23). The read is Cauchy
-  and is always embedded (T70). a = b is of no concern to the embedded reader: it has no idea what a and b are, and
-  knows only where it is standing (T89).
+  and is always embedded (T70). a = b is of no concern to the embedded user: it has no idea what a and b are, and knows
+  only where it is standing (T89). (Reading: what the embedded read has is its capacity, K, split at its median, T93,
+  not a place in the relation space, T59.)
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T52). Tom does not think a = b is preferred:
   the embedded reader has no idea where it is located in the relation space (T59, T23). The write sets the median, and
   so defines the near field and the far field for the read (T39). The embedded read has no idea where a = b is: it sits
-  on the relation space, but has no idea where (T87).
+  on the relation space, but has no idea where (T87). a = b is very important, just not to the embedded read. The read
+  is all about its capacity; its median is for K: it splits K (T93).
 - **S8. K and the error dial.** With a median, K follows (T33). (Reading: in F4 the error dial, the button size and the
   bar's length give K, the median being at the focus.) The fisheye distortion factors in somehow (T34). Where K is not
   laid seamlessly over the read's horizon (T35), the write has gaps, and maybe the write will write nonsense (T37); the
@@ -67,7 +69,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells the write
   takes is the dials' question, unique to each relation space and embedded read (T42, T65). How distortion affects the
   embedded read and write is unique to each (T66).
-- **S9. The stage and the play.** Any play can be rotated through the stage, and the stage connects the start and end of
+- **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
   circle: that is the interlock (T44). The K buttons are reused, being discrete, and loop around continuously to capture
@@ -86,17 +88,17 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   own discrete terms (T49). The relation space's interaction with the larger environment is unique to each relation
   space (T62). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint (S10, F5),
   are cases of it.)
-- **S13. Choosing the median.** How the median is chosen is unknown (T50). A discrete thing is embedded in an
-  environment that extends unknowably far away from it, and has only a discrete capacity to read it (T50, S12). Its
-  immediate environment has the most impact, so its read capacity must be focused there: the proportional near field
-  (T50). The far field becomes logarithmically less impactful (T51). A discrete thing can optimize its discrete read
-  capacity by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors
-  known only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after;
-  T52 says a smaller median gives more of the read capacity to the near field and serves as a zoom. The embedded reader
-  chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it, a
-  large median on things far from it (T90). (Reading: the embedded reader chooses the median and sets it by its write,
-  T39, T70, T90.) (Note: F2 gives K/2 places each side of the median for even K; how F2's coordinates stand to "close"
-  is open, §4.)
+- **S13. Choosing the median.** How the median is chosen is unknown (T50) (in part answered by T90, below). A discrete
+  thing is embedded in an environment that extends unknowably far away from it, and has only a discrete capacity to read
+  it (T50, S12). Its immediate environment has the most impact, so its read capacity must be focused there: the
+  proportional near field (T50). The far field becomes logarithmically less impactful (T51). A discrete thing can
+  optimize its discrete read capacity by laying more of it in the near field and less in the far field. This is a
+  dynamic choice, based on factors known only to the discrete thing (T51). The discrete read capacity is split at the
+  median, half before and half after; T52 says a smaller median gives more of the read capacity to the near field and
+  serves as a zoom. The embedded reader chooses a median that reflects its situation: a small median focuses its
+  discrete capacity on things close to it, a large median on things far from it (T90). (Reading: the embedded reader
+  chooses the median and sets it by its write, T39, T70, T90.) (Note: F2 gives K/2 places each side of the median for
+  even K; how F2's coordinates stand to "close" is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68;
   from the archived *Reads and Writes* §2, "K is a read's, and not three members' at once",
@@ -109,17 +111,15 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - **F1. The Cauchy** (S6, S7, S11). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
   turn of S11; uniform in s or in a would give another law. F2 and F3 rest on the same premise. Then s = b/a has density
   2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ the density is
-  2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6). (Not derived here: on the
-  reading of T16 that §4 leaves open, "gravity can say how compared to b with out division", a = b is found by order
-  alone, with no division; s = b/a itself is a quotient, only how the law is written.) Swapping a and b takes thumb γ to
-  1/γ; it fixes the median only at γ = 1.
+  2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6).  Swapping a and b takes
+  thumb γ to 1/γ; it fixes the median only at γ = 1.
 - **F2. The places need the median** (S7, F1). K is given and the median places it; that K follows from the median (S8)
   is not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
-  once the median is chosen. K/2 lie on each side of the median for even K; for odd K the median falls inside the middle
-  place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie K·(2/π)·arctan(r/γ) of them (the half-Cauchy's
-  cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s (F3), the count within a given turn
-  is the same whatever γ is. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest
-  toward the horizon; its width over s is least at the median, π/K.
+  once the median is chosen. This is K split at its median (T93): K/2 lie on each side of the median for even K; for odd
+  K the median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie
+  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
+  stands for s (F3), the count within a given turn is the same whatever γ is. With the thumb at 1 a place at s is about
+  (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at the median, π/K.
 - **F3. The stage is the Cauchy** (D10, F1). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the
   slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So, with the thumb
   at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is s = 1 in the relation space's
@@ -183,7 +183,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
 - Gravity (T16, "gravity can say how compared to b with out division"), left open: how a relation space interacts with
-  the larger environment, which is unique to each relation space (T62).
+  the larger environment, which is unique to each relation space (T62). A reading of T16, also open: a = b found by
+  order alone, with no division; s = b/a itself is a quotient, only how the law is written.
 - How S11's weight, which needs the signed slope over the whole line, stands to D1's quarter turn, a, b ≥ 0; T48 does
   not give the signed slope.
 - How D7's near field of fixed size (T76) stands to D13's "proportional near field" (T50).
@@ -191,8 +192,9 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   0, a smaller median puts more places within r (F2); about the median it does not (F3); the read knows only where it
   stands (T89), and T59 and T61 weigh against a fixed place in the relation space.
 - How the median, relative to the discrete thing (D6, T61), stands to F1 and F2, which place it at s = γ on the slope.
-  In part answered by T87 and T89: the read has no idea where a = b is, nor what a and b are, and knows only where it
-  stands; F1 to F3's a = b, s and γ are coordinates the note writes, not anything the read knows.
+  In part answered by T87, T89 and T93: the read has no idea where a = b is, nor what a and b are; its median splits K
+  (T93), and F1 to F3's s = γ is where that split falls in the relation space's coordinates, which the note writes and
+  the read does not know.
 - S11's weight is left unchanged by the exchange and the doubling only at thumb 1 (F1, F7); how a read whose median is
   laid where it is (D6, T87) stands to that weight is open.
 - How this geometry would be reflected in physical systems (T91).
@@ -400,3 +402,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T92.** "yes" (Asked, after the twenty-eighth cold read, 9 of 10, whether to add to S13 the reading that the embedded
   reader chooses the median and sets it by its write, rather than leave it open in §4, and to fix S6, D11, F5 and S13 as
   Claude proposed.)
+- **T93.** "a=b is very important just not to the embedded read.  it's all about the reads capacity, all about it.   the
+  reads median is for k, it  splits k.   I don't think you understand that." (After the twenty-ninth cold read, 8.5 of
+  10, and Claude's proposals on F1 and S6.) Then, of S6, S7, F1, F2, §4 and three fixes as Claude offered them: "yes".
