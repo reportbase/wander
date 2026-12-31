@@ -47,10 +47,10 @@ D6]
 **Who sets it.** The write sets the median, and so defines the near field and the far field for the read. The embedded
 reader chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it,
 a large median on things far from it. Tom says (T52) a smaller median gives more of the read capacity to the near field
-and serves as a zoom; whether a smaller median puts more of its places close depends on where "close" is counted from,
-and §3 (the places) works this out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses the
-median and sets it by its write. Reading: the near field is a region of fixed size about the discrete thing, its
-immediate environment, and the far field the rest; where it sits is open, §8.) How the median is chosen is otherwise
+and serves as a zoom (Tom's word); whether a smaller median puts more of its places close depends on where "close" is
+counted from, and §3 (the places) works this out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader
+chooses the median and sets it by its write. Reading: the near field is a region of fixed size about the discrete thing,
+its immediate environment, and the far field the rest; where it sits is open, §8.) How the median is chosen is otherwise
 unknown, and open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the near and far fields,
 may be taken for the median). [D6, D7, S7, S13, §4]
 
@@ -67,8 +67,9 @@ thing. [S12, S13, D13]
 What follows in this section is mathematics from §1 and §2 [F1–F3]; in §4–§6 a paragraph cites an F for any part of it
 that is derived, and the rest of it is definitions and statements drawn from Tom's words (some, like §5's stage and
 play, stated and not derived). The mathematics is Claude's derivation, with the classical piece named where there is
-one. The law and the ergodicity behind the weight are classical, the uniqueness from it a standard step; the stage's
-identity and the page's run of boxes (K = 3 to 6) were checked numerically, and the gaps by `runs/fdk/check.py`.
+one. The law is classical (the ergodicity behind the weight and the uniqueness from it are §6's [F7]); the stage's
+identity and the page's run of boxes (K = 3 to 6) were checked numerically, and the gaps by `runs/fdk/check.py` [F3, F4,
+F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
@@ -90,15 +91,16 @@ narrowest at s = 0 and widest toward the horizon; its width over s is least at t
 
 **The stage.** φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b). So,
 with the thumb at 1, the stage's K places (reading: place k at the turn kπ/K from the focus, laid on a line by its
-tangent, each π/K of turn and centred on its turn) hold equal shares of the law, as any K places of equal turn do, and
-the focus is s = 1 in the paper's coordinates, which the read does not know; with the thumb γ, s/γ stands for s. Per
-unit of the tangent x (per pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/π)/(1 + x²)
-places: the Cauchy density, K times. For even K the stage's turns are the edges of the places of the law above (F2), all
-but the seam's turn, which is the range's end; for odd K, their middles in angle (each place's median), not in slope.
-The toolbar lays out the stage (the definition; reading: of Tom's "what you have created is the stage", said of the
-demo); its K buttons are the stage's K places as drawn (reading). On the page each button is centred on its turn, so for
-odd K the buttons are the places, and for even K they stand half a place off them, the median inside the focus button
-and not on an edge. [F3, D10, D12]
+tangent; each, as follows, π/K of turn and centred on its turn) hold equal shares of the law, as any K places of equal
+turn do, and the focus is s = 1 in the paper's coordinates, which the read does not know; with the thumb γ, s/γ stands
+for s. Per unit of the tangent x (per pixel, divide by P, the tangent line's pixels per unit of x, §4) there are
+(K/π)/(1 + x²) places: the Cauchy density, K times. For even K the stage's turns are the edges of the places of the law
+above (F2), all but the seam's turn, which is the range's end; for odd K, their middles in angle (each place's median),
+not in slope. The toolbar lays out the stage (the definition; reading: of Tom's "what you have created is the stage",
+said of the demo); its K buttons are the stage's K places as drawn (reading), flat and agreeing with the places to first
+order (§4), and for even K one fewer drawn (§5). On the page each button is centred on its turn, so for odd K the
+buttons are the places, and for even K they stand half a place off them, the median inside the focus button and not on
+an edge. [F3, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
@@ -108,12 +110,12 @@ The toolbar works fine with distortions; it is just not uniform. On a toolbar of
 the total space between the buttons. For the toolbar how much to allow is an aesthetic question; for other relation
 spaces it may be functional. Where K is not laid seamlessly over the read's horizon, the write has gaps (Claude's
 joining of the two), and maybe the write will write nonsense. Which way of laying cells to take is the dials question
-(reading: the write takes it; one dial or both), unique to each relation space and embedded read; how distortion affects
-the embedded read and write is unique to each. The fisheye distortion factors in somehow; on the toolbar, at about 30
-buttons it is not noticeable (Tom: an observation of that relation space and that toolbar, T53); the demo could be used
-to derive K (reading: `fisheye-dial.html`, its toolbar; reading: the 30 is of the toolbar Tom speaks of, not of that
-page, where at S = 896, w = 44 the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; the
-first-order formula below gives 340, too high at small K). [D9, S8, F4]
+(reading: the write takes it; one dial or both, from the page's two dials), unique to each relation space and embedded
+read; how distortion affects the embedded read and write is unique to each. The fisheye distortion factors in somehow;
+on the toolbar, at about 30 buttons it is not noticeable (Tom: an observation of that relation space and that toolbar,
+T53); the demo could be used to derive K (reading: `fisheye-dial.html`, its toolbar; reading: the 30 is of the toolbar
+Tom speaks of, not of that page, where at S = 896, w = 44 the page's layout at K = 30 leaves about 226 pixels of gaps,
+by `runs/fdk/check.py`; the first-order formula below gives 340, too high at small K). [D9, S8, F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
@@ -148,17 +150,19 @@ F + j + ½), at the turn jπ/K from the focus, for the K whole numbers j from �
 −K/2 + 1 to K/2 for even K. The boxes are one run of the line about F; for odd K it ends at F ± K/2, the seam, the
 read's horizon, a quarter turn from the focus, and for even K the box at j = K/2 is centred on the seam. Which box is
 which from one read to the next is a labelling; on the page's labelling, button k lies on [m − ½, m + ½) with m = k +
-K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, when F is k + K/2 + nK, for any K, taken to
-the side ahead of F); for odd K, and for even K with F − round(F) ≥ 0, the page's run is the read's moved back by F −
-round(F) (the page's centres round(F) + j, the read's F + j), and for even K with F − round(F) < 0 the read's seam box,
-ahead of F, is on the page the box at the other end, behind; and as F moves past k + K/2 + nK for any whole n, m steps
-by K and button k takes a new stretch. For even K the seam box, at a quarter turn, has no place on the tangent bar, and
-the page draws K − 1 boxes. If successive reads' F go along the line without bound both ways, each at most K from the
-last, every point is held in turn by the read's K boxes, by at most one at a time (on the page, for even K, steps of K
-can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not a mark in the play.
-`fisheye-dial.html` draws this, checked in a browser: turning the bar by 3 buttons carries the stretches with the
-buttons, by K buttons gives the same places new paint. (Reading: between two reads the paint can change and the next F
-can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
+K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, when F is k + K/2 + nK, for any K, taken by
+the page's labelling to the side ahead of F; the page's position rule takes the same tie behind, at the quarter turn,
+where it draws no button, so a tied box is not shown); for odd K, and for even K with F − round(F) ≥ 0, the page's run
+is the read's moved back by F − round(F) (the page's centres round(F) + j, the read's F + j), and for even K with F −
+round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end, behind; and as F moves past k +
+K/2 + nK for any whole n, m steps by K and button k takes a new stretch. For even K the seam box, at a quarter turn, has
+no place on the tangent bar, and the page draws K − 1 boxes. If successive reads' F go along the line without bound both
+ways, each at most K from the last, every point is held in turn by the read's K boxes, by at most one at a time (on the
+page, for even K, steps of K can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the
+focus, not a mark in the play. `fisheye-dial.html` draws this, checked in a browser: turning the bar by 3 buttons
+carries the stretches with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the
+paint can change and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5,
+F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived; the circle
@@ -166,17 +170,17 @@ has no end of its own, so the seam is the stage's. [S9, D11, F6]
 
 ## 6. The weight
 
-The Cauchy mechanism can be stated without an angle, as the one weight the exchange and the doubling leave unchanged.
-(Reading: the exchange s → 1/s, the doubling s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs the
-signed slope over the whole line, more than the quarter turn of §1, which Tom's approved words do not give (Claude's
-extension). There the even turn is uniform on the signed half turn. Among weights with a density, only the even turn is
-unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic
-for the even turn, and Proposition 5, the handover s → ½(s − 1/s); uniqueness from ergodicity is a standard step taken
-here). The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn (with
-h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other; it is named because the
-cited proposition is stated for it. The exchange leaves the even turn unchanged as well, so it is the one weight named
-above. The relation space's own, needing no premise, is the pair, the ends and the exchange. Whether a weight with no
-density is unchanged by both is not settled. [S11, F7]
+The Cauchy mechanism can be stated without an angle, as the one weight the exchange and the doubling leave unchanged
+(among weights with a density, below). (Reading: the exchange s → 1/s, the doubling s ⊕ s = 2s/(1 − s²).) The doubling
+sends s > 1 below 0, so it needs the signed slope over the whole line, more than the quarter turn of §1, which Tom's
+approved words do not give (Claude's extension). There the even turn is uniform on the signed half turn. Among weights
+with a density, only the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv
+1908.04006, Lemma 6, the doubling ergodic for the even turn, and Proposition 5, the handover s → ½(s − 1/s); uniqueness
+from ergodicity is a standard step taken here). The handover is the doubling a quarter turn on, conjugate to it by a
+rotation that keeps the even turn (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for
+the other; it is named because the cited proposition is stated for it. The exchange leaves the even turn unchanged as
+well, so it is the one weight named above. The relation space's own, needing no premise, is the pair, the ends and the
+exchange. Whether a weight with no density is unchanged by both is not settled. [S11, F7]
 
 ## 7. Embedding and members
 
@@ -222,5 +226,5 @@ Open, as the note lists them [§4]:
 No physics run, no demo beyond `fisheye-dial.html`, and nothing from the archived papers beyond what the note cites. A
 passage is added from the archive only when Tom asks, and only where the note allows it. Tom's "equal to each other by
 definition" and "of equal size by definition" are left out of the relation space's account (§1) pending Tom, Claude
-reading them as of the relations' size; they name no A or B, so the note's withdrawal does not cover them in words, and
-whether they stand is open (§8). [S1, §4]
+reading them as of the relations' size; the note's withdrawal does not cover them in words, and whether they stand is
+open (§8). [S1, §4]

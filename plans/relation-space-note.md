@@ -52,8 +52,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 
 - **S1. Anchored.** The relation space is all the ways two relations stand to each other (T40); relations are anchored
   to each other (T30). (T30's "equal to each other by definition" and T40's "of equal size by definition" are left out
-  pending the owner: Claude's reading is that they speak of the relations' size; §5's head withdraws only words that
-  name an A or a B, which these do not, so whether they stand is open, §4.)
+  pending the owner: Claude's reading is that they speak of the relations' size; §5's head does not withdraw them in
+  words, so whether they stand is open, §4.)
 - **S2.** Removed (T74, T75).
 - **S3. Knowing a and b.** If a and b are known, the complete relation space is known (T2).
 - **S4.** Removed (T74, T75).
@@ -61,7 +61,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S6. Embedded.** Embedded, one stands on a particular a/b with no idea which a or which b (T23). The read is Cauchy
   and is always embedded (T70). a = b is of no concern to the embedded user: it has no idea what a and b are, and knows
   only where it is standing (T89). (Reading: what the embedded read has is its capacity, K, split at its median (T93);
-  it knows where it stands (T89), not where that is in the relation space (T87).)
+  it knows where it stands (T89), not where that is in the relation space (T59, T87).)
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T52). Tom does not think a = b is preferred:
   the embedded reader has no idea where it is located in the relation space (T59, T87). The write sets the median, and
@@ -78,8 +78,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   where at S = 896, w = 44 the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; F4's
   first-order formula gives 340, too high at small K); this demo could be used to derive K (T41; reading:
   `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials question (T65's word; reading: the
-  write takes it, from Claude's question in T65; one dial or both), unique to each relation space and embedded read
-  (T42, T65). How distortion affects the embedded read and write is unique to each (T66).
+  write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to
+  each relation space and embedded read (T42, T65). How distortion affects the embedded read and write is unique to
+  each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -171,22 +172,24 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   K, and from −K/2 + 1 to K/2 for even K. They are one run of the line about F: for odd K it ends at F ± K/2, the seam
   (F6); for even K the box at j = K/2, ahead of F, is centred on the seam. On the page's labelling, button k lies on the
   whole-number stretch [m − ½, m + ½), m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie,
-  when F is k + K/2 + nK, for any K, taken to the side ahead of F); over successive reads, as F moves past k + K/2 + nK
-  for any whole n, m steps by K and button k takes a new stretch: the buttons are reused, and the paint each holds
-  changes. At any F the K boxes hold K whole-number stretches of the turn line (for even K the seam box, at a quarter
-  turn, has no place on the tangent bar, and the page draws K − 1 of them, `fisheye-dial.html`'s `gaps` and layout
-  skipping it), one run of the line about F, which, for odd K and for even K with F − round(F) ≥ 0, is the read's run
-  moved back by F − round(F) (page centres round(F) + j, the read's F + j); for even K with F − round(F) < 0 the read's
-  seam box, ahead of F, is on the page the box at the other end, behind (checked numerically, K = 3 to 6); if successive
-  reads' F go along the line without bound both ways, each at most K from the last, every point of it is held in turn by
-  the read's K boxes, by at most one at a time (on the page, for even K, steps of K can leave the undrawn seam box's
-  stretch unshown): so, looping, the K buttons capture the whole paint; but a button holds a stretch, not a part,
-  because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser:
-  turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint; the
-  page keeps a box on its stretch from one turn to the next until the seam, which is that labelling, and draws the boxes
-  on the whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit f − round(f) behind
-  the read's, with the even-K exception above. (Reading: between two reads the paint can change, p(u, t), and the next F
-  can be anywhere, so a box can sit anywhere against the paint: the two freedoms of S10.)
+  when F is k + K/2 + nK, for any K, taken by the page's labelling, `lapOf`, to the side ahead of F; the page's position
+  rule, `slope`, takes the same tie behind, at the quarter turn, where it draws no button, so a tied box is not shown);
+  over successive reads, as F moves past k + K/2 + nK for any whole n, m steps by K and button k takes a new stretch:
+  the buttons are reused, and the paint each holds changes. At any F the K boxes hold K whole-number stretches of the
+  turn line (for even K the seam box, at a quarter turn, has no place on the tangent bar, and the page draws K − 1 of
+  them, `fisheye-dial.html`'s `gaps` and layout skipping it), one run of the line about F, which, for odd K and for even
+  K with F − round(F) ≥ 0, is the read's run moved back by F − round(F) (page centres round(F) + j, the read's F + j);
+  for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end, behind
+  (checked numerically, K = 3 to 6); if successive reads' F go along the line without bound both ways, each at most K
+  from the last, every point of it is held in turn by the read's K boxes, by at most one at a time (on the page, for
+  even K, steps of K can leave the undrawn seam box's stretch unshown): so, looping, the K buttons capture the whole
+  paint; but a button holds a stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws
+  this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K
+  buttons gives the same places new paint; the page keeps a box on its stretch from one turn to the next until the seam,
+  which is that labelling, and draws the boxes on the whole-number grid, button k at the turn (k − f)π/K, so that
+  between whole f its boxes sit f − round(f) behind the read's, with the even-K exception above. (Reading: between two
+  reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere against the paint: the
+  two freedoms of S10.)
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a
   button holds changes only at F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves
   at one end and comes in at the other with the stretch K along. The circle has no end of its own, so the seam is the
