@@ -50,11 +50,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   corrects Claude's reading that home moves with the finger, not the wrap; a thin reading, since the question T119
   answered asked about the wrap, T120 answered the follow-up with neither yes nor no, and T121, which keeps the wrap,
   answered another question). The finger is the embedded reader: it has no ideas about the array of buttons or the
-  relation space; all it has to do is lay down K slots (T120). There are no two sides: it is just home to the horizon
-  (T114), so K places in all lie on one line from home to the horizon (reading of T112 with T114). Whether that line is
-  the note's s or the read's own coordinate is open, §4. (Reading: by count its median is the middle of its places 1 to
-  K, T103 with T52's half before and half after, for even K an edge between two places, F2, which split being open, §4;
-  by place it is the picked point; the two agree under F2's premise of places of equal share.)
+  relation space; all it has to do is lay down K slots (T120). Laying the slots and setting the median are different:
+  first lay the discrete and reused slots in such a way that they seem to be continuous; second set the median, forcing
+  the paint closer or farther away from the embedded vantage (T124; "it" read as "or"). There are no two sides: it is
+  just home to the horizon (T114), so K places in all lie on one line from home to the horizon (reading of T112 with
+  T114). Whether that line is the note's s or the read's own coordinate is open, §4. (Reading: by count its median is
+  the middle of its places 1 to K, T103 with T52's half before and half after, for even K an edge between two places,
+  F2, which split being open, §4; by place it is the picked point; the two agree under F2's premise of places of equal
+  share.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -130,24 +133,24 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   distortion factors in somehow (T34). A K that collapses the fish eye distortion "to b below" is selected (T112; "be
   below", T113); the K slots must be laid in such a way that distortion is below the tolerance (T113; reading: the
   tolerance as the error dial; F4's gap is that of the toolbar's flat buttons, while the read's own places touch end to
-  end, F4, so what distortion T113 means for the read is open, §4; T115: "that is the continuous k slots", reading:
-  "that" taken as the toolbar, the side home to horizon being the other reading, §4; T116: the K slots are both discrete
-  and continuous; with T117 the read's places are the toolbar's slots, so whether those places have F4's gaps, or touch
-  end to end, is open, §4). Distortion means the discrete and continuous have a gap (T122); a gap means that the
-  discrete is not continuously drawn (T123); a K is selected so that the total gap between the flat buttons and the
-  curve stays below the tolerance (T123, "yes" to Claude's question in those words; reading: F4's G is that gap). Where
-  K is not laid seamlessly over the read's horizon (T35, its "breaking down" taken out by T37 and T55), the write has
-  gaps (Claude's joining of T35's condition to T37's words), and maybe the write will write nonsense (T37); the toolbar
-  works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion
-  is not noticeable (T36; an observation of that relation space and that toolbar implementation, T53; reading: the 30 is
-  of the toolbar T53 speaks of, not of `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar on its 1100-pixel
-  test window; S depends on the window) the page's layout at K = 30 leaves about 226 pixels of gaps, by
-  `runs/fdk/check.py`'s `page()` evaluated at K = 30 (the script does not print it); F4's first-order formula gives
-  339.5, too high at small K); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar).
-  Which way of laying cells to take is the dials question (T65's word; reading: the write takes it, from Claude's
-  question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to each relation space and embedded
-  read (T65; T42 for the ways of laying cells). How distortion affects the embedded read and write is unique to each
-  (T66).
+  end, F4, so what distortion T113 means for the read is answered in part by T122 and T123, below, and whether the gap
+  falls on the read's slots is open, §4; T115: "that is the continuous k slots", reading: "that" taken as the toolbar,
+  the side home to horizon being the other reading, §4; T116: the K slots are both discrete and continuous; with T117
+  the read's places are the toolbar's slots, so whether those places have F4's gaps, or touch end to end, is open, §4).
+  Distortion means the discrete and continuous have a gap (T122); a gap means that the discrete is not continuously
+  drawn (T123); a K is selected so that the total gap between the flat buttons and the curve stays below the tolerance
+  (T123, "yes" to Claude's question in those words; reading: F4's G is that gap). Where K is not laid seamlessly over
+  the read's horizon (T35, its "breaking down" taken out by T37 and T55), the write has gaps (Claude's joining of T35's
+  condition to T37's words), and maybe the write will write nonsense (T37); the toolbar works fine with distortions, it
+  is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an
+  observation of that relation space and that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks
+  of, not of `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar on its 1100-pixel test window; S depends on
+  the window) the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s `page()` evaluated
+  at K = 30 (the script does not print it); F4's first-order formula gives 339.5, too high at small K); this demo could
+  be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials
+  question (T65's word; reading: the write takes it, from Claude's question in T65; one dial or both, from
+  `fisheye-dial.html`'s two dials), unique to each relation space and embedded read (T65; T42 for the ways of laying
+  cells). How distortion affects the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -233,39 +236,39 @@ the same across reads; F2's K given and places of equal share) it says so, and w
   to 1/γ; it fixes the law's median only at γ = 1, where it falls on the relation space's (D14).
 - **F2. The places need the median** (S7, S8, D8, F1, D6, S13; D5 through F1). K is given (a premise) and the median
   splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
-  finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s,
-  the note's coordinate from outside, only once the reader's median (D6) is chosen (in F3's x, defined from s/γ, they
-  do not depend on γ; on D6's reading of T111, a line from home out, not s, they are laid from the point the read
-  picks). This is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K the
-  median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about
-  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
-  stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is;
-  in a band of fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)],
-  which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put
-  more places. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞;
-  its width over s is least at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1):
-  the edges against their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a
-  smooth rise, its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41,
-  3.30, 5.03, 10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a
-  fixed multiple of the last near the median (1.22, 1.23, 1.25, 1.29) (reading: T106's and T108's "logarithmic", open,
-  §4); toward s = ∞ the rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run
-  into the median from before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of
-  the curve, not to one half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted
-  in 1/s, denominator and numerator switched (T107), the half after is the mirror of the half before. This curve runs
-  from s = 0; the same curve, every other edge, runs in the stage's |x| from the focus (the toolbar's, §4), tan(πk/K) =
-  0, 0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03, where |x| = 1, an edge of this curve when K is a multiple of 4, splits F2's
+  finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s, the
+  note's coordinate from outside, only once the reader's median (D6) is chosen (in F3's x, defined from s/γ, they do not
+  depend on γ; on D6's reading of T111, a line from home out, not s, they are laid from the point the read picks). This
+  is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K the median falls
+  inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) of
+  them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s, the count
+  between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of fixed
+  half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ
+  shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put more places. With
+  the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞; its width over s is
+  least at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1): the edges against
+  their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a smooth rise, its
+  widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03, 10.2
+  after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a fixed multiple of
+  the last near the median (1.22, 1.23, 1.25, 1.29) (reading: T106's and T108's "logarithmic", open, §4); toward s = ∞
+  the rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from
+  before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one
+  half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s, denominator and
+  numerator switched (T107), the half after is the mirror of the half before. This curve runs from s = 0; the same
+  curve, every other edge, runs in the stage's |x| from the focus (the toolbar's, §4), tan(πk/K) = 0, 0.20, 0.41, 0.67,
+  1, 1.50, 2.41, 5.03, where |x| = 1, a point of this curve, F2's edge j = 3K/4, when K is a multiple of 4, splits F2's
   K/2 places nearest the focus from the K/2 farthest, not D6's median (an edge between two places for even K), which on
   the line from home out (T114) is at m, away from home (when K is a multiple of 4 the same point is both an edge of
   F2's places, j = 3K/4, and the centre of one of the stage's places, which F3 centres on the turns kπ/K: the two sets
   of places differ); and s = 0 is the stage's seam (F3). On D6's line from home (Claude's mathematics, under F2's
   premise of places of equal share and a premise of Claude's own, F1's even turn carried over to r/m, which T111's "the
   cautchy takes care of the rest" does not fix, r the distance from home and m the picked point): the places' edges are
-  m·tan(πj/2K), half the places between home and m for even K (for odd K, m falls inside the middle place); the
-  density, (2K/π)·m/(m² + r²), is largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more
-  as m shrinks, T111's closer point. Taken as F2's s, home at s = 0, where F3 puts the stage's seam and the relation
-  space has an end, this would fix the reader's place in it against T59, T61 and T89 (Claude's identification, not
-  T111's or T112's); as the read's own coordinate r ≥ 0, with no link to s, there is no such clash. T114 sets aside any
-  second side: the K places are this one line, on which T106's halves lie (reading of T114).
+  m·tan(πj/2K), half the places between home and m for even K (for odd K, m falls inside the middle place); the density,
+  (2K/π)·m/(m² + r²), is largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more as m
+  shrinks, T111's closer point. Taken as F2's s, home at s = 0, where F3 puts the stage's seam and the relation space
+  has an end, this would fix the reader's place in it against T59, T61 and T89 (Claude's identification, not T111's or
+  T112's); as the read's own coordinate r ≥ 0, with no link to s, there is no such clash. T114 sets aside any second
+  side: the K places are this one line, on which T106's halves lie (reading of T114).
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -381,7 +384,9 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
 - Whether the read itself can have gaps (S8 gives them to the write): the stage's places are of equal share and touch
   end to end (F3, F4), so on the toolbar gaps come only from flat buttons laid on them. With T117 the read's places and
   the toolbar's slots are the same K slots, so whether the read's places have F4's gaps, or the gaps belong to the flat
-  buttons the page draws on them, is open.
+  buttons the page draws on them, is open. T122 and T123 answer in part: the gap is between the discrete and the
+  continuous, the discrete not continuously drawn (reading: the K slots drawn flat are the discrete, the curve on which
+  places even in angle touch end to end the continuous, so the gap is between them).
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
 - Gravity (T16, "[…] gravity can say how compared to b with out division", cut before "gravity" where T16 names what
@@ -448,13 +453,16 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   `fisheye-dial.html` the bar's focus is fixed at its middle and the press can be anywhere, so home is not the toolbar's
   focus there (reading); how the read's one line from home stands to the bar laid about its focus is open. Open also:
   whether the K slots are continuous or seem so (S10). What distortion T113's tolerance bounds is answered by T122 and
-  T123: the gap between the discrete and the continuous, F4's gap between the flat buttons and the curve (S8); the
-  read's places, which on F2's line from home touch end to end, have none (reading), and their swelling, 1 + (r/m)², is
-  not a gap. Tensions not settled: F6 puts the wrap at the toolbar's seam, a quarter turn from the focus, while this
-  item's reading puts it on the line from home, and home need not be the focus; T117 makes the read's places the
-  toolbar's slots while T120 gives the reader no ideas about the array of buttons (reading: it lays the slots without
-  knowing the array); T120's "all it has to do is lay down k slots" beside T111's picked point and T90's chosen median,
-  asked of Tom; and if T119's "no" denied the wrap, it would stand against T121.
+  T123: the gap between the discrete and the continuous, F4's gap between the flat buttons and the curve (S8); whether
+  that gap falls on the read's slots is the item on the read's gaps above (reading: places even in angle touch end to
+  end, which is the continuous side, and their swelling, 1 + (r/m)², is not a gap; if the read's slots had no gap at any
+  K, T113 would bound nothing and T112's selected K would select nothing, so that reading is not taken). Tensions not
+  settled: F6 puts the wrap at the toolbar's seam, a quarter turn from the focus, while this item's reading puts it on
+  the line from home, and home need not be the focus; T117 makes the read's places the toolbar's slots while T120 gives
+  the reader no ideas about the array of buttons (reading: it lays the slots without knowing the array); T120's "all it
+  has to do is lay down k slots" beside T111's picked point and T90's chosen median, answered by T124: they are
+  different, first the slots are laid, then the median is set; and if T119's "no" denied the wrap, it would stand
+  against T121.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
@@ -760,3 +768,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
   must stay below the tolerance the gaps between the buttons, or the swelling of the read's own slots away from home?)
 - **T123.** "yes.   a gap means that the discrete is not continuously drawn." (To Claude's question: is that right, a K
   is selected so that the total gap between the flat buttons and the curve stays below the tolerance?)
+- **T124.** "they are different.   first lay your discrete and reused  slots in such a way that seem to be continuous.
+  second set the median, force the paint closer it farther away from your embedded vantage." (To Claude's question: is
+  picking the point that sets the median part of laying down the K slots?)
