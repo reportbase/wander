@@ -20,8 +20,9 @@ relation space is known. [D1, D2, S1, S3]
 only something embedded can write. Unembedded is the scale, embedded is the relation; "the scale" is Tom's word, and
 what it names now is open (§8). [D4, D5, S5]
 
-**The read is Cauchy.** This is put in, not derived, and §3 says what follows from it. The Cauchy mechanism rests on a
-premise, the even turn. [D5, S11]
+**The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism at thumb 1
+rests on a premise, the even turn; with a thumb γ the law rests on the read being Cauchy with its median at the thumb
+(§3). [D5, S11, F1]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
@@ -61,8 +62,8 @@ less in the far field. [S12, S13, D13]
 ## 3. The read laid out: the Cauchy
 
 What follows is mathematics from §1 and §2 [F1–F7]: Claude's derivations, with the classical piece named where there is
-one. The law and the weight are classical; the stage's identity was checked numerically, and the gaps by
-`runs/fdk/check.py`.
+one. The law and the ergodicity behind the weight are classical, the uniqueness from it a standard step; the stage's
+identity was checked numerically, and the gaps by `runs/fdk/check.py`.
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ, which
@@ -84,23 +85,24 @@ its width over s is least at the median, π/K. [F2]
 **The stage.** φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b). So,
 with the thumb at 1, the stage's K places (reading: place k at the turn kπ/K from the focus, laid on a line by its
 tangent) hold equal shares of the law, and the focus is s = 1 in the paper's coordinates; with the thumb γ, s/γ stands
-for s. Per unit of the tangent x there are (K/π)/(1 + x²) places: the Cauchy density, K times. For even K the stage's
-turns are the places' edges; for odd K, their middles in angle (each place's median), not in slope. The toolbar lays out
-the stage (reading, of Tom's "what you have created is the stage"); its K buttons are the stage's K places as drawn
-(reading). On the page each button is centred on its turn, so for odd K the buttons are the places, and for even K they
-stand half a place off them, the median inside the focus button and not on an edge. [F3, D10, D12]
+for s. Per unit of the tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
+For even K the stage's turns are the places' edges; for odd K, their middles in angle (each place's median), not in
+slope. The toolbar lays out the stage (reading, of Tom's "what you have created is the stage"); its K buttons are the
+stage's K places as drawn (reading). On the page each button is centred on its turn, so for odd K the buttons are the
+places, and for even K they stand half a place off them, the median inside the focus button and not on an edge. [F3,
+D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
-**Two dials.** The median is the write's first dial (reading, from Tom's "the other dial" for the error dial) and the
-error dial its second: how much distortion the write allows (Claude's wording). The toolbar works fine with distortions;
-it is just not uniform. On a toolbar of square buttons the distortion would be the total space between the buttons. For
-the toolbar how much to allow is an aesthetic question; for other relation spaces it may be functional. Where K is not
-laid seamlessly over the read's horizon, the write has gaps, and may write nonsense. Which way of laying cells the write
+**Two dials.** The median is the write's first dial (from Tom's "the other dial" for the error dial) and the error dial
+its second: how much distortion the write allows (Claude's wording). The toolbar works fine with distortions; it is just
+not uniform. On a toolbar of square buttons the distortion would be the total space between the buttons. For the toolbar
+how much to allow is an aesthetic question; for other relation spaces it may be functional. Where K is not laid
+seamlessly over the read's horizon, the write has gaps, and may write nonsense. Which way of laying cells the write
 takes is the dials question (reading: one dial or both), unique to each relation space and embedded read, and so is how
 distortion affects the read and the write. The fisheye distortion factors in somehow; on the toolbar of
-`fisheye-dial.html`, at about 30 buttons it is not noticeable (reading: an observation of that relation space and that
-toolbar); the demo could be used to derive K. [D9, S8]
+`fisheye-dial.html`, at about 30 buttons it is not noticeable (Tom: an observation of that relation space and that
+toolbar, T53); the demo could be used to derive K. [D9, S8]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K). The place at x spans about w(1 + x²), so its gap is about w·x². Over a bar of length S centred on the focus,
@@ -123,17 +125,21 @@ buttons are reused and loop around to capture the complete system. Each part of 
 literally, because K is discrete: a button holds a stretch, not a part. [S10, F5]
 
 **Written out.** The paint is p(u, t), u along a line with no end, the unwrapped turn (not the toolbar's tangent line of
-§3 and §4), in buttons for this read's K (K buttons to the stage's half turn, π, and K the same from read to read), and
-t time; p does not depend on the read's focus F. Each read lays its K boxes about F: box j covers [F + j − ½, F + j +
-½), at the turn jπ/K from the focus, for the K whole numbers j from −(K − 1)/2 to (K − 1)/2 for odd K, and from −K/2 + 1
-to K/2 for even K. The boxes are one run of the line about F; for odd K it ends at F ± K/2, the seam, the read's
-horizon, a quarter turn from the focus, and for even K the box at j = K/2 is centred on the seam. Which box is which
-from one read to the next is a labelling; on the page's labelling, button k lies on [m − ½, m + ½) with m = k +
-K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, for even K, taken to the side ahead of F), and
-as F moves past k + K/2 + nK for any whole n, m steps by K and button k takes a new stretch. If successive reads' F go
-along the line without bound both ways, each at most K from the last, every point is held in turn, by at most one button
-at a time. The seam is the stage's, set by the focus, not a mark in the play. (Reading: between two reads the paint can
-change and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
+§3 and §4), in buttons for this read's K (K buttons to the stage's half turn, π, and K taken to be the same from read to
+read), and t time; p does not depend on the read's focus F. Each read lays its K boxes about F: box j covers [F + j − ½,
+F + j + ½), at the turn jπ/K from the focus, for the K whole numbers j from −(K − 1)/2 to (K − 1)/2 for odd K, and from
+−K/2 + 1 to K/2 for even K. The boxes are one run of the line about F; for odd K it ends at F ± K/2, the seam, the
+read's horizon, a quarter turn from the focus, and for even K the box at j = K/2 is centred on the seam. Which box is
+which from one read to the next is a labelling; on the page's labelling, button k lies on [m − ½, m + ½) with m = k +
+K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, for even K, taken to the side ahead of F); for
+odd K, and for even K with F − round(F) ≥ 0, the page's run is the read's moved by F − round(F), and for even K with F −
+round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end, behind; and as F moves past k +
+K/2 + nK for any whole n, m steps by K and button k takes a new stretch. If successive reads' F go along the line
+without bound both ways, each at most K from the last, every point is held in turn, by at most one button at a time. The
+seam is the stage's, set by the focus, not a mark in the play. `fisheye-dial.html` draws this, checked in a browser:
+turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint.
+(Reading: between two reads the paint can change and the next F can be anywhere, so a box can sit anywhere against the
+paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. [S9, D11]
@@ -156,14 +162,14 @@ premise, is the pair, the ends and the exchange. Whether a weight with no densit
 Every discrete thing is embedded in a continuous environment and must read that continuity in its own discrete terms.
 The read's K places on the relation space, and the K buttons on the paint, are cases of it (reading). A relation space's
 interaction with the larger environment is unique to each relation space. Three members are read pair by pair; a K that
-can be any whole number is a pair's read's. [S12, S15]
+can be any whole number is a pair's read's (from the archived paper's "K is a read's, and not three members' at once",
+checked by `runs/k-for-three/check.py`). [S12, S15]
 
 ## 8. Where it stops
 
 Open, as the note lists them [§4]:
 
 - How the median is chosen, beyond its reflecting the thing's situation.
-
 - How the logarithmic falloff of impact stands to the places' widths, 1 + s²: places even in log s are not the stage's;
   whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read meets it, or
   whether the two disagree.
