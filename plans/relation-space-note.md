@@ -31,14 +31,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   not the relation space (T61; T60 said relative to the read; reading: T61's and T39's median, said before T99, taken as
   the reader's, §4), created by the choice of a thumb; the thumb and the median are the same idea (T32; reading: T32's
   median taken as the reader's, which T99 leaves open, §4); the write sets it (T39). (Reading: so the thing need not
-  know where it is (T59) to place it. Notation: γ, the way (1, γ), where this median would fall in the note's
-  coordinates, a description from outside, T101's approved reading. The embedded read has no idea about the relation
-  space, only its own K and how it laid it over the Cauchy density; it adds no questions about the relation space and is
-  only concerned how to lay its K (T105). Reading, from T104 and T105: to the read, γ is not a place in the relation
-  space; in the read's own coordinate, the stage's x about home (F3), the density (K/π)/(1 + x²) has no γ in it, so what
-  γ is to the read is open, §4 (Claude's reading, asked of Tom: the scale between the read's places and the paint, on
-  the toolbar P). Its median is the middle of its places counted 1 to K, T103, for even K an edge between two places,
-  F2, which split being open, §4.)
+  know where it is in the relation space (T59) to place it; it knows where it stands, T89. Notation: γ, the way (1, γ),
+  where this median would fall in the note's coordinates, a description from outside, T101's approved reading. The
+  embedded read has no idea about the relation space, only its own K and how it laid it over the Cauchy density; it adds
+  no questions about the relation space and is only concerned how to lay its K (T105). Reading, from T104 and T105: to
+  the read, γ is not a place in the relation space; in the read's own coordinate, the stage's x about home (F3), the
+  density (K/π)/(1 + x²) has no γ in it, so what γ is to the read is open, §4 (Claude's reading, asked of Tom: the scale
+  between the read's places and the paint, on the toolbar P). Its median is the middle of its places counted 1 to K,
+  T103 with T52's half before and half after, for even K an edge between two places, F2, which split being open, §4.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -181,7 +181,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   the median, is the same whatever γ is; in a band of fixed half-width d about the median (d < γ) it is about
   K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6,
   for d = 0.5), so there a smaller median does put more places. With the thumb at 1 a place at s is about (π/2K)(1 +
-  s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at the median, π/K.
+  s²) wide: narrowest at s = 0, widest toward s = ∞; its width over s is least at the median, π/K.
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -274,8 +274,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 
 ## 4. Open
 
-Items that ask what the relation space is, or who knows its start, end or size, are questions about the relation space,
-not the embedded read's: it adds none (T105).
+Reading, from T105: items that ask what the relation space is, or who knows its start, end or size, are questions about
+the relation space, not ones the embedded read adds (T105: it adds none); they are kept as the note's own.
 
 - Whether T30's "equal to each other by definition" and T40's "of equal size by definition" stand (S1): left out pending
   the owner, Claude reading them as of the relations' size, which §5's head does not withdraw in words.

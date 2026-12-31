@@ -49,24 +49,26 @@ a median is absolutely required somehow (reading: this median taken as the reade
 embedded reader's median and the relation space's are different. A median can only be defined about something you know
 about, its start, its end, its size (reading, which Tom approved: the reader knows its own read; reading, from Tom's
 words that it has no idea where a = b is, and that it has no idea about the relation space: it does not know the
-relation space's start, end or size). The read's start and end are its own places counted, its first and last, 1 to K
-(Tom, T103 in the note), not the relation space's ends at s = 0 and ∞ where §3 lays the first and last place; its median
-is then the middle of those places (reading; for even K an edge between two), and what a small or large median is in its
-own terms is, as a reading, how much of its K it lays near home, which needs a scale outside the read (open, §8) (below,
-and Tom: the embedded read has no idea about the relation space, only its own K and how it laid it over the Cauchy
-density; it adds no questions about the relation space and is only concerned how to lay its K). The reader's median is
-relative to the location of the discrete thing, not to the relation space, and is created by the choice of a thumb: the
-thumb and the median are the same idea (reading: Tom's median here taken as the reader's, open, §8). (Reading: so the
-thing need not know where it is to place it.) [S7, S16, D6, D14, §4]
+relation space's start, end or size). The read's start and end are its own places counted (Tom, T103 in the note;
+reading, from the question he answered: its first and last, 1 to K), not the relation space's ends at s = 0 and ∞ where
+§3 lays the first and last place [F2, F3]; its median is then the middle of those places (reading; for even K an edge
+between two), and what a small or large median is in its own terms is, as a reading, how much of its K it lays near
+home, which needs a scale outside the read (open, §8) (below, and Tom: the embedded read has no idea about the relation
+space, only its own K and how it laid it over the Cauchy density; it adds no questions about the relation space and is
+only concerned how to lay its K). The reader's median is relative to the location of the discrete thing, not to the
+relation space, and is created by the choice of a thumb: the thumb and the median are the same idea (reading: Tom's
+median here taken as the reader's, open, §8). (Reading: so the thing need not know where it is in the relation space to
+place it; it knows where it stands.) [S7, S16, D6, D14, §4]
 
 **The relation space's median.** It is a different median. Where it is (reading, which Tom approved as "at a = b", known
-from outside, not to the embedded read): the relation space's own ends, the two extremes of the ratio, are swapped by
-the exchange that turns the ratio over (the pair, the ends and the exchange, §6), and the one way the exchange leaves
-fixed, where a = b, is the middle between them (in s, §3, s = 1). In what sense it is the middle is Claude's mathematics
-(reading: beyond what Tom approved, "at a = b"): it is a median of every weight the exchange leaves unchanged, and the
-median if the weight has mass in every neighbourhood of a = b or at a = b itself; a median of the range itself, with no
-weight, is not defined in s. Whether the relation space has a size in the sense a median needs, and who knows its start,
-end and size if not the embedded read, are open (§8). [D14, S11, §4]
+from outside; not known to the embedded read, from Tom's words that it has no idea where a = b is): the relation space's
+own ends, the two extremes of the ratio, are swapped by the exchange that turns the ratio over (the pair, the ends and
+the exchange, §6), and the one way the exchange leaves fixed, where a = b, is the middle between them (in s, §3, s = 1).
+In what sense it is the middle is Claude's mathematics (reading: beyond what Tom approved, "at a = b"): it is a median
+of every weight the exchange leaves unchanged, and the median if the weight has mass in every neighbourhood of a = b or
+at a = b itself; a median of the range itself, with no weight, is not defined in s. Whether the relation space has a
+size in the sense a median needs, and who knows its start, end and size if not the embedded read, are open (§8). [D14,
+S11, §4]
 
 **The mean.** The mean can be known only if one knows the history, which is different from knowing the start, end and
 size. It has an additional constraint: over what period it is calculated. The mean is not operational but retrospective:
@@ -97,13 +99,13 @@ thing. [S13, D13]
 
 ## 3. The read laid out: the Cauchy
 
-What follows in this section is mathematics from §1 and §2 [F1–F3, with F4 and F5 where it points to §4 and §5]; in
-§4–§6 a paragraph cites an F for any part of it that is derived, and the rest of it is definitions and statements drawn
-from Tom's words and reports of the page's code (some, like §5's stage and play, stated and not derived). The
-mathematics is Claude's derivation, with the classical piece named where there is one. The law is classical; the
-ergodicity behind the weight is classical, and the uniqueness from it a standard step taken here (§6 [F7]); the stage's
-tangent identity is exact and also checked numerically, the page's run of boxes where §5 reports it, and the gaps by
-`runs/fdk/check.py` [F3, F4, F5].
+What follows in this section is mathematics from §1 and §2 [F1–F3; F4 and F5 where the text points to this paper's §4
+and §5]; in §4–§6 a paragraph cites an F for any part of it that is derived, and the rest of it is definitions and
+statements drawn from Tom's words and reports of the page's code (some, like §5's stage and play, stated and not
+derived). The mathematics is Claude's derivation, with the classical piece named where there is one. The law is
+classical; the ergodicity behind the weight is classical, and the uniqueness from it a standard step taken here (§6
+[F7]); the stage's tangent identity is exact and also checked numerically, the page's run of boxes where §5 reports it,
+and the gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
@@ -272,7 +274,8 @@ is a read's, and not three members' at once", checked by `runs/k-for-three/check
 ## 8. Where it stops
 
 Open, as the note lists them [§4]. Items that ask what the relation space is, or who knows its start, end or size, are
-questions about the relation space, not the embedded read's: it adds none, and is only concerned how to lay its K [D6].
+questions about the relation space, not ones the embedded read adds (reading: Tom says it adds none), and is only
+concerned how to lay its K [D6].
 
 - Whether Tom's "equal to each other by definition" and "of equal size by definition" stand (§9).
 - For even K, whether the read's split at the median is the places' (K/2 each side, the median on an edge) or the
