@@ -169,10 +169,12 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   3% and 1.2% above it, the higher orders falling) then levels off: `runs/fdk/check.py`'s next term, −π²S/(3K²), is of
   the same order in 1/K as the first and smaller only by the fixed ratio 4w²/S², about 1% in G here, so the level it
   settles to is set by n = S/w, not by K. The series behind it, in X = S·tan(π/K)/(2w) (about πS/(2wK)), converges only
-  for X ≤ 1, here K ≥ 33; at any K, X − X³/3 ≤ arctan X ≤ X − X³/3 + X⁵/5 bounds the continuous form, and the
-  first-order formula is its upper bound, so at S8's K = 30 the continuous form lies between 104 and 340 (it is 207.5),
-  and 340 is a bounded overestimate; most of the 3% is the page's counting of whole and part buttons at the bar's ends.
-  Exact mathematics on a made-up layout, never evidence about the world.
+  for X ≤ 1, here K ≥ 33; at any K, X − X³/3 ≤ arctan X ≤ X − X³/3 + X⁵/5 bounds the continuous form, so at S8's K = 30
+  the continuous form lies between 104 and 340 (it is 207.5); the first-order formula is close to that upper bound
+  (339.5 against 340.0 at K = 30, but 280.6 against 280.5 at K = 33, so the bound does not dominate it) and lies above
+  the continuous form at every K from 3 to 4999 here, checked numerically, not by the inequality; most of the 3% is the
+  page's counting of whole and part buttons at the bar's ends. Exact mathematics on a made-up layout, never evidence
+  about the world.
 - **F5. The interlock** (S10, D10, F3; the seam as F6 names it). Each read lays the K boxes afresh about its focus F
   (T81); what follows is one read's laying, and which box is which from one read to the next is a labelling, kept below
   and on the page. The paint is a function p(u, t) of u, a position along a line with no end (the unwrapped turn, not

@@ -72,7 +72,7 @@ What follows in this section is mathematics from §1 and §2 [F1–F3, with F4 a
 from Tom's words (some, like §5's stage and play, stated and not derived). The mathematics is Claude's derivation, with
 the classical piece named where there is one. The law is classical; the ergodicity behind the weight is classical, and
 the uniqueness from it a standard step taken here (§6 [F7]); the stage's identity is checked numerically, the page's run
-of boxes (K = 3 to 6) was checked numerically, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
+of boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
@@ -91,9 +91,10 @@ edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the media
 (reading): for even K, K/2 places lie on each side; for odd K the median falls inside the middle place, with (K − 1)/2
 wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median,
 the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of
-fixed half-width d about it (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ shrinks
-(0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide,
-narrowest at s = 0 and widest toward the horizon; its width over s is least at the median, π/K. [F2]
+fixed half-width d about it (d < γ) it is K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)] places, a part place counted as
+its share, which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5). With the thumb at 1 a
+place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest toward the horizon; its width over s is least at
+the median, π/K. [F2]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -114,17 +115,15 @@ even K they stand half a place off them, the median inside the focus button and 
 **Two dials.** The median is the write's first dial (reading, from Tom's "the other dial" for the error dial, and the
 median in the write's "toolkit", Tom's word) and the error dial its second: how much distortion the write allows
 (Claude's wording). The toolbar works fine with distortions; it is just not uniform. On a toolbar of square buttons the
-distortion would be the total space between the buttons. For the toolbar how much to allow is an aesthetic question;
-for other relation spaces it may be functional. Where K is not laid seamlessly over the read's horizon, the write has
-gaps (Claude's joining of the two), and maybe the write will write nonsense. Which way of laying cells to take (T42's
-ways of laying cells) is "the dials question" (T65's words; reading: the write takes it; one dial or both, from the
-page's two dials), unique to each relation space and embedded read; how distortion affects the embedded read and write
-is unique to each. The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable
-(Tom, T36; an observation of that relation space and that toolbar, T53); the demo could be used to derive K (reading:
-`fisheye-dial.html`, its toolbar; reading: the 30 is of the toolbar Tom speaks of, not of that page, where at S = 896,
-w = 44 the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; the first-order formula
-below gives 340, too high at small K: the series converges only from K = 33, and at K = 30 the first-order formula is
-an upper bound on the continuous form, which lies between 104 and 340 there (207.5)). [D9, S8, F4]
+distortion would be the total space between the buttons. For the toolbar how much to allow is an aesthetic question; for
+other relation spaces it may be functional. Where K is not laid seamlessly over the read's horizon, the write has gaps
+(Claude's joining of the two), and maybe the write will write nonsense. Which way of laying cells to take (T42's ways of
+laying cells) is "the dials question" (T65's words; reading: the write takes it; one dial or both, from the page's two
+dials), unique to each relation space and embedded read; how distortion affects the embedded read and write is unique to
+each. The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an
+observation of that relation space and that toolbar, T53); the demo could be used to derive K (reading: the demo is
+`fisheye-dial.html`, its toolbar). Reading: the 30 is of the toolbar Tom speaks of, not of that page; what that page
+leaves at K = 30 is in the next paragraph. [D9, S8, F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
@@ -135,13 +134,19 @@ count of buttons) and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells h
 share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44, K is 87, 171 and 536 for G = 40, 10 and
 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1%; in gaps at
 a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K =
-40; 340 pixels against 226 at K = 30), so the excess is not steady in K; the formula's own error against a continuous
-form, G = S − (2wK/π)·arctan(S·tan(π/K)/(2w)) (`runs/fdk/check.py`), (K = 84, 173, 550 at these G; in G at K = 87, 171,
-536 the formula is 9%, 3% and 1.2% above it, the higher orders falling) then levels off at a share set by the button and
-bar, not by K, since the next term is of the same order in 1/K and its share is fixed at 4w²/S², about 1% here; the 3.1%
-in K at G = 1 is mostly from the page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`). This
-K comes from the dial, the button size and the bar's length, not from the median's value; how this stands to the median
-"needed for K" is open (§8). Exact mathematics on a made-up layout, never evidence about the world. [F4, S8, §4]
+40; 340 pixels against 226 at K = 30), so the excess is not steady in K. The 3.1% in K at G = 1 is mostly from the
+page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`).
+
+**The formula's own error.** A continuous form of the gaps is G = S − (2wK/π)·arctan X, with X = S·tan(π/K)/(2w)
+(`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1. In G at K = 87, 171 and 536 the formula is 9%,
+3% and 1.2% above it. Its series in X has next term −π²S/(3K²), of the same order in 1/K as the first, with a fixed
+share 4w²/S², about 1% here; so the formula's error falls and then levels off at a share set by the button and bar, not
+by K. The series converges only for X ≤ 1, here from K = 33. At any K, X − X³/3 ≤ arctan X ≤ X − X³/3 + X⁵/5 bounds the
+continuous form: at K = 30 it lies between 104 and 340 pixels (207.5), where the page leaves about 226 and the formula
+gives 340, close to that upper bound but not bounded by it; numerically the formula is above the continuous form at
+every K from 3 to 4999 here. This K comes from the dial, the button size and the bar's length, not from the median's
+value; how this stands to the median "needed for K" is open (§8). Exact mathematics on a made-up layout, never evidence
+about the world. [F4, S8, §4]
 
 ## 5. The interlock: the paint and the boxes
 
@@ -174,9 +179,10 @@ it, moved back by F − round(F), is at that turn only when F is whole, where th
 lies far out on the bar, past the window. If successive reads' F go along the line without bound both ways, each at most
 K from the last, every point is held in turn by the read's K boxes, by at most one at a time (on the page, for even K,
 steps of K can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not a mark in
-the play. `fisheye-dial.html` draws this, checked in a browser: turning the bar by 3 buttons carries the stretches with
-the buttons, by K buttons gives the same places new paint. (Reading: between two reads the paint can change and the next
-F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
+the play. `fisheye-dial.html` draws this; its run of boxes was checked numerically for K = 3 to 6, and in a browser:
+turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint.
+(Reading: between two reads the paint can change and the next F can be anywhere, so a box can sit anywhere against the
+paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. On the
@@ -187,21 +193,22 @@ along; the circle has no end of its own, so the seam is the stage's. [S9, D11, F
 ## 6. The weight
 
 The Cauchy mechanism can be stated without an angle, as the one weight the exchange and the doubling leave unchanged
-(below). The relation space's own, needing no premise, is the pair, the ends and the exchange. (Reading: the exchange s
-→ 1/s, the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs
-the signed slope over the whole line, more than the quarter turn of §1, which Tom's approved words do not give
-(reading). There the even turn is uniform on the signed half turn (θ from −π/2 to π/2), and the doubling D is θ → 2θ,
-taken a half turn round (mod π) [F7]; every equation below is mod π. Among weights with a density, only the even turn is
-unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for
-the even turn, and Proposition 5, the handover s → ½(s − 1/s); uniqueness from ergodicity is a standard step taken
-here). The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn and takes
-weights with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is
-uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is the one weight named above. With
-the exchange the density is not needed (Claude's derivation, checked by hand): a weight unchanged by the doubling D and
-the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by
-N∘R, the shift by a quarter turn; D takes back each interval of 2^−n of the half turn to two of half its length a
-quarter turn apart, which that shift exchanges, so each holds half its weight: every such interval holds its share, and
-the weight is the even turn, with or without a density. [S11, F7]
+(below). The relation space's own, needing no premise, is the pair, the ends and the exchange (wording Tom approved,
+taken from the archived paper's "What it rests on" with one word dropped). (Reading: the exchange s → 1/s, the doubling
+a ratio composed with itself, s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs the signed slope over
+the whole line, more than the quarter turn of §1, which Tom's approved words do not give (reading). There the even turn
+is uniform on the signed half turn (θ from −π/2 to π/2), and the doubling D is θ → 2θ, taken a half turn round (mod π)
+[F7]; every equation below is mod π. Among weights with a density, only the even turn is unchanged by the doubling
+(classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for the even turn, and
+Proposition 5, the handover s → ½(s − 1/s); uniqueness from ergodicity is a standard step taken here). The handover is
+the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn and takes weights with a density
+to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the
+other. The exchange leaves the even turn unchanged as well, so it is the one weight named above. With the exchange the
+density is not needed (Claude's derivation, checked by hand): a weight unchanged by the doubling D and the exchange
+R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the
+shift by a quarter turn; D takes back each interval of 2^−n of the half turn to two of half its length a quarter turn
+apart, which that shift exchanges, so each holds half its weight: every such interval holds its share, and the weight
+is the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 
