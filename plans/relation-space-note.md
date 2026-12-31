@@ -75,11 +75,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   the write will write nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the
   toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space
   and that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of `fisheye-dial.html`,
-  where at S = 896, w = 44 the page's K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; F4's first-order
-  formula gives 340, too high at small K); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its
-  toolbar). Which way of laying cells the write takes is the dials question (T65's word; reading: one dial or both),
-  unique to each relation space and embedded read (T42, T65). How distortion affects the embedded read and write is
-  unique to each (T66).
+  where at S = 896, w = 44 the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; F4's
+  first-order formula gives 340, too high at small K); this demo could be used to derive K (T41; reading:
+  `fisheye-dial.html`, its toolbar). Which way of laying cells the write takes is the dials question (T65's word;
+  reading: one dial or both), unique to each relation space and embedded read (T42, T65). How distortion affects the
+  embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -89,12 +89,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   can be moved relative to the other (T80). The paint changes when the buttons are moved (T44; reading: the paint a box
   holds changes when the boxes are re-laid, T81). Each part of the continuous paint is given a button, but not
   literally, because K is discrete (T46).
-- **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn (reading: at thumb 1, F1); it can be
-  stated without an angle, as the one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s
-  → 1/s; the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken
-  with a sign so that s runs over the whole line: more than D1, which T48 does not give; F7.) The relation space's own,
-  needing no premise, is the pair, the ends and the exchange (T48, T58, the wording Tom said yes to; taken from the
-  archived *Reads and Writes*, "What it rests on"; the note's F7 gives the classical uniqueness).
+- **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn (reading: at thumb 1); it can be stated
+  without an angle, as the one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s;
+  the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a
+  sign so that s runs over the whole line: more than D1, which T48 does not give; F7.) The relation space's own, needing
+  no premise, is the pair, the ends and the exchange (T48, T58, the wording Tom said yes to; taken from the archived
+  *Reads and Writes*, "What it rests on"; the note's F7 gives the classical uniqueness).
 - **S12. Embedding.** Every discrete thing is embedded in a continuous environment, and must read that continuity in its
   own discrete terms (T49). The relation space's interaction with the larger environment is unique to each relation
   space (T62). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint (S10, F5),
@@ -140,26 +140,26 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   horizon; its width over s is least at the median, π/K.
 - **F3. The stage is the Cauchy** (D10, F1, F2; S11 through F1). φ = 2θ − π/2 takes the quarter turn evenly onto the
   half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically).
-  So, with the thumb at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is s = 1 in the
-  relation space's coordinates, which the read does not know (T87, T89); for even K the stage's turns kπ/K are F2's
-  edges, all but the seam's turn (k = K/2, s = 0 or ∞, the range's end), for odd K their middles in angle (each place's
-  median), not in slope. On the page each button is centred on its turn, so for odd K the buttons are F2's places, and
-  for even K they stand half a place off them, the median inside the focus button and not on an edge; with the thumb γ,
-  s/γ stands for s. Per unit of the tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy
-  density, K times.
+  So, with the thumb at 1, the stage's places, each π/K of turn and centred on its turn (D10), hold equal shares of F2's
+  law, as any K places of equal turn do and its focus tan φ = 0 is s = 1 in the relation space's coordinates, which the
+  read does not know (T87, T89); for even K the stage's turns kπ/K are F2's edges, all but the seam's turn (k = K/2, s =
+  0 or ∞, the range's end), for odd K their middles in angle (each place's median), not in slope. On the page each
+  button is centred on its turn, so for odd K the buttons are F2's places, and for even K they stand half a place off
+  them, the median inside the focus button and not on an edge; with the thumb γ, s/γ stands for s. Per unit of the
+  tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
 - **F4. The toolbar's gaps** (S8, D9, D10, F3). Buttons of one flat width w meet about the focus, the focus button
-  centred on it, P = w/tan(π/K): the focus's neighbours a width w from it, as the page sets P (the focus place itself
-  is then 2P·tan(π/2K), a little under w; flat buttons and places agree to first order). The place at x spans about
-  w(1 + x²), so its gap is about w·x²; over a bar of length S centred on the focus (as the page lays it, its
-  half-length from the focus each way) the total space between the buttons is G ≈ π²S³/(12w²K²), so K ≈
-  (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places even
-  in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S = 896, w = 44, the page's
-  K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: in K at a given G the formula runs above
-  the page by 0.5%, 2.2% and 3.1%; in G at a given K, by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above
-  it at small K (29% at K = 40; S8: 340 against 226 at K = 30), so the excess is not steady in K. Its own error, from
-  keeping only the first term (in x, and so in 1/K, as `runs/fdk/check.py` expands it), falls as K grows (against
-  FDK's continuous form, 84, 173, 550); most of the 3% is the page's counting of whole and part buttons at the bar's
-  ends. Exact mathematics on a made-up layout, never evidence about the world.
+  centred on it, P = w/tan(π/K): the focus's neighbours a width w from it, as the page sets P (the focus place itself is
+  then 2P·tan(π/2K), a little under w; flat buttons and places agree to first order). The place at x spans about w(1 +
+  x²), so its gap is about w·x²; over a bar of length S centred on the focus (as the page lays it, its half-length from
+  the focus each way) the total space between the buttons is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button
+  widths, n = S/w (the bar's length, not its count of buttons) and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells
+  have gaps: places even in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S =
+  896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: in K at a given G
+  the formula runs above the page by 0.5%, 2.2% and 3.1%; in G at a given K, by about 1% at K = 87, 5% at 171 and 6.5%
+  at 536, and far above it at small K (29% at K = 40; S8: 340 against 226 at K = 30), so the excess is not steady in K.
+  Its own error, from keeping only the first term (in x, and so in 1/K, as `runs/fdk/check.py` expands it), falls as K
+  grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's counting of whole and part buttons
+  at the bar's ends. Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10). Each read lays the K boxes afresh about its focus F (T81); what follows is one read's
   laying, and which box is which from one read to the next is a labelling, kept below and on the page. The paint is a
   function p(u, t) of u, a position along a line with no end (the unwrapped turn, not the toolbar's tangent line of F3
@@ -173,18 +173,19 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   whole-number stretch [m − ½, m + ½), m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie,
   when F is k + K/2 + nK, for any K, taken to the side ahead of F); over successive reads, as F moves past k + K/2 + nK
   for any whole n, m steps by K and button k takes a new stretch: the buttons are reused, and the paint each holds
-  changes. At any F the page's K buttons hold K whole-number stretches, one run of the line about F, which, for odd K
-  and for even K with F − round(F) ≥ 0, is the read's run moved back by F − round(F) (page centres round(F) + j, the
-  read's F + j); for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other
-  end, behind (checked numerically, K = 3 to 6); if successive reads' F go along the line without bound both ways, each
-  at most K from the last, every point of it is held in turn, by at most one button at a time: so, looping, the K
-  buttons capture the whole paint; but a button holds a stretch, not a part, because K is discrete: not literally (T46).
-  `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches
-  with the buttons, by K buttons gives the same places new paint; the page keeps a box on its stretch from one turn to
-  the next until the seam, which is that labelling, and draws the boxes on the whole-number grid, button k at the turn
-  (k − f)π/K, so that between whole f its boxes sit f − round(f) behind the read's, with the even-K exception above.
-  (Reading: between two reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere
-  against the paint: the two freedoms of S10.)
+  changes. At any F the K boxes hold K whole-number stretches of the turn line (for even K the seam box, at a quarter
+  turn, has no place on the tangent bar, and the page draws K − 1 of them, `fisheye-dial.html`'s `gaps` and layout
+  skipping it), one run of the line about F, which, for odd K and for even K with F − round(F) ≥ 0, is the read's run
+  moved back by F − round(F) (page centres round(F) + j, the read's F + j); for even K with F − round(F) < 0 the read's
+  seam box, ahead of F, is on the page the box at the other end, behind (checked numerically, K = 3 to 6); if successive
+  reads' F go along the line without bound both ways, each at most K from the last, every point of it is held in turn,
+  by at most one button at a time: so, looping, the K buttons capture the whole paint; but a button holds a stretch, not
+  a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a
+  browser: turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new
+  paint; the page keeps a box on its stretch from one turn to the next until the seam, which is that labelling, and
+  draws the boxes on the whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit f −
+  round(f) behind the read's, with the even-K exception above. (Reading: between two reads the paint can change, p(u,
+  t), and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms of S10.)
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a
   button holds changes only at F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves
   at one end and comes in at the other with the stretch K along. The circle has no end of its own, so the seam is the
@@ -213,8 +214,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   the stage's; whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read
   meets it, or whether the two disagree.
 - What a member is (S15, T68): the note does not define it.
-- Where the read itself can have gaps (S8): the stage's places are of equal share and touch end to end (F3, F4), so gaps
-  come only from flat buttons laid on them.
+- Whether the read itself can have gaps (S8 gives them to the write): the stage's places are of equal share and touch
+  end to end (F3, F4), so on the toolbar gaps come only from flat buttons laid on them.
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
 - Gravity (T16, "gravity can say how […] compared to b with out division", cut where T16 names what §5's head
