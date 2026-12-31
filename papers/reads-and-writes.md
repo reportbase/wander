@@ -55,15 +55,18 @@ space's median; what the read itself counts there is open, §8). Then, the later
 median it is a smooth proportional curve, after it a very steep logarithmic curve (reading: the curve of where the
 places' edges fall against their count 1 to K, §3; what "other way around" turns round, and the word "logarithmic", are
 open, §8). The embedded read defines the median of the tangent curve. Asked whether the zoom is the read moving the
-median along the tangent curve, Tom said yes: the embedded read splits the tangent curve, putting 1/2 boxes on each
-side (reading: K fixes that half its boxes lie on each side; from outside, in the paper's coordinate s, the median
-shows as γ, where the curve passes s = γ, with no bend there, the curve steepening throughout; how the move shows on
-the paint is open, §8; in s, one of the layouts open in §8). The read simply picks a point away from home to define the
-median; the Cauchy is the tangent and takes care of the rest; a closer picked point means more of the K capacity is
-closer to home (Tom; reading: from home out the edges are at m·tan(πj/2K), m the picked point, half the places between
-home and m; at K = 16, m = 1 puts the first place 0.098 wide and the first half within 1, m = ½ puts it 0.049 wide and
-the half within ½). (Reading: the read defining its median and the write setting it are one, the reader setting its
-median by its own write, Tom's approved reading.) [S7, D6, F2, §4]
+median along the tangent curve, Tom said yes: the embedded read splits the tangent curve, putting 1/2 boxes on each side
+(reading: K fixes that half its boxes lie on each side; from outside, in the paper's coordinate s, the median shows as
+γ, where the curve passes s = γ, with no bend there, the curve steepening throughout; how the move shows on the paint is
+open, §8; in s, one of the layouts open in §8). The read simply picks a point away from home to define the median; the
+Cauchy is the tangent and takes care of the rest; a closer picked point means more of the K capacity is closer to home
+(Tom; reading, Claude's mathematics, on the home-outward layout with all K places from home out to the horizon, whether
+K lie on each side of home or K in all being open, §8: on a line from home out, not the paper's s, whose s = 0 is the
+stage's seam, the edges are at m·tan(πj/2K), m the picked point, half the places between home and m; by count the median
+is the middle of the places 1 to K, by place the picked point, one median taken two ways; at K = 16, m = 1 puts the
+first place 0.098 wide and the first half within 1, m = ½ puts it 0.049 wide and the half within ½). (Tom's approved
+reading: the reader chooses its median and sets it by its own write. Claude's reading, not approved: this is how the
+read defining its median and the write setting it stand together.) [S7, D6, F2, §4]
 
 **Defined, and where.** Tom does not think the median is forced; it is needed for K (how this stands to Tom's later
 "median splits K", which replaces "K follows from the median", is open, §8), and a median is absolutely required somehow
@@ -102,17 +105,18 @@ taken as the embedded read's). [S16]
 the reader's, open, §8), and so defines the near field and the far field for the read. The embedded reader chooses a
 median (Tom's "medium", read as median) that reflects its situation: a small median focuses its discrete capacity on
 things close to it, a large median on things far from it. The K capacity sits on top of the Cauchy density; at home,
-where the read is embedded (reading: Tom's "we're" as "where"), the density is at its maximum (reading: in the read's
-own coordinate, the stage's tangent x about the focus, §3; in s the law is largest at s = 0, the seam; home taken as the
-focus), so putting most of the K capacity near where the embedded read is located is zooming the near field. Tom says a
-smaller median gives more of the read capacity to the near field and serves as a zoom (Tom's word; an earlier word of
-his, after the zoom was first said, moved it to the open list, and his later words bring it back); whether a smaller
-median puts more of its places close depends on where "close" is counted from, and §3 (the places) works this out; which
-"close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom
-approved this reading. Reading: the near field is a region of fixed size about the discrete thing, its immediate
-environment, and the far field the rest; where it sits is open, §8.) How the median is chosen is otherwise unknown, and
-open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the near and far fields, taken for the
-median). [D6, D7, S7, S13, §4]
+where the read is embedded (reading: Tom's "we're" as "where"), the density is at its maximum (reading, from before
+Tom's word that the read picks a point away from home, and overtaken by it: in the stage's tangent x about the focus,
+§3, home taken as the focus; in s the law is largest at s = 0, the seam; where home is, is open, §8), so putting most of
+the K capacity near where the embedded read is located is zooming the near field. Tom says a smaller median gives more
+of the read capacity to the near field and serves as a zoom (Tom's word; an earlier word of his, after the zoom was
+first said, moved it to the open list, and his later words bring it back); whether a smaller median puts more of its
+places close depends on where "close" is counted from, and §3 (the places) works this out; which "close" is, is open
+(§8) [F2, §4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom approved this reading.
+Reading: the near field is a region of fixed size about the discrete thing, its immediate environment, and the far field
+the rest; where it sits is open, §8.) How the median is chosen is otherwise unknown, and open (§8; reading: Tom's
+"dynamic choice", said of how capacity is laid between the near and far fields, taken for the median). [D6, D7, S7, S13,
+§4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -161,17 +165,19 @@ c, a band in proportion to the median, is the same whatever γ is; in a band of 
 is about K·(2/π)·(arctan(1 + d/γ) − arctan(1 − d/γ)) places, which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91
 at γ = 0.6, for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest
 toward s = ∞; its width over s is least at the median, π/K. On the two halves (Claude's mathematics, at K = 16, thumb
-1): the edges against their count are 0, 0.10, 0.20, 0.30, 0.41, 0.54, 0.67, 0.82, 1 before the median, a smooth rise,
+1): the edges against their count are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a smooth rise,
 its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03, 10.2
 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a fixed multiple of
-the last near the median (1.22 to 1.29), the logarithmic shape; toward s = ∞ the rise is faster, as 1 over the places
-left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from before it (0.41 to 0.54 is 1.29, then
-1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one half; the halves differ in s from 0, a
-smooth rise before and a very steep one after. Counted in 1/s the half after is the mirror of the half before. The same
-curve, every other edge, runs in the read's own |x| from the focus (0, 0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03), where
-|x| = 1 splits the K/2 places of the half-line laid from s = 0 nearest the focus from the K/2 farthest, not the middle
-place, which §3 puts at the focus (on the stage, whose places §3 centres on its turns, |x| = 1 is a place's centre when
-K is a multiple of 4); and s = 0 is the stage's seam. Which layout the two halves are in is open (§8). [F2, F3]
+the last near the median (1.22 to 1.29) (reading: Tom's "logarithmic", open, §8); toward s = ∞ the rise is faster, as 1
+over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from before it (0.41 to 0.53 is
+1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one half; the halves differ in s
+from 0, a smooth rise before and a very steep one after. Counted in 1/s the half after is the mirror of the half
+before. The same curve, every other edge, runs in the read's own |x| from the focus (0, 0.20, 0.41, 0.67, 1, 1.50,
+2.41, 5.03), where |x| = 1 splits the K/2 places of the half-line laid from s = 0 nearest the focus from the K/2
+farthest, not the middle place on the horizon-to-horizon layout, where §3 puts it at the focus, while on the
+home-outward reading of Tom's picked point it is at m, away from home (on the stage, whose places §3 centres on its
+turns, |x| = 1 is a place's centre when K is a multiple of 4); and s = 0 is the stage's seam. Which layout the two
+halves are in is open (§8). [F2, F3]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -370,9 +376,10 @@ concerned how to lay its K) [§4, D6].
   stays with that caution, asked of Tom. Which layout the two halves are in: the places from horizon to horizon through
   home (the toolbar; home the focus and the middle place, so no half lies before it), or from home out to the horizon,
   home first and the horizon last (the median then splitting near from far; in s from 0, s = 0 is the stage's seam).
-  Answered in part by Tom: the median is a point away from home, so the places run from home outward, not horizon to
-  horizon with home the median; whether K places lie out from home on each side, or K in all, asked of Tom. Also open:
-  what Tom's "other way around" turns round.
+  Answered in part by Tom (reading: his "yes" answered a question asking whether the median is at home, but his words
+  that the read picks a point away from home to define the median are taken as the answer): the median is a point away
+  from home, so the places run from home outward, not horizon to horizon with home the median; whether K places lie out
+  from home on each side, or K in all, asked of Tom. Also open: what Tom's "other way around" turns round.
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point.
