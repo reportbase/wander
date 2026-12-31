@@ -171,10 +171,6 @@ Illustration, not derived:
   the larger environment, which is unique to each relation space (T62).
 - How A ≠ B affects the embedded read (T64).
 - How T64's "A ≠ B is possible" stands to S2's "no relation space" and T30's "equal by definition".
-- The kept rules in `docs/rules.md`: R1699 calls the near and far fields the read's and says never to read a statement
-  about the paint off the stage; R1650 calls the median the read's. The note puts the median and its fields in the
-  write's hands (S7). Under the governing clause the note stands; Tom to say whether those rules give way. (Since T60
-  and T61 the median is relative to the discrete thing and set by the write; both can hold.)
 - Three members: whether the same holds for a, b and c.
 - The rewrite of the papers: what of the archived papers is compatible with this note.
 
@@ -330,3 +326,5 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
 - **T66.** "how distortion affects the embedded read and write is unique to each." (Asked whether the write's nonsense
   in a gap is sometimes, always, or unique to each.) Then, of S8's addition and closing the two §4 items as Claude
   offered: "yes".
+- **T67.** "yes" (Asked whether the kept rules R1699 and R1650, which call the near and far fields and the median the
+  read's, give way to the note.) Their lines in `docs/rules.md` and `CLAUDE.md` now say so.
