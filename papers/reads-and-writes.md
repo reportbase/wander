@@ -20,14 +20,14 @@ relation space is known. [D1, D2, S1, S3]
 only something embedded can write. Unembedded is the scale, embedded is the relation; "the scale" is Tom's word, and
 what it names now is open (§8). [D4, D5, S5]
 
-**The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism at thumb 1
-rests on a premise, the even turn; with a thumb γ the law rests on the read being Cauchy with its median at the thumb
-(§3). [D5, S11, F1]
+**The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
+premise, the even turn (at thumb 1, by F1); with a thumb γ the law rests on the read being Cauchy with its median at the
+thumb (§3). [D5, S11, F1]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
-just not to the embedded read. Tom does not think a = b is preferred: the embedded read has no idea where it is located
-in the relation space. Nor has it any idea where a = b is: it sits on the relation space, but has no idea where.
+just not to the embedded read. Tom does not think a = b is preferred: the embedded reader has no idea where it is
+located in the relation space. Nor has it any idea where a = b is: it sits on the relation space, but has no idea where.
 (Reading: what the embedded read has is its capacity, K, split at its median; it knows where it stands, not where that
 is in the relation space.) [S6, S7]
 
@@ -70,19 +70,18 @@ density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a 
 the way (1, γ), in the paper's coordinates, not the read's), which rests on the read being Cauchy with its median at the
 thumb, not on the even turn alone (it is an even turn in s/γ, and §3's places rest on it too), the density is 2γ/(π(γ² +
 s²)) and the median is s = γ, so choosing the thumb is choosing the median, and a thumb γ ≠ 1 puts the median off a = b.
-The stage below rests on the even turn, and so on the thumb at
-1. Uniform in s, or in a, would give another law. Swapping a and b takes thumb γ to 1/γ, and fixes the median only at γ
-   =
-1. Here s and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D6, S6]
+The stage below rests on the even turn, and so on the thumb at 1. Uniform in s, or in a, would give another law.
+Swapping a and b takes thumb γ to 1/γ, and fixes the median only at γ = 1. Here s and γ are the paper's coordinates on
+the relation space, not anything the read knows. [F1, D6, S6]
 
 **The places.** Given K and the median, K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can
 be placed only once the median is chosen. This is K split at its median: for even K, K/2 places lie on each side; for
 odd K the median falls inside the middle place, with (K − 1)/2 wholly on each side. Between s = 0 and s = r lie about
 K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median, the count between s/γ = 1/c and s/γ = c, a band in
 proportion to the median, is the same whatever γ is; in a band of fixed half-width d about it (d < γ) it is about
-K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d
-= 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest toward the horizon;
-its width over s is least at the median, π/K. [F2]
+K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for
+d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest toward the
+horizon; its width over s is least at the median, π/K. [F2]
 
 **The stage.** φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b). So,
 with the thumb at 1, the stage's K places (reading: place k at the turn kπ/K from the focus, laid on a line by its
@@ -102,9 +101,9 @@ not uniform. On a toolbar of square buttons the distortion would be the total sp
 how much to allow is an aesthetic question; for other relation spaces it may be functional. Where K is not laid
 seamlessly over the read's horizon, the write has gaps, and may write nonsense. Which way of laying cells the write
 takes is the dials question (reading: one dial or both), unique to each relation space and embedded read, and so is how
-distortion affects the read and the write. The fisheye distortion factors in somehow; on the toolbar of
-`fisheye-dial.html`, at about 30 buttons it is not noticeable (Tom: an observation of that relation space and that
-toolbar, T53); the demo could be used to derive K. [D9, S8]
+distortion affects the read and the write. The fisheye distortion factors in somehow; on the toolbar, at about 30
+buttons it is not noticeable (Tom: an observation of that relation space and that toolbar, T53); the demo could be used
+to derive K. [D9, S8]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K). The place at x spans about w(1 + x²), so its gap is about w·x². Over a bar of length S centred on the focus,
@@ -198,4 +197,4 @@ Open, as the note lists them [§4]:
 No physics run, no demo beyond `fisheye-dial.html`, and nothing from the archived papers beyond what the note cites. A
 passage is added from the archive only when Tom asks, and only where the note allows it. Tom's "equal to each other by
 definition" and "of equal size by definition" are left out of the relation space's account (§1), as speaking of the
-relations' size; they are not to be put back without Tom. [S1]
+relations' size (Claude's reading); they are not to be put back without Tom. [S1]
