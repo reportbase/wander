@@ -25,13 +25,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D5. The read and the write.** The unembedded does not read or write; it only counts. The read is Cauchy and is
   always embedded, and only something embedded can write (T70). (T38 had the outside as the write; T70 replaces that.)
 - **D6. The reader's median.** The embedded reader's median, not the relation space's (D14; T99). (Reading, T100,
-  approved in T101: it can be defined because the reader knows its own read, and not the relation space's start, end or
-  size; what the read's start and end are is open, §4; T87 and T89 say it does not know where a = b is or what a and b
-  are.) Relative to the location of the discrete thing, not the relation space (T61; T60 said relative to the read),
-  created by the choice of a thumb; the thumb and the median are the same idea (T32; reading: T32's median taken as the
-  reader's, which T99 leaves open, §4); the write sets it (T39). (Reading: so the thing need not know where it is (T59)
-  to place it. Notation: γ, the way (1, γ), where this median would fall in the note's coordinates, a description from
-  outside that the read cannot make, T101's approved reading; T87.)
+  approved in T101: it can be defined because the reader knows its own read; it does not know the relation space's
+  start, end or size (reading, from T87 and T89); its start and end are its own places counted, its first and last, 1 to
+  K, T103; T87 and T89 say it does not know where a = b is or what a and b are.) Relative to the location of the
+  discrete thing, not the relation space (T61; T60 said relative to the read), created by the choice of a thumb; the
+  thumb and the median are the same idea (T32; reading: T32's median taken as the reader's, which T99 leaves open, §4);
+  the write sets it (T39). (Reading: so the thing need not know where it is (T59) to place it. Notation: γ, the way (1,
+  γ), where this median would fall in the note's coordinates, a description from outside that the read cannot make,
+  T101's approved reading; T87.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -148,12 +149,15 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   rests on the same premise; the thumb-γ law below, and F2 with it, rest on a premise, Claude's: an even turn in s/γ (D5
   and D6 alone, a Cauchy with its median at γ, do not fix it, since a Cauchy with a location off 0 cut to s ≥ 0 can have
   its median there too). Then s = b/a has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b
-  (classical): the law's median, which falls where the relation space's median is (D14) but is not it, since it comes
-  from the even turn, a premise. With the thumb γ (that premise, with D5, the read is Cauchy, and D6, its median at the
-  thumb) the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median (D6) falls in the note's
-  coordinates, so choosing the thumb places the reader's median there (D6, taken as given, not derived here); the read
-  does not know s = γ (T101's approved reading; T87). Swapping a and b takes thumb γ to 1/γ; it fixes the law's median
-  only at γ = 1, where it falls on the relation space's (D14).
+  (classical): the law's median, which falls where the relation space's median is (D14): the half-Cauchy is one of the
+  weights the exchange leaves unchanged, so its median at s = 1 comes from the exchange, the even turn only picking out
+  this law (Claude's mathematics); how it stands to D14's median beyond falling at one point is open, §4. Here and in F2
+  a median is a law's, in the statistical sense, over s ≥ 0, which has no finite size; how that stands to S16 (T100) is
+  open, §4. With the thumb γ (that premise, with D5, the read is Cauchy, and D6, its median at the thumb) the density is
+  2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median (D6) falls in the note's coordinates, so choosing
+  the thumb places the reader's median there (D6, taken as given, not derived here); the read does not know s = γ
+  (T101's approved reading; T87). Swapping a and b takes thumb γ to 1/γ; it fixes the law's median only at γ = 1, where
+  it falls on the relation space's (D14).
 - **F2. The places need the median** (S7, S8, D8, F1; D5 and D6 through F1). K is given (a premise) and the median
   splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
   finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
@@ -283,10 +287,12 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - What the unembedded is (D4, S5's "only counts", T70), given S12's every discrete thing embedded (T49): a tension,
   Claude's reading, not a contradiction; and with it, who knows the relation space's start, end and size, which D14
   needs (T100), if not the embedded read.
-- What the reader's start and end are (D6, T100): its first and last place, 1 to K, or, as F2 and F3 lay the places from
-  s = 0 to ∞, the relation space's own ends, which D6 and D14 say the embedded read does not know (T87, T89). And, over
-  its own K, the reader's median is always the middle place: what is small or large when the reader chooses a median
-  (S13, T90) is then seen only as γ, which D6 says the read cannot make.
+- Answered by T103: the reader's start and end are its own places counted, 1 to K, not the relation space's ends at s =
+  0 and ∞, where F2 and F3 lay the first and last place. Still open: over its own K, the reader's median is always the
+  middle place: what is small or large when the reader chooses a median (S13, T90) is then seen only as γ, which D6 says
+  the read cannot make.
+- In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
+  sense.
 - Whether the relation space has a size in T100's sense: in s its range, 0 to ∞, has no finite size; D14 takes s = 1
   from the ends and the exchange alone.
 - How D7's near field of fixed size (T76) stands to D13's "proportional near field" (T50).
@@ -531,3 +537,5 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T102.** "the mean has an additional constraint, over what this period are you calculating this mean.   the mean is
   not operational, it's retrospective, very useful if it can generated, but not part of the embedded reads vocabulary."
   (Unprompted, 31 Dec 2026, while the thirty-eighth cold reads' fixes were being merged.)
+- **T103.** "it's own places counted." (To Claude's question whether the read's start and end are its own places
+  counted, 1 to K, or where those places sit in the relation space, s = 0 to ∞.)

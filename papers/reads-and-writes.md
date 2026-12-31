@@ -6,8 +6,9 @@ Tom's words in its §5, §5 stands, and Tom's later word stands over his earlier
 item in square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by mathematics; Tom's own
 words are in the note's §5, by T number. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`)
 except where the note itself cites them. The reader of this paper is an AI model that evaluates it or iterates on it: in
-each paragraph what is put in cites a D or an S, what follows cites an F, a citation of §4 marks what is open, and where
-it stops is §8 and §9.*
+each paragraph what is put in cites a D or an S, what follows cites an F, a citation of §4 inside square brackets is the
+note's §4 and marks what is open (outside brackets §4 is this paper's), where the note keeps mathematics inside a D the
+paper cites that D and marks it as Claude's, and where it stops is §8 and §9.*
 
 ## 1. What is put in
 
@@ -47,18 +48,19 @@ this is the places' split or the stage's is open, §8). Tom does not think the m
 a median is absolutely required somehow (reading: this median taken as the reader's; which Tom meant is open, §8). The
 embedded reader's median and the relation space's are different. A median can only be defined about something you know
 about, its start, its end, its size (reading, which Tom approved: the reader knows its own read, and not the relation
-space's start, end or size; what the read's start and end are is open, §8). The reader's median is relative to the
-location of the discrete thing, not to the relation space, and is created by the choice of a thumb: the thumb and the
-median are the same idea. (Reading: so the thing need not know where it is to place it.) [S7, S16, D6, D14, §4]
+space's start, end or size). The read's start and end are its own places counted, its first and last, 1 to K. The
+reader's median is relative to the location of the discrete thing, not to the relation space, and is created by the
+choice of a thumb: the thumb and the median are the same idea. (Reading: so the thing need not know where it is to place
+it.) [S7, S16, D6, D14, §4]
 
-**The relation space's median.** It is a different median (reading, which Tom approved as "at a = b", known from
-outside, not to the embedded read): the relation space's own ends, the two extremes of the ratio, are swapped by the
-exchange that turns the ratio over (the pair, the ends and the exchange, §6), and the one way the exchange leaves fixed,
-where a = b, is the middle between them (in s, §3, s = 1). In what sense it is the middle is Claude's mathematics, not
-what Tom approved: it is a median of every weight the exchange leaves unchanged, and the median if the weight has mass
-in every neighbourhood of a = b, on both sides; a median of the range itself, with no weight, is not defined. Whether
-the relation space has a size in the sense a median needs, and who knows its start, end and size if not the embedded
-read, are open (§8). [D14, S11, §4]
+**The relation space's median.** It is a different median. Where it is (reading, which Tom approved as "at a = b", known
+from outside, not to the embedded read): the relation space's own ends, the two extremes of the ratio, are swapped by
+the exchange that turns the ratio over (the pair, the ends and the exchange, §6), and the one way the exchange leaves
+fixed, where a = b, is the middle between them (in s, §3, s = 1). In what sense it is the middle is Claude's
+mathematics, not what Tom approved: it is a median of every weight the exchange leaves unchanged, and the median if the
+weight has mass in every neighbourhood of a = b, on both sides; a median of the range itself, with no weight, is not
+defined in s. Whether the relation space has a size in the sense a median needs, and who knows its start, end and size
+if not the embedded read, are open (§8). [D14, S11, §4]
 
 **The mean.** The mean can be known only if one knows the history, which is different from knowing the start, end and
 size. It has an additional constraint: over what period it is calculated. The mean is not operational but retrospective:
@@ -93,9 +95,11 @@ numerically, the page's run of boxes where §5 reports it, and the gaps by `runs
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
-falls where the relation space's median is but is not it, since it comes from the even turn, a premise (§1). Without
-that premise, s = 1 is a median of every weight the exchange leaves unchanged. With the thumb γ (notation: the way (1,
-γ), in the paper's coordinates, not the read's), the law rests on a premise, Claude's, an even turn in s/γ, together
+falls where the relation space's median is (§2): the law is one of the weights the exchange leaves unchanged, and s = 1
+is a median of every such weight, so its median there comes from the exchange, the even turn only picking out this law
+(Claude's mathematics). Here and below a median is a law's, in the statistical sense, over s ≥ 0, which has no finite
+size; how that stands to a median needing a known start, end and size is open (§8). With the thumb γ (notation: the way
+(1, γ), in the paper's coordinates, not the read's), the law rests on a premise, Claude's, an even turn in s/γ, together
 with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone do not
 fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
 premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median falls in the
@@ -280,15 +284,16 @@ Open, as the note lists them [§4]:
   paper's coordinates: counted from s = 0 a smaller median puts more places within r; about the median, in a band in
   proportion to it it does not, in a band of fixed size it does; the read knows only where it stands, and Tom's words
   weigh against a fixed place in the relation space.
-- What the reader's start and end are: its first and last place, 1 to K, or, as the places are laid from s = 0 to ∞, the
-  relation space's own ends, which the read does not know. And, over its own K, the reader's median is always the middle
-  place: what is small or large when the reader chooses a median is then seen only as γ, which the read cannot make.
+- Over its own K, counted 1 to K, the reader's median is always the middle place: what is small or large when the reader
+  chooses a median is then seen only as γ, which the read cannot make.
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
   the relation space's is at a = b, which the read does not know. Also open: which of the two Tom's early words on the
   median needed for his "k" (reading: k as K) meant, asked of the inside read's point where a = b.
 - How a read whose own median is laid where it is stands to a weight left unchanged only at thumb 1, whose median falls
   where the relation space's is.
+- In what sense the law's medians, over s ≥ 0, a range of no finite size, are medians in the sense that needs a known
+  start, end and size.
 - Whether the relation space has a size in the sense a median needs: in s its range, 0 to ∞, has no finite size; its
   median is taken from its ends and the exchange alone.
 - How this geometry would be reflected in physical systems.
