@@ -31,8 +31,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits is open, §4.)
-- **D8. K.** (Reading: the read's capacity, T52, T93.) Its median splits it (T93; it replaces T33's "with a median, K
-  follows", T98). (Reading: Tom's "k" is K, the count of the read's places.)
+- **D8. K.** (Reading: the read's capacity, T52, T93.) Its median splits it (T93; it replaces T33's "with a median, k
+  follows naturally", T98). (Reading: Tom's "k" is K, the count of the read's places.)
 - **D9. The error dial.** The write's second dial (T33; reading: the median the first, by T33's "other", a sentence of
   T33 that T98 leaves standing, in the write's toolkit by T32): how much distortion the write allows (Claude's wording,
   from the question put in T56; T55 took out "break down"). The toolbar works fine with distortions; it is just not
@@ -70,18 +70,18 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   on the relation space, but has no idea where (T87). a = b is very important, just not to the embedded read. The read
   is all about its capacity; its median is for K: it splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
-  "with a median, K follows", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
-  distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking
-  down" taken out by T37 and T55), the write has gaps (Claude's joining of T35's condition to T37's words), and maybe
-  the write will write nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the
-  toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space
-  and that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of `fisheye-dial.html`,
-  where at S = 896, w = 44 the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; F4's
+  "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
+  distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
+  taken out by T37 and T55), the write has gaps (Claude's joining of T35's condition to T37's words), and maybe the
+  write will write nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the
+  toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space and
+  that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of `fisheye-dial.html`, where
+  at S = 896, w = 44 the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; F4's
   first-order formula gives 340, too high at small K); this demo could be used to derive K (T41; reading:
   `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials question (T65's word; reading: the
-  write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to
-  each relation space and embedded read (T42, T65). How distortion affects the embedded read and write is unique to
-  each (T66).
+  write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to each
+  relation space and embedded read (T42, T65). How distortion affects the embedded read and write is unique to each
+  (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -116,8 +116,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
-  the archived paper's words, which T68 approves; from the archived *Reads and Writes* §2, "K is a read's, and not three
-  members' at once", `papers/archive/rw-2026-12-30/reads-and-writes.md`, checked by `runs/k-for-three/check.py`).
+  Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
+  that K being any whole number "is a reason three members are read pair by pair"; from the archived *Reads and Writes*
+  §2, "K is a read's, and not three members' at once", `papers/archive/rw-2026-12-30/reads-and-writes.md`, checked by
+  `runs/k-for-three/check.py`).
 
 ## 3. What follows
 
@@ -162,26 +164,28 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: in K at a given G
   the formula runs above the page by 0.5%, 2.2% and 3.1%; in G at a given K, by about 1% at K = 87, 5% at 171 and 6.5%
   at 536, and far above it at small K (29% at K = 40; S8: 340 against 226 at K = 30), so the excess is not steady in K.
-  Its own error, from keeping only the first term (in x, and so in 1/K, as `runs/fdk/check.py` expands it), falls as K
-  grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's counting of whole and part buttons
-  at the bar's ends. Exact mathematics on a made-up layout, never evidence about the world.
-- **F5. The interlock** (S10, D10, F3, F6). Each read lays the K boxes afresh about its focus F (T81); what follows is
-  one read's laying, and which box is which from one read to the next is a labelling, kept below and on the page. The
-  paint is a function p(u, t) of u, a position along a line with no end (the unwrapped turn, not the toolbar's tangent
-  line of F3 and F4), and of time t; the paint is given on the turn, the world's, and written here in buttons for this
-  read's K (K buttons to the stage's half turn, π; across reads K is taken to be the same): p does not depend on the
-  focus F, so it does not move with the buttons, and it can change on its own. The buttons are ℤ/Kℤ, the line taken K at
-  a time round a circle: ℝ → ℝ/Kℤ, continuous, and its places ℤ/Kℤ, discrete. The read lays its K boxes about F (D10,
-  F3): box j covers [F + j − ½, F + j + ½), its turn jπ/K from the focus, for the K whole numbers j from −(K − 1)/2 to
-  (K − 1)/2 for odd K, and from −K/2 + 1 to K/2 for even K. They are one run of the line about F: for odd K it ends at F
-  ± K/2, the seam (F6); for even K the box at j = K/2, ahead of F, is centred on the seam. On the page's labelling,
-  button k lies on the whole-number stretch [m − ½, m + ½), m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K …
-  within K/2 of F (a tie, when F is k + K/2 + nK, for any K, taken by the page's labelling, `lapOf`, to the side ahead
-  of F; the page's position rule, `slope`, takes the same tie behind, at the quarter turn, where it draws no button, so
-  a tied box is not shown); over successive reads, as F moves past k + K/2 + nK for any whole n, m steps by K and button
-  k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the K boxes hold K
-  whole-number stretches of the turn line (for even K the read's seam box, at the quarter turn, has no place on the
-  tangent bar; the page's box for it, moved back by F − round(F), is at that turn only when F is whole, where
+  Its own error against FDK's continuous form (84, 173, 550) falls over these three (9%, 3% and 1.2% in G) and then
+  levels off: `runs/fdk/check.py`'s next term, −π²S/(3K²), is of the same order in 1/K as the first and smaller only by
+  the fixed ratio 4w²/S², about 1% in G here, so the error is set by n = S/w, not by K; most of the 3% is the page's
+  counting of whole and part buttons at the bar's ends. Exact mathematics on a made-up layout, never evidence about the
+  world.
+- **F5. The interlock** (S10, D10, F3; the seam as F6 names it). Each read lays the K boxes afresh about its focus F
+  (T81); what follows is one read's laying, and which box is which from one read to the next is a labelling, kept below
+  and on the page. The paint is a function p(u, t) of u, a position along a line with no end (the unwrapped turn, not
+  the toolbar's tangent line of F3 and F4), and of time t; the paint is given on the turn, the world's, and written here
+  in buttons for this read's K (K buttons to the stage's half turn, π; across reads K is taken to be the same): p does
+  not depend on the focus F, so it does not move with the buttons, and it can change on its own. The buttons are ℤ/Kℤ,
+  the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and its places ℤ/Kℤ, discrete. The read lays its K
+  boxes about F (D10, F3): box j covers [F + j − ½, F + j + ½), its turn jπ/K from the focus, for the K whole numbers j
+  from −(K − 1)/2 to (K − 1)/2 for odd K, and from −K/2 + 1 to K/2 for even K. They are one run of the line about F: for
+  odd K it ends at F ± K/2, the seam (F6); for even K the box at j = K/2, ahead of F, is centred on the seam. On the
+  page's labelling, button k lies on the whole-number stretch [m − ½, m + ½), m = k + K·round((F − k)/K), the one of k,
+  k ± K, k ± 2K … within K/2 of F (a tie, when F is k + K/2 + nK, for any K, taken by the page's labelling, `lapOf`, to
+  the side ahead of F; the page's position rule, `slope`, takes the same tie behind, at the quarter turn, where it draws
+  no button, so a tied box is not shown); over successive reads, as F moves past k + K/2 + nK for any whole n, m steps
+  by K and button k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the K boxes
+  hold K whole-number stretches of the turn line (for even K the read's seam box, at the quarter turn, has no place on
+  the tangent bar; the page's box for it, moved back by F − round(F), is at that turn only when F is whole, where
   `fisheye-dial.html`'s `gaps` and `slope` skip it and the page draws K − 1, and otherwise lies far out on the bar, past
   the window), one run of the line about F, which, for odd K and for even K with F − round(F) ≥ 0, is the read's run
   moved back by F − round(F) (page centres round(F) + j, the read's F + j); for even K with F − round(F) < 0 the read's
