@@ -132,6 +132,9 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
 - **T41.** "yes.  this demo seems solid.  it could be used to derive K" (of `fisheye-dial.html`, draw's toolbar with the
   fisheye dial as the total space between square buttons that touch at the focus). Then, of the addition to item 8,
   offered by Claude: "yes".
+- **T42.** "I don't know.  you have various options to create sells l seamless tiles" (asked what plays the bar's length
+  and the button where there is no screen; "sells l" read as "cells or"). Then, of the additions, offered by Claude:
+  "yes".
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
@@ -224,6 +227,14 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   any K; the error dial sets K. Against the page, a bar of 896 pixels and 44-pixel buttons: G of 40 pixels gives 87 by
   the formula and 87 on the page, 10 gives 175 and 171, 1 gives 553 and 536, the formula from the tangent's first terms
   and the page counting whole buttons. A check against a page, not a ruling.
+- **No screen needed** (T42). Measured in buttons, n = S/b buttons span the bar and g = G/b is the error allowed, a
+  share of a button: K ≈ π·√(n³/(12g)). The pixel drops out; a screen only gives n and g.
+- **Ways to lay seamless cells** (T42). Even in angle, K places of π/2K, as on the ring: seamless at every K, no gap, no
+  flat size, a fisheye only once laid flat. Equal shares, edges γ·tan(πj/2K), the Cauchy's quantiles: touching end to
+  end and widening out to the horizon, the cells changing size and no gap opening. Equal flat cells, the toolbar's b:
+  touching at the focus with gaps opening outward, K setting how small. Doublings, each cell twice the last: seamless,
+  every size given a cell. Only equal flat cells have gaps, holding the cell at one size; the error dial would then be
+  the price of choosing equal cells, K what keeps their gaps under it.
 - **About 30.** A second fisheye: how much a flat place bulges from the circle it stands on, tied to the first through
   the tangent but not the same quantity. The page `all-round.html` (live, not archived) takes K as the first count at
   which this fisheye added right round to the join, (L/2π)(8K·tan(π/4K) − 2π) pixels for L pixels round, near
@@ -262,8 +273,8 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - What the write is, beyond the outside, the scale (T38), with a toolkit holding the median and the error dial (T32,
   T33).
 - Why a median is required beyond K (T32: "absolutely required somehow"); §3 answers only for K.
-- What sets the error dial where there is no screen and no pixel (item 8), and what plays the bar's length S and the
-  button b in K ≈ (π/b)·√(S³/(12G)) (§3, T41).
+- Which way of laying cells the write takes (T42), and whether the error dial belongs only to equal flat cells (§3);
+  where it does, what sets n and g, the bar in buttons and the error in a share of one, with no screen.
 - What the write writes in a gap, and whether "may write nonsense" (T37) means sometimes or always.
 - Whether T16's "gravity can say" meant "we can say" or gravity.
 - Whether §2's readings stand, among them T23's "a/b" as a pair.
