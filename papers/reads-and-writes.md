@@ -4,11 +4,12 @@
 note differ, the note is correct, and this paper is changed to match; within the note, where its §1 or §2 differ from
 Tom's words in its §5, §5 stands, and Tom's later word stands over his earlier. Every statement here cites the note's
 item in square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by mathematics; Tom's own
-words are in the note's §5, by T number. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`)
-except where the note itself cites them. The reader of this paper is an AI model that evaluates it or iterates on it: in
-each paragraph what is put in cites a D or an S, what follows cites an F, a citation of §4 inside square brackets is the
-note's §4 and marks what is open (outside brackets §4 is this paper's), where the note keeps mathematics inside a D the
-paper cites that D and marks it as Claude's, and where it stops is §8 and §9.*
+words are in the note's §5, by T number, and a statement that rests on his words alone cites its T number. Nothing is
+taken from the archived papers (`papers/archive/rw-2026-12-30/`) except where the note itself cites them. The reader of
+this paper is an AI model that evaluates it or iterates on it: in each paragraph what is put in cites a D or an S, what
+follows cites an F, a citation of §4 inside square brackets is the note's §4 and marks what is open (outside brackets §4
+is this paper's), where the note keeps mathematics inside a D the paper cites that D and marks it as Claude's, and where
+it stops is §8 and §9.*
 
 ## 1. What is put in
 
@@ -217,12 +218,12 @@ the two points s = √2 ∓ 1 are both edges of the places above and centres of 
 turns: the two sets of places differ); and s = 0 is the stage's seam. On the read's line from home (Claude's
 mathematics, under the premise of places of equal share and a premise of Claude's own, the even turn carried over to
 r/m, which Tom's "the cautchy takes care of the rest" does not fix, here in r/m, r the distance from home and m the
-picked point): the places' edges are m·tan(πj/2K), half the places between home and m and (reading) half between m and
-the horizon for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²), is largest at
-home; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, Tom's closer point. Taken as the paper's s,
-home at s = 0, where the stage has its seam and the relation space an end, this would fix the reader's place in it,
-which it has no idea of (Claude's identification, not Tom's words); as the read's own coordinate r ≥ 0, with no link to
-s, it would not. The two halves are on this line (reading of Tom's "just home to the horizon"). [F2, F3]
+picked point): the places' edges are m·tan(πj/2K), half the places between home and m for even K (for odd K, m falls
+inside the middle place); the density, (2K/π)·m/(m² + r²), is largest at home; within r of home lie K·(2/π)·arctan(r/m)
+places, more as m shrinks, Tom's closer point. Taken as the paper's s, home at s = 0, where the stage has its seam and
+the relation space an end, this would fix the reader's place in it, which it has no idea of (Claude's identification,
+not Tom's words); as the read's own coordinate r ≥ 0, with no link to s, it would not. The two halves are on this line
+(reading of Tom's "just home to the horizon"). [F2, F3]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -349,20 +350,21 @@ nothing turns. Otherwise the n buttons share a half turn (reading: the toolbar's
 at the turn (k − f)π/n from the focus f, the bar's middle, each drawn flat at its own width P·σ pixels from the middle,
 σ = tan((k − f)π/n), P = pitch/tan(π/n), so the focus's neighbours stand a pitch apart. The slopes come from one
 tangent, t = tan(π/n): the focus's own, then out by tangent addition, σ′ = (σ + t)/(1 − σt) one way and (σ − t)/(1 + σt)
-the other, for at most n/2 steps each way. Buttons are numbered mod n, so the one n/2 ahead is the one n/2 behind: the
-wrap is at the turn π/2 from the focus, the toolbar's horizon, where its two far ends meet; a button there (its slope
-about 10¹⁵ in floating point) or past the bar's ends is not drawn, its place lying off the bar. A press reads the button
-under the finger back by one arctangent, i₀ = f + (n/π)·arctan(d/P), d the press's place from the bar's middle; a drag
-sets f = i₀ − (n/π)·arctan(d/P), so that button stays under the finger and the ring turns under it. The flat buttons'
-spacing grows as 1 + σ² out from the focus (n = 40, pitch 48 pixels: 48.0, 48.6, 49.8, 51.7, 54.5, 58.1), the gap of §4.
-In §3's terms, under its premise, σ = ½(s − 1/s): the focus is s = 1, the law's median, with half the buttons on each
-side; σ = ±1, P pixels out, the button n/4 from the focus, is s = √2 ± 1, an edge of §3's places and the middle of one
-side's buttons by count; and the stage's seam, s = 0, is the horizon. The code has no control that moves P or the median
+the other, for at most n/2 steps each way. Buttons are numbered mod n, so the wrap is at the turn π/2 from the focus,
+the toolbar's horizon, where its two far ends meet (for even n with whole f the one n/2 ahead is the one n/2 behind and
+stands there; otherwise the wrap falls between two buttons unless f puts one there); a button there, or past the bar's
+ends, is not drawn, its place lying off the bar. A press reads the button under the finger back by one arctangent, i₀ =
+f + (n/π)·arctan(d/P), d the press's place from the bar's middle; a drag sets f = i₀ − (n/π)·arctan(d/P), so that button
+stays under the finger and the ring turns under it. The flat buttons' spacing grows as 1 + σ² out from the focus (n =
+40, pitch 48 pixels: 48.0, 48.6, 49.8, 51.7, 54.5, 58.1), the gap of §4. In §3's terms, under its premise, σ = ½(s −
+1/s): the focus is s = 1, the law's median, inside the focus button, with the buttons split about it as §3 says; σ = ±1,
+P pixels out, is s = √2 ± 1, and when n is a multiple of 4 and f is whole it is the button n/4 from the focus and an
+edge of §3's places; and the stage's seam, s = 0, is the horizon. The code has no control that moves P or the median
 apart from turning the ring. `fisheye-dial.html` computes the same tangents directly, with the pitch the button itself
 (draw adds 16 pixels), and has a bar across and a bar down, each with its own K. (Readings: home at the start of the pan
 is the button pressed, held under the finger, while the bar stays laid about its middle; the seam above is this wrap;
 where the paper and the toolbars differ on what the toolbars do, the toolbars are correct.) The slopes were checked by
-running draw's code at n = 12 and 13. [F8, F3, F4, F6, D6]
+running draw's code at n = 12 and 13. [S17, F8, F3, F4, F6, D6]
 
 ## 6. The weight
 
