@@ -15,15 +15,17 @@ none of the other to the inverse. A way is a pair (a, b), a, b ≥ 0, not both 0
 to (0, 1) (reading: homogeneous coordinates, classical; a, b ≥ 0 from the range, all of one to all of the other). a and
 b say how much of the one relation and how much of the other (reading); they carry no scale (reading of Tom's words on a
 and b, taken on their own). The relation space is all the ways two relations stand to each other, and the relations are
-anchored to each other. If a and b are known, the complete relation space is known. [D1, D2, S1, S3]
+anchored to each other (two of Tom's phrases on this are left out pending him, §9). If a and b are known, the complete
+relation space is known. [D1, D2, S1, S3]
 
 **Unembedded and embedded.** The unembedded does not read or write; it only counts. The read is always embedded, and
 only something embedded can write. Unembedded is the scale, embedded is the relation; "the scale" is Tom's word, and
 what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
-premise, the even turn (θ uniform, §3; reading: at thumb 1); with a thumb γ (the median's place, defined in §2) the law
-rests on the read being Cauchy with its median at the thumb (§3). [D5, S11, F1]
+premise, the even turn (θ uniform, §3; reading: at thumb 1); with a thumb γ (§3's notation, the median's place in the
+paper's coordinates, not the read's) the law rests on the read being Cauchy with its median at the thumb (§3). [D5, S11,
+F1]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
@@ -34,9 +36,9 @@ that is in the relation space.) [S6, S7]
 
 ## 2. The read's capacity and its median
 
-**K.** (Reading: K is the read's discrete capacity, the count of its places.) Its median splits it; K is given (a
-premise), and the places can be laid only once the median is chosen, given K and places of equal share (§3) (Tom's later
-words replace the earlier "with a median, k follows naturally"). [D8, S8, S13, F2]
+**K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
+given (a premise), and the places can be laid only once the median is chosen, given K and places of equal share (§3)
+(Tom's later words replace the earlier "with a median, k follows naturally"). [D8, S8, S13, F2]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here) (for even K, whether
@@ -69,18 +71,18 @@ What follows in this section is mathematics from §1 and §2 [F1–F3, with F4 a
 §4–§6 a paragraph cites an F for any part of it that is derived, and the rest of it is definitions and statements drawn
 from Tom's words (some, like §5's stage and play, stated and not derived). The mathematics is Claude's derivation, with
 the classical piece named where there is one. The law is classical; the ergodicity behind the weight is classical, and
-the uniqueness from it a standard step taken here (§6 [F7]); the stage's identity is checked numerically (and is exact
-algebra, Claude's addition: tan(2θ − π/2) = −cot 2θ), the page's run of boxes (K = 3 to 6) was checked numerically, and
-the gaps by `runs/fdk/check.py` [F3, F4, F5].
+the uniqueness from it a standard step taken here (§6 [F7]); the stage's identity is checked numerically, the page's run
+of boxes (K = 3 to 6) was checked numerically, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
 the way (1, γ), in the paper's coordinates, not the read's), which rests on the read being Cauchy with its median at the
-thumb, not on the even turn alone (it is an even turn in s/γ, and the places below rest on it too), the density is
-2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (taken as given, not derived
-here). The stage below rests on the even turn, and so on the thumb at 1. Uniform in a would give another law; uniform in
-s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the median only
-at γ = 1. Here s and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D5, D6, S6]
+thumb, not on the even turn alone (it is an even turn in s/γ, a premise, Claude's: a Cauchy with its median at γ does
+not alone fix it; the places below rest on it too), the density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing
+the thumb is choosing the median (taken as given, not derived here). The stage below rests on the even turn (reading: at
+thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping
+a and b takes thumb γ to 1/γ, and fixes the median only at γ = 1. Here s and γ are the paper's coordinates on the
+relation space, not anything the read knows. [F1, D5, D6, S6]
 
 **The places.** Given K and the median, K places holding equal shares (a premise; the stage below lays such places) have
 edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen. This is K split at its median
@@ -201,8 +203,8 @@ holds half its weight: every such interval holds its share, and the weight is th
 Every discrete thing is embedded in a continuous environment and must read that continuity in its own discrete terms.
 The read's K places on the relation space, and the K buttons on the paint, are cases of it (reading). A relation space's
 interaction with the larger environment is unique to each relation space. Three members are read pair by pair; a K that
-can be any whole number is a pair's read's (from the archived paper's "K is a read's, and not three members' at once",
-checked by `runs/k-for-three/check.py`). [S12, S15]
+can be any whole number is a pair's read's (Claude's paraphrase of the archived paper, which Tom approved; from its "K
+is a read's, and not three members' at once", checked by `runs/k-for-three/check.py`). [S12, S15]
 
 ## 8. Where it stops
 
