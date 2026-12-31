@@ -2,35 +2,37 @@
 
 *First draft, 31 December 2026, begun from `plans/relation-space-note.md`. The note governs: where this paper and the
 note differ, the note is correct, and this paper is changed to match. Every statement here cites the note's item in
-square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by mathematics; the owner's own words
-are in the note's §5, by T number. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`) except
-where the note itself cites them. The reader of this paper is an AI model that evaluates it or iterates on it: each
-section says what is put in, what follows, and where it stops.*
+square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by mathematics; Tom's own words are
+in the note's §5, by T number. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`) except where
+the note itself cites them. The reader of this paper is an AI model that evaluates it or iterates on it: each section
+says what is put in, what follows, and where it stops.*
 
 ## 1. What is put in
 
 **A relation space.** Two relations, and every way the two can stand relative to each other, from all of the one and
 none of the other to the inverse. A way is a pair (a, b), a, b ≥ 0, not both 0, taken up to a common factor, from (1, 0)
-to (0, 1): homogeneous coordinates, classical. a and b say how much of the one relation and how much of the other; they
-carry no scale. The relation space is all the ways two relations stand to each other, and the relations are anchored to
-each other. If a and b are known, the complete relation space is known. [D1, D2, S1, S3]
+to (0, 1) (reading: homogeneous coordinates, classical; a, b ≥ 0 from the range, all of one to all of the other). a and
+b say how much of the one relation and how much of the other; they carry no scale. The relation space is all the ways
+two relations stand to each other, and the relations are anchored to each other. If a and b are known, the complete
+relation space is known. [D1, D2, S1, S3]
 
 **Unembedded and embedded.** The unembedded does not read or write; it only counts. The read is always embedded, and
-only something embedded can write. Unembedded is the scale, embedded is the relation; "the scale" is the owner's word,
-and what it names now is open (§8). [D4, D5, S5]
+only something embedded can write. Unembedded is the scale, embedded is the relation; "the scale" is Tom's word, and
+what it names now is open (§8). [D4, D5, S5]
 
-**The read is Cauchy.** The read is Cauchy. This is put in, not derived, and §3 says what follows from it. The Cauchy
-mechanism rests on a premise, the even turn. [D5, S11]
+**The read is Cauchy.** This is put in, not derived, and §3 says what follows from it. The Cauchy mechanism rests on a
+premise, the even turn. [D5, S11]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
-just not to the embedded read. (Reading: what the embedded read has is its capacity, K, split at its median; it knows
-where it stands, not where that is in the relation space.) [S6, S7]
+just not to the embedded read. Tom does not think a = b is preferred: the embedded read has no idea where a = b is; it
+sits on the relation space, but has no idea where. (Reading: what the embedded read has is its capacity, K, split at its
+median; it knows where it stands, not where that is in the relation space.) [S6, S7]
 
 ## 2. The read's capacity and its median
 
-**K.** The read has a discrete capacity, K places. With a median, K follows; that K follows from the median is stated,
-not derived here (§3 places K once it is given). [D8, S8, F2]
+**K.** The read has a discrete capacity (reading: K, the count of the read's places). With a median, K follows; that K
+follows from the median is stated, not derived here (§3 places K once it is given). [D8, S8, F2]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K, half before and half
 after. Tom does not think the median is forced; it is needed for K, and a median is absolutely required somehow. The
@@ -40,10 +42,12 @@ thumb: the thumb and the median are the same idea. [S7, D6]
 **Who sets it.** The write sets the median, and so defines the near field and the far field for the read. The embedded
 reader chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it,
 a large median on things far from it. A smaller median gives more of the read capacity to the near field and serves as a
-zoom (Tom's words, T52). (Reading: the embedded reader chooses the median and sets it by its write. Reading: the near
-field is a region of fixed size about the discrete thing, its immediate environment, and the far field the rest; where
-it sits is open, §8.) How the median is chosen is otherwise unknown: a dynamic choice, on factors known only to the
-discrete thing. [D6, D7, S7, S13]
+zoom (Tom's words, T52); counted from s = 0 a smaller median does put more places within a given s, but about the median
+it does not (§3, the places), so whether the zoom follows depends on where "close" is counted from, which is open (§8).
+(Reading: the embedded reader chooses the median and sets it by its write. Reading: the near field is a region of fixed
+size about the discrete thing, its immediate environment, and the far field the rest; where it sits is open, §8.) How
+the median is chosen is otherwise unknown: a dynamic choice, on factors known only to the discrete thing. [D6, D7, S7,
+S13]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -52,8 +56,9 @@ capacity by laying more of it in the near field and less in the far field. [S12,
 
 ## 3. The read laid out: the Cauchy
 
-What follows is mathematics from §1 and §2: Claude's derivations, with the classical piece named where there is one. The
-law and the weight are classical; the stage's identity was checked numerically, and the gaps by `runs/fdk/check.py`.
+What follows is mathematics from §1 and §2 [F1–F7]: Claude's derivations, with the classical piece named where there is
+one. The law and the weight are classical; the stage's identity was checked numerically, and the gaps by
+`runs/fdk/check.py`.
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1. With the thumb γ, which rests on the read being
@@ -70,40 +75,43 @@ the thumb at 1 a place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 a
 over s is least at the median, π/K. [F2]
 
 **The stage.** φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b). So,
-with the thumb at 1, the stage's K places, place k at the turn kπ/K from the focus, laid on a line by its tangent, hold
-equal shares of the law, and the focus is s = 1 in the paper's coordinates; with the thumb γ, s/γ stands for s. Per unit
-of the tangent x there are (K/π)/(1 + x²) places: the Cauchy density, K times. For even K the stage's turns are the
-places' edges; for odd K, their middles. The toolbar lays out the stage; its K buttons are the stage's K places as drawn
-(reading). On the page each button is centred on its turn, so for odd K the buttons are the places, and for even K they
-stand half a place off them, the median inside the focus button and not on an edge. [F3, D10, D12]
+with the thumb at 1, the stage's K places (reading: place k at the turn kπ/K from the focus, laid on a line by its
+tangent) hold equal shares of the law, and the focus is s = 1 in the paper's coordinates; with the thumb γ, s/γ stands
+for s. Per unit of the tangent x there are (K/π)/(1 + x²) places: the Cauchy density, K times. For even K the stage's
+turns are the places' edges; for odd K, their middles in angle (each place's median), not in slope. The toolbar lays out
+the stage (Tom's word, of the demo); its K buttons are the stage's K places as drawn (reading). On the page each button
+is centred on its turn, so for odd K the buttons are the places, and for even K they stand half a place off them, the
+median inside the focus button and not on an edge. [F3, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
-**Two dials.** The median is the write's first dial and the error dial its second: how much distortion the write allows.
-The toolbar works with distortion; it is just not uniform. On a toolbar of square buttons the distortion would be the
-total space between the buttons. For the toolbar how much to allow is an aesthetic question; for other relation spaces
-it may be functional. Where K is not laid seamlessly over the read's horizon, the write has gaps, and may write
-nonsense. Which way of laying cells the write takes is the dials question, unique to each relation space and embedded
-read, and so is how distortion affects the read and the write. The fisheye distortion factors in somehow; on that
-toolbar, at about 30 buttons it is not noticeable, an observation of that relation space and that toolbar; the demo
-could be used to derive K. [D9, S8]
+**Two dials.** The median is the write's first dial and the error dial its second: how much distortion the write allows
+(Claude's wording). The toolbar works with distortion; it is just not uniform. On a toolbar of square buttons the
+distortion would be the total space between the buttons. For the toolbar how much to allow is an aesthetic question; for
+other relation spaces it may be functional. Where K is not laid seamlessly over the read's horizon, the write has gaps,
+and may write nonsense. Which way of laying cells the write takes is the dials question, unique to each relation space
+and embedded read, and so is how distortion affects the read and the write. The fisheye distortion factors in somehow;
+on that toolbar, at about 30 buttons it is not noticeable, an observation of that relation space and that toolbar; the
+demo could be used to derive K. [D9, S8]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K). The place at x spans about w(1 + x²), so its gap is about w·x². Over a bar of length S the total gap is G ≈
 π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, with n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells
 have gaps: places even in angle, or of equal share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w
-= 44, K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, about 3% high at G = 1,
-mostly from the page's counting of part buttons at the bar's ends (`runs/fdk/check.py`). This K comes from the dial, the
-button size and the bar's length, not from the median's value. Exact mathematics on a made-up layout, never evidence
-about the world. [F4, S8]
+= 44, K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, about 3% high at G = 1;
+the formula's own first-term error, against a continuous form (84, 173, 550), falls from about 4% at G = 40 as K grows,
+and the 3% is mostly from the page's counting of part buttons at the bar's ends (`runs/fdk/check.py`). This K comes from
+the dial, the button size and the bar's length, not from the median's value. Exact mathematics on a made-up layout,
+never evidence about the world. [F4, S8]
 
 ## 5. The interlock: the paint and the boxes
 
 **What is laid on what.** The paint is continuous; it is the world's, and it can move. The read's buttons are boxes laid
-on it, re-laid in every read. There are two freedoms, the paint and the boxes, and each can be moved relative to the
-other. The buttons are discrete in count and continuous, because they loop around into a continuous circle: that is the
-interlock. The K buttons are reused and loop around to capture the complete system. Each part of the paint is given a
-button, but not literally, because K is discrete. [S10]
+on it, re-laid in every read; the paint a box holds changes when the boxes are re-laid (reading). There are two
+freedoms, the paint and the boxes, and each can be moved relative to the other. The buttons are discrete in count and
+continuous, because they loop around into a continuous circle: that is the interlock. The K buttons are reused and loop
+around to capture the complete system. Each part of the paint is given a button, but not literally, because K is
+discrete. [S10]
 
 **Written out.** The paint is p(u, t), u along a line with no end, the unwrapped turn, in buttons for this read's K (K
 buttons to the stage's half turn, π, and K the same from read to read), and t time; p does not depend on the read's
@@ -113,12 +121,12 @@ of the line about F; for odd K it ends at F ± K/2, the seam, a quarter turn fro
 = K/2 is centred on the seam. Which box is which from one read to the next is a labelling; on the page's labelling,
 button k lies on [m − ½, m + ½) with m = k + K·round((F − k)/K), and as F moves past k ± K/2, m steps by K and button k
 takes a new stretch. If successive reads' F go along the line without bound both ways, each at most K from the last,
-every point is held in turn by at most one button. The seam is the stage's, set by the focus, not a mark in the play.
-(Reading: between two reads the paint can change and the next F can be anywhere, so a box can sit anywhere against the
-paint: the two freedoms.) [F5, F6]
+every point is held in turn, by at most one button at a time. The seam is the stage's, set by the focus, not a mark in
+the play. (Reading: between two reads the paint can change and the next F can be anywhere, so a box can sit anywhere
+against the paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
-play. The play is continuous, which just means its start and end are unknowable. [S9, D11]
+play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. [S9, D11]
 
 ## 6. The weight
 
@@ -147,12 +155,13 @@ Open, as the note lists them [§4]:
 - How the logarithmic falloff of impact stands to the places' widths, 1 + s².
 - What the read, the write, capacity, the Cauchy mechanism beyond §6, anchored, home and the horizon are beyond what is
   said here.
-- Gravity, and how a relation space interacts with the larger environment; a reading of the owner's word on gravity, a =
-  b found by order alone with no division, is also open.
+- Gravity, and how a relation space interacts with the larger environment; a reading of Tom's word on gravity, a = b
+  found by order alone with no division (s = b/a itself is a quotient, only how the law is written), is also open.
 - How the weight's signed slope stands to the quarter turn, a, b ≥ 0.
 - What "the scale" of the unembedded names, now that a and b carry no scale.
-- How a near field of fixed size stands to the proportional near field, where it sits, and how "close" stands to the
-  paper's coordinates.
+- How a near field of fixed size stands to the proportional near field, and where it sits; how "close" stands to the
+  paper's coordinates: counted from s = 0 a smaller median puts more places within r, about the median it does not; the
+  read knows only where it stands, and Tom's words weigh against a fixed place in the relation space.
 - How the read's median, relative to the thing, stands to s = γ in the paper's coordinates; in part answered: the median
   splits K, and s = γ is where that split falls in coordinates the read does not know.
 - How a read whose median is laid where it is stands to a weight left unchanged only at thumb 1.
@@ -162,4 +171,4 @@ Open, as the note lists them [§4]:
 ## 9. Not in this draft
 
 No physics run, no demo beyond `fisheye-dial.html`, and nothing from the archived papers beyond what the note cites. A
-passage is added from the archive only when the owner asks, and only where the note allows it.
+passage is added from the archive only when Tom asks, and only where the note allows it.
