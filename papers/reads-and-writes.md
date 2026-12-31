@@ -4,12 +4,13 @@
 note differ, the note is correct, and this paper is changed to match; within the note, where its §1 or §2 differ from
 Tom's words in its §5, §5 stands, and Tom's later word stands over his earlier. Every statement here cites the note's
 item in square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by mathematics; Tom's own
-words are in the note's §5, by T number, and a statement that rests on his words alone cites its T number. Nothing is
-taken from the archived papers (`papers/archive/rw-2026-12-30/`) except where the note itself cites them. The reader of
-this paper is an AI model that evaluates it or iterates on it: in each paragraph what is put in cites a D or an S, what
-follows cites an F, a citation of §4 inside square brackets is the note's §4 and marks what is open (outside brackets §4
-is this paper's), where the note keeps mathematics inside a D the paper cites that D and marks it as Claude's, and where
-it stops is §8 and §9.*
+words are in the note's §5, by T number, and a statement that rests on his words alone says so, "(Tom)", in the
+bracketed D or S that records them, where its T number is found; a T number is given in the text only where a paragraph
+names one. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`) except where the note itself
+cites them. The reader of this paper is an AI model that evaluates it or iterates on it: in each paragraph what is put
+in cites a D or an S, what follows cites an F, a citation of §4 inside square brackets is the note's §4 and marks what
+is open (outside brackets §4 is this paper's), where the note keeps mathematics inside a D the paper cites that D and
+marks it as Claude's, and where it stops is §8 and §9.*
 
 ## 1. What is put in
 
@@ -43,35 +44,36 @@ error dial (§4), the stage, the play and the buttons (§3 and §5). [D7, D9, D1
 
 ## 2. The read's capacity and its median
 
-**How a read is done.** Tom: laying the slots and setting the median are different. First lay the discrete and reused
-slots in such a way that they seem to be continuous; second set the median, forcing the paint closer or farther away
-from the embedded vantage (reading: "it" as "or"). This is what must be done conceptually or geometrically; the precise
-details are probably very different between different relation spaces, and the toolbar on `fisheye-dial.html` is one
-such case. The geometry is universal: where the wrap falls is not a detail of each relation space (T127; the wrap is
-read as the seam, and where it falls answered by the toolbars in §5, by a reading stronger than Tom's words, §8). Tom's
-words here and below (finger, paint, zoom, bucket, fish eye, gift of geometry, stage, play, toolbar, boxes) are his
-vocabulary, quoted, and the paper claims no picture by them. The read's K seems to span horizon to horizon, as the
-toolbar's buttons do ("it seems so"; against the one line from home below, open, §8); the toolbar's viewport is its
-horizon; the read's K is the number of buttons visible in the viewport, n the whole array (Tom, T130, T131; §5). Which
-count the reused slots of §5 are, and which K the tolerance selects, is open, §8. The vocabulary rule is the note's head
-and T25; where the paper uses "paint" in its own voice it is p(u, t) of §5. [D6, S10, S18, §4]
+**How a read is done.** (The toolbar's terms used here, the wrap and seam, the viewport, its n and the median's
+coordinate s, are defined in §5 and §3; this paragraph gives Tom's words and points there.) Tom: laying the slots and
+setting the median are different. First lay the discrete and reused slots in such a way that they seem to be continuous;
+second set the median, forcing the paint closer or farther away from the embedded vantage (reading: "it" as "or"). This
+is what must be done conceptually or geometrically; the precise details are probably very different between different
+relation spaces, and the toolbar on `fisheye-dial.html` is one such case. The geometry is universal: where the wrap
+falls is not a detail of each relation space (T127; the wrap is read as the seam, and where it falls answered by the
+toolbars in §5, by a reading stronger than Tom's words, §8). Tom's words here and below (finger, paint, zoom, bucket,
+fish eye, gift of geometry, stage, play, toolbar, boxes) are his vocabulary, quoted, and the paper claims no picture by
+them. The read's K seems to span horizon to horizon, as the toolbar's buttons do ("it seems so"; against the one line
+from home below, open, §8); the toolbar's viewport is its horizon; the read's K is the number of buttons visible in the
+viewport, n the whole array (Tom, T130, T131; §5). Which count the reused slots of §5 are, and which K the tolerance
+selects, is open, §8. The vocabulary rule is the note's head and T25; where the paper uses "paint" in its own voice it
+is p(u, t) of §5. [D6, S10, S18, §4]
 
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise of §3's; Tom's "a K … is selected" is below), and the places can be laid in s, the paper's coordinate
 from outside, only once the reader's median is chosen (§3), given K and places of equal share (§3) (Tom's later words
-replace the earlier "with a median, k follows naturally"). Tom: K capacity is laid from home to horizon (the horizon:
-reading, joining the toolbar's, its viewport, §5, to the read's; beyond that open, §8; home is given only as below); a K
-that collapses the fish eye distortion "to b below" is selected; the median is also set, which changes how much paint
-falls in each bucket. Asked whether "b below" meant "be below", Tom: "yes, the k slots most be laid in such a way that
-distortion is below the tolerance" (reading: the tolerance as the error dial; the gap of §4 is that of the toolbar's
-flat buttons, while the stage's places, even in angle, touch end to end, so what distortion it bounds for the read is
-answered in part, below; Tom: "that is the continuous k slots", reading: "that" taken as the toolbar (it could name the
-side from home to the horizon instead, §8); with the read's places being the toolbar's slots, whether those places have
-the gaps of §4, or touch end to end, is open, §8). Tom: distortion means the discrete and continuous have a gap; a gap
-means that the discrete is not continuously drawn; asked whether a K is selected so that the total gap between the flat
-buttons and the curve stays below the tolerance, "yes" (reading: the gap of §4 is that gap). (Reading, under the
-premises of §3: moving the median moves every edge, so each place covers another stretch of the paint.) [D8, S8, F2, D6,
-S7]
+replace the earlier "with a median, k follows naturally"). Tom: K capacity is laid from home to horizon (the horizon is
+not read here; which place the word names is open, §8; home is given only as below); a K that collapses the fish eye
+distortion "to b below" is selected; the median is also set, which changes how much paint falls in each bucket. Asked
+whether "b below" meant "be below", Tom: "yes, the k slots most be laid in such a way that distortion is below the
+tolerance" (reading: the tolerance as the error dial; the gap of §4 is that of the toolbar's flat buttons, while the
+stage's places, even in angle, touch end to end, so what distortion it bounds for the read is answered in part, below;
+Tom: "that is the continuous k slots", reading: "that" taken as the toolbar (it could name the side from home to the
+horizon instead, §8); with the read's places being the toolbar's slots, whether those places have the gaps of §4, or
+touch end to end, is open, §8). Tom: distortion means the discrete and continuous have a gap; a gap means that the
+discrete is not continuously drawn; asked whether a K is selected so that the total gap between the flat buttons and the
+curve stays below the tolerance, "yes" (reading: the gap of §4 is that gap). (Reading, under the premises of §3: moving
+the median moves every edge, so each place covers another stretch of the paint.) [D8, S8, F2, D6, S7]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here; for even K, whether
@@ -145,17 +147,18 @@ the reader's, open, §8), and so defines the near field and the far field for th
 median (Tom's "medium", read as median) that reflects its situation: a small median focuses its discrete capacity on
 things close to it, a large median on things far from it. The K capacity sits on top of the Cauchy density; at home,
 where the read is embedded (reading: Tom's "we're" as "where"), the density is at its maximum (reading: on the line from
-home out, the density is largest at home, at its start, §3), so putting most of the K capacity near where the embedded
-read is located is zooming the near field. Tom says a smaller median gives more of the read capacity to the near field
-and serves as a zoom (Tom's word, T52; open, in §8's item on the reader's median over its own K; his T77, after the zoom
-was first said, moved it to the open list; his later words speak to it, reading, and his picked point, reading (Claude's
-join of the near field to nearness to home and of a smaller median to a closer picked point), gives it in his own words:
-a closer picked point means more of the K capacity closer to home); whether a smaller median puts more of its places
-close depends on where "close" is counted from, and §3 (the places) works this out; which "close" is, is open (§8) [F2,
-§4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom approved this reading. Reading: the
-near field is a region of fixed size about the discrete thing, its immediate environment, and the far field the rest;
-where it sits is open, §8.) How the median is chosen is otherwise unknown, and open (§8; reading: Tom's "dynamic
-choice", said of how capacity is laid between the near and far fields, taken for the median). [D6, D7, S7, S13, §4]
+home out, under Claude's premise of an even turn in r/m, the density is largest at home, at its start, §3), so putting
+most of the K capacity near where the embedded read is located is zooming the near field. Tom says a smaller median
+gives more of the read capacity to the near field and serves as a zoom (Tom's word, T52; open, in §8's item on the
+reader's median over its own K; his T77, after the zoom was first said, moved it to the open list; his later words speak
+to it, reading, and his picked point, reading (Claude's join of the near field to nearness to home and of a smaller
+median to a closer picked point), gives it in his own words: a closer picked point means more of the K capacity closer
+to home); whether a smaller median puts more of its places close depends on where "close" is counted from, and §3 (the
+places) works this out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses the median and
+sets it by its write; Tom approved this reading. Reading: the near field is a region of fixed size about the discrete
+thing, its immediate environment, and the far field the rest; where it sits is open, §8.) How the median is chosen is
+otherwise unknown, and open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the near and far
+fields, taken for the median). [D6, D7, S7, S13, §4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -261,15 +264,15 @@ median in the write's "toolkit", Tom's word, read as the reader's median, §8) a
 distortion the write allows (Claude's wording). The toolbar works fine with distortions; it is just not uniform. On a
 toolbar of square buttons the distortion would be the total space between the buttons. For the toolbar how much to allow
 is an aesthetic question; for other relation spaces it may be functional. Where K is not laid seamlessly over the read's
-horizon (which of the two places the word names, §5, open, §8), the write has gaps (Claude's joining of Tom's condition,
-K not laid seamlessly over the read's horizon, to his words that the write just has gaps), and maybe the write will
-write nonsense. Which way of laying cells to take (Tom, T42 in the note: "you have various options to create sells l
-seamless tiles"; the note's §5 reading: "sells l" as "cells or") is "the dials question" (T65's word; reading: the write
-takes it; one dial or both, from the page's two dials), unique to each relation space and embedded read; how distortion
-affects the embedded read and write is unique to each. The fisheye distortion factors in somehow; on the toolbar, at
-about 30 buttons it is not noticeable (Tom, T36; an observation of that relation space and that toolbar, T53); the demo
-could be used to derive K (reading: the demo is `fisheye-dial.html`, its toolbar). Reading: the 30 is of the toolbar Tom
-speaks of, not of that page; what that page leaves at K = 30 is in the next paragraph. [D9, S8, F4]
+horizon, the write has gaps (Claude's joining of Tom's condition, K not laid seamlessly over the read's horizon, to his
+words that the write just has gaps), and maybe the write will write nonsense. Which way of laying cells to take (Tom,
+T42 in the note: "you have various options to create sells l seamless tiles"; the note's §5 reading: "sells l" as "cells
+or") is "the dials question" (T65's word; reading: the write takes it; one dial or both, from the page's two dials),
+unique to each relation space and embedded read; how distortion affects the embedded read and write is unique to each.
+The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an
+observation of that relation space and that toolbar, T53); the demo could be used to derive K (reading: the demo is
+`fisheye-dial.html`, its toolbar). Reading: the 30 is of the toolbar Tom speaks of, not of that page; what that page
+leaves at K = 30 is in the next paragraph. [D9, S8, F4]
 
 **The gaps, counted.** (K in this section is the page's count of buttons over its half turn, which is the array's n of
 §5; the read's K is what the bar shows [S18].) Buttons of one flat width w meet about the focus, the focus button
@@ -561,7 +564,8 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   the wrap is geometry's gift (T121).
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
-- How the law's median stands to the relation space's, beyond falling at one point (from §3's law, the note's F1).
+- How the law's median stands to the relation space's, beyond falling at one point (marked open in the note's F1, not a
+  §4 item).
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
   the relation space's is at a = b, which the read does not know. Also open: which of the two medians Tom meant when he
