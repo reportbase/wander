@@ -77,8 +77,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s; the doubling a ratio
   composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a sign so that s runs
   over the whole line: more than D1, which T48 does not give; F7.) The relation space's own, needing no premise, is the
-  pair, the ends, the nexus and the exchange (T48, the wording Tom said yes to; taken from the archived *Reads and
-  Writes*, "What it rests on"; the note's F7 gives the classical uniqueness).
+  pair, the ends and the exchange (T48, T58, the wording Tom said yes to; taken from the archived *Reads and Writes*,
+  "What it rests on"; the note's F7 gives the classical uniqueness).
 - **S12. Embedding.** Every discrete thing is embedded in a continuous environment, and must read that continuity in its
   own discrete terms (T49). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint
   (S10, F5), are cases of it.)
@@ -233,8 +233,8 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   and leave item 7 as the record.)
 - **T32.** "just call it the median for now. what forces the median? I dont think it's forced, but the median is needed
   for k. so the median is in the write toolkit. it's created by the choice of a thumb. the thumb and the median are the
-  same idea. but a median is absolutely required somehow." (Asked whether the inside read's nexus still holds.) Then, of
-  item 7's wording, offered by Claude: "yes".
+  same idea. but a median is absolutely required somehow." (Asked whether the inside read's point where a = b still
+  holds.) Then, of item 7's wording, offered by Claude: "yes".
 - **T33.** "with a median, k follows naturally. the other dial is at what error does the write break down." (Asked what
   else is in the write's toolkit besides the median.)
 - **T34.** "the fish eye distortion factors in some how."
@@ -306,3 +306,5 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   "Yes".
 - **T57.** "This is a problem. Remove it and let's rethink it." (Of T15 and T19, said of assigning A = B, with T30
   needing no assignment.)
+- **T58.** "Use the term median not nexus for now." Then, of S11: "Drop nexus completely". (S11 no longer names it; the
+  word stays only in Tom's quoted words, T19 and T48.)
