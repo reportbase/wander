@@ -43,12 +43,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   below"). (Reading: that T111 answers the question its "yes" was given to, whether the median is at home, by its words
   "away from home", is a reading, §4's layout item. The picked point m defines the read's median, T111's "to define"
   (reading: m is its median by place), so Claude's earlier reading, from T105, that the read has no γ in its own terms
-  is withdrawn. How the Cauchy lays the places from m, and the density this gives, is F2's, under its premises; in the
-  note's s, from outside, m is γ, T101's approved reading. There are no two sides: it is just home to the horizon
-  (T114), so K places in all lie on one line from home to the horizon (reading of T112 with T114). Whether that line is
-  the note's s or the read's own coordinate is open, §4. By count its median is the middle of its places 1 to K, T103
-  with T52's half before and half after, for even K an edge between two places, F2, which split being open, §4; by place
-  it is the picked point.)
+  is withdrawn. How the Cauchy lays the places from m, and the density this gives, is F2's, under its premises; if the
+  line is taken as the note's s, from outside m is γ (T101's approved reading, given before T114; whether the line is s
+  is open, §4). There are no two sides: it is just home to the horizon (T114), so K places in all lie on one line from
+  home to the horizon (reading of T112 with T114). Whether that line is the note's s or the read's own coordinate is
+  open, §4. By count its median is the middle of its places 1 to K, T103 with T52's half before and half after, for even
+  K an edge between two places, F2, which split being open, §4; by place it is the picked point.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -112,28 +112,30 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   §4; Claude's join of T110 to T111: what the read moves is the point it picks, D6, T110's median moved and T111's point
   picked possibly differing.) The read picks a point away from home to define the median, and a closer picked point
   means more of the K capacity is closer to home (T111). The median is also set, which changes how much paint falls in
-  each bucket (T112; reading: moving m moves every edge m·tan(πj/2K), so each place covers another stretch of the
-  paint). (Reading, T109 with T39: by S13's reading approved in T92, the reader sets its median by its own write.) Tom
-  does not think a = b is preferred: the embedded reader has no idea where it is located in the relation space (T59,
-  T87). The write sets the median, and so defines the near field and the far field for the read (T39). The embedded read
-  has no idea where a = b is: it sits on the relation space, but has no idea where (T87). a = b is very important, just
-  not to the embedded read (T93). The read is all about its capacity; its median is for K: it splits K (T93).
+  each bucket (T112; reading, under F2's premises: moving m moves every edge m·tan(πj/2K), so each place covers another
+  stretch of the paint). (Reading, T109 with T39: by S13's reading approved in T92, the reader sets its median by its
+  own write.) Tom does not think a = b is preferred: the embedded reader has no idea where it is located in the relation
+  space (T59, T87). The write sets the median, and so defines the near field and the far field for the read (T39). The
+  embedded read has no idea where a = b is: it sits on the relation space, but has no idea where (T87). a = b is very
+  important, just not to the embedded read (T93). The read is all about its capacity; its median is for K: it splits K
+  (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
   "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
   distortion factors in somehow (T34). A K that collapses the fish eye distortion to b below is selected (T112); the K
   slots must be laid in such a way that distortion is below the tolerance (T113; reading: the tolerance as the error
-  dial, F4's gap). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down" taken out by T37 and
-  T55), the write has gaps (Claude's joining of T35's condition to T37's words), and maybe the write will write nonsense
-  (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the
-  fisheye distortion is not noticeable (T36; an observation of that relation space and that toolbar implementation, T53;
-  reading: the 30 is of the toolbar T53 speaks of, not of `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar
-  on its 1100-pixel test window; S depends on the window) the page's layout at K = 30 leaves about 226 pixels of gaps,
-  by `runs/fdk/check.py`'s `page()` evaluated at K = 30 (the script does not print it); F4's first-order formula gives
-  339.5, too high at small K); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar).
-  Which way of laying cells to take is the dials question (T65's word; reading: the write takes it, from Claude's
-  question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to each relation space and embedded
-  read (T65; T42 for the ways of laying cells). How distortion affects the embedded read and write is unique to each
-  (T66).
+  dial; F4's gap is that of the toolbar's flat buttons, while the read's own places touch end to end, F4, so what
+  distortion T113 means for the read is open, §4). Where K is not laid seamlessly over the read's horizon (T35, its
+  "breaking down" taken out by T37 and T55), the write has gaps (Claude's joining of T35's condition to T37's words),
+  and maybe the write will write nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55).
+  On the toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation
+  space and that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of
+  `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar on its 1100-pixel test window; S depends on the window)
+  the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s `page()` evaluated at K = 30
+  (the script does not print it); F4's first-order formula gives 339.5, too high at small K); this demo could be used to
+  derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials question
+  (T65's word; reading: the write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s
+  two dials), unique to each relation space and embedded read (T65; T42 for the ways of laying cells). How distortion
+  affects the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -206,8 +208,8 @@ the page are checks against its code, not derivations.
   2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median (D6) falls in the note's coordinates, so choosing
   the thumb places the reader's median there (D6, taken as given, not derived here); the read does not know s = γ
   (T101's approved reading: a description from outside; that the read does not know it is a reading, from T87); it knows
-  the point it picks, m, but not that m is γ (reading, D6). Swapping a and b takes thumb γ to 1/γ; it fixes the law's
-  median only at γ = 1, where it falls on the relation space's (D14).
+  the point it picks, m, but not where m falls in s, as γ if the line is s (reading, D6). Swapping a and b takes thumb γ
+  to 1/γ; it fixes the law's median only at γ = 1, where it falls on the relation space's (D14).
 - **F2. The places need the median** (S7, S8, D8, F1; D5 and D6 through F1). K is given (a premise) and the median
   splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
   finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s, the
@@ -403,6 +405,11 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   point away from home agrees; reading: T111's "yes" answered whether the median is at home, its words "away from home"
   taken as the answer). Still open: whether the line is the note's s or the read's own coordinate (F2). Also open: what
   T108's "other way around" turns round.
+- How the toolbar stands to T114. D10, F3, F4 and F5 describe the toolbar's stage, laid on both sides of the focus, its
+  median inside the focus button (F3); T111 and T114 lay the read on one line from home to the horizon, its median away
+  from home. Whether each side of the toolbar, from the focus out to the horizon, is a read of its own, or the toolbar
+  is other than the read, is asked of Tom; until then F3–F5 and the even-K split above describe the toolbar, not T114's
+  read. Likewise what distortion T113's tolerance bounds for the read, whose places touch end to end (S8, F4).
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
