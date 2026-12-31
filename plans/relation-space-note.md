@@ -91,13 +91,15 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   before it and half after (T52, T106). Before the median it is proportional in terms of home; after the median it is
   logarithmic in terms of the horizon (T106). After the median, the denominator and numerator switch places (T107;
   reading: the exchange, in the note's coordinate s counted past the median as 1/s; what the read itself counts, having
-  no idea what a and b are, S6, is open, §4). Before the median it is a smooth proportional curve, after the median a
-  very steep logarithmic curve (T108; reading: the curve of where the places' edges fall against their count 1 to K,
-  F2). Tom does not think a = b is preferred: the embedded reader has no idea where it is located in the relation space
-  (T59, T87). The write sets the median, and so defines the near field and the far field for the read (T39). The
-  embedded read has no idea where a = b is: it sits on the relation space, but has no idea where (T87). a = b is very
-  important, just not to the embedded read (T93). The read is all about its capacity; its median is for K: it splits K
-  (T93).
+  no idea what a and b are, S6, is open, §4). Other way around: before the median it is a smooth proportional curve,
+  after the median a very steep logarithmic curve (T108; what "other way around" turns round is open, §4; reading: the
+  curve of where the places' edges fall against their count 1 to K, F2). The embedded read defines the median of the
+  tangent curve (T109; reading, asked of Tom: K fixes that half its places lie before the median; where it falls on the
+  curve γ·tan(πj/2K), γ, the read defines, and with it where the curve bends from smooth to steep, F2). Tom does not
+  think a = b is preferred: the embedded reader has no idea where it is located in the relation space (T59, T87). The
+  write sets the median, and so defines the near field and the far field for the read (T39). The embedded read has no
+  idea where a = b is: it sits on the relation space, but has no idea where (T87). a = b is very important, just not to
+  the embedded read (T93). The read is all about its capacity; its median is for K: it splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
   "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
   distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
@@ -134,7 +136,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   cases of it.)
 - **S13. Choosing the median.** How the median is chosen is unknown (T50) (in part answered by T90, below; how a small
   or large median shows to the read, whose median is the middle of its places counted 1 to K (reading), is answered in
-  part by T104, T105 and T106, reading: by how much of its K it lays near home; open, §4). A discrete thing is embedded
+  part by T104, T105 and T109, reading: by how much of its K it lays near home; open, §4). A discrete thing is embedded
   in an environment that extends unknowably far away from it, and has only a discrete capacity to read it (T50, S12).
   Its immediate environment has the most impact, so its read capacity must be focused there: the proportional near field
   (reading: T50's "this" taken as the environment, as in D13) (T50). The far field becomes logarithmically less
@@ -197,13 +199,14 @@ not derivations.
   more places. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞;
   its width over s is least at the median, π/K. On S7's halves (T106–T108; Claude's mathematics, checked at K = 16,
   thumb 1): the edges against their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.54, 0.67, 0.82, 1 before the
-  median, a smooth rise near in proportion to the count (widths 0.098 to 0.179, a factor of 1.8), and 1, 1.22, 1.50,
+  median, a smooth rise, its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50,
   1.87, 2.41, 3.30, 5.03, 10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge
   is near a fixed multiple of the last near the median (1.22, 1.23, 1.25, 1.29), the logarithmic shape; toward s = ∞ the
   rise is faster, as 1 over the places left (1.37, 1.53, 2.02). Counted in 1/s, denominator and numerator switched
   (T107), the half after is the mirror of the half before. This curve runs from s = 0; the same curve, every other edge,
-  runs in the read's own |x| from the focus, tan(πk/K) = 0, 0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03, the median at |x| = 1
-  (F3), so T106's home can be either (open, §4).
+  runs in the read's own |x| from the focus, tan(πk/K) = 0, 0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03, where |x| = 1 splits
+  the K/2 places nearest the focus from the K/2 farthest, not D6's middle place, which F3 puts at the focus; and s = 0
+  is the stage's seam (F3). Which picture T106's halves are in is open, §4.
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -335,15 +338,19 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   outside the read; whether it is the scale between the read's places and the paint (on the toolbar P), Claude's
   reading, asked of Tom. With it: if the reader's median is the middle of its places, fixed by K, what the write sets
   (T39), what is not forced (T32) and what the reader chooses (T90); Claude's reading, asked of Tom: how the places lie
-  on the paint about home, not which place is the middle.
+  on the paint about home, not which place is the middle. In part answered by T109: the embedded read defines the median
+  of the tangent curve (reading, asked of Tom: K fixes the count before it, the read defines where it falls, γ, and so
+  where the curve bends).
 - T104's maximum at home holds in the read's own coordinate, x about the focus (F3); in s, F1's law is largest at s = 0,
   the seam, and at the focus, s = 1, is half that; how this stands to where home is (undefined, above).
 - Claude's premises in §3: F1's even turn in s/γ, on which the thumb-γ law, F2 and F3's match to F2 rest; F3's stage
   linear in θ; F5's K taken the same across reads. None is in Tom's words.
 - T108's "logarithmic": past the median the edges' curve is near a fixed multiple per place only near the median, and
   toward the horizon rises faster, as 1 over the places left (F2); whether Tom's word stays with that caution, asked of
-  Tom. Where T106's home is, s = 0 or the focus: the curve is the same in s from 0 and in the read's own |x| from the
-  focus (F2).
+  Tom. Which picture T106's and T108's halves are in: the places from horizon to horizon through home (the toolbar; home
+  the focus and D6's middle place, so no half lies before it), or from home out to the horizon, home first and the
+  horizon last (the median then splitting near from far: |x| = 1 in F3's x; s = γ in s from 0, where s = 0 is the
+  stage's seam, F3). Asked of Tom. Also open: what T108's "other way around" turns round.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
@@ -611,3 +618,5 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T108.** "other way around, before the median it's a smooth proportional curve, after the median is very steep
   logrythimic curve." (To Claude's question: is the read's own line, from home out to the horizon, the one your two
   halves are on?)
+- **T109.** "the embedded read defines the median of the  tangent curve." (To Claude's question: does the read count its
+  places from home out to the horizon, home first and the horizon last?)
