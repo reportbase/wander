@@ -19,8 +19,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D2. a and b.** The pair saying how much of the one relation and how much of the other (T26). a and b carry no scale
   (T4).
 - **D3. A and B.** The relations' scales (T26). They are written in capitals because A/B = 1 (T28).
-- **D4. Outside and inside.** Outside is the scale, inside is the relation (T38).
-- **D5. The write and the read.** The outside is the write, the inside the read (T38).
+- **D4. Unembedded and embedded.** Unembedded is the scale, embedded is the relation (T38; named in T69, where T38 said
+  outside and inside).
+- **D5. The read and the write.** The unembedded does not read or write; it only counts. The read is Cauchy and is
+  always embedded, and only something embedded can write (T70). (T38 had the outside as the write; T70 replaces that.)
 - **D6. The median.** A position relative to the location of the discrete thing, not the relation space (T60, T61),
   created by the choice of a thumb; the thumb and the median are the same idea (T32); the write sets it (T39). (Reading:
   so the thing need not know where it is (T59) to place it. Notation: γ, the way (1, γ).)
@@ -51,15 +53,16 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   inject a scale (T11); with a drawn shape you get scale for free (T12); A = B is true, but the cost is assuming that A
   and B are known, and they often are, as with a drawn shape (T10); where they are in fact known it works wonderfully
   (T14).
-- **S5. The two reads.** The outside read is the Gaussian mean, the inside read the Cauchy median; both assume A = B, to
-  get the unit circle (T29). A = B gives the unit circle and geometry (T14).
-- **S6. Inside.** A and B are not in the single vantage's vocabulary, only a and b; they still exist, in the background,
-  driving the relation space, neither known nor knowable to a single vantage, and not considered (T13; reading: T13's
-  "shv" is the single vantage). From inside, one stands on a particular a/b with no idea which a or which b (T23). If
-  the read is from inside and A = B is assumed, even though neither A nor B is known, the read has a single vantage, and
-  that brings the Cauchy mechanism (T21). An embedded read has no idea about A relative to B, so A ≠ B is possible; how
-  that affects the embedded read is unknown (T64). (Reading: S2 and T30 say what a relation space is; T64 says what the
-  embedded read can know.)
+- **S5. Counting and reading.** The unembedded counts and the embedded reads (T70). A = B gives the unit circle and
+  geometry (T14). (T29 had the outside read as the Gaussian mean and the inside read as the Cauchy median. Under T70 the
+  first is a count, not a read; Claude's reading is that the Gaussian mean is the unembedded's count.)
+- **S6. Embedded.** A and B are not in the single vantage's vocabulary, only a and b; they still exist, in the
+  background, driving the relation space, neither known nor knowable to a single vantage, and not considered (T13;
+  reading: T13's "shv" is the single vantage). Embedded, one stands on a particular a/b with no idea which a or which b
+  (T23). If the read is embedded and A = B is assumed, even though neither A nor B is known, the read has a single
+  vantage, and that brings the Cauchy mechanism (T21). An embedded read has no idea about A relative to B, so A ≠ B is
+  possible; how that affects the embedded read is unknown (T64). (Reading: S2 and T30 say what a relation space is; T64
+  says what the embedded read can know.)
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T16). a = b is not preferred: the embedded
   reader has no idea where it is located in the relation space (T59, T23). The write sets the median, and so defines the
@@ -156,10 +159,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 
 Illustration, not derived:
 
-- **I1. The two reads, illustrated** (S5). Not a derivation: it reads A and B as the spreads of two amounts, which S5
-  does not say. Two independent Gaussian amounts, centred at 0, with the same spread, A = B: their mean is 0 whatever
-  the spreads, so it does not show the outside read's A = B; their ratio is exactly Cauchy, unsigned median 1
-  (classical). With unequal spreads the ratio is Cauchy with scale B/A; that B/A is the amounts', never the pair's,
+- **I1. Counting and reading, illustrated** (S5). Not a derivation: it reads A and B as the spreads of two amounts,
+  which S5 does not say. Two independent Gaussian amounts, centred at 0, with the same spread, A = B: their mean is 0
+  whatever the spreads, so it does not show the unembedded count's A = B; their ratio is exactly Cauchy, unsigned median
+  1 (classical). With unequal spreads the ratio is Cauchy with scale B/A; that B/A is the amounts', never the pair's,
   which carries no scale (D2). The points (A cos θ, B sin θ) form a circle when A = B and an ellipse when A ≠ B (S2).
 
 ## 4. Open
@@ -331,3 +334,8 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
 - **T67.** "yes" (Asked whether the kept rules R1699 and R1650, which call the near and far fields and the median the
   read's, give way to the note.) Their lines in `docs/rules.md` and `CLAUDE.md` now say so.
 - **T68.** "three members.  the archived paper discussed this" Then, of S15 as Claude offered it: "yes".
+- **T69.** "how about embedded and unembeded for inside and outside" (After a cold read found S5's "outside read" at
+  odds with D5.)
+- **T70.** "the unembeded does not read or write, it only counts.    the read is cauchy and is always embedded and only
+  something embedded can write." (Asked whether to rename, and how S5 and T66 stand to D5.) Then, of D4, D5, S5, S6 and
+  I1 as Claude offered them: "yes".
