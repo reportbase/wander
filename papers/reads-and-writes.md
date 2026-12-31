@@ -250,19 +250,19 @@ dropped at Tom's later word and a reading added). (Reading: the exchange s → 1
 itself, s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs the signed slope over the whole line, more
 than the quarter turn of §1, which Tom's approved words do not give (reading). There the even turn is uniform on the
 signed half turn (θ from −π/2 to π/2), and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every
-equation below is mod π (the note's F7 works mod π). Among weights with a density, only the even turn is unchanged by
-the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for the even
-turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on s² + 1;
-uniqueness from ergodicity is a standard step taken here). Carrying that uniqueness over to the handover by the
-conjugacy is Claude's step. The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the
-even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so
-uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is the one
-weight named above. With the exchange the density is not needed (Claude's derivation, checked by hand): a weight
-unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being
-unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the
-half turn (mod π) to two of the grid one level down, of half its length, a quarter turn apart, which that shift
-exchanges, so each holds half its weight: every such interval holds its share, and the weight is the even turn, with or
-without a density. [S11, F7]
+equation below is mod π (F7 takes the doubling a half turn round, which is mod π). Among weights with a density, only
+the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the
+doubling ergodic for the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s −
+1/s), Newton's method on s² + 1; uniqueness from ergodicity is a standard step taken here). Carrying that uniqueness
+over to the handover by the conjugacy is Claude's step. The handover is the doubling a quarter turn on, conjugate to it
+by a rotation that keeps the even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2,
+h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged
+as well, so it is the one weight named above. With the exchange the density is not needed (Claude's derivation, checked
+by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ),
+N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval
+[kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the grid one level down, of half its length, a quarter turn
+apart, which that shift exchanges, so each holds half its weight: every such interval holds its share, and the weight is
+the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 
