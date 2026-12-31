@@ -91,8 +91,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   (T50). The far field becomes logarithmically less impactful. A discrete thing can optimize its discrete read capacity
   by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors known
   only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after; T52
-  says a smaller median gives more of the read capacity to the near field and serves as a zoom; (Note: F2 gives K/2
-  places each side of the median for even K; whether the zoom follows is open, §4.)
+  says a smaller median gives more of the read capacity to the near field and serves as a zoom; The embedded reader
+  chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it, a
+  large median on things far from it (T90). (Note: F2 gives K/2 places each side of the median for even K; how F2's
+  coordinates stand to "close" is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68;
   from the archived *Reads and Writes* §2, "K is a read's, and not three members' at once",
@@ -171,7 +173,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 
 ## 4. Open
 
-- How the median is chosen (T50, T51: a dynamic choice, on factors known only to the discrete thing).
+- How the median is chosen (T50, T51: a dynamic choice, on factors known only to the discrete thing). In part answered
+  by T90: it reflects the thing's situation, small to focus near, large to focus far.
 - How the logarithmic falloff of impact (T51) stands to the stage's widths, 1 + s² (F3): places even in log s are not
   the stage's; whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read
   meets it, or whether the two disagree.
@@ -182,14 +185,15 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - How S11's weight, which needs the signed slope over the whole line, stands to D1's quarter turn, a, b ≥ 0; T48 does
   not give the signed slope.
 - How D7's near field of fixed size (T76) stands to D13's "proportional near field" (T50).
-- Where a near field of fixed size sits, and whether T52's zoom holds there: counted from s = 0, a smaller median puts
-  more places within r (F2); about the median it does not (F3); T59 and T61 weigh against a fixed place in the relation
-  space.
+- Where a near field of fixed size sits (T76), and how T90's "close" stands to the note's coordinates: counted from s =
+  0, a smaller median puts more places within r (F2); about the median it does not (F3); the read knows only where it
+  stands (T89), and T59 and T61 weigh against a fixed place in the relation space.
 - How the median, relative to the discrete thing (D6, T61), stands to F1 and F2, which place it at s = γ on the slope.
   In part answered by T87 and T89: the read has no idea where a = b is, nor what a and b are, and knows only where it
   stands; F1 to F3's a = b, s and γ are coordinates the note writes, not anything the read knows.
 - S11's weight is left unchanged by the exchange and the doubling only at thumb 1 (F1, F7); how a read whose median is
   laid where it is (D6, T87) stands to that weight is open.
+- How this geometry would be reflected in physical systems (T91).
 - The rewrite of the papers: what of the archived papers is compatible with this note.
 
 ## 5. Tom's words
@@ -387,3 +391,7 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T89.** "a=b is of no concern to the embedded user, it has no idea what a and b are. It only knows where it's
   standing." (After the twenty-seventh cold read, 8.5 of 10, which found F3 calling its focus a = b flat.) Then, of S6,
   F3, §4 and four fixes as Claude offered them: "yes".
+- **T90.** "The embedded reader chooses a medium that reflects its situation with a with a small median focusing its
+  discrete capacity on things that are close to him, and a large medium focusing its discrete capacity on things that
+  are far away from him." ("medium" read as median, T58.) Then, of S13 and §4 as Claude offered them: "yes".
+- **T91.** "it's an open question how this geometry would be reflected in physical systems"
