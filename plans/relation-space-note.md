@@ -23,11 +23,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   outside and inside).
 - **D5. The read and the write.** The unembedded does not read or write; it only counts. The read is Cauchy and is
   always embedded, and only something embedded can write (T70). (T38 had the outside as the write; T70 replaces that.)
-- **D6. The median.** A position relative to the location of the discrete thing, not the relation space (T60, T61),
-  created by the choice of a thumb; the thumb and the median are the same idea (T32); the write sets it (T39). (Reading:
-  so the thing need not know where it is (T59) to place it. Notation: γ, the way (1, γ).)
-- **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the two sides of the
-  median.)
+- **D6. The median.** A position relative to the location of the discrete thing, not the relation space (T61; T60 said
+  relative to the read), created by the choice of a thumb; the thumb and the median are the same idea (T32); the write
+  sets it (T39). (Reading: so the thing need not know where it is (T59) to place it. Notation: γ, the way (1, γ).)
+- **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is the
+  region about the discrete thing, its immediate environment (T50), and the far field the rest; the median sets how the
+  read's places fall across them, F2.)
 - **D8. K.** What follows from the median (T33). (Reading: Tom's "k" is K, the count of the read's places.)
 - **D9. The error dial.** The write's second dial (T33): how much distortion the write allows. The toolbar works fine
   with distortions; it is just not uniform (T55). On a toolbar of square buttons the distortion is the total space
@@ -90,9 +91,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors known
   only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after; a
   smaller median gives more of the read capacity to the near field and serves as a zoom (T52; derived in F2: K/2 places
-  each side of the median, every edge proportional to γ). (Reading: on the stage the places are densest at the focus and
-  widen toward the horizon (F3), a read whose capacity is focused near; the far environment, however far it extends,
-  still gets places, only wider ones.)
+  each side of the median, and K·(2/π)·arctan(r/γ) within r of the focus, which grows as γ shrinks). (Reading: on the
+  stage the places are densest at the focus and widen toward the horizon (F3), a read whose capacity is focused near;
+  the far environment, however far it extends, still gets places, only wider ones.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68;
   from the archived *Reads and Writes* §2, "K is a read's, and not three members' at once",
@@ -110,8 +111,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   only how the law is written.) Swapping a and b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
 - **F2. The places need the median** (S7). K is given and the median places it; that K follows from the median (S8) is
   not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once
-  the median is chosen. K/2 lie in each field for even K. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide:
-  narrowest at s = 0, widest toward the horizon; its width over s is least at the median, π/K.
+  the median is chosen. K/2 lie on each side of the median for even K. Within a distance r of the focus lie
+  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks: a smaller median puts more of
+  the K in a near field of fixed size. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s =
+  0, widest toward the horizon; its width over s is least at the median, π/K.
 - **F3. The stage is the Cauchy** (D10, F1). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the
   slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So, with the thumb
   at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is the median a = b; for even K the
@@ -143,10 +146,11 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   and not a mark in the play. That the stage connects the start and end of any play is S9 (T43), not derived here.
 - **F7. The weight's uniqueness** (S11). On the signed turn, the doubling is θ → 2θ, taken a half turn round; the
   doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0 alone. Among weights
-  with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019), so
-  with the exchange as well it is the one weight S11 names. Whether a weight with no density is unchanged by both is not
-  settled here; the archived paper says "the one smooth rational weight". The archived paper says "needing no premise
-  about a weight" and "the weight is laid on them"; S11 keeps Tom's approved wording.
+  with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019, Lemma
+  6, state it for the handover s → ½(s − 1/s), which is the doubling a quarter turn on, since tan(2θ − π/2) = ½(s −
+  1/s), F3), so with the exchange as well it is the one weight S11 names. Whether a weight with no density is unchanged
+  by both is not settled here; the archived paper says "the one smooth rational weight". The archived paper says
+  "needing no premise about a weight" and "the weight is laid on them"; S11 keeps Tom's approved wording.
 
 ## 4. Open
 
@@ -333,3 +337,5 @@ archived). T1 to T4 are from before the note was begun.
 - **T75.** "any mention of an A or B is wrong, there is no such thing" (Asked whether to fix the near field, D6 and F7's
   citation, after T74.) The removed items now say only "Removed"; the line at the head of this section withdraws Tom's
   earlier words where they mention one; `CLAUDE.md`'s section on keeping the case says the same.
+- **T76.** "yes" (Asked whether to take the near field as a fixed region, so that T52's "a smaller median gives more of
+  the read capacity to the near field" holds, and to fix D6's citation and F7's.)
