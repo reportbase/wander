@@ -135,7 +135,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   `runs/k-for-three/check.py`).
 - **S16. Median and mean.** A median can only be defined about something you know about: its start, its end, its size
   (T100). Similarly, the mean can be known only if you know the history, which is different from knowing the start, end
-  and size (T101).
+  and size (T101). The mean has an additional constraint: over what period it is calculated. The mean is not
+  operational, it is retrospective; very useful if it can be generated, but not part of the embedded read's vocabulary
+  (T102).
 
 ## 3. What follows
 
@@ -526,3 +528,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
   start, end and size." (Asked whether Claude's reading of T100 was right, so the split could be applied: the reader's
   median over its own read, which it knows; the relation space's over its known ends, at a = b, known from outside; s =
   γ a description from outside.)
+- **T102.** "the mean has an additional constraint, over what this period are you calculating this mean.   the mean is
+  not operational, it's retrospective, very useful if it can generated, but not part of the embedded reads vocabulary."
+  (Unprompted, 31 Dec 2026, while the thirty-eighth cold reads' fixes were being merged.)
