@@ -63,28 +63,28 @@ D13]
 
 ## 3. The read laid out: the Cauchy
 
-What follows here and in §4–§6 is mathematics from §1 and §2 [F1–F7]: Claude's derivations, with the classical piece
-named where there is one. The law and the ergodicity behind the weight are classical, the uniqueness from it a standard
-step; the stage's identity and the page's run of boxes (K = 3 to 6) were checked numerically, and the gaps by
-`runs/fdk/check.py`.
+What follows in this section is mathematics from §1 and §2 [F1–F3]; in §4–§6 the paragraphs cited to an F are
+mathematics too, and the rest are definitions and statements: Claude's derivations, with the classical piece named where
+there is one. The law and the ergodicity behind the weight are classical, the uniqueness from it a standard step; the
+stage's identity and the page's run of boxes (K = 3 to 6) were checked numerically, and the gaps by `runs/fdk/check.py`.
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
 the way (1, γ), in the paper's coordinates, not the read's), which rests on the read being Cauchy with its median at the
-thumb, not on the even turn alone (it is an even turn in s/γ, and §3's places rest on it too), the density is 2γ/(π(γ² +
-s²)) and the median is s = γ, so choosing the thumb is choosing the median (taken as given, not derived here). The stage
-below rests on the even turn, and so on the thumb at 1. Uniform in a would give another law; uniform in s on s ≥ 0 gives
-none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the median only at γ = 1. Here s
-and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D6, S6]
+thumb, not on the even turn alone (it is an even turn in s/γ, and the places below rest on it too), the density is
+2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (taken as given, not derived
+here). The stage below rests on the even turn, and so on the thumb at 1. Uniform in a would give another law; uniform in
+s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the median only
+at γ = 1. Here s and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D6, S6]
 
-**The places.** Given K and the median, K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can
-be placed only once the median is chosen. This is K split at its median (reading): for even K, K/2 places lie on each
-side; for odd K the median falls inside the middle place, with (K − 1)/2 wholly on each side. Between s = 0 and s = r
-lie about K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median, the count between s/γ = 1/c and s/γ = c, a
-band in proportion to the median, is the same whatever γ is; in a band of fixed half-width d about it (d < γ) it is
-about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6,
-for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest toward the
-horizon; its width over s is least at the median, π/K. [F2]
+**The places.** Given K and the median, K places holding equal shares (a premise; the stage below lays such places) have
+edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen. This is K split at its median
+(reading): for even K, K/2 places lie on each side; for odd K the median falls inside the middle place, with (K − 1)/2
+wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median,
+the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of
+fixed half-width d about it (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ shrinks
+(0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide,
+narrowest at s = 0 and widest toward the horizon; its width over s is least at the median, π/K. [F2]
 
 **The stage.** φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b). So,
 with the thumb at 1, the stage's K places (reading: place k at the turn kπ/K from the focus, laid on a line by its
@@ -106,7 +106,7 @@ the total space between the buttons. For the toolbar how much to allow is an aes
 spaces it may be functional. Where K is not laid seamlessly over the read's horizon, the write has gaps (Claude's
 joining of the two), and maybe the write will write nonsense. Which way of laying cells the write takes is the dials
 question (reading: one dial or both), unique to each relation space and embedded read, and so is how distortion affects
-the read and the write. The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not
+the embedded read and write. The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not
 noticeable (Tom: an observation of that relation space and that toolbar, T53); the demo could be used to derive K
 (reading: `fisheye-dial.html`, its toolbar; reading: the 30 is of the toolbar Tom speaks of, not of that page, where at
 S = 896, w = 44 the page's K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; the first-order formula below
@@ -118,11 +118,12 @@ from it (the focus place itself is then a little under w; flat buttons and place
 spans about w(1 + x²), so its gap is about w·x². Over a bar of length S centred on the focus, as the page lays it, the
 total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, with n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only
 equal flat cells have gaps: places even in angle, or of equal share, touch end to end. On the page `fisheye-dial.html`,
-at S = 896 and w = 44, K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, about
-3% high at G = 1; the formula's own first-term error, against a continuous form (84, 173, 550), falls as K grows, and
-the 3% is mostly from the page's counting of part buttons at the bar's ends (`runs/fdk/check.py`). This K comes from the
-dial, the button size and the bar's length, not from the median's value; how this stands to the median "needed for K" is
-open (§8). Exact mathematics on a made-up layout, never evidence about the world. [F4, S8, §4]
+at S = 896 and w = 44, K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, above
+the page by 0.5%, 2.2% and 3.1% (at small K it is far above it, 340 pixels against 226 at K = 30, so the excess is not
+steady in K); the formula's own first-term error, against a continuous form (84, 173, 550), falls as K grows, and the 3%
+is mostly from the page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`). This K comes from
+the dial, the button size and the bar's length, not from the median's value; how this stands to the median "needed for
+K" is open (§8). Exact mathematics on a made-up layout, never evidence about the world. [F4, S8, §4]
 
 ## 5. The interlock: the paint and the boxes
 
@@ -187,11 +188,13 @@ Open, as the note lists them [§4]:
   whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read meets it, or
   whether the two disagree.
 - What a member is: not defined here.
+- Where the read itself can have gaps: the stage's places are of equal share and touch end to end, so gaps come only
+  from flat buttons laid on them.
 - What the read, the write, capacity, the Cauchy mechanism beyond §6, anchored, home and the horizon are beyond what §1
   and §2 say.
 - Gravity, and how a relation space interacts with the larger environment; a reading of Tom's word on gravity ("gravity
-  can say how compared to b with out division"), a = b found by order alone with no division (s = b/a itself is a
-  quotient, only how the law is written), is also open.
+  can say how […] compared to b with out division", cut where Tom's words name what is withdrawn), a = b found by order
+  alone with no division (s = b/a itself is a quotient, only how the law is written), is also open.
 - How the weight's signed slope, which Tom's approved words do not give, stands to the quarter turn, a, b ≥ 0.
 - What "the scale" of the unembedded names, now that a and b carry no scale.
 - How a near field of fixed size stands to the proportional near field, and where it sits; how "close" stands to the
