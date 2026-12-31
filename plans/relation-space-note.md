@@ -55,7 +55,8 @@ the record and not in force.
 9. **The stage.** What the toolbar lays out is the stage (T43). Any play can be rotated through the stage, and the stage
    connects the start and end of any play. The play is continuous, which means its start and end are unknowable (T43).
    The buttons are continuous, because they loop around into a continuous circle, and discrete in count; that is the
-   interlock. The paint changes when the buttons are moved (T44).
+   interlock. The paint changes when the buttons are moved (T44). Each button's paint is locked to it, as an icon is to
+   its button on draw's toolbars (T45).
 
 ## 2. Tom's words
 
@@ -148,6 +149,9 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
   "the buttons are continuous because they loop around into a continuous circle but are distrete in count.  the paint is
   changes when move the buttons." Of item 9's added sentences, Claude's reading, the page's paint and the proof script,
   offered by Claude: "yes".
+- **T45.** "the paint does not move with the buttons, it l is locked in place.   see the button array in the toolbars"
+  (of `fisheye-dial.html`, whose paint then held still under the buttons). Asked whether each button's paint should
+  travel with the button, as draw's icons do: "yes".
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
@@ -258,10 +262,14 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   `all-round.html` is a play with ends, meeting at the join; `endless.html` one with none, joined all the same.
 - **The interlock** (item 9, T44). The buttons are K, a count; laid round the half turn they close into a circle with no
   end, which is continuous. The circle is why the stage joins any play's start and end: a loop has no end of its own to
-  meet. Moving the buttons is a turn: the paint stays, the buttons go over it, and what each holds changes, as in
-  `all-round.html`, where the drawing is never distorted and only what lies under each place changes. On
-  `fisheye-dial.html` the paint is drawn only under a button; in the gaps between equal flat buttons no button holds it.
-  Claude's earlier line here, that the page's buttons are the play, is withdrawn: they are the stage's.
+  meet. Each button's paint is its own and goes round with it (T45), as draw's chips carry their icons (`draw.html`,
+  `makeRing`: the array of buttons the play, `RING_CAUCHY` the stage); what stays is the places by tangent. So the paint
+  that changes when the buttons are moved (T44) is the paint in view: a turn brings other buttons, with their own paint,
+  into the window and takes others out round the back. Claude's first page held the paint still and slid the buttons
+  over it, the reverse; withdrawn the same day. In the gaps between equal flat buttons there is no paint, the paint
+  being the buttons'. Claude reads T45's "does not move with the buttons" as of the places, the paint being locked to
+  the button and not to the screen; Tom's "yes" was to that. Claude's earlier line here, that the page's buttons are the
+  play, is withdrawn: they are the stage's.
 - **K from the toolbar, checked** (item 8, T41; `runs/fdk/`, FDK). The page's gap sum, the buttons taken as the Cauchy
   density, and its series π²S³/(12b²K²) − π²S/(3K²) agree; the series' second term is checked against the density to
   O(1/K⁴), and the page's sum stays within what the bar's two ends can hold. K for a given dial: 87, 171, 536 by the
