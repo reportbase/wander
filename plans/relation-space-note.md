@@ -150,13 +150,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   write will write nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the
   toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space and
   that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of `fisheye-dial.html`, where
-  at S = 896, w = 44 (the page's bar on its 1100-pixel test window; S depends on the window) the page's layout at K = 30
-  leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s `page()` evaluated at K = 30 (the script does not print it);
-  F4's first-order formula gives 339.5, too high at small K); this demo could be used to derive K (T41; reading:
-  `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials question (T65's word; reading: the
-  write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to each
-  relation space and embedded read (T65; T42 for the ways of laying cells). How distortion affects the embedded read and
-  write is unique to each (T66).
+  at S = 896, w = 44 (the page's bar on its 1100-pixel test window; S depends on the window) the page's layout at K =
+  30, counted over its half turn (the bar then shows about 15.6 buttons; whether T36's 30 were those in view or all
+  round, T53 left open), leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s `page()` evaluated at K = 30 (the
+  script does not print it); F4's first-order formula gives 339.5, too high at small K); this demo could be used to
+  derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials question
+  (T65's word; reading: the write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s
+  two dials), unique to each relation space and embedded read (T65; T42 for the ways of laying cells). How distortion
+  affects the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -270,40 +271,39 @@ what the geometry is.
   itself the universal geometry of T127 is open, §4) (S7, S8, D8, F1, D6, S13; D5 through F1). K is given (a premise)
   and the median splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from
   D10 and F1 and finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be
-  placed in s, the note's coordinate from outside, only once the reader's median (D6) is chosen (in F3's x, defined
-  from s/γ, they do not depend on γ; on D6's reading of T111, a line from home out, not s, they are laid from the
-  point the read picks). This is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even
-  K; for odd K the median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r
-  lie about K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median,
-  where s/γ stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same
-  whatever γ is; in a band of fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) −
-  arctan(1 − d/γ)], which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a
-  smaller median does put more places. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s =
-  0, widest toward s = ∞; its width over s is least at the median, π/K. On S7's halves (S7; Claude's mathematics,
-  checked at K = 16, thumb 1): the edges against their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67,
-  0.82, 1 before the median, a smooth rise, its widths growing by a factor of 1.8 across the half (0.098 to 0.179),
-  and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03, 10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past
-  the median each edge is near a fixed multiple of the last near the median (1.22, 1.23, 1.25, 1.29) (reading: T106's
-  and T108's "logarithmic", open, §4); toward s = ∞ the rise is faster, as 1 over the places left (1.37, 1.53, 2.02).
-  The same near-fixed ratios run into the median from before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so
-  they belong to the middle of the curve, not to one half; the halves differ in s from 0, a smooth rise before and a
-  very steep one after. Counted in 1/s, denominator and numerator switched (T107), the half after is the mirror of the
-  half before. This curve runs from s = 0; the same curve, every other edge, runs in the stage's |x| from the focus
-  (the toolbar's, §4), tan(πk/K) = 0, 0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03, where |x| = 1, the points of this curve
-  at s = √2 − 1 and √2 + 1, F2's edges j = K/4 and j = 3K/4 when K is a multiple of 4, both needed for the split,
-  splits F2's K/2 places nearest the focus from the K/2 farthest, not D6's median (an edge between two places for even
-  K), which on the line from home out (T114) is at m, away from home (when K is a multiple of 4 the two points s = √2
-  ∓ 1 are both edges of F2's places, j = K/4 and 3K/4, and centres of the stage's places k = ∓K/4, which F3 centres on
-  the turns kπ/K: the two sets of places differ); and s = 0 is the stage's seam (F3). On D6's line from home (Claude's
-  mathematics, under F2's premise of places of equal share and a premise of Claude's own, F1's even turn carried over
-  to r/m, which T111's "the cautchy takes care of the rest" does not fix, r the distance from home and m the picked
-  point): the places' edges are m·tan(πj/2K), half the places between home and m for even K (for odd K, m falls inside
-  the middle place); the density, (2K/π)·m/(m² + r²), is largest at home, as T104 says; within r of home lie
-  K·(2/π)·arctan(r/m) places, more as m shrinks, T111's closer point. Taken as F2's s, home at s = 0, where F3 puts
-  the stage's seam and the relation space has an end, this would fix the reader's place in it against T59, T61 and T89
-  (Claude's identification, not T111's or T112's); as the read's own coordinate r ≥ 0, with no link to s, there is no
-  such clash. T114 sets aside any second side: the K places are this one line, on which T106's halves lie (reading of
-  T114).
+  placed in s, the note's coordinate from outside, only once the reader's median (D6) is chosen (in F3's x, defined from
+  s/γ, they do not depend on γ; on D6's reading of T111, a line from home out, not s, they are laid from the point the
+  read picks). This is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K
+  the median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about
+  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
+  stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is;
+  in a band of fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)],
+  which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put
+  more places. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞;
+  its width over s is least at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1):
+  the edges against their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a
+  smooth rise, its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41,
+  3.30, 5.03, 10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a
+  fixed multiple of the last near the median (1.22, 1.23, 1.25, 1.29) (reading: T106's and T108's "logarithmic", open,
+  §4); toward s = ∞ the rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run
+  into the median from before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the
+  curve, not to one half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in
+  1/s, denominator and numerator switched (T107), the half after is the mirror of the half before. This curve runs from
+  s = 0; the same curve, every other edge, runs in the stage's |x| from the focus (the toolbar's, §4), tan(πk/K) = 0,
+  0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03, and |x| = 1, which falls on this curve at s = √2 − 1 and √2 + 1 (F2's edges j =
+  K/4 and j = 3K/4 when K is a multiple of 4, both needed for the split), splits F2's K/2 places nearest the focus from
+  the K/2 farthest, not D6's median (an edge between two places for even K), which on the line from home out (T114) is
+  at m, away from home (when K is a multiple of 4 the two points s = √2 ∓ 1 are both edges of F2's places, j = K/4 and
+  3K/4, and centres of the stage's places k = ∓K/4, which F3 centres on the turns kπ/K: the two sets of places differ);
+  and s = 0 is the stage's seam (F3). On D6's line from home (Claude's mathematics, under F2's premise of places of
+  equal share and a premise of Claude's own, F1's even turn carried over to r/m, which T111's "the cautchy takes care of
+  the rest" does not fix, r the distance from home and m the picked point): the places' edges are m·tan(πj/2K), half the
+  places between home and m for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²), is
+  largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, T111's closer
+  point. Taken as F2's s, home at s = 0, where F3 puts the stage's seam and the relation space has an end, this would
+  fix the reader's place in it against T59, T61 and T89 (Claude's identification, not T111's or T112's); as the read's
+  own coordinate r ≥ 0, with no link to s, there is no such clash. T114 sets aside any second side: the K places are
+  this one line, on which T106's halves lie (reading of T114).
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -401,10 +401,10 @@ what the geometry is.
   `RING_CAUCHY` in draw's `draw.html`, which `fisheye-dial.html` follows. Here σ is a button's slope, the tangent of its
   turn, which is F3's x; s keeps its meaning, b/a. n buttons on a bar that fit side by side stand in one even row, and
   nothing turns. Otherwise the n buttons share a half turn (the code's own comment names K the window's count: past the
-  strip's ends "a chip is off, reached by turning (the window, K chips whatever n)"; that count is engineering, T134,
-  and D10, F3, F4's page, F5 and F6 use K for the count over the half turn, here n), button k at the turn (k − f)π/n
-  from the focus f (k − f taken mod n to its nearest representative), at the bar's middle, (W − inset)/2 from the
-  strip's left edge, the inset the pinned menu button's room, each drawn flat at its own width, P·σ pixels from the
+  strip's ends "a chip is off, reached by turning (the window, K chips whatever n)"; that count is engineering, T134, by
+  S18's reading, and D10, F3, F4's page, F5 and F6 use K for the count over the half turn, here n), button k at the turn
+  (k − f)π/n from the focus f (k − f taken mod n to its nearest representative), at the bar's middle, (W − inset)/2 from
+  the strip's left edge, the inset the pinned menu button's room, each drawn flat at its own width, P·σ pixels from the
   middle, σ = tan((k − f)π/n), with P = pitch/tan(π/n), the pitch the widest button as measured and cached (the code's
   comment: "a culled chip reports 0", so a button not shown can leave it narrower) and 16 px, so the focus's neighbours
   stand a pitch apart. The slopes come from one tangent, τ = tan(π/n): the nearest button's own σ₀ = tan((round(f) −
