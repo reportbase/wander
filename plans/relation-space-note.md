@@ -31,8 +31,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   discrete thing, not the relation space (T61; T60 said relative to the read), created by the choice of a thumb; the
   thumb and the median are the same idea (T32; reading: T32's median taken as the reader's, which T99 leaves open, §4);
   the write sets it (T39). (Reading: so the thing need not know where it is (T59) to place it. Notation: γ, the way (1,
-  γ), where this median would fall in the note's coordinates, a description from outside that the read cannot make,
-  T101's approved reading; T87.)
+  γ), where this median would fall in the note's coordinates, a description from outside, T101's approved reading;
+  reading, from T87: one the read cannot make; how the read's choice of a thumb shows to the read, its median being
+  always its middle place (T103), is open, §4.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -59,7 +60,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   (the median, if the weight has mass in every neighbourhood of s = 1, which the exchange then puts on both sides;
   Claude's mathematics) (S11: the pair, the ends and the exchange need no premise); a median of the range itself, with
   no weight, is not defined in s; in s the range has no finite size, so in what sense it has the size T100 asks is open,
-  §4; known from outside, not to the embedded read, T87, T89, T93; who knows it is open, §4.)
+  §4; known from outside, not to the embedded read, T87, T89; who knows it is open, §4.)
 
 ## 2. What holds
 
@@ -117,18 +118,19 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   own discrete terms (T49). The relation space's interaction with the larger environment is unique to each relation
   space (T62). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint (S10), are
   cases of it.)
-- **S13. Choosing the median.** How the median is chosen is unknown (T50) (in part answered by T90, below). A discrete
-  thing is embedded in an environment that extends unknowably far away from it, and has only a discrete capacity to read
-  it (T50, S12). Its immediate environment has the most impact, so its read capacity must be focused there: the
-  proportional near field (T50). The far field becomes logarithmically less impactful (T51). A discrete thing can
-  optimize its discrete read capacity by laying more of it in the near field and less in the far field. This is a
-  dynamic choice, based on factors known only to the discrete thing (T51). The discrete read capacity is split at the
-  median, half before and half after; T52 says a smaller median gives more of the read capacity to the near field and
-  serves as a zoom. The embedded reader chooses a median that reflects its situation: a small median focuses its
-  discrete capacity on things close to it, a large median on things far from it (T90). (Reading: the embedded reader
-  chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each side of
-  the median for even K, the stage's split being open, §4; in a band of fixed size about the median a smaller median
-  puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
+- **S13. Choosing the median.** How the median is chosen is unknown (T50) (in part answered by T90, below; how a small
+  or large median shows to the read, whose median is always its middle place, is open, §4). A discrete thing is embedded
+  in an environment that extends unknowably far away from it, and has only a discrete capacity to read it (T50, S12).
+  Its immediate environment has the most impact, so its read capacity must be focused there: the proportional near field
+  (T50). The far field becomes logarithmically less impactful (T51). A discrete thing can optimize its discrete read
+  capacity by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors
+  known only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after;
+  T52 says a smaller median gives more of the read capacity to the near field and serves as a zoom. The embedded reader
+  chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it, a
+  large median on things far from it (T90). (Reading: the embedded reader chooses the median and sets it by its write,
+  T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each side of the median for even K, the stage's split being
+  open, §4; in a band of fixed size about the median a smaller median puts more places, in a band in proportion to it
+  the same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
@@ -139,7 +141,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   (T100). Similarly, the mean can be known only if you know the history, which is different from knowing the start, end
   and size (T101). The mean has an additional constraint: over what period it is calculated. The mean is not
   operational, it is retrospective; very useful if it can be generated, but not part of the embedded read's vocabulary
-  (T102).
+  (reading: T102's "embedded reads" taken as the embedded read's) (T102).
 
 ## 3. What follows
 
