@@ -25,13 +25,13 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D5. The read and the write.** The unembedded does not read or write; it only counts. The read is Cauchy and is
   always embedded, and only something embedded can write (T70). (T38 had the outside as the write; T70 replaces that.)
 - **D6. The reader's median.** The embedded reader's median, not the relation space's (D14; T99). (Reading, T100,
-  approved in T101: it can be defined because the reader knows its own read, its K from start to end, and not the
-  relation space's start, end or size; T87 and T89 say it does not know where a = b is or what a and b are.) Relative to
-  the location of the discrete thing, not the relation space (T61; T60 said relative to the read), created by the choice
-  of a thumb; the thumb and the median are the same idea (T32; reading: T32's median taken as the reader's, which T99
-  leaves open, §4); the write sets it (T39). (Reading: so the thing need not know where it is (T59) to place it.
-  Notation: γ, the way (1, γ), where this median would fall in the note's coordinates, a description from outside that
-  the read cannot make, T87, T100.)
+  approved in T101: it can be defined because the reader knows its own read, and not the relation space's start, end or
+  size; what the read's start and end are is open, §4; T87 and T89 say it does not know where a = b is or what a and b
+  are.) Relative to the location of the discrete thing, not the relation space (T61; T60 said relative to the read),
+  created by the choice of a thumb; the thumb and the median are the same idea (T32; reading: T32's median taken as the
+  reader's, which T99 leaves open, §4); the write sets it (T39). (Reading: so the thing need not know where it is (T59)
+  to place it. Notation: γ, the way (1, γ), where this median would fall in the note's coordinates, a description from
+  outside that the read cannot make, T87, T100.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -54,10 +54,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D14. The relation space's median.** Different from the embedded reader's (T99). (Reading, T100, approved in T101 as
   "at a = b": a median can be defined only about what has a known start, end and size; the relation space's ends are s =
   0 and s = ∞ (S11's "the ends"), which the exchange s → 1/s swaps, and its one fixed point, s = 1, where a = b, is the
-  middle between them in this sense: it is the median of every weight the exchange leaves unchanged, whatever that
-  weight (S11: the pair, the ends and the exchange need no premise); a median of the range itself, with no weight, is
-  not defined in s; in s the range has no finite size, so in what sense it has the size T100 asks is open, §4; known
-  from outside, not to the embedded read, T87, T89, T93; who knows it is open, §4.)
+  middle between them in this sense: it is a median of every weight the exchange leaves unchanged, whatever that weight
+  (the median, if the weight has some mass about s = 1; Claude's mathematics) (S11: the pair, the ends and the exchange
+  need no premise); a median of the range itself, with no weight, is not defined in s; in s the range has no finite
+  size, so in what sense it has the size T100 asks is open, §4; known from outside, not to the embedded read, T87, T89,
+  T93; who knows it is open, §4.)
 
 ## 2. What holds
 
@@ -166,15 +167,15 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
   tan θ); checked numerically). So, with the thumb at 1, the stage's places, each π/K of turn and centred on its turn
-  (D10; the centring is `fisheye-dial.html`'s, a reading), hold equal shares of F1's law (F2's places are cut from it),
-  as any K places of equal turn do; its focus tan φ = 0 is s = 1 by the premise, in the relation space's coordinates,
-  which the read does not know (S6); for even K the stage's turns kπ/K are F2's edges, all but the seam's turn (k = K/2,
-  s = 0 or ∞, the range's end), for odd K their middles in angle (each place's median), not in slope. On the page each
-  button is centred on its turn, so for odd K the buttons are centred on each of F2's places' medians, its middle in
-  turn (flat, so not the places themselves, F4), and for even K they stand half a place off them (all this with the
-  focus whole; between, the page's buttons sit f − round(f) off the stage's turns, F5), the median inside the focus
-  button and not on an edge; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by P)
-  there are (K/π)/(1 + x²) places: the Cauchy density, K times.
+  (D10; the centring is `fisheye-dial.html`'s, a reading), hold equal shares of F1's law (for even K the stage's places
+  are not F2's: they are centred on F2's edges, below), as any K places of equal turn do; its focus tan φ = 0 is s = 1
+  by the premise, in the relation space's coordinates, which the read does not know (S6); for even K the stage's turns
+  kπ/K are F2's edges, all but the seam's turn (k = K/2, s = 0 or ∞, the range's end), for odd K their middles in angle
+  (each place's median), not in slope. On the page each button is centred on its turn, so for odd K the buttons are
+  centred on each of F2's places' medians, its middle in turn (flat, so not the places themselves, F4), and for even K
+  they stand half a place off them (all this with the focus whole; between, the page's buttons sit f − round(f) off the
+  stage's turns, F5), the median inside the focus button and not on an edge; with the thumb γ, s/γ stands for s. Per
+  unit of the tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
 - **F4. The toolbar's gaps** (S8, D9, D10, F3). Buttons of one flat width w meet about the focus, the focus button
   centred on it, P = w/tan(π/K): the focus's neighbours a width w from it, as the page sets P (the focus place itself is
   then 2P·tan(π/2K), a little under w; flat buttons and places agree to first order). The place at x (x the tangent,
