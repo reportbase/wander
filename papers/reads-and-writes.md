@@ -24,15 +24,15 @@ what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
 premise, the even turn (θ uniform; reading: at thumb 1); with a thumb other than 1 the thumb-γ law rests instead on a
-premise of Claude's, an even turn in s/γ, given with the notation in §3; how such a read stands to the weight of §6 is
-open (§8). [D5, S11, F1, §4]
+premise of Claude's, an even turn in s/γ (s = b/a and the thumb γ, both defined in §3); how such a read stands to the
+weight of §6 is open (§8). [D5, S11, F1, §4]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
-to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
-just not to the embedded read. Tom does not think a = b is preferred: the embedded reader has no idea where it is
-located in the relation space. Nor has it any idea where a = b is: it sits on the relation space, but has no idea where.
-(Reading: what the embedded read has is its capacity, K (§2), split at its median; it knows where it stands, not where
-that is in the relation space.) [S6, S7]
+to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b (s = 1 in the paper's
+coordinates, §3) is very important, just not to the embedded read. Tom does not think a = b is preferred: the embedded
+reader has no idea where it is located in the relation space. Nor has it any idea where a = b is: it sits on the
+relation space, but has no idea where. (Reading: what the embedded read has is its capacity, K (§2), split at its
+median; it knows where it stands, not where that is in the relation space.) [S6, S7]
 
 ## 2. The read's capacity and its median
 
@@ -136,19 +136,21 @@ count of buttons) and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells h
 share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44, K is 87, 171 and 536 for G = 40, 10 and
 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1%; in gaps at
 a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K =
-40; 340 pixels against 226 at K = 30), so the excess is not steady in K. The 3.1% in K at G = 1 is mostly from the
+40; 339.5 pixels against 226 at K = 30), so the excess is not steady in K. The 3.1% in K at G = 1 is mostly from the
 page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
 
 **The formula's own error.** A continuous form of the gaps is G = S − (2wK/π)·arctan X, with X = S·tan(π/K)/(2w)
 (`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1. In G at K = 87, 171 and 536 the formula is 9%,
-3% and 1.2% above it. Its series in X has next term −π²S/(3K²), of the same order in 1/K as the first, with a fixed
-share 4w²/S², about 1% here; so the formula's error falls and then levels off at a share set by the button and bar, not
-by K. The series converges only for X ≤ 1, here from K = 33. At any K, X − X³/3 ≤ arctan X ≤ X − X³/3 + X⁵/5 bounds the
-continuous form: at K = 30 it lies between 104 and 340 pixels (207.5), where the page leaves about 226 and the formula
-gives 339.5, under that bound there (340.0) but not at every K: at K = 33 the formula gives 280.6 and the bound 280.5;
-numerically the formula is above the continuous form at every K from 3 to 4999 here. This K comes from the dial, the
-button size and the bar's length, not from the median's value; how this stands to the median "needed for K" is open
-(§8). Exact mathematics on a made-up layout, never evidence about the world. [F4, S8, §4]
+3% and 1.2% above it. Expanding it in 1/K (the arctan series in X, with tan(π/K) expanded inside its first term) gives
+the formula and then a next term −π²S/(3K²), from that expansion of tan(π/K), not from the series' X⁵ term, which is of
+order 1/K⁴; it is of the same order in 1/K as the first, with a fixed share 4w²/S², about 1% here; so the formula's
+error falls and then levels off at a share set by the button and bar, not by K. The series converges only for X ≤ 1,
+here from K = 33. At any K, X − X³/3 ≤ arctan X ≤ X − X³/3 + X⁵/5 bounds the continuous form: at K = 30 it lies between
+104 and 340 pixels (207.5), where the page leaves about 226 and the formula gives 339.5, under that bound there (340.0)
+but not at every K: at K = 33 the formula gives 280.6 and the bound 280.5; numerically the formula is above the
+continuous form at every K from 3 to 4999 here. This K comes from the dial, the button size and the bar's length, not
+from the median's value; how this stands to the median "needed for K" is open (§8). Exact mathematics on a made-up
+layout, never evidence about the world. [F4, S8, §4]
 
 ## 5. The interlock: the paint and the boxes
 
@@ -196,21 +198,22 @@ along; the circle has no end of its own, so the seam is the stage's. [S9, D11, F
 
 The Cauchy mechanism can be stated without an angle, as the one weight the exchange and the doubling leave unchanged
 (below). The relation space's own, needing no premise, is the pair, the ends and the exchange (wording Tom approved,
-taken from the archived paper's "What it rests on" with one word dropped). (Reading: the exchange s → 1/s, the doubling
-a ratio composed with itself, s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs the signed slope over
-the whole line, more than the quarter turn of §1, which Tom's approved words do not give (reading). There the even turn
-is uniform on the signed half turn (θ from −π/2 to π/2), and the doubling D is θ → 2θ, taken a half turn round (mod π)
-[F7]; every equation below is mod π. Among weights with a density, only the even turn is unchanged by the doubling
-(classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for the even turn, and
-Proposition 5, the handover s → ½(s − 1/s); uniqueness from ergodicity is a standard step taken here). The handover is
-the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn and takes weights with a density
-to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the
-other. The exchange leaves the even turn unchanged as well, so it is the one weight named above. With the exchange the
-density is not needed (Claude's derivation, checked by hand): a weight unchanged by the doubling D and the exchange
-R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the
-shift by a quarter turn; D takes back each interval of 2^−n of the half turn to two of half its length a quarter turn
-apart, which that shift exchanges, so each holds half its weight: every such interval holds its share, and the weight
-is the even turn, with or without a density. [S11, F7]
+taken from the archived paper's "What it rests on" with one word dropped and a reading added). (Reading: the exchange s
+→ 1/s, the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs
+the signed slope over the whole line, more than the quarter turn of §1, which Tom's approved words do not give
+(reading). There the even turn is uniform on the signed half turn (θ from −π/2 to π/2), and the doubling D is θ → 2θ,
+taken a half turn round (mod π) [F7]; every equation below is mod π. Among weights with a density, only the even turn is
+unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for
+the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on
+s² + 1, a side remark here, the doubling alone sufficing; uniqueness from ergodicity is a standard step taken here). The
+handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn and takes weights
+with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is
+uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is the one weight named above. With
+the exchange the density is not needed (Claude's derivation, checked by hand): a weight unchanged by the doubling D and
+the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by
+N∘R, the shift by a quarter turn; D takes back each interval of 2^−n of the half turn to two of half its length a
+quarter turn apart, which that shift exchanges, so each holds half its weight: every such interval holds its share, and
+the weight is the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 
