@@ -32,8 +32,9 @@ int main(int n,char**a){int seed=atoi(a[1]);Rng r{(uint32_t)(7000+seed*977)};int
  fprintf(stderr,"table %d: contacts a ball a unit of time %.3f\n",seed,2.*F.hits/N/(NT*dt));
  int W[4]={10,20,40,80},V[4]={40,20,8,4};
  for(int w=0;w<4;w++)for(int e=0;e<=26;e++){ // e 0: exact; else K = 2^(e+2)
+  if(e&&W[w]/pow(2,e+2)>.5)continue; // a place wider than half a ball can put two balls in one spot
   static vector<double>ok,all;ok.assign(NT+1,0);all.assign(NT+1,0);Rng z{(uint32_t)(31*seed+w)};double K=e?pow(2,e+2):0;
   for(int v=0;v<V[w];v++){double x0=25+z()*(L-50-W[w]),y0=25+z()*(L-50-W[w]);vector<Ball>S;vector<int>me(N,-1);for(auto p:B)if(p.x>=x0&&p.x<x0+W[w]&&p.y>=y0&&p.y<y0+W[w]){me[p.id]=S.size();if(K){double h=W[w]/K,s=6/K;p.x=x0+(floor((p.x-x0)/h)+.5)*h;p.y=y0+(floor((p.y-y0)/h)+.5)*h;p.u=(floor(p.u/s)+.5)*s;p.v=(floor(p.v/s)+.5)*s;}S.push_back(p);}
    Sim s(S,false);int T=min(NT,(int)(W[w]*.3/dt)+20);for(int k=0;k<=T;k++){s.run(k*dt);for(int i=0;i<N;i++){double x=X[k][2*i],y=X[k][2*i+1];if(x<x0||x>=x0+W[w]||y<y0||y>=y0+W[w])continue;all[k]++;if(me[i]>=0){double c,d;s.at(me[i],c,d);if((c-x)*(c-x)+(d-y)*(d-y)<.25)ok[k]++;}}}}
-  printf("%d %d %d",seed,W[w],e);for(int k=0;k<=NT;k++)printf(" %.0f/%.0f",ok[k],all[k]);printf("\n");}
+  printf("%d %d %d",seed,W[w],e);for(int k=0;k<=NT;k++)printf(" %.0f/%.0f",ok[k],all[k]);printf("\n");fflush(stdout);}
 }

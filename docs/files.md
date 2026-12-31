@@ -2,6 +2,13 @@
 
 *`plans/relation-space-working.md` (30 Dec 2026).* The working behind the note, as it stood before the clean rewrite, Claude's errors kept and marked. The record, not in force.
 
+*`plans/vpt-plan.md`, `runs/vpt/` (31 Dec 2026; Tom: "the change is that discreet things are embedded in continuous things.";
+"let's say we just have a large pool table, with say 10000 balls. but you can only see a part of the large pool table. at at
+time."): ten thousand balls running on in full, and a view of part of them run on by itself from one look.* The view is its own until
+what is outside comes in; each doubling of the look's K adds about 0.4 of a unit of time until then, and past some K a finer
+look tells no more: 8, 12, 18 and 27 doublings for views 10, 20, 40 and 80 balls across, to 5%. Three of four predictions held; missed: a
+view twice as wide is its own 1.5 times as long, not twice. A made table, never evidence about the world.
+
 *`plans/prw-plan.md`, `runs/prw/` (31 Dec 2026; Tom: "but a real universe has the interface  between the discrete and the
 continuous."; "yes, plan the pool table with read-write contacts"; "yes"): a pool table whose contacts are read–write pairs.* At a
 contact one of K places a side is kept of how a and b stand, and the balls go on from its middle. The stretch of an ordinary

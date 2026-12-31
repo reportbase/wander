@@ -31,3 +31,30 @@ kills only the rule for how it goes with width.
 
 Known before: a finite speed for what comes in from outside, and the logarithm of the fineness for how long a stretch can be
 followed, are each classical in kind (weather's limits, Lorenz 1969). Not searched for together.
+
+## Results (31 Dec 2026)
+
+`runs/vpt/view.cpp`, `read.py`, `out.txt`: 24 tables, 40, 20, 8 and 4 views of each by width. One change on the way: a first try stuck
+where a place was wide enough to put two balls in one spot, so places wider than half a ball were left out. A ball meets another
+0.91 times in a unit of time.
+
+| View, across | Its own for, exact look | Doublings of K to 0.9 of that | to within 5%, for good |
+| ---: | ---: | ---: | ---: |
+| 10 | 2.41 ± 0.01 | 7.0 | 8 |
+| 20 | 3.70 ± 0.02 | 10.7 | 12 |
+| 40 | 5.66 ± 0.03 | 16.0 | 18 |
+| 80 | 8.89 ± 0.05 | 23.9 | 27 |
+
+- **V1 missed.** A view twice as wide is its own only 1.53, 1.53 and 1.57 times as long, not twice. The pace is not steady: what is outside
+  comes in faster the longer it has been coming, 0.6, 0.8, 1.0 and 1.3 a unit of time on the mean. The likely reason, not tested, is that a
+  chain of contacts has time to find its way through the fastest balls; if so the pace has a limit and the ratio goes to 2 for wider
+  views. This table is too small to say.
+- **V2 held.** Each doubling of K adds about 0.40 of a unit of time at w = 80, the steps falling slowly, none over 14% from their mean.
+- **V3 held.** At every width a K was reached past which a finer look tells no more, to 5%.
+- **V4 held, near its edge.** The doublings needed rise by 5.3 from 20 to 40 and by 7.9 from 40 to 80, 1.50 times as much.
+
+**What it says.** Two things end what a view can tell: what comes in from outside, and the places being too wide. The first is set by the
+view's width and the second by K, and each doubling of K buys only a fixed amount of time. So a view of finite width has a finite K
+that is as good, to any set error, as a look with no places at all; a wider view needs more, and one without end would have none.
+The play is the same throughout: it runs on without a break, and the places are only the look's. In PRW the play went on from
+the places and lost its stretch. Here K and velocity's range (3 each way) are ours, and the error is put in, so no K is picked out by the table alone.
