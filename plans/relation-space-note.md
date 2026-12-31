@@ -90,16 +90,20 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   required somehow (T32; reading: of the reader's median, which T99 leaves open, §4). Half the read's capacity lies
   before it and half after (T52, T106). Before the median it is proportional in terms of home; after the median it is
   logarithmic in terms of the horizon (T106). After the median, the denominator and numerator switch places (T107;
-  reading: the exchange, in the note's coordinate s counted past the median as 1/s; what the read itself counts, having
-  no idea what a and b are, S6, is open, §4). Other way around: before the median it is a smooth proportional curve,
-  after the median a very steep logarithmic curve (T108; what "other way around" turns round is open, §4; reading: the
-  curve of where the places' edges fall against their count 1 to K, F2). The embedded read defines the median of the
-  tangent curve (T109; reading, asked of Tom: K fixes that half its places lie before the median; where it falls on the
-  curve γ·tan(πj/2K), γ, the read defines, and with it where the curve bends from smooth to steep, F2). Tom does not
-  think a = b is preferred: the embedded reader has no idea where it is located in the relation space (T59, T87). The
-  write sets the median, and so defines the near field and the far field for the read (T39). The embedded read has no
-  idea where a = b is: it sits on the relation space, but has no idea where (T87). a = b is very important, just not to
-  the embedded read (T93). The read is all about its capacity; its median is for K: it splits K (T93).
+  reading: the exchange about the reader's median, in the note's coordinate s counted past it as γ²/s, which is 1/s only
+  at thumb 1; s → 1/s itself swaps about the relation space's median, D14, which the read does not know; what the read
+  itself counts, having no idea what a and b are, S6, is open, §4). Other way around: before the median it is a smooth
+  proportional curve, after the median a very steep logarithmic curve (T108; what "other way around" turns round is
+  open, §4; reading: the curve of where the places' edges fall against their count 1 to K, F2). The embedded read
+  defines the median of the tangent curve (T109). The zoom is the read moving the median along the tangent curve: yes,
+  the embedded read splits the tangent curve, putting 1/2 boxes on each side (T110, answering that question). (Reading:
+  K fixes that half its boxes lie on each side of the median; from outside, the median shows as γ, where the curve
+  γ·tan(πj/2K) bends from smooth to steep on the paint, F2; the read has no γ in its own terms, D6, so what it moves, in
+  its own terms, is open, §4.) Tom does not think a = b is preferred: the embedded reader has no idea where it is
+  located in the relation space (T59, T87). The write sets the median, and so defines the near field and the far field
+  for the read (T39). The embedded read has no idea where a = b is: it sits on the relation space, but has no idea where
+  (T87). a = b is very important, just not to the embedded read (T93). The read is all about its capacity; its median is
+  for K: it splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
   "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
   distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
@@ -168,9 +172,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 ## 3. What follows
 
 Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling. Where an F adds a
-premise of Claude's (F1's even turn in s/γ, F3's stage linear in θ, F5's K taken the same across reads) it says so, and
-what rests on it is conditional on it (open, §4); F4's and F5's comparisons with the page are checks against its code,
-not derivations.
+premise of Claude's (F1's even turn in s/γ, F3's stage linear in θ, F5's K taken the same across reads; F2's K given and
+places of equal share) it says so, and what rests on it is conditional on it (open, §4); F4's and F5's comparisons with
+the page are checks against its code, not derivations.
 
 - **F1. The Cauchy** (S11, D5, D6, D14). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the
   even turn of S11; uniform in a would give another law, and uniform in s on s ≥ 0 none, since it cannot be normalized.
@@ -202,11 +206,14 @@ not derivations.
   median, a smooth rise, its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50,
   1.87, 2.41, 3.30, 5.03, 10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge
   is near a fixed multiple of the last near the median (1.22, 1.23, 1.25, 1.29), the logarithmic shape; toward s = ∞ the
-  rise is faster, as 1 over the places left (1.37, 1.53, 2.02). Counted in 1/s, denominator and numerator switched
-  (T107), the half after is the mirror of the half before. This curve runs from s = 0; the same curve, every other edge,
-  runs in the read's own |x| from the focus, tan(πk/K) = 0, 0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03, where |x| = 1 splits
-  the K/2 places nearest the focus from the K/2 farthest, not D6's middle place, which F3 puts at the focus; and s = 0
-  is the stage's seam (F3). Which picture T106's halves are in is open, §4.
+  rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from
+  before it (0.41 to 0.54 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one
+  half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s, denominator and
+  numerator switched (T107), the half after is the mirror of the half before. This curve runs from s = 0; the same
+  curve, every other edge, runs in the read's own |x| from the focus, tan(πk/K) = 0, 0.20, 0.41, 0.67, 1, 1.50, 2.41,
+  5.03, where |x| = 1 splits F2's K/2 places nearest the focus from the K/2 farthest, not D6's middle place, which F3
+  puts at the focus (on the stage, whose places F3 centres on the turns kπ/K, |x| = 1 is a place's centre when K is a
+  multiple of 4); and s = 0 is the stage's seam (F3). Which layout T106's halves are in is open, §4.
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -336,21 +343,23 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   what is small or large is how much of the K capacity is put near home, where the density is at its maximum in the
   read's own coordinate (S13). Open: in that coordinate the density has no γ, so a small or large median needs a scale
   outside the read; whether it is the scale between the read's places and the paint (on the toolbar P), Claude's
-  reading, asked of Tom. With it: if the reader's median is the middle of its places, fixed by K, what the write sets
-  (T39), what is not forced (T32) and what the reader chooses (T90); Claude's reading, asked of Tom: how the places lie
-  on the paint about home, not which place is the middle. In part answered by T109: the embedded read defines the median
-  of the tangent curve (reading, asked of Tom: K fixes the count before it, the read defines where it falls, γ, and so
-  where the curve bends).
+  reading, asked of Tom; T110 says the zoom is the read moving the median along the tangent curve, and how that move
+  shows on the paint is the open part. With it: if the reader's median is the middle of its places, fixed by K, what the
+  write sets (T39), what is not forced (T32) and what the reader chooses (T90); Claude's reading, asked of Tom: how the
+  places lie on the paint about home, not which place is the middle. In part answered by T109: the embedded read defines
+  the median of the tangent curve (reading, asked of Tom: K fixes the count before it, and from outside the median shows
+  as γ, where the curve bends); and by T110: the zoom is the read moving the median along the curve, half the boxes on
+  each side. Open: what the read moves in its own terms, having no γ (D6).
 - T104's maximum at home holds in the read's own coordinate, x about the focus (F3); in s, F1's law is largest at s = 0,
   the seam, and at the focus, s = 1, is half that; how this stands to where home is (undefined, above).
 - Claude's premises in §3: F1's even turn in s/γ, on which the thumb-γ law, F2 and F3's match to F2 rest; F3's stage
   linear in θ; F5's K taken the same across reads. None is in Tom's words.
-- T108's "logarithmic": past the median the edges' curve is near a fixed multiple per place only near the median, and
-  toward the horizon rises faster, as 1 over the places left (F2); whether Tom's word stays with that caution, asked of
-  Tom. Which picture T106's and T108's halves are in: the places from horizon to horizon through home (the toolbar; home
-  the focus and D6's middle place, so no half lies before it), or from home out to the horizon, home first and the
-  horizon last (the median then splitting near from far: |x| = 1 in F3's x; s = γ in s from 0, where s = 0 is the
-  stage's seam, F3). Asked of Tom. Also open: what T108's "other way around" turns round.
+- T108's "logarithmic": past the median the edges' curve is near a fixed multiple per place only near the median, as it
+  is before the median too (F2), and toward the horizon rises faster, as 1 over the places left (F2); whether Tom's word
+  stays with that caution, asked of Tom. Which layout T106's and T108's halves are in: the places from horizon to
+  horizon through home (the toolbar; home the focus and D6's middle place, so no half lies before it), or from home out
+  to the horizon, home first and the horizon last (the median then splitting near from far: |x| = 1 in F3's x; s = γ in
+  s from 0, where s = 0 is the stage's seam, F3). Asked of Tom. Also open: what T108's "other way around" turns round.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
@@ -620,3 +629,5 @@ are withdrawn. T1 to T4 are from before the note was begun.
   halves are on?)
 - **T109.** "the embedded read defines the median of the  tangent curve." (To Claude's question: does the read count its
   places from home out to the horizon, home first and the horizon last?)
+- **T110.** "yes, the embedded read splits the tangent curve, putting 1/2 boxes on each side." (To Claude's question: is
+  the zoom the read moving the median along the tangent curve?)
