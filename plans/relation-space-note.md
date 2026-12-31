@@ -31,11 +31,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits is open, §4.)
 - **D8. K.** With a median, K follows (T33). (Reading: Tom's "k" is K, the count of the read's places.)
-- **D9. The error dial.** The write's second dial (T33; the median the first, T32): how much distortion the write allows
-  (Claude's wording, from the question put in T56; T55 took out "break down"). The toolbar works fine with distortions;
-  it is just not uniform (T55). On a toolbar of square buttons the distortion would be the total space between the
-  buttons (T54). For the toolbar, how much distortion to allow is an aesthetic question; for other relation spaces it
-  may be functional (T56).
+- **D9. The error dial.** The write's second dial (T33; the median the first by T33's "other", in the write's toolkit by
+  T32): how much distortion the write allows (Claude's wording, from the question put in T56; T55 took out "break
+  down"). The toolbar works fine with distortions; it is just not uniform (T55). On a toolbar of square buttons the
+  distortion would be the total space between the buttons (T54). For the toolbar, how much distortion to allow is an
+  aesthetic question; for other relation spaces it may be functional (T56).
 - **D10. The stage.** What the toolbar lays out (T43; reading: T43 says of the demo, "what you have created is the
   stage"). (Reading, from `fisheye-dial.html` and draw's toolbars: K places, place k at the turn kπ/K from the focus,
   laid on a line by its tangent.)
@@ -70,8 +70,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not
   noticeable (T36; an observation of that relation space and that toolbar implementation, T53); this demo could be used
   to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells the write takes is the dials
-  question (T65's word, one dial or both), unique to each relation space and embedded read (T42, T65). How distortion
-  affects the embedded read and write is unique to each (T66).
+  question (T65's word; reading: one dial or both), unique to each relation space and embedded read (T42, T65). How
+  distortion affects the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -112,16 +112,16 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling.
 
 - **F1. The Cauchy** (S11, D5, D6). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
-  turn of S11; uniform in s or in a would give another law. F3 rests on the same premise; F2 with the thumb γ rests on
-  D5 and D6, an even turn in s/γ. Then s = b/a has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where
-  a = b (classical). With the thumb γ (D5, the read is Cauchy, with D6, its median at the thumb) the density is 2γ/(π(γ²
-  + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6).  Swapping a and b takes thumb γ to
-  1/γ; it fixes the median only at γ = 1.
+  turn of S11; uniform in s or in a would give another law. F3 rests on the same premise; the thumb-γ law below, and F2
+  with it, rest on D5 and D6, an even turn in s/γ. Then s = b/a has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy,
+  median s = 1, where a = b (classical). With the thumb γ (D5, the read is Cauchy, with D6, its median at the thumb) the
+  density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6).  Swapping a and
+  b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
 - **F2. The places need the median** (S7, F1). K is given and the median places it; that K follows from the median (S8)
   is not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
-  once the median is chosen. This is K split at its median (T93): K/2 lie on each side of the median for even K; for odd
-  K the median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie
-  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
+  once the median is chosen. This is K split at its median (reading, T93): K/2 lie on each side of the median for even
+  K; for odd K the median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r
+  lie K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
   stands for s, the count between s/γ = 1/c and s/γ = c is the same whatever γ is. With the thumb at 1 a place at s is
   about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at the median,
   π/K.
@@ -129,7 +129,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So, with the thumb
   at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is s = 1 in the relation space's
   coordinates, which the read does not know (T89); for even K the stage's turns kπ/K are F2's edges, for odd K their
-  middles in turn (each place's median), not in slope. On the page each button is centred on its turn, so for odd K the
+  middles in angle (each place's median), not in slope. On the page each button is centred on its turn, so for odd K the
   buttons are F2's places, and for even K they stand half a place off them, the median inside the focus button and not
   on an edge; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by P) there are (K/π)/(1
   + x²) places: the Cauchy density, K times.
