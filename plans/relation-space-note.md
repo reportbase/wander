@@ -139,8 +139,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - **F3. The stage is the Cauchy** (D10, F1, F2; S11 through F1). φ = 2θ − π/2 takes the quarter turn evenly onto the
   half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically).
   So, with the thumb at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is s = 1 in the
-  relation space's coordinates, which the read does not know (T89); for even K the stage's turns kπ/K are F2's edges,
-  all but the seam's turn (k = K/2, s = 0 or ∞, the range's end), for odd K their middles in angle (each place's
+  relation space's coordinates, which the read does not know (T87, T89); for even K the stage's turns kπ/K are F2's
+  edges, all but the seam's turn (k = K/2, s = 0 or ∞, the range's end), for odd K their middles in angle (each place's
   median), not in slope. On the page each button is centred on its turn, so for odd K the buttons are F2's places, and
   for even K they stand half a place off them, the median inside the focus button and not on an edge; with the thumb γ,
   s/γ stands for s. Per unit of the tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy
@@ -152,10 +152,11 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   half-length from the focus each way) the total space between the buttons is G ≈ π²S³/(12w²K²), so K ≈
   (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places even
   in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S = 896, w = 44, the page's
-  K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: the formula runs above the page as K
-  grows, by about 3% at G = 1. Its own error, from keeping only the first term in x, falls as K grows (against FDK's
-  continuous form, 84, 173, 550); most of the 3% is the page's counting of whole and part buttons at the bar's ends.
-  Exact mathematics on a made-up layout, never evidence about the world.
+  K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: over G = 40 to 1 (K = 87 to 536) the
+  formula runs above the page by more as K grows, about 3% at G = 1; at small K it is far above it (S8: 340 against
+  226 at K = 30). Its own error, from keeping only the first term (in x, and so in 1/K, as `runs/fdk/check.py` expands
+  it), falls as K grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's counting of whole
+  and part buttons at the bar's ends. Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10). Each read lays the K boxes afresh about its focus F (T81); what follows is one read's
   laying, and which box is which from one read to the next is a labelling, kept below and on the page. The paint is a
   function p(u, t) of u, a position along a line with no end (the unwrapped turn, not the toolbar's tangent line of F3
@@ -208,6 +209,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - How the logarithmic falloff of impact (T51) stands to the places' widths, 1 + s² (F2): places even in log s are not
   the stage's; whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read
   meets it, or whether the two disagree.
+- What a member is (S15, T68): the note does not define it.
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
 - Gravity (T16, "gravity can say how compared to b with out division"), left open: how a relation space interacts with
