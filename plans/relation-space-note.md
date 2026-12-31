@@ -230,13 +230,13 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   decline the question's other part, the horizon at π/2, which the note then calls only the code's horizon); its width,
   and the count of buttons it shows, are engineering (T134, "engineering," to a two-part question; reading: that it
   answers this part; whether it also answers the other part, the horizon at π/2 in the geometry, is not said). Asked
-  that part again, whether π/2, where the tangent runs off and the numbering wraps, is part of the geometry, Tom first
-  did not understand the question (T136); put again, he did not know, and said an arbitrary viewport width is fine, it
-  works (T137). The question named the point as where the numbering wraps, so where the wrap falls is left open by it
-  too. That count, the buttons visible in the viewport out of the whole array's n, is the one T131 said yes to as the
-  read's K. T134 makes it engineering; whether it is still the read's K, or the read's K is the count over the half
-  turn, n, is open, §4 (Claude's reading: the latter; T130's horizon to horizon was said with the viewport as the
-  horizon, so it does not settle this).
+  whether π/2, where draw's code puts its horizon, is the horizon of the geometry, Tom did not understand the question
+  (T136); asked then whether the 90° point, where the tangent runs off and the numbering wraps, is part of the geometry,
+  he did not know, and said an arbitrary viewport width is fine, it works (T137). Reading: since T137's question named
+  the point as where the numbering wraps, where the wrap falls is left open by it too. That count, the buttons visible
+  in the viewport out of the whole array's n, is the one T131 said yes to as the read's K. T134 makes it engineering;
+  whether it is still the read's K, or the read's K is the count over the half turn, n, is open, §4 (Claude's reading:
+  the latter; T130's horizon to horizon was said with the viewport as the horizon, so it does not settle this).
 - **S19. What the engineering reveals.** The engineering is to be separated from the underlying geometry (T132), and the
   question to ask is what geometry is revealed by the engineering (T135).
 
@@ -464,14 +464,14 @@ what the geometry is.
   are even in the turn and widen in σ (F2's widths, F4's gaps). (4) A place is read back by one arctangent, and turning
   the ring changes f alone: the Cauchy's median stays at σ = 0, the bar's middle, and its scale P does not change; which
   button stands there changes. (5) The half turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2
-  (that it is the geometry's horizon a reading, which T137, asked it, neither gives nor denies: "I don't know"), where
-  the numbering mod n meets itself, the code's wrap (that the wrap is geometry is T121 and T127; that it falls here, in
-  the geometry, is the same reading, left open by T137); σ with that point is a circle (the projective line), which is
-  F6's seam and F3's s = 0 or ∞. (6) P plays the Cauchy's scale (its value, pitch/tan(π/n), is the pitch, engineering,
-  over a factor set by n, which on the reading of §4 is the geometry's K; its role is geometry): P out is σ = ±1, the
-  place n/4 from the focus when n is a multiple of 4 and f is whole. What the engineering does not reveal: whether the
-  button pressed, held under the finger (F8), is the read's home (D6, §4), and the median the write sets (T39), since no
-  control moves σ = 0 (F8).
+  (that it is the geometry's horizon a reading: asked it, Tom did not understand the question, T136; asked whether the
+  point is part of the geometry, he did not know, T137), where the numbering mod n meets itself, the code's wrap (that
+  the wrap is geometry is T121 and T127; that it falls here, in the geometry, is the same reading, left open by T137); σ
+  with that point is a circle (the projective line), which is F6's seam and F3's s = 0 or ∞. (6) P plays the Cauchy's
+  scale (its value, pitch/tan(π/n), is the pitch, engineering, over a factor set by n, which on the reading of §4 is the
+  geometry's K; its role is geometry): P out is σ = ±1, the place n/4 from the focus when n is a multiple of 4 and f is
+  whole. What the engineering does not reveal: whether the button pressed, held under the finger (F8), is the read's
+  home (D6, §4), and the median the write sets (T39), since no control moves σ = 0 (F8).
 
 ## 4. Open
 
@@ -574,8 +574,9 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   set by engineering; open.
 - How the wrap stands to the horizon: answered in part by T133: the viewport has no horizon; the code's horizon is at
   π/2, where the wrap is (F8, F9); that this is the geometry's horizon is a reading of T133 and T134, which did not say
-  it; asked again, Tom did not know (T137), so it is left open and not built on further. How the wrap read as the
-  discrete meeting the continuous (T115) stands to it is open.
+  it; asked it, Tom did not understand the question (T136), and asked whether the point is part of the geometry, he did
+  not know (T137), so it is left open and not built on further. How the wrap read as the discrete meeting the continuous
+  (T115) stands to it is open.
 - How the toolbar stands to T114. In part answered by T130: the read's K seems to span horizon to horizon ("it seems
   so"), as the toolbar's buttons do ("it seems so"), (reading: T114's home to the horizon is then one half, from home
   out to one end; reading: T133 takes back the viewport as the horizon, and the toolbar's horizon is then the code's, at
