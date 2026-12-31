@@ -149,12 +149,12 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
   tan θ); checked numerically). So, with the thumb at 1, the stage's places, each π/K of turn and centred on its turn
   (D10; the centring is `fisheye-dial.html`'s, a reading), hold equal shares of F2's law, as any K places of equal turn
-  do, and its focus tan φ = 0 is s = 1 in the relation space's coordinates, which the read does not know (T87, T89); for
-  even K the stage's turns kπ/K are F2's edges, all but the seam's turn (k = K/2, s = 0 or ∞, the range's end), for odd
-  K their middles in angle (each place's median), not in slope. On the page each button is centred on its turn, so for
-  odd K the buttons are F2's places, and for even K they stand half a place off them, the median inside the focus button
-  and not on an edge; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by P) there are
-  (K/π)/(1 + x²) places: the Cauchy density, K times.
+  do; its focus tan φ = 0 is s = 1 by the premise, in the relation space's coordinates, which the read does not know
+  (T87, T89); for even K the stage's turns kπ/K are F2's edges, all but the seam's turn (k = K/2, s = 0 or ∞, the
+  range's end), for odd K their middles in angle (each place's median), not in slope. On the page each button is centred
+  on its turn, so for odd K the buttons are F2's places, and for even K they stand half a place off them, the median
+  inside the focus button and not on an edge; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel,
+  divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
 - **F4. The toolbar's gaps** (S8, D9, D10, F3). Buttons of one flat width w meet about the focus, the focus button
   centred on it, P = w/tan(π/K): the focus's neighbours a width w from it, as the page sets P (the focus place itself is
   then 2P·tan(π/2K), a little under w; flat buttons and places agree to first order). The place at x spans about w(1 +
