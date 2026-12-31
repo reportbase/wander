@@ -44,15 +44,16 @@ given (a premise), and the places can be laid only once the reader's median is c
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here) (for even K, whether
-this is the places' split or the stage's is open, §8). Tom does not think the median is forced; it is needed for K, and
-a median is absolutely required somehow (reading: this median taken as the reader's; which Tom meant is open, §8). The
-embedded reader's median and the relation space's are different. A median can only be defined about something you know
-about, its start, its end, its size (reading, which Tom approved: the reader knows its own read; reading, from Tom's
-words that it has no idea where a = b is, and that it has no idea about the relation space: it does not know the
-relation space's start, end or size). The read's start and end are its own places counted (Tom, T103 in the note;
-reading, from the question he answered: its first and last, 1 to K), not the relation space's ends at s = 0 and ∞ where
-§3 lays the first and last place [F2, F3]; its median is then the middle of those places (reading; for even K an edge
-between two), and what a small or large median is in its own terms is, as a reading, how much of its K it lays near
+this is the places' split or the stage's is open, §8). Tom does not think the median is forced; it is needed for K (how
+this stands to Tom's later "median splits K", which replaces "K follows from the median", is open, §8), and a median is
+absolutely required somehow (reading: this median taken as the reader's; which Tom meant is open, §8). The embedded
+reader's median and the relation space's are different. Tom: a median can only be defined about something you know
+about, its start, its end, its size. Of the reader's median (reading, which Tom approved: the reader knows its own read;
+reading, from Tom's words that it has no idea where a = b is, and that it has no idea about the relation space: it does
+not know the relation space's start, end or size). The read's start and end are its own places counted (Tom, T103 in the
+note; reading, from the question he answered: its first and last, 1 to K), not the relation space's ends at s = 0 and ∞
+where §3 lays the first and last place [F2, F3]; its median is then the middle of those places (reading; for even K an
+edge between two), and what a small or large median is in its own terms is, as a reading, how much of its K it lays near
 home, which needs a scale outside the read (open, §8) (below, and Tom: the embedded read has no idea about the relation
 space, only its own K and how it laid it over the Cauchy density; it adds no questions about the relation space and is
 only concerned how to lay its K). The reader's median is relative to the location of the discrete thing, not to the
@@ -82,13 +83,13 @@ things close to it, a large median on things far from it. The K capacity sits on
 where the read is embedded (reading: Tom's "we're" as "where"), the density is at its maximum (reading: in the read's
 own coordinate, the stage's tangent x about the focus, §3; in s the law is largest at s = 0, the seam; home taken as the
 focus), so putting most of the K capacity near where the embedded read is located is zooming the near field. Tom says a
-smaller median gives more of the read capacity to the near field and serves as a zoom (Tom's word); whether a smaller
-median puts more of its places close depends on where "close" is counted from, and §3 (the places) works this out; which
-"close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom
-approved this reading. Reading: the near field is a region of fixed size about the discrete thing, its immediate
-environment, and the far field the rest; where it sits is open, §8.) How the median is chosen is otherwise unknown, and
-open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the near and far fields, taken for the
-median). [D6, D7, S7, S13, §4]
+smaller median gives more of the read capacity to the near field and serves as a zoom (Tom's word; an earlier word of
+his moved it to the open list, and his later words bring it back); whether a smaller median puts more of its places
+close depends on where "close" is counted from, and §3 (the places) works this out; which "close" is, is open (§8) [F2,
+§4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom approved this reading. Reading: the
+near field is a region of fixed size about the discrete thing, its immediate environment, and the far field the rest;
+where it sits is open, §8.) How the median is chosen is otherwise unknown, and open (§8; reading: Tom's "dynamic
+choice", said of how capacity is laid between the near and far fields, taken for the median). [D6, D7, S7, S13, §4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -106,8 +107,7 @@ paragraph cites an F for any part of it that is derived, and the rest of it is d
 Tom's words and reports of the page's code (some, like §5's stage and play, stated and not derived). The mathematics is
 Claude's derivation, with the classical piece named where there is one. The law is classical; the ergodicity behind the
 weight is classical, and the uniqueness from it a standard step taken here (§6 [F7]); the stage's tangent identity is
-exact and also checked numerically, the page's run of boxes where §5 reports it, and the gaps by `runs/fdk/check.py`
-[F3, F4, F5].
+checked numerically, the page's run of boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
@@ -125,8 +125,8 @@ coordinate, x about the focus, home taken as the focus, the density has no γ in
 given from D6; that the law's median is at s = γ follows under the premise). The stage below rests on the even turn
 (reading: at thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it cannot be
 normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the law's median only at γ = 1, where it falls on the
-relation space's. Here s and γ are the paper's coordinates on the relation space (reading: not anything the read knows).
-[F1, D5, D6, S6, D14]
+relation space's. Here s is the paper's coordinate on the relation space and γ its parameter (reading: not anything the
+read knows). [F1, D5, D6, S6, D14]
 
 **The places.** Given K and the reader's median, K places holding equal shares (a premise; the stage below lays such
 places) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the reader's median is chosen. This is K
@@ -252,12 +252,12 @@ the ends and the exchange (wording Tom approved, taken from the archived paper's
 dropped at Tom's later word and a reading added). (Reading: the exchange s → 1/s, the doubling a ratio composed with
 itself, s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs the signed slope over the whole line, more
 than the quarter turn of §1, which Tom's approved words do not give (reading). There the even turn is uniform on the
-signed half turn (θ from −π/2 to π/2), and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every
-equation below is mod π (F7 takes the doubling a half turn round, which is mod π). Among weights with a density, only
-the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the
-doubling ergodic for the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s −
-1/s), Newton's method on s² + 1; uniqueness from ergodicity is a standard step taken here). A second route, Claude's
-step: carrying that uniqueness over to the handover by the conjugacy. The handover is the doubling a quarter turn on,
+signed half turn, and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every equation below is mod π (F7
+takes the doubling a half turn round, which is mod π). Among weights with a density, only the even turn is unchanged by
+the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for the even
+turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on s² + 1;
+uniqueness from ergodicity is a standard step taken here). For the handover, an alternative to Proposition 5, Claude's
+step: carrying the doubling's uniqueness over by the conjugacy. The handover is the doubling a quarter turn on,
 conjugate to it by a rotation that keeps the even turn and takes weights with a density to weights with a density (with
 h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even
 turn unchanged as well, so it is the one weight named above. With the exchange the density is not needed (Claude's
@@ -318,8 +318,8 @@ concerned how to lay its K) [§4, D6].
   the middle.
 - The density's maximum at home holds in the read's own coordinate, x about the focus; in s the law is largest at s = 0,
   the seam, and at the focus, s = 1, is half that; how this stands to where home is.
-- Claude's premises in §3: the even turn in s/γ, on which the thumb-γ law and the laying of places rest; the stage
-  linear in θ. Neither is in Tom's words.
+- Claude's premises in §3: the even turn in s/γ, on which the thumb-γ law, the laying of places and the stage's match to
+  them rest; the stage linear in θ; K taken the same across reads in §5. None is in Tom's words.
 - How the law's median stands to the relation space's, beyond falling at one point.
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
