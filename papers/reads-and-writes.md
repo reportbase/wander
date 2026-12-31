@@ -61,13 +61,14 @@ seems to span horizon to horizon, as the toolbar's buttons do ("it seems so", sa
 since taken back below, a reading; against the one line from home below, open, §8). The viewport has an arbitrary width
 with no horizon, and its width and the count of buttons it shows are engineering (Tom, T133, T134, short answers to
 two-part questions; reading: that "engineering" answers this part, and whether it also answers the other, the horizon at
-π/2 in the geometry, is not said; T133 read, a reading, as taking back T130's viewport as horizon; the count is T131's,
-which called it the read's K). Whether that count is still the read's K, or the read's K is the count over the half
-turn, on the toolbar the whole array's n, is open, §8 (Claude's reading: the latter, which the horizon to horizon above
-does not settle, having been said of the viewport; reading: the reused slots of §5 are these, and the tolerance selects
-this K, §8). The engineering is to be separated from the geometry, and the question to ask is what geometry the
-engineering reveals (Tom, T132, T135; §5). The vocabulary rule is the note's head and T25; where the paper uses "paint"
-in its own voice it is p(u, t) of §5. [D6, S10, S18, S19, §4]
+π/2 in the geometry, is not said; T133 read, a reading, as taking back T130's viewport as horizon, though as an answer
+to "is the horizon π/2, as draw's code names it" it may also deny π/2, which the paper then calls only the code's
+horizon; the count is T131's, which called it the read's K). Whether that count is still the read's K, or the read's K
+is the count over the half turn, on the toolbar the whole array's n, is open, §8 (Claude's reading: the latter, which
+the horizon to horizon above does not settle, having been said of the viewport; reading: the reused slots of §5 are
+these, and the tolerance selects this K, §8). The engineering is to be separated from the geometry, and the question to
+ask is what geometry the engineering reveals (Tom, T132, T135; §5). The vocabulary rule is the note's head and T25;
+where the paper uses "paint" in its own voice it is p(u, t) of §5. [D6, S10, S18, S19, §4]
 
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise of §3's; Tom's "a K … is selected" is below), and the places can be laid in s, the paper's coordinate
@@ -181,15 +182,17 @@ thing. [S13, D13]
 
 ## 3. The read laid out: the Cauchy
 
-What follows in this section is mathematics from §1 and §2, with Claude's premises marked where they enter (an even turn
-in s/γ, and carried over to r/m on the read's line from home; the stage linear in θ; K given and places of equal share;
-in §5, K taken the same across reads) [F1–F5]; F4 and F5 are stated in this paper's sections 4 and 5, F6, F8, the
-toolbar as draw lays it, and F9, the geometry it reveals, in section 5, and F7 in section 6; in §4–§6 a paragraph cites
-an F for any part of it that is derived, and the rest of it is definitions and statements drawn from Tom's words and
-reports of the page's code (some, like §5's stage and play, stated and not derived). The mathematics is Claude's
-derivation, with the classical piece named where there is one. The law is classical; the ergodicity behind the weight is
-classical, and the uniqueness from it a standard step taken here (§6 [F7]); the stage's tangent identity is checked
-numerically, the page's run of boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
+(K in this section is the read's count of places, given; which of the toolbar's counts it is, the viewport's or all n
+over the half turn, is open, §8.) What follows in this section is mathematics from §1 and §2, with Claude's premises
+marked where they enter (an even turn in s/γ, and carried over to r/m on the read's line from home; the stage linear in
+θ; K given and places of equal share; in §5, K taken the same across reads) [F1–F5]; F4 and F5 are stated in this
+paper's sections 4 and 5, F6, F8, the toolbar as draw lays it, and F9, the geometry it reveals, in section 5, and F7 in
+section 6; in §4–§6 a paragraph cites an F for any part of it that is derived, and the rest of it is definitions and
+statements drawn from Tom's words and reports of the page's code (some, like §5's stage and play, stated and not
+derived). The mathematics is Claude's derivation, with the classical piece named where there is one. The law is
+classical; the ergodicity behind the weight is classical, and the uniqueness from it a standard step taken here (§6
+[F7]); the stage's tangent identity is checked numerically, the page's run of boxes where §5 reports it, and the gaps by
+`runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
@@ -561,26 +564,27 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
 - Which count is K: open, asked of Tom. He made the read's K the count the viewport shows, then called that count
   engineering, which need not stop it being the read's K. Claude's reading takes the read's K as the geometry's count,
   that over the half turn, which §3's stage, §5 and the same K slots of §5 use, on the toolbar the array's n (reading:
-  the reused slots are these, and the tolerance selects this K, through §4 the page's count). §4 writes the bar's length
-  in widths as L = S/w, not §5's n.
+  the reused slots are these, and the tolerance selects this K, through §4 the page's count; on that reading §4's K
+  grows with the bar's length, an engineering width, so the geometry's K would be set by engineering, open). §4 writes
+  the bar's length in widths as L = S/w, not §5's n.
 - How the wrap stands to the horizon: answered in part by Tom: the viewport has no horizon; the code's horizon is at
   π/2, where the wrap is (§5); that this is the geometry's horizon is a reading of his short answers, which did not say
   it. How the wrap as the discrete meeting the continuous stands to it is open.
-- How the toolbar stands to Tom's one line from home to the horizon. In part answered by Tom: the read's K spans horizon
-  to horizon, as the toolbar's buttons do ("it seems so"), (reading: home to the horizon is then one half, from home out
-  to one end; Tom has since taken back the viewport as the horizon, the toolbar's horizon being then the code's, at π/2,
-  §5). The stage of §3, the gaps of §4, the boxes of §5 and the seam of §5 are the toolbar's, laid on both sides of the
-  focus with the median inside the focus button and its two ends meeting at the seam; Tom lays the read on one line from
-  home, its median away from home. In part answered by Tom: each side is not a read of its own; "that is the continuous
-  k slots" (reading: "that" taken as the toolbar; it could name the side, home to horizon, instead); K slots are the
-  interlock between the continuous and the discrete; the wrap around is the discrete meeting the continuous; the K slots
-  are both discrete and continuous, how the two worlds are bridged; the read's K places and the toolbar's K slots are
-  the same K slots, reused so that they seem continuous (Tom's "yes"). (Reading, Claude's: §3's stage, §4 and §5
-  describe the K slots, not a two-sided read; Tom's words say nothing of the median, so whether the focus button's
-  median stands against the one line from home is not settled by them). In part answered by Tom: home is where the
-  finger is at the start of the pan; the finger is the embedded reader, with no ideas about the array of buttons; the
-  wrap around is the gift of geometry (T121), so the line from home does wrap (reading, resting on his answer to whether
-  the wrap is the relation space's; to the wrap question itself he said neither yes nor no, T120). On
+- How the toolbar stands to Tom's one line from home to the horizon. In part answered by Tom: the read's K seems to span
+  horizon to horizon, as the toolbar's buttons do ("it seems so"), (reading: home to the horizon is then one half, from
+  home out to one end; Tom has since taken back the viewport as the horizon, the toolbar's horizon being then the
+  code's, at π/2, §5). The stage of §3, the gaps of §4, the boxes of §5 and the seam of §5 are the toolbar's, laid on
+  both sides of the focus with the median inside the focus button and its two ends meeting at the seam; Tom lays the
+  read on one line from home, its median away from home. In part answered by Tom: each side is not a read of its own;
+  "that is the continuous k slots" (reading: "that" taken as the toolbar; it could name the side, home to horizon,
+  instead); K slots are the interlock between the continuous and the discrete; the wrap around is the discrete meeting
+  the continuous; the K slots are both discrete and continuous, how the two worlds are bridged; the read's K places and
+  the toolbar's K slots are the same K slots, reused so that they seem continuous (Tom's "yes"). (Reading, Claude's:
+  §3's stage, §4 and §5 describe the K slots, not a two-sided read; Tom's words say nothing of the median, so whether
+  the focus button's median stands against the one line from home is not settled by them). In part answered by Tom: home
+  is where the finger is at the start of the pan; the finger is the embedded reader, with no ideas about the array of
+  buttons; the wrap around is the gift of geometry (T121), so the line from home does wrap (reading, resting on his
+  answer to whether the wrap is the relation space's; to the wrap question itself he said neither yes nor no, T120). On
   `fisheye-dial.html` the bar's focus is fixed at its middle and the press can be anywhere, so home is not the toolbar's
   focus there (reading); how the read's one line from home stands to the bar laid about its focus is open. Open also:
   whether the K slots are continuous or seem so. What distortion the tolerance bounds is answered by Tom: the gap

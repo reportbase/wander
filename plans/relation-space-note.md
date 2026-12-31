@@ -434,9 +434,9 @@ what the geometry is.
   D6 and T119, is the button pressed, held under the finger, while the bar stays laid about its middle; F6's seam is
   this wrap; T129 read as: where the note and the toolbars differ on what the toolbars do, the toolbars are correct.)
   Checked by running draw's slope code: the slopes equal tan((k − f)π/n) at n = 12 with f = 0 and 0.3, and at n = 13
-  with f = 0 and 0.3, but for a button at the horizon; and against `fisheye-dial.html`, whose `slope` computes the same
-  tangents directly and `chipsAt` reads a press back by the same arctangent, with the pitch the button itself (no 16
-  px), and a bar across and a bar down, each with its own K.
+  with f = 0 and 0.3, but for the button at the horizon at n = 12, f = 0; and against `fisheye-dial.html`, whose `slope`
+  computes the same tangents directly and `chipsAt` reads a press back by the same arctangent, with the pitch the button
+  itself (no 16 px), and a bar across and a bar down, each with its own K.
 - **F9. The geometry the toolbar reveals** (S19, F8; D5, F1, F2, F3, F4, F6; Claude's answer to T135's question, a
   reading, open to Tom). Set aside what F8 shows to be engineering: the even row when the buttons fit, the pitch and its
   16 px, the inset, the viewport's arbitrary width and the count it shows (T133, T134), buttons partly shown, floating
@@ -553,7 +553,9 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   engineering, which need not stop it being the read's K. Claude's reading takes the read's K as the geometry's count,
   that over the half turn, which D10, D12, F3, F5, F6 and S10's "same K slots" (T117) use, on the toolbar the array's n
   (reading: T117's reused slots are these, and T112, T113 and T123 select this K, through F4 the page's count). F4
-  writes the bar's length in widths as L = S/w, not F8's n.
+  writes the bar's length in widths as L = S/w, not F8's n. On that reading a tension follows: F4's K, which T123
+  selects by the gap, grows with L, the bar's length, an engineering width (T133, T134), so the geometry's K would be
+  set by engineering; open.
 - How the wrap stands to the horizon: answered in part by T133: the viewport has no horizon; the code's horizon is at
   π/2, where the wrap is (F8, F9); that this is the geometry's horizon is a reading of T133 and T134, which did not say
   it. How the wrap read as the discrete meeting the continuous (T115) stands to it is open.
