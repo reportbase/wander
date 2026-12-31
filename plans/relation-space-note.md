@@ -82,8 +82,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   pair, the ends and the exchange (T48, T58, the wording Tom said yes to; taken from the archived *Reads and Writes*,
   "What it rests on"; the note's F7 gives the classical uniqueness).
 - **S12. Embedding.** Every discrete thing is embedded in a continuous environment, and must read that continuity in its
-  own discrete terms (T49). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint
-  (S10, F5), are cases of it.)
+  own discrete terms (T49). The relation space's interaction with the larger environment is unique to each relation
+  space (T62). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint (S10, F5),
+  are cases of it.)
 - **S13. Choosing the median.** How the median is chosen is unknown (T50). A discrete thing is embedded in an
   environment that extends unknowably far away from it, and has only a discrete capacity to read it (T50, S12). Its
   immediate environment has the most impact, so its read capacity must be focused there: the proportional near field
@@ -162,7 +163,8 @@ Illustration, not derived:
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
 
-- T16's "gravity can say how compared to b with out division": whether it means "we can say how a compares to b".
+- Gravity (T16, "gravity can say how compared to b with out division"), left open: how a relation space interacts with
+  the larger environment, which is unique to each relation space (T62).
 - T7's cases, A known and B not, and neither known, in which all one has is a and b.
 - What the read with A ≠ B is a read of, there being no relation space (S2).
 - Which way of laying cells the write takes (T42).
@@ -315,3 +317,5 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
 - **T60.** "The median is relative to the read,  not the relation space."
 - **T61.** "The median is relative to the location of the discrete thing, not the relation space" Then, of D6, S7 and §4
   as Claude offered them: "Yes".
+- **T62.** "leave gravity as an open question, the relation spaces interaction with the larger environment is unique to
+  each relation space." (Asked whether T16's "gravity" was "we can say", or gravity as a balance.)
