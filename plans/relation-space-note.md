@@ -95,7 +95,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   without an angle, as the one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s;
   the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a
   sign so that s runs over the whole line: more than D1, which T48 does not give; F7.) The relation space's own, needing
-  no premise, is the pair, the ends and the exchange (T48, T58, the wording Tom said yes to in T48, with "the nexus"
+  no premise, is the pair, the ends and the exchange (T48, T58, the wording Tom said yes to in T48, with one word
   dropped by T58 and a reading added; taken from the archived *Reads and Writes*, "What it rests on"; the note's F7
   gives the classical uniqueness).
 - **S12. Embedding.** Every discrete thing is embedded in a continuous environment, and must read that continuity in its
@@ -112,8 +112,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   serves as a zoom. The embedded reader chooses a median that reflects its situation: a small median focuses its
   discrete capacity on things close to it, a large median on things far from it (T90). (Reading: the embedded reader
   chooses the median and sets it by its write, T39, T70, T90.) (Note: F2 gives K/2 places each side of the median for
-  even K; in a band of fixed size about the median a smaller median puts more places, in a band in proportion to it the
-  same, F2; which "close" is, is open, §4.)
+  even K, the stage's split being open, §4; in a band of fixed size about the median a smaller median puts more places,
+  in a band in proportion to it the same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
