@@ -48,7 +48,7 @@ canvas.held { cursor: grabbing; }
 (function () {
   'use strict';
   // THE FISHEYE DIAL (31 Dec 2026, Tom: "create a demo the has a dial for the fish eye."; "the button width and button height are the dials."; "see the toolbars in draw.";
-  //   the note, plans/relation-space-note.md, §1 item 8, the write's toolkit: the error dial, into which the fisheye distortion factors (T33, T34), and the toolbar at about 30 buttons (T36)).
+  //   the note, plans/relation-space-note.md, §2 S8, the write's toolkit: the error dial, into which the fisheye distortion factors (T33, T34), and the toolbar at about 30 buttons (T36)).
   // THE BAR IS DRAW'S (draw.html, makeRing and RING_CAUCHY, 7 Dec 2026): K buttons share a half turn, button k stands at the turn (k - f)*pi/K from the focus f and is laid on the bar by its
   //   slope, x = P*tan, at full size, P = pitch / tan(pi/K), so the focus's neighbours are a pitch apart.  The pitch is the button itself, no margin between buttons (31 Dec 2026, Tom: "we didn't
 //   want a margin between the buttons."): at the focus they touch, and the fisheye opens gaps between them going out.  The gap between buttons a slope s out is 1 + s^2 the gap at the focus: the fisheye.
@@ -102,7 +102,7 @@ canvas.held { cursor: grabbing; }
   // never repeating, locked in place along the turn, counted in buttons from where the page began. The K buttons are
   // reused: button k holds the stretch m − ½ to m + ½, m the one of k, k ± K, k ± 2K … within a half turn of the focus,
   // and keeps it while it is in view; turned round the back past the horizon it comes in at the other end holding the
-  // stretch K along. So K buttons, looping, cover a paint with no count and no end (note §1 item 9, T45 to T47); the
+  // stretch K along. So K buttons, looping, cover a paint with no count and no end (note S10, F6, T45 to T47); the
   // stage, the places by tangent, stays. In the gaps no button holds any. ?paint=0 the plain buttons.
   var PAINT = q.get('paint') !== '0', STOPS = 8, W1 = [0.31, 0.53, 0.89, 1.37, 2.03];
   function paintAt(x, ph) { var v = 0; for (var n = 0; n < W1.length; n++) v += Math.sin(W1[n] * x * Math.SQRT2 + ph * (n + 1) + n) / (n + 1); return v * 0.6; }
