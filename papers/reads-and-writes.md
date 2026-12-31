@@ -45,9 +45,10 @@ naturally"). Tom: K capacity is laid from home to horizon; a K that collapses th
 selected; the median is also set, which changes how much paint falls in each bucket. Asked whether "b below" meant "be
 below", Tom: "yes, the k slots most be laid in such a way that distortion is below the tolerance" (reading: the
 tolerance as the error dial; the gap of §4 is that of the toolbar's flat buttons, while the read's own places touch end
-to end, so what distortion it bounds for the read is open, §8; reading of Tom's "that is the continuous k slots": the
-gap is the K slots'). (Reading, under the premises of §3: moving the median moves every edge, so each place covers
-another stretch of the paint.) [D8, S8, F2, D6, S7]
+to end, so what distortion it bounds for the read is open, §8; Tom: "that is the continuous k slots", reading: "that"
+taken as the toolbar; with the read's places being the toolbar's slots, whether those places have the gaps of §4, or
+touch end to end, is open, §8). (Reading, under the premises of §3: moving the median moves every edge, so each place
+covers another stretch of the paint.) [D8, S8, F2, D6, S7]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here; for even K, whether
@@ -68,9 +69,10 @@ from home is s is open, §8). The read simply picks a point away from home to de
 tangent and takes care of the rest; a closer picked point means more of the K capacity is closer to home (Tom, whose
 words open "yes, I see the problem", answering Claude's question: is the median at home, the focus button, with half the
 boxes on each side of it?; that his words "away from home" are the answer, and not his "yes", is a reading, §8's layout
-item). There are no two sides: it is just home to the horizon (Tom), so the K places lie in all on one line from home to
-the horizon (reading). By count the median is the middle of the places 1 to K, by place the picked point m (reading: m
-defines the median, Tom's "to define"; the two agree under §3's premise of places of equal share). How the Cauchy lays
+item). Home is where your finger is, at the start of the pan (Tom; reading: on the page, the point pressed when the drag
+begins). There are no two sides: it is just home to the horizon (Tom), so the K places lie in all on one line from home
+to the horizon (reading). By count the median is the middle of the places 1 to K, by place the picked point m (reading:
+m defines the median, Tom's "to define"; the two agree under §3's premise of places of equal share). How the Cauchy lays
 the places from m is in §3. (Tom's approved reading: the reader chooses its median and sets it by its own write. How
 this stands to the read defining and picking it is open, §8.) [S7, D6, F2, §4]
 
@@ -136,13 +138,14 @@ thing. [S13, D13]
 ## 3. The read laid out: the Cauchy
 
 What follows in this section is mathematics from §1 and §2, with Claude's premises marked where they enter (an even turn
-in s/γ; the stage linear in θ; K given and places of equal share; in §5, K taken the same across reads) [F1–F5; F4 and
-F5 are stated in this paper's §4 and §5, F6 in §5 and F7 in §6]; in §4–§6 a paragraph cites an F for any part of it that
-is derived, and the rest of it is definitions and statements drawn from Tom's words and reports of the page's code
-(some, like §5's stage and play, stated and not derived). The mathematics is Claude's derivation, with the classical
-piece named where there is one. The law is classical; the ergodicity behind the weight is classical, and the uniqueness
-from it a standard step taken here (§6 [F7]); the stage's tangent identity is checked numerically, the page's run of
-boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
+in s/γ, and carried over to r/m on the read's line from home; the stage linear in θ; K given and places of equal share;
+in §5, K taken the same across reads) [F1–F5; F4 and F5 are stated in this paper's §4 and §5, F6 in §5 and F7 in §6]; in
+§4–§6 a paragraph cites an F for any part of it that is derived, and the rest of it is definitions and statements drawn
+from Tom's words and reports of the page's code (some, like §5's stage and play, stated and not derived). The
+mathematics is Claude's derivation, with the classical piece named where there is one. The law is classical; the
+ergodicity behind the weight is classical, and the uniqueness from it a standard step taken here (§6 [F7]); the stage's
+tangent identity is checked numerically, the page's run of boxes where §5 reports it, and the gaps by
+`runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
@@ -183,17 +186,18 @@ median from before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so the
 to one half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s the half
 after is the mirror of the half before. The same curve, every other edge, runs in the stage's |x| (the toolbar's, §8)
 from the focus (0, 0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03), where |x| = 1 splits the K places laid from s = 0 into the
-K/2 nearest the focus and the K/2 farthest (an edge when K is a multiple of 4); it is not the reader's median (§2; an
-edge between two places for even K), which on the line from home out is at m, away from home (on the stage, whose places
-§3 centres on its turns, |x| = 1 is a place's centre when K is a multiple of 4); and s = 0 is the stage's seam. On the
-read's line from home (Claude's mathematics, under the premise of places of equal share and a premise of Claude's own,
-the even turn carried over to r/m, which Tom's "the Cauchy takes care of the rest" does not fix, here in r/m, r the
-distance from home and m the picked point): the places' edges are m·tan(πj/2K), half the places between home and m and
-half between m and the horizon for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²),
-is largest at home; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, Tom's closer point. Taken as the
-paper's s, home at s = 0, where the stage has its seam and the relation space an end, this would fix the reader's place
-in it, which it has no idea of (Claude's identification, not Tom's words); as the read's own coordinate r ≥ 0, with no
-link to s, it would not. The two halves are on this line (reading of Tom's "just home to the horizon"). [F2, F3]
+K/2 nearest the focus and the K/2 farthest (an edge of this curve when K is a multiple of 4); it is not the reader's
+median (§2; an edge between two places for even K), which on the line from home out is at m, away from home (on the
+stage, whose places §3 centres on its turns, |x| = 1 is instead the centre of one of the stage's places when K is a
+multiple of 4); and s = 0 is the stage's seam. On the read's line from home (Claude's mathematics, under the premise of
+places of equal share and a premise of Claude's own, the even turn carried over to r/m, which Tom's "the Cauchy takes
+care of the rest" does not fix, here in r/m, r the distance from home and m the picked point): the places' edges are
+m·tan(πj/2K), half the places between home and m and half between m and the horizon for even K (for odd K, m falls
+inside the middle place); the density, (2K/π)·m/(m² + r²), is largest at home; within r of home lie K·(2/π)·arctan(r/m)
+places, more as m shrinks, Tom's closer point. Taken as the paper's s, home at s = 0, where the stage has its seam and
+the relation space an end, this would fix the reader's place in it, which it has no idea of (Claude's identification,
+not Tom's words); as the read's own coordinate r ≥ 0, with no link to s, it would not. The two halves are on this line
+(reading of Tom's "just home to the horizon"). [F2, F3]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -270,8 +274,9 @@ the boxes are re-laid (reading). The paint itself, given on the turn, does not d
 There are two freedoms, the paint and the boxes, and each can be moved relative to the other. The buttons are discrete
 in count and continuous, because they loop around into a continuous circle: that is the interlock. Tom: K slots are the
 interlock between the continuous and the discrete; they are both discrete and continuous, and are how the two worlds are
-bridged; the same K slots are reused in such a way that they seem to be continuous (reading: discrete as K counted,
-continuous in seeming, by their reuse). Written as mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a
+bridged; the same K slots are reused in such a way that they seem to be continuous; the read's K places and the
+toolbar's K slots are the same K slots (Tom's "yes"). (Reading: discrete as K counted; whether they are continuous or
+seem so by their reuse is open, §8.) Written as mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a
 circle, ℝ → ℝ/Kℤ, is continuous, and its places, ℤ/Kℤ, discrete. The K buttons are reused, being discrete, and loop
 around continuously to capture the complete system. Each part of the paint is given a button, but not literally, because
 K is discrete: a button holds a stretch, not a part. [S10, F5]
@@ -317,23 +322,23 @@ the ends and the exchange (wording Tom approved, taken from the archived paper's
 dropped at Tom's later word and a reading added). (Reading: the exchange s → 1/s, the doubling a ratio composed with
 itself, s ⊕ s = 2s/(1 − s²).) [S11] The handover, s → ½(s − 1/s), is not part of the weight as Tom approved it (Tom:
 "you added it", and it was taken out of that wording; §5 of the note, T48); it is the doubling a quarter turn on, §3's
-identity; below it appears only in the citation, where Proposition 5 carries the doubling's ergodicity over to it, and
-the argument does not need it. [F7; the note's §5, T48] The doubling sends s > 1 below 0, so it needs the signed slope
-over the whole line, more than the quarter turn of §1, which Tom's approved words do not give (reading). There the even
-turn is uniform on the signed turn, and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every equation
-below is mod π (F7 takes the doubling a half turn round, which is mod π). Among weights with a density, only the even
-turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling
-ergodic for the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s − 1/s),
-Newton's method on s² + 1 (both checked against the paper, 31 Dec 2026; the archived paper had cited Lemma 6 for the
-handover); uniqueness from ergodicity is a standard step taken here). The handover is the doubling a quarter turn on,
-conjugate to it by a rotation that keeps the even turn and takes weights with a density to weights with a density (with
-h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even
-turn unchanged as well, so it is the one weight named above. With the exchange the density is not needed (Claude's
-derivation, checked by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by
-D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes
-back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the grid one level down, of half its length,
-a quarter turn apart, which that shift exchanges, so each holds half its weight: every such interval holds its share,
-and the weight is the even turn, with or without a density. [S11, F7]
+identity; below it appears in the citation, where Proposition 5 carries the doubling's ergodicity over to it, and in the
+conjugacy that follows it. [F7; the note's §5, T48] The doubling sends s > 1 below 0, so it needs the signed slope over
+the whole line, more than the quarter turn of §1, which Tom's approved words do not give (reading). There the even turn
+is uniform on the signed turn, and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every equation below
+is mod π (F7 takes the doubling a half turn round, which is mod π). Among weights with a density, only the even turn is
+unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for
+the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on
+s² + 1 (both checked against the paper, 31 Dec 2026; the archived paper had cited Lemma 6 for the handover); uniqueness
+from ergodicity is a standard step taken here). The handover is the doubling a quarter turn on, conjugate to it by a
+rotation that keeps the even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2,
+h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged
+as well, so it is the one weight named above. With the exchange the density is not needed (Claude's derivation, checked
+by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ),
+N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval
+[kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the grid one level down, of half its length, a quarter turn
+apart, which that shift exchanges, so each holds half its weight: every such interval holds its share, and the weight is
+the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 
@@ -363,7 +368,9 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   whether the two disagree.
 - What a member is: not defined here.
 - Whether the read itself can have gaps (the note gives them to the write): the stage's places are of equal share and
-  touch end to end, so on the toolbar gaps come only from flat buttons laid on them.
+  touch end to end, so on the toolbar gaps come only from flat buttons laid on them. With the read's places and the
+  toolbar's slots the same K slots, whether the read's places have those gaps, or the gaps belong to the flat buttons
+  the page draws on them, is open.
 - What the read, the write, capacity, the Cauchy mechanism beyond §6, anchored, home and the horizon are beyond what §1
   and §2 say.
 - Gravity, left open as how a relation space interacts with the larger environment, unique to each relation space; a
@@ -423,12 +430,13 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   Tom: each side is not a read of its own; "that is the continuous k slots" (reading: "that" taken as the toolbar; it
   could name the side, home to horizon, instead); K slots are the interlock between the continuous and the discrete; the
   wrap around is the discrete meeting the continuous; the K slots are both discrete and continuous, how the two worlds
-  are bridged (reading, Claude's: §3's stage, §4 and §5 describe the K slots, not a two-sided read, and the read's K
-  places and the toolbar's K slots are the same K slots, reused so that they seem continuous, Tom's "yes" to whether
-  they are one set seen from the two sides; Tom's words say nothing of the median, so whether the focus button's median
-  stands against the one line from home is not settled by them). Open: whether the toolbar's focus is the read's home,
-  asked of Tom; and what distortion the tolerance bounds (reading: the K slots', the gaps of §4 being theirs; on the
-  read's line from home its places touch end to end, and their swelling, 1 + (r/m)², does not change with K).
+  are bridged; the read's K places and the toolbar's K slots are the same K slots, reused so that they seem continuous
+  (Tom's "yes"). (Reading, Claude's: §3's stage, §4 and §5 describe the K slots, not a two-sided read; Tom's words say
+  nothing of the median, so whether the focus button's median stands against the one line from home is not settled by
+  them). In part answered by Tom: home is where the finger is at the start of the pan (reading: the toolbar's focus
+  while that pan lasts). Open: whether the line from home wraps round to meet itself, asked of Tom; whether the K slots
+  are continuous or seem so; and what distortion the tolerance bounds, the gaps of §4 or the read's places, which on its
+  line from home touch end to end, their swelling, 1 + (r/m)², not changing with K.
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point.
