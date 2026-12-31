@@ -38,11 +38,13 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   the relation space and is only concerned how to lay its K (T105). The read simply picks a point away from home to
   define the median; the Cauchy is the tangent and takes care of the rest; a closer picked point means more of the K
   capacity is closer to home (T111). (Reading: the picked point m is the read's own median, so Claude's earlier reading,
-  from T105, that the read has no γ in its own terms is withdrawn; from home out, the Cauchy lays the edges at
-  m·tan(πj/2K), half the places between home and m and half between m and the horizon, F2; in the note's s, from
-  outside, m is γ, T101's approved reading. By count its median is the middle of its places 1 to K, T103 with T52's half
-  before and half after, for even K an edge between two places, F2, which split being open, §4; by place it is the
-  picked point. Whether K places lie out from home on each side, or K in all, is open, §4.)
+  from T105, that the read has no γ in its own terms is withdrawn; on a line from home out, the Cauchy lays the edges at
+  m·tan(πj/2K), half the places between home and m and half between m and the horizon, F2's curve with m for γ; this
+  line is not F2's s, where s = 0 is the stage's seam, F3, and whether it is the read's is open with the layout, §4; in
+  the note's s, from outside, m is γ, T101's approved reading. By count its median is the middle of its places 1 to K,
+  T103 with T52's half before and half after, for even K an edge between two places, F2, which split being open, §4; by
+  place it is the picked point, one median taken two ways, on the home-outward reading. Whether K places lie out from
+  home on each side, or K in all, is open, §4.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -158,13 +160,13 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   and T104 bring it back, and this is said under them). The embedded reader chooses a median that reflects its
   situation: a small median focuses its discrete capacity on things close to it, a large median on things far from it
   (T90). The K capacity sits on top of the Cauchy density; at home, where the read is embedded (reading: T104's "we're"
-  as "where"), the density is at its maximum (reading: in the read's own coordinate, the stage's tangent x about the
-  focus, F3, where it is (K/π)/(1 + x²); in the note's s, F1's law is largest at s = 0, the seam; home taken as the
-  focus), so putting most of the K capacity near where the embedded read is located is zooming the near field (T104).
-  (Reading: the embedded reader chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2
-  gives K/2 places each side of the median for even K, the stage's split being open, §4; in a band of fixed size about
-  the median a smaller median puts more places, in a band in proportion to it the same, F2; which "close" is, is open,
-  §4.)
+  as "where"), the density is at its maximum (reading, from before T111 and overtaken by D6's T111 reading, which puts
+  the median away from home: in the stage's tangent x about the focus, F3, where it is (K/π)/(1 + x²), home taken as the
+  focus; in the note's s, F1's law is largest at s = 0, the seam; where home is, is open, §4), so putting most of the K
+  capacity near where the embedded read is located is zooming the near field (T104). (Reading: the embedded reader
+  chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each side of
+  the median for even K, the stage's split being open, §4; in a band of fixed size about the median a smaller median
+  puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
@@ -200,29 +202,30 @@ the page are checks against its code, not derivations.
   a and b takes thumb γ to 1/γ; it fixes the law's median only at γ = 1, where it falls on the relation space's (D14).
 - **F2. The places need the median** (S7, S8, D8, F1; D5 and D6 through F1). K is given (a premise) and the median
   splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
-  finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s,
-  the note's coordinate from outside, only once the reader's median (D6) is chosen (in F3's x, defined from s/γ, they
-  do not depend on γ; on the read's own line from home they are laid from the point it picks, D6, T111). This is K
-  split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K the median falls
-  inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ)
-  of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s, the
-  count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of
-  fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ
-  shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put more places.
-  With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞; its width
-  over s is least at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1): the edges
-  against their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.54, 0.67, 0.82, 1 before the median, a smooth rise,
-  its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03,
-  10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a fixed
-  multiple of the last near the median (1.22, 1.23, 1.25, 1.29), the logarithmic shape; toward s = ∞ the rise is
-  faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from before it
-  (0.41 to 0.54 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one half; the
-  halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s, denominator and numerator
-  switched (T107), the half after is the mirror of the half before. This curve runs from s = 0; the same curve, every
-  other edge, runs in the read's own |x| from the focus, tan(πk/K) = 0, 0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03, where
-  |x| = 1 splits F2's K/2 places nearest the focus from the K/2 farthest, not D6's middle place, which F3 puts at the
-  focus (on the stage, whose places F3 centres on the turns kπ/K, |x| = 1 is a place's centre when K is a multiple of
-  4); and s = 0 is the stage's seam (F3). Which layout T106's halves are in is open, §4.
+  finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s, the
+  note's coordinate from outside, only once the reader's median (D6) is chosen (in F3's x, defined from s/γ, they do not
+  depend on γ; on D6's reading of T111, a line from home out, not s, they are laid from the point the read picks). This
+  is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K the median falls
+  inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) of
+  them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s, the count
+  between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of fixed
+  half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ
+  shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put more places. With
+  the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞; its width over s is
+  least at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1): the edges against
+  their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a smooth rise, its
+  widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03, 10.2
+  after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a fixed multiple of
+  the last near the median (1.22, 1.23, 1.25, 1.29) (reading: T106's and T108's "logarithmic", open, §4); toward s = ∞
+  the rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from
+  before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one
+  half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s, denominator and
+  numerator switched (T107), the half after is the mirror of the half before. This curve runs from s = 0; the same
+  curve, every other edge, runs in the read's own |x| from the focus, tan(πk/K) = 0, 0.20, 0.41, 0.67, 1, 1.50, 2.41,
+  5.03, where |x| = 1 splits F2's K/2 places nearest the focus from the K/2 farthest, not D6's middle place on the
+  horizon-to-horizon layout, where F3 puts it at the focus, while on D6's home-outward reading of T111 it is at m, away
+  from home (on the stage, whose places F3 centres on the turns kπ/K, |x| = 1 is a place's centre when K is a multiple
+  of 4); and s = 0 is the stage's seam (F3). Which layout T106's halves are in is open, §4.
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -370,9 +373,11 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   stays with that caution, asked of Tom. Which layout T106's and T108's halves are in: the places from horizon to
   horizon through home (the toolbar; home the focus and D6's middle place, so no half lies before it), or from home out
   to the horizon, home first and the horizon last (the median then splitting near from far: |x| = 1 in F3's x; s = γ in
-  s from 0, where s = 0 is the stage's seam, F3). Answered in part by T111: the median is a point away from home, so the
-  places run from home outward, not horizon to horizon with home the median; whether K places lie out from home on each
-  side, or K in all, asked of Tom. Also open: what T108's "other way around" turns round.
+  s from 0, where s = 0 is the stage's seam, F3). Answered in part by T111 (reading: its "yes" answered a question
+  asking whether the median is at home, but its words that the read picks a point away from home to define the median
+  are taken as the answer): the median is a point away from home, so the places run from home outward, not horizon to
+  horizon with home the median; whether K places lie out from home on each side, or K in all, asked of Tom. Also open:
+  what T108's "other way around" turns round.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
