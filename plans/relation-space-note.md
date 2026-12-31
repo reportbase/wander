@@ -28,15 +28,17 @@ no R number is cited but R1982's, to say it is archived. The working that led he
 2. **A = B by definition.** Relations are anchored to each other, so they are equal to each other by definition: no A =
    B assignment is even needed (T30). "The same size" in T8 is the same scale (T26), the capitals meaning A/B = 1 (T28).
    If A ≠ B there is no relation space (T9).
-3. **Two reads.** The outside read is the Gaussian mean; the inside read is the Cauchy median. Both assume A = B, to get
-   the unit circle (T29).
+3. **Outside and inside.** Outside is the scale, inside is the relation; so outside is the write, and inside is the read
+   (T38). The outside is the Gaussian mean, the inside the Cauchy median; both assume A = B, to get the unit circle
+   (T29).
 4. **A = B: the unit circle.** The two relations have the same scale and form a circle (T21, T26). A = B says only that
    the two are equal at 1, and gives no scale (T17). Stating A = B births the unit circle and geometry (T14).
 5. **A ≠ B: an ellipse.** The two relations have different scales and form an ellipse and are not a full relation (T21):
    there is no relation space (T9).
 6. **Scale.** A scale is a further step: after A = B, geometry must inject one (T11). With a drawn shape the scale is
    free (T12), and where A and B are in fact known it works wonderfully (T10, T14); the cost is in assuming that A and B
-   are known (T10). (Claude: this "assuming" is of A and B as known; items 3 and 7's is of A = B.)
+   are known (T10). (Claude: injecting a scale is outside, the write's, by item 3. This "assuming" is of A and B as
+   known; items 3 and 7's is of A = B.)
 7. **Inside: the single vantage and the Cauchy median.** Read from inside, A = B is assumed, though neither A nor B is
    known; the read then has a single vantage, and that brings the Cauchy mechanism (T21, T29). A and B are there, in the
    background, but are not in its vocabulary, neither known nor knowable to it, and not considered: it has a and b only
@@ -119,6 +121,9 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
 - **T36.** "that's how the toolbar works, at about 30 buttons, the fish eye distortion is not noticable."
 - **T37.** "the write does not break down, its just has gaps. so maybe the the write will write nonsense". Then, of item
   9's wording, offered by Claude: "yes".
+- **T38.** "outside is the scale, inside is the relation. so outside is the write, inside is the read." (Asked what
+  inside and outside a relation space mean, now the hemispheres are dropped.) Then, of item 3's wording, offered by
+  Claude: "yes".
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
@@ -129,6 +134,7 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - T2 and T3 are read as knowing all of a and b, every way they stand, which is knowing A/B = 1 and not the size of A or
   B (T27, T28); inside, one stands on a single a/b and knows neither (T13, T23). So the single vantage has a and b, not
   all of them.
+- T29 says "the outside read"; by T38 the outside is the write, and §1 reads T29's outside read as the write.
 - T15 ("when you assign A=B, there is no preferred position") and T19 ("if you define A=B, there is no home Nexus or
   horizon") are said of assigning A = B, which T30 makes unneeded; §1 does not carry them into the outside read (§5).
   The median stands with the inside read (T16, T29); T32 calls it the median, not the nexus, and makes it a choice.
@@ -200,12 +206,12 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **Anchored** (item 2, T8, T30): relations anchored to each other are equal by definition; what anchoring is otherwise
   is not said.
 - **Assume** (items 3, 7): both reads assume A = B (T29), which holds by definition (T30).
-- **The Gaussian mean** (item 3): named by Tom as the outside read; its content so far is Claude's reading in §3.
+- **The Gaussian mean** (item 3): named by Tom as the outside (T29), the write (T38); its content so far is Claude's
+  reading in §3.
 - **Home and the horizon** (T18; the horizon is used in item 9). **Seamlessly**, **noticeable**, **nonsense** (item 9).
   **The paint, physical space and the bridge.**
-- **Inside and outside** a relation space (items 3, 7): the reads hinge on them, and their only earlier content, the
-  hemispheres, was dropped (T25). **Relation**, **geometry**, **vantage**, **the stage**, **the error dial**, **the
-  fisheye distortion**, **the toolbar** (items 4, 7, 9). Tom's "k" (T32, T33, T35) is read as K.
+- **Relation**, **geometry**, **vantage**, **the stage**, **the error dial**, **the fisheye distortion**, **the
+  toolbar** (items 4, 7, 9). Tom's "k" (T32, T33, T35) is read as K.
 - **A full relation** (item 5, T21). **A position**; **H and V** (T8); **scale**, beyond that A and B are it (T26).
 - **T16's "this"** in "this is the median": item 8 reads it as the position T16 speaks of. **The thumb** (item 8, T32):
   the same idea as the median; what it is otherwise is not said.
@@ -217,7 +223,10 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - What the read with A ≠ B (item 5) is a read of, there being no relation space (T9).
 - How a read from inside, knowing neither which a nor which b (T23), finds where it stands against the median (item 8).
   §3's reading: by order alone.
-- What the write is, now that its toolkit holds the median and the error dial (T32, T33).
+- What the write is, beyond the outside, the scale (T38), with a toolkit holding the median and the error dial (T32,
+  T33).
+- The median: in the write's toolkit (T32), and the inside's, the read's (T29, T38). Claude's reading: the write chooses
+  the median, through the thumb, and the read has it.
 - Why a median is required beyond K (T32: "absolutely required somehow"); §3 answers only for K.
 - What sets the error dial where there is no screen and no pixel (item 9).
 - What the write writes in a gap, and whether "may write nonsense" (T37) means sometimes or always.
