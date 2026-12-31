@@ -23,9 +23,8 @@ only something embedded can write. Unembedded is the scale, embedded is the rela
 what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
-premise, the even turn (θ uniform, §3; reading: at thumb 1); with a thumb γ (§3's notation, the median's place in the
-paper's coordinates, not the read's) the law rests on the read being Cauchy with its median at the thumb together with a
-premise of Claude's, an even turn in s/γ (§3). [D5, S11, F1]
+premise, the even turn (θ uniform; reading: at thumb 1); with a thumb other than 1 it rests on a further premise of
+Claude's, given with the notation in §3. [D5, S11, F1]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
@@ -182,22 +181,22 @@ end of its own, so the seam is the stage's. [S9, D11, F6]
 
 ## 6. The weight
 
-The Cauchy mechanism can be stated without an angle (the statement; the proof below is in θ), as the one weight the
-exchange and the doubling leave unchanged (below). (Reading: the exchange s → 1/s, the doubling a ratio composed with
-itself, s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs the signed slope over the whole line, more
-than the quarter turn of §1, which Tom's approved words do not give (Claude's extension). There the even turn is uniform
-on the signed half turn. Among weights with a density, only the even turn is unchanged by the doubling (classical: Chin,
-Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for the even turn, and Proposition 5, the
-handover s → ½(s − 1/s); uniqueness from ergodicity is a standard step taken here). The handover is the doubling a
-quarter turn on, conjugate to it by a rotation that keeps the even turn and takes weights with a density to weights with
-a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange
-leaves the even turn unchanged as well, so it is the one weight named above. The relation space's own, needing no
-premise, is the pair, the ends and the exchange. With the exchange the density is not needed (Claude's derivation,
-checked by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ =
-N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each
-interval of 2^−n of the half turn to two of half its length a quarter turn apart, which that shift exchanges, so each
-holds half its weight: every such interval holds its share, and the weight is the even turn, with or without a density.
-[S11, F7]
+The Cauchy mechanism can be stated without an angle, as the one weight the exchange and the doubling leave unchanged
+(below). (Reading: the exchange s → 1/s, the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²).) The doubling
+sends s > 1 below 0, so it needs the signed slope over the whole line, more than the quarter turn of §1, which Tom's
+approved words do not give (Claude's extension). There the even turn is uniform on the signed half turn (θ from −π/2 to
+π/2), and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every equation below is mod π. Among weights
+with a density, only the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv
+1908.04006, Lemma 6, the doubling ergodic for the even turn, and Proposition 5, the handover s → ½(s − 1/s); uniqueness
+from ergodicity is a standard step taken here). The handover is the doubling a quarter turn on, conjugate to it by a
+rotation that keeps the even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2,
+h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged
+as well, so it is the one weight named above. The relation space's own, needing no premise, is the pair, the ends and
+the exchange. With the exchange the density is not needed (Claude's derivation, checked by hand): a weight unchanged by
+the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by
+D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval of 2^−n of the half turn to two of half
+its length a quarter turn apart, which that shift exchanges, so each holds half its weight: every such interval holds
+its share, and the weight is the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 
