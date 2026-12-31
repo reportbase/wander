@@ -455,14 +455,14 @@ mathematics inside its items is derived.
   reading, open to Tom). Set aside what F8 shows to be engineering: the even row when the buttons fit, the pitch and its
   16 px, the inset, the viewport's arbitrary width and the count it shows (T133, T134, the count by S18's reading of
   T134), buttons partly shown, floating point at the horizon, the pointer's `clientX`, the throw and the wheel. What is
-  left is geometry, by Claude's reading, except where (5) says it is open. (1) n equal shares of a half turn: button k
-  at the turn (k − f)π/n, its place σ = tan((k − f)π/n). Equal shares of a turn carried by the tangent are the places of
-  the Cauchy: per unit σ there are (n/π)/(1 + σ²) buttons, so the button centres stand at the n points of equal turn,
-  each in one of the n places of equal share of a Cauchy in σ (the buttons themselves are flat, F3, F4), its median at
-  the focus, σ = 0, its quartiles at σ = ±1 (under F3's premise s = √2 ± 1, and when n is a multiple of 4 and f is whole
-  F2's edges 3n/4 and n/4, σ = +1 the first); the toolbar lays places as a Cauchy read lays them (reading: D5 says only
-  that the read is Cauchy, not how a read lays its places; the toolbar's are two-sided about its focus, its median
-  there, where D6 and F2 lay the read on one line from home with its median at a picked point, open, §4; that the
+  left is geometry, by Claude's reading, except where (5) to (7) say it is open (§4). (1) n equal shares of a half turn:
+  button k at the turn (k − f)π/n, its place σ = tan((k − f)π/n). Equal shares of a turn carried by the tangent are the
+  places of the Cauchy: per unit σ there are (n/π)/(1 + σ²) buttons, so the button centres stand at the n points of
+  equal turn, each in one of the n places of equal share of a Cauchy in σ (the buttons themselves are flat, F3, F4), its
+  median at the focus, σ = 0, its quartiles at σ = ±1 (under F3's premise s = √2 ± 1, and when n is a multiple of 4 and
+  f is whole F2's edges 3n/4 and n/4, σ = +1 the first); the toolbar lays places as a Cauchy read lays them (reading: D5
+  says only that the read is Cauchy, not how a read lays its places; the toolbar's are two-sided about its focus, its
+  median there, where D6 and F2 lay the read on one line from home with its median at a picked point, open, §4; that the
   toolbar is a read is not said, and in T120 the reader is the finger). (2) One tangent makes all the places: from τ =
   tan(π/n), each next place by tangent addition, so the places are (Claude's abstraction; the code takes at most n/2
   steps each way and never passes σ = ∞, where at a tie the orbit's point is ∞ and the code gives a large finite slope
@@ -476,18 +476,20 @@ mathematics inside its items is derived.
   meets itself, the code's wrap (that the wrap is geometry is T121 and T127; that it falls here, in the geometry, is the
   same reading, left open by T137); that point is F6's seam and F3's s = 0 or ∞, and σ with it is a circle (the
   projective line). (6) P plays the Cauchy's scale (its value, pitch/tan(π/n), is the pitch, engineering, over a factor
-  set by n, which on the reading of §4 is the read's K, set apart from the classical by (7); its role is geometry): P
-  out is σ = ±1, the place n/4 from the focus when n is a multiple of 4 and f is whole. What the engineering does not
-  reveal: whether the button pressed, held under the finger (F8), is the read's home (D6, §4), and the median the write
-  sets (T39), since no control moves σ = 0 (F8). (7) K, discrete and continuous (T140, laid out under T141; the sorting
-  Claude's, the mathematics derived): the law of (1) to (6) is the classical Cauchy's, which asks no count (T139); that
-  the count n in them is what the toolbar adds, the read's K on §4's reading, is Claude's reading, put to Tom as a
-  question that T140 answered with the insight, not a yes. K is discrete: n places, a count; the turn in steps of π/n, n
-  of which close the cyclic group of (2); the numbering mod n, the wrap of (5); and flat buttons that leave gaps on the
-  curve, the tolerance selecting the count (F4). K is continuous: the places of equal share touch end to end, covering
-  the line with no gap and no overlap (F2, F4); the focus f takes every value on the circle of length n (the code
-  reduces f mod n), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction (F8); and the turn itself is
-  continuous in f (the controls that move it, the drag and the wheel, are engineering, F8).
+  set by n, which on the reading of §4 is the read's K, which (7) sorts from the classical (reading); its role is
+  geometry): P out is σ = ±1, the place n/4 from the focus when n is a multiple of 4 and f is whole. What the
+  engineering does not reveal: whether the button pressed, held under the finger (F8), is the read's home (D6, §4), and
+  the median the write sets (T39), since no control moves σ = 0 (F8). (7) K, discrete and continuous (T140, laid out
+  under T141; the sorting Claude's, the mathematics derived): the density's shape, its median, quartiles and scale in
+  (1) to (6) are the classical Cauchy's, which asks no count (T139), and the count n and the group of order n in them
+  are what (7) assigns to K; that the count n in them is what the toolbar adds, the read's K on §4's reading, is
+  Claude's reading, put to Tom as a question that T140 answered with the insight, not a yes. K is discrete: n places, a
+  count; the turn in steps of π/n, n of which close the cyclic group of (2); the numbering mod n, the wrap of (5); and
+  flat buttons that leave gaps on the curve, the tolerance selecting the count (S8, F4). K is continuous: the places of
+  equal share touch end to end, covering the line closed by (5)'s point with no gap and no overlap (F2, F4); the focus f
+  takes every value on the circle of length n (the code reduces f mod n; F5's F, on the page, runs on the unbounded
+  line, which the circle is taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction (F8);
+  and the turn itself is continuous in f (the controls that move it, the drag and the wheel, are engineering, F8).
 
 ## 4. Open
 
@@ -581,8 +583,9 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   S18's reading of T134) the count it shows are engineering, and the question is what geometry the engineering reveals
   (S19). F9 gives Claude's answer, a reading, open to Tom; that the wrap's place, π/2 from the focus, is geometry rests
   on it, and T137 left it open ("I don't know").
-- How K stands to the geometry: T139 sets K apart from the classical, and T140 makes K's being both discrete and
-  continuous the insight; whether K, so set apart, is the geometry's (F9 (6), (7)) is open.
+- How K stands to the geometry: T139 says the classical does not ask about K (reading: so K is not of the classical),
+  and T140 makes K's being both discrete and continuous the insight; whether K, so sorted, is the geometry's (F9 (6),
+  (7)) is open.
 - Which count is K: open, asked of Tom. T131 made the read's K the count the viewport shows; T134 makes that count
   engineering, which need not stop it being the read's K. Claude's reading takes the read's K as the geometry's count,
   that over the half turn, which D10, D12, F3, F5, F6 and S10's "same K slots" (T117) use, on the toolbar the array's n
