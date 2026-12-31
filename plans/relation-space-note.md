@@ -34,8 +34,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   with distortions; it is just not uniform (T55). On a toolbar of square buttons the distortion is the total space
   between the buttons (T54). For the toolbar, how much distortion to allow is an aesthetic question; for other relation
   spaces it may be functional (T56).
-- **D10. The stage.** What the toolbar lays out (T43). (Reading, from `fisheye-dial.html` and draw's toolbars: K places,
-  place k at the turn kπ/K from the focus, laid on a line by its tangent.)
+- **D10. The stage.** What the toolbar lays out (T43; reading: T43 says of the demo, "what you have created is the
+  stage"). (Reading, from `fisheye-dial.html` and draw's toolbars: K places, place k at the turn kπ/K from the focus,
+  laid on a line by its tangent.)
 - **D11. The play.** What is rotated through the stage (T43). **The paint** is continuous (T44).
 - **D12. The buttons.** The K buttons (T44, T47). (Reading: the stage's K places as drawn on the toolbar.)
 - **D13. The proportional near field.** The immediate environment of a discrete thing, where its read capacity must be
@@ -65,24 +66,25 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   embedded read has no idea about A relative to B, so A ≠ B is possible; how that affects the embedded read is unknown
   (T64). (Reading: S2 and T30 say what a relation space is; T64 says what the embedded read can know.)
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
-  somehow (T32). Half the read's capacity lies before it and half after (T16). a = b is not preferred: the embedded
-  reader has no idea where it is located in the relation space (T59, T23). The write sets the median, and so defines the
-  near field and the far field for the read (T39).
-- **S8. K and the error dial.** With a median, K follows (T33). The fisheye distortion factors in somehow (T34). Where K
-  is not laid seamlessly over the read's horizon (T35), the write has gaps, and maybe the write will write nonsense
-  (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the
-  fisheye distortion is not noticeable (T36; an observation of that relation space and that toolbar implementation,
-  T53); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells
-  the write takes is the dials' question, unique to each relation space and embedded read (T42, T65). How distortion
-  affects the embedded read and write is unique to each (T66).
+  somehow (T32). Half the read's capacity lies before it and half after (T52). Tom does not think a = b is preferred:
+  the embedded reader has no idea where it is located in the relation space (T59, T23). The write sets the median, and
+  so defines the near field and the far field for the read (T39).
+- **S8. K and the error dial.** With a median, K follows (T33). (Reading: in F4 the error dial and the button size give
+  K, the median being at the focus.) The fisheye distortion factors in somehow (T34). Where K is not laid seamlessly
+  over the read's horizon (T35), the write has gaps, and maybe the write will write nonsense (T37); the toolbar works
+  fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not
+  noticeable (T36; an observation of that relation space and that toolbar implementation, T53); this demo could be used
+  to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells the write takes is the dials'
+  question, unique to each relation space and embedded read (T42, T65). How distortion affects the embedded read and
+  write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and the stage connects the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
   circle: that is the interlock (T44). The K buttons are reused, being discrete, and loop around continuously to capture
   the complete system (T47). The paint does not move with the buttons; it is locked in place (T45). Asked whether each
-  button's paint should travel with the button, Tom said yes (T45). (Reading, F5: the paint is fixed along the line, and
-  each button holds its stretch until it comes round.) The paint changes when the buttons are moved (T44). Each part of
-  the continuous paint is given a button, but not literally, because K is discrete (T46).
+  button's paint should travel with the button, Tom said yes (T45). (Reading, F5: the two fit; the paint is fixed along
+  the line, and each button holds its stretch until it comes round.) The paint changes when the buttons are moved (T44).
+  Each part of the continuous paint is given a button, but not literally, because K is discrete (T46).
 - **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn; it can be stated without an angle, as the
   one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s; the doubling a ratio
   composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a sign so that s runs
@@ -96,11 +98,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S13. Choosing the median.** How the median is chosen is unknown (T50). A discrete thing is embedded in an
   environment that extends unknowably far away from it, and has only a discrete capacity to read it (T50, S12). Its
   immediate environment has the most impact, so its read capacity must be focused there: the proportional near field
-  (T50). The far field becomes logarithmically less impactful. A discrete thing optimizes its discrete read capacity by
-  laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors known only
-  to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after; a smaller
-  median gives more of the read capacity to the near field and serves as a zoom (T52; derived in F2: K/2 places each
-  side of the median, every edge proportional to γ). (Reading: on the stage the places are densest at the focus and
+  (T50). The far field becomes logarithmically less impactful. A discrete thing can optimize its discrete read capacity
+  by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors known
+  only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after; a
+  smaller median gives more of the read capacity to the near field and serves as a zoom (T52; derived in F2: K/2 places
+  each side of the median, every edge proportional to γ). (Reading: on the stage the places are densest at the focus and
   widen toward the horizon (F3), a read whose capacity is focused near; the far environment, however far it extends,
   still gets places, only wider ones.)
 - **S14. Ways to know it.** Whether A and B are both known, one known, or neither, the relation space itself is
@@ -134,9 +136,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   spans about b(1 + x²), so its gap is about b·x²; over a bar of length S the total space between the buttons is G ≈
   π²S³/(12b²K²), so K ≈ (π/b)·√(S³/(12G)); in buttons, n = S/b and g = G/b, K ≈ π·√(n³/(12g)). Only equal flat cells
   have gaps: places even in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S =
-  896, b = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: the formula keeps
-  only the first term in x and runs above the page as K grows, by about 3% at G = 1 (FDK puts the rest down to counting
-  whole and part buttons at the bar's ends). Exact mathematics on a made-up layout, never evidence about the world.
+  896, b = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: the formula runs
+  above the page as K grows, by about 3% at G = 1. Its own error, from keeping only the first term in x, falls as K
+  grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's counting of whole and part buttons
+  at the bar's ends. Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10). The paint is a function p of u, a position along a line with no end, counted in buttons
   (K buttons to the stage's half turn, π): p does not depend on the focus F, so it is locked in place. The buttons are
   ℤ/Kℤ, the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and its places ℤ/Kℤ, discrete. Button k holds
