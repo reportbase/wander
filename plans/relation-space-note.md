@@ -18,7 +18,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   of one to all of the other).
 - **D2. a and b.** The pair saying how much of the one relation and how much of the other (T26). a and b carry no scale
   (T4).
-- **D3.** Removed: there is no A or B (T74).
+- **D3.** Removed (T74, T75).
 - **D4. Unembedded and embedded.** Unembedded is the scale, embedded is the relation (T38; named in T69, where T38 said
   outside and inside).
 - **D5. The read and the write.** The unembedded does not read or write; it only counts. The read is Cauchy and is
@@ -45,9 +45,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 
 - **S1. Anchored.** The relation space is all the ways two relations stand to each other (T40); relations are anchored
   to each other (T30, T71).
-- **S2.** Removed: there is no A or B (T74).
+- **S2.** Removed (T74, T75).
 - **S3. Knowing a and b.** If a and b are known, the complete relation space is known (T2).
-- **S4.** Removed: there is no A or B (T74).
+- **S4.** Removed (T74, T75).
 - **S5. Counting and reading.** The unembedded counts and the embedded reads (T70). (T29 had the outside read as the
   Gaussian mean and the inside read as the Cauchy median. Under T70 the first is a count, not a read; Claude's reading
   is that the Gaussian mean is the unembedded's count.)
@@ -93,7 +93,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   each side of the median, every edge proportional to γ). (Reading: on the stage the places are densest at the focus and
   widen toward the horizon (F3), a read whose capacity is focused near; the far environment, however far it extends,
   still gets places, only wider ones.)
-- **S14.** Removed: there is no A or B (T74).
+- **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68;
   from the archived *Reads and Writes* §2, "K is a read's, and not three members' at once",
   `papers/archive/rw-2026-12-30/reads-and-writes.md`, checked by `runs/k-for-three/check.py`).
@@ -162,9 +162,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 
 ## 5. Tom's words
 
-30 and 31 December 2026, in order. Item numbers in the parentheses are those of the note before the 31 December rewrite.
-Not cited above, being general or superseded: T1; T3 (by T28); T5 and T6 (by T9); T8 (by T30, T40); T20 and T22 (dropped
-by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
+Where these words mention an A or a B, they are withdrawn: there is no such thing (T74, T75). 30 and 31 December 2026,
+in order. Item numbers in the parentheses are those of the note before the 31 December rewrite. Not cited above, being
+general or superseded: T1; T3 (by T28); T5 and T6 (by T9); T8 (by T30, T40); T20 and T22 (dropped by T25); T31 (R1982
+archived). T1 to T4 are from before the note was begun.
 
 - **T1.** "the relation space is this concept precisely."
 - **T2.** "let's work this out before contining. notice that if a and b are known, that the complete relation space is
@@ -329,3 +330,6 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
 - **T74.** "there is no A or B" (Asked whether T73 meant the notes only, also what conflicts with T72, or every A and B
   statement.) D3, S2, S4 and S14 are removed, their numbers kept; S1, S3, S5 and S6 lose their A and B; I1 and §4's two
   A ≠ B items are taken out.
+- **T75.** "any mention of an A or B is wrong, there is no such thing" (Asked whether to fix the near field, D6 and F7's
+  citation, after T74.) The removed items now say only "Removed"; the line at the head of this section withdraws Tom's
+  earlier words where they mention one; `CLAUDE.md`'s section on keeping the case says the same.
