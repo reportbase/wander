@@ -40,8 +40,7 @@ median; it knows where it stands, not where that is in the relation space.) [S6,
 
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise), and the places can be laid in s, the paper's coordinate from outside, only once the reader's median
-is chosen (in §3's x, defined from s/γ, they do not depend on γ; on the read's own line from home they are laid from the
-point it picks), given K and places of equal share (§3) (Tom's later words replace the earlier "with a median, k follows
+is chosen (§3), given K and places of equal share (§3) (Tom's later words replace the earlier "with a median, k follows
 naturally"). [D8, S8, F2]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
@@ -63,12 +62,13 @@ Cauchy is the tangent and takes care of the rest; a closer picked point means mo
 (Tom; that this answers the question his "yes" was given to, whether the median is at home, is a reading, §8. Reading,
 Claude's mathematics, on the home-outward layout, whether K lie on each side of home or K in all being open, §8: on a
 line from home out, the paper's curve in §3 with m for γ and home where §3 has s = 0, whether home is there, at the
-stage's seam, being open with the layout, the edges are at m·tan(πj/2K), m the picked point, half the places between
-home and m and half between m and the horizon; on it the density, (2K/π)·m/(m² + r²) at distance r from home, is largest
-at home; by count the median is the middle of the places 1 to K, by place the picked point, one median taken two ways;
-at K = 16 and m = 1 the first place is 0.098 wide, §3). (Tom's approved reading: the reader chooses its median and sets
-it by its own write. Claude's reading, not approved: this is how the read defining its median and the write setting it
-stand together.) [S7, D6, F2, §4]
+stage's seam and the relation space has an end, which would fix the reader's place in it although it has no idea where
+it is located, being open with the layout, the edges are at m·tan(πj/2K), m the picked point, half the places between
+home and m and half between m and the horizon; on it, holding K places, the density, (2K/π)·m/(m² + r²) at distance r
+from home, is largest at home (with K split across two sides of home, each side's figures are half these); by count the
+median is the middle of the places 1 to K, by place the picked point, one median taken two ways; at K = 16 and m = 1 the
+first place is 0.098 wide, §3). (Tom's approved reading: the reader chooses its median and sets it by its own write. How
+this stands to the read defining and picking it is open, §8.) [S7, D6, F2, §4]
 
 **Defined, and where.** Tom does not think the median is forced; it is needed for K (how this stands to Tom's later
 "median splits K", which replaces "K follows from the median", is open, §8), and a median is absolutely required somehow
@@ -176,11 +176,11 @@ over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the
 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one half; the halves differ in s
 from 0, a smooth rise before and a very steep one after. Counted in 1/s the half after is the mirror of the half
 before. The same curve, every other edge, runs in the read's own |x| from the focus (0, 0.20, 0.41, 0.67, 1, 1.50,
-2.41, 5.03), where |x| = 1 splits the K places laid from s = 0 into the K/2 nearest the focus and the K/2 farthest, not
-the middle place on the horizon-to-horizon layout, where §3 puts it at the focus, while on the home-outward reading of
-Tom's picked point it is at m, away from home (on the stage, whose places §3 centres on its turns, |x| = 1 is a place's
-centre when K is a multiple of 4); and s = 0 is the stage's seam. Which layout the two halves are in is open (§8). [F2,
-F3]
+2.41, 5.03), where |x| = 1 splits the K places laid from s = 0 into the K/2 nearest the focus and the K/2 farthest; it
+is not the reader's middle place (§2), which on the horizon-to-horizon layout this section puts at the focus, while on
+the home-outward reading of Tom's picked point it is at m, away from home (on the stage, whose places §3 centres on its
+turns, |x| = 1 is a place's centre when K is a multiple of 4); and s = 0 is the stage's seam. Which layout the two
+halves are in is open (§8). [F2, F3]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -193,12 +193,12 @@ pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/�
 times. For even K the stage's turns are the edges of the places of the law above (F2), all but the seam's turn, which is
 the range's end; for odd K, their middles in angle (each place's median), not in slope. The toolbar lays out the stage
 (the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons are the
-stage's K places as drawn (reading), flat, agreeing with the places to first order near the focus and not far out, where
-x is of order 1 (§4), and for even K, on the page, one fewer when the focus is whole (the seam's box is then at the
-quarter turn, otherwise past the window, §5). On the page each button is centred on its turn, so for odd K the buttons
-are centred on the places' medians, their middles in turn (flat, so not the places themselves), and for even K they
-stand half a place off them (with the focus whole; between, the page's buttons sit F − round(F) off the stage's turns,
-§5), the median inside the focus button and not on an edge. [F3, F4, F5, D10, D12]
+stage's K places as drawn (reading), flat, agreeing with the places to first order (§4), and for even K, on the page,
+one fewer when the focus is whole (the seam's box is then at the quarter turn, otherwise past the window, §5). On the
+page each button is centred on its turn, so for odd K the buttons are centred on the places' medians, their middles in
+turn (flat, so not the places themselves), and for even K they stand half a place off them (with the focus whole;
+between, the page's buttons sit F − round(F) off the stage's turns, §5), the median inside the focus button and not on
+an edge. [F3, F4, F5, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
@@ -368,8 +368,8 @@ concerned how to lay its K) [§4, D6].
   of Tom: how the places lie on the paint about home, not which place is the middle. In part answered by Tom: the
   embedded read defines the median of the tangent curve (reading, asked of Tom: K fixes the count before it, and from
   outside, in s, the median shows as γ, where the curve passes s = γ, with no bend there); and Tom: the zoom is the read
-  moving the median along the curve, half the boxes on each side. What it moves is the point it picks away from home
-  (Tom).
+  moving the median along the curve, half the boxes on each side. (Claude's join of this with Tom's picked point: what
+  it moves is the point it picks away from home.)
 - The density's maximum at home holds on either layout: at home on a line laid from home out, and at the focus in the
   stage's x; in s the law is largest at s = 0, the seam, and at the focus, s = 1, is half that; which of these home is,
   is the layout question, below.
@@ -381,12 +381,14 @@ concerned how to lay its K) [§4, D6].
 - Tom's "logarithmic": past the median the edges' curve is near a fixed multiple per place only near the median, as it
   is before the median too (§3), and toward the horizon rises faster, as 1 over the places left (§3); whether the word
   stays with that caution, asked of Tom. Which layout the two halves are in: the places from horizon to horizon through
-  home (the toolbar; home the focus and the middle place, so no half lies before it), or from home out to the horizon,
-  home first and the horizon last (the median then splitting near from far; in s from 0, s = 0 is the stage's seam).
-  Answered in part by Tom (reading: his "yes" answered a question asking whether the median is at home, but his words
-  that the read picks a point away from home to define the median are taken as the answer): the median is a point away
-  from home, so the places run from home outward, not horizon to horizon with home the median; whether K places lie out
-  from home on each side, or K in all, asked of Tom. Also open: what Tom's "other way around" turns round.
+  home (the toolbar; home the focus, where |x| = 1 gives a point away from home on each side, splitting that side's
+  nearer places from its farther), or from home out to the horizon, home first and the horizon last (one median away
+  from home; in s from 0, s = 0 is the stage's seam, and home there would be an end of the relation space, fixing the
+  reader's place in it, against Tom's words that it has no idea where it is located). Tom puts the median at a point
+  away from home (reading: his "yes" answered a question asking whether the median is at home; his words "away from
+  home" are taken as the answer); both layouts have such a point, so his words do not choose between them. Whether K
+  places lie out from home on each side, or K in all, asked of Tom. Also open: what Tom's "other way around" turns
+  round.
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point.

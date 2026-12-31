@@ -41,12 +41,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   is at home, by its words "away from home", is open, §4. The picked point m is the read's own median, so Claude's
   earlier reading, from T105, that the read has no γ in its own terms is withdrawn; on a line from home out, the Cauchy
   lays the edges at m·tan(πj/2K), half the places between home and m and half between m and the horizon, F2's curve with
-  m for γ and home where F2 has s = 0; whether home is there, where F3 puts the stage's seam, is open with the layout,
-  §4; on this line the density, (2K/π)·m/(m² + r²) at distance r from home, is largest at home, as T104 says; in the
-  note's s, from outside, m is γ, T101's approved reading. By count its median is the middle of its places 1 to K, T103
-  with T52's half before and half after, for even K an edge between two places, F2, which split being open, §4; by place
-  it is the picked point, one median taken two ways, on the home-outward reading. Whether K places lie out from home on
-  each side, or K in all, is open, §4.)
+  m for γ and home where F2 has s = 0; whether home is there, where F3 puts the stage's seam and the relation space has
+  an end, which would fix the reader's place in it against T59, T61 and T89, is open with the layout, §4; on this line,
+  holding K places, the density, (2K/π)·m/(m² + r²) at distance r from home, is largest at home, as T104 says (with K
+  split across two sides of home, each side's figures are half these); in the note's s, from outside, m is γ, T101's
+  approved reading. By count its median is the middle of its places 1 to K, T103 with T52's half before and half after,
+  for even K an edge between two places, F2, which split being open, §4; by place it is the picked point, one median
+  taken two ways, on the home-outward reading. Whether K places lie out from home on each side, or K in all, is open,
+  §4.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -106,14 +108,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   embedded read splits the tangent curve, putting 1/2 boxes on each side (T110). (Reading: K fixes that half its boxes
   lie on each side of the median; from outside, in the note's coordinate s (one of the layouts open in §4), the median
   shows as γ, where the curve γ·tan(πj/2K) passes s = γ; the curve has no bend there, steepening throughout, the median
-  being where its ratio from edge to edge is least, F2; how the move shows on the paint is open, §4; what the read moves
-  is the point it picks, T111, D6.) The read picks a point away from home to define the median, and a closer picked
-  point means more of the K capacity is closer to home (T111). (Reading, T109 with T39: by S13's reading approved in
-  T92, the reader sets its median by its own write.) Tom does not think a = b is preferred: the embedded reader has no
-  idea where it is located in the relation space (T59, T87). The write sets the median, and so defines the near field
-  and the far field for the read (T39). The embedded read has no idea where a = b is: it sits on the relation space, but
-  has no idea where (T87). a = b is very important, just not to the embedded read (T93). The read is all about its
-  capacity; its median is for K: it splits K (T93).
+  being where its ratio from edge to edge is least, F2; how the move shows on the paint is open, §4; Claude's join of
+  T110 to T111: what the read moves is the point it picks, D6.) The read picks a point away from home to define the
+  median, and a closer picked point means more of the K capacity is closer to home (T111). (Reading, T109 with T39: by
+  S13's reading approved in T92, the reader sets its median by its own write.) Tom does not think a = b is preferred:
+  the embedded reader has no idea where it is located in the relation space (T59, T87). The write sets the median, and
+  so defines the near field and the far field for the read (T39). The embedded read has no idea where a = b is: it sits
+  on the relation space, but has no idea where (T87). a = b is very important, just not to the embedded read (T93). The
+  read is all about its capacity; its median is for K: it splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
   "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
   distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
@@ -365,7 +367,8 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   about home, not which place is the middle. In part answered by T109: the embedded read defines the median of the
   tangent curve (reading, asked of Tom: K fixes the count before it, and from outside, in s, the median shows as γ,
   where the curve passes s = γ, with no bend there); and by T110: the zoom is the read moving the median along the
-  curve, half the boxes on each side. T111: what it moves is the point it picks away from home (D6).
+  curve, half the boxes on each side. Claude's join of T110 and T111: what it moves is the point T111 says it picks away
+  from home (D6).
 - T104's maximum at home holds on either layout: at home on a line laid from home out (D6) and at the focus in F3's x;
   in s, F1's law is largest at s = 0, the seam, and at the focus, s = 1, is half that; which of these home is, is the
   layout question, below.
@@ -377,13 +380,13 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
 - T108's "logarithmic": past the median the edges' curve is near a fixed multiple per place only near the median, as it
   is before the median too (F2), and toward the horizon rises faster, as 1 over the places left (F2); whether Tom's word
   stays with that caution, asked of Tom. Which layout T106's and T108's halves are in: the places from horizon to
-  horizon through home (the toolbar; home the focus and D6's middle place, so no half lies before it), or from home out
-  to the horizon, home first and the horizon last (the median then splitting near from far: |x| = 1 in F3's x; s = γ in
-  s from 0, where s = 0 is the stage's seam, F3). Answered in part by T111 (reading: its "yes" answered a question
-  asking whether the median is at home, but its words that the read picks a point away from home to define the median
-  are taken as the answer): the median is a point away from home, so the places run from home outward, not horizon to
-  horizon with home the median; whether K places lie out from home on each side, or K in all, asked of Tom. Also open:
-  what T108's "other way around" turns round.
+  horizon through home (the toolbar; home the focus, where F2's |x| = 1 gives a point away from home on each side,
+  splitting that side's nearer places from its farther), or from home out to the horizon, home first and the horizon
+  last (one median away from home, s = γ in s from 0, where s = 0 is the stage's seam, F3; home there would be an end of
+  the relation space, fixing the reader's place in it, against T59, T61 and T89). T111 puts the median at a point away
+  from home (reading: its "yes" answered a question asking whether the median is at home; its words "away from home" are
+  taken as the answer); both layouts have such a point, so T111 does not choose between them. Whether K places lie out
+  from home on each side, or K in all, asked of Tom. Also open: what T108's "other way around" turns round.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
