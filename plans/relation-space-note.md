@@ -121,22 +121,23 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   (T87). a = b is very important, just not to the embedded read (T93). The read is all about its capacity; its median is
   for K: it splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
-  "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
-  distortion factors in somehow (T34). A K that collapses the fish eye distortion "to b below" is selected (T112; "be
-  below", T113); the K slots must be laid in such a way that distortion is below the tolerance (T113; reading: the
-  tolerance as the error dial; F4's gap is that of the toolbar's flat buttons, while the read's own places touch end to
-  end, F4, so what distortion T113 means for the read is open, §4). Where K is not laid seamlessly over the read's
-  horizon (T35, its "breaking down" taken out by T37 and T55), the write has gaps (Claude's joining of T35's condition
-  to T37's words), and maybe the write will write nonsense (T37); the toolbar works fine with distortions, it is just
-  not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation
-  of that relation space and that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of
-  `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar on its 1100-pixel test window; S depends on the window)
-  the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s `page()` evaluated at K = 30
-  (the script does not print it); F4's first-order formula gives 339.5, too high at small K); this demo could be used to
-  derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials question
-  (T65's word; reading: the write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s
-  two dials), unique to each relation space and embedded read (T65; T42 for the ways of laying cells). How distortion
-  affects the embedded read and write is unique to each (T66).
+  "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The
+  fisheye distortion factors in somehow (T34). A K that collapses the fish eye distortion "to b below" is selected
+  (T112; "be below", T113); the K slots must be laid in such a way that distortion is below the tolerance (T113;
+  reading: the tolerance as the error dial; F4's gap is that of the toolbar's flat buttons, while the read's own
+  places touch end to end, F4, so what distortion T113 means for the read is open, §4; T115 makes the toolbar the
+  continuous K slots, reading: the gap is theirs). Where K is not laid seamlessly over the read's horizon (T35, its
+  "breaking down" taken out by T37 and T55), the write has gaps (Claude's joining of T35's condition to T37's words),
+  and maybe the write will write nonsense (T37); the toolbar works fine with distortions, it is just not uniform
+  (T55). On the toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that
+  relation space and that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of
+  `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar on its 1100-pixel test window; S depends on the
+  window) the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s `page()` evaluated at
+  K = 30 (the script does not print it); F4's first-order formula gives 339.5, too high at small K); this demo could
+  be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the
+  dials question (T65's word; reading: the write takes it, from Claude's question in T65; one dial or both, from
+  `fisheye-dial.html`'s two dials), unique to each relation space and embedded read (T65; T42 for the ways of laying
+  cells). How distortion affects the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -168,16 +169,17 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   of it in the near field and less in the far field. This is a dynamic choice, based on factors known only to the
   discrete thing (T51). The discrete read capacity is split at the median, half before and half after; T52 says a
   smaller median gives more of the read capacity to the near field and serves as a zoom (T77 moved T52's zoom to §4; T90
-  and T104 speak to it, reading, and T111 gives it in its own words, a closer picked point meaning more of the K
-  capacity closer to home, on T114's one line from home; this is said under them). The embedded reader chooses a median
-  that reflects its situation: a small median focuses its discrete capacity on things close to it, a large median on
-  things far from it (T90). The K capacity sits on top of the Cauchy density; at home, where the read is embedded
-  (reading: T104's "we're" as "where"), the density is at its maximum (reading: on D6's reading of T111, home at the
-  start of a line laid from home out, the density is largest at home, F2, the line from home that T114 gives, §4), so
-  putting most of the K capacity near where the embedded read is located is zooming the near field (T104). (Reading: the
-  embedded reader chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places
-  each side of the median for even K, the stage's split being open, §4; in a band of fixed size about the median a
-  smaller median puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
+  and T104 speak to it, reading, and T111, reading (Claude's join of the near field to nearness to home and of a smaller
+  median to a closer picked point), gives it in its own words, a closer picked point meaning more of the K capacity
+  closer to home, on T114's one line from home; this is said under them). The embedded reader chooses a median that
+  reflects its situation: a small median focuses its discrete capacity on things close to it, a large median on things
+  far from it (T90). The K capacity sits on top of the Cauchy density; at home, where the read is embedded (reading:
+  T104's "we're" as "where"), the density is at its maximum (reading: on D6's reading of T111, home at the start of a
+  line laid from home out, the density is largest at home, F2, the line from home that T114 gives, §4), so putting most
+  of the K capacity near where the embedded read is located is zooming the near field (T104). (Reading: the embedded
+  reader chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each
+  side of the median for even K, the stage's split being open, §4; in a band of fixed size about the median a smaller
+  median puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
@@ -193,9 +195,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 ## 3. What follows
 
 Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling. Where an F adds a
-premise of Claude's (F1's even turn in s/γ, F3's stage linear in θ, F5's K taken the same across reads; F2's K given and
-places of equal share) it says so, and what rests on it is conditional on it (open, §4); F4's and F5's comparisons with
-the page are checks against its code, not derivations.
+premise of Claude's (F1's even turn in s/γ, and in r/m on the line from home, F2; F3's stage linear in θ, F5's K taken
+the same across reads; F2's K given and places of equal share) it says so, and what rests on it is conditional on it
+(open, §4); F4's and F5's comparisons with the page are checks against its code, not derivations.
 
 - **F1. The Cauchy** (S11, D5, D6, D14). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the
   even turn of S11; uniform in a would give another law, and uniform in s on s ≥ 0 none, since it cannot be normalized.
@@ -238,13 +240,14 @@ the page are checks against its code, not derivations.
   the K/2 farthest, not D6's median (an edge between two places for even K), which on the line from home out (T114) is
   at m, away from home (on the stage, whose places F3 centres on the turns kπ/K, |x| = 1 is a place's centre when K is a
   multiple of 4); and s = 0 is the stage's seam (F3). On D6's line from home (Claude's mathematics, under F2's premise
-  of places of equal share and F1's even turn, here in r/m, r the distance from home and m the picked point): the
-  places' edges are m·tan(πj/2K), half the places between home and m for even K (for odd K, m falls inside the middle
-  place); the density, (2K/π)·m/(m² + r²), is largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m)
-  places, more as m shrinks, T111's closer point. Taken as F2's s, home at s = 0, where F3 puts the stage's seam and the
-  relation space has an end, this would fix the reader's place in it against T59, T61 and T89 (Claude's identification,
-  not T111's or T112's); as the read's own coordinate r ≥ 0, with no link to s, there is no such clash. T114 sets aside
-  any second side: the K places are this one line, on which T106's halves lie (reading of T114).
+  of places of equal share and a premise of Claude's own, F1's even turn carried over to r/m, which T111's "the cautchy
+  takes care of the rest" does not fix, r the distance from home and m the picked point): the places' edges are
+  m·tan(πj/2K), half the places between home and m for even K (for odd K, m falls inside the middle place); the density,
+  (2K/π)·m/(m² + r²), is largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more as m
+  shrinks, T111's closer point. Taken as F2's s, home at s = 0, where F3 puts the stage's seam and the relation space
+  has an end, this would fix the reader's place in it against T59, T61 and T89 (Claude's identification, not T111's or
+  T112's); as the read's own coordinate r ≥ 0, with no link to s, there is no such clash. T114 sets aside any second
+  side: the K places are this one line, on which T106's halves lie (reading of T114).
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -391,7 +394,8 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
 - Who sets the median: the write sets it (T39), the embedded read defines it (T109) and picks a point away from home to
   define it (T111); D5 and S5 keep the read and the write apart, and T92 approved the reader (not the read) setting it
   by its write. How the read's defining and picking stand to the write's setting is open.
-- Claude's premises in §3: F1's even turn in s/γ, on which the thumb-γ law, F2 and F3's match to F2 rest; F3's stage
+- Claude's premises in §3: F1's even turn in s/γ, on which the thumb-γ law, F2 and F3's match to F2 rest; the same even
+  turn carried over to r/m on D6's line from home, on which F2's edges m·tan(πj/2K) and density there rest; F3's stage
   linear in θ; F5's K taken the same across reads. None is in Tom's words.
 - T108's "logarithmic": past the median the edges' curve is near a fixed multiple per place only near the median, as it
   is before the median too (F2), and toward the horizon rises faster, as 1 over the places left (F2); whether Tom's word
@@ -407,11 +411,14 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   point away from home agrees; reading: T111's "yes" answered whether the median is at home, its words "away from home"
   taken as the answer). Still open: whether the line is the note's s or the read's own coordinate (F2). Also open: what
   T108's "other way around" turns round.
-- How the toolbar stands to T114. D10, F3, F4 and F5 describe the toolbar's stage, laid on both sides of the focus, its
-  median inside the focus button (F3); T111 and T114 lay the read on one line from home to the horizon, its median away
-  from home. Whether each side of the toolbar, from the focus out to the horizon, is a read of its own, or the toolbar
-  is other than the read, is asked of Tom; until then F3–F5 and the even-K split above describe the toolbar, not T114's
-  read. Likewise what distortion T113's tolerance bounds for the read, whose places touch end to end (S8, F4).
+- How the toolbar stands to T114. D10, S10, F3, F4, F5 and F6 describe the toolbar, laid on both sides of the focus, its
+  median inside the focus button (F3), its two ends meeting at the seam (F6); T111 and T114 lay the read on one line
+  from home to the horizon, its median away from home. Answered by T115: each side is not a read of its own; the toolbar
+  is the continuous K slots; K slots are the interlock between the continuous and the discrete; the wrap around is the
+  discrete meeting the continuous (reading: F3–F6 describe the K slots, not a two-sided read, so the focus button's
+  median does not stand against T111 and T114). Open: whether the toolbar's focus is the read's home, asked of Tom; and
+  what distortion T113's tolerance bounds (reading: the K slots', F4's gaps being theirs; on F2's line from home the
+  read's places touch end to end, and their swelling, 1 + (r/m)², does not change with K).
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
@@ -695,3 +702,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
   by "collapses the fish eye distortion to b below", did you mean "to be below" a set limit?)
 - **T114.** "what two sides, is just home to the horizon" (To Claude's question: does each side of home get its own K
   places, or are there K in all on one line?)
+- **T115.** "no , that is the continuous k slots.  k slots are the interlock between the continuous and the discrete.
+  the wrap around is the discrete meeting the continuous" (To Claude's question: is each side of the toolbar, from the
+  focus out to the horizon, a read of its own?)
