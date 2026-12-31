@@ -54,9 +54,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D14. The relation space's median.** Different from the embedded reader's (T99). (Reading, T100, approved in T101 as
   "at a = b": a median can be defined only about what has a known start, end and size; the relation space's ends are s =
   0 and s = ∞ (S11's "the ends"), which the exchange s → 1/s swaps, and its one fixed point, s = 1, where a = b, is the
-  middle between them, with no weight laid on the space (S11: the pair, the ends and the exchange need no premise); in s
-  the range has no finite size, so in what sense it has the size T100 asks is open, §4; known from outside, not to the
-  embedded read, T87, T89, T93; who knows it is open, §4.)
+  middle between them in this sense: it is the median of every weight the exchange leaves unchanged, whatever that
+  weight (S11: the pair, the ends and the exchange need no premise); a median of the range itself, with no weight, is
+  not defined in s; in s the range has no finite size, so in what sense it has the size T100 asks is open, §4; known
+  from outside, not to the embedded read, T87, T89, T93; who knows it is open, §4.)
 
 ## 2. What holds
 
@@ -78,8 +79,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   half after (T52). Tom does not think a = b is preferred: the embedded reader has no idea where it is located in the
   relation space (T59, T87). The write sets the median, and so defines the near field and the far field for the read
   (T39). The embedded read has no idea where a = b is: it sits on the relation space, but has no idea where (T87). a = b
-  is very important, just not to the embedded read. The read is all about its capacity; its median is for K: it splits K
-  (T93).
+  is very important, just not to the embedded read (T93). The read is all about its capacity; its median is for K: it
+  splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
   "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
   distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
@@ -279,6 +280,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - What the unembedded is (D4, S5's "only counts", T70), given S12's every discrete thing embedded (T49): a tension,
   Claude's reading, not a contradiction; and with it, who knows the relation space's start, end and size, which D14
   needs (T100), if not the embedded read.
+- What the reader's start and end are (D6, T100): its first and last place, 1 to K, or, as F2 and F3 lay the places from
+  s = 0 to ∞, the relation space's own ends, which D6 and D14 say the embedded read does not know (T87, T89). And, over
+  its own K, the reader's median is always the middle place: what is small or large when the reader chooses a median
+  (S13, T90) is then seen only as γ, which D6 says the read cannot make.
 - Whether the relation space has a size in T100's sense: in s its range, 0 to ∞, has no finite size; D14 takes s = 1
   from the ends and the exchange alone.
 - How D7's near field of fixed size (T76) stands to D13's "proportional near field" (T50).

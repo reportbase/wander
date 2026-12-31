@@ -44,12 +44,12 @@ given (a premise), and the places can be laid only once the median is chosen, gi
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here) (for even K, whether
 this is the places' split or the stage's is open, §8). Tom does not think the median is forced; it is needed for K, and
-a median is absolutely required somehow. This median is the embedded reader's, not the relation space's: the two are
-different. A median can only be defined about something you know about, its start, its end, its size (reading: the
-reader knows its own read, its K from start to end, and not the relation space's start, end or size). The reader's
-median is relative to the location of the discrete thing, not to the relation space, and is created by the choice of a
-thumb: the thumb and the median are the same idea. (Reading: so the thing need not know where it is to place it.) Which
-median Tom's early "needed for K" meant is open (§8); it is read here as the reader's. [S7, S13, S16, D6, D14, §4]
+a median is absolutely required somehow (reading: this median taken as the reader's; which Tom meant is open, §8). The
+embedded reader's median and the relation space's are different. A median can only be defined about something you know
+about, its start, its end, its size (reading: the reader knows its own read, its K from start to end, and not the
+relation space's start, end or size). The reader's median is relative to the location of the discrete thing, not to the
+relation space, and is created by the choice of a thumb: the thumb and the median are the same idea. (Reading: so the
+thing need not know where it is to place it.) [S7, S16, D6, D14, §4]
 
 **The relation space's median.** It is a different median (reading, which Tom approved as "at a = b": the relation
 space's own ends, the two extremes of the ratio, are swapped by the exchange that turns the ratio over (the pair, the
@@ -90,17 +90,18 @@ numerically, the page's run of boxes where §5 reports it, and the gaps by `runs
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
-falls where the relation space's median is but is not it, since it comes from the even turn, a premise (§2). With the
-thumb γ (notation: the way (1, γ), in the paper's coordinates, not the read's), the law rests on a premise, Claude's, an
-even turn in s/γ, together with the read being Cauchy and its median at the thumb; the read being Cauchy and its median
-at the thumb alone do not fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the
-places below rest on the premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the
-reader's median falls in the paper's coordinates, a description from outside that the read cannot make; so choosing the
-thumb places the reader's median there (that the thumb and the median are one idea is taken as given from D6; that the
-law's median is at s = γ follows under the premise). The stage below rests on the even turn (reading: at thumb 1).
-Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b
-takes thumb γ to 1/γ, and fixes the law's median only at γ = 1, where it falls on the relation space's. Here s and γ are
-the paper's coordinates on the relation space, not anything the read knows. [F1, D5, D6, S6, D14]
+falls where the relation space's median is but is not it, since it comes from the even turn, a premise (§1). Without
+that premise, s = 1 is the median of every weight the exchange leaves unchanged. With the thumb γ (notation: the way (1,
+γ), in the paper's coordinates, not the read's), the law rests on a premise, Claude's, an even turn in s/γ, together
+with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone do not
+fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
+premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median falls in the
+paper's coordinates, a description from outside that the read cannot make; so choosing the thumb places the reader's
+median there (that the thumb and the median are one idea is taken as given from D6; that the law's median is at s = γ
+follows under the premise). The stage below rests on the even turn (reading: at thumb 1). Uniform in a would give
+another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and
+fixes the law's median only at γ = 1, where it falls on the relation space's. Here s and γ are the paper's coordinates
+on the relation space, not anything the read knows. [F1, D5, D6, S6, D14]
 
 **The places.** Given K and the median, K places holding equal shares (a premise; the stage below lays such places) have
 edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen. This is K split at its median
@@ -131,18 +132,19 @@ focus button and not on an edge. [F3, F4, F5, D10, D12]
 ## 4. The write: the error dial and the toolbar's gaps
 
 **Two dials.** The median is the write's first dial (reading, from Tom's "the other dial" for the error dial, and the
-median in the write's "toolkit", Tom's word) and the error dial its second: how much distortion the write allows
-(Claude's wording). The toolbar works fine with distortions; it is just not uniform. On a toolbar of square buttons the
-distortion would be the total space between the buttons. For the toolbar how much to allow is an aesthetic question; for
-other relation spaces it may be functional. Where K is not laid seamlessly over the read's horizon (undefined, §8), the
-write has gaps (Claude's joining of Tom's condition, K not laid seamlessly over the read's horizon, to his words that
-the write just has gaps), and maybe the write will write nonsense. Which way of laying cells to take (Tom: there are
-various options to create cells or seamless tiles) is "the dials question" (T65's words; reading: the write takes it;
-one dial or both, from the page's two dials), unique to each relation space and embedded read; how distortion affects
-the embedded read and write is unique to each. The fisheye distortion factors in somehow; on the toolbar, at about 30
-buttons it is not noticeable (Tom, T36; an observation of that relation space and that toolbar, T53); the demo could be
-used to derive K (reading: the demo is `fisheye-dial.html`, its toolbar). Reading: the 30 is of the toolbar Tom speaks
-of, not of that page; what that page leaves at K = 30 is in the next paragraph. [D9, S8, F4]
+median in the write's "toolkit", Tom's word, read as the reader's median, §8) and the error dial its second: how much
+distortion the write allows (Claude's wording). The toolbar works fine with distortions; it is just not uniform. On a
+toolbar of square buttons the distortion would be the total space between the buttons. For the toolbar how much to allow
+is an aesthetic question; for other relation spaces it may be functional. Where K is not laid seamlessly over the read's
+horizon (undefined, §8), the write has gaps (Claude's joining of Tom's condition, K not laid seamlessly over the read's
+horizon, to his words that the write just has gaps), and maybe the write will write nonsense. Which way of laying cells
+to take (Tom: there are various options to create cells or seamless tiles) is "the dials question" (T65's words;
+reading: the write takes it; one dial or both, from the page's two dials), unique to each relation space and embedded
+read; how distortion affects the embedded read and write is unique to each. The fisheye distortion factors in somehow;
+on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an observation of that relation space and that
+toolbar, T53); the demo could be used to derive K (reading: the demo is `fisheye-dial.html`, its toolbar). Reading: the
+30 is of the toolbar Tom speaks of, not of that page; what that page leaves at K = 30 is in the next paragraph. [D9, S8,
+F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
@@ -231,9 +233,10 @@ even turn and takes weights with a density to weights with a density (with h(θ)
 uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is the one
 weight named above. With the exchange the density is not needed (Claude's derivation, checked by hand): a weight
 unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being
-unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval of 2^−n of the half turn to
-two of half its length a quarter turn apart, which that shift exchanges, so each holds half its weight: every such
-interval holds its share, and the weight is the even turn, with or without a density. [S11, F7]
+unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the
+half turn (mod π) to two of the grid one level down, of half its length, a quarter turn apart, which that shift
+exchanges, so each holds half its weight: every such interval holds its share, and the weight is the even turn, with or
+without a density. [S11, F7]
 
 ## 7. Embedding and members
 
@@ -273,6 +276,9 @@ Open, as the note lists them [§4]:
   paper's coordinates: counted from s = 0 a smaller median puts more places within r; about the median, in a band in
   proportion to it it does not, in a band of fixed size it does; the read knows only where it stands, and Tom's words
   weigh against a fixed place in the relation space.
+- What the reader's start and end are: its first and last place, 1 to K, or, as the places are laid from s = 0 to ∞, the
+  relation space's own ends, which the read does not know. And, over its own K, the reader's median is always the middle
+  place: what is small or large when the reader chooses a median is then seen only as γ, which the read cannot make.
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
   the relation space's is at a = b, which the read does not know. Also open: which of the two Tom's early "the median is
