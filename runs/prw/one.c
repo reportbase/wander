@@ -54,7 +54,7 @@ static uint64_t*hk;static double*hw;static long pieces;
 static void give(H*h,double w){uint64_t x=1469598103934665603ULL;int g=0;for(int i=0;i<N5&&g<NG;i++){x=(x^(uint64_t)(h->p[i]+5000))*1099511628211ULL;x^=x>>29;if(i+1==G[g]){uint64_t y=(x+g*0x9E3779B97F4A7C15ULL)|1;y=(y&~127ULL)|(g<<1)|1;uint64_t q=(y*0x9E3779B97F4A7C15ULL)>>40;while(hk[q]&&hk[q]!=y)q=(q+1)&(HS-1);hk[q]=y;hw[q]+=w;g++;}}}
 static void rec(double x0,H*a,double x1,H*b){if(!memcmp(a,b,sizeof(H))||x1-x0<2e-13){give(a,(x1-x0)/2);give(b,(x1-x0)/2);pieces++;return;}
  double x=(x0+x1)/2;H*c=calloc(1,sizeof(H));hist(x,c);rec(x0,a,x,c);rec(x,c,x1,b);free(c);}
-static void p5(int k,int beside,int lines){double D=Dk(k);N5=beside?9:(int)(100/D);if(N5>NM)N5=NM;NG=0;int gs[]={1,2,3,4,5,6,7,8,9,10,20,21,40,41,80,81,160,161,320,321,640,641,1000,1001};
+static void p5(int k,int beside,int lines){double D=Dk(k);N5=beside?9:(int)(100/D);if(N5>NM)N5=NM;if(getenv("CONT"))N5=atoi(getenv("CONT"));NG=0;int gs[]={1,2,3,4,5,6,7,8,9,10,20,21,40,41,80,81,160,161,320,321,640,641,1000,1001};
  for(int i=0;i<24;i++)if(gs[i]<=N5)G[NG++]=gs[i];if(G[NG-1]!=N5&&!beside){G[NG++]=N5-1;G[NG++]=N5;}
  double Hs[64]={0},Cs[64]={0};hk=malloc(8L*HS);hw=malloc(8L*HS);pieces=0;
  for(int l=0;l<lines;l++){memset(hk,0,8L*HS);memset(hw,0,8L*HS);L0=fresh();if(beside)K=0;H*a=calloc(1,sizeof(H)),*b=calloc(1,sizeof(H));double x0=-.999999;hist(x0,a);

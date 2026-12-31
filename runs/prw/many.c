@@ -24,6 +24,8 @@ int main(int n,char**z){char m=z[1][0];K=atoi(z[2]);int M=atoi(z[3]);if(K)tab();
  if(m=='a'){ // P6, P7
   double A=0,B=0,F=0,F2=0;long c=0;double lo=0,e0=0,e1=0;for(int r=0;r<M;r++){S=1000+r;start();e0=0;for(int i=0;i<N;i++)e0+=u[i]*u[i]+v[i]*v[i];double f=0;for(int t=0;t<2000;t++){hit();A+=kept;B+=came;lo+=lg;c++;}for(int t=0;t<2000;t++){hit();f+=four()/2000;}F+=f;F2+=f*f;e1=0;for(int i=0;i<N;i++)e1+=u[i]*u[i]+v[i]*v[i];}
   double mu=F/M,sd=sqrt(F2/M-mu*mu);printf("K %d tables %d: mean a kept over 2/3 %.4f, came in %.4f, closing %.4f; speeds' fourth moment %.4f, spread between tables %.4f; energy kept to %.1e\n",K,M,A/c*1.5,B/c*1.5,lo/c,mu,sd,fabs(e1/e0-1));}
+ if(m=='s'){ // P6 looked at longer: from 500 to 2,500 contacts a ball
+  double F=0,F2=0;for(int r=0;r<M;r++){S=9000+r;start();for(int t=0;t<10000;t++)hit();double f=0;for(int t=0;t<40000;t++){hit();f+=four()/40000;}F+=f;F2+=f*f;}F/=M;printf("later K %d tables %d fourth moment %.4f (+- %.4f); on paper for forty balls 1.9500\n",K,M,F,sqrt((F2/M-F*F)/(M-1)));}
  if(m=='l'){ // P8: 10,000 contacts a ball
   for(int r=0;r<M;r++){S=5000+r;start();double q=0;long c=0;printf("K %d table %d closing a contact:",K,r);for(long t=1;t<=200000;t++){hit();q+=lg;c++;if(t==2000||t==20000||t==100000||t==200000){printf(" to %ld %.4f",t/20,q/c);q=0;c=0;}}printf("; fourth moment at the end %.3f\n",four());}}
 }

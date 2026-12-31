@@ -1,0 +1,157 @@
+places 60 P1 K 1 2 paths of 200 contacts and back: farthest from the start 9.07e-46 ; same places kept backwards 2 of 2
+places 60 P1 K 2 2 paths of 200 contacts and back: farthest from the start 7.76 ; same places kept backwards 1 of 2
+places 60 P1 K 4 2 paths of 200 contacts and back: farthest from the start 1.94e-57 ; same places kept backwards 2 of 2
+places 60 P1 K 8 2 paths of 200 contacts and back: farthest from the start 2.28e-56 ; same places kept backwards 2 of 2
+places 60 P1 K 16 2 paths of 200 contacts and back: farthest from the start 1.79e-59 ; same places kept backwards 2 of 2
+places 60 P1 K 32 2 paths of 200 contacts and back: farthest from the start 4.33e-59 ; same places kept backwards 2 of 2
+places 400 P1 K 1 2 paths of 200 contacts and back: farthest from the start 1.61e-384 ; same places kept backwards 2 of 2
+places 400 P1 K 2 2 paths of 200 contacts and back: farthest from the start 1.05e-328 ; same places kept backwards 2 of 2
+places 400 P1 K 4 2 paths of 200 contacts and back: farthest from the start 4.8e-397 ; same places kept backwards 2 of 2
+places 400 P1 K 8 2 paths of 200 contacts and back: farthest from the start 3.86e-397 ; same places kept backwards 2 of 2
+places 400 P1 K 16 2 paths of 200 contacts and back: farthest from the start 7.82e-397 ; same places kept backwards 2 of 2
+places 400 P1 K 32 2 paths of 200 contacts and back: farthest from the start 2.84e-399 ; same places kept backwards 2 of 2
+P2 ordinary growth a contact 1.1044, ln2 over it 0.6276
+P2 K 2 parted at contact 3.321 (+- 0.019)
+P2 K 4 parted at contact 3.852 (+- 0.021)
+P2 K 8 parted at contact 4.500 (+- 0.024)
+P2 K 16 parted at contact 5.075 (+- 0.025)
+P2 K 32 parted at contact 5.626 (+- 0.027)
+P2 K 64 parted at contact 6.299 (+- 0.027)
+P2 K 128 parted at contact 6.972 (+- 0.028)
+P2 K 256 parted at contact 7.513 (+- 0.028)
+P2 K 512 parted at contact 8.178 (+- 0.029)
+P2 K 1024 parted at contact 8.778 (+- 0.030)
+P3 K 2 first 4 contacts: -0.2796 a contact, first alone -0.2936, D 0.2834, ratio 0.987
+P3 K 4 first 11 contacts: -0.0799 a contact, first alone -0.0854, D 0.0916, ratio 0.871
+P3 K 8 first 36 contacts: -0.0263 a contact, first alone -0.0265, D 0.0276, ratio 0.953
+P3 K 16 first 125 contacts: -0.0074 a contact, first alone -0.0072, D 0.0080, ratio 0.923
+P3 K 32 first 438 contacts: -0.0021 a contact, first alone -0.0056, D 0.0023, ratio 0.903
+P3 pairs K 0 contacts 4 pairs 200 gap's log a contact 0.7485 (D 0.2834)
+P3 pairs K 2 contacts 4 pairs 300 gap's log a contact -0.2838 (D 0.2834)
+P3 pairs K 4 contacts 11 pairs 300 gap's log a contact -0.0906 (D 0.0916)
+P3 pairs K 8 contacts 36 pairs 300 gap's log a contact -0.0304 (D 0.0276)
+P4 K 0 after 352 contacts: 0 of 400 on a closed path, 0 of them back in place; period mean 0.0 most 0; closing a contact there 0.0000; mean a over 2/3 there 0.0000
+P4 K 2 after 352 contacts: 247 of 400 on a closed path, 23 of them back in place; period mean 23.0 most 224; closing a contact there -0.7143; mean a over 2/3 there 0.7938
+P4 K 4 after 1091 contacts: 327 of 400 on a closed path, 144 of them back in place; period mean 218.9 most 2268; closing a contact there -0.1005; mean a over 2/3 there 0.9927
+P4 K 8 after 3625 contacts: 377 of 400 on a closed path, 136 of them back in place; period mean 661.0 most 15312; closing a contact there -0.0451; mean a over 2/3 there 0.9821
+later K 2: of 60, never closed 0 (largest closing a contact among them 0.000000), closed only with a round over 20000 1, closed with no closing left 0
+later K 4: of 60, never closed 0 (largest closing a contact among them 0.000000), closed only with a round over 20000 0, closed with no closing left 0
+share K 0 contacts 1 to 10: mean a over 2/3 1.0044, closing 0.0000
+share K 0 contacts 10 to 100: mean a over 2/3 0.9971, closing 0.0000
+share K 0 contacts 100 to 1000: mean a over 2/3 0.9987, closing 0.0000
+share K 0 contacts 1000 to 10000: mean a over 2/3 1.0000, closing 0.0000
+share K 0 contacts 10000 to 100000: mean a over 2/3 1.0003, closing 0.0000
+share K 2 contacts 1 to 10: mean a over 2/3 0.9531, closing -0.2292
+share K 2 contacts 10 to 100: mean a over 2/3 0.8295, closing -0.3751
+share K 2 contacts 100 to 1000: mean a over 2/3 0.8083, closing -0.4076
+share K 2 contacts 1000 to 10000: mean a over 2/3 0.8069, closing -0.4083
+share K 2 contacts 10000 to 100000: mean a over 2/3 0.8091, closing -0.3912
+share K 4 contacts 1 to 10: mean a over 2/3 0.9920, closing -0.0816
+share K 4 contacts 10 to 100: mean a over 2/3 1.0109, closing -0.0648
+share K 4 contacts 100 to 1000: mean a over 2/3 1.0037, closing -0.0789
+share K 4 contacts 1000 to 10000: mean a over 2/3 0.9896, closing -0.0910
+share K 4 contacts 10000 to 100000: mean a over 2/3 1.0054, closing -0.0835
+share K 8 contacts 1 to 10: mean a over 2/3 0.9962, closing -0.0287
+share K 8 contacts 10 to 100: mean a over 2/3 1.0008, closing -0.0250
+share K 8 contacts 100 to 1000: mean a over 2/3 0.9945, closing -0.0314
+share K 8 contacts 1000 to 10000: mean a over 2/3 0.9844, closing -0.0470
+share K 8 contacts 10000 to 100000: mean a over 2/3 0.9797, closing -0.0402
+P5 K 2 going on from the kept place, 4 lines, 45107 pieces
+  n 1 records 4 bits 1.872
+  n 2 records 9 bits 2.712  this contact 0.84001, records times 2.1875
+  n 3 records 13 bits 3.292  this contact 0.57942, records times 1.4857
+  n 4 records 18 bits 3.539  this contact 0.24744, records times 1.3846
+  n 5 records 23 bits 3.828  this contact 0.28885, records times 1.2778
+  n 6 records 27 bits 3.957  this contact 0.12884, records times 1.1848
+  n 7 records 31 bits 4.104  this contact 0.14717, records times 1.1284
+  n 8 records 35 bits 4.205  this contact 0.10061, records times 1.1382
+  n 9 records 38 bits 4.228  this contact 0.02311, records times 1.0714
+  n 10 records 41 bits 4.344  this contact 0.11651, records times 1.1000
+  n 20 records 80 bits 4.650
+  n 21 records 84 bits 4.659  this contact 0.00833, records times 1.0435
+  n 40 records 132 bits 4.689
+  n 41 records 134 bits 4.690  this contact 0.00076, records times 1.0132
+  n 80 records 194 bits 4.825
+  n 81 records 196 bits 4.836  this contact 0.01106, records times 1.0129
+  n 160 records 314 bits 4.975
+  n 161 records 314 bits 4.982  this contact 0.00706, records times 1.0024
+  n 320 records 399 bits 5.201
+  n 321 records 399 bits 5.201  this contact 0.00027, records times 1.0006
+  n 351 records 409 bits 5.206
+  n 352 records 410 bits 5.206  this contact 0.00000, records times 1.0006
+P5 K 2 record kept beside the ordinary table, 2 lines, 12428637 pieces
+  n 1 records 4 bits 1.872
+  n 2 records 16 bits 3.707  this contact 1.83505, records times 4.0000
+  n 3 records 61 bits 5.458  this contact 1.75036, records times 3.8125
+  n 4 records 224 bits 7.101  this contact 1.64278, records times 3.6721
+  n 5 records 796 bits 8.664  this contact 1.56336, records times 3.5513
+  n 6 records 2751 bits 10.215  this contact 1.55119, records times 3.4582
+  n 7 records 9499 bits 11.765  this contact 1.54998, records times 3.4529
+  n 8 records 32713 bits 13.312  this contact 1.54687, records times 3.4438
+  n 9 records 112587 bits 14.856  this contact 1.54403, records times 3.4417
+P5 K 4 record kept beside the ordinary table, 2 lines, 21349451 pieces
+  n 1 records 8 bits 2.818
+  n 2 records 46 bits 4.982  this contact 2.16379, records times 5.6875
+  n 3 records 194 bits 6.944  this contact 1.96164, records times 4.2747
+  n 4 records 733 bits 8.598  this contact 1.65431, records times 3.7686
+  n 5 records 2666 bits 10.215  this contact 1.61676, records times 3.6364
+  n 6 records 9631 bits 11.824  this contact 1.60916, records times 3.6132
+  n 7 records 34691 bits 13.420  this contact 1.59592, records times 3.6020
+  n 8 records 124905 bits 15.015  this contact 1.59566, records times 3.6005
+  n 9 records 449766 bits 16.608  this contact 1.59272, records times 3.6009
+P5 K 8 record kept beside the ordinary table, 2 lines, 39856738 pieces
+  n 1 records 16 bits 3.800
+  n 2 records 99 bits 6.171  this contact 2.37163, records times 6.1875
+  n 3 records 403 bits 7.953  this contact 1.78181, records times 4.0707
+  n 4 records 1486 bits 9.616  this contact 1.66328, records times 3.6861
+  n 5 records 5352 bits 11.229  this contact 1.61302, records times 3.6028
+  n 6 records 19274 bits 12.828  this contact 1.59854, records times 3.6012
+  n 7 records 69413 bits 14.423  this contact 1.59529, records times 3.6015
+  n 8 records 250120 bits 16.018  this contact 1.59492, records times 3.6034
+  n 9 records 901524 bits 17.613  this contact 1.59448, records times 3.6044
+P5 K 4 going on from the kept place, 1 lines, 139802 pieces
+  n 1 records 8 bits 2.818
+  n 2 records 17 bits 3.742  this contact 0.92346, records times 2.1250
+  n 3 records 22 bits 3.978  this contact 0.23595, records times 1.2941
+  n 4 records 32 bits 4.490  this contact 0.51216, records times 1.4545
+  n 5 records 44 bits 5.003  this contact 0.51334, records times 1.3750
+  n 6 records 50 bits 5.132  this contact 0.12928, records times 1.1364
+  n 7 records 57 bits 5.213  this contact 0.08079, records times 1.1400
+  n 8 records 70 bits 5.414  this contact 0.20049, records times 1.2281
+  n 9 records 82 bits 5.551  this contact 0.13753, records times 1.1714
+  n 10 records 91 bits 5.639  this contact 0.08831, records times 1.1098
+  n 20 records 192 bits 6.304
+  n 21 records 207 bits 6.416  this contact 0.11199, records times 1.0781
+  n 40 records 362 bits 6.989
+  n 41 records 370 bits 7.040  this contact 0.05130, records times 1.0221
+  n 80 records 652 bits 7.666
+  n 81 records 662 bits 7.695  this contact 0.02991, records times 1.0153
+  n 160 records 1285 bits 8.204
+  n 161 records 1293 bits 8.205  this contact 0.00124, records times 1.0062
+  n 320 records 2499 bits 8.550
+  n 321 records 2506 bits 8.553  this contact 0.00259, records times 1.0028
+  n 640 records 4440 bits 8.887
+  n 641 records 4443 bits 8.889  this contact 0.00135, records times 1.0007
+  n 1000 records 5734 bits 9.119
+  n 1001 records 5736 bits 9.119  this contact 0.00000, records times 1.0003
+  n 1090 records 6005 bits 9.156
+  n 1091 records 6006 bits 9.156  this contact 0.00000, records times 1.0002
+P5 K 8 going on from the kept place, 1 lines, 84678 pieces
+  n 1 records 16 bits 3.800
+  n 2 records 35 bits 4.624  this contact 0.82449, records times 2.1875
+  n 3 records 53 bits 5.119  this contact 0.49493, records times 1.5143
+  n 4 records 68 bits 5.495  this contact 0.37577, records times 1.2830
+  n 5 records 88 bits 5.897  this contact 0.40245, records times 1.2941
+  n 6 records 99 bits 6.024  this contact 0.12717, records times 1.1250
+  n 7 records 112 bits 6.175  this contact 0.15064, records times 1.1313
+  n 8 records 129 bits 6.327  this contact 0.15162, records times 1.1518
+  n 9 records 146 bits 6.481  this contact 0.15430, records times 1.1318
+  n 10 records 169 bits 6.595  this contact 0.11433, records times 1.1575
+  n 20 records 349 bits 7.587
+  n 21 records 360 bits 7.604  this contact 0.01700, records times 1.0315
+  n 40 records 704 bits 8.387
+  n 41 records 725 bits 8.418  this contact 0.03092, records times 1.0298
+  n 80 records 1401 bits 9.107
+  n 81 records 1413 bits 9.114  this contact 0.00733, records times 1.0086
+  n 160 records 2811 bits 9.741
+  n 161 records 2832 bits 9.745  this contact 0.00385, records times 1.0075
