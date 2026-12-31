@@ -49,13 +49,14 @@ replace the earlier "with a median, k follows naturally"). Tom: K capacity is la
 not defined, §8; home is given only as below); a K that collapses the fish eye distortion "to b below" is selected; the
 median is also set, which changes how much paint falls in each bucket. Asked whether "b below" meant "be below", Tom:
 "yes, the k slots most be laid in such a way that distortion is below the tolerance" (reading: the tolerance as the
-error dial; the gap of §4 is that of the toolbar's flat buttons, while the read's own places touch end to end, so what
-distortion it bounds for the read is open, §8; Tom: "that is the continuous k slots", reading: "that" taken as the
-toolbar; with the read's places being the toolbar's slots, whether those places have the gaps of §4, or touch end to
-end, is open, §8). Tom: distortion means the discrete and continuous have a gap; a gap means that the discrete is not
-continuously drawn; asked whether a K is selected so that the total gap between the flat buttons and the curve stays
-below the tolerance, "yes" (reading: the gap of §4 is that gap). (Reading, under the premises of §3: moving the median
-moves every edge, so each place covers another stretch of the paint.) [D8, S8, F2, D6, S7]
+error dial; the gap of §4 is that of the toolbar's flat buttons, while the stage's places, even in angle, touch end to
+end, so what distortion it bounds for the read is answered in part, below; Tom: "that is the continuous k slots",
+reading: "that" taken as the toolbar; with the read's places being the toolbar's slots, whether those places have the
+gaps of §4, or touch end to end, is open, §8). Tom: distortion means the discrete and continuous have a gap; a gap means
+that the discrete is not continuously drawn; asked whether a K is selected so that the total gap between the flat
+buttons and the curve stays below the tolerance, "yes" (reading: the gap of §4 is that gap). (Reading, under the
+premises of §3: moving the median moves every edge, so each place covers another stretch of the paint.) [D8, S8, F2, D6,
+S7]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here; for even K, whether
@@ -76,16 +77,19 @@ from home is s is open, §8). The read simply picks a point away from home to de
 tangent and takes care of the rest; a closer picked point means more of the K capacity is closer to home (Tom, whose
 words open "yes, I see the problem", answering Claude's question: is the median at home, the focus button, with half the
 boxes on each side of it?; that his words "away from home" are the answer, and not his "yes", is a reading, §8's layout
-item). Home is where your finger is, at the start of the pan (Tom; reading: on `fisheye-dial.html`, the point pressed
-when the drag begins, which need not be the bar's focus; reading: his "no" corrected Claude's reading that home moves
-with the finger, not the wrap; a thin reading, since the question it answered asked about the wrap, his next answer said
-neither yes nor no, and his word keeping the wrap answered another question). The finger is the embedded reader: it has
-no ideas about the array of buttons or the relation space; all it has to do is lay down K slots (Tom). Laying the slots
-and setting the median are different: first lay the discrete and reused slots in such a way that they seem to be
-continuous; second set the median, forcing the paint closer or farther away from the embedded vantage (Tom; "it" read as
-"or"). There are no two sides: it is just home to the horizon (Tom), so the K places lie in all on one line from home to
-the horizon (reading). By count the median is the middle of the places 1 to K, by place the picked point m (reading: m
-defines the median, Tom's "to define"; the two agree under §3's premise of places of equal share). How the Cauchy lays
+item). Home is where your finger is, at the start of the pan (Tom's words, quoted as his vocabulary, as are "finger",
+"gift of geometry" and "paint" below; reading: on `fisheye-dial.html`, the point pressed when the drag begins, which
+need not be the bar's focus; reading: his "no" corrected Claude's reading that home moves with the finger, not the wrap;
+a thin reading, since the question it answered asked about the wrap, his next answer said neither yes nor no, and his
+word keeping the wrap answered another question). The finger is the embedded reader: it has no ideas about the array of
+buttons or the relation space; all it has to do is lay down K slots (Tom). Laying the slots and setting the median are
+different: first lay the discrete and reused slots in such a way that they seem to be continuous; second set the median,
+forcing the paint closer or farther away from the embedded vantage (Tom; reading: "it" as "or"). This is what must be
+done conceptually or geometrically; the precise details are probably very different between different relation spaces
+(Tom); the toolbar on `fisheye-dial.html` is one such case, with its own details (Tom's "yes"). There are no two sides:
+it is just home to the horizon (Tom), so the K places lie in all on one line from home to the horizon (reading). By
+count the median is the middle of the places 1 to K, by place the picked point m (reading: m defines the median, Tom's
+"to define"; the two agree under §3's premises of places of equal share and of an even turn in r/m). How the Cauchy lays
 the places from m is in §3. (Tom's approved reading: the reader chooses its median and sets it by its own write. How
 this stands to the read defining and picking it is open, §8.) [S7, D6, F2, §4]
 
@@ -112,7 +116,7 @@ it; it knows where it stands.) [S7, S16, D6, D14, §4]
 from outside; not known to the embedded read, from Tom's words that it has no idea where a = b is): the relation space's
 own ends, the two extremes of the ratio, are swapped by the exchange that turns the ratio over (the pair, the ends and
 the exchange, §6), and the one way the exchange leaves fixed on the quarter turn, a, b ≥ 0, where a = b, is the middle
-between them  (in s, §3, s = 1). In what sense it is the middle is Claude's mathematics (reading: beyond what Tom
+between them (in s, §3, s = 1). In what sense it is the middle is Claude's mathematics (reading: beyond what Tom
 approved, "at a = b"): it is a median of every weight the exchange leaves unchanged, and the median if the weight has
 mass in every neighbourhood of a = b, which mass at a = b itself gives; mass at the ends is swapped by the exchange and
 leaves this as it is; a median of the range itself, with no weight, is not defined in s. Whether the relation space has
@@ -131,15 +135,15 @@ things close to it, a large median on things far from it. The K capacity sits on
 where the read is embedded (reading: Tom's "we're" as "where"), the density is at its maximum (reading: on the line from
 home out, the density is largest at home, at its start, §3), so putting most of the K capacity near where the embedded
 read is located is zooming the near field. Tom says a smaller median gives more of the read capacity to the near field
-and serves as a zoom (Tom's word, T52; his T77, after the zoom was first said, moved it to the open list; his later
-words speak to it, reading, and his picked point, reading (Claude's join of the near field to nearness to home and of a
-smaller median to a closer picked point), gives it in his own words: a closer picked point means more of the K capacity
-closer to home); whether a smaller median puts more of its places close depends on where "close" is counted from, and §3
-(the places) works this out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses the median
-and sets it by its write; Tom approved this reading. Reading: the near field is a region of fixed size about the
-discrete thing, its immediate environment, and the far field the rest; where it sits is open, §8.) How the median is
-chosen is otherwise unknown, and open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the
-near and far fields, taken for the median). [D6, D7, S7, S13, §4]
+and serves as a zoom (Tom's word, T52; open, in §8's item on the reader's median over its own K; his T77, after the zoom
+was first said, moved it to the open list; his later words speak to it, reading, and his picked point, reading (Claude's
+join of the near field to nearness to home and of a smaller median to a closer picked point), gives it in his own words:
+a closer picked point means more of the K capacity closer to home); whether a smaller median puts more of its places
+close depends on where "close" is counted from, and §3 (the places) works this out; which "close" is, is open (§8) [F2,
+§4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom approved this reading. Reading: the
+near field is a region of fixed size about the discrete thing, its immediate environment, and the far field the rest;
+where it sits is open, §8.) How the median is chosen is otherwise unknown, and open (§8; reading: Tom's "dynamic
+choice", said of how capacity is laid between the near and far fields, taken for the median). [D6, D7, S7, S13, §4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -203,7 +207,7 @@ from the focus (0, 0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03), where |x| = 1 splits 
 K/2 nearest the focus and the K/2 farthest (the points of this curve at s = √2 − 1 and √2 + 1, the edges j = K/4 and j =
 3K/4 of the places above when K is a multiple of 4, both needed for the split); it is not the reader's median (§2; an
 edge between two places for even K), which on the line from home out is at m, away from home (when K is a multiple of 4
-the same point is both an edge of the places above and the centre of one of the stage's places, which §3 centres on its
+the two points s = √2 ∓ 1 are both edges of the places above and centres of the stage's places, which §3 centres on its
 turns: the two sets of places differ); and s = 0 is the stage's seam. On the read's line from home (Claude's
 mathematics, under the premise of places of equal share and a premise of Claude's own, the even turn carried over to
 r/m, which Tom's "the Cauchy takes care of the rest" does not fix, here in r/m, r the distance from home and m the
@@ -229,9 +233,8 @@ stage's K places as drawn (reading), flat, agreeing with the places to first ord
 one fewer when the focus is whole (the seam's box is then at the quarter turn, otherwise past the window, §5). On the
 page each button is centred on its turn, so for odd K the buttons are centred on the places' medians, their middles in
 turn (flat, so not the places themselves), and for even K they stand half a place off them (with the focus whole;
-between, the page's buttons sit F − round(F) off the stage's turns, F the read's focus as §5 defines it; reading: the
-paper takes it as the quantity the note writes f where it speaks of the page), the median inside the focus button and
-not on an edge. [F3, F4, F5, D10, D12]
+between, the page's buttons sit f − round(f) off the stage's turns, f as the note writes it for the page), the median
+inside the focus button and not on an edge. [F3, F4, F5, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
@@ -300,31 +303,31 @@ their reuse is open, §8.) Written as mathematics, the buttons are ℤ/Kℤ: the
 continuously to capture the complete system. Each part of the paint is given a button, but not literally, because K is
 discrete: a button holds a stretch, not a part. [S10, F5]
 
-**Written out.** The paint is p(u, t), u along a line with no end, the unwrapped turn (not the toolbar's tangent line of
-§3 and §4), in buttons for this read's K (K buttons to the stage's half turn, π, and K taken to be the same from read to
-read, Claude's premise), and t time; p does not depend on the read's focus F (reading: the paper takes F as the quantity
-the note writes f where it speaks of the page, whose boxes sit f − round(f) behind the read's). Each read lays its K
-boxes about F: box j covers [F + j − ½, F + j + ½), at the turn jπ/K from the focus, for the K whole numbers j from −(K
-− 1)/2 to (K − 1)/2 for odd K, and from −K/2 + 1 to K/2 for even K. The boxes are one run of the line about F; for odd K
-it ends at F ± K/2, the seam (reading: the horizon, which the note leaves undefined, §8), a quarter turn of the stage
-(π/2) from the focus, and for even K the box at j = K/2 is centred on the seam. Which box is which from one read to the
-next is a labelling. What follows of the page is a report of `fisheye-dial.html`'s code, checked against it, not a
-derivation: on the page's labelling, button k lies on [m − ½, m + ½) with m = k + K·round((F − k)/K), the one of k, k ±
-K, k ± 2K … within K/2 of F (a tie, when F is k + K/2 + nK, for any K, taken by the page's labelling to the side ahead
-of F; the page's position rule takes the same tie behind, at the quarter turn, where it draws no button, so a tied box
-is not shown); for odd K, and for even K with F − round(F) ≥ 0, the page's run is the read's moved back by F − round(F)
-(the page's centres round(F) + j, the read's F + j), and for even K with F − round(F) < 0 the read's seam box, ahead of
-F, is on the page the box at the other end, behind; and as F moves past k + K/2 + nK for any whole n, m steps by K and
-button k takes a new stretch. For even K the read's seam box, at the quarter turn, has no place on the tangent bar; the
-page's box for it, moved back by F − round(F), is at that turn only when F is whole, where the page draws K − 1 boxes,
-and otherwise lies far out on the bar, past the window. If successive reads' F go along the line without bound both
-ways, each at most K from the last, every point is held in turn by the read's K boxes, by at most one at a time (on the
-page, for even K, steps of K can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the
-focus, not a mark in the play. `fisheye-dial.html` draws this; that its run of boxes is the read's moved back by F −
-round(F), with the even-K seam box as stated, was checked numerically for K = 3 to 6; and in a browser: turning the bar
-by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint. (Reading: between two
-reads the paint can change and the next F can be anywhere, so a box can sit anywhere against the paint: the two
-freedoms.) [F5, F6]
+**Written out.** The paint is p(u, t), u along a line with no end, the unwrapped turn (not the toolbar's tangent line
+of §3 and §4), in buttons for this read's K (K buttons to the stage's half turn, π, and K taken to be the same from
+read to read, Claude's premise), and t time; p does not depend on the read's focus F (the note writes f where it speaks
+of the page, whose boxes sit f − round(f) behind the read's). Each read lays its K boxes about F: box j covers [F + j −
+½, F + j + ½), at the turn jπ/K from the focus, for the K whole numbers j from −(K − 1)/2 to (K − 1)/2 for odd K, and
+from −K/2 + 1 to K/2 for even K. The boxes are one run of the line about F; for odd K it ends at F ± K/2, the seam
+(reading: the horizon, which the note leaves undefined, §8), a quarter turn of the stage (π/2) from the focus, and for
+even K the box at j = K/2 is centred on the seam. Which box is which from one read to the next is a labelling. What
+follows of the page is a report of `fisheye-dial.html`'s code, checked against it, not a derivation: on the page's
+labelling, button k lies on [m − ½, m + ½) with m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of
+F (a tie, when F is k + K/2 + nK, for any K, taken by the page's labelling to the side ahead of F; the page's position
+rule takes the same tie behind, at the quarter turn, where it draws no button, so a tied box is not shown); for odd K,
+and for even K with F − round(F) ≥ 0, the page's run is the read's moved back by F − round(F) (the page's centres
+round(F) + j, the read's F + j), and for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page
+the box at the other end, behind; and as F moves past k + K/2 + nK for any whole n, m steps by K and button k takes a
+new stretch. For even K the read's seam box, at the quarter turn, has no place on the tangent bar; the page's box for
+it, moved back by F − round(F), is at that turn only when F is whole, where the page draws K − 1 boxes, and otherwise
+lies far out on the bar, past the window. If successive reads' F go along the line without bound both ways, each at
+most K from the last, every point is held in turn by the read's K boxes, by at most one at a time (on the page, for
+even K, steps of K can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not a
+mark in the play. `fisheye-dial.html` draws this; that its run of boxes is the read's moved back by F − round(F), with
+the even-K seam box as stated, was checked numerically for K = 3 to 6; and in a browser: turning the bar by 3 buttons
+carries the stretches with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the
+paint can change and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5,
+F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. On the
@@ -472,10 +475,10 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   toolbar's focus, while the reading above puts it on the line from home, and home need not be the focus; the read's
   places being the toolbar's slots, while the reader has no ideas about the array of buttons (reading: it lays the slots
   without knowing the array); "all it has to do is lay down k slots" beside the read's picked point and chosen median,
-  answered by Tom: they are different, first the slots are laid, then the median is set; how this order stands to §3,
-  where every edge m·tan(πj/2K) depends on m and the places are laid only once the median is chosen, and to "the Cauchy
-  takes care of the rest", is open (reading, Claude's: the slots laid even in turn first, and the median then setting
-  the scale m); and if Tom's "no" denied the wrap, it would stand against his word that the wrap is geometry's gift.
+  answered by Tom: they are different, first the slots are laid, then the median is set; the order is conceptual and the
+  precise details differ between relation spaces, so §3's edges m·tan(πj/2K), which depend on m, are one case's details,
+  not a conflict with the order (reading); the toolbar is another; and if Tom's "no" denied the wrap, it would stand
+  against his word that the wrap is geometry's gift.
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point.
