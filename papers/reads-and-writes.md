@@ -23,8 +23,9 @@ only something embedded can write. Unembedded is the scale, embedded is the rela
 what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
-premise, the even turn (θ uniform; reading: at thumb 1); with a thumb other than 1 that premise is replaced by one of
-Claude's, an even turn in s/γ, given with the notation in §3. [D5, S11, F1]
+premise, the even turn (θ uniform; reading: at thumb 1); with a thumb other than 1 the thumb-γ law rests instead on a
+premise of Claude's, an even turn in s/γ, given with the notation in §3; how such a read stands to the weight of §6 is
+open (§8). [D5, S11, F1]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
@@ -44,7 +45,7 @@ capacity), and half the capacity is before it and half after (two of Tom's state
 this is the places' split or the stage's is open, §8). Tom does not think the median is forced; it is needed for K, and
 a median is absolutely required somehow. The median is relative to the location of the discrete thing, not to the
 relation space, and is created by the choice of a thumb: the thumb and the median are the same idea. (Reading: so the
-thing need not know where it is to place it.) [S7, D6]
+thing need not know where it is to place it.) [S7, S13, D6]
 
 **Who sets it.** The write sets the median, and so defines the near field and the far field for the read. The embedded
 reader chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it,
@@ -111,19 +112,19 @@ even K they stand half a place off them, the median inside the focus button and 
 ## 4. The write: the error dial and the toolbar's gaps
 
 **Two dials.** The median is the write's first dial (reading, from Tom's "the other dial" for the error dial, and the
-median in the write's toolkit) and the error dial its second: how much distortion the write allows (Claude's wording).
-The toolbar works fine with distortions; it is just not uniform. On a toolbar of square buttons the distortion would be
-the total space between the buttons. For the toolbar how much to allow is an aesthetic question; for other relation
-spaces it may be functional. Where K is not laid seamlessly over the read's horizon, the write has gaps (Claude's
-joining of the two), and maybe the write will write nonsense. Which way of laying cells to take (T42's ways of laying
-cells) is "the dials question" (T65's words; reading: the write takes it; one dial or both, from the page's two dials),
-unique to each relation space and embedded read; how distortion affects the embedded read and write is unique to each.
-The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an
-observation of that relation space and that toolbar, T53); the demo could be used to derive K (reading:
+median in the write's "toolkit", Tom's word) and the error dial its second: how much distortion the write allows
+(Claude's wording). The toolbar works fine with distortions; it is just not uniform. On a toolbar of square buttons the
+distortion would be the total space between the buttons. For the toolbar how much to allow is an aesthetic question;
+for other relation spaces it may be functional. Where K is not laid seamlessly over the read's horizon, the write has
+gaps (Claude's joining of the two), and maybe the write will write nonsense. Which way of laying cells to take (T42's
+ways of laying cells) is "the dials question" (T65's words; reading: the write takes it; one dial or both, from the
+page's two dials), unique to each relation space and embedded read; how distortion affects the embedded read and write
+is unique to each. The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable
+(Tom, T36; an observation of that relation space and that toolbar, T53); the demo could be used to derive K (reading:
 `fisheye-dial.html`, its toolbar; reading: the 30 is of the toolbar Tom speaks of, not of that page, where at S = 896,
 w = 44 the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; the first-order formula
-below gives 340, too high at small K, and at K = 30 outside the range where its series converges (K at or above about
-32), so the truncation has no remainder bound there). [D9, S8, F4]
+below gives 340, too high at small K: the series converges only from K = 33, and at K = 30 the first-order formula is
+an upper bound on the continuous form, which lies between 104 and 340 there (207.5)). [D9, S8, F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
@@ -179,9 +180,9 @@ F can be anywhere, so a box can sit anywhere against the paint: the two freedoms
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. On the
-page's labelling the stretch a button holds changes only at F ± K/2 buttons, the horizon, a quarter turn of the stage
-from the focus: there a button leaves at one end and comes in at the other with the stretch K along; the circle has no
-end of its own, so the seam is the stage's. [S9, D11, F6]
+page's labelling the stretch a button holds changes only at F ± K/2 buttons (reading: the horizon, undefined, §8), a
+quarter turn of the stage from the focus: there a button leaves at one end and comes in at the other with the stretch K
+along; the circle has no end of its own, so the seam is the stage's. [S9, D11, F6]
 
 ## 6. The weight
 
