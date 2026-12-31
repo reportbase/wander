@@ -46,17 +46,19 @@ capacity), and half the capacity is before it and half after (two of Tom's state
 this is the places' split or the stage's is open, §8). Tom does not think the median is forced; it is needed for K, and
 a median is absolutely required somehow (reading: this median taken as the reader's; which Tom meant is open, §8). The
 embedded reader's median and the relation space's are different. A median can only be defined about something you know
-about, its start, its end, its size (reading: the reader knows its own read, its K from start to end, and not the
-relation space's start, end or size). The reader's median is relative to the location of the discrete thing, not to the
-relation space, and is created by the choice of a thumb: the thumb and the median are the same idea. (Reading: so the
-thing need not know where it is to place it.) [S7, S16, D6, D14, §4]
+about, its start, its end, its size (reading, which Tom approved: the reader knows its own read, and not the relation
+space's start, end or size; what the read's start and end are is open, §8). The reader's median is relative to the
+location of the discrete thing, not to the relation space, and is created by the choice of a thumb: the thumb and the
+median are the same idea (reading: Tom's median here taken as the reader's). (Reading: so the thing need not know where
+it is to place it.) [S7, S16, D6, D14, §4]
 
 **The relation space's median.** It is a different median (reading, which Tom approved as "at a = b": the relation
 space's own ends, the two extremes of the ratio, are swapped by the exchange that turns the ratio over (the pair, the
-ends and the exchange, §6), and the one way the exchange leaves fixed, where a = b, is the middle between them, with no
-weight laid on the space; in s, §3, that is s = 1; known from outside, not to the embedded read). Whether the relation
-space has a size in the sense a median needs, and who knows its start, end and size if not the embedded read, are open
-(§8). [D14, S11, §4]
+ends and the exchange, §6), and the one way the exchange leaves fixed, where a = b, is the middle between them in this
+sense: it is a median of every weight the exchange leaves unchanged; a median of the range itself, with no weight, is
+not defined; in s, §3, that is s = 1; known from outside, not to the embedded read). Whether the relation space has a
+size in the sense a median needs, and who knows its start, end and size if not the embedded read, are open (§8). [D14,
+S11, §4]
 
 **The mean.** The mean can be known only if one knows the history, which is different from knowing the start, end and
 size. [S16]
@@ -91,7 +93,7 @@ numerically, the page's run of boxes where §5 reports it, and the gaps by `runs
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
 falls where the relation space's median is but is not it, since it comes from the even turn, a premise (§1). Without
-that premise, s = 1 is the median of every weight the exchange leaves unchanged. With the thumb γ (notation: the way (1,
+that premise, s = 1 is a median of every weight the exchange leaves unchanged. With the thumb γ (notation: the way (1,
 γ), in the paper's coordinates, not the read's), the law rests on a premise, Claude's, an even turn in s/γ, together
 with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone do not
 fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
@@ -138,13 +140,13 @@ toolbar of square buttons the distortion would be the total space between the bu
 is an aesthetic question; for other relation spaces it may be functional. Where K is not laid seamlessly over the read's
 horizon (undefined, §8), the write has gaps (Claude's joining of Tom's condition, K not laid seamlessly over the read's
 horizon, to his words that the write just has gaps), and maybe the write will write nonsense. Which way of laying cells
-to take (Tom: there are various options to create cells or seamless tiles) is "the dials question" (T65's words;
-reading: the write takes it; one dial or both, from the page's two dials), unique to each relation space and embedded
-read; how distortion affects the embedded read and write is unique to each. The fisheye distortion factors in somehow;
-on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an observation of that relation space and that
-toolbar, T53); the demo could be used to derive K (reading: the demo is `fisheye-dial.html`, its toolbar). Reading: the
-30 is of the toolbar Tom speaks of, not of that page; what that page leaves at K = 30 is in the next paragraph. [D9, S8,
-F4]
+to take (Tom: "you have various options to create sells l seamless tiles"; reading: "sells l" as "cells or") is "the
+dials question" (T65's words; reading: the write takes it; one dial or both, from the page's two dials), unique to each
+relation space and embedded read; how distortion affects the embedded read and write is unique to each. The fisheye
+distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an observation of
+that relation space and that toolbar, T53); the demo could be used to derive K (reading: the demo is
+`fisheye-dial.html`, its toolbar). Reading: the 30 is of the toolbar Tom speaks of, not of that page; what that page
+leaves at K = 30 is in the next paragraph. [D9, S8, F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
@@ -281,8 +283,8 @@ Open, as the note lists them [§4]:
   place: what is small or large when the reader chooses a median is then seen only as γ, which the read cannot make.
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
-  the relation space's is at a = b, which the read does not know. Also open: which of the two Tom's early "the median is
-  needed for K" meant, asked of the inside read's point where a = b.
+  the relation space's is at a = b, which the read does not know. Also open: which of the two Tom's early words on the
+  median needed for his "k" (reading: k as K) meant, asked of the inside read's point where a = b.
 - How a read whose own median is laid where it is stands to a weight left unchanged only at thumb 1, whose median falls
   where the relation space's is.
 - Whether the relation space has a size in the sense a median needs: in s its range, 0 to ∞, has no finite size; its
