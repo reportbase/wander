@@ -2,11 +2,13 @@
 
 *`plans/relation-space-working.md` (30 Dec 2026).* The working behind the note, as it stood before the clean rewrite, Claude's errors kept and marked. The record, not in force.
 
-*`plans/prw-plan.md` (30 Dec 2026; Tom: "but a real universe has the interface  between the discrete and the continuous.";
-"yes, plan the pool table with read-write contacts"): a pool table whose contacts are read–write pairs. Planned, not run.* At a
-contact one of K places a side is kept of how a and b stand, and the balls go on from its middle. On paper momentum and energy
-balance and every path runs backward exactly; the stretch of an ordinary contact is gone, and like starts are drawn together, by
-about ln K/K² a contact. A made table, never evidence about the world (R1745).
+*`plans/prw-plan.md`, `runs/prw/` (31 Dec 2026; Tom: "but a real universe has the interface  between the discrete and the
+continuous."; "yes, plan the pool table with read-write contacts"; "yes"): a pool table whose contacts are read–write pairs.* At a
+contact one of K places a side is kept of how a and b stand, and the balls go on from its middle. The stretch of an ordinary
+contact is gone, like starts are drawn together, and the record runs dry (5.2 bits in all at K = 2); a record kept beside the ordinary
+table goes on at 1.59 bits a contact, that table's own stretch. Five of eight predictions held, one an identity needing more places,
+two missed (paths close, later than foretold; forty balls go on closing). At K = 1 the speeds tell by 2%. A made table, never evidence
+about the world (R1745).
 
 *`plans/csp-plan.md`, `runs/csp/` (30 Dec 2026; Tom: "yes", to cushions that give back less when hit harder): `pool-engine.js`'s
 cushion now gives back 0.85/(1 + 0.00505·w²/(G·R)), w the speed straight into it (`railGives`, `RATIO.fadeRail`).* The shape is a
