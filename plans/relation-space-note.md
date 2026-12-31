@@ -20,7 +20,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   (T4, its part on a and b).
 - **D3.** Removed (T74, T75).
 - **D4. Unembedded and embedded.** Unembedded is the scale, embedded is the relation (T38; named in T69, where T38 said
-  outside and inside).
+  outside and inside; "the scale" is T38's word, and what it names now is open, §4).
 - **D5. The read and the write.** The unembedded does not read or write; it only counts. The read is Cauchy and is
   always embedded, and only something embedded can write (T70). (T38 had the outside as the write; T70 replaces that.)
 - **D6. The median.** Relative to the location of the discrete thing, not the relation space (T61; T60 said relative to
@@ -64,12 +64,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   is all about its capacity; its median is for K: it splits K (T93).
 - **S8. K and the error dial.** With a median, K follows (T33). (Reading: in F4 the error dial, the button size and the
   bar's length give K, the median being at the focus.) The fisheye distortion factors in somehow (T34). Where K is not
-  laid seamlessly over the read's horizon (T35), the write has gaps, and maybe the write will write nonsense (T37); the
-  toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye
-  distortion is not noticeable (T36; an observation of that relation space and that toolbar implementation, T53); this
-  demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells the write
-  takes is the dials' question, unique to each relation space and embedded read (T42, T65). How distortion affects the
-  embedded read and write is unique to each (T66).
+  laid seamlessly over the read's horizon (T35, its "breaking down" taken out by T37 and T55), the write has gaps, and
+  maybe the write will write nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On
+  the toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space
+  and that toolbar implementation, T53); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its
+  toolbar). Which way of laying cells the write takes is the dials' question, unique to each relation space and embedded
+  read (T42, T65). How distortion affects the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -109,11 +109,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 
 Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling.
 
-- **F1. The Cauchy** (S6, S7, S11). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
-  turn of S11; uniform in s or in a would give another law. F2 and F3 rest on the same premise. Then s = b/a has density
-  2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ the density is
-  2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6).  Swapping a and b takes
-  thumb γ to 1/γ; it fixes the median only at γ = 1.
+- **F1. The Cauchy** (S11, D6). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even turn of
+  S11; uniform in s or in a would give another law. F2 and F3 rest on the same premise. Then s = b/a has density 2/(π(1
+  + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ the density is 2γ/(π(γ² +
+  s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6).  Swapping a and b takes thumb γ to
+  1/γ; it fixes the median only at γ = 1.
 - **F2. The places need the median** (S7, F1). K is given and the median places it; that K follows from the median (S8)
   is not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
   once the median is chosen. This is K split at its median (T93): K/2 lie on each side of the median for even K; for odd
@@ -188,9 +188,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   order alone, with no division; s = b/a itself is a quotient, only how the law is written.
 - How S11's weight, which needs the signed slope over the whole line, stands to D1's quarter turn, a, b ≥ 0; T48 does
   not give the signed slope.
+- What D4's "the scale" (T38) names, now that a and b carry no scale (D2).
 - How D7's near field of fixed size (T76) stands to D13's "proportional near field" (T50).
 - Where a near field of fixed size sits (T76), and how T90's "close" stands to the note's coordinates: counted from s =
-  0, a smaller median puts more places within r (F2); about the median it does not (F3); the read knows only where it
+  0, a smaller median puts more places within r (F2); about the median it does not (F2); the read knows only where it
   stands (T89), and T59 and T61 weigh against a fixed place in the relation space.
 - How the median, relative to the discrete thing (D6, T61), stands to F1 and F2, which place it at s = γ on the slope.
   In part answered by T87, T89 and T93: the read has no idea where a = b is, nor what a and b are; its median splits K
@@ -408,3 +409,5 @@ are withdrawn. T1 to T4 are from before the note was begun.
   10, and Claude's proposals on F1 and S6.) Then, of S6, S7, F1, F2, §4 and three fixes as Claude offered them: "yes".
 - **T94.** "yes" (Asked, after the thirtieth cold read, 9 of 10, whether to reword S6's reading, drop F2's citation of
   F3 and cite T32 in D9, as Claude proposed.)
+- **T95.** "yes" (Asked, after the thirty-first cold read, 9 of 10, whether to mark D4's "the scale" open in §4, cite F2
+  in §4, cite T37 and T55 beside T35 in S8 and cite S11 and D6 in F1, as Claude proposed.)
