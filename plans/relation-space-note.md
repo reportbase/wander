@@ -55,15 +55,16 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T52). Tom does not think a = b is preferred:
   the embedded reader has no idea where it is located in the relation space (T59, T23). The write sets the median, and
-  so defines the near field and the far field for the read (T39).
-- **S8. K and the error dial.** With a median, K follows (T33). (Reading: in F4 the error dial and the button size give
-  K, the median being at the focus.) The fisheye distortion factors in somehow (T34). Where K is not laid seamlessly
-  over the read's horizon (T35), the write has gaps, and maybe the write will write nonsense (T37); the toolbar works
-  fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not
-  noticeable (T36; an observation of that relation space and that toolbar implementation, T53); this demo could be used
-  to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells the write takes is the dials'
-  question, unique to each relation space and embedded read (T42, T65). How distortion affects the embedded read and
-  write is unique to each (T66).
+  so defines the near field and the far field for the read (T39). The embedded read has no idea where a = b is: it sits
+  on the relation space, but has no idea where (T87).
+- **S8. K and the error dial.** With a median, K follows (T33). (Reading: in F4 the error dial, the button size and the
+  bar's length give K, the median being at the focus.) The fisheye distortion factors in somehow (T34). Where K is not
+  laid seamlessly over the read's horizon (T35), the write has gaps, and maybe the write will write nonsense (T37); the
+  toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye
+  distortion is not noticeable (T36; an observation of that relation space and that toolbar implementation, T53); this
+  demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells the write
+  takes is the dials' question, unique to each relation space and embedded read (T42, T65). How distortion affects the
+  embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and the stage connects the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -78,7 +79,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a sign so that s runs
   over the whole line: more than D1, which T48 does not give; F7.) The relation space's own, needing no premise, is the
   pair, the ends and the exchange (T48, T58, the wording Tom said yes to; taken from the archived *Reads and Writes*,
-  "What it rests on"; the note's F7 gives the classical uniqueness).
+  "What it rests on"; the note's F7 gives the classical uniqueness). (Claude's reading: S11's weight is the relation
+  space's, with its median at a = b; the read, not knowing where a = b is (T87), lays its median where it is (D6), and
+  F1's γ is that place seen from a = b, which the read does not know.)
 - **S12. Embedding.** Every discrete thing is embedded in a continuous environment, and must read that continuity in its
   own discrete terms (T49). The relation space's interaction with the larger environment is unique to each relation
   space (T62). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint (S10, F5),
@@ -138,17 +141,17 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   from the focus, for the K whole numbers j from −(K − 1)/2 to (K − 1)/2 for odd K, and from −K/2 + 1 to K/2 for even K.
   They are one run of the line about F: for odd K it ends at F ± K/2, the seam (F6); for even K the box at j = K/2,
   ahead of F, is centred on the seam. On the page's labelling, button k lies on the whole-number stretch [m − ½, m + ½),
-  m = k + K·round((n − k)/K) with n = round(F), the one of k, k ± K, k ± 2K … within K/2 of n (a tie, for even K, taken
-  to the side ahead of F); over successive reads, as F moves past k ± K/2, m steps by K and button k takes a new
-  stretch: the buttons are reused, and the paint each holds changes. At any F the K buttons hold K stretches, one run of
-  the line about F; if successive reads' F go along the line, every point of it is held in turn, by at most one button
-  at a time: so, looping, the K buttons capture the whole paint; but a button holds a stretch, not a part, because K is
-  discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: turning the bar by
-  3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint; the page keeps a box
-  on its stretch from one turn to the next until the seam, which is that labelling, and draws the boxes on the
-  whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit f − round(f) off the read's.
-  (Reading: between two reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere
-  against the paint: the two freedoms of S10.)
+  m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, for even K, taken to the side ahead
+  of F); over successive reads, as F moves past k ± K/2, m steps by K and button k takes a new stretch: the buttons are
+  reused, and the paint each holds changes. At any F the K buttons hold K stretches, one run of the line about F; if
+  successive reads' F go along the line, each at most K from the last, every point of it is held in turn, by at most one
+  button at a time: so, looping, the K buttons capture the whole paint; but a button holds a stretch, not a part,
+  because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser:
+  turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint; the
+  page keeps a box on its stretch from one turn to the next until the seam, which is that labelling, and draws the boxes
+  on the whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit f − round(f) off the
+  read's. (Reading: between two reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit
+  anywhere against the paint: the two freedoms of S10.)
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a
   button holds changes only at F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves
   at one end and comes in at the other with the stretch K along. The circle has no end of its own, so the seam is the
@@ -179,6 +182,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   more places within r (F2); about the median it does not (F3); T59 and T61 weigh against a fixed place in the relation
   space.
 - How the median, relative to the discrete thing (D6, T61), stands to F1 and F2, which place it at s = γ on the slope.
+  In part answered by T87: the read has no idea where a = b is, and lays its median where it is.
 - The rewrite of the papers: what of the archived papers is compatible with this note.
 
 ## 5. Tom's words
@@ -367,3 +371,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
   citations, §5's context notes and D8 as Claude proposed.)
 - **T86.** "yes" (Asked, after the twenty-fourth cold read, 7.5 of 10, whether to fix F5 and F6, D2, §5's notes, S5,
   S13, F4 and D11 as Claude proposed.)
+- **T87.** "no, the embedded read has no idea where a=b is.   it sitting on the relation space, but no idea where."
+  (Asked, after the twenty-fifth cold read, whether to add to §4 that S11's weight has its median at a = b against the
+  chosen median.) Then, of S7, S11's reading, §4 and three fixes as Claude offered them: "yes".
