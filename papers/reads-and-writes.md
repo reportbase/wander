@@ -25,7 +25,7 @@ what it names now is open (§8). [D4, D5, S5]
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
 premise, the even turn (θ uniform; reading: at thumb 1); with a thumb other than 1 the thumb-γ law rests instead on a
 premise of Claude's, an even turn in s/γ, given with the notation in §3; how such a read stands to the weight of §6 is
-open (§8). [D5, S11, F1]
+open (§8). [D5, S11, F1, §4]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
@@ -91,24 +91,25 @@ edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the media
 (reading): for even K, K/2 places lie on each side; for odd K the median falls inside the middle place, with (K − 1)/2
 wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median,
 the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of
-fixed half-width d about it (d < γ) it is K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)] places, a part place counted as
-its share, which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5). With the thumb at 1 a
-place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest toward the horizon; its width over s is least at
-the median, π/K. [F2]
+fixed half-width d about it (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)] places, which grows as γ
+shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 +
+s²) wide, narrowest at s = 0 and widest toward the horizon; its width over s is least at the median, π/K. [F2]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
 to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ)). So, with the thumb at 1, the stage's K places
 (reading: place k at the turn kπ/K from the focus, laid on a line by its tangent; each π/K of turn and centred on its
 turn, as the page lays them) hold equal shares of the law, as any K places of equal turn do, and the focus is s = 1 in
-the paper's coordinates, which the read does not know; with the thumb γ, s/γ stands for s. Per unit of the tangent x
-(per pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/π)/(1 + x²) places: the Cauchy
+the paper's coordinates, which the read does not know [S6]; with the thumb γ, s/γ stands for s. Per unit of the tangent
+x (per pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/π)/(1 + x²) places: the Cauchy
 density, K times. For even K the stage's turns are the edges of the places of the law above (F2), all but the seam's
 turn, which is the range's end; for odd K, their middles in angle (each place's median), not in slope. The toolbar lays
 out the stage (the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons
-are the stage's K places as drawn (reading), flat and agreeing with the places to first order (§4), and for even K one
-fewer in view (§5). On the page each button is centred on its turn, so for odd K the buttons are the places, and for
-even K they stand half a place off them, the median inside the focus button and not on an edge. [F3, F4, F5, D10, D12]
+are the stage's K places as drawn (reading), flat and agreeing with the places to first order (§4), and for even K, on
+the page, one fewer when the focus is whole (the seam's box is then at the quarter turn, otherwise past the window, §5).
+On the page each button is centred on its turn, so for odd K the buttons are centred on the places (flat, so not the
+places themselves), and for even K they stand half a place off them, the median inside the focus button and not on an
+edge. [F3, F4, F5, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
@@ -117,11 +118,12 @@ median in the write's "toolkit", Tom's word) and the error dial its second: how 
 (Claude's wording). The toolbar works fine with distortions; it is just not uniform. On a toolbar of square buttons the
 distortion would be the total space between the buttons. For the toolbar how much to allow is an aesthetic question; for
 other relation spaces it may be functional. Where K is not laid seamlessly over the read's horizon, the write has gaps
-(Claude's joining of the two), and maybe the write will write nonsense. Which way of laying cells to take (T42's ways of
-laying cells) is "the dials question" (T65's words; reading: the write takes it; one dial or both, from the page's two
-dials), unique to each relation space and embedded read; how distortion affects the embedded read and write is unique to
-each. The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an
-observation of that relation space and that toolbar, T53); the demo could be used to derive K (reading: the demo is
+(Claude's joining of Tom's condition, K not laid seamlessly over the read's horizon, to his words that the write just
+has gaps), and maybe the write will write nonsense. Which way of laying cells to take (T42's ways of laying cells) is
+"the dials question" (T65's words; reading: the write takes it; one dial or both, from the page's two dials), unique to
+each relation space and embedded read; how distortion affects the embedded read and write is unique to each. The fisheye
+distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an observation of
+that relation space and that toolbar, T53); the demo could be used to derive K (reading: the demo is
 `fisheye-dial.html`, its toolbar). Reading: the 30 is of the toolbar Tom speaks of, not of that page; what that page
 leaves at K = 30 is in the next paragraph. [D9, S8, F4]
 
@@ -135,7 +137,7 @@ share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44,
 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1%; in gaps at
 a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K =
 40; 340 pixels against 226 at K = 30), so the excess is not steady in K. The 3.1% in K at G = 1 is mostly from the
-page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`).
+page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
 
 **The formula's own error.** A continuous form of the gaps is G = S − (2wK/π)·arctan X, with X = S·tan(π/K)/(2w)
 (`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1. In G at K = 87, 171 and 536 the formula is 9%,
@@ -143,10 +145,10 @@ page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`
 share 4w²/S², about 1% here; so the formula's error falls and then levels off at a share set by the button and bar, not
 by K. The series converges only for X ≤ 1, here from K = 33. At any K, X − X³/3 ≤ arctan X ≤ X − X³/3 + X⁵/5 bounds the
 continuous form: at K = 30 it lies between 104 and 340 pixels (207.5), where the page leaves about 226 and the formula
-gives 340, close to that upper bound but not bounded by it; numerically the formula is above the continuous form at
-every K from 3 to 4999 here. This K comes from the dial, the button size and the bar's length, not from the median's
-value; how this stands to the median "needed for K" is open (§8). Exact mathematics on a made-up layout, never evidence
-about the world. [F4, S8, §4]
+gives 339.5, under that bound there (340.0) but not at every K: at K = 33 the formula gives 280.6 and the bound 280.5;
+numerically the formula is above the continuous form at every K from 3 to 4999 here. This K comes from the dial, the
+button size and the bar's length, not from the median's value; how this stands to the median "needed for K" is open
+(§8). Exact mathematics on a made-up layout, never evidence about the world. [F4, S8, §4]
 
 ## 5. The interlock: the paint and the boxes
 
