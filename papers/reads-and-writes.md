@@ -61,7 +61,8 @@ size in the sense a median needs, and who knows its start, end and size if not t
 S11, §4]
 
 **The mean.** The mean can be known only if one knows the history, which is different from knowing the start, end and
-size. [S16]
+size. It has an additional constraint: over what period it is calculated. The mean is not operational but retrospective:
+very useful if it can be generated, but not part of the embedded read's vocabulary. [S16]
 
 **Who sets it.** The write sets the median, and so defines the near field and the far field for the read. The embedded
 reader chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it,
