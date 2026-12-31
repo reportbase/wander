@@ -47,20 +47,21 @@ capacity), and half the capacity is before it and half after (two of Tom's state
 this is the places' split or the stage's is open, §8). Tom does not think the median is forced; it is needed for K, and
 a median is absolutely required somehow (reading: this median taken as the reader's; which Tom meant is open, §8). The
 embedded reader's median and the relation space's are different. A median can only be defined about something you know
-about, its start, its end, its size (reading, which Tom approved: the reader knows its own read, and not the relation
-space's start, end or size). The read's start and end are its own places counted, its first and last, 1 to K. The
-reader's median is relative to the location of the discrete thing, not to the relation space, and is created by the
-choice of a thumb: the thumb and the median are the same idea. (Reading: so the thing need not know where it is to place
-it.) [S7, S16, D6, D14, §4]
+about, its start, its end, its size (reading, which Tom approved: the reader knows its own read; reading, from Tom's
+words that it has no idea where a = b is: it does not know the relation space's start, end or size). The read's start
+and end are its own places counted, its first and last, 1 to K. The reader's median is relative to the location of the
+discrete thing, not to the relation space, and is created by the choice of a thumb: the thumb and the median are the
+same idea (reading: Tom's median here taken as the reader's, open, §8). (Reading: so the thing need not know where it is
+to place it.) [S7, S16, D6, D14, §4]
 
 **The relation space's median.** It is a different median. Where it is (reading, which Tom approved as "at a = b", known
 from outside, not to the embedded read): the relation space's own ends, the two extremes of the ratio, are swapped by
 the exchange that turns the ratio over (the pair, the ends and the exchange, §6), and the one way the exchange leaves
 fixed, where a = b, is the middle between them (in s, §3, s = 1). In what sense it is the middle is Claude's
 mathematics, not what Tom approved: it is a median of every weight the exchange leaves unchanged, and the median if the
-weight has mass in every neighbourhood of a = b, on both sides; a median of the range itself, with no weight, is not
-defined in s. Whether the relation space has a size in the sense a median needs, and who knows its start, end and size
-if not the embedded read, are open (§8). [D14, S11, §4]
+weight has mass in every neighbourhood of a = b; a median of the range itself, with no weight, is not defined in s.
+Whether the relation space has a size in the sense a median needs, and who knows its start, end and size if not the
+embedded read, are open (§8). [D14, S11, §4]
 
 **The mean.** The mean can be known only if one knows the history, which is different from knowing the start, end and
 size. It has an additional constraint: over what period it is calculated. The mean is not operational but retrospective:
@@ -286,6 +287,7 @@ Open, as the note lists them [§4]:
   weigh against a fixed place in the relation space.
 - Over its own K, counted 1 to K, the reader's median is always the middle place: what is small or large when the reader
   chooses a median is then seen only as γ, which the read cannot make.
+- How the law's median stands to the relation space's, beyond falling at one point.
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
   the relation space's is at a = b, which the read does not know. Also open: which of the two Tom's early words on the
