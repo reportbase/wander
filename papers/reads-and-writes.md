@@ -42,6 +42,14 @@ error dial (§4), the stage, the play and the buttons (§3 and §5). [D7, D9, D1
 
 ## 2. The read's capacity and its median
 
+**How a read is done.** Tom: laying the slots and setting the median are different. First lay the discrete and reused K
+slots in such a way that they seem to be continuous; second set the median, forcing the paint closer or farther away
+from the embedded vantage (reading: "it" as "or"). This is what must be done conceptually or geometrically; the precise
+details are probably very different between different relation spaces, and the toolbar on `fisheye-dial.html` is one
+such case. The geometry is universal: where the wrap falls is not a detail of each relation space. Tom's words here and
+below (finger, paint, zoom, bucket, fish eye, gift of geometry, stage, play, toolbar, boxes) are his vocabulary, quoted;
+the paper claims no picture by them. [D6, S10, §4]
+
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise of §3's; Tom's "a K … is selected" is below), and the places can be laid in s, the paper's coordinate
 from outside, only once the reader's median is chosen (§3), given K and places of equal share (§3) (Tom's later words
@@ -77,21 +85,21 @@ from home is s is open, §8). The read simply picks a point away from home to de
 tangent and takes care of the rest; a closer picked point means more of the K capacity is closer to home (Tom, whose
 words open "yes, I see the problem", answering Claude's question: is the median at home, the focus button, with half the
 boxes on each side of it?; that his words "away from home" are the answer, and not his "yes", is a reading, §8's layout
-item). Home is where your finger is, at the start of the pan (Tom's words, quoted as his vocabulary, as are "finger",
-"gift of geometry" and "paint" below; reading: on `fisheye-dial.html`, the point pressed when the drag begins, which
-need not be the bar's focus; reading: his "no" corrected Claude's reading that home moves with the finger, not the wrap;
-a thin reading, since the question it answered asked about the wrap, his next answer said neither yes nor no, and his
-word keeping the wrap answered another question). The finger is the embedded reader: it has no ideas about the array of
-buttons or the relation space; all it has to do is lay down K slots (Tom). Laying the slots and setting the median are
-different: first lay the discrete and reused slots in such a way that they seem to be continuous; second set the median,
-forcing the paint closer or farther away from the embedded vantage (Tom; reading: "it" as "or"). This is what must be
-done conceptually or geometrically; the precise details are probably very different between different relation spaces
-(Tom); the toolbar on `fisheye-dial.html` is one such case, with its own details (Tom's "yes"). There are no two sides:
-it is just home to the horizon (Tom), so the K places lie in all on one line from home to the horizon (reading). By
-count the median is the middle of the places 1 to K, by place the picked point m (reading: m defines the median, Tom's
-"to define"; the two agree under §3's premises of places of equal share and of an even turn in r/m). How the Cauchy lays
-the places from m is in §3. (Tom's approved reading: the reader chooses its median and sets it by its own write. How
-this stands to the read defining and picking it is open, §8.) [S7, D6, F2, §4]
+item). Home is where your finger is, at the start of the pan (Tom's words, his vocabulary, see the head of this section;
+reading: on `fisheye-dial.html`, the point pressed when the drag begins, which need not be the bar's focus; reading: his
+"no" corrected Claude's reading that home moves with the finger, not the wrap; a thin reading, since the question it
+answered asked about the wrap, his next answer said neither yes nor no, and his word keeping the wrap answered another
+question). The finger is the embedded reader: it has no ideas about the array of buttons or the relation space; all it
+has to do is lay down K slots (Tom). Laying the slots and setting the median are different: first lay the discrete and
+reused slots in such a way that they seem to be continuous; second set the median, forcing the paint closer or farther
+away from the embedded vantage (Tom; reading: "it" as "or"). This is what must be done conceptually or geometrically;
+the precise details are probably very different between different relation spaces (Tom); the toolbar on
+`fisheye-dial.html` is one such case, with its own details (Tom's "yes"). There are no two sides: it is just home to the
+horizon (Tom), so the K places lie in all on one line from home to the horizon (reading). By count the median is the
+middle of the places 1 to K, by place the picked point m (reading: m defines the median, Tom's "to define"; the two
+agree under §3's premises of places of equal share and of an even turn in r/m). How the Cauchy lays the places from m is
+in §3. (Tom's approved reading: the reader chooses its median and sets it by its own write. How this stands to the read
+defining and picking it is open, §8.) [S7, D6, F2, §4]
 
 **Defined, and where.** Tom does not think the median is forced; it is needed for K (how this stands to Tom's later
 "median splits K", which replaces "K follows from the median", is open, §8), and a median is absolutely required somehow
@@ -384,7 +392,8 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   side" weighs toward the places' split, the median on an edge, without settling it.
 - How the median being "needed for K" (§2) stands to a K the error dial gives without the median's value (§4). In part
   answered by Tom: a K is selected, the slots are laid so that the distortion is below the tolerance, and the median is
-  set besides (reading: K selected by the distortion, joining the two).
+  set besides (reading: K selected by the distortion, joining the two). Tom orders it: first the slots are laid so that
+  they seem continuous, then the median is set; conceptually, the details differing between relation spaces.
 - How the median is chosen, beyond its reflecting the thing's situation (reading: Tom's "dynamic choice", said of how
   capacity is laid between the near and far fields, taken for the median: a dynamic choice, on factors known only to the
   discrete thing).
@@ -434,7 +443,8 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   of a line out to the horizon, below.
 - Who sets the median: the write sets it, the embedded read defines it, and the read picks a point away from home to
   define it (all Tom's); the read and the write are kept apart, and Tom approved the reader (not the read) setting it by
-  its write. How the read's defining and picking stand to the write's setting is open.
+  its write. How the read's defining and picking stand to the write's setting is open; Tom tells the embedded vantage to
+  set the median, second, after laying its slots.
 - Claude's premises in §3: the even turn in s/γ, on which the thumb-γ law, the laying of places and the stage's match to
   them rest; the same even turn carried over to r/m on the read's line from home, on which its edges m·tan(πj/2K) and
   density there rest; the stage linear in θ; K taken the same across reads in §5. None is in Tom's words.
@@ -469,16 +479,18 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   focus is open. Open also: whether the K slots are continuous or seem so. What distortion the tolerance bounds is
   answered by Tom: the gap between the discrete and the continuous, the gap of §4 between the flat buttons and the curve
   (§2); whether that gap falls on the read's slots is the item on the read's gaps above (reading: places even in angle
-  touch end to end, which is the continuous side, and their swelling, 1 + (r/m)², is not a gap; if the read's slots had
-  no gap at any K, the tolerance would bound nothing and the selected K would select nothing, so the reading that the
-  read's slots have no gap is not taken). Tensions not settled: the seam of §5 puts the wrap a quarter turn from the
-  toolbar's focus, while the reading above puts it on the line from home, and home need not be the focus; the read's
-  places being the toolbar's slots, while the reader has no ideas about the array of buttons (reading: it lays the slots
-  without knowing the array); "all it has to do is lay down k slots" beside the read's picked point and chosen median,
-  answered by Tom: they are different, first the slots are laid, then the median is set; the order is conceptual and the
-  precise details differ between relation spaces, so §3's edges m·tan(πj/2K), which depend on m, are one case's details,
-  not a conflict with the order (reading); the toolbar is another; and if Tom's "no" denied the wrap, it would stand
-  against his word that the wrap is geometry's gift.
+  touch end to end, which is the continuous side, and their swelling, 1 + (r/m)², is not a gap; the gap is between the
+  flat drawing and the curve, which exists at every K whatever the read's slots are, so the tolerance bounds it either
+  way). Tensions not settled: the seam of §5 puts the wrap a quarter turn from the toolbar's focus, while the reading
+  above puts it on the line from home, and home need not be the focus; Tom: where the wrap falls is not a detail of each
+  relation space, the geometry is universal (reading, asked of Tom: the wrap always at the horizon, a quarter turn from
+  home, so the two differ only in which point is measured from); the read's places being the toolbar's slots, while the
+  reader has no ideas about the array of buttons (reading: it lays the slots without knowing the array); "all it has to
+  do is lay down k slots" beside the read's picked point and chosen median, answered by Tom: they are different, first
+  the slots are laid, then the median is set; the order is conceptual and the precise details differ between relation
+  spaces, so §3's edges m·tan(πj/2K), which depend on m, are one case's details, not a conflict with the order
+  (reading); the toolbar is another; and if Tom's "no" denied the wrap, it would stand against his word that the wrap is
+  geometry's gift.
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point.
