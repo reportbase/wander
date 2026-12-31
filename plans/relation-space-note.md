@@ -132,14 +132,14 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   read is Cauchy, with D6, its median at the thumb) the density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing
   the thumb is choosing the median (D6, taken as given, not derived here).  Swapping a and b takes thumb γ to 1/γ; it
   fixes the median only at γ = 1.
-- **F2. The places need the median** (S7, S8, D8, F1). K is given (a premise) and the median splits it (S7, S8). K
-  places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and finds them such, using
-  F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen.
-  This is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K the median
-  falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about
-  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
-  stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is;
-  in a band of fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)],
+- **F2. The places need the median** (S7, S8, D8, F1; D5 and D6 through F1). K is given (a premise) and the median
+  splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
+  finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once
+  the median is chosen. This is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K;
+  for odd K the median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie
+  about K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where
+  s/γ stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ
+  is; in a band of fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)],
   which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put
   more places. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the
   horizon; its width over s is least at the median, π/K.
@@ -164,11 +164,11 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: in K at a given G
   the formula runs above the page by 0.5%, 2.2% and 3.1%; in G at a given K, by about 1% at K = 87, 5% at 171 and 6.5%
   at 536, and far above it at small K (29% at K = 40; S8: 340 against 226 at K = 30), so the excess is not steady in K.
-  Its own error against FDK's continuous form (84, 173, 550) falls over these three (9%, 3% and 1.2% in G) and then
-  levels off: `runs/fdk/check.py`'s next term, −π²S/(3K²), is of the same order in 1/K as the first and smaller only by
-  the fixed ratio 4w²/S², about 1% in G here, so the error is set by n = S/w, not by K; most of the 3% is the page's
-  counting of whole and part buttons at the bar's ends. Exact mathematics on a made-up layout, never evidence about the
-  world.
+  Its own error against FDK's continuous form (K = 84, 173, 550 at these G; in G at K = 87, 171, 536 the formula is 9%,
+  3% and 1.2% above it, the higher orders falling) then levels off: `runs/fdk/check.py`'s next term, −π²S/(3K²), is of
+  the same order in 1/K as the first and smaller only by the fixed ratio 4w²/S², about 1% in G here, so the level it
+  settles to is set by n = S/w, not by K; most of the 3% is the page's counting of whole and part buttons at the bar's
+  ends. Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10, D10, F3; the seam as F6 names it). Each read lays the K boxes afresh about its focus F
   (T81); what follows is one read's laying, and which box is which from one read to the next is a labelling, kept below
   and on the page. The paint is a function p(u, t) of u, a position along a line with no end (the unwrapped turn, not

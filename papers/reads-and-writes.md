@@ -22,8 +22,8 @@ only something embedded can write. Unembedded is the scale, embedded is the rela
 what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
-premise, the even turn (reading: at thumb 1); with a thumb γ (the median's place, defined in §2) the law rests on the
-read being Cauchy with its median at the thumb (§3). [D5, S11, F1]
+premise, the even turn (θ uniform, §3; reading: at thumb 1); with a thumb γ (the median's place, defined in §2) the law
+rests on the read being Cauchy with its median at the thumb (§3). [D5, S11, F1]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
@@ -69,9 +69,9 @@ What follows in this section is mathematics from §1 and §2 [F1–F3, with F4 a
 §4–§6 a paragraph cites an F for any part of it that is derived, and the rest of it is definitions and statements drawn
 from Tom's words (some, like §5's stage and play, stated and not derived). The mathematics is Claude's derivation, with
 the classical piece named where there is one. The law is classical; the ergodicity behind the weight is classical, and
-the uniqueness from it a standard step taken here (§6 [F7]); the stage's identity is exact algebra, also checked
-numerically, the page's run of boxes (K = 3 to 6) was checked numerically, and the gaps by `runs/fdk/check.py` [F3, F4,
-F5].
+the uniqueness from it a standard step taken here (§6 [F7]); the stage's identity is checked numerically (and is exact
+algebra, Claude's addition: tan(2θ − π/2) = −cot 2θ), the page's run of boxes (K = 3 to 6) was checked numerically, and
+the gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
@@ -93,10 +93,10 @@ narrowest at s = 0 and widest toward the horizon; its width over s is least at t
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
-to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ), exactly). So, with the thumb at 1, the stage's K
-places (reading: place k at the turn kπ/K from the focus, laid on a line by its tangent; each π/K of turn and centred on
-its turn, as the page lays them) hold equal shares of the law, as any K places of equal turn do, and the focus is s = 1
-in the paper's coordinates, which the read does not know; with the thumb γ, s/γ stands for s. Per unit of the tangent x
+to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ)). So, with the thumb at 1, the stage's K places
+(reading: place k at the turn kπ/K from the focus, laid on a line by its tangent; each π/K of turn and centred on its
+turn, as the page lays them) hold equal shares of the law, as any K places of equal turn do, and the focus is s = 1 in
+the paper's coordinates, which the read does not know; with the thumb γ, s/γ stands for s. Per unit of the tangent x
 (per pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/π)/(1 + x²) places: the Cauchy
 density, K times. For even K the stage's turns are the edges of the places of the law above (F2), all but the seam's
 turn, which is the range's end; for odd K, their middles in angle (each place's median), not in slope. The toolbar lays
@@ -130,11 +130,12 @@ share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44,
 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1%; in gaps at
 a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K =
 40; 340 pixels against 226 at K = 30), so the excess is not steady in K; the formula's own error against a continuous
-form (84, 173, 550) falls over these three (9%, 3% and 1.2% in G) and then levels off, since the next term is of the
-same order in 1/K and its share is fixed at 4w²/S², about 1% here; the 3.1% in K at G = 1 is mostly from the page's
-counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`). This K comes from the dial, the button size
-and the bar's length, not from the median's value; how this stands to the median "needed for K" is open (§8). Exact
-mathematics on a made-up layout, never evidence about the world. [F4, S8, §4]
+form (K = 84, 173, 550 at these G; in G at K = 87, 171, 536 the formula is 9%, 3% and 1.2% above it, the higher orders
+falling) then levels off at a share set by the button and bar, not by K, since the next term is of the same order in 1/K
+and its share is fixed at 4w²/S², about 1% here; the 3.1% in K at G = 1 is mostly from the page's counting of whole and
+part buttons at the bar's ends (`runs/fdk/check.py`). This K comes from the dial, the button size and the bar's length,
+not from the median's value; how this stands to the median "needed for K" is open (§8). Exact mathematics on a made-up
+layout, never evidence about the world. [F4, S8, §4]
 
 ## 5. The interlock: the paint and the boxes
 
@@ -171,8 +172,10 @@ places new paint. (Reading: between two reads the paint can change and the next 
 anywhere against the paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
-play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived; the circle
-has no end of its own, so the seam is the stage's. [S9, D11, F6]
+play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. On the
+page's labelling the stretch a button holds changes only at F ± K/2 buttons, the horizon, a quarter turn of the stage
+from the focus: there a button leaves at one end and comes in at the other with the stretch K along; the circle has no
+end of its own, so the seam is the stage's. [S9, D11, F6]
 
 ## 6. The weight
 
