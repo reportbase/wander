@@ -71,13 +71,15 @@ taken as the embedded read's). [S16]
 
 **Who sets it.** The write sets the median, and so defines the near field and the far field for the read. The embedded
 reader chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it,
-a large median on things far from it. Tom says a smaller median gives more of the read capacity to the near field and
-serves as a zoom (Tom's word); whether a smaller median puts more of its places close depends on where "close" is
-counted from, and §3 (the places) works this out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader
-chooses the median and sets it by its write; Tom approved this reading. Reading: the near field is a region of fixed
-size about the discrete thing, its immediate environment, and the far field the rest; where it sits is open, §8.) How
-the median is chosen is otherwise unknown, and open (§8; reading: Tom's "dynamic choice", said of how capacity is laid
-between the near and far fields, taken for the median). [D6, D7, S7, S13, §4]
+a large median on things far from it. The K capacity sits on top of the Cauchy density; at home, where the read is
+embedded, the density is at its maximum, so putting most of the K capacity near where the embedded read is located is
+zooming the near field. Tom says a smaller median gives more of the read capacity to the near field and serves as a zoom
+(Tom's word); whether a smaller median puts more of its places close depends on where "close" is counted from, and §3
+(the places) works this out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses the median
+and sets it by its write; Tom approved this reading. Reading: the near field is a region of fixed size about the
+discrete thing, its immediate environment, and the far field the rest; where it sits is open, §8.) How the median is
+chosen is otherwise unknown, and open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the
+near and far fields, taken for the median). [D6, D7, S7, S13, §4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -115,13 +117,13 @@ on the relation space, not anything the read knows. [F1, D5, D6, S6, D14]
 
 **The places.** Given K and the reader's median, K places holding equal shares (a premise; the stage below lays such
 places) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the reader's median is chosen. This is K
-split at its median (reading): for even K, K/2 places lie on each side; for odd K the median falls inside the middle
-place, with (K − 1)/2 wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) places, more as γ
-shrinks. About the median, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same
-whatever γ is; in a band of fixed half-width d about it (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)]
-places, which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5). With the thumb at 1 a place
-at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest toward the horizon; its width over s is least at the
-median, π/K. [F2]
+split at its median (reading; for even K which split holds is open, §8): for even K, K/2 places lie on each side; for
+odd K the median falls inside the middle place, with (K − 1)/2 wholly on each side. Between s = 0 and s = r lie about
+K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median, the count between s/γ = 1/c and s/γ = c, a band in
+proportion to the median, is the same whatever γ is; in a band of fixed half-width d about it (d < γ) it is about
+K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)] places, which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6,
+for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and widest toward the
+horizon; its width over s is least at the median, π/K. [F2]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -159,19 +161,19 @@ observation of that relation space and that toolbar, T53); the demo could be use
 leaves at K = 30 is in the next paragraph. [D9, S8, F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
-w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a
-width w from it (the focus place itself is then 2P·tan(π/2K), a little under w; flat buttons and places agree to
-first order). The place at x (x the tangent, pixels over P, §3) spans about w(1 + x²), so its gap is about w·x².
-Over a bar of length S centred on the focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈
-(π/w)·√(S³/(12G)); in button widths, with n = S/w (the bar's length, not its count of buttons) and g = G/w, K ≈
-π·√(n³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal share, touch end to end. On the
-page `fisheye-dial.html`, at S = 896 and w = 44 (its bar on a 1100-pixel test window; S depends on the window), K is
-87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a
-given G, by 0.5%, 2.2% and 3.1% (the 0.5% two larger errors cancelling: the formula 4% above the continuous form in
-K, the page 3.6%); in gaps at a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and
-far above at small K (29% at K = 40; 339.5 pixels against 226 at K = 30), so the excess is not steady in K. The 3.1%
-in K at G = 1 is mostly from the page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`).
-[F4, S8, D9]
+w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width
+w from it (the focus place itself is then 2P·tan(π/2K), a little under w; flat buttons and places agree to first
+order). The place at x (x the tangent, pixels over P, §3) spans about w(1 + x²), so its gap is about w·x². Over a bar
+of length S centred on the focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G));
+in button widths, with n = S/w (the bar's length, not its count of buttons) and g = G/w, K ≈ π·√(n³/(12g)). Only
+equal flat cells have gaps: places even in angle, or of equal share, touch end to end. On the page
+`fisheye-dial.html`, at S = 896 and w = 44 (its bar on a 1100-pixel test window; S depends on the window), K is 87,
+171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a given G,
+by 0.5%, 2.2% and 3.1% (the 0.5% two larger errors cancelling: the formula 4% above the continuous form in K, the
+page 3.6%); in gaps at a given K it is above the page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above
+at small K (29% at K = 40; 339.5 pixels against 226 at K = 30, the 226 from the script's page() evaluated at K = 30,
+which it does not print), so the excess is not steady in K. The 3.1% in K at G = 1 is mostly from the page's counting
+of whole and part buttons at the bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
 
 **The formula's own error.** A continuous form of the gaps is G = S − (2wK/π)·arctan X, with X = S·tan(π/K)/(2w)
 (`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1. In G at K = 87, 171 and 536 the formula is 9%,
@@ -240,16 +242,16 @@ than the quarter turn of §1, which Tom's approved words do not give (reading). 
 signed half turn (θ from −π/2 to π/2), and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every
 equation below is mod π. Among weights with a density, only the even turn is unchanged by the doubling (classical: Chin,
 Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for the even turn, and Proposition 5, which
-carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on s² + 1, by the conjugacy, the doubling
-alone sufficing; uniqueness from ergodicity is a standard step taken here). The handover is the doubling a quarter turn
-on, conjugate to it by a rotation that keeps the even turn and takes weights with a density to weights with a density
-(with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the
-even turn unchanged as well, so it is the one weight named above. With the exchange the density is not needed (Claude's
-derivation, checked by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by
-D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes
-back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the grid one level down, of half its length,
-a quarter turn apart, which that shift exchanges, so each holds half its weight: every such interval holds its share,
-and the weight is the even turn, with or without a density. [S11, F7]
+carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on s² + 1; uniqueness from ergodicity is a
+standard step taken here). That the doubling alone suffices, the handover following by the conjugacy, is Claude's step.
+The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn and takes weights
+with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is
+uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is the one weight named above. With
+the exchange the density is not needed (Claude's derivation, checked by hand): a weight unchanged by the doubling D and
+the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by
+N∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the
+grid one level down, of half its length, a quarter turn apart, which that shift exchanges, so each holds half its
+weight: every such interval holds its share, and the weight is the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 
@@ -290,8 +292,9 @@ Open, as the note lists them [§4]:
   proportion to it it does not, in a band of fixed size it does; the read knows only where it stands, and Tom's words
   weigh against a fixed place in the relation space.
 - Over its own K, counted 1 to K, the reader's median is the middle of its places (reading; for even K an edge between
-  two, the split itself open, above): what is small or large when the reader chooses a median is then seen only as γ,
-  which the read cannot make (reading).
+  two, the split itself open, above). In part answered: what is small or large is how much of the K capacity is put near
+  home, where the density is at its maximum (§2). Open: whether γ is then a width about home rather than a place in the
+  relation space (Claude's reading).
 - How the law's median stands to the relation space's, beyond falling at one point.
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
