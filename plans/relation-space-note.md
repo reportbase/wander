@@ -18,7 +18,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   of one to all of the other).
 - **D2. a and b.** The pair saying how much of the one relation and how much of the other (T26). a and b carry no scale
   (T4).
-- **D3. A and B.** The relations' scales (T26). They are written in capitals because A/B = 1 (T28).
+- **D3. A and B.** The relations' scales (T26). They are written in capitals because A/B = 1 (T28). Classical does not
+  talk about A and B: a and b refer to the same relation space, so there is no separate A and B (T72).
 - **D4. Unembedded and embedded.** Unembedded is the scale, embedded is the relation (T38; named in T69, where T38 said
   outside and inside).
 - **D5. The read and the write.** The unembedded does not read or write; it only counts. The read is Cauchy and is
@@ -163,7 +164,8 @@ Illustration, not derived:
   which S5 does not say. Two independent Gaussian amounts, centred at 0, with the same spread, A = B: their mean is 0
   whatever the spreads, so it does not show the unembedded count's A = B; their ratio is exactly Cauchy, unsigned median
   1 (classical). With unequal spreads the ratio is Cauchy with scale B/A; that B/A is the amounts', never the pair's,
-  which carries no scale (D2). The points (A cos θ, B sin θ) form a circle when A = B and an ellipse when A ≠ B (S2).
+  which carries no scale (D2). (The two spreads are the amounts', not A and B, which classical does not have, T72.) The
+  points (A cos θ, B sin θ) form a circle when A = B and an ellipse when A ≠ B (S2).
 
 ## 4. Open
 
@@ -341,3 +343,6 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   I1 as Claude offered them: "yes".
 - **T71.** "yes.   relations are anchored to each other meaning every way A stands has a B counterpart standing" (Asked
   whether T21's and T29's "assume A = B" give way to T30, as T15 and T19 did.)
+- **T72.** "classical does not talk about A and B because a and b refer to the same relation space.   so there is no
+  separate A and B." Then, of D3's addition and I1's note as Claude offered them: "yes.  it removes our mistake
+  completely."
