@@ -5,13 +5,14 @@ note differ, the note is correct, and this paper is changed to match; within the
 Tom's words in its §5, §5 stands, and Tom's later word stands over his earlier. Every statement here cites the note's
 item in square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by mathematics; Tom's own
 words are in the note's §5, by T number, and a statement drawn from his words cites, in square brackets, the D or S that
-records them, where its T number is found; "Tom:" or "(Tom)" marks a statement given in his words, and a T number is
-given in the text only where a paragraph names one; what is not so marked and cites only a D or an S is the note's
-formalizing of his words. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`) except where the
-note itself cites them. The reader of this paper is an AI model that evaluates it or iterates on it: in each paragraph
-what is put in cites a D or an S, what follows cites an F, a citation of §4 inside square brackets is the note's §4 and
-marks what is open (outside brackets §4 is this paper's), where the note keeps mathematics inside a D the paper cites
-that D and marks it as Claude's, and where it stops is §8 and §9.*
+records them, where its T number is found (where no D or S records them, it cites the note's §5 by T number); "Tom:" or
+"(Tom)" marks a statement given in his words, and a T number is given in the text only where a paragraph names one; what
+is not so marked and cites only a D or an S is the note's formalizing of his words. Nothing is taken from the archived
+papers (`papers/archive/rw-2026-12-30/`) except where the note itself cites them. The reader of this paper is an AI
+model that evaluates it or iterates on it: in each paragraph what is put in cites a D or an S, what follows cites an F,
+a citation of §4 inside square brackets is the note's §4 and marks what is open (outside brackets §4 is this paper's),
+where the note keeps mathematics inside a D the paper cites that D and marks it as Claude's, and where it stops is §8
+and §9.*
 
 ## 1. What is put in
 
@@ -399,34 +400,36 @@ button when f is whole (at f = k + ½ between two buttons, in draw in the gap of
 `fisheye-dial.html` about on their shared edge), with the buttons split about it as §3 says; σ = ±1, P pixels out, is
 s = √2 ± 1, and when n is a multiple of 4 and f is whole it is the button n/4 from the focus and an edge of §3's
 places; and the stage's seam, s = 0 or ∞, is σ → ∓∞, the two ends of the code's half turn, which meet at the wrap. No
-control moves P or the point σ = 0: turning the ring changes which buttons stand at the middle, and P changes only
-with n and the widest button. `fisheye-dial.html` computes the same tangents directly, with the pitch the button
-itself (draw adds 16 pixels), and has a bar across and a bar down, each with its own K. (Readings: home at the start
-of the pan is the button pressed, held under the finger, while the bar stays laid about its middle; the seam above is
-this wrap; where the note and the toolbars differ on what the toolbars do, the toolbars are correct, a reading
-stronger than Tom's words, §8.) The slopes were checked by running draw's code at n = 12 and 13, f = 0 and 0.3: they
-equal tan((k − f)π/n) but for a button at the horizon. [S17, S18, F8, F3, F4, F6, D6]
+control moves P or the point σ = 0 (a resize moves the middle in pixels and can change the widest button, so P):
+turning the ring changes which buttons stand at the middle, and P changes only with n and the widest button.
+`fisheye-dial.html` computes the same tangents directly, with the pitch the button itself (draw adds 16 pixels), and
+has a bar across and a bar down, each with its own K. (Readings: home at the start of the pan is the button pressed,
+held under the finger, while the bar stays laid about its middle; the seam above is this wrap; where the note and the
+toolbars differ on what the toolbars do, the toolbars are correct, a reading stronger than Tom's words, §8.) The
+slopes were checked by running draw's code at n = 12 and 13, f = 0 and 0.3: they equal tan((k − f)π/n) but for a
+button at the horizon. [S17, S18, F8, F3, F4, F6, D6]
 
 **The geometry the toolbar reveals.** Tom: the engineering is to be separated from the underlying geometry, and the
 question to ask is what geometry is revealed by the engineering. What follows is Claude's answer, a reading, open to
 Tom. Set aside as engineering the even row when the buttons fit, the pitch and its 16 pixels, the inset, the
 viewport's arbitrary width and the count it shows, buttons partly shown, floating point at the horizon, the pointer's
-window x and the throw. What is left: (1) n equal shares of a half turn, button k at the turn (k − f)π/n and the place
-σ = tan((k − f)π/n); equal shares of a turn carried by the tangent are the places of the Cauchy, (n/π)/(1 + σ²)
+window x and the throw. What is left: (1) n equal shares of a half turn, button k at the turn (k − f)π/n and the
+place σ = tan((k − f)π/n); equal shares of a turn carried by the tangent are the places of the Cauchy, (n/π)/(1 + σ²)
 buttons per unit σ, so the buttons are the n places of equal share of a Cauchy in σ, its median at the focus, σ = 0,
 and its quartiles at σ = ±1 (under §3's premise s = √2 ± 1; when n is a multiple of 4 and f is whole, the buttons n/4
 from the focus): the toolbar lays the places a Cauchy read lays (that it is a read is not said; Tom's reader is the
-finger). (2) One tangent makes all the places: from t = tan(π/n), each next by tangent addition, the orbit of one turn
-of a cyclic group of order n acting on σ, with no angle computed beyond t and the nearest button's own tangent. (3)
-The spacing grows as 1 + σ², the tangent's derivative: even in the turn, widening in σ (§3's widths, §4's gaps). (4) A
-place is read back by one arctangent, and turning the ring changes f alone: the Cauchy's median stays at σ = 0, the
-bar's middle, and its scale P does not change; which button stands there changes. (5) The half turn closes: σ → +∞ and
-σ → −∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon a reading of Tom's short answers),
+finger). (2) One tangent makes all the places: from t = tan(π/n), each next by tangent addition, (Claude's
+abstraction; the code takes at most n/2 steps each way and never passes σ = ∞) the orbit of one turn of a cyclic
+group of order n acting on σ, with no angle computed beyond t and the nearest button's own tangent. (3) The spacing
+grows as 1 + σ², the tangent's derivative: even in the turn, widening in σ (§3's widths, §4's gaps). (4) A place is
+read back by one arctangent, and turning the ring changes f alone: the Cauchy's median stays at σ = 0, the bar's
+middle, and its scale P does not change; which button stands there changes. (5) The half turn closes: σ → +∞ and σ →
+−∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon a reading of Tom's short answers),
 where the numbering mod n meets itself, the wrap; σ with that point is a circle (the projective line), the seam of §5
 and §3's s = 0 or ∞. (6) P plays the Cauchy's scale (its value, set by the pitch, is engineering; its role is
 geometry): P out is σ = ±1, the place n/4 from the focus when n is a multiple of 4 and f is whole. What the
-engineering does not reveal: where home is, other than the focus, and the median the write sets, since no control
-moves σ = 0. [S19, F9, F8, D5, F3, F6]
+engineering does not reveal: whether the button pressed, held under the finger, is the read's home, and the median
+the write sets, since no control moves σ = 0. [S19, F9, F8, D5, F3, F6]
 
 ## 6. The weight
 
