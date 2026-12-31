@@ -37,14 +37,16 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   idea about the relation space, only its own K and how it laid it over the Cauchy density; it adds no questions about
   the relation space and is only concerned how to lay its K (T105). The read simply picks a point away from home to
   define the median; the Cauchy is the tangent and takes care of the rest; a closer picked point means more of the K
-  capacity is closer to home (T111). (Reading: the picked point m is the read's own median, so Claude's earlier reading,
-  from T105, that the read has no γ in its own terms is withdrawn; on a line from home out, the Cauchy lays the edges at
-  m·tan(πj/2K), half the places between home and m and half between m and the horizon, F2's curve with m for γ; this
-  line is not F2's s, where s = 0 is the stage's seam, F3, and whether it is the read's is open with the layout, §4; in
-  the note's s, from outside, m is γ, T101's approved reading. By count its median is the middle of its places 1 to K,
-  T103 with T52's half before and half after, for even K an edge between two places, F2, which split being open, §4; by
-  place it is the picked point, one median taken two ways, on the home-outward reading. Whether K places lie out from
-  home on each side, or K in all, is open, §4.)
+  capacity is closer to home (T111). (Reading: that T111 answers the question its "yes" was given to, whether the median
+  is at home, by its words "away from home", is open, §4. The picked point m is the read's own median, so Claude's
+  earlier reading, from T105, that the read has no γ in its own terms is withdrawn; on a line from home out, the Cauchy
+  lays the edges at m·tan(πj/2K), half the places between home and m and half between m and the horizon, F2's curve with
+  m for γ and home where F2 has s = 0; whether home is there, where F3 puts the stage's seam, is open with the layout,
+  §4; on this line the density, (2K/π)·m/(m² + r²) at distance r from home, is largest at home, as T104 says; in the
+  note's s, from outside, m is γ, T101's approved reading. By count its median is the middle of its places 1 to K, T103
+  with T52's half before and half after, for even K an edge between two places, F2, which split being open, §4; by place
+  it is the picked point, one median taken two ways, on the home-outward reading. Whether K places lie out from home on
+  each side, or K in all, is open, §4.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -160,13 +162,13 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   and T104 bring it back, and this is said under them). The embedded reader chooses a median that reflects its
   situation: a small median focuses its discrete capacity on things close to it, a large median on things far from it
   (T90). The K capacity sits on top of the Cauchy density; at home, where the read is embedded (reading: T104's "we're"
-  as "where"), the density is at its maximum (reading, from before T111 and overtaken by D6's T111 reading, which puts
-  the median away from home: in the stage's tangent x about the focus, F3, where it is (K/π)/(1 + x²), home taken as the
-  focus; in the note's s, F1's law is largest at s = 0, the seam; where home is, is open, §4), so putting most of the K
-  capacity near where the embedded read is located is zooming the near field (T104). (Reading: the embedded reader
-  chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each side of
-  the median for even K, the stage's split being open, §4; in a band of fixed size about the median a smaller median
-  puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
+  as "where"), the density is at its maximum (reading: on D6's reading of T111, home at the start of a line laid from
+  home out, the density is largest at home, D6; on the horizon-to-horizon layout, home taken as the focus, it is largest
+  there too, in the stage's tangent x about the focus, F3, where it is (K/π)/(1 + x²); which layout holds is open, §4),
+  so putting most of the K capacity near where the embedded read is located is zooming the near field (T104). (Reading:
+  the embedded reader chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2
+  places each side of the median for even K, the stage's split being open, §4; in a band of fixed size about the median
+  a smaller median puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
@@ -364,8 +366,12 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   tangent curve (reading, asked of Tom: K fixes the count before it, and from outside, in s, the median shows as γ,
   where the curve passes s = γ, with no bend there); and by T110: the zoom is the read moving the median along the
   curve, half the boxes on each side. T111: what it moves is the point it picks away from home (D6).
-- T104's maximum at home holds in the read's own coordinate, x about the focus (F3); in s, F1's law is largest at s = 0,
-  the seam, and at the focus, s = 1, is half that; how this stands to where home is (undefined, above).
+- T104's maximum at home holds on either layout: at home on a line laid from home out (D6) and at the focus in F3's x;
+  in s, F1's law is largest at s = 0, the seam, and at the focus, s = 1, is half that; which of these home is, is the
+  layout question, below.
+- Who sets the median: the write sets it (T39), the embedded read defines it (T109) and picks a point away from home to
+  define it (T111); D5 and S5 keep the read and the write apart, and T92 approved the reader (not the read) setting it
+  by its write. How the read's defining and picking stand to the write's setting is open.
 - Claude's premises in §3: F1's even turn in s/γ, on which the thumb-γ law, F2 and F3's match to F2 rest; F3's stage
   linear in θ; F5's K taken the same across reads. None is in Tom's words.
 - T108's "logarithmic": past the median the edges' curve is near a fixed multiple per place only near the median, as it
