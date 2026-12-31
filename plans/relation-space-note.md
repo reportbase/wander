@@ -17,7 +17,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   to a common factor: from (1, 0) to (0, 1) (reading: homogeneous coordinates, classical; a, b ≥ 0 from T24's range, all
   of one to all of the other).
 - **D2. a and b.** The pair saying how much of the one relation and how much of the other (T26). a and b carry no scale
-  (T4).
+  (T4, what remains of it once its A and B part is withdrawn).
 - **D3.** Removed (T74, T75).
 - **D4. Unembedded and embedded.** Unembedded is the scale, embedded is the relation (T38; named in T69, where T38 said
   outside and inside).
@@ -29,7 +29,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits is open, §4.)
-- **D8. K.** What follows from the median (T33). (Reading: Tom's "k" is K, the count of the read's places.)
+- **D8. K.** With a median, K follows (T33). (Reading: Tom's "k" is K, the count of the read's places.)
 - **D9. The error dial.** The write's second dial (T33): how much distortion the write allows (Claude's wording, from
   the question put in T56; T55 took out "break down"). The toolbar works fine with distortions; it is just not uniform
   (T55). On a toolbar of square buttons the distortion is the total space between the buttons (T54). For the toolbar,
@@ -45,7 +45,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 ## 2. What holds
 
 - **S1. Anchored.** The relation space is all the ways two relations stand to each other (T40); relations are anchored
-  to each other (T30, T71).
+  to each other (T30).
 - **S2.** Removed (T74, T75).
 - **S3. Knowing a and b.** If a and b are known, the complete relation space is known (T2).
 - **S4.** Removed (T74, T75).
@@ -106,8 +106,9 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   turn of S11; uniform in s or in a would give another law. F2 and F3 rest on the same premise. Then s = b/a has density
   2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ the density is
   2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6). (Not derived here: on the
-  reading of T16 that §4 leaves open, a = b is found by order alone, with no division; s = b/a itself is a quotient,
-  only how the law is written.) Swapping a and b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
+  reading of T16 that §4 leaves open, "gravity can say how compared to b with out division", a = b is found by order
+  alone, with no division; s = b/a itself is a quotient, only how the law is written.) Swapping a and b takes thumb γ to
+  1/γ; it fixes the median only at γ = 1.
 - **F2. The places need the median** (S7). K is given and the median places it; that K follows from the median (S8) is
   not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once
   the median is chosen. K/2 lie on each side of the median for even K. Between s = 0 and s = r lie K·(2/π)·arctan(r/γ)
@@ -135,16 +136,20 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   and F4), and of time t; the paint is given on the turn, the world's, and written here in buttons for this read's K (K
   buttons to the stage's half turn, π): p does not depend on the focus F, so it does not move with the buttons, and it
   can change on its own. The buttons are ℤ/Kℤ, the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and its
-  places ℤ/Kℤ, discrete. Button k holds the stretch [m − ½, m + ½) of the line, m the one of k, k ± K, k ± 2K … within
-  K/2 buttons of F: m = k + K·round((F − k)/K), a tie at F − k = ±K/2 (the seam, F6) taken to the side ahead of F. Over
-  successive reads, as F moves past k ± K/2, m steps by K and button k takes a new stretch: the buttons are reused, and
-  the paint each holds changes. At any F the K buttons hold K stretches, one run of the line about F; if successive
-  reads' F go along the line, every point of it is held in turn, by at most one button at a time: so, looping, the K
-  buttons capture the whole paint; but a button holds a stretch, not a part, because K is discrete: not literally (T46).
-  `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches
-  with the buttons, by K buttons gives the same places new paint; the page keeps a box on its stretch from one turn to
-  the next until the seam, which is that labelling. (Reading: between two reads the paint can change, p(u, t), and the
-  next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms of S10.)
+  places ℤ/Kℤ, discrete. The read lays the boxes about F (D10, F3): with n = round(F) and δ = F − n, button k is given m
+  = k + K·round((n − k)/K), the one of k, k ± K, k ± 2K … within K/2 of n (a tie, for even K, taken to the side ahead of
+  F), and covers the stretch [m + δ − ½, m + δ + ½), centred at F + j with j = m − n, its turn jπ/K from the focus. The
+  K boxes are one run of the line about F: for odd K it ends at F ± K/2, the seam (F6); for even K the box at j = K/2,
+  ahead of F, is centred on the seam. Over successive reads, as F moves past k ± K/2, m steps by K and button k takes a
+  new stretch: the buttons are reused, and the paint each holds changes. At any F the K buttons hold K stretches, one
+  run of the line about F; if successive reads' F go along the line, every point of it is held in turn, by at most one
+  button at a time: so, looping, the K buttons capture the whole paint; but a button holds a stretch, not a part,
+  because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser:
+  turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint; the
+  page keeps a box on its stretch from one turn to the next until the seam, which is that labelling, and draws the boxes
+  on the whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit δ off the read's.
+  (Reading: between two reads the paint can change, p(u, t), and the next F can be anywhere, so with δ a box can sit
+  anywhere against the paint: the two freedoms of S10.)
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, the stretch a button holds changes only at
   F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves at one end and comes in at
   the other with the stretch K along. The circle has no end of its own, so the seam is the stage's, set by the focus,
@@ -225,17 +230,14 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T25.** "drop the apple and hemisphere pictures, apparently metaphor is not allowed."
 - **T26.** "No, A and B are the relations scale. A = B says they have the same scale. a and b are a pair that says how
   much of a and how much of b"
-- **T27.** "this is standard stuff from classical." (Asked whether knowing every way a and b stand gives A and B, or
-  only A = B.)
-- **T28.** "A and B are uppercase because A/B=1". Then, of the wording offered by Claude, "and with it A/B = 1, which is
-  why A and B are written in capitals (T28): their ratio, never their size. Classical: a shape without a size (similar
-  figures; homogeneous coordinates) (T3, T27)": "yes".
+- **T27.** "this is standard stuff from classical." (Of a question that named an A or a B, withdrawn.)
+- **T28.** "A and B are uppercase because A/B=1". Then, of wording Claude offered that named an A and a B, withdrawn:
+  "yes".
 - **T29.** "no. the outside read is the gaussian mean. the inside read is cauchy median. both assume A=B, to get the
-  unit circle." (Asked whether assigning A = B is the read from outside and not assigning it the read from inside.)
+  unit circle." (Of a question that named an A or a B, withdrawn.)
 - **T30.** "relations are anchored to each other, so they are equal to each other by definition. no A=B assignment is
   even needed"
-- **T31.** "ok" (Asked whether to archive R1982, whose split between assigning A = B and not assigning it fell with T30,
-  and leave item 7 as the record.)
+- **T31.** "ok" (Asked whether to archive R1982, which fell with T30, and leave item 7 as the record.)
 - **T32.** "just call it the median for now. what forces the median? I dont think it's forced, but the median is needed
   for k. so the median is in the write toolkit. it's created by the choice of a thumb. the thumb and the median are the
   same idea. but a median is absolutely required somehow." (Asked whether the inside read's point where a = b still
@@ -253,9 +255,8 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T39.** "the write defines the near field and the far field for the read by setting the median," (Asked whether the
   write chooses the median and the read has it.) Then, of item 7's added sentence, offered by Claude: "yes".
 - **T40.** "a relation space is all the ways to relations stand to each other, which means that the two relations are of
-  equal size by definition." (Asked whether items 4, A = B and the unit circle, and 5, A ≠ B and an ellipse, stand now
-  that A = B holds by definition.) Then, of the changes offered by Claude (item 4 without "stating", item 5 folded into
-  item 2, T40 cited there): "yes".
+  equal size by definition." (Asked whether items 4 and 5 stand; the question named an A or a B, withdrawn.) Then, of
+  the changes offered by Claude (item 4 without "stating", item 5 folded into item 2, T40 cited there): "yes".
 - **T41.** "yes.  this demo seems solid.  it could be used to derive K" (of `fisheye-dial.html`, draw's toolbar with the
   fisheye dial as the total space between square buttons that touch at the focus). Then, of the addition to item 8,
   offered by Claude: "yes".
@@ -309,8 +310,7 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T56.** "For the toolbar, the question is easthetic.   For other relation spaces, it may be functional." (Of the
   error dial, how much distortion the write allows.) Then, of D9's addition and the §4 question as Claude offered them:
   "Yes".
-- **T57.** "This is a problem. Remove it and let's rethink it." (Of T15 and T19, said of assigning A = B, with T30
-  needing no assignment.)
+- **T57.** "This is a problem. Remove it and let's rethink it." (Of T15 and T19, with T30 needing no assignment.)
 - **T58.** "Use the term median not nexus for now." Then, of S11: "Drop nexus completely". (S11 no longer names it; the
   word stays only in Tom's quoted words, T19 and T48.)
 - **T59.** "I don't think a = b is preferred because the embedded reader has no idea where it is located in the relation
@@ -322,8 +322,8 @@ are withdrawn. T1 to T4 are from before the note was begun.
   each relation space." (Asked whether T16's "gravity" was "we can say", or gravity as a balance.)
 - **T63.** "ok" (Asked whether to add T7 as S14, "Ways to know it", and close its open question.)
 - **T64.** "an embedded read has no idea about A relative to B, so A != B is possible.  how that affects the embedded
-  read is unknown" (Asked whether A ≠ B is outside the relation space, or the same relation space seen as an ellipse.)
-  Then, of S6's addition and §4 as Claude offered them: "yes".
+  read is unknown" (Of a question that named an A or a B, withdrawn.) Then, of S6's addition and §4 as Claude offered
+  them: "yes".
 - **T65.** "this is the dials question, and it's unique to each relation space and emdedded read." (Of T42, which way of
   laying cells the write takes.) Then, of S8's addition and §4 as Claude offered them: "yes".
 - **T66.** "how distortion affects the embedded read and write is unique to each." (Asked whether the write's nonsense
@@ -338,14 +338,13 @@ are withdrawn. T1 to T4 are from before the note was begun.
   something embedded can write." (Asked whether to rename, and how S5 and T66 stand to D5.) Then, of D4, D5, S5, S6 and
   I1 as Claude offered them: "yes".
 - **T71.** "yes.   relations are anchored to each other meaning every way A stands has a B counterpart standing" (Asked
-  whether T21's and T29's "assume A = B" give way to T30, as T15 and T19 did.)
+  whether T21 and T29 give way to T30, as T15 and T19 did.)
 - **T72.** "classical does not talk about A and B because a and b refer to the same relation space.   so there is no
   separate A and B." Then, of D3's addition and I1's note as Claude offered them: "yes.  it removes our mistake
   completely."
-- **T73.** "just remove any A B notes" (After a cold read found T72 against S4 and S5, and I1 using A and B.)
-- **T74.** "there is no A or B" (Asked whether T73 meant the notes only, also what conflicts with T72, or every A and B
-  statement.) D3, S2, S4 and S14 are removed, their numbers kept; S1, S3, S5 and S6 lose their A and B; I1 and §4's two
-  A ≠ B items are taken out.
+- **T73.** "just remove any A B notes" (After a cold read found T72 against S4, S5 and I1.)
+- **T74.** "there is no A or B" (Asked how far T73 reached.) D3, S2, S4 and S14 are removed, their numbers kept; S1, S3,
+  S5 and S6 are cut back; I1 and two §4 items are taken out.
 - **T75.** "any mention of an A or B is wrong, there is no such thing" (Asked whether to fix the near field, D6 and F7's
   citation, after T74.) The removed items now say only "Removed"; the line at the head of this section withdraws Tom's
   earlier words where they mention one; `CLAUDE.md`'s section on keeping the case says the same.
@@ -366,3 +365,5 @@ are withdrawn. T1 to T4 are from before the note was begun.
   Claude proposed.)
 - **T84.** "yes" (Asked, after the twenty-second cold read, 8.5 of 10, whether to fix S13, F5, F4, D6 and D11 as Claude
   proposed.)
+- **T85.** "yes and run the cold read" (Asked, after the twenty-third cold read, 8 of 10, whether to fix F5, three
+  citations, §5's context notes and D8 as Claude proposed.)
