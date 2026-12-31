@@ -1,0 +1,30 @@
+FDK: K from the fisheye dial. Bar S = 896, button b = 44 (n = S/b = 20.36).
+
+1. G at given K, the three forms (pixels).
+     K         page         cont     series 1     series 2
+    40     148.0000     139.0803     190.9929     189.1506
+    87      39.9553      37.0421      40.3737      39.9843
+   171       9.9362      10.1392      10.4507      10.3499
+   536       0.9990       1.0512       1.0637       1.0534
+  2000       0.0717       0.0756       0.0764       0.0757
+
+2. cont against the series: (cont - series 2) * K^4 should settle, the next term being O(1/K^4).
+    100 -172172531.667223
+   1000 -184464258.032258
+  10000 -184599524.850199
+
+3. page against cont: the page counts the bar ends by whole and part buttons; cont spreads them. The difference
+   should stay under what the two ends can hold: a button and an end gap, b*s_end^2 with s_end = pi*S/(2bK), each.
+   largest |page - cont| / (2 end gaps + 2 buttons) over K = 20 to 2000: 0.115
+
+4. K for a dial G, each form (the page's K is "page").
+       G     page     cont  series1    formula
+      40       87       84       88       87.4
+      10      171      173      175      174.8
+       1      536      550      553      552.8
+
+5. In buttons alone (n = S/b, g = G/b), K depends on n and g only: the same n and g at other sizes.
+   scale  0.5: K(page) at g = 40/44 is 87
+   scale    1: K(page) at g = 40/44 is 87
+   scale    2: K(page) at g = 40/44 is 87
+   scale   10: K(page) at g = 40/44 is 87
