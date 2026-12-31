@@ -21,8 +21,8 @@ only something embedded can write. Unembedded is the scale, embedded is the rela
 what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
-premise, the even turn (at thumb 1, by F1); with a thumb γ the law rests on the read being Cauchy with its median at the
-thumb (§3). [D5, S11, F1]
+premise, the even turn (reading: at thumb 1, by F1); with a thumb γ the law rests on the read being Cauchy with its
+median at the thumb (§3). [D5, S11, F1]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
@@ -58,7 +58,8 @@ discrete capacity to read it. Its immediate environment has the most impact, so 
 the proportional near field (reading: in Tom's "Its immediate environment has the most impact so it's read capacity must
 be focused there. This is called the proportional near field.", "This" taken as the environment, not the focusing). The
 far field becomes logarithmically less impactful. A discrete thing can optimize its capacity by laying more of it in the
-near field and less in the far field. [S12, S13, D13]
+near field and less in the far field. This is a dynamic choice, on factors known only to the discrete thing. [S12, S13,
+D13]
 
 ## 3. The read laid out: the Cauchy
 
@@ -87,49 +88,51 @@ horizon; its width over s is least at the median, π/K. [F2]
 
 **The stage.** φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b). So,
 with the thumb at 1, the stage's K places (reading: place k at the turn kπ/K from the focus, laid on a line by its
-tangent) hold equal shares of the law, and the focus is s = 1 in the paper's coordinates; with the thumb γ, s/γ stands
-for s. Per unit of the tangent x (per pixel, divide by P, the tangent line's pixels per unit of x, §4) there are
-(K/π)/(1 + x²) places: the Cauchy density, K times. For even K the stage's turns are the places' edges, all but the
-seam's turn, which is the range's end; for odd K, their middles in angle (each place's median), not in slope. The
-toolbar lays out the stage (the definition; reading: of Tom's "what you have created is the stage", said of the demo);
-its K buttons are the stage's K places as drawn (reading). On the page each button is centred on its turn, so for odd K
-the buttons are the places, and for even K they stand half a place off them, the median inside the focus button and not
-on an edge. [F3, D10, D12]
+tangent) hold equal shares of the law, and the focus is s = 1 in the paper's coordinates, which the read does not know;
+with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by P, the tangent line's pixels per
+unit of x, §4) there are (K/π)/(1 + x²) places: the Cauchy density, K times. For even K the stage's turns are the
+places' edges, all but the seam's turn, which is the range's end; for odd K, their middles in angle (each place's
+median), not in slope. The toolbar lays out the stage (the definition; reading: of Tom's "what you have created is the
+stage", said of the demo); its K buttons are the stage's K places as drawn (reading). On the page each button is centred
+on its turn, so for odd K the buttons are the places, and for even K they stand half a place off them, the median inside
+the focus button and not on an edge. [F3, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
-**Two dials.** The median is the write's first dial (reading, from Tom's "the other dial" for the error dial) and the
-error dial its second: how much distortion the write allows (Claude's wording). The toolbar works fine with distortions;
-it is just not uniform. On a toolbar of square buttons the distortion would be the total space between the buttons. For
-the toolbar how much to allow is an aesthetic question; for other relation spaces it may be functional. Where K is not
-laid seamlessly over the read's horizon, the write has gaps (Claude's joining of the two), and maybe the write will
-write nonsense. Which way of laying cells the write takes is the dials question (reading: one dial or both), unique to
-each relation space and embedded read, and so is how distortion affects the read and the write. The fisheye distortion
-factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom: an observation of that relation space
-and that toolbar, T53); the demo could be used to derive K (reading: `fisheye-dial.html`, its toolbar; the 30 is of
-draw's toolbar, not of that page, where K = 30 leaves about 340 pixels of gaps by the formula below). [D9, S8]
+**Two dials.** The median is the write's first dial (reading, from Tom's "the other dial" for the error dial, and the
+median in the write's toolkit) and the error dial its second: how much distortion the write allows (Claude's wording).
+The toolbar works fine with distortions; it is just not uniform. On a toolbar of square buttons the distortion would be
+the total space between the buttons. For the toolbar how much to allow is an aesthetic question; for other relation
+spaces it may be functional. Where K is not laid seamlessly over the read's horizon, the write has gaps (Claude's
+joining of the two), and maybe the write will write nonsense. Which way of laying cells the write takes is the dials
+question (reading: one dial or both), unique to each relation space and embedded read, and so is how distortion affects
+the read and the write. The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not
+noticeable (Tom: an observation of that relation space and that toolbar, T53); the demo could be used to derive K
+(reading: `fisheye-dial.html`, its toolbar; reading: the 30 is of the toolbar Tom speaks of, not of that page, where at
+S = 896, w = 44 the page's K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; the first-order formula below
+gives 340, too high at small K). [D9, S8]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
-w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it (the focus place itself is then a little
-under w; flat buttons and places agree to first order). The place at x spans about w(1 + x²), so its gap is about w·x².
-Over a bar of length S centred on the focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈
-(π/w)·√(S³/(12G)); in buttons, with n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places even
-in angle, or of equal share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44, K is 87, 171 and
-536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, about 3% high at G = 1; the formula's own
-first-term error, against a continuous form (84, 173, 550), falls as K grows, and the 3% is mostly from the page's
-counting of part buttons at the bar's ends (`runs/fdk/check.py`). This K comes from the dial, the button size and the
-bar's length, not from the median's value; how this stands to the median "needed for K" is open (§8). Exact mathematics
-on a made-up layout, never evidence about the world. [F4, S8, §4]
+w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
+from it (the focus place itself is then a little under w; flat buttons and places agree to first order). The place at x
+spans about w(1 + x²), so its gap is about w·x². Over a bar of length S centred on the focus, as the page lays it, the
+total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, with n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only
+equal flat cells have gaps: places even in angle, or of equal share, touch end to end. On the page `fisheye-dial.html`,
+at S = 896 and w = 44, K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, about
+3% high at G = 1; the formula's own first-term error, against a continuous form (84, 173, 550), falls as K grows, and
+the 3% is mostly from the page's counting of part buttons at the bar's ends (`runs/fdk/check.py`). This K comes from the
+dial, the button size and the bar's length, not from the median's value; how this stands to the median "needed for K" is
+open (§8). Exact mathematics on a made-up layout, never evidence about the world. [F4, S8, §4]
 
 ## 5. The interlock: the paint and the boxes
 
 **What is laid on what.** The paint is continuous; it is the world's, and it can move. The read's buttons are boxes laid
-on it, re-laid in every read; the paint a box holds changes when the boxes are re-laid (reading). There are two
-freedoms, the paint and the boxes, and each can be moved relative to the other. The buttons are discrete in count and
-continuous, because they loop around into a continuous circle: that is the interlock. Written as mathematics, the
-buttons are ℤ/Kℤ: the line taken K at a time round a circle, ℝ → ℝ/Kℤ, is continuous, and its places, ℤ/Kℤ, discrete.
-The K buttons are reused and loop around to capture the complete system. Each part of the paint is given a button, but
-not literally, because K is discrete: a button holds a stretch, not a part. [S10, F5]
+on it, re-laid in every read; the paint changes when the buttons are moved; the paint a box holds changes when the boxes
+are re-laid (reading). There are two freedoms, the paint and the boxes, and each can be moved relative to the other. The
+buttons are discrete in count and continuous, because they loop around into a continuous circle: that is the interlock.
+Written as mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a circle, ℝ → ℝ/Kℤ, is continuous, and
+its places, ℤ/Kℤ, discrete. The K buttons are reused and loop around to capture the complete system. Each part of the
+paint is given a button, but not literally, because K is discrete: a button holds a stretch, not a part. [S10, F5]
 
 **Written out.** The paint is p(u, t), u along a line with no end, the unwrapped turn (not the toolbar's tangent line of
 §3 and §4), in buttons for this read's K (K buttons to the stage's half turn, π, and K taken to be the same from read to
@@ -157,13 +160,13 @@ The Cauchy mechanism can be stated without an angle, as the one weight the excha
 (Reading: the exchange s → 1/s, the doubling s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs the
 signed slope over the whole line, more than the quarter turn of §1, which Tom's approved words do not give (Claude's
 extension). There the even turn is uniform on the signed half turn. Among weights with a density, only the even turn is
-unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for
-the even turn, and Proposition 5, the handover s → ½(s − 1/s); uniqueness from ergodicity is a standard step taken
-here). The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn, so
-uniqueness for one is uniqueness for the other; it is named because the cited proposition is stated for it. The exchange
-leaves the even turn unchanged as well, so it is the one weight named above. The relation space's own, needing no
-premise, is the pair, the ends and the exchange. Whether a weight with no density is unchanged by both is not settled.
-[S11, F7]
+unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic
+for the even turn, and Proposition 5, the handover s → ½(s − 1/s); uniqueness from ergodicity is a standard step taken
+here). The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn (with
+h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other; it is named because the
+cited proposition is stated for it. The exchange leaves the even turn unchanged as well, so it is the one weight named
+above. The relation space's own, needing no premise, is the pair, the ends and the exchange. Whether a weight with no
+density is unchanged by both is not settled. [S11, F7]
 
 ## 7. Embedding and members
 
