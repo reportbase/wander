@@ -95,6 +95,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   side of the median, every edge proportional to γ). (Reading: on the stage the places are densest at the focus and
   widen toward the horizon (F3), a read whose capacity is focused near; the far environment, however far it extends,
   still gets places, only wider ones.)
+- **S14. Ways to know it.** Whether A and B are both known, one known, or neither, the relation space itself is
+  unchanged; these are just different ways to know it. When A or B is not known, all you have is a and b (T7).
 
 ## 3. What follows
 
@@ -165,7 +167,6 @@ Illustration, not derived:
 
 - Gravity (T16, "gravity can say how compared to b with out division"), left open: how a relation space interacts with
   the larger environment, which is unique to each relation space (T62).
-- T7's cases, A known and B not, and neither known, in which all one has is a and b.
 - What the read with A ≠ B is a read of, there being no relation space (S2).
 - Which way of laying cells the write takes (T42).
 - What the write writes in a gap, and whether "may write nonsense" (T37) is sometimes or always.
@@ -319,3 +320,4 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   as Claude offered them: "Yes".
 - **T62.** "leave gravity as an open question, the relation spaces interaction with the larger environment is unique to
   each relation space." (Asked whether T16's "gravity" was "we can say", or gravity as a balance.)
+- **T63.** "ok" (Asked whether to add T7 as S14, "Ways to know it", and close its open question.)
