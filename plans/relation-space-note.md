@@ -23,15 +23,15 @@ no R number is cited but R1982's, to say it is archived. The working that led he
    scale, and A = B says the two have the same scale (T26). If all of a and b are known, every way they stand, the whole
    relation space is known (T2), and with it A/B = 1, which is why A and B are written in capitals (T28): their ratio,
    never their size. Classical: a shape without a size (similar figures; homogeneous coordinates) (T3, T27). (Claude:
-   the definition is read under item 2, a relation space being had only with A = B.)
+   the size of A and B comes only from a scale injected or given, item 6. The definition is read under item 2, a
+   relation space being had only with A = B.)
 2. **A = B by definition.** Relations are anchored to each other, so they are equal to each other by definition: no A =
    B assignment is even needed (T30). "The same size" in T8 is the same scale (T26), the capitals meaning A/B = 1 (T28).
    If A ≠ B there is no relation space (T9).
 3. **Two reads.** The outside read is the Gaussian mean; the inside read is the Cauchy median. Both assume A = B, to get
    the unit circle (T29).
 4. **A = B: the unit circle.** The two relations have the same scale and form a circle (T21, T26). A = B says only that
-   the two are equal at 1, and gives no scale (T17). Stating A = B births the unit circle and geometry (T14). From
-   outside, both are seen in one read (T20, T21).
+   the two are equal at 1, and gives no scale (T17). Stating A = B births the unit circle and geometry (T14).
 5. **A ≠ B: an ellipse.** The two relations have different scales and form an ellipse and are not a full relation (T21):
    there is no relation space (T9).
 6. **Scale.** A scale is a further step: after A = B, geometry must inject one (T11). With a drawn shape the scale is
@@ -43,7 +43,8 @@ no R number is cited but R1982's, to say it is archived. The working that led he
    (T13). Inside, one stands on a particular a/b with no idea which a or which b (T23).
 8. **Inside: the nexus.** One position is preferred, the nexus, where a = b, and it is preferred because it is the one
    position where a = b (T15, T16). Without knowing A and B, how a stands to b is said by their relation alone, with no
-   division (T16). The nexus is the median: half of the read's capacity lies before it and half after (T16, T29).
+   division (T16, with §2's reading of "gravity can say"). The nexus is the median: half of the read's capacity lies
+   before it and half after (T16, T29).
 
 ## 2. Tom's words
 
@@ -88,10 +89,13 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
 - **T23.** "yes. from inside the relation, you stand on a particular a/b but you have no idea which a or which b."
 - **T24.** "a relation space consists of two relations, the set of all the ways the two relations can stand relative to
   each other. from all of one relation to none of the other relation and the inverse."
-- **T25.** "drop the apple and hemisphere pictures, apparently metaphor is not allowed." \1
+- **T25.** "drop the apple and hemisphere pictures, apparently metaphor is not allowed."
+- **T26.** "No, A and B are the relations scale. A = B says they have the same scale. a and b are a pair that says how
+  much of a and how much of b"
 - **T27.** "this is standard stuff from classical." (Asked whether knowing every way a and b stand gives A and B, or
   only A = B.)
-- **T28.** "A and B are uppercase because A/B=1"
+- **T28.** "A and B are uppercase because A/B=1". Then, of item 1's wording from "and with it A/B = 1" to "(T3, T27)",
+  offered by Claude: "yes".
 - **T29.** "no. the outside read is the gaussian mean. the inside read is cauchy median. both assume A=B, to get the
   unit circle." (Asked whether assigning A = B is the read from outside and not assigning it the read from inside.)
 - **T30.** "relations are anchored to each other, so they are equal to each other by definition. no A=B assignment is
@@ -130,12 +134,12 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   Cauchy's, with median √3. Any law unchanged when a and b swap has its median at a = b (a + b = 1 with a uniform gives
   density 1/(1 + s)², median 1, too); what needs the uniform angle, unsigned over T24's range, is the Cauchy, not the
   median.
-- **The two reads, from one classical fact.** Take a and b as two independent Gaussians centred at 0 with the same
-  spread, which is A = B. Together they point every way alike, the unit circle (Herschel 1850, Maxwell 1860); their mean
-  is the centre, the outside read's. Their ratio b/a is exactly Cauchy; unsigned, its median is 1, the nexus, the inside
-  read's. With unequal spreads the ratio is Cauchy with its median at B/A. So the Gaussian mean and the Cauchy median
-  are two reads of one pair, and the median sits at the nexus only with A = B (T29). A reading of how T29's two reads
-  stand, not a proof of what they are.
+- **The two reads, from one classical fact.** Take two amounts, independent Gaussians centred at 0 with the same spread,
+  which is A = B; these carry scale, and the pair a, b of T26 is how they stand, which carries none. Their directions
+  come out alike all round (Herschel 1850, Maxwell 1860). Their mean is 0, the centre: where a mean sits, not yet what
+  the outside read reads. Their ratio is exactly Cauchy; unsigned, its median is 1, the nexus, the inside read's. With
+  unequal spreads the ratio is Cauchy with scale B/A: signed, median 0; unsigned, median B/A. That B/A is the amounts'
+  and not the pair's (next item). A reading of how T29's two reads stand, not a proof of what they are.
 - **Circle and ellipse from the scales.** With the pair a = cos θ, b = sin θ given the scales, the points (A cos θ, B
   sin θ) for every way the two stand form a circle when A = B and an ellipse with half-axes A and B when A ≠ B: items 4
   and 5, and T8's H = V. The amounts' slope is then (B/A)·(b/a); the pair's own slope b/a carries no scale, and is never
@@ -165,7 +169,6 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **Home and the horizon** (T18). **The thumb, the paint, physical space and the bridge.**
 - **A full relation** (item 5, T21). **A position**; **H and V** (T8); **scale**, beyond that A and B are it (T26).
 - **T16's "this"** in "this is the median": item 8 reads it as the nexus.
-- "Single vantage" is the read from inside (item 7); the outside read has no other name than the Gaussian mean.
 
 ## 5. Open
 
@@ -174,7 +177,8 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - What the read with A ≠ B (item 5) is a read of, there being no relation space (T9).
 - How a read from inside, knowing neither which a nor which b (T23), finds that it is at the nexus (item 8). §3's
   reading: by order alone.
-
+- Whether T15's preferred position "when you don't assign A equals to B" holds for the inside read, which assumes A = B
+  (T29): whether to assume and to assign differ, now that T30 makes assigning unneeded. Item 8 keeps the nexus inside.
 - Whether T16's "gravity can say" meant "we can say" or gravity.
 - Whether §2's readings stand, among them T23's "a/b" as a pair.
 - T7's cases, A known and B not, and neither known: where they stand in §1.
@@ -184,7 +188,8 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - Whether the kept rules in `docs/rules.md` ("Wording (kept)", "Where things go", "The engine and crowds"), which cite
   archived R numbers and use terms §4 lists (the stage, the paint, the write, the single and dual vantage), stand until
   those terms are defined. Claude's reading of the governing clause, until Tom says: where they use a term §4 lists,
-  they do not define it.
+  they do not define it. "Where things go" also sets the archived papers' structure (Part I standing over later parts,
+  section numbers, what stands before the physics paper's abstract), which the rewrite may not keep.
 - Whether §3's readings may go into the rewrite, and as what: as Claude's readings, marked, or not until Tom rules them.
 - The rewrite of the papers, from §1: what of the archived papers (the read–write cycle, the primes, the engine) is
   compatible with §1 and may be carried over. §1 covers the relation space only.
