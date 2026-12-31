@@ -18,8 +18,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   of one to all of the other).
 - **D2. a and b.** The pair saying how much of the one relation and how much of the other (T26). a and b carry no scale
   (T4).
-- **D3. A and B.** The relations' scales (T26). They are written in capitals because A/B = 1 (T28). Classical does not
-  talk about A and B: a and b refer to the same relation space, so there is no separate A and B (T72).
+- **D3.** Removed: there is no A or B (T74).
 - **D4. Unembedded and embedded.** Unembedded is the scale, embedded is the relation (T38; named in T69, where T38 said
   outside and inside).
 - **D5. The read and the write.** The unembedded does not read or write; it only counts. The read is Cauchy and is
@@ -44,27 +43,16 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 
 ## 2. What holds
 
-- **S1. A = B by definition.** The relation space being all the ways two relations stand to each other, the two are of
-  equal size by definition (T40); relations are anchored to each other, so no assignment of A = B is needed (T30): every
-  way A stands has a B counterpart standing (T71). (Reading: "equal size" is T26's same scale.)
-- **S2. No relation space without it.** If A ≠ B there is no relation space (T9); two relations of different scales form
-  an ellipse and are not a full relation (T21).
-- **S3. Knowing a and b.** If a and b are known, the complete relation space is known (T2), and with it A/B = 1: their
-  ratio, never their size (T28, the wording Tom said yes to).
-- **S4. Scale.** A = B gives no scale; it says the two are equal at 1 (T17). Geometry, after declaring A = B, must
-  inject a scale (T11); with a drawn shape you get scale for free (T12); A = B is true, but the cost is assuming that A
-  and B are known, and they often are, as with a drawn shape (T10); where they are in fact known it works wonderfully
-  (T14).
-- **S5. Counting and reading.** The unembedded counts and the embedded reads (T70). A = B gives the unit circle and
-  geometry (T14). (T29 had the outside read as the Gaussian mean and the inside read as the Cauchy median. Under T70 the
-  first is a count, not a read; Claude's reading is that the Gaussian mean is the unembedded's count.)
-- **S6. Embedded.** A and B are not in the single vantage's vocabulary, only a and b; they still exist, in the
-  background, driving the relation space, neither known nor knowable to a single vantage, and not considered (T13;
-  reading: T13's "shv" is the single vantage). Embedded, one stands on a particular a/b with no idea which a or which b
-  (T23). The embedded read has a single vantage, and that brings the Cauchy mechanism (T21). (T21 had it so when A = B
-  is assumed, and T29 had both reads assume A = B; those give way to T30, no assignment of A = B being needed, T71.) An
-  embedded read has no idea about A relative to B, so A ≠ B is possible; how that affects the embedded read is unknown
-  (T64). (Reading: S2 and T30 say what a relation space is; T64 says what the embedded read can know.)
+- **S1. Anchored.** The relation space is all the ways two relations stand to each other (T40); relations are anchored
+  to each other (T30, T71).
+- **S2.** Removed: there is no A or B (T74).
+- **S3. Knowing a and b.** If a and b are known, the complete relation space is known (T2).
+- **S4.** Removed: there is no A or B (T74).
+- **S5. Counting and reading.** The unembedded counts and the embedded reads (T70). (T29 had the outside read as the
+  Gaussian mean and the inside read as the Cauchy median. Under T70 the first is a count, not a read; Claude's reading
+  is that the Gaussian mean is the unembedded's count.)
+- **S6. Embedded.** Embedded, one stands on a particular a/b with no idea which a or which b (T23). The embedded read
+  has a single vantage, and that brings the Cauchy mechanism (T21, T74).
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T52). Tom does not think a = b is preferred:
   the embedded reader has no idea where it is located in the relation space (T59, T23). The write sets the median, and
@@ -105,8 +93,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   each side of the median, every edge proportional to γ). (Reading: on the stage the places are densest at the focus and
   widen toward the horizon (F3), a read whose capacity is focused near; the far environment, however far it extends,
   still gets places, only wider ones.)
-- **S14. Ways to know it.** Whether A and B are both known, one known, or neither, the relation space itself is
-  unchanged; these are just different ways to know it. When A or B is not known, all you have is a and b (T7).
+- **S14.** Removed: there is no A or B (T74).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68;
   from the archived *Reads and Writes* §2, "K is a read's, and not three members' at once",
   `papers/archive/rw-2026-12-30/reads-and-writes.md`, checked by `runs/k-for-three/check.py`).
@@ -161,15 +148,6 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   settled here; the archived paper says "the one smooth rational weight". The archived paper says "needing no premise
   about a weight" and "the weight is laid on them"; S11 keeps Tom's approved wording.
 
-Illustration, not derived:
-
-- **I1. Counting and reading, illustrated** (S5). Not a derivation: it reads A and B as the spreads of two amounts,
-  which S5 does not say. Two independent Gaussian amounts, centred at 0, with the same spread, A = B: their mean is 0
-  whatever the spreads, so it does not show the unembedded count's A = B; their ratio is exactly Cauchy, unsigned median
-  1 (classical). With unequal spreads the ratio is Cauchy with scale B/A; that B/A is the amounts', never the pair's,
-  which carries no scale (D2). (The two spreads are the amounts', not A and B, which classical does not have, T72.) The
-  points (A cos θ, B sin θ) form a circle when A = B and an ellipse when A ≠ B (S2).
-
 ## 4. Open
 
 - How the median is chosen (T50, T51: a dynamic choice, on factors known only to the discrete thing).
@@ -180,8 +158,6 @@ Illustration, not derived:
   and §2 say (T18).
 - Gravity (T16, "gravity can say how compared to b with out division"), left open: how a relation space interacts with
   the larger environment, which is unique to each relation space (T62).
-- How A ≠ B affects the embedded read (T64).
-- How T64's "A ≠ B is possible" stands to S2's "no relation space" and T30's "equal by definition".
 - The rewrite of the papers: what of the archived papers is compatible with this note.
 
 ## 5. Tom's words
@@ -349,3 +325,7 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
 - **T72.** "classical does not talk about A and B because a and b refer to the same relation space.   so there is no
   separate A and B." Then, of D3's addition and I1's note as Claude offered them: "yes.  it removes our mistake
   completely."
+- **T73.** "just remove any A B notes" (After a cold read found T72 against S4 and S5, and I1 using A and B.)
+- **T74.** "there is no A or B" (Asked whether T73 meant the notes only, also what conflicts with T72, or every A and B
+  statement.) D3, S2, S4 and S14 are removed, their numbers kept; S1, S3, S5 and S6 lose their A and B; I1 and §4's two
+  A ≠ B items are taken out.
