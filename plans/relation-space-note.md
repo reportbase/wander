@@ -25,11 +25,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   always embedded, and only something embedded can write (T70). (T38 had the outside as the write; T70 replaces that.)
 - **D6. The median.** A position relative to the location of the discrete thing, not the relation space (T61; T60 said
   relative to the read), created by the choice of a thumb; the thumb and the median are the same idea (T32); the write
-  sets it (T39). (Reading: so the thing need not know where it is (T59) to place it. Notation: γ, the way (1, γ),
-  measured in the read's own frame, not a place in the relation space.)
-- **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is the
-  region about the discrete thing, its immediate environment (T50), and the far field the rest; where it sits is open,
-  §4.)
+  sets it (T39). (Reading: so the thing need not know where it is (T59) to place it. Notation: γ, the way (1, γ).)
+- **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
+  region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
+  where it sits is open, §4.)
 - **D8. K.** What follows from the median (T33). (Reading: Tom's "k" is K, the count of the read's places.)
 - **D9. The error dial.** The write's second dial (T33): how much distortion the write allows (Claude's wording, from
   the question put in T56; T55 took out "break down"). The toolbar works fine with distortions; it is just not uniform
@@ -38,7 +37,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D10. The stage.** What the toolbar lays out (T43; reading: T43 says of the demo, "what you have created is the
   stage"). (Reading, from `fisheye-dial.html` and draw's toolbars: K places, place k at the turn kπ/K from the focus,
   laid on a line by its tangent.)
-- **D11. The play.** What is rotated through the stage (T43). **The paint** is continuous (T44).
+- **D11. The play.** What is rotated through the stage (T43).
 - **D12. The buttons.** The K buttons (T44, T47). (Reading: the stage's K places as drawn on the toolbar.)
 - **D13. The proportional near field.** The immediate environment of a discrete thing, where its read capacity must be
   focused, because it has the most impact (T50).
@@ -71,10 +70,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
   circle: that is the interlock (T44). The K buttons are reused, being discrete, and loop around continuously to capture
-  the complete system (T47). The paint is the world's, and it can move; the buttons are boxes laid on it (T78, T79),
-  re-laid in every read (T81). There are two freedoms, the paint and the boxes laid on it; each can be moved relative to
-  the other (T80). The paint changes when the buttons are moved (T44). Each part of the continuous paint is given a
-  button, but not literally, because K is discrete (T46).
+  the complete system (T47). The paint is continuous (T44). It is the world's, and it can move; the buttons are boxes
+  laid on it (T78, T79), re-laid in every read (T81). There are two freedoms, the paint and the boxes laid on it; each
+  can be moved relative to the other (T80). The paint changes when the buttons are moved (T44; reading: the paint a box
+  holds changes when the boxes are re-laid, T81). Each part of the continuous paint is given a button, but not
+  literally, because K is discrete (T46).
 - **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn; it can be stated without an angle, as the
   one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s; the doubling a ratio
   composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a sign so that s runs
@@ -90,10 +90,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   immediate environment has the most impact, so its read capacity must be focused there: the proportional near field
   (T50). The far field becomes logarithmically less impactful. A discrete thing can optimize its discrete read capacity
   by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors known
-  only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after; a
-  smaller median gives more of the read capacity to the near field and serves as a zoom (T52; F2 gives K/2 places each
-  side of the median; whether the zoom follows is open, §4). (Reading: on the stage the places are densest at the focus,
-  per unit of tangent (F3), and widen toward the horizon (F3), a read whose capacity is focused near; the far
+  only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after; T52
+  says a smaller median gives more of the read capacity to the near field and serves as a zoom; F2 gives K/2 places each
+  side of the median, and whether the zoom follows is open (§4). (Reading: on the stage the places are densest at the
+  focus, per unit of tangent (F3), and widen toward the horizon (F3), a read whose capacity is focused near; the far
   environment, however far it extends, still gets places, only wider ones.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68;
@@ -137,14 +137,15 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   it can change on its own. The buttons are ℤ/Kℤ, the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and
   its places ℤ/Kℤ, discrete. Button k holds the stretch [m − ½, m + ½) of the line, m the one of k, k ± K, k ± 2K …
   within K/2 buttons of F: m = k + K·round((F − k)/K), a tie at F − k = ±K/2 (the seam, F6) taken to the side ahead of
-  F. As F moves past k ± K/2, m steps by K and button k takes a new stretch: the buttons are reused, and the paint each
-  holds changes. At any F the K buttons hold K stretches, one run of the line about F; as F goes on, every point of the
-  line is held in turn, by at most one button at a time: so, looping, the K buttons capture the whole paint; but a
-  button holds a stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec
-  2026), checked in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives
-  the same places new paint; the page keeps a box on its stretch from one turn to the next until the seam, which is how
-  the page draws it, not part of the read. (Reading: between two reads the paint can change, p(u, t), and the next F can
-  be anywhere, so a box can sit anywhere against the paint: the two freedoms of S10.)
+  F. Over successive reads, as F moves past k ± K/2, m steps by K and button k takes a new stretch: the buttons are
+  reused, and the paint each holds changes. At any F the K buttons hold K stretches, one run of the line about F; if
+  successive reads' F go along the line, every point of it is held in turn, by at most one button at a time: so,
+  looping, the K buttons capture the whole paint; but a button holds a stretch, not a part, because K is discrete: not
+  literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons
+  carries the stretches with the buttons, by K buttons gives the same places new paint; the page keeps a box on its
+  stretch from one turn to the next until the seam, which is how the page draws it, not part of the read. (Reading:
+  between two reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere against the
+  paint: the two freedoms of S10.)
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, the stretch a button holds changes only at
   F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves at one end and comes in at
   the other with the stretch K along. The circle has no end of its own, so the seam is the stage's, set by the focus,
@@ -170,6 +171,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - Where a near field of fixed size sits, and whether T52's zoom holds there: counted from s = 0, a smaller median puts
   more places within r (F2); about the median it does not (F3); T59 and T61 weigh against a fixed place in the relation
   space.
+- How the median, relative to the discrete thing (D6, T61), stands to F1 and F2, which place it at s = γ on the slope.
 - The rewrite of the papers: what of the archived papers is compatible with this note.
 
 ## 5. Tom's words
@@ -357,3 +359,4 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   Then, of S10's addition as Claude offered it: "yes".
 - **T81.** "the boxes are re-laid in every read" (After a cold read found S10 and F5 at odds on the paint.) Then, of
   S10, F5, D6 and S13 as Claude offered them: "yes".
+- **T82.** "yes" (Asked, after the twentieth cold read, whether to fix S10, F5, D6, S13, D7 and D11 as Claude proposed.)
