@@ -56,19 +56,22 @@ places' edges fall against their count 1 to K, §3; what "other way around" turn
 open, §8). The embedded read defines the median of the tangent curve. Asked whether the zoom is the read moving the
 median along the tangent curve, Tom said yes: the embedded read splits the tangent curve, putting 1/2 boxes on each side
 (reading: K fixes that half its boxes lie on each side; from outside, in the paper's coordinate s, the median shows as
-γ, where the curve passes s = γ, with no bend there, the curve steepening throughout; how the move shows on the paint is
-open, §8; in s, one of the layouts open in §8). The read simply picks a point away from home to define the median; the
-Cauchy is the tangent and takes care of the rest; a closer picked point means more of the K capacity is closer to home
-(Tom; that this answers the question his "yes" was given to, whether the median is at home, is a reading, §8. Reading,
-Claude's mathematics, on the home-outward layout, whether K lie on each side of home or K in all being open, §8: on a
-line from home out, the paper's curve in §3 with m for γ and home where §3 has s = 0, whether home is there, at the
-stage's seam and the relation space has an end, which would fix the reader's place in it although it has no idea where
-it is located, being open with the layout, the edges are at m·tan(πj/2K), m the picked point, half the places between
-home and m and half between m and the horizon; on it, holding K places, the density, (2K/π)·m/(m² + r²) at distance r
-from home, is largest at home (with K split across two sides of home, each side's figures are half these); by count the
-median is the middle of the places 1 to K, by place the picked point, one median taken two ways; at K = 16 and m = 1 the
-first place is 0.098 wide, §3). (Tom's approved reading: the reader chooses its median and sets it by its own write. How
-this stands to the read defining and picking it is open, §8.) [S7, D6, F2, §4]
+γ, where the curve passes s = γ, with no bend there, the curve steepening throughout, the median being where its ratio
+from edge to edge is least; how the move shows on the paint is open, §8; in s, one of the layouts open in §8). The read
+simply picks a point away from home to define the median; the Cauchy is the tangent and takes care of the rest; a closer
+picked point means more of the K capacity is closer to home (Tom; that this answers the question his "yes" was given to,
+whether the median is at home, is a reading, §8. Reading, Claude's mathematics, on the home-outward layout, whether K
+lie on each side of home or K in all being open, §8: on a line from home out, the paper's curve in §3 with m for γ and
+home where §3 has s = 0, Claude's taking this line as the paper's s, home at the stage's seam where the relation space
+has an end, would fix the reader's place in it although it has no idea where it is located; taken as the read's own
+coordinate r ≥ 0, with no link to s, the line keeps all of Tom's words and has no such clash; which is meant is open
+with the layout, the edges are at m·tan(πj/2K), m the picked point, half the places between home and m and half between
+m and the horizon; on it, holding K places, the density, (2K/π)·m/(m² + r²) at distance r from home, is largest at home
+(with K split across two sides of home, K/2 places a side, each side's density and counts are half these, its edges
+m·tan(πj/K), each place twice as wide, and the count median of all K is then at home); by count the median is the middle
+of the places 1 to K, by place the picked point, one median taken two ways; at K = 16 and m = 1, with K on the one line,
+the first place is 0.098 wide, §3). (Tom's approved reading: the reader chooses its median and sets it by its own write.
+How this stands to the read defining and picking it is open, §8.) [S7, D6, F2, §4]
 
 **Defined, and where.** Tom does not think the median is forced; it is needed for K (how this stands to Tom's later
 "median splits K", which replaces "K follows from the median", is open, §8), and a median is absolutely required somehow
@@ -149,14 +152,14 @@ size; how that stands to a median needing a known start, end and size is open (�
 with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone do not
 fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
 premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median falls in the
-paper's coordinates, a description from outside (the read picks that point itself, away from home, Tom's later word, and
-knows it in its own terms; where it falls in the paper's s, as γ, the read does not know); so choosing the thumb places
-the reader's median there (that the thumb and the median are one idea is taken as given from D6; that the law's median
-is at s = γ follows under the premise). The stage below rests on the even turn (reading: at thumb 1). Uniform in a would
-give another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b takes thumb γ to
-1/γ, and fixes the law's median only at γ = 1, where it falls on the relation space's. Here s is the paper's coordinate
-on the relation space and γ its parameter (reading: not anything the read knows as γ, though it knows its own picked
-point). [F1, D5, D6, S6, D14]
+paper's coordinates, a description from outside (the read picks that point itself, away from home, Tom's later word,
+and, as a reading, knows it in its own terms but not where it falls in the paper's s, as γ); so choosing the thumb
+places the reader's median there (that the thumb and the median are one idea is taken as given from D6; that the law's
+median is at s = γ follows under the premise). The stage below rests on the even turn (reading: at thumb 1). Uniform in
+a would give another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b takes thumb
+γ to 1/γ, and fixes the law's median only at γ = 1, where it falls on the relation space's. Here s is the paper's
+coordinate on the relation space and γ its parameter (reading: not anything the read knows as γ, though it knows its own
+picked point). [F1, D5, D6, S6, D14]
 
 **The places.** Given K and the reader's median, K places holding equal shares (a premise; the stage below lays such
 places) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s only once the reader's median is chosen (in the
@@ -293,26 +296,26 @@ The Cauchy mechanism, which rests on the even turn (reading: at thumb 1, §1), c
 weight the exchange and the doubling leave unchanged (below). The relation space's own, needing no premise, is the pair,
 the ends and the exchange (wording Tom approved, taken from the archived paper's "What it rests on" with one word
 dropped at Tom's later word and a reading added). (Reading: the exchange s → 1/s, the doubling a ratio composed with
-itself, s ⊕ s = 2s/(1 − s²).) [S11] The handover, s → ½(s − 1/s), is not part of the weight as Tom approved it (he had
-it taken out of that wording; §5 of the note, T48); it is the doubling a quarter turn on, §3's identity, and enters only
-in the uniqueness argument below, where Proposition 5 carries the doubling's ergodicity over to it. [F7; the note's §5,
-T48] The doubling sends s > 1 below 0, so it needs the signed slope over the whole line, more than the quarter turn of
-§1, which Tom's approved words do not give (reading). There the even turn is uniform on the signed turn, and the
-doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every equation below is mod π (F7 takes the doubling a half
-turn round, which is mod π). Among weights with a density, only the even turn is unchanged by the doubling (classical:
-Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for the even turn, and Proposition 5,
-which carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on s² + 1 (both checked against the
-paper, 31 Dec 2026; the archived paper had cited Lemma 6 for the handover); uniqueness from ergodicity is a standard
-step taken here). For the handover, the conjugacy below also does this: carrying the doubling's uniqueness over by the
-conjugacy. The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn and
-takes weights with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for
-one is uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is the one weight named
-above. With the exchange the density is not needed (Claude's derivation, checked by hand): a weight unchanged by the
-doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D,
-by N, and so by N∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod
-π) to two of the grid one level down, of half its length, a quarter turn apart, which that shift exchanges, so each
-holds half its weight: every such interval holds its share, and the weight is the even turn, with or without a density.
-[S11, F7]
+itself, s ⊕ s = 2s/(1 − s²).) [S11] The handover, s → ½(s − 1/s), is not part of the weight as Tom approved it (it was
+taken out of that wording after Tom's objection, "you added it"; §5 of the note, T48); it is the doubling a quarter turn
+on, §3's identity, and enters only in the uniqueness argument below, where Proposition 5 carries the doubling's
+ergodicity over to it. [F7; the note's §5, T48] The doubling sends s > 1 below 0, so it needs the signed slope over the
+whole line, more than the quarter turn of §1, which Tom's approved words do not give (reading). There the even turn is
+uniform on the signed turn, and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every equation below is
+mod π (F7 takes the doubling a half turn round, which is mod π). Among weights with a density, only the even turn is
+unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for
+the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on
+s² + 1 (both checked against the paper, 31 Dec 2026; the archived paper had cited Lemma 6 for the handover); uniqueness
+from ergodicity is a standard step taken here). For the handover, the conjugacy below also does this: carrying the
+doubling's uniqueness over by the conjugacy. The handover is the doubling a quarter turn on, conjugate to it by a
+rotation that keeps the even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2,
+h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged
+as well, so it is the one weight named above. With the exchange the density is not needed (Claude's derivation, checked
+by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ),
+N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval
+[kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the grid one level down, of half its length, a quarter turn
+apart, which that shift exchanges, so each holds half its weight: every such interval holds its share, and the weight is
+the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 
@@ -384,11 +387,13 @@ concerned how to lay its K) [§4, D6].
   home (the toolbar; home the focus, where |x| = 1 gives a point away from home on each side, splitting that side's
   nearer places from its farther), or from home out to the horizon, home first and the horizon last (one median away
   from home; in s from 0, s = 0 is the stage's seam, and home there would be an end of the relation space, fixing the
-  reader's place in it, against Tom's words that it has no idea where it is located). Tom puts the median at a point
-  away from home (reading: his "yes" answered a question asking whether the median is at home; his words "away from
-  home" are taken as the answer); both layouts have such a point, so his words do not choose between them. Whether K
-  places lie out from home on each side, or K in all, asked of Tom. Also open: what Tom's "other way around" turns
-  round.
+  reader's place in it, against Tom's words that it has no idea where it is located, a clash that comes from Claude's
+  taking the line as s, not from Tom's words; on the read's own coordinate there is none). Two of Tom's answers were to
+  questions about this line (whether the halves are on the read's line from home out to the horizon; whether the read
+  counts from home out), and neither says yes or no to it. Tom puts the median at a point away from home (reading: his
+  "yes" answered a question asking whether the median is at home; his words "away from home" are taken as the answer);
+  both layouts have such a point, so his words do not choose between them. Whether K places lie out from home on each
+  side, or K in all, asked of Tom. Also open: what Tom's "other way around" turns round.
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point.

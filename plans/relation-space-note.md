@@ -41,14 +41,16 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   is at home, by its words "away from home", is open, §4. The picked point m is the read's own median, so Claude's
   earlier reading, from T105, that the read has no γ in its own terms is withdrawn; on a line from home out, the Cauchy
   lays the edges at m·tan(πj/2K), half the places between home and m and half between m and the horizon, F2's curve with
-  m for γ and home where F2 has s = 0; whether home is there, where F3 puts the stage's seam and the relation space has
-  an end, which would fix the reader's place in it against T59, T61 and T89, is open with the layout, §4; on this line,
-  holding K places, the density, (2K/π)·m/(m² + r²) at distance r from home, is largest at home, as T104 says (with K
-  split across two sides of home, each side's figures are half these); in the note's s, from outside, m is γ, T101's
-  approved reading. By count its median is the middle of its places 1 to K, T103 with T52's half before and half after,
-  for even K an edge between two places, F2, which split being open, §4; by place it is the picked point, one median
-  taken two ways, on the home-outward reading. Whether K places lie out from home on each side, or K in all, is open,
-  §4.)
+  m for γ; Claude's choice to take this line as F2's s, home at s = 0, where F3 puts the stage's seam and the relation
+  space has an end, would fix the reader's place in it against T59, T61 and T89; taken as the read's own coordinate r ≥
+  0, with no link to s, the line keeps all of T111 and has no such clash; which is meant is open with the layout, §4; on
+  this line, holding K places, the density, (2K/π)·m/(m² + r²) at distance r from home, is largest at home, as T104 says
+  (with K split across two sides of home, K/2 places a side, each side's density and counts are half these, its edges
+  m·tan(πj/K), each place twice as wide, and the count median of all K is then at home); in the note's s, from outside,
+  m is γ, T101's approved reading. By count its median is the middle of its places 1 to K, T103 with T52's half before
+  and half after, for even K an edge between two places, F2, which split being open, §4; by place it is the picked
+  point, one median taken two ways, on the home-outward reading. Whether K places lie out from home on each side, or K
+  in all, is open, §4.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -202,8 +204,9 @@ the page are checks against its code, not derivations.
   open, §4. With the thumb γ (that premise, with D5, the read is Cauchy, and D6, its median at the thumb) the density is
   2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median (D6) falls in the note's coordinates, so choosing
   the thumb places the reader's median there (D6, taken as given, not derived here); the read does not know s = γ
-  (T101's approved reading: a description from outside; that the read does not know it is a reading, from T87). Swapping
-  a and b takes thumb γ to 1/γ; it fixes the law's median only at γ = 1, where it falls on the relation space's (D14).
+  (T101's approved reading: a description from outside; that the read does not know it is a reading, from T87); it knows
+  the point it picks, m, but not that m is γ (reading, D6). Swapping a and b takes thumb γ to 1/γ; it fixes the law's
+  median only at γ = 1, where it falls on the relation space's (D14).
 - **F2. The places need the median** (S7, S8, D8, F1; D5 and D6 through F1). K is given (a premise) and the median
   splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
   finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s, the
@@ -383,10 +386,13 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   horizon through home (the toolbar; home the focus, where F2's |x| = 1 gives a point away from home on each side,
   splitting that side's nearer places from its farther), or from home out to the horizon, home first and the horizon
   last (one median away from home, s = γ in s from 0, where s = 0 is the stage's seam, F3; home there would be an end of
-  the relation space, fixing the reader's place in it, against T59, T61 and T89). T111 puts the median at a point away
-  from home (reading: its "yes" answered a question asking whether the median is at home; its words "away from home" are
-  taken as the answer); both layouts have such a point, so T111 does not choose between them. Whether K places lie out
-  from home on each side, or K in all, asked of Tom. Also open: what T108's "other way around" turns round.
+  the relation space, fixing the reader's place in it, against T59, T61 and T89, a clash that comes from Claude's taking
+  the line as s, not from T111; on the read's own coordinate r ≥ 0 there is none, D6). T108 and T109 answered questions
+  about this line (whether the halves are on the read's line from home out to the horizon; whether the read counts from
+  home out), but neither says yes or no to it. T111 puts the median at a point away from home (reading: its "yes"
+  answered a question asking whether the median is at home; its words "away from home" are taken as the answer); both
+  layouts have such a point, so T111 does not choose between them. Whether K places lie out from home on each side, or K
+  in all, asked of Tom. Also open: what T108's "other way around" turns round.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
