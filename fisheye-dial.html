@@ -97,18 +97,25 @@ canvas.held { cursor: grabbing; }
   function nearest(f, K) { return Math.round(f) % K; }
 
   // the paint (31 Dec 2026, Tom: "the buttons are continuous because they loop around into a continuous circle but are
-  // distrete in count.  the paint is changes when move the buttons."): one continuous paint, made up, laid by turn from
-  // the focus, u = atan(slope), round the half turn and joined at the horizon (period pi), marking no start. It stays put;
-  // a button holds the paint over its own place, so turning the buttons changes the paint each holds. In the gaps no
-  // button holds it and it is not drawn. ?paint=0 the plain buttons.
-  var PAINT = q.get('paint') !== '0';
+  // distrete in count.  the paint is changes when move the buttons."; then: "the paint does not move with the buttons, it
+  // l is locked in place.   see the button array in the toolbars", and, asked whether each button's paint travels with
+  // it as draw's icons do, "yes"): one continuous paint, made up, laid round the loop of K buttons, button k holding the
+  // stretch from k − ½ to k + ½, joined where the last meets the first and marking no start. A button carries its own
+  // paint round as it turns, as draw's chips carry their icons; the stage, the places by tangent, stays. ?paint=0 the
+  // plain buttons.
+  var PAINT = q.get('paint') !== '0', STOPS = 8;
   function paintAt(u, ph) { var v = 0; for (var n = 1; n <= 5; n++) v += Math.sin(2 * n * u + ph * n * n + n) / n; return v; }
   function paintCol(u, ph) { var v = paintAt(u, ph); return 'hsl(' + Math.round(205 + 70 * v) + ',55%,' + Math.round(52 + 14 * Math.sin(2 * u + ph)) + '%)'; }
-  function clipChips(cs, w, h) { g.beginPath(); cs.forEach(function (c) { g.rect(c[0] - w / 2 + 0.5, c[1] - h / 2 + 0.5, w - 1, h - 1); }); g.clip(); }
-  function strips(dir, a0, a1, mid, P, b0, b1, ph, alpha) {        // one strip a pixel wide for each pixel along the bar
-    g.globalAlpha = alpha;
-    for (var a = Math.floor(a0); a < a1; a++) { g.fillStyle = paintCol(Math.atan((a + 0.5 - mid) / P), ph); if (dir) g.fillRect(a, b0, 1, b1 - b0); else g.fillRect(b0, a, b1 - b0, 1); }
-    g.globalAlpha = 1;
+  // button k's own stretch of the paint, laid across it (dir 1) or down it (dir 0), u the turn round the loop, period pi
+  function stretch(c0, c1, k, K, ph, dir, a, b0, b1) {
+    var gr = dir ? g.createLinearGradient(c0, 0, c1, 0) : g.createLinearGradient(0, c0, 0, c1);
+    for (var i = 0; i <= STOPS; i++) gr.addColorStop(i / STOPS, paintCol((k - 0.5 + i / STOPS) * Math.PI / K, ph));
+    g.globalAlpha = a; g.fillStyle = gr; if (dir) g.fillRect(c0, b0, c1 - c0, b1 - b0); else g.fillRect(b0, c0, b1 - b0, c1 - c0); g.globalAlpha = 1;
+  }
+  function paintChip(cx, cy, w, h, kx, Kx, ky, Ky) {
+    var x0 = cx - w / 2 + 0.5, y0 = cy - h / 2 + 0.5, x1 = x0 + w - 1, y1 = y0 + h - 1;
+    if (kx !== null) stretch(x0, x1, kx, Kx, 0, 1, 1, y0, y1);
+    if (ky !== null) stretch(y0, y1, ky, Ky, 2.1, 0, kx !== null ? 0.5 : 1, x0, x1);
   }
   function edges(cs, w, h, atIdx) {
     cs.forEach(function (c, i) { g.beginPath(); g.rect(c[0] - w / 2 + 0.5, c[1] - h / 2 + 0.5, w - 1, h - 1); g.lineWidth = i === atIdx ? 2 : 1; g.strokeStyle = i === atIdx ? col.at : col.edge; g.stroke(); });
@@ -131,8 +138,8 @@ canvas.held { cursor: grabbing; }
     g.save(); g.beginPath(); g.rect(left - GAP / 2, top - GAP / 2, spanX + GAP, spanY + GAP); g.clip();
     if (PAINT) {
       var cs = [], ai = -1;
-      for (var j = 0; j < by.K; j++) if (ys[j] !== null) for (k = 0; k < bx.K; k++) if (xs[k] !== null) { if (k === ax && j === ay) ai = cs.length; cs.push([xs[k], ys[j]]); }
-      g.save(); clipChips(cs, st.w, st.h); strips(1, left - GAP, W, mx, bx.P, top - GAP, H, 0, 1); strips(0, top - GAP, H, my, by.P, left - GAP, W, 2.1, 0.5); g.restore(); edges(cs, st.w, st.h, ai);
+      for (var j = 0; j < by.K; j++) if (ys[j] !== null) for (k = 0; k < bx.K; k++) if (xs[k] !== null) { if (k === ax && j === ay) ai = cs.length; cs.push([xs[k], ys[j]]); paintChip(xs[k], ys[j], st.w, st.h, k, bx.K, j, by.K); }
+      edges(cs, st.w, st.h, ai);
     } else for (var j = 0; j < by.K; j++) if (ys[j] !== null) for (k = 0; k < bx.K; k++) if (xs[k] !== null) chip(xs[k], ys[j], st.w, st.h, k + j, k === ax && j === ay);
     g.restore();
     // the bars stand apart from the array by a hairline, as a bar stands on its strip
@@ -140,15 +147,15 @@ canvas.held { cursor: grabbing; }
     // the bar across, by the width
     g.save(); g.beginPath(); g.rect(left - GAP / 2, 0, spanX + GAP, top - 2 * GAP); g.clip();
     if (PAINT) {
-      var ca = [], aa = -1; for (k = 0; k < bx.K; k++) if (xs[k] !== null) { if (k === ax) aa = ca.length; ca.push([xs[k], yBar]); }
-      g.save(); clipChips(ca, st.w, st.h); strips(1, left - GAP, W, mx, bx.P, 0, top, 0, 1); g.restore(); edges(ca, st.w, st.h, aa);
+      var ca = [], aa = -1; for (k = 0; k < bx.K; k++) if (xs[k] !== null) { if (k === ax) aa = ca.length; ca.push([xs[k], yBar]); paintChip(xs[k], yBar, st.w, st.h, k, bx.K, null, 0); }
+      edges(ca, st.w, st.h, aa);
     } else for (k = 0; k < bx.K; k++) if (xs[k] !== null) chip(xs[k], yBar, st.w, st.h, k, k === ax);
     g.restore();
     // the bar down, by the height
     g.save(); g.beginPath(); g.rect(0, top - GAP / 2, left - 2 * GAP, spanY + GAP); g.clip();
     if (PAINT) {
-      var cd = [], ad = -1; for (j = 0; j < by.K; j++) if (ys[j] !== null) { if (j === ay) ad = cd.length; cd.push([xBar, ys[j]]); }
-      g.save(); clipChips(cd, st.w, st.h); strips(0, top - GAP, H, my, by.P, 0, left, 2.1, 1); g.restore(); edges(cd, st.w, st.h, ad);
+      var cd = [], ad = -1; for (j = 0; j < by.K; j++) if (ys[j] !== null) { if (j === ay) ad = cd.length; cd.push([xBar, ys[j]]); paintChip(xBar, ys[j], st.w, st.h, null, 0, j, by.K); }
+      edges(cd, st.w, st.h, ad);
     } else for (j = 0; j < by.K; j++) if (ys[j] !== null) chip(xBar, ys[j], st.w, st.h, j, j === ay);
     g.restore();
     function px(v) { return v < 10 ? v.toFixed(1) : Math.round(v); }
