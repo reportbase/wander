@@ -121,32 +121,35 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   (T87). a = b is very important, just not to the embedded read (T93). The read is all about its capacity; its median is
   for K: it splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
-  "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The
-  fisheye distortion factors in somehow (T34). A K that collapses the fish eye distortion "to b below" is selected
-  (T112; "be below", T113); the K slots must be laid in such a way that distortion is below the tolerance (T113;
-  reading: the tolerance as the error dial; F4's gap is that of the toolbar's flat buttons, while the read's own
-  places touch end to end, F4, so what distortion T113 means for the read is open, §4; T115 makes the toolbar the
-  continuous K slots, reading: the gap is theirs). Where K is not laid seamlessly over the read's horizon (T35, its
-  "breaking down" taken out by T37 and T55), the write has gaps (Claude's joining of T35's condition to T37's words),
-  and maybe the write will write nonsense (T37); the toolbar works fine with distortions, it is just not uniform
-  (T55). On the toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that
-  relation space and that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of
-  `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar on its 1100-pixel test window; S depends on the
-  window) the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s `page()` evaluated at
-  K = 30 (the script does not print it); F4's first-order formula gives 339.5, too high at small K); this demo could
-  be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the
-  dials question (T65's word; reading: the write takes it, from Claude's question in T65; one dial or both, from
-  `fisheye-dial.html`'s two dials), unique to each relation space and embedded read (T65; T42 for the ways of laying
-  cells). How distortion affects the embedded read and write is unique to each (T66).
+  "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
+  distortion factors in somehow (T34). A K that collapses the fish eye distortion "to b below" is selected (T112; "be
+  below", T113); the K slots must be laid in such a way that distortion is below the tolerance (T113; reading: the
+  tolerance as the error dial; F4's gap is that of the toolbar's flat buttons, while the read's own places touch end to
+  end, F4, so what distortion T113 means for the read is open, §4; T115: "that is the continuous k slots", reading:
+  "that" taken as the toolbar, so the gap is the K slots'; T116: the K slots are both discrete and continuous). Where K
+  is not laid seamlessly over the read's horizon (T35, its "breaking down" taken out by T37 and T55), the write has gaps
+  (Claude's joining of T35's condition to T37's words), and maybe the write will write nonsense (T37); the toolbar works
+  fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not
+  noticeable (T36; an observation of that relation space and that toolbar implementation, T53; reading: the 30 is of the
+  toolbar T53 speaks of, not of `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar on its 1100-pixel test
+  window; S depends on the window) the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s
+  `page()` evaluated at K = 30 (the script does not print it); F4's first-order formula gives 339.5, too high at small
+  K); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells to
+  take is the dials question (T65's word; reading: the write takes it, from Claude's question in T65; one dial or both,
+  from `fisheye-dial.html`'s two dials), unique to each relation space and embedded read (T65; T42 for the ways of
+  laying cells). How distortion affects the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
-  circle: that is the interlock (T44). The K buttons are reused, being discrete, and loop around continuously to capture
-  the complete system (T47). The paint is continuous (T44). It is the world's, and it can move; the buttons are boxes
-  laid on it (T78, T79), re-laid in every read (T81). There are two freedoms, the paint and the boxes laid on it; each
-  can be moved relative to the other (T80). The paint changes when the buttons are moved (T44; reading: the paint a box
-  holds changes when the boxes are re-laid, T81). Each part of the continuous paint is given a button, but not
-  literally, because K is discrete (T46).
+  circle: that is the interlock (T44). K slots are the interlock between the continuous and the discrete (T115); they
+  are both discrete and continuous, and are how the two worlds are bridged (T116); the same K slots are reused in such a
+  way that they seem to be continuous (T117; reading: discrete as K counted, continuous in seeming, by their reuse,
+  T47's looping around). The K buttons are reused, being discrete, and loop around continuously to capture the complete
+  system (T47). The paint is continuous (T44). It is the world's, and it can move; the buttons are boxes laid on it
+  (T78, T79), re-laid in every read (T81). There are two freedoms, the paint and the boxes laid on it; each can be moved
+  relative to the other (T80). The paint changes when the buttons are moved (T44; reading: the paint a box holds changes
+  when the boxes are re-laid, T81). Each part of the continuous paint is given a button, but not literally, because K is
+  discrete (T46).
 - **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn (reading: at thumb 1); it can be stated
   without an angle, as the one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s;
   the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a
@@ -173,13 +176,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   median to a closer picked point), gives it in its own words, a closer picked point meaning more of the K capacity
   closer to home, on T114's one line from home; this is said under them). The embedded reader chooses a median that
   reflects its situation: a small median focuses its discrete capacity on things close to it, a large median on things
-  far from it (T90). The K capacity sits on top of the Cauchy density; at home, where the read is embedded (reading:
-  T104's "we're" as "where"), the density is at its maximum (reading: on D6's reading of T111, home at the start of a
-  line laid from home out, the density is largest at home, F2, the line from home that T114 gives, §4), so putting most
-  of the K capacity near where the embedded read is located is zooming the near field (T104). (Reading: the embedded
-  reader chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each
-  side of the median for even K, the stage's split being open, §4; in a band of fixed size about the median a smaller
-  median puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
+  far from it (T90; its "medium" read as median). The K capacity sits on top of the Cauchy density; at home, where the
+  read is embedded (reading: T104's "we're" as "where"), the density is at its maximum (reading: on D6's reading of
+  T111, home at the start of a line laid from home out, the density is largest at home, F2, the line from home that T114
+  gives, §4), so putting most of the K capacity near where the embedded read is located is zooming the near field
+  (T104). (Reading: the embedded reader chooses the median and sets it by its write, T39, T70, T90; approved, T92.)
+  (Note: F2 gives K/2 places each side of the median for even K, the stage's split being open, §4; in a band of fixed
+  size about the median a smaller median puts more places, in a band in proportion to it the same, F2; which "close" is,
+  is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
@@ -315,11 +319,12 @@ the same across reads; F2's K given and places of equal share) it says so, and w
   on the whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit f − round(f) behind
   the read's, with the even-K exception above. (Reading: between two reads the paint can change, p(u, t), and the next F
   can be anywhere, so a box can sit anywhere against the paint: the two freedoms of S10.)
-- **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a
-  button holds changes only at F ± K/2 buttons, a quarter turn (π/2) from the focus (reading: the horizon, which no D
-  defines, §4): there a button leaves at one end and comes in at the other with the stretch K along. The circle has no
-  end of its own, so the seam is the stage's, set by the focus, and not a mark in the play. That the stage connects the
-  start and end of any play is S9 (T43), not derived here.
+- **F6. The seam** (S9, F5; T115's "the wrap around is the discrete meeting the continuous", reading: the wrap around as
+  this seam). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a button holds changes
+  only at F ± K/2 buttons, a quarter turn (π/2) from the focus (reading: the horizon, which no D defines, §4): there a
+  button leaves at one end and comes in at the other with the stretch K along. The circle has no end of its own, so the
+  seam is the stage's, set by the focus, and not a mark in the play. That the stage connects the start and end of any
+  play is S9 (T43), not derived here.
 - **F7. The weight's uniqueness** (S11). On the signed turn, the doubling is θ → 2θ, taken a half turn round; the
   doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0 alone. Among weights
   with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019, arXiv
@@ -413,12 +418,16 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   T108's "other way around" turns round.
 - How the toolbar stands to T114. D10, S10, F3, F4, F5 and F6 describe the toolbar, laid on both sides of the focus, its
   median inside the focus button (F3), its two ends meeting at the seam (F6); T111 and T114 lay the read on one line
-  from home to the horizon, its median away from home. Answered by T115: each side is not a read of its own; the toolbar
-  is the continuous K slots; K slots are the interlock between the continuous and the discrete; the wrap around is the
-  discrete meeting the continuous (reading: F3–F6 describe the K slots, not a two-sided read, so the focus button's
-  median does not stand against T111 and T114). Open: whether the toolbar's focus is the read's home, asked of Tom; and
-  what distortion T113's tolerance bounds (reading: the K slots', F4's gaps being theirs; on F2's line from home the
-  read's places touch end to end, and their swelling, 1 + (r/m)², does not change with K).
+  from home to the horizon, its median away from home. In part answered by T115 and T116: each side is not a read of its
+  own; "that is the continuous k slots" (reading: "that" taken as the toolbar; it could name the side, home to horizon,
+  instead); K slots are the interlock between the continuous and the discrete; the wrap around is the discrete meeting
+  the continuous; the K slots are both discrete and continuous, how the two worlds are bridged (reading, Claude's: F3–F6
+  describe the K slots, not a two-sided read, and the read's K places and the toolbar's K slots are the same K slots,
+  reused so that they seem continuous, T117, given in answer to whether they are one set seen from the discrete side and
+  the continuous side; T115 and T116 say nothing of the median, so whether the focus button's median stands against T111
+  and T114 is not settled by them). Open: whether the toolbar's focus is the read's home, asked of Tom; and what
+  distortion T113's tolerance bounds (reading: the K slots', F4's gaps being theirs; on F2's line from home the read's
+  places touch end to end, and their swelling, 1 + (r/m)², does not change with K).
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
@@ -705,3 +714,7 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T115.** "no , that is the continuous k slots.  k slots are the interlock between the continuous and the discrete.
   the wrap around is the discrete meeting the continuous" (To Claude's question: is each side of the toolbar, from the
   focus out to the horizon, a read of its own?)
+- **T116.** "notice, the k slots are both discrete and continuos, they are how the two worlds are bridged." (After
+  Claude reported T115 recorded and asked: is the toolbar's focus the same point as the read's home?)
+- **T117.** "yes, the same k slots are reused in such a way  that seem to be continuous." (To Claude's question: are
+  the read's K places and the toolbar's K slots the same K slots, seen from the discrete side and the continuous side?)

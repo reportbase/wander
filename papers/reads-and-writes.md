@@ -45,8 +45,9 @@ naturally"). Tom: K capacity is laid from home to horizon; a K that collapses th
 selected; the median is also set, which changes how much paint falls in each bucket. Asked whether "b below" meant "be
 below", Tom: "yes, the k slots most be laid in such a way that distortion is below the tolerance" (reading: the
 tolerance as the error dial; the gap of §4 is that of the toolbar's flat buttons, while the read's own places touch end
-to end, so what distortion it bounds for the read is open, §8). (Reading, under the premises of §3: moving the median
-moves every edge, so each place covers another stretch of the paint.) [D8, S8, F2, D6, S7]
+to end, so what distortion it bounds for the read is open, §8; reading of Tom's "that is the continuous k slots": the
+gap is the K slots'). (Reading, under the premises of §3: moving the median moves every edge, so each place covers
+another stretch of the paint.) [D8, S8, F2, D6, S7]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here; for even K, whether
@@ -267,11 +268,13 @@ layout, never evidence about the world. [F4, S8, §4]
 re-laid in every read; the paint changes when the buttons are moved (Tom's words); the paint a box holds changes when
 the boxes are re-laid (reading). The paint itself, given on the turn, does not depend on where the boxes are (below).
 There are two freedoms, the paint and the boxes, and each can be moved relative to the other. The buttons are discrete
-in count and continuous, because they loop around into a continuous circle: that is the interlock. Written as
-mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a circle, ℝ → ℝ/Kℤ, is continuous, and its places,
-ℤ/Kℤ, discrete. The K buttons are reused, being discrete, and loop around continuously to capture the complete system.
-Each part of the paint is given a button, but not literally, because K is discrete: a button holds a stretch, not a
-part. [S10, F5]
+in count and continuous, because they loop around into a continuous circle: that is the interlock. Tom: K slots are the
+interlock between the continuous and the discrete; they are both discrete and continuous, and are how the two worlds are
+bridged; the same K slots are reused in such a way that they seem to be continuous (reading: discrete as K counted,
+continuous in seeming, by their reuse). Written as mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a
+circle, ℝ → ℝ/Kℤ, is continuous, and its places, ℤ/Kℤ, discrete. The K buttons are reused, being discrete, and loop
+around continuously to capture the complete system. Each part of the paint is given a button, but not literally, because
+K is discrete: a button holds a stretch, not a part. [S10, F5]
 
 **Written out.** The paint is p(u, t), u along a line with no end, the unwrapped turn (not the toolbar's tangent line
 of §3 and §4), in buttons for this read's K (K buttons to the stage's half turn, π, and K taken to be the same from
@@ -303,7 +306,8 @@ F6]
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. On the
 page's labelling the stretch a button holds changes only at F ± K/2 buttons (reading: the horizon, undefined, §8), a
 quarter turn of the stage from the focus: there a button leaves at one end and comes in at the other with the stretch K
-along; the circle has no end of its own, so the seam is the stage's. [S9, D11, F6]
+along; the circle has no end of its own, so the seam is the stage's. Tom: the wrap around is the discrete meeting the
+continuous (reading: the wrap around as this seam). [S9, S10, D11, F6]
 
 ## 6. The weight
 
@@ -313,23 +317,23 @@ the ends and the exchange (wording Tom approved, taken from the archived paper's
 dropped at Tom's later word and a reading added). (Reading: the exchange s → 1/s, the doubling a ratio composed with
 itself, s ⊕ s = 2s/(1 − s²).) [S11] The handover, s → ½(s − 1/s), is not part of the weight as Tom approved it (Tom:
 "you added it", and it was taken out of that wording; §5 of the note, T48); it is the doubling a quarter turn on, §3's
-identity, and enters only in the uniqueness argument below, where Proposition 5 carries the doubling's ergodicity over
-to it. [F7; the note's §5, T48] The doubling sends s > 1 below 0, so it needs the signed slope over the whole line, more
-than the quarter turn of §1, which Tom's approved words do not give (reading). There the even turn is uniform on the
-signed turn, and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every equation below is mod π (F7 takes
-the doubling a half turn round, which is mod π). Among weights with a density, only the even turn is unchanged by the
-doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for the even turn,
-and Proposition 5, which carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on s² + 1 (both
-checked against the paper, 31 Dec 2026; the archived paper had cited Lemma 6 for the handover); uniqueness from
-ergodicity is a standard step taken here). The handover is the doubling a quarter turn on, conjugate to it by a rotation
-that keeps the even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) =
-2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged as well, so it
-is the one weight named above. With the exchange the density is not needed (Claude's derivation, checked by hand): a
-weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so,
-being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ)
-of the half turn (mod π) to two of the grid one level down, of half its length, a quarter turn apart, which that shift
-exchanges, so each holds half its weight: every such interval holds its share, and the weight is the even turn, with or
-without a density. [S11, F7]
+identity; below it appears only in the citation, where Proposition 5 carries the doubling's ergodicity over to it, and
+the argument does not need it. [F7; the note's §5, T48] The doubling sends s > 1 below 0, so it needs the signed slope
+over the whole line, more than the quarter turn of §1, which Tom's approved words do not give (reading). There the even
+turn is uniform on the signed turn, and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every equation
+below is mod π (F7 takes the doubling a half turn round, which is mod π). Among weights with a density, only the even
+turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling
+ergodic for the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s − 1/s),
+Newton's method on s² + 1 (both checked against the paper, 31 Dec 2026; the archived paper had cited Lemma 6 for the
+handover); uniqueness from ergodicity is a standard step taken here). The handover is the doubling a quarter turn on,
+conjugate to it by a rotation that keeps the even turn and takes weights with a density to weights with a density (with
+h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even
+turn unchanged as well, so it is the one weight named above. With the exchange the density is not needed (Claude's
+derivation, checked by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by
+D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes
+back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the grid one level down, of half its length,
+a quarter turn apart, which that shift exchanges, so each holds half its weight: every such interval holds its share,
+and the weight is the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 
@@ -415,13 +419,16 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   Tom's "other way around" turns round.
 - How the toolbar stands to Tom's one line from home to the horizon. The stage of §3, the gaps of §4, the boxes of §5
   and the seam of §5 are the toolbar's, laid on both sides of the focus with the median inside the focus button and its
-  two ends meeting at the seam; Tom lays the read on one line from home, its median away from home. Answered by Tom:
-  each side is not a read of its own; the toolbar is the continuous K slots; K slots are the interlock between the
-  continuous and the discrete; the wrap around is the discrete meeting the continuous (reading: §3's stage, §4 and §5
-  describe the K slots, not a two-sided read, so the focus button's median does not stand against the one line from
-  home). Open: whether the toolbar's focus is the read's home, asked of Tom; and what distortion the tolerance bounds
-  (reading: the K slots', the gaps of §4 being theirs; on the read's line from home its places touch end to end, and
-  their swelling, 1 + (r/m)², does not change with K).
+  two ends meeting at the seam; Tom lays the read on one line from home, its median away from home. In part answered by
+  Tom: each side is not a read of its own; "that is the continuous k slots" (reading: "that" taken as the toolbar; it
+  could name the side, home to horizon, instead); K slots are the interlock between the continuous and the discrete; the
+  wrap around is the discrete meeting the continuous; the K slots are both discrete and continuous, how the two worlds
+  are bridged (reading, Claude's: §3's stage, §4 and §5 describe the K slots, not a two-sided read, and the read's K
+  places and the toolbar's K slots are the same K slots, reused so that they seem continuous, Tom's "yes" to whether
+  they are one set seen from the two sides; Tom's words say nothing of the median, so whether the focus button's median
+  stands against the one line from home is not settled by them). Open: whether the toolbar's focus is the read's home,
+  asked of Tom; and what distortion the tolerance bounds (reading: the K slots', the gaps of §4 being theirs; on the
+  read's line from home its places touch end to end, and their swelling, 1 + (r/m)², does not change with K).
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point.
