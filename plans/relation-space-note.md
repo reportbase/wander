@@ -21,8 +21,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D3. A and B.** The relations' scales (T26). They are written in capitals because A/B = 1 (T28).
 - **D4. Outside and inside.** Outside is the scale, inside is the relation (T38).
 - **D5. The write and the read.** The outside is the write, the inside the read (T38).
-- **D6. The median.** A position in the relation space, created by the write's choice of a thumb; the thumb and the
-  median are the same idea (T32). (Notation: γ, the way (1, γ).)
+- **D6. The median.** A position in the relation space (T16), created by the write's choice of a thumb; the thumb and
+  the median are the same idea (T32). (Notation: γ, the way (1, γ).)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the two sides of the
   median.)
 - **D8. K.** What follows from the median (T33). (Reading: Tom's "k" is K, the count of the read's places, as in F3.)
@@ -48,9 +48,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   get the unit circle (T29). A = B gives the unit circle and geometry (T14).
 - **S6. Inside.** A and B are not in the single vantage's vocabulary, only a and b; they still exist, in the background,
   neither known nor knowable to a single vantage, and are not considered (T13; reading: T13's "shv" is the single
-  vantage). From inside, one stands on a particular (a, b) with no idea which (T23). If the read is from inside and A =
-  B is assumed, even though neither A nor B is known, the read has a single vantage, and that brings the Cauchy
-  mechanism (T21).
+  vantage). From inside, one stands on a particular a/b with no idea which a or which b (T23). If the read is from
+  inside and A = B is assumed, even though neither A nor B is known, the read has a single vantage, and that brings the
+  Cauchy mechanism (T21).
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T16). The preferred position is the unique one
   where a = b (T16); T15 has it when A = B is not assigned (§4). The write sets the median, and so defines the near
@@ -69,11 +69,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   the continuous paint is given a button, but not literally, because K is discrete (T46).
 - **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn. It can be stated without an angle, as the
   one weight that the exchange of a and b (s → 1/s) and the doubling, a ratio composed with itself (s ⊕ s = 2s/(1 −
-  s²)), leave unchanged; the uniqueness under the doubling is classical (Chin, Jung and Markowsky 2019). (Claude's note:
-  the doubling acts on the signed slope, the whole line, not on D1's a, b ≥ 0 alone.) Each such statement moves the
-  premise and none removes it. What is the relation space's own, needing no premise, is the pair, its two ends, the
-  nexus where a = b, and the exchange; the weight is laid on them. (T48: from the archived *Reads and Writes*, "What it
-  rests on", `papers/archive/rw-2026-12-30/reads-and-writes.md`.)
+  s²)), leave unchanged; the uniqueness under the doubling, among weights with a density, is classical (Chin, Jung and
+  Markowsky 2019). (Claude's note: the doubling acts on the signed slope, the whole line, not on D1's a, b ≥ 0 alone.)
+  Each such statement moves the premise and none removes it. What is the relation space's own, needing no premise, is
+  the pair, its two ends, the nexus where a = b, and the exchange; the weight is laid on them. (T48: from the archived
+  *Reads and Writes*, "What it rests on", `papers/archive/rw-2026-12-30/reads-and-writes.md`.)
 
 ## 3. What follows
 
@@ -87,9 +87,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   fixes the median only at γ = 1.
 - **F2. The two reads from one fact** (S5; an illustration, reading A and B as the spreads of two amounts: S5 does not
   say the inside read is a ratio of Gaussians). Two independent Gaussian amounts, centred at 0, with the same spread, A
-  = B: their mean is 0, and their ratio is exactly Cauchy, unsigned median 1 (classical). With unequal spreads the ratio
-  is Cauchy with scale B/A; that B/A is the amounts', never the pair's, which carries no scale (D2). The points (A cos
-  θ, B sin θ) form a circle when A = B and an ellipse when A ≠ B (S2).
+  = B: their mean is 0 whatever the spreads, so it does not show the outside read's A = B; their ratio is exactly
+  Cauchy, unsigned median 1 (classical). With unequal spreads the ratio is Cauchy with scale B/A; that B/A is the
+  amounts', never the pair's, which carries no scale (D2). The points (A cos θ, B sin θ) form a circle when A = B and an
+  ellipse when A ≠ B (S2).
 - **F3. The places need the median** (S7). K is given and the median places it; that K follows from the median (S8) is
   not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once
   the median is chosen. K/2 lie in each field for even K. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide:
@@ -108,16 +109,17 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - **F6. The interlock** (S10). The paint is a function p of u, a position along a line with no end, counted in buttons
   (K buttons to the stage's half turn, π): p does not depend on the focus F, so it is locked in place. The buttons are
   ℤ/Kℤ, the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and its places ℤ/Kℤ, discrete. Button k holds
-  the stretch [m − ½, m + ½] of the line, m the one of k, k ± K, k ± 2K … within K/2 buttons of F: m = k + K·round((F −
+  the stretch [m − ½, m + ½) of the line, m the one of k, k ± K, k ± 2K … within K/2 buttons of F: m = k + K·round((F −
   k)/K). As F moves past k ± K/2, m steps by K and button k takes a new stretch: the buttons are reused, and the paint
   each holds changes. At any F the K buttons hold K stretches, one run of the line about F; as F goes on, every point of
-  the line is held in turn, by exactly one button at a time: so, looping, the K buttons capture the whole paint; but a
+  the line is held in turn, by at most one button at a time: so, looping, the K buttons capture the whole paint; but a
   button holds a stretch, not a part, because K is discrete and the line is not counted: not literally (T46).
   `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches
   with the buttons, by K buttons gives the same places new paint.
-- **F7. The join** (S9). The stage is a circle, ℝ/Kℤ: it has no end, so it connects the start and end of any play
-  rotated through it. A continuous play marks no start, so nothing in the play says where the join is; on the stage it
-  is the horizon, a quarter turn (π/2, K/2 buttons) from the focus, where the stage's last place meets its first.
+- **F7. The seam** (S9, F6). With the line wrapped onto the circle as in F6, the stretch a button holds changes only at
+  F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves at one end and comes in at
+  the other with the stretch K along. The circle has no end of its own, so the seam is the stage's, set by the focus,
+  and not a mark in the play. That the stage connects the start and end of any play is S9 (T43), not derived here.
 
 ## 4. Open
 
@@ -192,7 +194,9 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   much of a and how much of b"
 - **T27.** "this is standard stuff from classical." (Asked whether knowing every way a and b stand gives A and B, or
   only A = B.)
-- **T28.** "A and B are uppercase because A/B=1". Then, of the wording offered, offered by Claude: "yes".
+- **T28.** "A and B are uppercase because A/B=1". Then, of the wording offered by Claude, "and with it A/B = 1, which is
+  why A and B are written in capitals (T28): their ratio, never their size. Classical: a shape without a size (similar
+  figures; homogeneous coordinates) (T3, T27)": "yes".
 - **T29.** "no. the outside read is the gaussian mean. the inside read is cauchy median. both assume A=B, to get the
   unit circle." (Asked whether assigning A = B is the read from outside and not assigning it the read from inside.)
 - **T30.** "relations are anchored to each other, so they are equal to each other by definition. no A=B assignment is
@@ -245,4 +249,6 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   paint fixed in place or fixed to each button.) Then, of item 9's sentence, Claude's reading, the page's reused buttons
   and the cold read's fixes, offered by Claude: "yes".
 - **T48.** "the archived paper discussed that" (asked whether the Cauchy mechanism means an even turn). Then, of S11 as
-  the archived paper had it, offered by Claude: "yes".
+  Claude offered it, the even turn as a premise, stated without an angle as the one weight the exchange and the doubling
+  leave unchanged: "yes". ("weve next discussed that.  you added it", of the archived paper's handover, which Claude had
+  put into S11 afterwards; taken out.)
