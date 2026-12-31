@@ -88,11 +88,13 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S7. The median.** Tom does not think the median is forced; it is needed for K (how this stands to T93's "median
   splits K", which T98 puts in place of T33's "K follows from the median", is open, §4), and a median is absolutely
   required somehow (T32; reading: of the reader's median, which T99 leaves open, §4). Half the read's capacity lies
-  before it and half after (T52). Tom does not think a = b is preferred: the embedded reader has no idea where it is
-  located in the relation space (T59, T87). The write sets the median, and so defines the near field and the far field
-  for the read (T39). The embedded read has no idea where a = b is: it sits on the relation space, but has no idea where
-  (T87). a = b is very important, just not to the embedded read (T93). The read is all about its capacity; its median is
-  for K: it splits K (T93).
+  before it and half after (T52, T106). Before the median it is proportional in terms of home; after the median it is
+  logarithmic in terms of the horizon (T106). After the median, the denominator and numerator switch places (T107;
+  reading: past the median the read counts in a/b, the exchange's other ratio, 1/s). Tom does not think a = b is
+  preferred: the embedded reader has no idea where it is located in the relation space (T59, T87). The write sets the
+  median, and so defines the near field and the far field for the read (T39). The embedded read has no idea where a = b
+  is: it sits on the relation space, but has no idea where (T87). a = b is very important, just not to the embedded read
+  (T93). The read is all about its capacity; its median is for K: it splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
   "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
   distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
@@ -150,8 +152,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
   that K being any whole number "is a reason three members are read pair by pair"; from the archived *Reads and Writes*
-  §2, "K is a read's, and not three members' at once", `papers/archive/rw-2026-12-30/reads-and-writes.md`, checked by
-  `runs/k-for-three/check.py`).
+  §2, "The nexus with three" for the first and "K is a read's, and not three members' at once" for the second,
+  `papers/archive/rw-2026-12-30/reads-and-writes.md`, checked by `runs/k-for-three/check.py`).
 - **S16. Median and mean.** A median can only be defined about something you know about: its start, its end, its size
   (T100). Similarly, the mean can be known only if you know the history, which is different from knowing the start, end
   and size (T101). The mean has an additional constraint: over what period it is calculated. The mean is not
@@ -181,15 +183,22 @@ not derivations.
   a and b takes thumb γ to 1/γ; it fixes the law's median only at γ = 1, where it falls on the relation space's (D14).
 - **F2. The places need the median** (S7, S8, D8, F1; D5 and D6 through F1). K is given (a premise) and the median
   splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
-  finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
-  once the reader's median (D6) is chosen. This is K split at its median (reading, S7, D8): K/2 lie on each side of
-  the median for even K; for odd K the median falls inside the middle place, (K − 1)/2 lying wholly on each side.
-  Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ
-  shrinks. About the median, where s/γ stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to
-  the median, is the same whatever γ is; in a band of fixed half-width d about the median (d < γ) it is about
-  K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6,
-  for d = 0.5), so there a smaller median does put more places. With the thumb at 1 a place at s is about (π/2K)(1 +
-  s²) wide: narrowest at s = 0, widest toward s = ∞; its width over s is least at the median, π/K.
+  finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s, the
+  note's coordinate from outside, only once the reader's median (D6) is chosen (in the read's own x they do not depend
+  on γ, D6). This is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K
+  the median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about
+  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
+  stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is;
+  in a band of fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)],
+  which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put
+  more places. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞;
+  its width over s is least at the median, π/K. On S7's halves (T106, T107; Claude's mathematics, checked at K = 16,
+  thumb 1): before the median the places are near even in s from home (0.098 to 0.179 wide), proportional in terms of
+  home; after it, counted in 1/s, the ratio with denominator and numerator switched, they are near even from the horizon
+  (0.179 to 0.098), the exchange's mirror of the half before; in s, from home, each edge past the median is near a fixed
+  multiple of the last only near the median (1.22, 1.23, 1.25, 1.29), then not (1.37, 1.53, 2.02). So "logarithmic"
+  holds in s near the median, on both sides by the exchange; what T106's "logarithmic in terms of the horizon" measures
+  is open, §4.
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -326,6 +335,9 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   the seam, and at the focus, s = 1, is half that; how this stands to where home is (undefined, above).
 - Claude's premises in §3: F1's even turn in s/γ, on which the thumb-γ law, F2 and F3's match to F2 rest; F3's stage
   linear in θ; F5's K taken the same across reads. None is in Tom's words.
+- What T106's "logarithmic in terms of the horizon" measures: counted in 1/s from the horizon (T107) the half after the
+  median is proportional, the mirror of the half before; in s it is near logarithmic only near the median (F2). Asked of
+  Tom.
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
   sense.
 - Whether the relation space has a size in T100's sense: in s its range, 0 to ∞, has no finite size; D14 takes s = 1
@@ -583,3 +595,8 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T105.** "as the embedded read has no idea about the relation space, only his own k, and how he laid it over the
   cautchy density.  the embedded read does not add questions about the relation space.  it is only concerned how to lay
   his k." (To Claude's question: is γ a width around home, rather than a place in the relation space?)
+- **T106.** "half the k capacity before the median, half after.   before the median it is proportional in terms of home.
+  after the median it is logrythimic in terms of the horizon." (To Claude's question: when you say a smaller median
+  zooms the near field, do you mean the same K buttons cover less of the picture near home?)
+- **T107.** "after the median, the denominator and numerator switch places." (To Claude's question: does "logarithmic
+  after the median" mean the places as measured from home, rather than from the horizon?)
