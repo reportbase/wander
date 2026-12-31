@@ -27,9 +27,9 @@ what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
 premise, the even turn (θ, the way's angle, uniform; §3; reading: at thumb 1; the thumb γ is the way (1, γ), where the
-median would fall in the paper's coordinates, a description from outside, defined in §3, D6); with a thumb other than 1
-the thumb-γ law rests instead on a premise of Claude's, an even turn in s/γ (s = b/a and the thumb γ, both defined in
-§3); how such a read stands to the weight of §6 is open (§8). [D5, S11, F1, §4]
+reader's median would fall in the paper's coordinates, a description from outside, defined in §3, D6); with a thumb
+other than 1 the thumb-γ law rests instead on a premise of Claude's, an even turn in s/γ (s = b/a and the thumb γ, both
+defined in §3); how such a read stands to the weight of §6 is open (§8). [D5, S11, F1, §4]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b (s = 1 in the paper's
@@ -47,10 +47,10 @@ error dial (§4), the stage, the play and the buttons (§3 and §5). [D7, D9, D1
 slots in such a way that they seem to be continuous; second set the median, forcing the paint closer or farther away
 from the embedded vantage (reading: "it" as "or"). This is what must be done conceptually or geometrically; the precise
 details are probably very different between different relation spaces, and the toolbar on `fisheye-dial.html` is one
-such case. The geometry is universal: where the wrap falls is not a detail of each relation space (T127; where it falls
-is answered by the toolbars, §5). Tom's words here and below (finger, paint, zoom, bucket, fish eye, gift of geometry,
-stage, play, toolbar, boxes) are his vocabulary, quoted, and the paper claims no picture by them (the note's head, T25);
-where the paper uses "paint" in its own voice it is p(u, t) of §5. [D6, S10, §4]
+such case. The geometry is universal: where the wrap falls is not a detail of each relation space (T127; the wrap is
+defined, and where it falls answered by the toolbars, in §5). Tom's words here and below (finger, paint, zoom, bucket,
+fish eye, gift of geometry, stage, play, toolbar, boxes) are his vocabulary, quoted, and the paper claims no picture by
+them (the note's head, T25); where the paper uses "paint" in its own voice it is p(u, t) of §5. [D6, S10, §4]
 
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise of §3's; Tom's "a K … is selected" is below), and the places can be laid in s, the paper's coordinate
@@ -61,12 +61,12 @@ median is also set, which changes how much paint falls in each bucket. Asked whe
 "yes, the k slots most be laid in such a way that distortion is below the tolerance" (reading: the tolerance as the
 error dial; the gap of §4 is that of the toolbar's flat buttons, while the stage's places, even in angle, touch end to
 end, so what distortion it bounds for the read is answered in part, below; Tom: "that is the continuous k slots",
-reading: "that" taken as the toolbar; with the read's places being the toolbar's slots, whether those places have the
-gaps of §4, or touch end to end, is open, §8). Tom: distortion means the discrete and continuous have a gap; a gap means
-that the discrete is not continuously drawn; asked whether a K is selected so that the total gap between the flat
-buttons and the curve stays below the tolerance, "yes" (reading: the gap of §4 is that gap). (Reading, under the
-premises of §3: moving the median moves every edge, so each place covers another stretch of the paint.) [D8, S8, F2, D6,
-S7]
+reading: "that" taken as the toolbar (it could name the side from home to the horizon instead, §8); with the read's
+places being the toolbar's slots, whether those places have the gaps of §4, or touch end to end, is open, §8). Tom:
+distortion means the discrete and continuous have a gap; a gap means that the discrete is not continuously drawn; asked
+whether a K is selected so that the total gap between the flat buttons and the curve stays below the tolerance, "yes"
+(reading: the gap of §4 is that gap). (Reading, under the premises of §3: moving the median moves every edge, so each
+place covers another stretch of the paint.) [D8, S8, F2, D6, S7]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here; for even K, whether
@@ -343,28 +343,34 @@ turn of the stage from the focus: there a button leaves at one end and comes in 
 the circle has no end of its own, so the seam is the stage's. Tom: the wrap around is the discrete meeting the
 continuous (reading: the wrap around as this seam). [S9, S10, D11, F6]
 
-**The toolbar, as draw lays it.** The toolbars are the source of truth (Tom), and what they do is read from draw's code
-(`makeRing` and `RING_CAUCHY` in `draw.html`), which `fisheye-dial.html` follows. Here σ is a button's slope, the
-tangent of its turn, which is §3's x; s keeps its meaning, b/a. Buttons that fit side by side stand in one even row, and
-nothing turns. Otherwise the n buttons share a half turn (reading: the toolbar's K is n; the code names no K), button k
-at the turn (k − f)π/n from the focus f, the bar's middle, each drawn flat at its own width P·σ pixels from the middle,
-σ = tan((k − f)π/n), P = pitch/tan(π/n), so the focus's neighbours stand a pitch apart. The slopes come from one
-tangent, t = tan(π/n): the focus's own, then out by tangent addition, σ′ = (σ + t)/(1 − σt) one way and (σ − t)/(1 + σt)
-the other, for at most n/2 steps each way. Buttons are numbered mod n, so the wrap is at the turn π/2 from the focus,
-the toolbar's horizon, where its two far ends meet (for even n with whole f the one n/2 ahead is the one n/2 behind and
-stands there; otherwise the wrap falls between two buttons unless f puts one there); a button there, or past the bar's
-ends, is not drawn, its place lying off the bar. A press reads the button under the finger back by one arctangent, i₀ =
-f + (n/π)·arctan(d/P), d the press's place from the bar's middle; a drag sets f = i₀ − (n/π)·arctan(d/P), so that button
-stays under the finger and the ring turns under it. The flat buttons' spacing grows as 1 + σ² out from the focus (n =
-40, pitch 48 pixels: 48.0, 48.6, 49.8, 51.7, 54.5, 58.1), the gap of §4. In §3's terms, under its premise, σ = ½(s −
-1/s): the focus is s = 1, the law's median, inside the focus button, with the buttons split about it as §3 says; σ = ±1,
-P pixels out, is s = √2 ± 1, and when n is a multiple of 4 and f is whole it is the button n/4 from the focus and an
-edge of §3's places; and the stage's seam, s = 0, is the horizon. The code has no control that moves P or the median
-apart from turning the ring. `fisheye-dial.html` computes the same tangents directly, with the pitch the button itself
-(draw adds 16 pixels), and has a bar across and a bar down, each with its own K. (Readings: home at the start of the pan
-is the button pressed, held under the finger, while the bar stays laid about its middle; the seam above is this wrap;
-where the paper and the toolbars differ on what the toolbars do, the toolbars are correct.) The slopes were checked by
-running draw's code at n = 12 and 13. [S17, F8, F3, F4, F6, D6]
+**The toolbar, as draw lays it.** The toolbars are working, what they are doing is to be found by reverse engineering
+them, and they are the source of truth (Tom); what they do is read from draw's code (`makeRing` and `RING_CAUCHY` in
+`draw.html`), which `fisheye-dial.html` follows. Here σ is a button's slope, the tangent of its turn, which is §3's x; s
+keeps its meaning, b/a. Buttons that fit side by side stand in one even row, and nothing turns. Otherwise the n buttons
+share a half turn (reading: the toolbar's K is n; the code names no K), button k at the turn (k − f)π/n from the focus
+f, at the bar's middle (the strip less the pinned menu button's room), each drawn flat at its own width P·σ pixels from
+the middle, σ = tan((k − f)π/n), P = pitch/tan(π/n), the pitch the widest button and 16 pixels, so the focus's
+neighbours stand a pitch apart. The slopes come from one tangent, t = tan(π/n): the nearest button's own, σ₀ =
+tan((round(f) − f)π/n), then out by tangent addition, σ′ = (σ + t)/(1 − σt) one way and (σ − t)/(1 + σt) the other, for
+at most n/2 steps each way, stopping early where the denominator is at or below 0. Buttons are numbered mod n, so the
+wrap is at the turn π/2 from the focus, the toolbar's horizon, where its two far ends meet (for even n with whole f the
+one n/2 ahead is the one n/2 behind and stands there; otherwise the wrap falls between two buttons unless f puts one
+there); a button there gets in floating point a slope of order 10¹⁵, none, or a large one labelled ahead, and, like any
+button past the bar's ends, is not drawn, its place lying off the bar. A press reads the button under the finger back by
+one arctangent, i₀ = f + (n/π)·arctan(d/P), d the press's place from the bar's middle (in the code, the window x less
+the middle measured from the strip's left edge, so this holds when the strip starts at the window's left edge); a drag
+sets f = i₀ − (n/π)·arctan(d/P), so that button stays under the finger and the ring turns under it. The flat buttons'
+spacing grows as 1 + σ² out from the focus (n = 40, pitch 48 pixels: 48.0, 48.6, 49.8, 51.7, 54.5, 58.1), the gap of §4.
+In §3's terms, under its premise, σ = ½(s − 1/s): the focus is s = 1, the law's median, inside the focus button, with
+the buttons split about it as §3 says; σ = ±1, P pixels out, is s = √2 ± 1, and when n is a multiple of 4 and f is whole
+it is the button n/4 from the focus and an edge of §3's places; and the stage's seam, s = 0, is the horizon. No control
+moves P or the point σ = 0: turning the ring changes which buttons stand at the middle, and P changes only with n and
+the widest button. `fisheye-dial.html` computes the same tangents directly, with the pitch the button itself (draw adds
+16 pixels), and has a bar across and a bar down, each with its own K. (Readings: home at the start of the pan is the
+button pressed, held under the finger, while the bar stays laid about its middle; the seam above is this wrap; where the
+paper and the toolbars differ on what the toolbars do, the toolbars are correct.) The slopes were checked by running
+draw's code at n = 12 and 13, f = 0 and 0.3: they equal tan((k − f)π/n) but for a button at the horizon. [S17, F8, F3,
+F4, F6, D6]
 
 ## 6. The weight
 
