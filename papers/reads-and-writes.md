@@ -52,7 +52,7 @@ counted from, and §3 (the places) works this out; which "close" is, is open (§
 chooses the median and sets it by its write. Reading: the near field is a region of fixed size about the discrete thing,
 its immediate environment, and the far field the rest; where it sits is open, §8.) How the median is chosen is otherwise
 unknown, and open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the near and far fields,
-may be taken for the median). [D6, D7, S7, S13, §4]
+taken for the median). [D6, D7, S7, S13, §4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -67,9 +67,9 @@ thing. [S12, S13, D13]
 What follows in this section is mathematics from §1 and §2 [F1–F3]; in §4–§6 a paragraph cites an F for any part of it
 that is derived, and the rest of it is definitions and statements drawn from Tom's words (some, like §5's stage and
 play, stated and not derived). The mathematics is Claude's derivation, with the classical piece named where there is
-one. The law is classical (the ergodicity behind the weight and the uniqueness from it are §6's [F7]); the stage's
-identity and the page's run of boxes (K = 3 to 6) were checked numerically, and the gaps by `runs/fdk/check.py` [F3, F4,
-F5].
+one. The law is classical; the ergodicity behind the weight is classical, and the uniqueness from it a standard step
+taken here (§6 [F7]); the stage's identity and the page's run of boxes (K = 3 to 6) were checked numerically, and the
+gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
@@ -136,12 +136,13 @@ layout, never evidence about the world. [F4, S8, §4]
 
 **What is laid on what.** The paint is continuous; it is the world's, and it can move. The read's buttons are boxes laid
 on it, re-laid in every read; the paint changes when the buttons are moved (Tom's words); the paint a box holds changes
-when the boxes are re-laid (reading of those words: the paint itself, given on the turn, does not depend on where the
-boxes are, below). There are two freedoms, the paint and the boxes, and each can be moved relative to the other. The
-buttons are discrete in count and continuous, because they loop around into a continuous circle: that is the interlock.
-Written as mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a circle, ℝ → ℝ/Kℤ, is continuous, and
-its places, ℤ/Kℤ, discrete. The K buttons are reused and loop around to capture the complete system. Each part of the
-paint is given a button, but not literally, because K is discrete: a button holds a stretch, not a part. [S10, F5]
+when the boxes are re-laid (reading). The paint itself, given on the turn, does not depend on where the boxes are
+(below). There are two freedoms, the paint and the boxes, and each can be moved relative to the other. The buttons are
+discrete in count and continuous, because they loop around into a continuous circle: that is the interlock. Written as
+mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a circle, ℝ → ℝ/Kℤ, is continuous, and its places,
+ℤ/Kℤ, discrete. The K buttons are reused, being discrete, and loop around continuously to capture the complete system.
+Each part of the paint is given a button, but not literally, because K is discrete: a button holds a stretch, not a
+part. [S10, F5]
 
 **Written out.** The paint is p(u, t), u along a line with no end, the unwrapped turn (not the toolbar's tangent line of
 §3 and §4), in buttons for this read's K (K buttons to the stage's half turn, π, and K taken to be the same from read to
@@ -155,14 +156,15 @@ the page's labelling to the side ahead of F; the page's position rule takes the 
 where it draws no button, so a tied box is not shown); for odd K, and for even K with F − round(F) ≥ 0, the page's run
 is the read's moved back by F − round(F) (the page's centres round(F) + j, the read's F + j), and for even K with F −
 round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end, behind; and as F moves past k +
-K/2 + nK for any whole n, m steps by K and button k takes a new stretch. For even K the seam box, at a quarter turn, has
-no place on the tangent bar, and the page draws K − 1 boxes. If successive reads' F go along the line without bound both
-ways, each at most K from the last, every point is held in turn by the read's K boxes, by at most one at a time (on the
-page, for even K, steps of K can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the
-focus, not a mark in the play. `fisheye-dial.html` draws this, checked in a browser: turning the bar by 3 buttons
-carries the stretches with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the
-paint can change and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5,
-F6]
+K/2 + nK for any whole n, m steps by K and button k takes a new stretch. For even K the read's seam box, at the quarter
+turn, has no place on the tangent bar; the page's box for it, moved back by F − round(F), is at that turn only when F is
+whole, where the page draws K − 1 boxes, and otherwise lies far out on the bar, past the window. If successive reads' F
+go along the line without bound both ways, each at most K from the last, every point is held in turn by the read's K
+boxes, by at most one at a time (on the page, for even K, steps of K can leave the undrawn seam box's stretch unshown).
+The seam is the stage's, set by the focus, not a mark in the play. `fisheye-dial.html` draws this, checked in a browser:
+turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint.
+(Reading: between two reads the paint can change and the next F can be anywhere, so a box can sit anywhere against the
+paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived; the circle
@@ -171,16 +173,20 @@ has no end of its own, so the seam is the stage's. [S9, D11, F6]
 ## 6. The weight
 
 The Cauchy mechanism can be stated without an angle, as the one weight the exchange and the doubling leave unchanged
-(among weights with a density, below). (Reading: the exchange s → 1/s, the doubling s ⊕ s = 2s/(1 − s²).) The doubling
+(below). (Reading: the exchange s → 1/s, the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²).) The doubling
 sends s > 1 below 0, so it needs the signed slope over the whole line, more than the quarter turn of §1, which Tom's
 approved words do not give (Claude's extension). There the even turn is uniform on the signed half turn. Among weights
 with a density, only the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv
 1908.04006, Lemma 6, the doubling ergodic for the even turn, and Proposition 5, the handover s → ½(s − 1/s); uniqueness
 from ergodicity is a standard step taken here). The handover is the doubling a quarter turn on, conjugate to it by a
 rotation that keeps the even turn (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for
-the other; it is named because the cited proposition is stated for it. The exchange leaves the even turn unchanged as
-well, so it is the one weight named above. The relation space's own, needing no premise, is the pair, the ends and the
-exchange. Whether a weight with no density is unchanged by both is not settled. [S11, F7]
+the other; it is named because the cited proposition is stated for it (Claude's reason). The exchange leaves the even
+turn unchanged as well, so it is the one weight named above. The relation space's own, needing no premise, is the pair,
+the ends and the exchange. With the exchange the density is not needed (Claude's derivation): a weight unchanged by the
+doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ, so by N(θ) = −θ, and so by N∘R, the shift by a
+quarter turn; D takes back each interval of 2^−n of the half turn to two of half its length a quarter turn apart, which
+that shift exchanges, so each holds half its weight: every such interval holds its share, and the weight is the even
+turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 
@@ -205,9 +211,9 @@ Open, as the note lists them [§4]:
   touch end to end, so on the toolbar gaps come only from flat buttons laid on them.
 - What the read, the write, capacity, the Cauchy mechanism beyond §6, anchored, home and the horizon are beyond what §1
   and §2 say.
-- Gravity, and how a relation space interacts with the larger environment; a reading of Tom's word on gravity ("gravity
-  can say how […] compared to b with out division", cut where Tom's words name what is withdrawn), a = b found by order
-  alone with no division (s = b/a itself is a quotient, only how the law is written), is also open.
+- Gravity, and how a relation space interacts with the larger environment; a reading of Tom's word on gravity ("[…]
+  gravity can say how compared to b with out division", cut before "gravity" where Tom's words name what is withdrawn),
+  a = b found by order alone with no division (s = b/a itself is a quotient, only how the law is written), is also open.
 - How the weight's signed slope, which Tom's approved words do not give, stands to the quarter turn, a, b ≥ 0.
 - What "the scale" of the unembedded names, now that a and b carry no scale.
 - How a near field of fixed size stands to the proportional near field, and where it sits; how "close" stands to the
