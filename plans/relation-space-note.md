@@ -194,19 +194,19 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   becomes logarithmically less impactful (T51). A discrete thing can optimize its discrete read capacity by laying more
   of it in the near field and less in the far field. This is a dynamic choice, based on factors known only to the
   discrete thing (T51). The discrete read capacity is split at the median, half before and half after; T52 says a
-  smaller median gives more of the read capacity to the near field and serves as a zoom (T77 moved T52's zoom to §4; T90
-  and T104 speak to it, reading, and T111, reading (Claude's join of the near field to nearness to home and of a smaller
-  median to a closer picked point), gives it in its own words, a closer picked point meaning more of the K capacity
-  closer to home, on T114's one line from home; this is said under them). The embedded reader chooses a median that
-  reflects its situation: a small median focuses its discrete capacity on things close to it, a large median on things
-  far from it (T90; its "medium" read as median). The K capacity sits on top of the Cauchy density; at home, where the
-  read is embedded (reading: T104's "we're" as "where"), the density is at its maximum (reading: on D6's reading of
-  T111, home at the start of a line laid from home out, the density is largest at home, F2, the line from home that T114
-  gives, §4), so putting most of the K capacity near where the embedded read is located is zooming the near field
-  (T104). (Reading: the embedded reader chooses the median and sets it by its write, T39, T70, T90; approved, T92.)
-  (Note: F2 gives K/2 places each side of the median for even K, the stage's split being open, §4; in a band of fixed
-  size about the median a smaller median puts more places, in a band in proportion to it the same, F2; which "close" is,
-  is open, §4.)
+  smaller median gives more of the read capacity to the near field and serves as a zoom (T77 moved T52's zoom to §4, the
+  item answered in part by T103 to T111; T90 and T104 speak to it, reading, and T111, reading (Claude's join of the near
+  field to nearness to home and of a smaller median to a closer picked point), gives it in its own words, a closer
+  picked point meaning more of the K capacity closer to home, on T114's one line from home; this is said under them).
+  The embedded reader chooses a median that reflects its situation: a small median focuses its discrete capacity on
+  things close to it, a large median on things far from it (T90; its "medium" read as median). The K capacity sits on
+  top of the Cauchy density; at home, where the read is embedded (reading: T104's "we're" as "where"), the density is at
+  its maximum (reading: on D6's reading of T111, home at the start of a line laid from home out, the density is largest
+  at home, F2, the line from home that T114 gives, §4), so putting most of the K capacity near where the embedded read
+  is located is zooming the near field (T104). (Reading: the embedded reader chooses the median and sets it by its
+  write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each side of the median for even K, the stage's split
+  being open, §4; in a band of fixed size about the median a smaller median puts more places, in a band in proportion to
+  it the same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
@@ -354,19 +354,21 @@ what the geometry is.
   and button k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the K boxes hold
   K whole-number stretches of the turn line (for even K the read's seam box, at the quarter turn, has no place on the
   tangent bar; the page's box for it, moved back by F − round(F), is at that turn only when F is whole, where
-  `fisheye-dial.html`'s `gaps` and `slope` skip it and the page draws K − 1, and otherwise lies far out on the bar, past
-  the window), one run of the line about F, which, for odd K and for even K with F − round(F) ≥ 0, is the read's run
-  moved back by F − round(F) (page centres round(F) + j, the read's F + j); for even K with F − round(F) < 0 the read's
-  seam box, ahead of F, is on the page the box at the other end, behind (checked numerically, K = 3 to 6); if successive
-  reads' F go along the line without bound both ways, each at most K from the last, every point of it is held in turn by
-  the read's K boxes, by at most one at a time (on the page, for even K, steps of K can leave the undrawn seam box's
-  stretch unshown): so, looping, the K buttons capture the whole paint; but a button holds a stretch, not a part,
-  because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser:
-  turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint; the
-  page keeps a box on its stretch from one turn to the next until the seam, which is that labelling, and draws the boxes
-  on the whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit f − round(f) behind
-  the read's, with the even-K exception above. (Reading: between two reads the paint can change, p(u, t), and the next F
-  can be anywhere, so a box can sit anywhere against the paint: the two freedoms of S10.)
+  `fisheye-dial.html`'s `gaps` and `slope` skip it and the page draws K − 1, and otherwise, at the page's sizes for K
+  above about π√(S/4w), 7 at S = 896 and w = 44, lies past the bar's ends; at smaller K it can stand inside the bar, at
+  P·cot((F − round F)π/K) from the middle, 183 px at K = 4, F = 0.3), one run of the line about F, which, for odd K and
+  for even K with F − round(F) ≥ 0, is the read's run moved back by F − round(F) (page centres round(F) + j, the read's
+  F + j); for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end,
+  behind (checked numerically, K = 3 to 6); if successive reads' F go along the line without bound both ways, each at
+  most K from the last, every point of it is held in turn by the read's K boxes, by at most one at a time (on the page,
+  for even K, steps of K can leave the undrawn seam box's stretch unshown): so, looping, the K buttons capture the whole
+  paint; but a button holds a stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws
+  this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K
+  buttons gives the same places new paint; the page keeps a box on its stretch from one turn to the next until the seam,
+  which is that labelling, and draws the boxes on the whole-number grid, button k at the turn (k − f)π/K, so that
+  between whole f its boxes sit f − round(f) behind the read's, with the even-K exception above. (Reading: between two
+  reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere against the paint: the
+  two freedoms of S10.)
 - **F6. The seam** (S9, S10, F5; S10's wrap around, T115 and T121, reading: the wrap around as this seam). With the line
   wrapped onto the circle as in F5, on the page's labelling the stretch a button holds changes only at F ± K/2 buttons,
   a quarter turn (π/2) from the focus, where the code's half turn ends and the code puts its horizon (F8; past the
