@@ -148,13 +148,13 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
   tan θ); checked numerically). So, with the thumb at 1, the stage's places, each π/K of turn and centred on its turn
-  (D10; the centring is `fisheye-dial.html`'s, a reading), hold equal shares of F2's law, as any K places of equal turn
-  do; its focus tan φ = 0 is s = 1 by the premise, in the relation space's coordinates, which the read does not know
-  (T87, T89); for even K the stage's turns kπ/K are F2's edges, all but the seam's turn (k = K/2, s = 0 or ∞, the
-  range's end), for odd K their middles in angle (each place's median), not in slope. On the page each button is centred
-  on its turn, so for odd K the buttons are F2's places, and for even K they stand half a place off them, the median
-  inside the focus button and not on an edge; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel,
-  divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
+  (D10; the centring is `fisheye-dial.html`'s, a reading), hold equal shares of F1's law (F2's places are cut from it),
+  as any K places of equal turn do; its focus tan φ = 0 is s = 1 by the premise, in the relation space's coordinates,
+  which the read does not know (S6); for even K the stage's turns kπ/K are F2's edges, all but the seam's turn (k = K/2,
+  s = 0 or ∞, the range's end), for odd K their middles in angle (each place's median), not in slope. On the page each
+  button is centred on its turn, so for odd K the buttons are F2's places, and for even K they stand half a place off
+  them, the median inside the focus button and not on an edge; with the thumb γ, s/γ stands for s. Per unit of the
+  tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
 - **F4. The toolbar's gaps** (S8, D9, D10, F3). Buttons of one flat width w meet about the focus, the focus button
   centred on it, P = w/tan(π/K): the focus's neighbours a width w from it, as the page sets P (the focus place itself is
   then 2P·tan(π/2K), a little under w; flat buttons and places agree to first order). The place at x spans about w(1 +
@@ -204,26 +204,27 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   the read's, with the even-K exception above. (Reading: between two reads the paint can change, p(u, t), and the next F
   can be anywhere, so a box can sit anywhere against the paint: the two freedoms of S10.)
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a
-  button holds changes only at F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves
-  at one end and comes in at the other with the stretch K along. The circle has no end of its own, so the seam is the
-  stage's, set by the focus, and not a mark in the play. That the stage connects the start and end of any play is S9
-  (T43), not derived here.
+  button holds changes only at F ± K/2 buttons, a quarter turn (π/2) from the focus (reading: the horizon, which no D
+  defines, §4): there a button leaves at one end and comes in at the other with the stretch K along. The circle has no
+  end of its own, so the seam is the stage's, set by the focus, and not a mark in the play. That the stage connects the
+  start and end of any play is S9 (T43), not derived here.
 - **F7. The weight's uniqueness** (S11). On the signed turn, the doubling is θ → 2θ, taken a half turn round; the
   doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0 alone. Among weights
   with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019, arXiv
   1908.04006: their Lemma 6 states the doubling ergodic for the even turn, and their Proposition 5 carries it to the
-  handover s → ½(s − 1/s), Newton's method on s² + 1; uniqueness among weights with a density follows from ergodicity, a
-  standard step taken here; the handover is the doubling a quarter turn on, since tan(2θ − π/2) = ½(s − 1/s), F3; with
-  h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2, so the handover and the doubling D are conjugate by a rotation, which takes
-  weights with a density to weights with a density and keeps the even turn, so uniqueness for one is uniqueness for the
-  other), so with the exchange as well it is the one weight S11 names. With the exchange the density is not needed
-  (Claude's derivation, checked by hand): a weight unchanged by D and by the exchange R(θ) = π/2 − θ is unchanged by
-  D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so by N, and so by N∘R(θ) = θ + π/2, a quarter turn on; D takes back each interval
-  of 2^−n of the half turn to two of half its length a quarter turn apart, which that shift exchanges, so each holds
-  half its weight, and every such interval holds its share: the even turn, of any weight, with or without a density. The
-  archived paper says "the one smooth rational weight", of the exchange and the handover (S11 says the doubling, as T48
-  approved, and "smooth rational" is narrower than "with a density"). The archived paper says "needing no premise about
-  a weight" and "the weight is laid on them"; S11 keeps Tom's approved wording.
+  handover s → ½(s − 1/s), Newton's method on s² + 1 (both checked against the paper, 31 Dec 2026; the archived paper
+  cites Lemma 6 for the handover's invariance, which is Proposition 5's); uniqueness among weights with a density
+  follows from ergodicity, a standard step taken here; the handover is the doubling a quarter turn on, since tan(2θ −
+  π/2) = ½(s − 1/s), F3; with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2, so the handover and the doubling D are conjugate by
+  a rotation, which takes weights with a density to weights with a density and keeps the even turn, so uniqueness for
+  one is uniqueness for the other), so with the exchange as well it is the one weight S11 names. With the exchange the
+  density is not needed (Claude's derivation, checked by hand): a weight unchanged by D and by the exchange R(θ) = π/2 −
+  θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so by N, and so by N∘R(θ) = θ + π/2, a quarter turn on; D takes
+  back each interval of 2^−n of the half turn to two of half its length a quarter turn apart, which that shift
+  exchanges, so each holds half its weight, and every such interval holds its share: the even turn, of any weight, with
+  or without a density. The archived paper says "the one smooth rational weight", of the exchange and the handover (S11
+  says the doubling, as T48 approved, and "smooth rational" is narrower than "with a density"). The archived paper says
+  "needing no premise about a weight" and "the weight is laid on them"; S11 keeps Tom's approved wording.
 
 ## 4. Open
 
