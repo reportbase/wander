@@ -29,49 +29,43 @@ h1 { font: 600 30px/1.1 var(--display); letter-spacing: -0.01em; margin: 0; }
 button { font: 500 14px var(--body); color: var(--fg); background: var(--chip); border: 1px solid var(--hair); border-radius: 9px; height: 36px; padding: 0 14px; cursor: pointer; }
 button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
 .range:focus-visible, button:focus-visible, canvas:focus-visible { outline: 2px solid var(--at); outline-offset: 2px; }
-.figs { display: grid; grid-template-columns: 1.62fr 1fr; gap: 14px; align-items: stretch; }
-.wide { grid-column: 1 / -1; }
-.ks { align-self: center; }
+.figs { display: grid; gap: 14px; }
 .figure { background: var(--panel); border: 1px solid var(--hair); border-radius: 12px; overflow: hidden; }
-canvas { display: block; width: 100%; }
-#table { aspect-ratio: 252 / 158; touch-action: none; cursor: crosshair; }
-#near { aspect-ratio: 252 / 158; }
-#time { height: 100%; min-height: 190px; }
-@media (max-width: 760px) { body { padding-top: 14px; } main { gap: 12px; } h1 { font-size: 24px; } .figs { grid-template-columns: 1fr; } .range { width: 100%; } .ctl { flex: 1 1 140px; } }
+canvas { display: block; width: 100%; touch-action: none; }
+#boxes { aspect-ratio: 1000 / 540; cursor: grab; }
+#boxes.held { cursor: grabbing; }
+#table { aspect-ratio: 264 / 168; cursor: crosshair; }
+.ks { flex-direction: row; gap: 18px; align-self: center; }
+.ks b { font-size: 22px; font-family: var(--display); }
+@media (max-width: 760px) { body { padding-top: 14px; } main { gap: 12px; } h1 { font-size: 24px; } #boxes { aspect-ratio: 10 / 9; } .range { width: 100%; } .ctl { flex: 1 1 140px; } }
 </style>
 </head>
 <body>
 <main>
   <h1>The big table</h1>
   <div class="controls">
-    <div class="ctl"><span id="lf">Fisheye <b id="fv"></b></span><input class="range" id="F" type="range" min="2" max="98" step="1" aria-labelledby="lf"></div>
-    <div class="ctl"><span id="lb">Box <b id="bv"></b></span><input class="range" id="B" type="range" min="-12" max="1" step="1" aria-labelledby="lb"></div>
+    <div class="ctl"><span id="lf">Fisheye <b id="fv"></b></span><input class="range" id="F" type="range" min="0" max="1000" step="1" aria-labelledby="lf"></div>
+    <div class="ctl"><span id="lb">Box <b id="bv"></b></span><input class="range" id="B" type="range" min="20" max="120" step="1" aria-labelledby="lb"></div>
     <div class="ctl ks"><span>K across <b id="kx"></b></span><span>K down <b id="ky"></b></span></div>
-    <button id="look">Look now</button>
-    <button id="again" aria-pressed="true">Keep looking</button>
-    <button id="go" aria-pressed="false">Pause</button>
+    <button id="go">Pause</button>
   </div>
   <div class="figs">
-    <div class="figure wide"><canvas id="table" tabindex="0" role="img" aria-label="A table of ten thousand balls, all of them moving, with a bar of boxes across the top and a bar down the side. Blue where the last look, run on by itself, still has a ball where it is; orange where it does not. The boxes touch at the focus and stand farther apart going out. Drag a bar to move the focus across or down, press the table to move it both ways, or use the arrow keys."></canvas></div>
-    <div class="figure"><canvas id="near" role="img" aria-label="The table close up about the focus, with its two bars and the boxes they lay: the balls as rings, and the look's own balls as discs, blue where they still agree and orange where they do not."></canvas></div>
-    <div class="figure"><canvas id="time" role="img" aria-label="How many of the balls close up each look still has right as time goes on, the present look in blue and the ones before it in grey, with a line at half."></canvas></div>
+    <div class="figure"><canvas id="boxes" tabindex="0" role="img" aria-label="Part of a large pool table seen through boxes: a numbered bar of boxes across the top, a numbered bar down the side, and the array they lay between them, each box holding its own piece of the table with the balls moving through it. The boxes touch at the focus and stand farther apart going out. Drag to move along the table, or use the arrow keys."></canvas></div>
+    <div class="figure"><canvas id="table" role="img" aria-label="The whole pool table, ten thousand balls moving on it, with the K across by K down pieces that the boxes hold ruled on the cloth, and those in view outlined. Press to look there."></canvas></div>
   </div>
 </main>
 <script>
 (function () {
   'use strict';
   // THE BIG TABLE (31 Dec 2026, Tom: "let's say we just have a large pool table, with say 10000 balls. but you can only see a part of the large pool table. at at time."; "see the games
-  //   toolbar for how to do it."; "the entire point is to use cauchy."; asked whether to build this page: "yes").  VPT run 2 (plans/vpt-plan.md, runs/vpt/toolbar.cpp) played live.
-  // THE TABLE runs on in full, by itself: 10,000 discs of width 1, frictionless and losing nothing, on a table 252 by 156; nothing the look does touches it.
-  // TWO BARS, A K FOR EACH (the same day, Tom: "there would be a vertical k and a horizontal k, not just one box.  see recent demos for how this works."), as fisheye-dial.html: a bar across and a bar
-  //   down, each laid by tangents, place k at P*tan(k*pi/K) from the focus, P = b/tan(pi/K), so the boxes touch at the focus and stand apart going out.  The dials are the box, b, one size both ways, and the
-  //   fisheye, the space between the boxes on a bar; here a share of the bar, one number for both.  K across and K down follow, each from its own bar's length, and so does each bar's thumb, P.  The boxes on the table are the array the two bars lay.
-  // THE LOOK: each part of the table is given its nearest box, across by the one bar and down by the other, and a ball is kept at that box's middle.  Its speed across is kept in K-across places and its
-  //   speed down in K-down ones, by tangents too, about rest, the thumb the balls' own usual speed.  The look is then run on by the same laws.  Until Tom's word the page had one K for both, and flat places for the speeds.
-  // Blue: the look still has that ball to within half a ball.  The curve: of the balls close up now, how many it has.
-  // Balls kept nearer than touching pass through each other until they are apart.  A demonstration, made for it, never evidence.
+  //   toolbar for how to do it."; "the entire point is to use cauchy."; "there would be a vertical k and a horizontal k, not just one box.  see recent demos for how this works."; "still not correct.   where is the k.  where is the pool table.")
+  // THE TABLE is the paint: 10,000 balls of width 1, frictionless and losing nothing, on a table 252 by 156 with cushions all round and no pockets, so all of them stay in play.  It runs on in full by itself; the boxes never touch it.
+  // THE BOXES are fisheye-dial.html's, its code's rule for K kept: a bar across and a bar down, K square boxes to a bar sharing a half turn, a box k turns of pi/K from the focus laid at P*tan of it, P = box/tan(pi/K), so
+  //   they touch at the focus, and the fisheye, the space between them on a bar in pixels, is the dial.  K is the least count whose space is at or under it, K across and K down each from its own bar.  Each box holds the next
+  //   piece of the table, all pieces alike in size, drawn at one scale and never stretched: the space opens between the boxes, not in the table.  The K boxes are numbered and reused: box k holds every Kth piece, whichever is within a half turn of the focus.
+  // The first two builds, the same day, had a look at the table run on by itself and coloured by where it still held (VPT run 2, plans/vpt-plan.md); that stays with the run.  A demonstration, never evidence.
   var $ = function (id) { return document.getElementById(id); }, q = new URLSearchParams(location.search);
-  var N = 10000, LX = 252, LY = 156, CS = 1.5, GX = LX / CS + 2, G = LY / CS + 2, HX = 12, HY = HX * LY / LX, col = {};   // cells run G to a column, GX columns; close up is HX, HY to a side
+  var N = 10000, LX = 252, LY = 156, CS = 1.5, GX = LX / CS + 2, G = LY / CS + 2, RAIL = 6, BALL = 24, col = {};   // cells run G to a column, GX columns; a ball is BALL pixels wide in the boxes
   function rng(a) { return function () { a = (a + 0x6D2B79F5) | 0; var t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 
   // an event-driven table: each ball flies straight until it meets another, a cushion, or the edge of its cell
@@ -138,98 +132,101 @@ canvas { display: block; width: 100%; }
   })();
 
   var num = function (k, d, lo, hi) { var z = q.has(k) ? +q.get(k) : d; return isFinite(z) ? Math.max(lo, Math.min(hi, z)) : d; };
-  var st = { f: Math.round(num('fisheye', 90, 2, 98)), lb: Math.round(num('box', -6, -12, 1)), fx: LX / 2, fy: LY / 2, go: q.get('go') !== '0', again: q.get('again') !== '0' };   // the fisheye in hundredths of a bar; the box by doublings of a ball
-  var held = null, t0 = 0, curve = [], past = [], told = new Uint8Array(N), share = 1, bx, by;
-  // one bar: its length, a box, and the share of it that is space.  With many boxes the boxes cover 2P*atan(S/2P) of a bar S long (runs/fdk), so the share gives P, and K is the least count that lays it.
-  function bar(S, b, f) {
-    var lo = 1e-6 * S, hi = 1e6 * S; for (var i = 0; i < 90; i++) { var m = Math.sqrt(lo * hi); if (2 * m * Math.atan(S / 2 / m) < (1 - f) * S) lo = m; else hi = m; }
-    var K = Math.max(3, Math.ceil(Math.PI / Math.atan(b / hi))); return { K: K, P: b / Math.tan(Math.PI / K), b: b, S: S };
+  var wide = window.innerWidth, st = { gap: num('gap', wide > 760 ? 110 : 40, 1, 4000), b: Math.round(num('size', wide > 760 ? 48 : 34, 20, 120)), fx: num('x', LX / 2, 0, LX), fy: num('y', LY / 2, 0, LY), go: q.get('go') !== '0' }, bx, by;
+  var FHI = Math.log(4000);
+  // the space between K boxes of size b on a bar of the given span, a box at the focus
+  function gaps(span, b, K) {
+    var P = b / Math.tan(Math.PI / K), h = span / 2, cover = 0;
+    for (var k = 0; k < K / 2; k++) { var x = P * Math.tan(k * Math.PI / K), lo = x - b / 2, hi = Math.min(h, x + b / 2); if (lo >= h) break; cover += (k ? 2 : 1) * (k ? hi - lo : Math.min(b, span)); }
+    return { P: P, G: Math.max(0, span - cover) };
   }
-  function bars() { var b = Math.pow(2, st.lb), f = st.f / 100; bx = bar(LX, b, f); by = bar(LY, b, f); }
-  function keep(d, k, p) { var m = Math.round(Math.atan(d / p) * k / Math.PI); return Math.abs(m) >= k / 2 - 0.25 ? (d < 0 ? -1 : 1) * p * Math.tan((k / 2 - 0.5) * Math.PI / k) : p * Math.tan(m * Math.PI / k); }   // the middle of the box d is nearest to by the turn; past the last box's inner edge, that edge
-  function look() {
-    if (curve.length > 3) { past.push(curve); if (past.length > 8) past.shift(); }
-    bars(); full.all(); var inside = function (z, S) { return Math.min(S - 0.5, Math.max(0.5, z)); };
-    var x = new Float64Array(N), y = new Float64Array(N), u = new Float64Array(N), v = new Float64Array(N);
-    for (var i = 0; i < N; i++) { x[i] = inside(st.fx + keep(full.x[i] - st.fx, bx.K, bx.P), LX); y[i] = inside(st.fy + keep(full.y[i] - st.fy, by.K, by.P), LY); u[i] = keep(full.u[i], bx.K, 1); v[i] = keep(full.v[i], by.K, 1); }
-    held = new Sim(x, y, u, v); t0 = full.now(); curve = []; compare();
-  }
-  function compare() {
-    full.all(); held.all(); var ok = 0, a = 0;
-    for (var i = 0; i < N; i++) {
-      var X = full.x[i], Y = full.y[i], dx = held.x[i] - X, dy = held.y[i] - Y; told[i] = dx * dx + dy * dy < 0.25 ? 1 : 0;
-      if (Math.abs(X - st.fx) < HX && Math.abs(Y - st.fy) < HY) { a++; ok += told[i]; }
-    }
-    share = a ? ok / a : 0; curve.push([held.now(), share]);
-  }
-  function step(d) { var T = full.now() + d; full.run(T); held.run(T - t0); compare(); if (st.again && share < 0.5) look(); }
+  function ring(span, b, G) { var K = 3, r = gaps(span, b, K); while (r.G > G && K < 20000) { K++; r = gaps(span, b, K); } return { K: K, P: r.P, b: b, span: span, G: r.G }; }
 
-  function ctx(id) { var c = $(id), r = c.getBoundingClientRect(), d = Math.min(3, window.devicePixelRatio || 1), w = Math.round(r.width * d), h = Math.round(r.height * d); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; } var g = c.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, r.width, r.height); return { g: g, w: r.width, h: r.height }; }
-  function colours() { var cs = getComputedStyle(document.documentElement); ['panel', 'fg', 'muted', 'hair', 'chip', 'edge', 'at', 'lost'].forEach(function (k) { col[k] = cs.getPropertyValue('--' + k).trim(); }); }
-  // the first box out from the focus whose next stands at least px pixels off it; nearer in they are closer than that
-  function first(q, z, px) { var r = px / z * q.K / Math.PI / q.P - 1; return r <= 0 ? 0 : Math.ceil(q.K / Math.PI * Math.atan(Math.sqrt(r))); }
-  function each(q, f, o, z, w, m0, off, fn) { [-1, 1].forEach(function (sg) { for (var m = m0; m + off < q.K / 2; m++) { if (sg < 0 && !m && !off) continue; var x = (f + sg * q.P * Math.tan((m + off) * Math.PI / q.K) - o) * z; if (sg < 0 ? x < -q.b * z : x > w + q.b * z) break; fn(x); } }); }
-  // one bar of boxes, along g's x: where they stand closer than can be drawn apart they run together, and the gaps open going out
-  function strip(g, q, f, o, z, w, t) {
-    var m0 = first(q, z, 3), h = Math.max(1.6, q.b * z);
-    g.save(); g.beginPath(); g.rect(0, 0, w, t); g.clip(); g.fillStyle = col.edge; g.beginPath();
-    if (m0) { var X = q.P * Math.tan(Math.min(m0 - 0.5, q.K / 2 - 0.5) * Math.PI / q.K) * z; g.rect((f - o) * z - X, 0, 2 * X, t); }
-    each(q, f, o, z, w, m0, 0, function (x) { g.rect(x - h / 2 + (q.b * z > 5 ? 0.5 : 0), 0, h - (q.b * z > 5 ? 1 : 0), t); }); g.fill();
-    g.fillStyle = col.at; h = Math.max(4, h); g.fillRect((f - o) * z - h / 2, 0, h, t); g.restore();
+  function ctx(id) { var c = $(id), r = c.getBoundingClientRect(), d = Math.min(3, window.devicePixelRatio || 1), w = Math.round(r.width * d), h = Math.round(r.height * d); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; } var g = c.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, r.width, r.height); return { g: g, w: r.width, h: r.height, d: d }; }
+  function colours() { var cs = getComputedStyle(document.documentElement); ['panel', 'fg', 'muted', 'hair', 'chip', 'edge', 'at', 'at-fg'].forEach(function (k) { col[k] = cs.getPropertyValue('--' + k).trim(); }); }
+  // a pool set: 1 to 7 plain, 8 black, 9 to 15 the same colours striped, and one white ball
+  var SET = ['#f2efe6', '#f0b51f', '#2456c4', '#d63a2c', '#5b3594', '#ea7a1f', '#1f7a4d', '#8a2331', '#17181b'];
+  function face(i) { return i === 0 ? 0 : (i - 1) % 15 + 1; }
+  function shade(n) { return SET[n > 8 ? n - 8 : n]; }
+  // the bed: floor, wood, sights, cushions, cloth, from (ox, oy) at z pixels a ball
+  function bed(g, ox, oy, z, w, h) {
+    g.fillStyle = '#23262c'; g.fillRect(0, 0, w, h);
+    var R = function (m, c) { g.fillStyle = c; g.fillRect((-m - ox) * z, (-m - oy) * z, (LX + 2 * m) * z, (LY + 2 * m) * z); };
+    R(5.4, '#4a2c1a'); R(5, '#6d4125'); R(1.5, '#0d4f38'); R(1.1, '#127052'); R(0, '#178a63');
+    g.fillStyle = '#e9dfc6'; var i, dot = function (x, y) { g.beginPath(); g.arc((x - ox) * z, (y - oy) * z, Math.max(0.34 * z, 1), 0, 7); g.fill(); };
+    for (i = 1; i < 21; i++) { dot(i * 12, -3.2); dot(i * 12, LY + 3.2); } for (i = 1; i < 13; i++) { dot(-3.2, i * 12); dot(LX + 3.2, i * 12); }
   }
-  // a picture of the table from (ox, oy) at z pixels a ball: the two bars, the boxes they lay, and what is drawn on them
-  function scene(id, ox, oy, span, paint) {
-    var c = ctx(id), g = c.g, t = 12, m = t + 6, w = c.w - m, h = c.h - m, z = w / span;
-    g.save(); g.translate(m, 0); strip(g, bx, st.fx, ox, z, w, t); g.restore();
-    g.save(); g.transform(0, 1, 1, 0, 0, m); strip(g, by, st.fy, oy, z, h, t); g.restore();
-    g.save(); g.translate(m, m); g.beginPath(); g.rect(0, 0, w, h); g.clip();
-    if (bx.b * z >= 6) { var xs = [], b = bx.b * z; each(bx, st.fx, ox, z, w, 0, 0, function (x) { xs.push(x); }); g.fillStyle = col.chip; each(by, st.fy, oy, z, h, 0, 0, function (y) { xs.forEach(function (x) { g.fillRect(x - b / 2 + 0.5, y - b / 2 + 0.5, b - 1, b - 1); }); }); }
-    else { g.strokeStyle = col.hair; g.lineWidth = 1; g.beginPath(); each(bx, st.fx, ox, z, w, first(bx, z, 5), 0.5, function (x) { g.moveTo(x, 0); g.lineTo(x, h); }); each(by, st.fy, oy, z, h, first(by, z, 5), 0.5, function (y) { g.moveTo(0, y); g.lineTo(w, y); }); g.stroke(); }
-    paint(g, z, w, h); g.restore(); return { m: m, z: z };
+  function balls(g, ox, oy, z, w, h) {
+    var i, n, x, y, r = z / 2, T = Math.PI * 2, by = []; for (n = 0; n < 16; n++) by.push([]);
+    for (i = 0; i < N; i++) { x = (full.x[i] - ox) * z; y = (full.y[i] - oy) * z; if (x > -z && y > -z && x < w + z && y < h + z) by[face(i)].push(x, y); }
+    var big = z > 9;
+    if (big) { g.fillStyle = 'rgba(0,0,0,.28)'; g.beginPath(); by.forEach(function (l) { for (i = 0; i < l.length; i += 2) { g.moveTo(l[i] + r * 1.18, l[i + 1] + r * 0.2); g.arc(l[i] + r * 0.18, l[i + 1] + r * 0.2, r, 0, T); } }); g.fill(); }
+    by.forEach(function (l, n) {
+      if (!l.length) return; g.fillStyle = big && n > 8 ? SET[0] : shade(n); g.beginPath(); for (i = 0; i < l.length; i += 2) { g.moveTo(l[i] + r, l[i + 1]); g.arc(l[i], l[i + 1], Math.max(r, 0.8), 0, T); } g.fill(); if (!big) return;
+      if (n > 8) { g.fillStyle = shade(n); g.beginPath(); for (i = 0; i < l.length; i += 2) { x = l[i]; y = l[i + 1]; g.moveTo(x + r * Math.cos(0.62), y - r * Math.sin(0.62)); g.arc(x, y, r, -0.62, 0.62); g.lineTo(x - r * Math.cos(0.62), y + r * Math.sin(0.62)); g.arc(x, y, r, Math.PI - 0.62, Math.PI + 0.62); g.closePath(); } g.fill(); }
+      if (n) { g.fillStyle = '#fff'; g.beginPath(); for (i = 0; i < l.length; i += 2) { g.moveTo(l[i] + r * 0.5, l[i + 1]); g.arc(l[i], l[i + 1], r * 0.5, 0, T); } g.fill(); g.fillStyle = '#17181b'; g.font = '700 ' + (r * 0.72).toFixed(1) + 'px Inter, system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; for (i = 0; i < l.length; i += 2) g.fillText(n, l[i], l[i + 1] + r * 0.05); }
+      g.fillStyle = 'rgba(255,255,255,.55)'; g.beginPath(); for (i = 0; i < l.length; i += 2) { x = l[i] - r * 0.42; y = l[i + 1] - r * 0.5; g.moveTo(x + r * 0.17, y); g.arc(x, y, r * 0.17, 0, T); } g.fill();
+    });
   }
-  var geo = null;
+
+  var geo = {}, under = document.createElement('canvas');
+  // the pieces of the table a bar's boxes hold, u the focus counted in pieces: which piece m, which box of the K it is, and where it stands
+  function held(q, u, all) {
+    var l = [], m, t; for (m = Math.ceil(u - 0.5 - q.K / 2 + 1e-9); m + 0.5 < u + q.K / 2; m++) { t = (m + 0.5 - u) * Math.PI / q.K; var x = q.P * Math.tan(t) + q.span / 2; if (Math.abs(t) < Math.PI / 2 - 1e-9 && (all || (x > -q.b / 2 && x < q.span + q.b / 2))) l.push({ m: m, k: (m % q.K + q.K) % q.K + 1, x: x }); } return l;
+  }
+  function chip(g, cx, cy, k, at) {
+    var b = st.b; g.fillStyle = at ? col.at : col.chip; g.fillRect(cx - b / 2 + 0.5, cy - b / 2 + 0.5, b - 1, b - 1); g.strokeStyle = at ? col.at : col.edge; g.lineWidth = 1; g.strokeRect(cx - b / 2 + 0.5, cy - b / 2 + 0.5, b - 1, b - 1);
+    g.fillStyle = at ? col['at-fg'] : col.fg; g.font = '600 ' + Math.max(9, Math.min(17, b * 0.36)) + 'px Inter, system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(k, cx, cy + 1);
+  }
   function draw() {
-    colours(); var i, T = Math.PI * 2, s, x, y;
-    geo = scene('table', 0, 0, LX, function (g, z) {
-      var r = Math.max(0.5 * z, 0.8);
-      for (s = 0; s < 2; s++) { g.beginPath(); for (i = 0; i < N; i++) if (told[i] === s) { x = full.x[i] * z; y = full.y[i] * z; g.moveTo(x + r, y); g.arc(x, y, r, 0, T); } g.fillStyle = s ? col.at : col.lost; g.fill(); }
-      g.strokeStyle = col.fg; g.lineWidth = 1; g.strokeRect((st.fx - HX) * z, (st.fy - HY) * z, 2 * HX * z, 2 * HY * z);
-    });
-    var ox = st.fx - HX, oy = st.fy - HY;
-    scene('near', ox, oy, 2 * HX, function (g, z, w, h) {
-      if (held) for (s = 0; s < 2; s++) { g.beginPath(); for (i = 0; i < N; i++) if (told[i] === s) { x = (held.x[i] - ox) * z; y = (held.y[i] - oy) * z; if (x < -z || y < -z || x > w + z || y > h + z) continue; g.moveTo(x + 0.44 * z, y); g.arc(x, y, 0.44 * z, 0, T); } g.fillStyle = s ? col.at : col.lost; g.globalAlpha = 0.75; g.fill(); g.globalAlpha = 1; }
-      g.beginPath(); for (i = 0; i < N; i++) { x = (full.x[i] - ox) * z; y = (full.y[i] - oy) * z; if (x < -z || y < -z || x > w + z || y > h + z) continue; g.moveTo(x + 0.5 * z, y); g.arc(x, y, 0.5 * z, 0, T); } g.strokeStyle = col.fg; g.lineWidth = 1.5; g.stroke();
-    });
-    var c, g;
-    // the share of the balls close up that each look still has, against time
-    c = ctx('time'); g = c.g; var m = 14, W = c.w - 2 * m, H = c.h - 2 * m, far = 12; past.concat([curve]).forEach(function (l) { if (l.length) far = Math.max(far, l[l.length - 1][0]); });
-    g.lineWidth = 1; g.strokeStyle = col.edge; g.beginPath(); g.moveTo(m, m + H); g.lineTo(m + W, m + H); g.stroke(); g.setLineDash([4, 4]); g.beginPath(); g.moveTo(m, m + H / 2); g.lineTo(m + W, m + H / 2); g.stroke(); g.setLineDash([]);
-    past.concat([curve]).forEach(function (l, k) { var me = k === past.length; g.beginPath(); l.forEach(function (p, e) { var X = m + W * p[0] / far, Y = m + H * (1 - p[1]); if (e) g.lineTo(X, Y); else g.moveTo(X, Y); }); g.strokeStyle = me ? col.at : col.edge; g.lineWidth = me ? 2.5 : 1.5; g.stroke(); });
+    colours(); var c = ctx('boxes'), g = c.g, b = st.b, pad = 12, gut = 18, left = pad + b + gut, top = pad + b + gut, w = c.w - left - pad, h = c.h - top - pad, p = b / BALL;   // p: a piece, in balls
+    if (!bx || bx.b !== b || bx.span !== w || bx.want !== st.gap) { bx = ring(w, b, st.gap); bx.want = st.gap; } if (!by || by.b !== b || by.span !== h || by.want !== st.gap) { by = ring(h, b, st.gap); by.want = st.gap; }
+    geo.left = left; geo.top = top; geo.w = w; geo.h = h; geo.p = p;
+    var u = st.fx / p, v = st.fy / p, X = held(bx, u), Y = held(by, v), ax = Math.floor(u), ay = Math.floor(v);
+    // the table under all the boxes in view, once, and each box takes its own piece of it
+    var x0 = X[0].m, y0 = Y[0].m, uw = X.length * b, uh = Y.length * b, W = Math.ceil(uw * c.d), H = Math.ceil(uh * c.d); if (under.width !== W || under.height !== H) { under.width = W; under.height = H; }
+    var o = under.getContext('2d'); o.setTransform(c.d, 0, 0, c.d, 0, 0); bed(o, x0 * p, y0 * p, BALL, uw, uh); balls(o, x0 * p, y0 * p, BALL, uw, uh);
+    g.save(); g.beginPath(); g.rect(left, top, w, h); g.clip();
+    X.forEach(function (i) { Y.forEach(function (j) { g.drawImage(under, (i.m - x0) * b * c.d, (j.m - y0) * b * c.d, b * c.d, b * c.d, left + i.x - b / 2, top + j.x - b / 2, b, b); }); });
+    g.lineWidth = 1; g.strokeStyle = 'rgba(255,255,255,.38)'; g.beginPath(); X.forEach(function (i) { Y.forEach(function (j) { g.rect(left + i.x - b / 2 + 0.5, top + j.x - b / 2 + 0.5, b - 1, b - 1); }); }); g.stroke();
+    X.forEach(function (i) { Y.forEach(function (j) { if (i.m === ax && j.m === ay) { g.strokeStyle = col.at; g.lineWidth = 3; g.strokeRect(left + i.x - b / 2 + 1.5, top + j.x - b / 2 + 1.5, b - 3, b - 3); } }); });
+    g.restore();
+    g.save(); g.beginPath(); g.rect(left, 0, w, top); g.clip(); X.forEach(function (i) { chip(g, left + i.x, pad + b / 2, i.k, i.m === ax); }); g.restore();
+    g.save(); g.beginPath(); g.rect(0, top, left, h); g.clip(); Y.forEach(function (j) { chip(g, pad + b / 2, top + j.x, j.k, j.m === ay); }); g.restore();
+    // the whole table, and on it the K by K pieces, those in view outlined
+    c = ctx('table'); g = c.g; var z = c.w / (LX + 2 * RAIL); geo.z = z; bed(g, -RAIL, -RAIL, z, c.w, c.h); balls(g, -RAIL, -RAIL, z, c.w, c.h);
+    var A = held(bx, u, 1), D = held(by, v, 1), S = function (m) { return (m * p + RAIL) * z; }, xa = S(A[0].m), xb = S(A[A.length - 1].m + 1), ya = S(D[0].m), yb = S(D[D.length - 1].m + 1), i;
+    if (p * z > 3) { g.strokeStyle = 'rgba(255,255,255,.34)'; g.lineWidth = 0.75; g.beginPath(); for (i = 1; i < A.length; i++) { g.moveTo(S(A[i].m), ya); g.lineTo(S(A[i].m), yb); } for (i = 1; i < D.length; i++) { g.moveTo(xa, S(D[i].m)); g.lineTo(xb, S(D[i].m)); } g.stroke(); }
+    g.strokeStyle = 'rgba(255,255,255,.85)'; g.lineWidth = 1.5; g.strokeRect(xa, ya, xb - xa, yb - ya);
+    g.strokeStyle = '#ffd84a'; g.lineWidth = 2.5; g.strokeRect(S(x0), S(y0), X.length * p * z, Y.length * p * z);
+    $('kx').textContent = bx.K; $('ky').textContent = by.K; $('fv').textContent = Math.round(st.gap) + ' px'; $('bv').textContent = b + ' px';
   }
-  function says() {
-    bars(); $('F').value = st.f; $('B').value = st.lb; $('fv').textContent = st.f + '%'; var b = st.lb < 0 ? '1/' + Math.pow(2, -st.lb) : '' + Math.pow(2, st.lb); $('bv').textContent = b;
-    $('F').setAttribute('aria-valuetext', st.f + '% of a bar is space'); $('B').setAttribute('aria-valuetext', b + ' of a ball'); $('kx').textContent = bx.K.toLocaleString('en'); $('ky').textContent = by.K.toLocaleString('en');
-    $('go').textContent = st.go ? 'Pause' : 'Go'; $('again').setAttribute('aria-pressed', st.again);
-  }
-  var last = 0, want = false;
-  function frame(T) { var d = Math.min(0.05, (T - last) / 1000); last = T; if (want) { want = false; look(); draw(); } if (st.go) { step(d); draw(); } requestAnimationFrame(frame); }
-  $('F').addEventListener('input', function () { st.f = +this.value; says(); want = true; });
-  $('B').addEventListener('input', function () { st.lb = +this.value; says(); want = true; });
-  $('look').addEventListener('click', function () { want = true; });
-  $('again').addEventListener('click', function () { st.again = !st.again; says(); });
+
+  var last = 0, dirty = false;
+  function frame(T) { var d = Math.min(0.05, (T - last) / 1000); last = T; if (st.go) { full.run(full.now() + 2 * d); full.all(); } if (st.go || dirty) { dirty = false; draw(); } requestAnimationFrame(frame); }
+  function focus(x, y) { st.fx = Math.max(0, Math.min(LX, x)); st.fy = Math.max(0, Math.min(LY, y)); dirty = true; }
+  $('F').value = Math.round(1000 * Math.log(st.gap) / FHI); $('B').value = st.b;
+  $('F').addEventListener('input', function () { st.gap = Math.exp(FHI * this.value / 1000); dirty = true; });
+  $('B').addEventListener('input', function () { st.b = +this.value; dirty = true; });
+  function says() { $('go').textContent = st.go ? 'Pause' : 'Go'; }
   $('go').addEventListener('click', function () { st.go = !st.go; says(); });
-  // a bar moves the focus along itself, dragged as the toolbars are; the table takes it to where it is pressed
-  var cv = $('table'), down = null;
-  function focus(x, y) { st.fx = Math.max(HX, Math.min(LX - HX, x)); st.fy = Math.max(HY, Math.min(LY - HY, y)); past = []; curve = []; want = true; }
-  function at(e) { var r = cv.getBoundingClientRect(), x = (e.clientX - r.left - geo.m) / geo.z, y = (e.clientY - r.top - geo.m) / geo.z; if (!down) down = { x: y < 0, y: x < 0 && y >= 0 }; focus(down.y ? st.fx : x, down.x ? st.fy : y); }
-  cv.addEventListener('pointerdown', function (e) { down = null; cv.setPointerCapture(e.pointerId); at(e); });
-  cv.addEventListener('pointermove', function (e) { if (down) at(e); });
-  ['pointerup', 'pointercancel'].forEach(function (k) { cv.addEventListener(k, function () { down = null; }); });
-  cv.addEventListener('keydown', function (e) { var m = { ArrowLeft: [-5, 0], ArrowRight: [5, 0], ArrowUp: [0, -5], ArrowDown: [0, 5] }[e.key]; if (m) { e.preventDefault(); focus(st.fx + m[0], st.fy + m[1]); } });
-  window.addEventListener('resize', draw);
-  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
-  says(); look(); draw(); requestAnimationFrame(function (T) { last = T; requestAnimationFrame(frame); });
-  window.__bigTable = { state: st, look: look, step: step, draw: draw, says: says, share: function () { return share; }, full: full, curve: function () { return curve; }, bars: function () { return { across: bx, down: by }; } };
+  // a drag turns the bars, the piece pressed staying under the finger; on a bar, that bar alone.  Read back by one arctangent, as draw's
+  var cv = $('boxes'), drag = null;
+  function spot(e) { var r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
+  function pieces(d, q) { return Math.atan(d / q.P) * q.K / Math.PI * geo.p; }
+  cv.addEventListener('pointerdown', function (e) { var p = spot(e); drag = { x: p.x >= geo.left - 9, y: p.y >= geo.top - 9, fx: st.fx, fy: st.fy, ax: pieces(p.x - geo.left - geo.w / 2, bx), ay: pieces(p.y - geo.top - geo.h / 2, by) }; cv.setPointerCapture(e.pointerId); cv.classList.add('held'); });
+  cv.addEventListener('pointermove', function (e) { if (!drag) return; var p = spot(e); focus(drag.x ? drag.fx + drag.ax - pieces(p.x - geo.left - geo.w / 2, bx) : st.fx, drag.y ? drag.fy + drag.ay - pieces(p.y - geo.top - geo.h / 2, by) : st.fy); });
+  ['pointerup', 'pointercancel'].forEach(function (k) { cv.addEventListener(k, function () { drag = null; cv.classList.remove('held'); }); });
+  cv.addEventListener('keydown', function (e) { var m = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key]; if (m) { e.preventDefault(); focus(st.fx + m[0] * geo.p, st.fy + m[1] * geo.p); } });
+  var tb = $('table'), on = false;
+  function there(e) { var r = tb.getBoundingClientRect(); focus((e.clientX - r.left) / geo.z - RAIL, (e.clientY - r.top) / geo.z - RAIL); }
+  tb.addEventListener('pointerdown', function (e) { on = true; tb.setPointerCapture(e.pointerId); there(e); });
+  tb.addEventListener('pointermove', function (e) { if (on) there(e); });
+  ['pointerup', 'pointercancel'].forEach(function (k) { tb.addEventListener(k, function () { on = false; }); });
+  window.addEventListener('resize', function () { dirty = true; });
+  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () { dirty = true; });
+  says(); draw(); requestAnimationFrame(function (T) { last = T; requestAnimationFrame(frame); });
+  window.__bigTable = { state: st, draw: draw, full: full, bars: function () { return { across: bx, down: by }; } };
 })();
 </script>
 </body>
