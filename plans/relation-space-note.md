@@ -26,7 +26,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the two sides of the
   median.)
 - **D8. K.** What follows from the median (T33). (Reading: Tom's "k" is K, the count of the read's places.)
-- **D9. The error dial.** The write's second dial: the error at which the write would break down (T33).
+- **D9. The error dial.** The write's second dial (T33): how much distortion the write allows. The toolbar works fine
+  with distortions; it is just not uniform (T55). On a toolbar of square buttons the distortion is the total space
+  between the buttons (T54).
 - **D10. The stage.** What the toolbar lays out (T43). (Reading, from `fisheye-dial.html` and draw's toolbars: K places,
   place k at the turn kπ/K from the focus, laid on a line by its tangent.)
 - **D11. The play.** What is rotated through the stage (T43). **The paint** is continuous (T44).
@@ -58,11 +60,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   somehow (T32). Half the read's capacity lies before it and half after (T16). The preferred position is the unique one
   where a = b (T16); T15 has it when A = B is not assigned (§4). The write sets the median, and so defines the near
   field and the far field for the read (T39).
-- **S8. K and the error dial.** With a median, K follows (T33). The fisheye distortion factors in somehow (T34).
-  Breaking down means K is not laid seamlessly over the read's horizon (T35); the write does not break down, it has
-  gaps, and maybe the write will write nonsense (T37). On the toolbar, at about 30 buttons the fisheye distortion is not
-  noticeable (T36; an observation of that relation space and that toolbar implementation, T53); this demo could be used
-  to derive K (T41; reading: `fisheye-dial.html`, its toolbar).
+- **S8. K and the error dial.** With a median, K follows (T33). The fisheye distortion factors in somehow (T34). Where K
+  is not laid seamlessly over the read's horizon (T35), the write has gaps, and maybe the write will write nonsense
+  (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the
+  fisheye distortion is not noticeable (T36; an observation of that relation space and that toolbar implementation,
+  T53); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and the stage connects the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -156,8 +158,6 @@ Illustration, not derived:
   meets it, or whether the two disagree.
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
-- What the error dial measures now that the write has gaps rather than breaking down (T33, T37): whether it is how much
-  paint one button may hold (F5), and in which measure (F2: width in the line, or width over s).
 - Whether T15's "no preferred position" and T19's "no home, nexus or horizon", said of assigning A = B, still say
   anything now that no assignment is needed (T30).
 - T16's "gravity can say how compared to b with out division": whether it means "we can say how a compares to b".
@@ -296,3 +296,7 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
 - **T53.** "That is just my observation about that particular relation space and toolbar implementation." (Asked whether
   T36's "about 30 buttons" are those in view or all of them round the loop.) Then, of the wording offered by Claude:
   "Yes".
+- **T54.** "yes but square buttons.   so the distortion would be the total space between the buttons" (31 Dec 2026, when
+  `fisheye-dial.html` was built; recorded with it in `docs/files.md`, brought here with T55).
+- **T55.** "Remove break down.   The toolbar works fine with distortions.   It's just not uniform." (Asked whether the
+  error dial is the gap the write allows, the total space between the buttons.)
