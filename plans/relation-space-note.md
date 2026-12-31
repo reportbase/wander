@@ -16,8 +16,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   of one and none of the other to the inverse (T24). A way is written as a pair (a, b), a, b ≥ 0, not both 0, taken up
   to a common factor: from (1, 0) to (0, 1) (reading: homogeneous coordinates, classical; a, b ≥ 0 from T24's range, all
   of one to all of the other).
-- **D2. a and b.** The pair saying how much of the one relation and how much of the other (T26). a and b carry no scale
-  (T4, its part on a and b).
+- **D2. a and b.** The pair (T26: "how much of a and how much of b"; reading: how much of the one relation and how much
+  of the other). a and b carry no scale (T4, its part on a and b).
 - **D3.** Removed (T74, T75).
 - **D4. Unembedded and embedded.** Unembedded is the scale, embedded is the relation (T38; named in T69, where T38 said
   outside and inside; "the scale" is T38's word, and what it names now is open, §4).
@@ -32,11 +32,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   where it sits is open, §4.)
 - **D8. K.** (Reading: the read's capacity, T52, T93.) Its median splits it (T93; it replaces T33's "with a median, K
   follows", T98). (Reading: Tom's "k" is K, the count of the read's places.)
-- **D9. The error dial.** The write's second dial (T33; the median the first by T33's "other", a sentence of T33 that
-  T98 leaves standing, in the write's toolkit by T32): how much distortion the write allows (Claude's wording, from the
-  question put in T56; T55 took out "break down"). The toolbar works fine with distortions; it is just not uniform
-  (T55). On a toolbar of square buttons the distortion would be the total space between the buttons (T54). For the
-  toolbar, how much distortion to allow is an aesthetic question; for other relation spaces it may be functional (T56).
+- **D9. The error dial.** The write's second dial (T33; reading: the median the first, by T33's "other", a sentence of
+  T33 that T98 leaves standing, in the write's toolkit by T32): how much distortion the write allows (Claude's wording,
+  from the question put in T56; T55 took out "break down"). The toolbar works fine with distortions; it is just not
+  uniform (T55). On a toolbar of square buttons the distortion would be the total space between the buttons (T54). For
+  the toolbar, how much distortion to allow is an aesthetic question; for other relation spaces it may be functional
+  (T56).
 - **D10. The stage.** What the toolbar lays out (T43; reading: T43 says of the demo, "what you have created is the
   stage"). (Reading, from `fisheye-dial.html` and draw's toolbars: K places, place k at the turn kπ/K from the focus,
   laid on a line by its tangent.)
@@ -69,12 +70,13 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
   "with a median, K follows", T98). (F4, which does not use the median's value, gives K from the error dial, the button
   size and the bar's length.) The fisheye distortion factors in somehow (T34). Where K is not laid seamlessly over the
-  read's horizon (T35, its "breaking down" taken out by T37 and T55), the write has gaps, and maybe the write will write
-  nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30
-  buttons the fisheye distortion is not noticeable (T36; an observation of that relation space and that toolbar
-  implementation, T53); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way
-  of laying cells the write takes is the dials question (T65's word; reading: one dial or both), unique to each relation
-  space and embedded read (T42, T65). How distortion affects the embedded read and write is unique to each (T66).
+  read's horizon (T35, its "breaking down" taken out by T37 and T55), the write has gaps (Claude's joining of T35's
+  condition to T37's words), and maybe the write will write nonsense (T37); the toolbar works fine with distortions, it
+  is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an
+  observation of that relation space and that toolbar implementation, T53); this demo could be used to derive K (T41;
+  reading: `fisheye-dial.html`, its toolbar). Which way of laying cells the write takes is the dials question (T65's
+  word; reading: one dial or both), unique to each relation space and embedded read (T42, T65). How distortion affects
+  the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
