@@ -61,7 +61,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S8. K and the error dial.** With a median, K follows (T33). The fisheye distortion factors in somehow (T34).
   Breaking down means K is not laid seamlessly over the read's horizon (T35); the write does not break down, it has
   gaps, and maybe the write will write nonsense (T37). On the toolbar, at about 30 buttons the fisheye distortion is not
-  noticeable (T36); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar).
+  noticeable (T36; an observation of that relation space and that toolbar implementation, T53); this demo could be used
+  to derive K (T41; reading: `fisheye-dial.html`, its toolbar).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and the stage connects the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -158,8 +159,6 @@ Illustration, not derived:
   and §2 say (T18).
 - What the error dial measures now that the write has gaps rather than breaking down (T33, T37): whether it is how much
   paint one button may hold (F5), and in which measure (F2: width in the line, or width over s).
-- What T36's "about 30 buttons" counts: draw's toolbar code calls the buttons in view K and all of them n; the note's K
-  is all of them on the half turn. On F4's 896-pixel bar a 40-pixel gap gives 87 of which about 20 are in view.
 - Whether T15's "no preferred position" and T19's "no home, nexus or horizon", said of assigning A = B, still say
   anything now that no assignment is needed (T30).
 - T16's "gravity can say how compared to b with out division": whether it means "we can say how a compares to b".
@@ -295,3 +294,6 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
 - **T52.** "Yes.   The basic idea is that the  discreet read capacity is split at the median.   Half before and half
   after.   A smaller median gives more of the read capacity to the near field and serves as a zoom." Then, of S13's
   addition and §4's change as Claude offered them: "Add T52".
+- **T53.** "That is just my observation about that particular relation space and toolbar implementation." (Asked whether
+  T36's "about 30 buttons" are those in view or all of them round the loop.) Then, of the wording offered by Claude:
+  "Yes".
