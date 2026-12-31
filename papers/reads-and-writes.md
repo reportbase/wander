@@ -44,9 +44,17 @@ given (a premise), and the places can be laid only once the median is chosen, gi
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here) (for even K, whether
 this is the places' split or the stage's is open, §8). Tom does not think the median is forced; it is needed for K, and
-a median is absolutely required somehow. The median is relative to the location of the discrete thing, not to the
-relation space, and is created by the choice of a thumb: the thumb and the median are the same idea. (Reading: so the
-thing need not know where it is to place it.) [S7, S13, D6]
+a median is absolutely required somehow. This median is the embedded reader's, not the relation space's: the two are
+different. A median can only be defined about something you know about, its start, its end, its size (reading: the
+reader knows its own read, its K from start to end, and not the relation space's start, end or size). The reader's
+median is relative to the location of the discrete thing, not to the relation space, and is created by the choice of a
+thumb: the thumb and the median are the same idea. (Reading: so the thing need not know where it is to place it.) [S7,
+S13, S16, D6]
+
+**The relation space's median.** It is a different median (reading: defined over the relation space's known ends, s = 0
+and s = ∞, a quarter turn; its middle turn is s = 1, where a = b; known from outside, not to the embedded read).
+Similarly, the mean can be known only if one knows the history, which is different from knowing the start, end and size.
+[D14, S16]
 
 **Who sets it.** The write sets the median, and so defines the near field and the far field for the read. The embedded
 reader chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it,
@@ -76,16 +84,17 @@ the uniqueness from it a standard step taken here (§6 [F7]); the stage's tangen
 numerically, the page's run of boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
-density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
-the way (1, γ), in the paper's coordinates, not the read's), the law rests on a premise, Claude's, an even turn in s/γ,
-together with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone
-do not fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
-premise too. Under it the density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the
-median (that the thumb and the median are one idea is taken as given from D6; that the median is at s = γ follows under
-the premise). The stage below rests on the even turn (reading: at thumb 1). Uniform in a would give another law; uniform
-in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the median
-only at γ = 1. Here s and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D5, D6,
-S6]
+density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the relation space's median
+(§2). With the thumb γ (notation: the way (1, γ), in the paper's coordinates, not the read's), the law rests on a
+premise, Claude's, an even turn in s/γ, together with the read being Cauchy and its median at the thumb; the read being
+Cauchy and its median at the thumb alone do not fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its
+median at γ; the places below rest on the premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ:
+where the reader's median falls in the paper's coordinates, a description from outside that the read cannot make; so
+choosing the thumb places the reader's median there (that the thumb and the median are one idea is taken as given from
+D6; that the law's median is at s = γ follows under the premise). The stage below rests on the even turn (reading: at
+thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping
+a and b takes thumb γ to 1/γ, and fixes the law's median only at γ = 1, where it is the relation space's. Here s and γ
+are the paper's coordinates on the relation space, not anything the read knows. [F1, D5, D6, S6, D14]
 
 **The places.** Given K and the median, K places holding equal shares (a premise; the stage below lays such places) have
 edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen. This is K split at its median
@@ -100,18 +109,18 @@ s²) wide, narrowest at s = 0 and widest toward the horizon; its width over s is
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
 to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ)). So, with the thumb at 1, the stage's K places
 (reading: place k at the turn kπ/K from the focus, laid on a line by its tangent; each π/K of turn and centred on its
-turn, as the page lays them) hold equal shares of the law, as any K places of equal turn do, and the focus is s = 1 in
-the paper's coordinates, which the read does not know [S6]; with the thumb γ, s/γ stands for s. Per unit of the tangent
-x (per pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/π)/(1 + x²) places: the Cauchy
-density, K times. For even K the stage's turns are the edges of the places of the law above (F2), all but the seam's
-turn, which is the range's end; for odd K, their middles in angle (each place's median), not in slope. The toolbar lays
-out the stage (the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons
-are the stage's K places as drawn (reading), flat and agreeing with the places to first order (§4), and for even K, on
-the page, one fewer when the focus is whole (the seam's box is then at the quarter turn, otherwise past the window, §5).
-On the page each button is centred on its turn, so for odd K the buttons are centred on the places' medians, their
-middles in turn (flat, so not the places themselves), and for even K they stand half a place off them (with the focus
-whole; between, the page's buttons sit F − round(F) off the stage's turns, §5), the median inside the focus button and
-not on an edge. [F3, F4, F5, D10, D12]
+turn, as the page lays them) hold equal shares of the law, as any K places of equal turn do, and the focus is s = 1 by
+the premise, in the paper's coordinates, which the read does not know [S6]; with the thumb γ, s/γ stands for s. Per unit
+of the tangent x (per pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/π)/(1 + x²) places:
+the Cauchy density, K times. For even K the stage's turns are the edges of the places of the law above (F2), all but the
+seam's turn, which is the range's end; for odd K, their middles in angle (each place's median), not in slope. The
+toolbar lays out the stage (the definition; reading: of Tom's "what you have created is the stage", said of the demo);
+its K buttons are the stage's K places as drawn (reading), flat and agreeing with the places to first order (§4), and
+for even K, on the page, one fewer when the focus is whole (the seam's box is then at the quarter turn, otherwise past
+the window, §5). On the page each button is centred on its turn, so for odd K the buttons are centred on the places'
+medians, their middles in turn (flat, so not the places themselves), and for even K they stand half a place off them
+(with the focus whole; between, the page's buttons sit F − round(F) off the stage's turns, §5), the median inside the
+focus button and not on an edge. [F3, F4, F5, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
@@ -202,22 +211,22 @@ along; the circle has no end of its own, so the seam is the stage's. [S9, D11, F
 
 The Cauchy mechanism can be stated without an angle, as the one weight the exchange and the doubling leave unchanged
 (below). The relation space's own, needing no premise, is the pair, the ends and the exchange (wording Tom approved,
-taken from the archived paper's "What it rests on" with one word dropped and a reading added). (Reading: the exchange s
-→ 1/s, the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs
-the signed slope over the whole line, more than the quarter turn of §1, which Tom's approved words do not give
-(reading). There the even turn is uniform on the signed half turn (θ from −π/2 to π/2), and the doubling D is θ → 2θ,
-taken a half turn round (mod π) [F7]; every equation below is mod π. Among weights with a density, only the even turn is
-unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for
-the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s − 1/s), Newton's method on
-s² + 1, a side remark here, the doubling alone sufficing; uniqueness from ergodicity is a standard step taken here). The
-handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn and takes weights
-with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is
-uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is the one weight named above. With
-the exchange the density is not needed (Claude's derivation, checked by hand): a weight unchanged by the doubling D and
-the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by
-N∘R, the shift by a quarter turn; D takes back each interval of 2^−n of the half turn to two of half its length a
-quarter turn apart, which that shift exchanges, so each holds half its weight: every such interval holds its share, and
-the weight is the even turn, with or without a density. [S11, F7]
+taken from the archived paper's "What it rests on" with one word dropped at Tom's later word and a reading added).
+(Reading: the exchange s → 1/s, the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²).) The doubling sends s >
+1 below 0, so it needs the signed slope over the whole line, more than the quarter turn of §1, which Tom's approved
+words do not give (reading). There the even turn is uniform on the signed half turn (θ from −π/2 to π/2), and the
+doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every equation below is mod π. Among weights with a density,
+only the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6,
+the doubling ergodic for the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s −
+1/s), Newton's method on s² + 1, a side remark here, the doubling alone sufficing; uniqueness from ergodicity is a
+standard step taken here). The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the
+even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so
+uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is the one
+weight named above. With the exchange the density is not needed (Claude's derivation, checked by hand): a weight
+unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being
+unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval of 2^−n of the half turn to
+two of half its length a quarter turn apart, which that shift exchanges, so each holds half its weight: every such
+interval holds its share, and the weight is the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 
@@ -257,10 +266,12 @@ Open, as the note lists them [§4]:
   paper's coordinates: counted from s = 0 a smaller median puts more places within r; about the median, in a band in
   proportion to it it does not, in a band of fixed size it does; the read knows only where it stands, and Tom's words
   weigh against a fixed place in the relation space.
-- How the read's median, relative to the thing, stands to s = γ in the paper's coordinates; in part answered: the median
-  splits K, and s = γ is where that split falls in coordinates the read does not know; the read has no idea where a = b
-  is, nor what a and b are.
-- How a read whose median is laid where it is stands to a weight left unchanged only at thumb 1.
+- How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
+  the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
+  the relation space's is at a = b, which the read does not know. Also open: which of the two Tom's early "the median is
+  needed for K" meant, asked of the inside read's point where a = b.
+- How a read whose own median is laid where it is stands to a weight left unchanged only at thumb 1, whose median is the
+  relation space's.
 - How this geometry would be reflected in physical systems.
 - What of the archived papers is compatible with the note.
 
