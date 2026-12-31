@@ -224,7 +224,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   which is stronger than T128's words, those neither saying yes nor no to the wrap a quarter turn from home; F8 reports
   them.)
 - **S18. The read's K and the viewport.** The read's K seems to span horizon to horizon, as the toolbar's buttons do
-  (T130, "yes it seems so"). The viewport has an arbitrary width with no horizon (T133, "not really" to Claude's
+  (T130, "yes it seems so"; the horizon then meant was the viewport, which T133 takes back, by reading, so which horizon
+  the span now names is open, §4). The viewport has an arbitrary width with no horizon (T133, "not really" to Claude's
   two-part question, taken here, a reading, as taking back T130's "the toolbars viewport is it's horizon"; it may also
   decline the question's other part, the horizon at π/2, which the note then calls only the code's horizon); its width,
   and the count of buttons it shows, are engineering (T134, "engineering," to a two-part question; reading: that it
@@ -435,8 +436,9 @@ what the geometry is.
   this wrap; T129 read as: where the note and the toolbars differ on what the toolbars do, the toolbars are correct.)
   Checked by running draw's slope code: the slopes equal tan((k − f)π/n) at n = 12 with f = 0 and 0.3, and at n = 13
   with f = 0 and 0.3, but for the button at the horizon at n = 12, f = 0; and against `fisheye-dial.html`, whose `slope`
-  computes the same tangents directly and `chipsAt` reads a press back by the same arctangent, with the pitch the button
-  itself (no 16 px), and a bar across and a bar down, each with its own K.
+  computes the same tangents directly, except at the horizon, where it gives none, and `chipsAt` reads a press back by
+  the same arctangent, with the pitch the button itself (no 16 px), and a bar across and a bar down, each with its own
+  K.
 - **F9. The geometry the toolbar reveals** (S19, F8; D5, F1, F2, F3, F4, F6; Claude's answer to T135's question, a
   reading, open to Tom). Set aside what F8 shows to be engineering: the even row when the buttons fit, the pitch and its
   16 px, the inset, the viewport's arbitrary width and the count it shows (T133, T134), buttons partly shown, floating
@@ -448,16 +450,16 @@ what the geometry is.
   Cauchy read lays (D5 says a read is Cauchy; that the toolbar is a read is not said, and in T120 the reader is the
   finger). (2) One tangent makes all the places: from t = tan(π/n), each next place by tangent addition, so the places
   are (Claude's abstraction; the code takes at most n/2 steps each way and never passes σ = ∞) the orbit of one turn of
-  a cyclic group of order n acting on σ, and no angle is computed beyond t and the nearest button's own tangent σ₀ (F8).
-  (3) The spacing grows as 1 + σ², the tangent's derivative: the places are even in the turn and widen in σ (F2's
-  widths, F4's gaps). (4) A place is read back by one arctangent, and turning the ring changes f alone: the Cauchy's
-  median stays at σ = 0, the bar's middle, and its scale P does not change; which button stands there changes. (5) The
-  half turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon a
-  reading of T133 and T134), where the numbering mod n meets itself, the wrap; σ with that point is a circle (the
-  projective line), which is F6's seam and F3's s = 0 or ∞. (6) P plays the Cauchy's scale (its value, set by the pitch,
-  is engineering; its role is geometry): P out is σ = ±1, the place n/4 from the focus when n is a multiple of 4 and f
-  is whole. What the engineering does not reveal: whether the button pressed, held under the finger (F8), is the read's
-  home (D6, §4), and the median the write sets (T39), since no control moves σ = 0 (F8).
+  a cyclic group of order n acting on σ, and in the layout no angle is computed beyond t and the nearest button's own
+  tangent σ₀ (F8). (3) The spacing grows as 1 + σ², the tangent's derivative: the places are even in the turn and widen
+  in σ (F2's widths, F4's gaps). (4) A place is read back by one arctangent, and turning the ring changes f alone: the
+  Cauchy's median stays at σ = 0, the bar's middle, and its scale P does not change; which button stands there changes.
+  (5) The half turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2 (that it is the geometry's
+  horizon a reading of T133 and T134), where the numbering mod n meets itself, the wrap; σ with that point is a circle
+  (the projective line), which is F6's seam and F3's s = 0 or ∞. (6) P plays the Cauchy's scale (its value, set by the
+  pitch, is engineering; its role is geometry): P out is σ = ±1, the place n/4 from the focus when n is a multiple of 4
+  and f is whole. What the engineering does not reveal: whether the button pressed, held under the finger (F8), is the
+  read's home (D6, §4), and the median the write sets (T39), since no control moves σ = 0 (F8).
 
 ## 4. Open
 
