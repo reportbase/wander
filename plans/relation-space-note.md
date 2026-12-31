@@ -30,7 +30,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits is open, §4.)
-- **D8. K.** With a median, K follows (T33). (Reading: Tom's "k" is K, the count of the read's places.)
+- **D8. K.** The read's capacity, which its median splits (T93; it replaces T33's "with a median, K follows", T98).
+  (Reading: Tom's "k" is K, the count of the read's places.)
 - **D9. The error dial.** The write's second dial (T33; the median the first by T33's "other", in the write's toolkit by
   T32): how much distortion the write allows (Claude's wording, from the question put in T56; T55 took out "break
   down"). The toolbar works fine with distortions; it is just not uniform (T55). On a toolbar of square buttons the
@@ -65,15 +66,15 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   so defines the near field and the far field for the read (T39). The embedded read has no idea where a = b is: it sits
   on the relation space, but has no idea where (T87). a = b is very important, just not to the embedded read. The read
   is all about its capacity; its median is for K: it splits K (T93).
-- **S8. K and the error dial.** With a median, K follows (T33). (F4, which does not use the median's value, gives K from
-  the error dial, the button size and the bar's length; that K follows from the median is not derived, F2.) The fisheye
-  distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
-  taken out by T37 and T55), the write has gaps, and maybe the write will write nonsense (T37); the toolbar works fine
-  with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not
-  noticeable (T36; an observation of that relation space and that toolbar implementation, T53); this demo could be used
-  to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells the write takes is the dials
-  question (T65's word; reading: one dial or both), unique to each relation space and embedded read (T42, T65). How
-  distortion affects the embedded read and write is unique to each (T66).
+- **S8. K and the error dial.** K is the read's capacity, which its median splits (T93, replacing T33's "with a median,
+  K follows", T98). (F4, which does not use the median's value, gives K from the error dial, the button size and the
+  bar's length.) The fisheye distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon
+  (T35, its "breaking down" taken out by T37 and T55), the write has gaps, and maybe the write will write nonsense
+  (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the
+  fisheye distortion is not noticeable (T36; an observation of that relation space and that toolbar implementation,
+  T53); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells
+  the write takes is the dials question (T65's word; reading: one dial or both), unique to each relation space and
+  embedded read (T42, T65). How distortion affects the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -103,7 +104,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   serves as a zoom. The embedded reader chooses a median that reflects its situation: a small median focuses its
   discrete capacity on things close to it, a large median on things far from it (T90). (Reading: the embedded reader
   chooses the median and sets it by its write, T39, T70, T90.) (Note: F2 gives K/2 places each side of the median for
-  even K; how F2's coordinates stand to "close" is open, §4.)
+  even K; in a band of fixed size about the median a smaller median puts more places, in a band in proportion to it the
+  same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68;
   from the archived *Reads and Writes* §2, "K is a read's, and not three members' at once",
@@ -119,14 +121,16 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   median s = 1, where a = b (classical). With the thumb γ (D5, the read is Cauchy, with D6, its median at the thumb) the
   density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6).  Swapping a and
   b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
-- **F2. The places need the median** (S7, F1). K is given and the median places it; that K follows from the median (S8)
-  is not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
-  once the median is chosen. This is K split at its median (reading, T93): K/2 lie on each side of the median for even
-  K; for odd K the median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r
-  lie K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
-  stands for s, the count between s/γ = 1/c and s/γ = c is the same whatever γ is. With the thumb at 1 a place at s is
-  about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at the median,
-  π/K.
+- **F2. The places need the median** (S7, F1). K is given and the median places it (S7, S8). K places holding equal
+  shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen. This is K split at
+  its median (reading, T93): K/2 lie on each side of the median for even K; for odd K the median falls inside the middle
+  place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) of them (the
+  half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s, the count between s/γ
+  = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of fixed half-width d
+  about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ shrinks (0.52 of
+  K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put more places. With the thumb at 1 a
+  place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at
+  the median, π/K.
 - **F3. The stage is the Cauchy** (D10, F1, F2; S11 through F1). φ = 2θ − π/2 takes the quarter turn evenly onto the
   half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically).
   So, with the thumb at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is s = 1 in the
@@ -137,13 +141,13 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   there are (K/π)/(1 + x²) places: the Cauchy density, K times.
 - **F4. The toolbar's gaps** (S8, D9, D10, F3). Buttons of one flat width w meet about the focus, the focus button
   centred on it, P = w/tan(π/K). The place at x spans about w(1 + x²), so its gap is about w·x²; over a bar of length S
-  the total space between the buttons is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K
-  ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal share, touch end to end. Checked
-  by `runs/fdk/check.py` (FDK): at S = 896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula
-  87.4, 174.8, 552.8: the formula runs above the page as K grows, by about 3% at G = 1. Its own error, from keeping only
-  the first term in x, falls as K grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's
-  counting of whole and part buttons at the bar's ends. Exact mathematics on a made-up layout, never evidence about the
-  world.
+  centred on the focus (as the page lays it, h = span/2) the total space between the buttons is G ≈ π²S³/(12w²K²), so K
+  ≈ (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places even
+  in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S = 896, w = 44, the page's K
+  is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: the formula runs above the page as K grows,
+  by about 3% at G = 1. Its own error, from keeping only the first term in x, falls as K grows (against FDK's continuous
+  form, 84, 173, 550); most of the 3% is the page's counting of whole and part buttons at the bar's ends. Exact
+  mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10). Each read lays the K boxes afresh about its focus F (T81); what follows is one read's
   laying, and which box is which from one read to the next is a labelling, kept below and on the page. The paint is a
   function p(u, t) of u, a position along a line with no end (the unwrapped turn, not the toolbar's tangent line of F3
@@ -156,16 +160,16 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   (F6); for even K the box at j = K/2, ahead of F, is centred on the seam. On the page's labelling, button k lies on the
   whole-number stretch [m − ½, m + ½), m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie,
   for even K, taken to the side ahead of F); over successive reads, as F moves past k + K/2 + nK for any whole n, m
-  steps by K and button k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the K
-  buttons hold K stretches, one run of the line about F; if successive reads' F go along the line without bound both
-  ways, each at most K from the last, every point of it is held in turn, by at most one button at a time: so, looping,
-  the K buttons capture the whole paint; but a button holds a stretch, not a part, because K is discrete: not literally
-  (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the
-  stretches with the buttons, by K buttons gives the same places new paint; the page keeps a box on its stretch from one
-  turn to the next until the seam, which is that labelling, and draws the boxes on the whole-number grid, button k at
-  the turn (k − f)π/K, so that between whole f its boxes sit f − round(f) off the read's. (Reading: between two reads
-  the paint can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere against the paint: the two
-  freedoms of S10.)
+  steps by K and button k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the
+  page's K buttons hold K whole-number stretches, one run of the line about F, which differs from the read's run by F −
+  round(F) (below); if successive reads' F go along the line without bound both ways, each at most K from the last,
+  every point of it is held in turn, by at most one button at a time: so, looping, the K buttons capture the whole
+  paint; but a button holds a stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws
+  this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K
+  buttons gives the same places new paint; the page keeps a box on its stretch from one turn to the next until the seam,
+  which is that labelling, and draws the boxes on the whole-number grid, button k at the turn (k − f)π/K, so that
+  between whole f its boxes sit f − round(f) off the read's. (Reading: between two reads the paint can change, p(u, t),
+  and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms of S10.)
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a
   button holds changes only at F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves
   at one end and comes in at the other with the stretch K along. The circle has no end of its own, so the seam is the
@@ -185,8 +189,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 
 ## 4. Open
 
-- That K follows from the median (T33): stated, not derived (S8, F2); and T93 takes K as the capacity the median splits
-  (S7, F2: K given, the median placing it). Whether T93 has taken the place of T33's "K follows" is open.
+
 - How the median is chosen (T50, T51: a dynamic choice, on factors known only to the discrete thing). In part answered
   by T90: it reflects the thing's situation, small to focus near, large to focus far.
 - How the logarithmic falloff of impact (T51) stands to the places' widths, 1 + s² (F2): places even in log s are not
@@ -202,8 +205,9 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - What D4's "the scale" (T38) names, now that a and b carry no scale (D2).
 - How D7's near field of fixed size (T76) stands to D13's "proportional near field" (T50).
 - Where a near field of fixed size sits (T76), and how T90's "close" stands to the note's coordinates: counted from s =
-  0, a smaller median puts more places within r (F2); about the median it does not (F2); the read knows only where it
-  stands (T89), and T59 and T61 weigh against a fixed place in the relation space.
+  0, a smaller median puts more places within r (F2); about the median, in a band in proportion to it it does not, in a
+  band of fixed size it does (F2); the read knows only where it stands (T89), and T59 and T61 weigh against a fixed
+  place in the relation space.
 - How the median, relative to the discrete thing (D6, T61), stands to F1 and F2, which place it at s = γ on the slope.
   In part answered by T87, T89 and T93: the read has no idea where a = b is, nor what a and b are; its median splits K
   (T93), and F1 to F3's s = γ is where that split falls in the relation space's coordinates, which the note writes and
@@ -427,3 +431,5 @@ are withdrawn. T1 to T4 are from before the note was begun.
   and F2's range.)
 - **T97.** "continue to iterate.   the cold read proved helpful.   Stat the first draft of the new read write paper."
   (Of the thirty-third cold read, 9 of 10, and its small fixes, offered by Claude.)
+- **T98.** "yes" (to "Does T93 replace T33's "K follows from the median"?", 31 Dec 2026; with the fourth cold reads of
+  the paper, 8 of 10, and of the note, 9 of 10, and their fixes, made under T97).
