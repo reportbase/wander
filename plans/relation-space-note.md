@@ -347,10 +347,10 @@ what the geometry is.
   from −(K − 1)/2 to (K − 1)/2 for odd K, and from −K/2 + 1 to K/2 for even K. They are one run of the line about F: for
   odd K it ends at F ± K/2, the seam (F6); for even K the box at j = K/2, ahead of F, is centred on the seam. (What
   follows of the page is a report of `fisheye-dial.html`'s code, checked against it, not a derivation.) On the page's
-  labelling, button k lies on the whole-number stretch [m − ½, m + ½), m = k + K·round((F − k)/K), the one of k, k ± K,
+  labelling, button k lies on the whole-number stretch [c − ½, c + ½), c = k + K·round((F − k)/K), the one of k, k ± K,
   k ± 2K … within K/2 of F (a tie, when F is k + K/2 + nK, for any K, taken by the page's labelling, `lapOf`, to the
   side ahead of F; the page's position rule, `slope`, takes the same tie behind, at the quarter turn, where it draws no
-  button, so a tied box is not shown); over successive reads, as F moves past k + K/2 + nK for any whole n, m steps by K
+  button, so a tied box is not shown); over successive reads, as F moves past k + K/2 + nK for any whole n, c steps by K
   and button k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the K boxes hold
   K whole-number stretches of the turn line (for even K the read's seam box, at the quarter turn, has no place on the
   tangent bar; the page's box for it, moved back by F − round(F), is at that turn only when F is whole, where
@@ -400,9 +400,10 @@ what the geometry is.
   and D10, F3, F4's page, F5 and F6 use K for the count over the half turn, here n), button k at the turn (k − f)π/n
   from the focus f (k − f taken mod n to its nearest representative), at the bar's middle, (W − inset)/2 from the
   strip's left edge, the inset the pinned menu button's room, each drawn flat at its own width P·σ pixels from the
-  middle, σ = tan((k − f)π/n), with P = pitch/tan(π/n), the pitch the widest button and 16 px, so the focus's neighbours
-  stand a pitch apart. The slopes come from one tangent, t = tan(π/n): the nearest button's own σ₀ = tan((round(f) −
-  f)π/n), then out by tangent addition, σ′ = (σ + t)/(1 − σt) one way and σ′ = (σ − t)/(1 + σt) the other, for at most
+  middle, σ = tan((k − f)π/n), with P = pitch/tan(π/n), the pitch the widest button as measured and cached (the code's
+  comment: "a culled chip reports 0", so a button not shown can leave it narrower) and 16 px, so the focus's neighbours
+  stand a pitch apart. The slopes come from one tangent, τ = tan(π/n): the nearest button's own σ₀ = tan((round(f) −
+  f)π/n), then out by tangent addition, σ′ = (σ + τ)/(1 − στ) one way and σ′ = (σ − τ)/(1 + στ) the other, for at most
   n/2 steps each way, stopping early where the denominator is at or below 0. Button numbers are taken mod n, so there is
   a wrap, and since the n buttons share a half turn and the steps stop at n/2 or where the denominator is at or below 0,
   it is at the turn π/2 from the focus, where the code's half turn ends and its two far ends meet (the code's comment
@@ -451,9 +452,9 @@ what the geometry is.
   at the focus, σ = 0, its quartiles at σ = ±1 (under F3's premise s = √2 ± 1, and when n is a multiple of 4 and f is
   whole F2's edges 3n/4 and n/4, σ = +1 the first); the toolbar lays the places a Cauchy read lays (D5 says a read is
   Cauchy; that the toolbar is a read is not said, and in T120 the reader is the finger). (2) One tangent makes all the
-  places: from t = tan(π/n), each next place by tangent addition, so the places are (Claude's abstraction; the code
+  places: from τ = tan(π/n), each next place by tangent addition, so the places are (Claude's abstraction; the code
   takes at most n/2 steps each way and never passes σ = ∞) the orbit of σ₀ under the cyclic group of order n generated
-  by the turn π/n acting on σ, and in the layout no angle is computed beyond t and the nearest button's own tangent σ₀
+  by the turn π/n acting on σ, and in the layout no angle is computed beyond τ and the nearest button's own tangent σ₀
   (F8). (3) The spacing grows as 1 + σ², the tangent's derivative: the places are even in the turn and widen in σ (F2's
   widths, F4's gaps). (4) A place is read back by one arctangent, and turning the ring changes f alone: the Cauchy's
   median stays at σ = 0, the bar's middle, and its scale P does not change; which button stands there changes. (5) The
@@ -536,7 +537,8 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   open likewise.
 - Claude's premises in §3: F1's even turn in s/γ, on which the thumb-γ law, F2 and F3's match to F2 rest; the same even
   turn carried over to r/m on D6's line from home, on which F2's edges m·tan(πj/2K) and density there rest; F3's stage
-  linear in θ; F5's K taken the same across reads. None is in Tom's words.
+  linear in θ; F5's K taken the same across reads; and, at §3's head, K given and its places of equal share. None is in
+  Tom's words.
 - T108's "logarithmic": past the median the edges' curve is near a fixed multiple per place only near the median, as it
   is before the median too (F2), and toward the horizon rises faster, as 1 over the places left (F2); whether Tom's word
   stays with that caution, asked of Tom. Which layout T106's and T108's halves are in: the places from horizon to
