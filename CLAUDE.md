@@ -240,7 +240,7 @@ archived one, and goes at the top of "Re-ruled" here in a line or two and in `do
 it are working rules, kept.
 
 ### Re-ruled
-None in force: R1982 was archived the same day it was re-ruled (30 Dec 2026, Tom: "ok"); what stood of it is the note's §1 item 8.
+None in force: R1982 was archived the same day it was re-ruled (30 Dec 2026, Tom: "ok"); what stood of it is the note's §1 item 7.
 
 ### Wording (kept)
 - The classical Cauchy is the baseline: a statement of ours that contradicts it is a fault to find first. What the series claims on it is the derivation and the framing; cite the classical piece for each fact, and never read a statement about the paint off the stage. (R1699)
