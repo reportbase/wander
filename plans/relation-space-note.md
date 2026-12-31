@@ -37,7 +37,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D10. The stage.** What the toolbar lays out (T43; reading: T43 says of the demo, "what you have created is the
   stage"). (Reading, from `fisheye-dial.html` and draw's toolbars: K places, place k at the turn kπ/K from the focus,
   laid on a line by its tangent.)
-- **D11. The play.** What is rotated through the stage (T43).
+- **D11. The play.** What can be rotated through the stage (T43).
 - **D12. The buttons.** The K buttons (T44, T47). (Reading: the stage's K places as drawn on the toolbar.)
 - **D13. The proportional near field.** The immediate environment of a discrete thing, where its read capacity must be
   focused, because it has the most impact (T50).
@@ -49,9 +49,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S2.** Removed (T74, T75).
 - **S3. Knowing a and b.** If a and b are known, the complete relation space is known (T2).
 - **S4.** Removed (T74, T75).
-- **S5. Counting and reading.** The unembedded counts and the embedded reads (T70). (T29 had the outside read as the
-  Gaussian mean and the inside read as the Cauchy median. Under T70 the first is a count, not a read; Claude's reading
-  is that the Gaussian mean is the unembedded's count.)
+- **S5. Counting and reading.** The unembedded counts; the read is always embedded (T70). (T29 had the outside read as
+  the Gaussian mean and the inside read as the Cauchy median. Under T70 the first is a count, not a read; Claude's
+  reading is that the Gaussian mean is the unembedded's count.)
 - **S6. Embedded.** Embedded, one stands on a particular a/b with no idea which a or which b (T23). The read is Cauchy
   and is always embedded (T70).
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
@@ -132,20 +132,20 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's counting of whole and part buttons
   at the bar's ends. Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10). Each read lays the K boxes afresh about its focus F (T81); what follows is one read's
-  laying. The paint is a function p(u, t) of u, a position along a line with no end, counted in buttons (K buttons to
-  the stage's half turn, π), and of time t: p does not depend on the focus F, so it does not move with the buttons, and
-  it can change on its own. The buttons are ℤ/Kℤ, the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and
-  its places ℤ/Kℤ, discrete. Button k holds the stretch [m − ½, m + ½) of the line, m the one of k, k ± K, k ± 2K …
-  within K/2 buttons of F: m = k + K·round((F − k)/K), a tie at F − k = ±K/2 (the seam, F6) taken to the side ahead of
-  F. Over successive reads, as F moves past k ± K/2, m steps by K and button k takes a new stretch: the buttons are
-  reused, and the paint each holds changes. At any F the K buttons hold K stretches, one run of the line about F; if
-  successive reads' F go along the line, every point of it is held in turn, by at most one button at a time: so,
-  looping, the K buttons capture the whole paint; but a button holds a stretch, not a part, because K is discrete: not
-  literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons
-  carries the stretches with the buttons, by K buttons gives the same places new paint; the page keeps a box on its
-  stretch from one turn to the next until the seam, which is how the page draws it, not part of the read. (Reading:
-  between two reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere against the
-  paint: the two freedoms of S10.)
+  laying. The paint is a function p(u, t) of u, a position along a line with no end (the unwrapped turn, not the
+  toolbar's tangent line of F3 and F4), counted in buttons (K buttons to the stage's half turn, π), and of time t: p
+  does not depend on the focus F, so it does not move with the buttons, and it can change on its own. The buttons are
+  ℤ/Kℤ, the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and its places ℤ/Kℤ, discrete. Button k holds
+  the stretch [m − ½, m + ½) of the line, m the one of k, k ± K, k ± 2K … within K/2 buttons of F: m = k + K·round((F −
+  k)/K), a tie at F − k = ±K/2 (the seam, F6) taken to the side ahead of F. Over successive reads, as F moves past k ±
+  K/2, m steps by K and button k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F
+  the K buttons hold K stretches, one run of the line about F; if successive reads' F go along the line, every point of
+  it is held in turn, by at most one button at a time: so, looping, the K buttons capture the whole paint; but a button
+  holds a stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026),
+  checked in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same
+  places new paint; the page keeps a box on its stretch from one turn to the next until the seam, which is how the page
+  draws it, not part of the read. (Reading: between two reads the paint can change, p(u, t), and the next F can be
+  anywhere, so a box can sit anywhere against the paint: the two freedoms of S10.)
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, the stretch a button holds changes only at
   F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves at one end and comes in at
   the other with the stretch K along. The circle has no end of its own, so the seam is the stage's, set by the focus,
@@ -168,6 +168,9 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   and §2 say (T18).
 - Gravity (T16, "gravity can say how compared to b with out division"), left open: how a relation space interacts with
   the larger environment, which is unique to each relation space (T62).
+- How S11's weight, which needs the signed slope over the whole line, stands to D1's quarter turn, a, b ≥ 0; T48 does
+  not give the signed slope.
+- How D7's near field of fixed size (T76) stands to D13's "proportional near field" (T50).
 - Where a near field of fixed size sits, and whether T52's zoom holds there: counted from s = 0, a smaller median puts
   more places within r (F2); about the median it does not (F3); T59 and T61 weigh against a fixed place in the relation
   space.
@@ -178,8 +181,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 
 Where these words mention an A or a B, that part is withdrawn and the rest stands: there is no such thing (T74, T75). 30
 and 31 December 2026, in order. Item numbers in the parentheses are those of the note before the 31 December rewrite.
-Not cited above, being general or superseded: T1; T3 (by T28); T5 and T6 (by T9); T8 (by T30, T40); T20 and T22 (dropped
-by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
+Not every entry is cited above: some are general, some superseded by later ones, and the parts that mention an A or a B
+are withdrawn. T1 to T4 are from before the note was begun.
 
 - **T1.** "the relation space is this concept precisely."
 - **T2.** "let's work this out before contining. notice that if a and b are known, that the complete relation space is
@@ -360,3 +363,5 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
 - **T81.** "the boxes are re-laid in every read" (After a cold read found S10 and F5 at odds on the paint.) Then, of
   S10, F5, D6 and S13 as Claude offered them: "yes".
 - **T82.** "yes" (Asked, after the twentieth cold read, whether to fix S10, F5, D6, S13, D7 and D11 as Claude proposed.)
+- **T83.** "yes" (Asked, after the twenty-first cold read, 8.5 of 10, whether to fix S5, D11, §4, §5's head and F5 as
+  Claude proposed.)
