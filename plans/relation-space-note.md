@@ -32,11 +32,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   where it sits is open, §4.)
 - **D8. K.** (Reading: the read's capacity, T52, T93.) Its median splits it (T93; it replaces T33's "with a median, K
   follows", T98). (Reading: Tom's "k" is K, the count of the read's places.)
-- **D9. The error dial.** The write's second dial (T33; the median the first by T33's "other", in the write's toolkit by
-  T32): how much distortion the write allows (Claude's wording, from the question put in T56; T55 took out "break
-  down"). The toolbar works fine with distortions; it is just not uniform (T55). On a toolbar of square buttons the
-  distortion would be the total space between the buttons (T54). For the toolbar, how much distortion to allow is an
-  aesthetic question; for other relation spaces it may be functional (T56).
+- **D9. The error dial.** The write's second dial (T33; the median the first by T33's "other", a sentence of T33 that
+  T98 leaves standing, in the write's toolkit by T32): how much distortion the write allows (Claude's wording, from the
+  question put in T56; T55 took out "break down"). The toolbar works fine with distortions; it is just not uniform
+  (T55). On a toolbar of square buttons the distortion would be the total space between the buttons (T54). For the
+  toolbar, how much distortion to allow is an aesthetic question; for other relation spaces it may be functional (T56).
 - **D10. The stage.** What the toolbar lays out (T43; reading: T43 says of the demo, "what you have created is the
   stage"). (Reading, from `fisheye-dial.html` and draw's toolbars: K places, place k at the turn kπ/K from the focus,
   laid on a line by its tangent.)
@@ -66,15 +66,15 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   so defines the near field and the far field for the read (T39). The embedded read has no idea where a = b is: it sits
   on the relation space, but has no idea where (T87). a = b is very important, just not to the embedded read. The read
   is all about its capacity; its median is for K: it splits K (T93).
-- **S8. K and the error dial.** K is the read's capacity, which its median splits (T93, replacing T33's "with a median,
-  K follows", T98). (F4, which does not use the median's value, gives K from the error dial, the button size and the
-  bar's length.) The fisheye distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon
-  (T35, its "breaking down" taken out by T37 and T55), the write has gaps, and maybe the write will write nonsense
-  (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the
-  fisheye distortion is not noticeable (T36; an observation of that relation space and that toolbar implementation,
-  T53); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells
-  the write takes is the dials question (T65's word; reading: one dial or both), unique to each relation space and
-  embedded read (T42, T65). How distortion affects the embedded read and write is unique to each (T66).
+- **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
+  "with a median, K follows", T98). (F4, which does not use the median's value, gives K from the error dial, the button
+  size and the bar's length.) The fisheye distortion factors in somehow (T34). Where K is not laid seamlessly over the
+  read's horizon (T35, its "breaking down" taken out by T37 and T55), the write has gaps, and maybe the write will write
+  nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30
+  buttons the fisheye distortion is not noticeable (T36; an observation of that relation space and that toolbar
+  implementation, T53); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way
+  of laying cells the write takes is the dials question (T65's word; reading: one dial or both), unique to each relation
+  space and embedded read (T42, T65). How distortion affects the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -121,16 +121,16 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   median s = 1, where a = b (classical). With the thumb γ (D5, the read is Cauchy, with D6, its median at the thumb) the
   density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6).  Swapping a and
   b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
-- **F2. The places need the median** (S7, S8, D8, F1). K is given and the median places it (S7, S8). K places holding
-  equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen. This is K
-  split at its median (reading, T93): K/2 lie on each side of the median for even K; for odd K the median falls inside
-  the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) of them
-  (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s, the count between
-  s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of fixed half-width d
-  about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ shrinks (0.52 of
-  K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put more places. With the thumb at 1 a
-  place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at
-  the median, π/K.
+- **F2. The places need the median** (S7, S8, D8, F1). K is given (a premise) and the median places it (S7, S8). K
+  places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen.
+  This is K split at its median (reading, T93): K/2 lie on each side of the median for even K; for odd K the median
+  falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about
+  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
+  stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is;
+  in a band of fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)],
+  which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put
+  more places. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the
+  horizon; its width over s is least at the median, π/K.
 - **F3. The stage is the Cauchy** (D10, F1, F2; S11 through F1). φ = 2θ − π/2 takes the quarter turn evenly onto the
   half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically).
   So, with the thumb at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is s = 1 in the
@@ -162,16 +162,17 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   for even K, taken to the side ahead of F); over successive reads, as F moves past k + K/2 + nK for any whole n, m
   steps by K and button k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the
   page's K buttons hold K whole-number stretches, one run of the line about F, which, for odd K and for even K with F −
-  round(F) ≥ 0, is the read's run moved by F − round(F); for even K with F − round(F) < 0 the read's seam box, ahead of
-  F, is on the page the box at the other end, behind (checked numerically, K = 3 to 6); if successive reads' F go along
-  the line without bound both ways, each at most K from the last, every point of it is held in turn, by at most one
-  button at a time: so, looping, the K buttons capture the whole paint; but a button holds a stretch, not a part,
-  because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser:
-  turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint; the
-  page keeps a box on its stretch from one turn to the next until the seam, which is that labelling, and draws the boxes
-  on the whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit f − round(f) off the
-  read's, with the even-K exception above. (Reading: between two reads the paint can change, p(u, t), and the next F can
-  be anywhere, so a box can sit anywhere against the paint: the two freedoms of S10.)
+  round(F) ≥ 0, is the read's run moved back by F − round(F) (page centres round(F) + j, the read's F + j); for even K
+  with F − round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end, behind (checked
+  numerically, K = 3 to 6); if successive reads' F go along the line without bound both ways, each at most K from the
+  last, every point of it is held in turn, by at most one button at a time: so, looping, the K buttons capture the whole
+  paint; but a button holds a stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws
+  this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K
+  buttons gives the same places new paint; the page keeps a box on its stretch from one turn to the next until the seam,
+  which is that labelling, and draws the boxes on the whole-number grid, button k at the turn (k − f)π/K, so that
+  between whole f its boxes sit f − round(f) behind the read's, with the even-K exception above. (Reading: between two
+  reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere against the paint: the
+  two freedoms of S10.)
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a
   button holds changes only at F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves
   at one end and comes in at the other with the stretch K along. The circle has no end of its own, so the seam is the

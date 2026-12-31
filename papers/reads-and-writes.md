@@ -33,9 +33,9 @@ is in the relation space.) [S6, S7]
 
 ## 2. The read's capacity and its median
 
-**K.** The read has a discrete capacity (reading: K, the count of the read's places). K is the read's capacity, which
-its median splits; K is given, and §3 places it once the median is chosen (Tom's later words replace the earlier "with a
-median, K follows"). [D8, S8, F2]
+**K.** (Reading: K is the read's discrete capacity, the count of its places.) Its median splits it; K is given (a
+premise), and §3 places it once the median is chosen (Tom's later words replace the earlier "with a median, K follows").
+[D8, S8, S13, F2]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K, half before and half
 after. Tom does not think the median is forced; it is needed for K, and a median is absolutely required somehow. The
@@ -63,14 +63,16 @@ less in the far field. [S12, S13, D13]
 
 What follows is mathematics from §1 and §2 [F1–F7]: Claude's derivations, with the classical piece named where there is
 one. The law and the ergodicity behind the weight are classical, the uniqueness from it a standard step; the stage's
-identity was checked numerically, and the gaps by `runs/fdk/check.py`.
+identity and the page's run of boxes (K = 3 to 6) were checked numerically, and the gaps by `runs/fdk/check.py`.
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
-density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ, which
-rests on the read being Cauchy with its median at the thumb, not on the even turn alone, the density is 2γ/(π(γ² + s²))
-and the median is s = γ, so choosing the thumb is choosing the median, and a thumb γ ≠ 1 puts the median off a = b. The
-stage below rests on the even turn, and so on the thumb at 1. Uniform in s, or in a, would give another law. Swapping a
-and b takes thumb γ to 1/γ, and fixes the median only at γ =
+density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
+the way (1, γ), in the paper's coordinates, not the read's), which rests on the read being Cauchy with its median at the
+thumb, not on the even turn alone (it is an even turn in s/γ, and §3's places rest on it too), the density is 2γ/(π(γ² +
+s²)) and the median is s = γ, so choosing the thumb is choosing the median, and a thumb γ ≠ 1 puts the median off a = b.
+The stage below rests on the even turn, and so on the thumb at
+1. Uniform in s, or in a, would give another law. Swapping a and b takes thumb γ to 1/γ, and fixes the median only at γ
+   =
 1. Here s and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D6, S6]
 
 **The places.** Given K and the median, K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can
@@ -132,14 +134,14 @@ F + j + ½), at the turn jπ/K from the focus, for the K whole numbers j from �
 read's horizon, a quarter turn from the focus, and for even K the box at j = K/2 is centred on the seam. Which box is
 which from one read to the next is a labelling; on the page's labelling, button k lies on [m − ½, m + ½) with m = k +
 K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, for even K, taken to the side ahead of F); for
-odd K, and for even K with F − round(F) ≥ 0, the page's run is the read's moved by F − round(F), and for even K with F −
-round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end, behind; and as F moves past k +
-K/2 + nK for any whole n, m steps by K and button k takes a new stretch. If successive reads' F go along the line
-without bound both ways, each at most K from the last, every point is held in turn, by at most one button at a time. The
-seam is the stage's, set by the focus, not a mark in the play. `fisheye-dial.html` draws this, checked in a browser:
-turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint.
-(Reading: between two reads the paint can change and the next F can be anywhere, so a box can sit anywhere against the
-paint: the two freedoms.) [F5, F6]
+odd K, and for even K with F − round(F) ≥ 0, the page's run is the read's moved back by F − round(F) (the page's centres
+round(F) + j, the read's F + j), and for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page
+the box at the other end, behind; and as F moves past k + K/2 + nK for any whole n, m steps by K and button k takes a
+new stretch. If successive reads' F go along the line without bound both ways, each at most K from the last, every point
+is held in turn, by at most one button at a time. The seam is the stage's, set by the focus, not a mark in the play.
+`fisheye-dial.html` draws this, checked in a browser: turning the bar by 3 buttons carries the stretches with the
+buttons, by K buttons gives the same places new paint. (Reading: between two reads the paint can change and the next F
+can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived. [S9, D11]
@@ -148,7 +150,8 @@ play. The play is continuous, which just means its start and end are unknowable.
 
 The Cauchy mechanism can be stated without an angle, as the one weight the exchange and the doubling leave unchanged.
 (Reading: the exchange s → 1/s, the doubling s ⊕ s = 2s/(1 − s²).) The doubling sends s > 1 below 0, so it needs the
-signed slope over the whole line, more than the quarter turn of §1. Among weights with a density, only the even turn is
+signed slope over the whole line, more than the quarter turn of §1, which Tom's approved words do not give (Claude's
+extension). There the even turn is uniform on the signed half turn. Among weights with a density, only the even turn is
 unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the doubling ergodic for
 the even turn, and Proposition 5, the handover s → ½(s − 1/s); uniqueness from ergodicity is a standard step taken
 here). The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn, so
@@ -173,18 +176,19 @@ Open, as the note lists them [§4]:
 - How the logarithmic falloff of impact stands to the places' widths, 1 + s²: places even in log s are not the stage's;
   whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read meets it, or
   whether the two disagree.
-- What the read, the write, capacity, the Cauchy mechanism beyond §6, anchored, home and the horizon are beyond what is
-  said here.
+- What the read, the write, capacity, the Cauchy mechanism beyond §6, anchored, home and the horizon are beyond what §1
+  and §2 say.
 - Gravity, and how a relation space interacts with the larger environment; a reading of Tom's word on gravity, a = b
   found by order alone with no division (s = b/a itself is a quotient, only how the law is written), is also open.
-- How the weight's signed slope stands to the quarter turn, a, b ≥ 0.
+- How the weight's signed slope, which Tom's approved words do not give, stands to the quarter turn, a, b ≥ 0.
 - What "the scale" of the unembedded names, now that a and b carry no scale.
 - How a near field of fixed size stands to the proportional near field, and where it sits; how "close" stands to the
   paper's coordinates: counted from s = 0 a smaller median puts more places within r; about the median, in a band in
   proportion to it it does not, in a band of fixed size it does; the read knows only where it stands, and Tom's words
   weigh against a fixed place in the relation space.
 - How the read's median, relative to the thing, stands to s = γ in the paper's coordinates; in part answered: the median
-  splits K, and s = γ is where that split falls in coordinates the read does not know.
+  splits K, and s = γ is where that split falls in coordinates the read does not know; the read has no idea where a = b
+  is, nor what a and b are.
 - How a read whose median is laid where it is stands to a weight left unchanged only at thumb 1.
 - How this geometry would be reflected in physical systems.
 - What of the archived papers is compatible with this one.
