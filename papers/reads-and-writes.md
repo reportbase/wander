@@ -49,16 +49,16 @@ embedded reader's median and the relation space's are different. A median can on
 about, its start, its end, its size (reading, which Tom approved: the reader knows its own read, and not the relation
 space's start, end or size; what the read's start and end are is open, §8). The reader's median is relative to the
 location of the discrete thing, not to the relation space, and is created by the choice of a thumb: the thumb and the
-median are the same idea (reading: Tom's median here taken as the reader's). (Reading: so the thing need not know where
-it is to place it.) [S7, S16, D6, D14, §4]
+median are the same idea. (Reading: so the thing need not know where it is to place it.) [S7, S16, D6, D14, §4]
 
-**The relation space's median.** It is a different median (reading, which Tom approved as "at a = b": the relation
-space's own ends, the two extremes of the ratio, are swapped by the exchange that turns the ratio over (the pair, the
-ends and the exchange, §6), and the one way the exchange leaves fixed, where a = b, is the middle between them in this
-sense: it is a median of every weight the exchange leaves unchanged; a median of the range itself, with no weight, is
-not defined; in s, §3, that is s = 1; known from outside, not to the embedded read). Whether the relation space has a
-size in the sense a median needs, and who knows its start, end and size if not the embedded read, are open (§8). [D14,
-S11, §4]
+**The relation space's median.** It is a different median (reading, which Tom approved as "at a = b", known from
+outside, not to the embedded read): the relation space's own ends, the two extremes of the ratio, are swapped by the
+exchange that turns the ratio over (the pair, the ends and the exchange, §6), and the one way the exchange leaves fixed,
+where a = b, is the middle between them (in s, §3, s = 1). In what sense it is the middle is Claude's mathematics, not
+what Tom approved: it is a median of every weight the exchange leaves unchanged, and the median if the weight has mass
+in every neighbourhood of a = b, on both sides; a median of the range itself, with no weight, is not defined. Whether
+the relation space has a size in the sense a median needs, and who knows its start, end and size if not the embedded
+read, are open (§8). [D14, S11, §4]
 
 **The mean.** The mean can be known only if one knows the history, which is different from knowing the start, end and
 size. It has an additional constraint: over what period it is calculated. The mean is not operational but retrospective:
@@ -119,18 +119,19 @@ s²) wide, narrowest at s = 0 and widest toward the horizon; its width over s is
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
 to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ)). So, with the thumb at 1, the stage's K places
 (reading: place k at the turn kπ/K from the focus, laid on a line by its tangent; each π/K of turn and centred on its
-turn, as the page lays them) hold equal shares of the law, as any K places of equal turn do, and the focus is s = 1 by
-the premise, in the paper's coordinates, which the read does not know [S6]; with the thumb γ, s/γ stands for s. Per unit
-of the tangent x (per pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/π)/(1 + x²) places:
-the Cauchy density, K times. For even K the stage's turns are the edges of the places of the law above (F2), all but the
-seam's turn, which is the range's end; for odd K, their middles in angle (each place's median), not in slope. The
-toolbar lays out the stage (the definition; reading: of Tom's "what you have created is the stage", said of the demo);
-its K buttons are the stage's K places as drawn (reading), flat and agreeing with the places to first order (§4), and
-for even K, on the page, one fewer when the focus is whole (the seam's box is then at the quarter turn, otherwise past
-the window, §5). On the page each button is centred on its turn, so for odd K the buttons are centred on the places'
-medians, their middles in turn (flat, so not the places themselves), and for even K they stand half a place off them
-(with the focus whole; between, the page's buttons sit F − round(F) off the stage's turns, §5), the median inside the
-focus button and not on an edge. [F3, F4, F5, D10, D12]
+turn, as the page lays them) hold equal shares of the law, as any K places of equal turn do (for even K they are not the
+places above: they are centred on their edges, below), and the focus is s = 1 by the premise, in the paper's
+coordinates, which the read does not know [S6]; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per
+pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/π)/(1 + x²) places: the Cauchy density, K
+times. For even K the stage's turns are the edges of the places of the law above (F2), all but the seam's turn, which is
+the range's end; for odd K, their middles in angle (each place's median), not in slope. The toolbar lays out the stage
+(the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons are the
+stage's K places as drawn (reading), flat and agreeing with the places to first order (§4), and for even K, on the page,
+one fewer when the focus is whole (the seam's box is then at the quarter turn, otherwise past the window, §5). On the
+page each button is centred on its turn, so for odd K the buttons are centred on the places' medians, their middles in
+turn (flat, so not the places themselves), and for even K they stand half a place off them (with the focus whole;
+between, the page's buttons sit F − round(F) off the stage's turns, §5), the median inside the focus button and not on
+an edge. [F3, F4, F5, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
@@ -141,11 +142,11 @@ toolbar of square buttons the distortion would be the total space between the bu
 is an aesthetic question; for other relation spaces it may be functional. Where K is not laid seamlessly over the read's
 horizon (undefined, §8), the write has gaps (Claude's joining of Tom's condition, K not laid seamlessly over the read's
 horizon, to his words that the write just has gaps), and maybe the write will write nonsense. Which way of laying cells
-to take (Tom: "you have various options to create sells l seamless tiles"; reading: "sells l" as "cells or") is "the
-dials question" (T65's words; reading: the write takes it; one dial or both, from the page's two dials), unique to each
-relation space and embedded read; how distortion affects the embedded read and write is unique to each. The fisheye
-distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an observation of
-that relation space and that toolbar, T53); the demo could be used to derive K (reading: the demo is
+to take (Tom, T42 in the note: "you have various options to create sells l seamless tiles"; reading: "sells l" as "cells
+or") is "the dials question" (T65's words; reading: the write takes it; one dial or both, from the page's two dials),
+unique to each relation space and embedded read; how distortion affects the embedded read and write is unique to each.
+The fisheye distortion factors in somehow; on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an
+observation of that relation space and that toolbar, T53); the demo could be used to derive K (reading: the demo is
 `fisheye-dial.html`, its toolbar). Reading: the 30 is of the toolbar Tom speaks of, not of that page; what that page
 leaves at K = 30 is in the next paragraph. [D9, S8, F4]
 
