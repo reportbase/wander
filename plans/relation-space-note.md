@@ -77,7 +77,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space and
   that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of `fisheye-dial.html`, where
   at S = 896, w = 44 the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; F4's
-  first-order formula gives 340, too high at small K); this demo could be used to derive K (T41; reading:
+  first-order formula gives 339.5, too high at small K); this demo could be used to derive K (T41; reading:
   `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials question (T65's word; reading: the
   write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to each
   relation space and embedded read (T65; T42 for the ways of laying cells). How distortion affects the embedded read and
