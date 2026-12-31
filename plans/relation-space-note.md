@@ -27,10 +27,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   median.)
 - **D8. K.** What follows from the median (T33). (Reading: Tom's "k" is K, the count of the read's places, as in F3.)
 - **D9. The error dial.** The write's second dial: the error at which the write would break down (T33).
-- **D10. The stage.** What the toolbar lays out (T43): K places, place k at the turn kπ/K from the focus, laid on a line
-  by its tangent (`fisheye-dial.html`, as draw's toolbars lay them).
+- **D10. The stage.** What the toolbar lays out (T43). (Reading, from `fisheye-dial.html` and draw's toolbars: K places,
+  place k at the turn kπ/K from the focus, laid on a line by its tangent.)
 - **D11. The play.** What is rotated through the stage (T43). **The paint** is continuous (T44).
-- **D12. The buttons.** The stage's K places as drawn on the toolbar (T44, T47).
+- **D12. The buttons.** The K buttons (T44, T47). (Reading: the stage's K places as drawn on the toolbar.)
 
 ## 2. What holds
 
@@ -42,15 +42,15 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S3. Knowing a and b.** If a and b are known, the complete relation space is known (T2), and with it A/B = 1: their
   ratio, never their size (T28, the wording Tom said yes to).
 - **S4. Scale.** A = B gives no scale; it says the two are equal at 1 (T17). Geometry, after A = B, must inject a scale
-  (T11); with a drawn shape you get scale for free (T12); where A and B are in fact known it works wonderfully, the cost
-  being the assumption that they are known (T10, T14).
+  (T11); with a drawn shape you get scale for free (T12); A = B is true, but the cost is assuming that A and B are
+  known, and they often are, as with a drawn shape (T10); where they are in fact known it works wonderfully (T14).
 - **S5. The two reads.** The outside read is the Gaussian mean, the inside read the Cauchy median; both assume A = B, to
   get the unit circle (T29). A = B gives the unit circle and geometry (T14).
 - **S6. Inside.** A and B are not in the single vantage's vocabulary, only a and b; they still exist, in the background,
-  neither known nor knowable to a single vantage, and are not considered (T13; reading: T13's "shv" is the single
-  vantage). From inside, one stands on a particular a/b with no idea which a or which b (T23). If the read is from
-  inside and A = B is assumed, even though neither A nor B is known, the read has a single vantage, and that brings the
-  Cauchy mechanism (T21).
+  driving the relation space, neither known nor knowable to a single vantage, and not considered (T13; reading: T13's
+  "shv" is the single vantage). From inside, one stands on a particular a/b with no idea which a or which b (T23). If
+  the read is from inside and A = B is assumed, even though neither A nor B is known, the read has a single vantage, and
+  that brings the Cauchy mechanism (T21).
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T16). The preferred position is the unique one
   where a = b (T16); T15 has it when A = B is not assigned (§4). The write sets the median, and so defines the near
@@ -71,9 +71,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   one weight that the exchange of a and b (s → 1/s) and the doubling, a ratio composed with itself (s ⊕ s = 2s/(1 −
   s²)), leave unchanged; the uniqueness under the doubling, among weights with a density, is classical (Chin, Jung and
   Markowsky 2019). (Claude's note: the doubling acts on the signed slope, the whole line, not on D1's a, b ≥ 0 alone.)
-  Each such statement moves the premise and none removes it. What is the relation space's own, needing no premise, is
-  the pair, its two ends, the nexus where a = b, and the exchange; the weight is laid on them. (T48: from the archived
-  *Reads and Writes*, "What it rests on", `papers/archive/rw-2026-12-30/reads-and-writes.md`.)
+  What is the relation space's own, needing no premise about a weight, is the pair, its two ends, the nexus where a = b,
+  and the exchange; the weight is laid on them. (T48: from the archived *Reads and Writes*, "What it rests on",
+  `papers/archive/rw-2026-12-30/reads-and-writes.md`.)
 
 ## 3. What follows
 
@@ -82,9 +82,9 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - **F1. The Cauchy** (S6, S7, S11). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
   turn of S11; uniform in s or in a would give another law. F3 and F4 rest on the same premise. Then s = b/a has density
   2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ the density is
-  2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6). s = 1 is where a = b,
-  found by order with no division (on the reading of T16 that §4 leaves open). Swapping a and b takes thumb γ to 1/γ; it
-  fixes the median only at γ = 1.
+  2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6). Where a = b is found by
+  order alone, with no division (on the reading of T16 that §4 leaves open); s = b/a itself is a quotient, only how the
+  law is written. Swapping a and b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
 - **F2. The two reads from one fact** (S5; an illustration, reading A and B as the spreads of two amounts: S5 does not
   say the inside read is a ratio of Gaussians). Two independent Gaussian amounts, centred at 0, with the same spread, A
   = B: their mean is 0 whatever the spreads, so it does not show the outside read's A = B; their ratio is exactly
@@ -98,8 +98,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 - **F4. The stage is the Cauchy** (D10). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the slope to
   tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So, with the thumb at 1, the
   stage's places hold equal shares of F3's law and its focus tan φ = 0 is the median a = b; for even K the stage's turns
-  kπ/K are F3's edges, for odd K their middles; with the thumb γ, s/γ stands for s. Per unit of the line there are
-  (K/π)/(1 + x²) places, x the tangent: the Cauchy density, K times.
+  kπ/K are F3's edges, for odd K their middles; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per
+  pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
 - **F5. The toolbar's gaps** (S8). Buttons of one flat size b touch at the focus, P = b/tan(π/K). The place at x spans
   about b(1 + x²), so its gap is about b·x²; over a bar of length S the total space between the buttons is G ≈
   π²S³/(12b²K²), so K ≈ (π/b)·√(S³/(12G)); in buttons, n = S/b and g = G/b, K ≈ π·√(n³/(12g)). Only equal flat cells
@@ -249,6 +249,7 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   paint fixed in place or fixed to each button.) Then, of item 9's sentence, Claude's reading, the page's reused buttons
   and the cold read's fixes, offered by Claude: "yes".
 - **T48.** "the archived paper discussed that" (asked whether the Cauchy mechanism means an even turn). Then, of S11 as
-  Claude offered it, the even turn as a premise, stated without an angle as the one weight the exchange and the doubling
-  leave unchanged: "yes". ("weve next discussed that.  you added it", of the archived paper's handover, which Claude had
-  put into S11 afterwards; taken out.)
+  Claude offered it, "The Cauchy mechanism rests on a premise, the even turn; it can be stated without an angle, as the
+  one weight the exchange and the doubling leave unchanged. The relation space's own, needing no premise, is the pair,
+  the ends, the nexus and the exchange.": "yes". ("weve next discussed that.  you added it", of the archived paper's
+  handover, which Claude had put into S11 afterwards; taken out.)
