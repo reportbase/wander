@@ -60,13 +60,15 @@ median along the tangent curve, Tom said yes: the embedded read splits the tange
 γ, where the curve passes s = γ, with no bend there, the curve steepening throughout; how the move shows on the paint is
 open, §8; in s, one of the layouts open in §8). The read simply picks a point away from home to define the median; the
 Cauchy is the tangent and takes care of the rest; a closer picked point means more of the K capacity is closer to home
-(Tom; reading, Claude's mathematics, on the home-outward layout with all K places from home out to the horizon, whether
-K lie on each side of home or K in all being open, §8: on a line from home out, not the paper's s, whose s = 0 is the
-stage's seam, the edges are at m·tan(πj/2K), m the picked point, half the places between home and m; by count the median
-is the middle of the places 1 to K, by place the picked point, one median taken two ways; at K = 16, m = 1 puts the
-first place 0.098 wide and the first half within 1, m = ½ puts it 0.049 wide and the half within ½). (Tom's approved
-reading: the reader chooses its median and sets it by its own write. Claude's reading, not approved: this is how the
-read defining its median and the write setting it stand together.) [S7, D6, F2, §4]
+(Tom; that this answers the question his "yes" was given to, whether the median is at home, is a reading, §8. Reading,
+Claude's mathematics, on the home-outward layout, whether K lie on each side of home or K in all being open, §8: on a
+line from home out, the paper's curve in §3 with m for γ and home where §3 has s = 0, whether home is there, at the
+stage's seam, being open with the layout, the edges are at m·tan(πj/2K), m the picked point, half the places between
+home and m and half between m and the horizon; on it the density, (2K/π)·m/(m² + r²) at distance r from home, is largest
+at home; by count the median is the middle of the places 1 to K, by place the picked point, one median taken two ways;
+at K = 16 and m = 1 the first place is 0.098 wide, §3). (Tom's approved reading: the reader chooses its median and sets
+it by its own write. Claude's reading, not approved: this is how the read defining its median and the write setting it
+stand together.) [S7, D6, F2, §4]
 
 **Defined, and where.** Tom does not think the median is forced; it is needed for K (how this stands to Tom's later
 "median splits K", which replaces "K follows from the median", is open, §8), and a median is absolutely required somehow
@@ -105,18 +107,18 @@ taken as the embedded read's). [S16]
 the reader's, open, §8), and so defines the near field and the far field for the read. The embedded reader chooses a
 median (Tom's "medium", read as median) that reflects its situation: a small median focuses its discrete capacity on
 things close to it, a large median on things far from it. The K capacity sits on top of the Cauchy density; at home,
-where the read is embedded (reading: Tom's "we're" as "where"), the density is at its maximum (reading, from before
-Tom's word that the read picks a point away from home, and overtaken by it: in the stage's tangent x about the focus,
-§3, home taken as the focus; in s the law is largest at s = 0, the seam; where home is, is open, §8), so putting most of
-the K capacity near where the embedded read is located is zooming the near field. Tom says a smaller median gives more
-of the read capacity to the near field and serves as a zoom (Tom's word; an earlier word of his, after the zoom was
-first said, moved it to the open list, and his later words bring it back); whether a smaller median puts more of its
-places close depends on where "close" is counted from, and §3 (the places) works this out; which "close" is, is open
-(§8) [F2, §4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom approved this reading.
-Reading: the near field is a region of fixed size about the discrete thing, its immediate environment, and the far field
-the rest; where it sits is open, §8.) How the median is chosen is otherwise unknown, and open (§8; reading: Tom's
-"dynamic choice", said of how capacity is laid between the near and far fields, taken for the median). [D6, D7, S7, S13,
-§4]
+where the read is embedded (reading: Tom's "we're" as "where"), the density is at its maximum (reading: on the
+home-outward reading of Tom's picked point, the density is largest at home, at the start of the line; on the
+horizon-to-horizon layout, home taken as the focus, it is largest there too, in the stage's tangent x, §3; which layout
+holds is open, §8), so putting most of the K capacity near where the embedded read is located is zooming the near field.
+Tom says a smaller median gives more of the read capacity to the near field and serves as a zoom (Tom's word; an earlier
+word of his, after the zoom was first said, moved it to the open list, and his later words bring it back); whether a
+smaller median puts more of its places close depends on where "close" is counted from, and §3 (the places) works this
+out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses the median and sets it by its write;
+Tom approved this reading. Reading: the near field is a region of fixed size about the discrete thing, its immediate
+environment, and the far field the rest; where it sits is open, §8.) How the median is chosen is otherwise unknown, and
+open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the near and far fields, taken for the
+median). [D6, D7, S7, S13, §4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -129,13 +131,13 @@ thing. [S13, D13]
 ## 3. The read laid out: the Cauchy
 
 What follows in this section is mathematics from §1 and §2, with Claude's premises marked where they enter (an even turn
-in s/γ; the stage linear in θ; K given and places of equal share; in §5, K taken the same across reads) [F1–F3; F4 and
-F5] (F4 and F5 where the text points to this paper's §4 and §5); in §4–§6 a paragraph cites an F for any part of it that
-is derived, and the rest of it is definitions and statements drawn from Tom's words and reports of the page's code
-(some, like §5's stage and play, stated and not derived). The mathematics is Claude's derivation, with the classical
-piece named where there is one. The law is classical; the ergodicity behind the weight is classical, and the uniqueness
-from it a standard step taken here (§6 [F7]); the stage's tangent identity is checked numerically, the page's run of
-boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
+in s/γ; the stage linear in θ; K given and places of equal share; in §5, K taken the same across reads) [F1–F5; F4 and
+F5 are stated in this paper's §4 and §5]; in §4–§6 a paragraph cites an F for any part of it that is derived, and the
+rest of it is definitions and statements drawn from Tom's words and reports of the page's code (some, like §5's stage
+and play, stated and not derived). The mathematics is Claude's derivation, with the classical piece named where there is
+one. The law is classical; the ergodicity behind the weight is classical, and the uniqueness from it a standard step
+taken here (§6 [F7]); the stage's tangent identity is checked numerically, the page's run of boxes where §5 reports it,
+and the gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
@@ -147,13 +149,14 @@ size; how that stands to a median needing a known start, end and size is open (�
 with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone do not
 fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
 premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median falls in the
-paper's coordinates, a description from outside (the read picks that point itself, away from home, Tom's later word; in
-the paper's s it shows as γ); so choosing the thumb places the reader's median there (that the thumb and the median are
-one idea is taken as given from D6; that the law's median is at s = γ follows under the premise). The stage below rests
-on the even turn (reading: at thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it
-cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the law's median only at γ = 1, where it falls on
-the relation space's. Here s is the paper's coordinate on the relation space and γ its parameter (reading: not anything
-the read knows). [F1, D5, D6, S6, D14]
+paper's coordinates, a description from outside (the read picks that point itself, away from home, Tom's later word, and
+knows it in its own terms; where it falls in the paper's s, as γ, the read does not know); so choosing the thumb places
+the reader's median there (that the thumb and the median are one idea is taken as given from D6; that the law's median
+is at s = γ follows under the premise). The stage below rests on the even turn (reading: at thumb 1). Uniform in a would
+give another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b takes thumb γ to
+1/γ, and fixes the law's median only at γ = 1, where it falls on the relation space's. Here s is the paper's coordinate
+on the relation space and γ its parameter (reading: not anything the read knows as γ, though it knows its own picked
+point). [F1, D5, D6, S6, D14]
 
 **The places.** Given K and the reader's median, K places holding equal shares (a premise; the stage below lays such
 places) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s only once the reader's median is chosen (in the
@@ -173,11 +176,11 @@ over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the
 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one half; the halves differ in s
 from 0, a smooth rise before and a very steep one after. Counted in 1/s the half after is the mirror of the half
 before. The same curve, every other edge, runs in the read's own |x| from the focus (0, 0.20, 0.41, 0.67, 1, 1.50,
-2.41, 5.03), where |x| = 1 splits the K/2 places of the half-line laid from s = 0 nearest the focus from the K/2
-farthest, not the middle place on the horizon-to-horizon layout, where §3 puts it at the focus, while on the
-home-outward reading of Tom's picked point it is at m, away from home (on the stage, whose places §3 centres on its
-turns, |x| = 1 is a place's centre when K is a multiple of 4); and s = 0 is the stage's seam. Which layout the two
-halves are in is open (§8). [F2, F3]
+2.41, 5.03), where |x| = 1 splits the K places laid from s = 0 into the K/2 nearest the focus and the K/2 farthest, not
+the middle place on the horizon-to-horizon layout, where §3 puts it at the focus, while on the home-outward reading of
+Tom's picked point it is at m, away from home (on the stage, whose places §3 centres on its turns, |x| = 1 is a place's
+centre when K is a multiple of 4); and s = 0 is the stage's seam. Which layout the two halves are in is open (§8). [F2,
+F3]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -367,8 +370,12 @@ concerned how to lay its K) [§4, D6].
   outside, in s, the median shows as γ, where the curve passes s = γ, with no bend there); and Tom: the zoom is the read
   moving the median along the curve, half the boxes on each side. What it moves is the point it picks away from home
   (Tom).
-- The density's maximum at home holds in the read's own coordinate, x about the focus; in s the law is largest at s = 0,
-  the seam, and at the focus, s = 1, is half that; how this stands to where home is.
+- The density's maximum at home holds on either layout: at home on a line laid from home out, and at the focus in the
+  stage's x; in s the law is largest at s = 0, the seam, and at the focus, s = 1, is half that; which of these home is,
+  is the layout question, below.
+- Who sets the median: the write sets it, the embedded read defines it, and the read picks a point away from home to
+  define it (all Tom's); the read and the write are kept apart, and Tom approved the reader (not the read) setting it by
+  its write. How the read's defining and picking stand to the write's setting is open.
 - Claude's premises in §3: the even turn in s/γ, on which the thumb-γ law, the laying of places and the stage's match to
   them rest; the stage linear in θ; K taken the same across reads in §5. None is in Tom's words.
 - Tom's "logarithmic": past the median the edges' curve is near a fixed multiple per place only near the median, as it
