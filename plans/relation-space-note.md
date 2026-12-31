@@ -25,16 +25,17 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   always embedded, and only something embedded can write (T70). (T38 had the outside as the write; T70 replaces that.)
 - **D6. The median.** Relative to the location of the discrete thing, not the relation space (T61; T60 said relative to
   the read), created by the choice of a thumb; the thumb and the median are the same idea (T32); the write sets it
-  (T39). (Reading: so the thing need not know where it is (T59) to place it. Notation: γ, the way (1, γ).)
+  (T39). (Reading: so the thing need not know where it is (T59) to place it. Notation: γ, the way (1, γ), in the note's
+  coordinates, not the read's.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits is open, §4.)
 - **D8. K.** With a median, K follows (T33). (Reading: Tom's "k" is K, the count of the read's places.)
 - **D9. The error dial.** The write's second dial (T33; the median the first, T32): how much distortion the write allows
   (Claude's wording, from the question put in T56; T55 took out "break down"). The toolbar works fine with distortions;
-  it is just not uniform (T55). On a toolbar of square buttons the distortion is the total space between the buttons
-  (T54). For the toolbar, how much distortion to allow is an aesthetic question; for other relation spaces it may be
-  functional (T56).
+  it is just not uniform (T55). On a toolbar of square buttons the distortion would be the total space between the
+  buttons (T54). For the toolbar, how much distortion to allow is an aesthetic question; for other relation spaces it
+  may be functional (T56).
 - **D10. The stage.** What the toolbar lays out (T43; reading: T43 says of the demo, "what you have created is the
   stage"). (Reading, from `fisheye-dial.html` and draw's toolbars: K places, place k at the turn kπ/K from the focus,
   laid on a line by its tangent.)
@@ -62,14 +63,15 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   so defines the near field and the far field for the read (T39). The embedded read has no idea where a = b is: it sits
   on the relation space, but has no idea where (T87). a = b is very important, just not to the embedded read. The read
   is all about its capacity; its median is for K: it splits K (T93).
-- **S8. K and the error dial.** With a median, K follows (T33). (Reading: in F4 the error dial, the button size and the
-  bar's length give K, the median being at the focus.) The fisheye distortion factors in somehow (T34). Where K is not
-  laid seamlessly over the read's horizon (T35, its "breaking down" taken out by T37 and T55), the write has gaps, and
-  maybe the write will write nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On
-  the toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space
-  and that toolbar implementation, T53); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its
-  toolbar). Which way of laying cells the write takes is the dials' question, unique to each relation space and embedded
-  read (T42, T65). How distortion affects the embedded read and write is unique to each (T66).
+- **S8. K and the error dial.** With a median, K follows (T33). (F4, which does not use the median, gives K from the
+  error dial, the button size and the bar's length; that K follows from the median is not derived, F2.) The fisheye
+  distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
+  taken out by T37 and T55), the write has gaps, and maybe the write will write nonsense (T37); the toolbar works fine
+  with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not
+  noticeable (T36; an observation of that relation space and that toolbar implementation, T53); this demo could be used
+  to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells the write takes is the dials
+  question (T65's word, one dial or both), unique to each relation space and embedded read (T42, T65). How distortion
+  affects the embedded read and write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -110,10 +112,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling.
 
 - **F1. The Cauchy** (S11, D5, D6). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
-  turn of S11; uniform in s or in a would give another law. F2 and F3 rest on the same premise. Then s = b/a has density
-  2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ (D5, the read is
-  Cauchy, with D6, its median at the thumb) the density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the
-  thumb is choosing the median (D6).  Swapping a and b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
+  turn of S11; uniform in s or in a would give another law. F3 rests on the same premise; F2 with the thumb γ rests on
+  D5 and D6, an even turn in s/γ. Then s = b/a has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where
+  a = b (classical). With the thumb γ (D5, the read is Cauchy, with D6, its median at the thumb) the density is 2γ/(π(γ²
+  + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6).  Swapping a and b takes thumb γ to
+  1/γ; it fixes the median only at γ = 1.
 - **F2. The places need the median** (S7, F1). K is given and the median places it; that K follows from the median (S8)
   is not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
   once the median is chosen. This is K split at its median (T93): K/2 lie on each side of the median for even K; for odd
@@ -122,7 +125,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   stands for s, the count between s/γ = 1/c and s/γ = c is the same whatever γ is. With the thumb at 1 a place at s is
   about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at the median,
   π/K.
-- **F3. The stage is the Cauchy** (D10, F1). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the
+- **F3. The stage is the Cauchy** (D10, F1, F2). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the
   slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So, with the thumb
   at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is s = 1 in the relation space's
   coordinates, which the read does not know (T89); for even K the stage's turns kπ/K are F2's edges, for odd K their
@@ -130,11 +133,11 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   buttons are F2's places, and for even K they stand half a place off them, the median inside the focus button and not
   on an edge; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by P) there are (K/π)/(1
   + x²) places: the Cauchy density, K times.
-- **F4. The toolbar's gaps** (S8, D9, D10). Buttons of one flat width w meet about the focus, the focus button centred
-  on it, P = w/tan(π/K). The place at x spans about w(1 + x²), so its gap is about w·x²; over a bar of length S the
-  total space between the buttons is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K ≈
-  π·√(n³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal share, touch end to end. Checked by
-  `runs/fdk/check.py` (FDK): at S = 896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula
+- **F4. The toolbar's gaps** (S8, D9, D10, F3). Buttons of one flat width w meet about the focus, the focus button
+  centred on it, P = w/tan(π/K). The place at x spans about w(1 + x²), so its gap is about w·x²; over a bar of length S
+  the total space between the buttons is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K
+  ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal share, touch end to end. Checked
+  by `runs/fdk/check.py` (FDK): at S = 896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula
   87.4, 174.8, 552.8: the formula runs above the page as K grows, by about 3% at G = 1. Its own error, from keeping only
   the first term in x, falls as K grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's
   counting of whole and part buttons at the bar's ends. Exact mathematics on a made-up layout, never evidence about the
@@ -181,7 +184,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 
 - How the median is chosen (T50, T51: a dynamic choice, on factors known only to the discrete thing). In part answered
   by T90: it reflects the thing's situation, small to focus near, large to focus far.
-- How the logarithmic falloff of impact (T51) stands to the stage's widths, 1 + s² (F3): places even in log s are not
+- How the logarithmic falloff of impact (T51) stands to the places' widths, 1 + s² (F2): places even in log s are not
   the stage's; whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read
   meets it, or whether the two disagree.
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
@@ -417,3 +420,5 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T96.** "ok, I think we have fixed the foundation." (Asked, after the thirty-second cold read, 9 of 10, whether to
   make four fixes: F7's citation, checked by Claude on arXiv, F1's premise for the thumb γ, F4's "touch at the focus"
   and F2's range.)
+- **T97.** "continue to iterate.   the cold read proved helpful.   Stat the first draft of the new read write paper."
+  (Of the thirty-third cold read, 9 of 10, and its small fixes, offered by Claude.)
