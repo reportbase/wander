@@ -51,7 +51,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S4.** Removed (T74, T75).
 - **S5. Counting and reading.** The unembedded counts; the read is always embedded (T70).
 - **S6. Embedded.** Embedded, one stands on a particular a/b with no idea which a or which b (T23). The read is Cauchy
-  and is always embedded (T70).
+  and is always embedded (T70). a = b is of no concern to the embedded read: it has no idea what a and b are, and knows
+  only where it is standing (T89).
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T52). Tom does not think a = b is preferred:
   the embedded reader has no idea where it is located in the relation space (T59, T23). The write sets the median, and
@@ -90,8 +91,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   (T50). The far field becomes logarithmically less impactful. A discrete thing can optimize its discrete read capacity
   by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors known
   only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after; T52
-  says a smaller median gives more of the read capacity to the near field and serves as a zoom; F2 gives K/2 places each
-  side of the median for even K, and whether the zoom follows is open (§4).
+  says a smaller median gives more of the read capacity to the near field and serves as a zoom; (Note: F2 gives K/2
+  places each side of the median for even K; whether the zoom follows is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68;
   from the archived *Reads and Writes* §2, "K is a read's, and not three members' at once",
@@ -110,17 +111,19 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   1/γ; it fixes the median only at γ = 1.
 - **F2. The places need the median** (S7, F1). K is given and the median places it; that K follows from the median (S8)
   is not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
-  once the median is chosen. K/2 lie on each side of the median for even K. Between s = 0 and s = r lie
-  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
-  stands for s (F3), the count within a given turn is the same whatever γ is. With the thumb at 1 a place at s is about
-  (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at the median, π/K.
+  once the median is chosen. K/2 lie on each side of the median for even K; for odd K the median falls inside the middle
+  place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie K·(2/π)·arctan(r/γ) of them (the half-Cauchy's
+  cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s (F3), the count within a given turn
+  is the same whatever γ is. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest
+  toward the horizon; its width over s is least at the median, π/K.
 - **F3. The stage is the Cauchy** (D10, F1). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the
   slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So, with the thumb
-  at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is the median a = b; for even K the
-  stage's turns kπ/K are F2's edges, for odd K their middles in turn (each place's median), not in slope. On the page
-  each button is centred on its turn, so for odd K the buttons are F2's places, and for even K they stand half a place
-  off them, the median inside the focus button and not on an edge; with the thumb γ, s/γ stands for s. Per unit of the
-  tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
+  at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is s = 1 in the relation space's
+  coordinates, which the read does not know (T89); for even K the stage's turns kπ/K are F2's edges, for odd K their
+  middles in turn (each place's median), not in slope. On the page each button is centred on its turn, so for odd K the
+  buttons are F2's places, and for even K they stand half a place off them, the median inside the focus button and not
+  on an edge; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by P) there are (K/π)/(1
+  + x²) places: the Cauchy density, K times.
 - **F4. The toolbar's gaps** (S8, D9, D10). Buttons of one flat width w touch at the focus, P = w/tan(π/K). The place at
   x spans about w(1 + x²), so its gap is about w·x²; over a bar of length S the total space between the buttons is G ≈
   π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells
@@ -159,10 +162,12 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0 alone. Among weights
   with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019, Lemma
   6, state it for the handover s → ½(s − 1/s), which is the doubling a quarter turn on, since tan(2θ − π/2) = ½(s −
-  1/s), F3; a quarter-turn rotation leaves the even turn unchanged, so the lemma carries from the handover to the
-  doubling), so with the exchange as well it is the one weight S11 names. Whether a weight with no density is unchanged
-  by both is not settled here; the archived paper says "the one smooth rational weight". The archived paper says
-  "needing no premise about a weight" and "the weight is laid on them"; S11 keeps Tom's approved wording.
+  1/s), F3; with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2, so the handover and the doubling D are conjugate by a rotation,
+  which takes weights with a density to weights with a density and keeps the even turn, so uniqueness for one is
+  uniqueness for the other), so with the exchange as well it is the one weight S11 names. Whether a weight with no
+  density is unchanged by both is not settled here; the archived paper says "the one smooth rational weight". The
+  archived paper says "needing no premise about a weight" and "the weight is laid on them"; S11 keeps Tom's approved
+  wording.
 
 ## 4. Open
 
@@ -181,7 +186,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   more places within r (F2); about the median it does not (F3); T59 and T61 weigh against a fixed place in the relation
   space.
 - How the median, relative to the discrete thing (D6, T61), stands to F1 and F2, which place it at s = γ on the slope.
-  In part answered by T87: the read has no idea where a = b is, and lays its median where it is.
+  In part answered by T87 and T89: the read has no idea where a = b is, nor what a and b are, and knows only where it
+  stands; F1 to F3's a = b, s and γ are coordinates the note writes, not anything the read knows.
 - S11's weight is left unchanged by the exchange and the doubling only at thumb 1 (F1, F7); how a read whose median is
   laid where it is (D6, T87) stands to that weight is open.
 - The rewrite of the papers: what of the archived papers is compatible with this note.
@@ -376,5 +382,8 @@ are withdrawn. T1 to T4 are from before the note was begun.
   (Asked, after the twenty-fifth cold read, whether to add to §4 that S11's weight has its median at a = b against the
   chosen median.) Then, of S7, S11's reading, §4 and three fixes as Claude offered them: "yes".
 - **T88.** "yes. always run the cold read." (Of running the cold read after T87.) Then "yes" (Asked, after the
-  twenty-sixth cold read, 8 of 10, whether to drop S11's reading, add its thumb-1 tension to §4, add F1 to F2's
+  twenty-sixth cold read, 8 of 10, whether to drop S11's T87 reading, add its thumb-1 tension to §4, add F1 to F2's
   citations and the rotation step to F7, and leave D2.)
+- **T89.** "a=b is of no concern to the embedded user, it has no idea what a and b are. It only knows where it's
+  standing." (After the twenty-seventh cold read, 8.5 of 10, which found F3 calling its focus a = b flat.) Then, of S6,
+  F3, §4 and four fixes as Claude offered them: "yes".
