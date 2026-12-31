@@ -85,3 +85,33 @@ nearer than touching pass through each other until they are apart (run 1 left su
   matters, in which the middle's own errors grow e^(1.7 s) times; so what is far costs little, and the best P is a few balls wide, set by the play and not by K.
 
 C1 or C2 failing kills the claim that the toolbar's look does better for the same K. C5 failing kills the reading of the thumb.
+
+### Run 2: what came (31 Dec 2026)
+
+`runs/vpt/out2.txt`, 12 tables, 3 focuses each, about a minute. Time until half the middle's balls are not told, w = 20:
+
+| K | cut view | toolbar | ruler |
+| --- | --- | --- | --- |
+| 2⁸ | 3.07 | 2.79 | 1.57 |
+| 2¹² | 4.54 | 4.75 | 3.45 |
+| 2¹⁶ | 5.33 | 6.34 | 5.30 |
+| 2²⁰ | 5.45 | 8.17 | 7.14 |
+| 2²⁶ | 5.45 | 10.80 | 9.87 |
+| exact | 5.45 | | |
+
+Errors are 0.04 to 0.16.
+
+- **C1 held.** 8.17 against 5.45, 1.50 times.
+- **C2 missed.** At K = 2⁸ the toolbar is 9% behind the cut view at w = 20 and 5% at w = 40. **So the claim as set down, that the toolbar's look does no worse at every K, is killed.** What the run shows
+  is less: with few places the cut view is the better; at w = 20 the toolbar passes it at 2¹², and at w = 40 it draws level and passes it only from about 2²⁴.
+- **C3 held**, low: 1.26, 1.30, 1.26 at 2¹⁰ to 2¹⁴, then 0.89 to 1.04, against 1.3 foretold and a band down to 0.85.
+- **C4 held**: 0.43 for each doubling from 2¹⁸ to 2²⁶. One step before that, 2¹⁶ to 2¹⁸, is 0.50 ± 0.07, at the band's edge.
+- **C5 held.** The best thumb is 4 balls wide at both K, 4.74 and 6.52; at half a ball 3.74 and 5.47, at 64 balls 3.43 and 5.21. It is broad: 2 to 16
+  are within 10% of the best. Only the middle ten were asked about, and the best thumb may go with that; not tried.
+
+What does it is having no edge: the ruler, over the whole table too, also outlasts the exact cut view, from 2¹⁸. The Cauchy's own part is the 0.9 to 1.3 over the ruler,
+two to three doublings of K, that is, the same time with about a quarter to an eighth of the places. No other uneven way of laying the places was tried, so
+nothing here says the Cauchy is the best of them. A fact of this table, made for it, and no evidence about the world.
+
+**A fault put right.** In the first go four of the twelve tables ran out of memory part way: two balls sliding past each other in contact were struck again without end by rounding. An approach
+slower than 10⁻¹² is now let by, and all twelve were run again; no time moved by more than 0.24, and no outcome changed.

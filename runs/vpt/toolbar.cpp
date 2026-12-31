@@ -15,7 +15,7 @@ struct Sim{vector<Ball>b;vector<vector<int>>cell;priority_queue<Ev>q;double now=
  static int cof(double x,double y){int a=(int)((x+MG)/CS),c=(int)((y+MG)/CS);if(a<1)a=1;if(c<1)c=1;if(a>G-2)a=G-2;if(c>G-2)c=G-2;return a*G+c;}
  void sync(Ball&p){p.x+=p.u*(now-p.t);p.y+=p.v*(now-p.t);p.t=now;}
  void look(int i,bool half=false){Ball&p=b[i];int A=p.c/G,C=p.c%G;
-  for(int a=A-1;a<=A+1;a++)for(int c=C-1;c<=C+1;c++)for(int j:cell[a*G+c]){if(j==i||(half&&j<i))continue;Ball&o=b[j];double X=o.x+o.u*(now-o.t)-p.x,Y=o.y+o.v*(now-o.t)-p.y,a1=o.u-p.u,b1=o.v-p.v,B=X*a1+Y*b1;if(B>=0)continue;double Q=a1*a1+b1*b1,R=X*X+Y*Y-1;if(R<-1e-6)continue;double D=B*B-Q*R;if(D<=0)continue;double t=R<=0?0:(-B-sqrt(D))/Q;q.push({now+t,i,j,p.n,o.n});}
+  for(int a=A-1;a<=A+1;a++)for(int c=C-1;c<=C+1;c++)for(int j:cell[a*G+c]){if(j==i||(half&&j<i))continue;Ball&o=b[j];double X=o.x+o.u*(now-o.t)-p.x,Y=o.y+o.v*(now-o.t)-p.y,a1=o.u-p.u,b1=o.v-p.v,B=X*a1+Y*b1;if(B>=-1e-12)continue;double Q=a1*a1+b1*b1,R=X*X+Y*Y-1;if(R<-1e-6)continue;double D=B*B-Q*R;if(D<=0)continue;double t=R<=0?0:(-B-sqrt(D))/Q;q.push({now+t,i,j,p.n,o.n});}
   double te=1e18;double x0=A*CS-MG,y0=C*CS-MG;if(p.u>0)te=min(te,(x0+CS-p.x)/p.u);if(p.u<0)te=min(te,(x0-p.x)/p.u);if(p.v>0)te=min(te,(y0+CS-p.y)/p.v);if(p.v<0)te=min(te,(y0-p.y)/p.v);q.push({now+max(te,0.)+1e-9,i,-1,p.n,0});
   if(walls){if(p.u>0)q.push({now+(L-.5-p.x)/p.u,i,-2,p.n,0});if(p.u<0)q.push({now+(.5-p.x)/p.u,i,-2,p.n,0});if(p.v>0)q.push({now+(L-.5-p.y)/p.v,i,-3,p.n,0});if(p.v<0)q.push({now+(.5-p.y)/p.v,i,-3,p.n,0});}}
  void run(double T){while(!q.empty()&&q.top().t<=T){Ev e=q.top();q.pop();Ball&p=b[e.i];if(p.n!=e.ni)continue;if(e.j>=0&&b[e.j].n!=e.nj)continue;now=e.t;sync(p);

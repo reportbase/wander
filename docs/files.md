@@ -2,6 +2,11 @@
 
 *`plans/relation-space-working.md` (30 Dec 2026).* The working behind the note, as it stood before the clean rewrite, Claude's errors kept and marked. The record, not in force.
 
+*`plans/vpt-plan.md`, run 2, `runs/vpt/toolbar.cpp`, `read2.py`, `out2.txt` (31 Dec 2026, Tom, offered the table with a Cauchy look: "see the games toolbar for how to do it.").* The look
+laid as the toolbar, K places by tangents over the whole table with a thumb, against run 1's cut view and an even ruler of the same K. From K = 2¹² the
+toolbar stays right about the middle longer than a cut view 20 across, 1.5 times as long at 2²⁰ as even an exact one; at 2⁸ it is 9% behind, a recorded miss, which kills
+"no worse at every K". It beats the ruler by two to three doublings of K. The best thumb was four balls wide at both K tried. Made for it, never evidence.
+
 *`plans/vpt-plan.md`, `runs/vpt/` (31 Dec 2026; Tom: "the change is that discreet things are embedded in continuous things.";
 "let's say we just have a large pool table, with say 10000 balls. but you can only see a part of the large pool table. at at
 time."): ten thousand balls running on in full, and a view of part of them run on by itself from one look.* The view is its own until
