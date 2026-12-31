@@ -35,12 +35,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   the relation space (T59) to place it; it knows where it stands, T89. Notation: γ, the way (1, γ), where this median
   would fall in the note's coordinates, a description from outside, T101's approved reading.) The embedded read has no
   idea about the relation space, only its own K and how it laid it over the Cauchy density; it adds no questions about
-  the relation space and is only concerned how to lay its K (T105). (Reading, from T105: the read has no γ in its own
-  terms; in the read's own coordinate, the stage's x about the focus (F3; reading: home taken as the focus), the density
-  (K/π)/(1 + x²) has no γ in it (γ is absorbed into x, which F3 defines from s/γ), so what γ is to the read is open, §4
-  (Claude's reading, asked of Tom: the scale between the read's places and the paint, on the toolbar P). Its median is
-  the middle of its places counted 1 to K, T103 with T52's half before and half after, for even K an edge between two
-  places, F2, which split being open, §4.)
+  the relation space and is only concerned how to lay its K (T105). The read simply picks a point away from home to
+  define the median; the Cauchy is the tangent and takes care of the rest; a closer picked point means more of the K
+  capacity is closer to home (T111). (Reading: the picked point m is the read's own median, so Claude's earlier reading,
+  from T105, that the read has no γ in its own terms is withdrawn; from home out, the Cauchy lays the edges at
+  m·tan(πj/2K), half the places between home and m and half between m and the horizon, F2; in the note's s, from
+  outside, m is γ, T101's approved reading. By count its median is the middle of its places 1 to K, T103 with T52's half
+  before and half after, for even K an edge between two places, F2, which split being open, §4; by place it is the
+  picked point. Whether K places lie out from home on each side, or K in all, is open, §4.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -89,19 +91,21 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   splits K", which T98 puts in place of T33's "K follows from the median", is open, §4), and a median is absolutely
   required somehow (T32; reading: of the reader's median, which T99 leaves open, §4). Half the read's capacity lies
   before it and half after (T52, T106). Before the median it is proportional in terms of home; after the median it is
-  logarithmic in terms of the horizon (T106; T108, the later word, restates the halves "other way around"). After the
-  median, the denominator and numerator switch places (T107; reading: the exchange about the reader's median, in the
-  note's coordinate s counted past it as γ²/s, which is 1/s only at thumb 1; s → 1/s itself swaps about the relation
-  space's median, D14, which the read does not know; what the read itself counts, having no idea what a and b are, S6,
-  is open, §4). Other way around: before the median it is a smooth proportional curve, after the median a very steep
-  logarithmic curve (T108; what "other way around" turns round is open, §4; reading: the curve of where the places'
-  edges fall against their count 1 to K, F2). The embedded read defines the median of the tangent curve (T109). Asked
-  whether the zoom is the read moving the median along the tangent curve, Tom said yes: the embedded read splits the
-  tangent curve, putting 1/2 boxes on each side (T110). (Reading: K fixes that half its boxes lie on each side of the
-  median; from outside, in the note's coordinate s (one of the layouts open in §4), the median shows as γ, where the
-  curve γ·tan(πj/2K) passes s = γ; the curve has no bend there, steepening throughout, the median being where its ratio
-  from edge to edge is least, F2; how the move shows on the paint is open, §4; the read has no γ in its own terms, D6,
-  so what it moves, in its own terms, is open, §4.) Tom does not think a = b is preferred: the embedded reader has no
+  logarithmic in terms of the horizon (T106; T108 is the later word on the halves, what its "other way around" turns
+  round being open, §4). After the median, the denominator and numerator switch places (T107; reading: the exchange
+  about the reader's median, in the note's coordinate s counted past it as γ²/s, which is 1/s only at thumb 1; s → 1/s
+  itself swaps about the relation space's median, D14, which the read does not know; what the read itself counts, having
+  no idea what a and b are, S6, is open, §4). Other way around: before the median it is a smooth proportional curve,
+  after the median a very steep logarithmic curve (T108; what "other way around" turns round is open, §4; reading: the
+  curve of where the places' edges fall against their count 1 to K, F2). The embedded read defines the median of the
+  tangent curve (T109). Asked whether the zoom is the read moving the median along the tangent curve, Tom said yes: the
+  embedded read splits the tangent curve, putting 1/2 boxes on each side (T110). (Reading: K fixes that half its boxes
+  lie on each side of the median; from outside, in the note's coordinate s (one of the layouts open in §4), the median
+  shows as γ, where the curve γ·tan(πj/2K) passes s = γ; the curve has no bend there, steepening throughout, the median
+  being where its ratio from edge to edge is least, F2; how the move shows on the paint is open, §4; what the read moves
+  is the point it picks, T111, D6.) The read picks a point away from home to define the median, and a closer picked
+  point means more of the K capacity is closer to home (T111). (Reading, T109 with T39: by S13's reading approved in
+  T92, the reader sets its median by its own write.) Tom does not think a = b is preferred: the embedded reader has no
   idea where it is located in the relation space (T59, T87). The write sets the median, and so defines the near field
   and the far field for the read (T39). The embedded read has no idea where a = b is: it sits on the relation space, but
   has no idea where (T87). a = b is very important, just not to the embedded read (T93). The read is all about its
@@ -142,15 +146,16 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   cases of it.)
 - **S13. Choosing the median.** How the median is chosen is unknown (T50) (in part answered by T90, below; how a small
   or large median shows to the read, whose median is the middle of its places counted 1 to K (reading), is answered in
-  part by T104 and T105, reading: by how much of its K it lays near home, and by T109, the median being the read's own
-  to define; open, §4). A discrete thing is embedded in an environment that extends unknowably far away from it, and has
-  only a discrete capacity to read it (T50, S12). Its immediate environment has the most impact, so its read capacity
-  must be focused there: the proportional near field (reading: T50's "this" taken as the environment, as in D13) (T50).
-  The far field becomes logarithmically less impactful (T51). A discrete thing can optimize its discrete read capacity
-  by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors known
-  only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after; T52
-  says a smaller median gives more of the read capacity to the near field and serves as a zoom (T77 moved T52's zoom to
-  §4; T90 and T104 bring it back, and this is said under them). The embedded reader chooses a median that reflects its
+  part by T104 and T105, reading: by how much of its K it lays near home, and by T109 and T111 (reading: the median is
+  the read's own to define, by a point it picks away from home; a closer point, more of its K near home, T111); open,
+  §4). A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a discrete
+  capacity to read it (T50, S12). Its immediate environment has the most impact, so its read capacity must be focused
+  there: the proportional near field (reading: T50's "this" taken as the environment, as in D13) (T50). The far field
+  becomes logarithmically less impactful (T51). A discrete thing can optimize its discrete read capacity by laying more
+  of it in the near field and less in the far field. This is a dynamic choice, based on factors known only to the
+  discrete thing (T51). The discrete read capacity is split at the median, half before and half after; T52 says a
+  smaller median gives more of the read capacity to the near field and serves as a zoom (T77 moved T52's zoom to §4; T90
+  and T104 bring it back, and this is said under them). The embedded reader chooses a median that reflects its
   situation: a small median focuses its discrete capacity on things close to it, a large median on things far from it
   (T90). The K capacity sits on top of the Cauchy density; at home, where the read is embedded (reading: T104's "we're"
   as "where"), the density is at its maximum (reading: in the read's own coordinate, the stage's tangent x about the
@@ -196,19 +201,20 @@ the page are checks against its code, not derivations.
 - **F2. The places need the median** (S7, S8, D8, F1; D5 and D6 through F1). K is given (a premise) and the median
   splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from D10 and F1 and
   finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s,
-  the note's coordinate from outside, only once the reader's median (D6) is chosen (in the read's own x they do not
-  depend on γ, D6). This is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for
-  odd K the median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie
-  about K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where
-  s/γ stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ
-  is; in a band of fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)],
-  which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put
-  more places. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞;
-  its width over s is least at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1):
-  the edges against their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.54, 0.67, 0.82, 1 before the median, a
-  smooth rise, its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41,
-  3.30, 5.03, 10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a
-  fixed multiple of the last near the median (1.22, 1.23, 1.25, 1.29), the logarithmic shape; toward s = ∞ the rise is
+  the note's coordinate from outside, only once the reader's median (D6) is chosen (in F3's x, defined from s/γ, they
+  do not depend on γ; on the read's own line from home they are laid from the point it picks, D6, T111). This is K
+  split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K the median falls
+  inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ)
+  of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s, the
+  count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of
+  fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ
+  shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put more places.
+  With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞; its width
+  over s is least at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1): the edges
+  against their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.54, 0.67, 0.82, 1 before the median, a smooth rise,
+  its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03,
+  10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a fixed
+  multiple of the last near the median (1.22, 1.23, 1.25, 1.29), the logarithmic shape; toward s = ∞ the rise is
   faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from before it
   (0.41 to 0.54 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one half; the
   halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s, denominator and numerator
@@ -345,15 +351,16 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   is the middle of its places (reading; for even K an edge between two, the split itself open, above). In part answered
   by T104 and T105: the read is only concerned how to lay its K (T105); reading, joining T104 to T90 through T52's zoom:
   what is small or large is how much of the K capacity is put near home, where the density is at its maximum in the
-  read's own coordinate (S13). Open: in that coordinate the density has no γ, so a small or large median needs a scale
-  outside the read; whether it is the scale between the read's places and the paint (on the toolbar P), Claude's
-  reading, asked of Tom; T110 says the zoom is the read moving the median along the tangent curve, and how that move
-  shows on the paint is the open part. With it: if the reader's median is the middle of its places, fixed by K, what the
-  write sets (T39), what is not forced (T32) and what the reader chooses (T90); Claude's reading, asked of Tom: how the
-  places lie on the paint about home, not which place is the middle. In part answered by T109: the embedded read defines
-  the median of the tangent curve (reading, asked of Tom: K fixes the count before it, and from outside, in s, the
-  median shows as γ, where the curve passes s = γ, with no bend there); and by T110: the zoom is the read moving the
-  median along the curve, half the boxes on each side. Open: what the read moves in its own terms, having no γ (D6).
+  read's own coordinate (S13). Answered in part by T111: the read picks a point away from home to define its median, and
+  a closer point means more of the K capacity closer to home (Claude's earlier reading, that in the read's own
+  coordinate the density has no γ and a scale outside the read is needed, perhaps P on the toolbar, is withdrawn by it);
+  T110 says the zoom is the read moving the median along the tangent curve, and how that move shows on the paint is the
+  open part. With it: if the reader's median is the middle of its places, fixed by K, what the write sets (T39), what is
+  not forced (T32) and what the reader chooses (T90); Claude's reading, asked of Tom: how the places lie on the paint
+  about home, not which place is the middle. In part answered by T109: the embedded read defines the median of the
+  tangent curve (reading, asked of Tom: K fixes the count before it, and from outside, in s, the median shows as γ,
+  where the curve passes s = γ, with no bend there); and by T110: the zoom is the read moving the median along the
+  curve, half the boxes on each side. T111: what it moves is the point it picks away from home (D6).
 - T104's maximum at home holds in the read's own coordinate, x about the focus (F3); in s, F1's law is largest at s = 0,
   the seam, and at the focus, s = 1, is half that; how this stands to where home is (undefined, above).
 - Claude's premises in §3: F1's even turn in s/γ, on which the thumb-γ law, F2 and F3's match to F2 rest; F3's stage
@@ -363,7 +370,9 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   stays with that caution, asked of Tom. Which layout T106's and T108's halves are in: the places from horizon to
   horizon through home (the toolbar; home the focus and D6's middle place, so no half lies before it), or from home out
   to the horizon, home first and the horizon last (the median then splitting near from far: |x| = 1 in F3's x; s = γ in
-  s from 0, where s = 0 is the stage's seam, F3). Asked of Tom. Also open: what T108's "other way around" turns round.
+  s from 0, where s = 0 is the stage's seam, F3). Answered in part by T111: the median is a point away from home, so the
+  places run from home outward, not horizon to horizon with home the median; whether K places lie out from home on each
+  side, or K in all, asked of Tom. Also open: what T108's "other way around" turns round.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
@@ -636,3 +645,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
   places from home out to the horizon, home first and the horizon last?)
 - **T110.** "yes, the embedded read splits the tangent curve, putting 1/2 boxes on each side." (To Claude's question: is
   the zoom the read moving the median along the tangent curve?)
+- **T111.** "yes, I see the problem.   the cautchy is the tangent.   the read. simply picks a point away from home to
+  define the median.  the cautchy takes care of the rest.   closer picked point, means more of the k capacity is closer
+  to home." (To Claude's question: is the median at home, the focus button, with half the boxes on each side of it?)
