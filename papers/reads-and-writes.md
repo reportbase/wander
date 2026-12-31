@@ -77,17 +77,18 @@ taken as the embedded read's). [S16]
 
 **Who sets it.** The write sets the median (reading: Tom's median here, said before the two were told apart, taken as
 the reader's, open, §8), and so defines the near field and the far field for the read. The embedded reader chooses a
-median that reflects its situation: a small median focuses its discrete capacity on things close to it, a large median
-on things far from it. The K capacity sits on top of the Cauchy density; at home, where the read is embedded (reading:
-Tom's "we're" as "where"), the density is at its maximum (reading: in the read's own coordinate, the stage's tangent x
-about the focus, §3; in s the law is largest at s = 0, the seam; home taken as the focus), so putting most of the K
-capacity near where the embedded read is located is zooming the near field. Tom says a smaller median gives more of the
-read capacity to the near field and serves as a zoom (Tom's word); whether a smaller median puts more of its places
-close depends on where "close" is counted from, and §3 (the places) works this out; which "close" is, is open (§8) [F2,
-§4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom approved this reading. Reading: the
-near field is a region of fixed size about the discrete thing, its immediate environment, and the far field the rest;
-where it sits is open, §8.) How the median is chosen is otherwise unknown, and open (§8; reading: Tom's "dynamic
-choice", said of how capacity is laid between the near and far fields, taken for the median). [D6, D7, S7, S13, §4]
+median (Tom's "medium", read as median) that reflects its situation: a small median focuses its discrete capacity on
+things close to it, a large median on things far from it. The K capacity sits on top of the Cauchy density; at home,
+where the read is embedded (reading: Tom's "we're" as "where"), the density is at its maximum (reading: in the read's
+own coordinate, the stage's tangent x about the focus, §3; in s the law is largest at s = 0, the seam; home taken as the
+focus), so putting most of the K capacity near where the embedded read is located is zooming the near field. Tom says a
+smaller median gives more of the read capacity to the near field and serves as a zoom (Tom's word); whether a smaller
+median puts more of its places close depends on where "close" is counted from, and §3 (the places) works this out; which
+"close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses the median and sets it by its write; Tom
+approved this reading. Reading: the near field is a region of fixed size about the discrete thing, its immediate
+environment, and the far field the rest; where it sits is open, §8.) How the median is chosen is otherwise unknown, and
+open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the near and far fields, taken for the
+median). [D6, D7, S7, S13, §4]
 
 **Why focus.** A discrete thing is embedded in an environment that extends unknowably far away from it, and has only a
 discrete capacity to read it. Its immediate environment has the most impact, so its read capacity must be focused there:
@@ -117,13 +118,14 @@ size; how that stands to a median needing a known start, end and size is open (�
 with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone do not
 fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
 premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median falls in the
-paper's coordinates, a description from outside (reading: to the read, γ is not a place in the relation space; in the
-read's own coordinate, x about home, the density has no γ in it, so what γ is to the read is open, §8); so choosing the
-thumb places the reader's median there (that the thumb and the median are one idea is taken as given from D6; that the
-law's median is at s = γ follows under the premise). The stage below rests on the even turn (reading: at thumb 1).
-Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b
-takes thumb γ to 1/γ, and fixes the law's median only at γ = 1, where it falls on the relation space's. Here s and γ are
-the paper's coordinates on the relation space, not anything the read knows. [F1, D5, D6, S6, D14]
+paper's coordinates, a description from outside (reading: the read has no γ in its own terms; in the read's own
+coordinate, x about the focus, home taken as the focus, the density has no γ in it, so what γ is to the read is open,
+§8); so choosing the thumb places the reader's median there (that the thumb and the median are one idea is taken as
+given from D6; that the law's median is at s = γ follows under the premise). The stage below rests on the even turn
+(reading: at thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it cannot be
+normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the law's median only at γ = 1, where it falls on the
+relation space's. Here s and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D5,
+D6, S6, D14]
 
 **The places.** Given K and the reader's median, K places holding equal shares (a premise; the stage below lays such
 places) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the reader's median is chosen. This is K
@@ -253,16 +255,16 @@ signed half turn (θ from −π/2 to π/2), and the doubling D is θ → 2θ, ta
 equation below is mod π (F7 takes the doubling a half turn round, which is mod π). Among weights with a density, only
 the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the
 doubling ergodic for the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s −
-1/s), Newton's method on s² + 1; uniqueness from ergodicity is a standard step taken here). Carrying that uniqueness
-over to the handover by the conjugacy is Claude's step. The handover is the doubling a quarter turn on, conjugate to it
-by a rotation that keeps the even turn and takes weights with a density to weights with a density (with h(θ) = θ − π/2,
-h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even turn unchanged
-as well, so it is the one weight named above. With the exchange the density is not needed (Claude's derivation, checked
-by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ),
-N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes back each interval
-[kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the grid one level down, of half its length, a quarter turn
-apart, which that shift exchanges, so each holds half its weight: every such interval holds its share, and the weight is
-the even turn, with or without a density. [S11, F7]
+1/s), Newton's method on s² + 1; uniqueness from ergodicity is a standard step taken here). A second route, Claude's
+step: carrying that uniqueness over to the handover by the conjugacy. The handover is the doubling a quarter turn on,
+conjugate to it by a rotation that keeps the even turn and takes weights with a density to weights with a density (with
+h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other. The exchange leaves the even
+turn unchanged as well, so it is the one weight named above. With the exchange the density is not needed (Claude's
+derivation, checked by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 − θ is unchanged by
+D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a quarter turn; D takes
+back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the grid one level down, of half its length,
+a quarter turn apart, which that shift exchanges, so each holds half its weight: every such interval holds its share,
+and the weight is the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 

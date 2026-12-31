@@ -36,10 +36,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   would fall in the note's coordinates, a description from outside, T101's approved reading. The embedded read has no
   idea about the relation space, only its own K and how it laid it over the Cauchy density; it adds no questions about
   the relation space and is only concerned how to lay its K (T105). Reading, from T105: the read has no γ in its own
-  terms; in the read's own coordinate, the stage's x about home (F3), the density (K/π)/(1 + x²) has no γ in it, so what
-  γ is to the read is open, §4 (Claude's reading, asked of Tom: the scale between the read's places and the paint, on
-  the toolbar P). Its median is the middle of its places counted 1 to K, T103 with T52's half before and half after, for
-  even K an edge between two places, F2, which split being open, §4.)
+  terms; in the read's own coordinate, the stage's x about the focus (F3; reading: home taken as the focus), the density
+  (K/π)/(1 + x²) has no γ in it, so what γ is to the read is open, §4 (Claude's reading, asked of Tom: the scale between
+  the read's places and the paint, on the toolbar P). Its median is the middle of its places counted 1 to K, T103 with
+  T52's half before and half after, for even K an edge between two places, F2, which split being open, §4.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -129,19 +129,19 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   part by T104 and T105, reading: by how much of its K it lays near home; open, §4). A discrete thing is embedded in an
   environment that extends unknowably far away from it, and has only a discrete capacity to read it (T50, S12). Its
   immediate environment has the most impact, so its read capacity must be focused there: the proportional near field
-  (T50). The far field becomes logarithmically less impactful (T51). A discrete thing can optimize its discrete read
-  capacity by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors
-  known only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after;
-  T52 says a smaller median gives more of the read capacity to the near field and serves as a zoom. The embedded reader
-  chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it, a
-  large median on things far from it (T90). The K capacity sits on top of the Cauchy density; at home, where the read is
-  embedded (reading: T104's "we're" as "where"), the density is at its maximum (reading: in the read's own coordinate,
-  the stage's tangent x about the focus, F3, where it is (K/π)/(1 + x²); in the note's s, F1's law is largest at s = 0,
-  the seam; home taken as the focus), so putting most of the K capacity near where the embedded read is located is
-  zooming the near field (T104). (Reading: the embedded reader chooses the median and sets it by its write, T39, T70,
-  T90; approved, T92.) (Note: F2 gives K/2 places each side of the median for even K, the stage's split being open, §4;
-  in a band of fixed size about the median a smaller median puts more places, in a band in proportion to it the same,
-  F2; which "close" is, is open, §4.)
+  (reading: T50's "this" taken as the environment, as in D13) (T50). The far field becomes logarithmically less
+  impactful (T51). A discrete thing can optimize its discrete read capacity by laying more of it in the near field and
+  less in the far field. This is a dynamic choice, based on factors known only to the discrete thing (T51). The discrete
+  read capacity is split at the median, half before and half after; T52 says a smaller median gives more of the read
+  capacity to the near field and serves as a zoom. The embedded reader chooses a median that reflects its situation: a
+  small median focuses its discrete capacity on things close to it, a large median on things far from it (T90). The K
+  capacity sits on top of the Cauchy density; at home, where the read is embedded (reading: T104's "we're" as "where"),
+  the density is at its maximum (reading: in the read's own coordinate, the stage's tangent x about the focus, F3, where
+  it is (K/π)/(1 + x²); in the note's s, F1's law is largest at s = 0, the seam; home taken as the focus), so putting
+  most of the K capacity near where the embedded read is located is zooming the near field (T104). (Reading: the
+  embedded reader chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places
+  each side of the median for even K, the stage's split being open, §4; in a band of fixed size about the median a
+  smaller median puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
