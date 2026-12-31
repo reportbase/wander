@@ -46,11 +46,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   own terms is withdrawn. How the Cauchy lays the places from m, and the density this gives, is F2's, under its
   premises; if the line is taken as the note's s, from outside m is γ (T101's approved reading, given before T114;
   whether the line is s is open, §4). Home is where your finger is (T118), at the start of the pan (T119; reading: on
-  `fisheye-dial.html`, the point pressed when the drag begins). There are no two sides: it is just home to the horizon
-  (T114), so K places in all lie on one line from home to the horizon (reading of T112 with T114). Whether that line is
-  the note's s or the read's own coordinate is open, §4. By count its median is the middle of its places 1 to K, T103
-  with T52's half before and half after, for even K an edge between two places, F2, which split being open, §4; by place
-  it is the picked point; the two agree under F2's premise of places of equal share.)
+  `fisheye-dial.html`, the point pressed when the drag begins, which need not be the bar's focus; reading: T119's "no"
+  corrects Claude's reading that home moves with the finger, not the wrap, which T121 keeps). The finger is the embedded
+  reader: it has no ideas about the array of buttons or the relation space; all it has to do is lay down K slots (T120).
+  There are no two sides: it is just home to the horizon (T114), so K places in all lie on one line from home to the
+  horizon (reading of T112 with T114). Whether that line is the note's s or the read's own coordinate is open, §4. By
+  count its median is the middle of its places 1 to K, T103 with T52's half before and half after, for even K an edge
+  between two places, F2, which split being open, §4; by place it is the picked point; the two agree under F2's premise
+  of places of equal share.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
   where it sits in the note's coordinates is open, §4.)
@@ -147,13 +150,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   are both discrete and continuous, and are how the two worlds are bridged (T116); the same K slots are reused in such a
   way that they seem to be continuous (T117); the read's K places and the toolbar's K slots are the same K slots (T117,
   Tom's "yes" to whether they are one set seen from the discrete side and the continuous side); the wrap around is the
-  discrete meeting the continuous (T115). (Reading: discrete as K counted; whether they are continuous, T44 and T116, or
-  seem so by their reuse, T117, is open, §4.) The K buttons are reused, being discrete, and loop around continuously to
-  capture the complete system (T47). The paint is continuous (T44). It is the world's, and it can move; the buttons are
-  boxes laid on it (T78, T79), re-laid in every read (T81). There are two freedoms, the paint and the boxes laid on it;
-  each can be moved relative to the other (T80). The paint changes when the buttons are moved (T44; reading: the paint a
-  box holds changes when the boxes are re-laid, T81). Each part of the continuous paint is given a button, but not
-  literally, because K is discrete (T46).
+  discrete meeting the continuous (T115); the wrap around is the gift of geometry: if it did not wrap, the discrete and
+  the continuous would never be bridged, the discrete would not interface with the continuous (T121). (Reading: discrete
+  as K counted; whether they are continuous, T44 and T116, or seem so by their reuse, T117, is open, §4.) The K buttons
+  are reused, being discrete, and loop around continuously to capture the complete system (T47). The paint is continuous
+  (T44). It is the world's, and it can move; the buttons are boxes laid on it (T78, T79), re-laid in every read (T81).
+  There are two freedoms, the paint and the boxes laid on it; each can be moved relative to the other (T80). The paint
+  changes when the buttons are moved (T44; reading: the paint a box holds changes when the boxes are re-laid, T81). Each
+  part of the continuous paint is given a button, but not literally, because K is discrete (T46).
 - **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn (reading: at thumb 1); it can be stated
   without an angle, as the one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s;
   the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a
@@ -324,12 +328,12 @@ the same across reads; F2's K given and places of equal share) it says so, and w
   on the whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit f − round(f) behind
   the read's, with the even-K exception above. (Reading: between two reads the paint can change, p(u, t), and the next F
   can be anywhere, so a box can sit anywhere against the paint: the two freedoms of S10.)
-- **F6. The seam** (S9, F5; T115's "the wrap around is the discrete meeting the continuous", reading: the wrap around as
-  this seam). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a button holds changes
-  only at F ± K/2 buttons, a quarter turn (π/2) from the focus (reading: the horizon, which no D defines, §4): there a
-  button leaves at one end and comes in at the other with the stretch K along. The circle has no end of its own, so the
-  seam is the stage's, set by the focus, and not a mark in the play. That the stage connects the start and end of any
-  play is S9 (T43), not derived here.
+- **F6. The seam** (S9, S10, F5; S10's wrap around, T115 and T121, reading: the wrap around as this seam). With the line
+  wrapped onto the circle as in F5, on the page's labelling the stretch a button holds changes only at F ± K/2 buttons,
+  a quarter turn (π/2) from the focus (reading: the horizon, which no D defines, §4): there a button leaves at one end
+  and comes in at the other with the stretch K along. The circle has no end of its own, so the seam is the stage's, set
+  by the focus, and not a mark in the play. That the stage connects the start and end of any play is S9 (T43), not
+  derived here.
 - **F7. The weight's uniqueness** (S11). On the signed turn, the doubling is θ → 2θ, taken a half turn round; the
   doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0 alone. Among weights
   with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019, arXiv
@@ -360,7 +364,8 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   one the seam's): S7's "half before and half after" (T52) and D10's reading do not settle it; T110's "1/2 boxes on each
   side" weighs toward F2's split, the median on an edge, without settling it.
 - How the median being "needed for K" (T32, S7) stands to a K the error dial gives without the median's value (F4, S8).
-  In part answered by T112: K is selected by the distortion and the median is set besides.
+  In part answered by T112 and T113: a K is selected, the slots are laid so that the distortion is below the tolerance,
+  and the median is set besides (reading: K selected by the distortion, joining T112 and T113).
 - How the median is chosen (T50, T51; reading: T51's "dynamic choice", said of how capacity is laid between the near and
   far fields, taken for the median: a dynamic choice, on factors known only to the discrete thing). In part answered by
   T90: it reflects the thing's situation, small to focus near, large to focus far.
@@ -432,10 +437,12 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   the toolbar's K slots are the same K slots, reused so that they seem continuous (T117). (Reading, Claude's: F3–F6
   describe the K slots, not a two-sided read; T115 to T117 say nothing of the median, so whether the focus button's
   median stands against T111 and T114 is not settled by them). In part answered by T118 and T119: home is where the
-  finger is at the start of the pan (reading: the toolbar's focus while that pan lasts). Open: whether the line from
-  home wraps round to meet itself, asked of Tom; whether the K slots are continuous or seem so (S10); and what
-  distortion T113's tolerance bounds, F4's gaps or the read's places, which on F2's line from home touch end to end,
-  their swelling, 1 + (r/m)², not changing with K.
+  finger is at the start of the pan; the finger is the embedded reader, with no ideas about the array of buttons (T120);
+  the wrap around is the gift of geometry (T121), so the line from home does wrap (reading). On `fisheye-dial.html` the
+  bar's focus is fixed at its middle and the press can be anywhere, so home is not the toolbar's focus there (reading);
+  how the read's one line from home stands to the bar laid about its focus is open. Open also: whether the K slots are
+  continuous or seem so (S10); and what distortion T113's tolerance bounds, F4's gaps or the read's places, which on
+  F2's line from home touch end to end, their swelling, 1 + (r/m)², not changing with K.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
@@ -731,3 +738,9 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T119.** "no, it's where your finger is at the start of the pan." (To Claude's question: is it one line from your
   finger out to the horizon, wrapping round so its far end meets the finger again?, after Claude read T118 as home
   moving with the finger)
+- **T120.** "you finger is the embedded reader.  it has no ideas about the array of buttons or the relation space.
+  all it has to do is lay down k slots." (To Claude's question: does your "no" also mean the line from home does not
+  wrap round to meet itself?)
+- **T121.** "the wrap around is the gift of geometry, if it did not wrap, the discrete and the continuous would never be
+  bridged.  the discreet not interface with the continuous." (To Claude's question: do the array of buttons and its
+  wrap-around belong to the relation space's side, not to the reader?)
