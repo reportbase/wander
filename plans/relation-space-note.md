@@ -69,14 +69,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   on the relation space, but has no idea where (T87). a = b is very important, just not to the embedded read. The read
   is all about its capacity; its median is for K: it splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
-  "with a median, K follows", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye distortion
-  factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down" taken out
-  by T37 and T55), the write has gaps (Claude's joining of T35's condition to T37's words), and maybe the write will
-  write nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the toolbar, at about
-  30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space and that toolbar
-  implementation, T53); this demo could be used to derive K (reading: the 30 is of the toolbar T53 speaks of, not of
-  `fisheye-dial.html`, where at S = 896, w = 44 the page's K = 30 leaves about 226 pixels of gaps, by
-  `runs/fdk/check.py`; F4's first-order formula gives 340, too high at small K) (T41; reading: `fisheye-dial.html`, its
+  "with a median, K follows", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
+  distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking
+  down" taken out by T37 and T55), the write has gaps (Claude's joining of T35's condition to T37's words), and maybe
+  the write will write nonsense (T37); the toolbar works fine with distortions, it is just not uniform (T55). On the
+  toolbar, at about 30 buttons the fisheye distortion is not noticeable (T36; an observation of that relation space
+  and that toolbar implementation, T53; reading: the 30 is of the toolbar T53 speaks of, not of `fisheye-dial.html`,
+  where at S = 896, w = 44 the page's K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; F4's first-order
+  formula gives 340, too high at small K); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its
   toolbar). Which way of laying cells the write takes is the dials question (T65's word; reading: one dial or both),
   unique to each relation space and embedded read (T42, T65). How distortion affects the embedded read and write is
   unique to each (T66).
@@ -89,12 +89,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   can be moved relative to the other (T80). The paint changes when the buttons are moved (T44; reading: the paint a box
   holds changes when the boxes are re-laid, T81). Each part of the continuous paint is given a button, but not
   literally, because K is discrete (T46).
-- **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn; it can be stated without an angle, as the
-  one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s; the doubling a ratio
-  composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a sign so that s runs
-  over the whole line: more than D1, which T48 does not give; F7.) The relation space's own, needing no premise, is the
-  pair, the ends and the exchange (T48, T58, the wording Tom said yes to; taken from the archived *Reads and Writes*,
-  "What it rests on"; the note's F7 gives the classical uniqueness).
+- **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn (reading: at thumb 1, F1); it can be
+  stated without an angle, as the one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s
+  → 1/s; the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken
+  with a sign so that s runs over the whole line: more than D1, which T48 does not give; F7.) The relation space's own,
+  needing no premise, is the pair, the ends and the exchange (T48, T58, the wording Tom said yes to; taken from the
+  archived *Reads and Writes*, "What it rests on"; the note's F7 gives the classical uniqueness).
 - **S12. Embedding.** Every discrete thing is embedded in a continuous environment, and must read that continuity in its
   own discrete terms (T49). The relation space's interaction with the larger environment is unique to each relation
   space (T62). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint (S10, F5),
@@ -121,21 +121,22 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling.
 
 - **F1. The Cauchy** (S11, D5, D6). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
-  turn of S11; uniform in s or in a would give another law. F3 rests on the same premise; the thumb-γ law below, and F2
-  with it, rest on D5 and D6, an even turn in s/γ. Then s = b/a has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy,
-  median s = 1, where a = b (classical). With the thumb γ (D5, the read is Cauchy, with D6, its median at the thumb) the
-  density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6, taken as given,
-  not derived here).  Swapping a and b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
+  turn of S11; uniform in a would give another law, and uniform in s on s ≥ 0 none, since it cannot be normalized. F3
+  rests on the same premise; the thumb-γ law below, and F2 with it, rest on D5 and D6, an even turn in s/γ. Then s = b/a
+  has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ (D5, the
+  read is Cauchy, with D6, its median at the thumb) the density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing
+  the thumb is choosing the median (D6, taken as given, not derived here).  Swapping a and b takes thumb γ to 1/γ; it
+  fixes the median only at γ = 1.
 - **F2. The places need the median** (S7, S8, D8, F1). K is given (a premise) and the median places it (S7, S8). K
-  places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen.
-  This is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K the median
-  falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about
-  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
-  stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is;
-  in a band of fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)],
-  which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put
-  more places. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the
-  horizon; its width over s is least at the median, π/K.
+  places holding equal shares (a premise; F3 shows the stage's places are such) have edges γ·tan(πj/2K), j = 1 … K − 1:
+  they can be placed only once the median is chosen. This is K split at its median (reading, S7, D8): K/2 lie on each
+  side of the median for even K; for odd K the median falls inside the middle place, (K − 1)/2 lying wholly on each
+  side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ
+  shrinks. About the median, where s/γ stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to
+  the median, is the same whatever γ is; in a band of fixed half-width d about the median (d < γ) it is about
+  K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for
+  d = 0.5), so there a smaller median does put more places. With the thumb at 1 a place at s is about (π/2K)(1 + s²)
+  wide: narrowest at s = 0, widest toward the horizon; its width over s is least at the median, π/K.
 - **F3. The stage is the Cauchy** (D10, F1, F2; S11 through F1). φ = 2θ − π/2 takes the quarter turn evenly onto the
   half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically).
   So, with the thumb at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is s = 1 in the
@@ -152,9 +153,9 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   half-length from the focus each way) the total space between the buttons is G ≈ π²S³/(12w²K²), so K ≈
   (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells have gaps: places even
   in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S = 896, w = 44, the page's
-  K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: over G = 40 to 1 (K = 87 to 536) the
-  formula runs above the page by more as K grows, about 3% at G = 1; at small K it is far above it (S8: 340 against
-  226 at K = 30). Its own error, from keeping only the first term (in x, and so in 1/K, as `runs/fdk/check.py` expands
+  K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: at these three the formula runs above
+  the page by 0.5%, 2.2% and 3.1%; at small K it is far above it (S8: 340 against 226 at K = 30), so the excess is not
+  steady in K. Its own error, from keeping only the first term (in x, and so in 1/K, as `runs/fdk/check.py` expands
   it), falls as K grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's counting of whole
   and part buttons at the bar's ends. Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10). Each read lays the K boxes afresh about its focus F (T81); what follows is one read's
@@ -210,11 +211,14 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   the stage's; whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read
   meets it, or whether the two disagree.
 - What a member is (S15, T68): the note does not define it.
+- Where the read itself can have gaps (S8): the stage's places are of equal share and touch end to end (F3, F4), so gaps
+  come only from flat buttons laid on them.
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
-- Gravity (T16, "gravity can say how compared to b with out division"), left open: how a relation space interacts with
-  the larger environment, which is unique to each relation space (T62). A reading of T16, also open: a = b found by
-  order alone, with no division; s = b/a itself is a quotient, only how the law is written.
+- Gravity (T16, "gravity can say how […] compared to b with out division", cut where T16 names what §5's head
+  withdraws), left open: how a relation space interacts with the larger environment, which is unique to each relation
+  space (T62). A reading of T16, also open: a = b found by order alone, with no division; s = b/a itself is a quotient,
+  only how the law is written.
 - How S11's weight, which needs the signed slope over the whole line, stands to D1's quarter turn, a, b ≥ 0; T48 does
   not give the signed slope.
 - What D4's "the scale" (T38) names, now that a and b carry no scale (D2).
