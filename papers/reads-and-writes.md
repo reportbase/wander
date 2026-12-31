@@ -65,10 +65,10 @@ from outside; not known to the embedded read, from Tom's words that it has no id
 own ends, the two extremes of the ratio, are swapped by the exchange that turns the ratio over (the pair, the ends and
 the exchange, §6), and the one way the exchange leaves fixed, where a = b, is the middle between them (in s, §3, s = 1).
 In what sense it is the middle is Claude's mathematics (reading: beyond what Tom approved, "at a = b"): it is a median
-of every weight the exchange leaves unchanged, and the median if the weight has mass in every neighbourhood of a = b or
-at a = b itself; a median of the range itself, with no weight, is not defined in s. Whether the relation space has a
-size in the sense a median needs, and who knows its start, end and size if not the embedded read, are open (§8). [D14,
-S11, §4]
+of every weight the exchange leaves unchanged, and the median if the weight has mass in every neighbourhood of a = b,
+which mass at a = b itself gives; mass at the ends is swapped by the exchange and leaves this as it is; a median of the
+range itself, with no weight, is not defined in s. Whether the relation space has a size in the sense a median needs,
+and who knows its start, end and size if not the embedded read, are open (§8). [D14, S11, §4]
 
 **The mean.** The mean can be known only if one knows the history, which is different from knowing the start, end and
 size. It has an additional constraint: over what period it is calculated. The mean is not operational but retrospective:
@@ -100,13 +100,14 @@ thing. [S13, D13]
 
 ## 3. The read laid out: the Cauchy
 
-What follows in this section is mathematics from §1 and §2 [F1–F3; F4 and F5 where the text points to this paper's §4
-and §5]; in §4–§6 a paragraph cites an F for any part of it that is derived, and the rest of it is definitions and
-statements drawn from Tom's words and reports of the page's code (some, like §5's stage and play, stated and not
-derived). The mathematics is Claude's derivation, with the classical piece named where there is one. The law is
-classical; the ergodicity behind the weight is classical, and the uniqueness from it a standard step taken here (§6
-[F7]); the stage's tangent identity is exact and also checked numerically, the page's run of boxes where §5 reports it,
-and the gaps by `runs/fdk/check.py` [F3, F4, F5].
+What follows in this section is mathematics from §1 and §2, with Claude's two premises marked where they enter (an even
+turn in s/γ; the stage linear in θ) [F1–F3; F4 and F5 where the text points to this paper's §4 and §5]; in §4–§6 a
+paragraph cites an F for any part of it that is derived, and the rest of it is definitions and statements drawn from
+Tom's words and reports of the page's code (some, like §5's stage and play, stated and not derived). The mathematics is
+Claude's derivation, with the classical piece named where there is one. The law is classical; the ergodicity behind the
+weight is classical, and the uniqueness from it a standard step taken here (§6 [F7]); the stage's tangent identity is
+exact and also checked numerically, the page's run of boxes where §5 reports it, and the gaps by `runs/fdk/check.py`
+[F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
@@ -124,8 +125,8 @@ coordinate, x about the focus, home taken as the focus, the density has no γ in
 given from D6; that the law's median is at s = γ follows under the premise). The stage below rests on the even turn
 (reading: at thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it cannot be
 normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the law's median only at γ = 1, where it falls on the
-relation space's. Here s and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D5,
-D6, S6, D14]
+relation space's. Here s and γ are the paper's coordinates on the relation space (reading: not anything the read knows).
+[F1, D5, D6, S6, D14]
 
 **The places.** Given K and the reader's median, K places holding equal shares (a premise; the stage below lays such
 places) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the reader's median is chosen. This is K
@@ -317,6 +318,8 @@ concerned how to lay its K) [§4, D6].
   the middle.
 - The density's maximum at home holds in the read's own coordinate, x about the focus; in s the law is largest at s = 0,
   the seam, and at the focus, s = 1, is half that; how this stands to where home is.
+- Claude's premises in §3: the even turn in s/γ, on which the thumb-γ law and the laying of places rest; the stage
+  linear in θ. Neither is in Tom's words.
 - How the law's median stands to the relation space's, beyond falling at one point.
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;

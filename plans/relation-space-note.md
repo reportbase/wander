@@ -33,9 +33,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   §4), created by the choice of a thumb; the thumb and the median are the same idea (T32; reading: T32's median taken as
   the reader's, which T99 leaves open, §4); the write sets it (T39). (Reading: so the thing need not know where it is in
   the relation space (T59) to place it; it knows where it stands, T89. Notation: γ, the way (1, γ), where this median
-  would fall in the note's coordinates, a description from outside, T101's approved reading. The embedded read has no
+  would fall in the note's coordinates, a description from outside, T101's approved reading.) The embedded read has no
   idea about the relation space, only its own K and how it laid it over the Cauchy density; it adds no questions about
-  the relation space and is only concerned how to lay its K (T105). Reading, from T105: the read has no γ in its own
+  the relation space and is only concerned how to lay its K (T105). (Reading, from T105: the read has no γ in its own
   terms; in the read's own coordinate, the stage's x about the focus (F3; reading: home taken as the focus), the density
   (K/π)/(1 + x²) has no γ in it, so what γ is to the read is open, §4 (Claude's reading, asked of Tom: the scale between
   the read's places and the paint, on the toolbar P). Its median is the middle of its places counted 1 to K, T103 with
@@ -63,10 +63,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   "at a = b": a median can be defined only about what has a known start, end and size; the relation space's ends are s =
   0 and s = ∞ (S11's "the ends"), which the exchange s → 1/s swaps, and its one fixed point, s = 1, where a = b, is the
   middle between them in this sense: it is a median of every weight the exchange leaves unchanged, whatever that weight
-  (the median, if the weight has mass in every neighbourhood of s = 1, or at s = 1 itself; Claude's mathematics) (S11:
-  the pair, the ends and the exchange need no premise); a median of the range itself, with no weight, is not defined in
-  s; in s the range has no finite size, so in what sense it has the size T100 asks is open, §4; known from outside, not
-  to the embedded read, T87, T89; who knows it is open, §4.)
+  (the median, if the weight has mass in every neighbourhood of s = 1, which mass at s = 1 itself gives; mass at the
+  ends s = 0 and ∞ is swapped by the exchange and leaves this as it is; Claude's mathematics) (S11: the pair, the ends
+  and the exchange need no premise); a median of the range itself, with no weight, is not defined in s; in s the range
+  has no finite size, so in what sense it has the size T100 asks is open, §4; known from outside, not to the embedded
+  read, T87, T89; who knows it is open, §4.)
 
 ## 2. What holds
 
@@ -83,13 +84,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   user: it has no idea what a and b are, and knows only where it is standing (T89). (Reading: what the embedded read has
   is its capacity, K, split at its median (T93); it knows where it stands (T89), not where that is in the relation space
   (T59, T87).)
-- **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
-  somehow (T32; reading: of the reader's median, which T99 leaves open, §4). Half the read's capacity lies before it and
-  half after (T52). Tom does not think a = b is preferred: the embedded reader has no idea where it is located in the
-  relation space (T59, T87). The write sets the median, and so defines the near field and the far field for the read
-  (T39). The embedded read has no idea where a = b is: it sits on the relation space, but has no idea where (T87). a = b
-  is very important, just not to the embedded read (T93). The read is all about its capacity; its median is for K: it
-  splits K (T93).
+- **S7. The median.** Tom does not think the median is forced; it is needed for K (how this stands to T93's "median
+  splits K", which T98 puts in place of T33's "K follows from the median", is open, §4), and a median is absolutely
+  required somehow (T32; reading: of the reader's median, which T99 leaves open, §4). Half the read's capacity lies
+  before it and half after (T52). Tom does not think a = b is preferred: the embedded reader has no idea where it is
+  located in the relation space (T59, T87). The write sets the median, and so defines the near field and the far field
+  for the read (T39). The embedded read has no idea where a = b is: it sits on the relation space, but has no idea where
+  (T87). a = b is very important, just not to the embedded read (T93). The read is all about its capacity; its median is
+  for K: it splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity.) Its median splits it (T93, replacing T33's
   "with a median, k follows naturally", T98). (How this stands to F4's K from the error dial is open, §4.) The fisheye
   distortion factors in somehow (T34). Where K is not laid seamlessly over the read's horizon (T35, its "breaking down"
@@ -133,15 +135,16 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   impactful (T51). A discrete thing can optimize its discrete read capacity by laying more of it in the near field and
   less in the far field. This is a dynamic choice, based on factors known only to the discrete thing (T51). The discrete
   read capacity is split at the median, half before and half after; T52 says a smaller median gives more of the read
-  capacity to the near field and serves as a zoom. The embedded reader chooses a median that reflects its situation: a
-  small median focuses its discrete capacity on things close to it, a large median on things far from it (T90). The K
-  capacity sits on top of the Cauchy density; at home, where the read is embedded (reading: T104's "we're" as "where"),
-  the density is at its maximum (reading: in the read's own coordinate, the stage's tangent x about the focus, F3, where
-  it is (K/π)/(1 + x²); in the note's s, F1's law is largest at s = 0, the seam; home taken as the focus), so putting
-  most of the K capacity near where the embedded read is located is zooming the near field (T104). (Reading: the
-  embedded reader chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places
-  each side of the median for even K, the stage's split being open, §4; in a band of fixed size about the median a
-  smaller median puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
+  capacity to the near field and serves as a zoom (T77 moved T52's zoom to §4; T90 and T104 bring it back, and this is
+  said under them). The embedded reader chooses a median that reflects its situation: a small median focuses its
+  discrete capacity on things close to it, a large median on things far from it (T90). The K capacity sits on top of the
+  Cauchy density; at home, where the read is embedded (reading: T104's "we're" as "where"), the density is at its
+  maximum (reading: in the read's own coordinate, the stage's tangent x about the focus, F3, where it is (K/π)/(1 + x²);
+  in the note's s, F1's law is largest at s = 0, the seam; home taken as the focus), so putting most of the K capacity
+  near where the embedded read is located is zooming the near field (T104). (Reading: the embedded reader chooses the
+  median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each side of the median for
+  even K, the stage's split being open, §4; in a band of fixed size about the median a smaller median puts more places,
+  in a band in proportion to it the same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
@@ -156,7 +159,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 
 ## 3. What follows
 
-Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling.
+Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling. Where an F adds a
+premise of Claude's (F1's even turn in s/γ, F3's stage linear in θ) it says so, and what rests on it is conditional on
+it (open, §4); F4's and F5's comparisons with the page are checks against its code, not derivations.
 
 - **F1. The Cauchy** (S11, D5, D6). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
   turn of S11; uniform in a would give another law, and uniform in s on s ≥ 0 none, since it cannot be normalized. F3
@@ -317,6 +322,8 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   on the paint about home, not which place is the middle.
 - T104's maximum at home holds in the read's own coordinate, x about the focus (F3); in s, F1's law is largest at s = 0,
   the seam, and at the focus, s = 1, is half that; how this stands to where home is (undefined, above).
+- Claude's premises in §3: F1's even turn in s/γ, on which the thumb-γ law, F2 and F3's match to F2 rest; F3's stage
+  linear in θ. Neither is in Tom's words.
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
   sense.
 - Whether the relation space has a size in T100's sense: in s its range, 0 to ∞, has no finite size; D14 takes s = 1
