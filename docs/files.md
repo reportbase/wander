@@ -2,6 +2,13 @@
 
 *`plans/relation-space-working.md` (30 Dec 2026).* The working behind the note, as it stood before the clean rewrite, Claude's errors kept and marked. The record, not in force.
 
+*`big-table.html`, the big table (31 Dec 2026; Tom: "the entire point is to use cauchy."; asked whether to build the page of the 10,000 balls with the Cauchy look alone: "yes").* VPT run 2 (below) played live,
+its table and its look written again in JavaScript: 10,000 discs of width 1 on a table 198 across, event by event, and a look laid as the toolbars are, place k at P·tan(kπ/K) from the focus, across and down
+alike, run on by itself by the same laws. Blue where the look has a ball to within half a ball, orange where not; the lines are the places' edges where two stand 4 px apart or more. Beside it twenty across about
+the focus, rings the balls and discs the look's; under that the share of the ten-wide square each look still has. `?k=` is K in doublings (5 to 22), `?thumb=` the thumb in half doublings (−2 to 12, 4 is four balls),
+`?go=0`, `?again=0`, `?seed=`; `window.__bigTable`. Checked once in a browser, eight looks each: time to half 4.63, 6.55 and 3.75 at K = 2¹² and 2¹⁶ with thumb 4 and 2¹² with thumb ½, against run 2's 4.74,
+6.52 and 3.74; the energy kept, no two balls nearer than touching. A step takes about 0.6 ms and a drawing 4. Never evidence.
+
 *`plans/vpt-plan.md`, run 2, `runs/vpt/toolbar.cpp`, `read2.py`, `out2.txt` (31 Dec 2026, Tom, offered the table with a Cauchy look: "see the games toolbar for how to do it.").* The look
 laid as the toolbar, K places by tangents over the whole table with a thumb, against run 1's cut view and an even ruler of the same K. From K = 2¹² the
 toolbar stays right about the middle longer than a cut view 20 across, 1.5 times as long at 2²⁰ as even an exact one; at 2⁸ it is 9% behind, a recorded miss, which kills
