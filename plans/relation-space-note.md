@@ -37,7 +37,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **D10. The stage.** What the toolbar lays out (T43; reading: T43 says of the demo, "what you have created is the
   stage"). (Reading, from `fisheye-dial.html` and draw's toolbars: K places, place k at the turn kπ/K from the focus,
   laid on a line by its tangent.)
-- **D11. The play.** Defined only by its use: any play can be rotated through the stage (T43, S9).
+- **D11. The play.** Continuous, which just means its start and end are unknowable; any play can be rotated through the
+  stage (T43, S9).
 - **D12. The buttons.** The K buttons (T44, T47). (Reading: the stage's K places as drawn on the toolbar.)
 - **D13. The proportional near field.** The immediate environment of a discrete thing, where its read capacity must be
   focused, because it has the most impact (T50).
@@ -51,8 +52,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S4.** Removed (T74, T75).
 - **S5. Counting and reading.** The unembedded counts; the read is always embedded (T70).
 - **S6. Embedded.** Embedded, one stands on a particular a/b with no idea which a or which b (T23). The read is Cauchy
-  and is always embedded (T70). a = b is of no concern to the embedded read: it has no idea what a and b are, and knows
-  only where it is standing (T89).
+  and is always embedded (T70). a = b is of no concern to the embedded reader: it has no idea what a and b are, and
+  knows only where it is standing (T89).
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T52). Tom does not think a = b is preferred:
   the embedded reader has no idea where it is located in the relation space (T59, T23). The write sets the median, and
@@ -88,13 +89,14 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S13. Choosing the median.** How the median is chosen is unknown (T50). A discrete thing is embedded in an
   environment that extends unknowably far away from it, and has only a discrete capacity to read it (T50, S12). Its
   immediate environment has the most impact, so its read capacity must be focused there: the proportional near field
-  (T50). The far field becomes logarithmically less impactful. A discrete thing can optimize its discrete read capacity
-  by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors known
-  only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after; T52
-  says a smaller median gives more of the read capacity to the near field and serves as a zoom; The embedded reader
+  (T50). The far field becomes logarithmically less impactful (T51). A discrete thing can optimize its discrete read
+  capacity by laying more of it in the near field and less in the far field. This is a dynamic choice, based on factors
+  known only to the discrete thing (T51). The discrete read capacity is split at the median, half before and half after;
+  T52 says a smaller median gives more of the read capacity to the near field and serves as a zoom. The embedded reader
   chooses a median that reflects its situation: a small median focuses its discrete capacity on things close to it, a
-  large median on things far from it (T90). (Note: F2 gives K/2 places each side of the median for even K; how F2's
-  coordinates stand to "close" is open, §4.)
+  large median on things far from it (T90). (Reading: the embedded reader chooses the median and sets it by its write,
+  T39, T70, T90.) (Note: F2 gives K/2 places each side of the median for even K; how F2's coordinates stand to "close"
+  is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68;
   from the archived *Reads and Writes* §2, "K is a read's, and not three members' at once",
@@ -147,14 +149,14 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   m = k + K·round((F − k)/K), the one of k, k ± K, k ± 2K … within K/2 of F (a tie, for even K, taken to the side ahead
   of F); over successive reads, as F moves past k ± K/2, m steps by K and button k takes a new stretch: the buttons are
   reused, and the paint each holds changes. At any F the K buttons hold K stretches, one run of the line about F; if
-  successive reads' F go along the line, each at most K from the last, every point of it is held in turn, by at most one
-  button at a time: so, looping, the K buttons capture the whole paint; but a button holds a stretch, not a part,
-  because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked in a browser:
-  turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places new paint; the
-  page keeps a box on its stretch from one turn to the next until the seam, which is that labelling, and draws the boxes
-  on the whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit f − round(f) off the
-  read's. (Reading: between two reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit
-  anywhere against the paint: the two freedoms of S10.)
+  successive reads' F go along the line without bound both ways, each at most K from the last, every point of it is held
+  in turn, by at most one button at a time: so, looping, the K buttons capture the whole paint; but a button holds a
+  stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws this (31 Dec 2026), checked
+  in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K buttons gives the same places
+  new paint; the page keeps a box on its stretch from one turn to the next until the seam, which is that labelling, and
+  draws the boxes on the whole-number grid, button k at the turn (k − f)π/K, so that between whole f its boxes sit f −
+  round(f) off the read's. (Reading: between two reads the paint can change, p(u, t), and the next F can be anywhere, so
+  a box can sit anywhere against the paint: the two freedoms of S10.)
 - **F6. The seam** (S9, F5). With the line wrapped onto the circle as in F5, on the page's labelling the stretch a
   button holds changes only at F ± K/2 buttons, the horizon, a quarter turn (π/2) from the focus: there a button leaves
   at one end and comes in at the other with the stretch K along. The circle has no end of its own, so the seam is the
@@ -395,3 +397,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
   discrete capacity on things that are close to him, and a large medium focusing its discrete capacity on things that
   are far away from him." ("medium" read as median, T58.) Then, of S13 and §4 as Claude offered them: "yes".
 - **T91.** "it's an open question how this geometry would be reflected in physical systems"
+- **T92.** "yes" (Asked, after the twenty-eighth cold read, 9 of 10, whether to add to S13 the reading that the embedded
+  reader chooses the median and sets it by its write, rather than leave it open in §4, and to fix S6, D11, F5 and S13 as
+  Claude proposed.)
