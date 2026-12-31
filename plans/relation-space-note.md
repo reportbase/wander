@@ -131,19 +131,23 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   below", T113); the K slots must be laid in such a way that distortion is below the tolerance (T113; reading: the
   tolerance as the error dial; F4's gap is that of the toolbar's flat buttons, while the read's own places touch end to
   end, F4, so what distortion T113 means for the read is open, §4; T115: "that is the continuous k slots", reading:
-  "that" taken as the toolbar; T116: the K slots are both discrete and continuous; with T117 the read's places are the
-  toolbar's slots, so whether those places have F4's gaps, or touch end to end, is open, §4). Where K is not laid
-  seamlessly over the read's horizon (T35, its "breaking down" taken out by T37 and T55), the write has gaps (Claude's
-  joining of T35's condition to T37's words), and maybe the write will write nonsense (T37); the toolbar works fine with
-  distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion is not
-  noticeable (T36; an observation of that relation space and that toolbar implementation, T53; reading: the 30 is of the
-  toolbar T53 speaks of, not of `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar on its 1100-pixel test
-  window; S depends on the window) the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`'s
-  `page()` evaluated at K = 30 (the script does not print it); F4's first-order formula gives 339.5, too high at small
-  K); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar). Which way of laying cells to
-  take is the dials question (T65's word; reading: the write takes it, from Claude's question in T65; one dial or both,
-  from `fisheye-dial.html`'s two dials), unique to each relation space and embedded read (T65; T42 for the ways of
-  laying cells). How distortion affects the embedded read and write is unique to each (T66).
+  "that" taken as the toolbar, the side home to horizon being the other reading, §4; T116: the K slots are both discrete
+  and continuous; with T117 the read's places are the toolbar's slots, so whether those places have F4's gaps, or touch
+  end to end, is open, §4). Distortion means the discrete and continuous have a gap (T122); a gap means that the
+  discrete is not continuously drawn (T123); a K is selected so that the total gap between the flat buttons and the
+  curve stays below the tolerance (T123, "yes" to Claude's question in those words; reading: F4's G is that gap). Where
+  K is not laid seamlessly over the read's horizon (T35, its "breaking down" taken out by T37 and T55), the write has
+  gaps (Claude's joining of T35's condition to T37's words), and maybe the write will write nonsense (T37); the toolbar
+  works fine with distortions, it is just not uniform (T55). On the toolbar, at about 30 buttons the fisheye distortion
+  is not noticeable (T36; an observation of that relation space and that toolbar implementation, T53; reading: the 30 is
+  of the toolbar T53 speaks of, not of `fisheye-dial.html`, where at S = 896, w = 44 (the page's bar on its 1100-pixel
+  test window; S depends on the window) the page's layout at K = 30 leaves about 226 pixels of gaps, by
+  `runs/fdk/check.py`'s `page()` evaluated at K = 30 (the script does not print it); F4's first-order formula gives
+  339.5, too high at small K); this demo could be used to derive K (T41; reading: `fisheye-dial.html`, its toolbar).
+  Which way of laying cells to take is the dials question (T65's word; reading: the write takes it, from Claude's
+  question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to each relation space and embedded
+  read (T65; T42 for the ways of laying cells). How distortion affects the embedded read and write is unique to each
+  (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -443,8 +447,14 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   answered whether the wrap is the relation space's; T120 answered the wrap question with neither yes nor no). On
   `fisheye-dial.html` the bar's focus is fixed at its middle and the press can be anywhere, so home is not the toolbar's
   focus there (reading); how the read's one line from home stands to the bar laid about its focus is open. Open also:
-  whether the K slots are continuous or seem so (S10); and what distortion T113's tolerance bounds, F4's gaps or the
-  read's places, which on F2's line from home touch end to end, their swelling, 1 + (r/m)², not changing with K.
+  whether the K slots are continuous or seem so (S10). What distortion T113's tolerance bounds is answered by T122 and
+  T123: the gap between the discrete and the continuous, F4's gap between the flat buttons and the curve (S8); the
+  read's places, which on F2's line from home touch end to end, have none (reading), and their swelling, 1 + (r/m)², is
+  not a gap. Tensions not settled: F6 puts the wrap at the toolbar's seam, a quarter turn from the focus, while this
+  item's reading puts it on the line from home, and home need not be the focus; T117 makes the read's places the
+  toolbar's slots while T120 gives the reader no ideas about the array of buttons (reading: it lays the slots without
+  knowing the array); T120's "all it has to do is lay down k slots" beside T111's picked point and T90's chosen median,
+  asked of Tom; and if T119's "no" denied the wrap, it would stand against T121.
 - What the read counts past the median, where T107 switches denominator and numerator, given that it has no idea what a
   and b are (S6).
 - In what sense F1's and F2's medians, of laws over s ≥ 0, a range of no finite size, are medians in S16's (T100's)
@@ -746,3 +756,7 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T121.** "the wrap around is the gift of geometry, if it did not wrap, the discrete and the continuous would never be
   bridged.  the discreet not interface with the continuous." (To Claude's question: do the array of buttons and its
   wrap-around belong to the relation space's side, not to the reader?)
+- **T122.** "distortion means the discreet and continuous have a gap." (To Claude's question: is the distortion that
+  must stay below the tolerance the gaps between the buttons, or the swelling of the read's own slots away from home?)
+- **T123.** "yes.   a gap means that the discrete is not continuously drawn." (To Claude's question: is that right, a K
+  is selected so that the total gap between the flat buttons and the curve stays below the tolerance?)
