@@ -109,18 +109,19 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 
 Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling.
 
-- **F1. The Cauchy** (S11, D6). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even turn of
-  S11; uniform in s or in a would give another law. F2 and F3 rest on the same premise. Then s = b/a has density 2/(π(1
-  + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ the density is 2γ/(π(γ² +
-  s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6).  Swapping a and b takes thumb γ to
-  1/γ; it fixes the median only at γ = 1.
+- **F1. The Cauchy** (S11, D5, D6). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
+  turn of S11; uniform in s or in a would give another law. F2 and F3 rest on the same premise. Then s = b/a has density
+  2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ (D5, the read is
+  Cauchy, with D6, its median at the thumb) the density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the
+  thumb is choosing the median (D6).  Swapping a and b takes thumb γ to 1/γ; it fixes the median only at γ = 1.
 - **F2. The places need the median** (S7, F1). K is given and the median places it; that K follows from the median (S8)
   is not derived here. K places holding equal shares have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only
   once the median is chosen. This is K split at its median (T93): K/2 lie on each side of the median for even K; for odd
   K the median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie
   K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
-  stands for s, the count within a given turn is the same whatever γ is. With the thumb at 1 a place at s is about
-  (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at the median, π/K.
+  stands for s, the count between s/γ = 1/c and s/γ = c is the same whatever γ is. With the thumb at 1 a place at s is
+  about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward the horizon; its width over s is least at the median,
+  π/K.
 - **F3. The stage is the Cauchy** (D10, F1). φ = 2θ − π/2 takes the quarter turn evenly onto the half turn, and the
   slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ); checked numerically). So, with the thumb
   at 1, the stage's places hold equal shares of F2's law and its focus tan φ = 0 is s = 1 in the relation space's
@@ -129,14 +130,15 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   buttons are F2's places, and for even K they stand half a place off them, the median inside the focus button and not
   on an edge; with the thumb γ, s/γ stands for s. Per unit of the tangent x (per pixel, divide by P) there are (K/π)/(1
   + x²) places: the Cauchy density, K times.
-- **F4. The toolbar's gaps** (S8, D9, D10). Buttons of one flat width w touch at the focus, P = w/tan(π/K). The place at
-  x spans about w(1 + x²), so its gap is about w·x²; over a bar of length S the total space between the buttons is G ≈
-  π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K ≈ π·√(n³/(12g)). Only equal flat cells
-  have gaps: places even in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S =
-  896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: the formula runs
-  above the page as K grows, by about 3% at G = 1. Its own error, from keeping only the first term in x, falls as K
-  grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's counting of whole and part buttons
-  at the bar's ends. Exact mathematics on a made-up layout, never evidence about the world.
+- **F4. The toolbar's gaps** (S8, D9, D10). Buttons of one flat width w meet about the focus, the focus button centred
+  on it, P = w/tan(π/K). The place at x spans about w(1 + x²), so its gap is about w·x²; over a bar of length S the
+  total space between the buttons is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in buttons, n = S/w and g = G/w, K ≈
+  π·√(n³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal share, touch end to end. Checked by
+  `runs/fdk/check.py` (FDK): at S = 896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula
+  87.4, 174.8, 552.8: the formula runs above the page as K grows, by about 3% at G = 1. Its own error, from keeping only
+  the first term in x, falls as K grows (against FDK's continuous form, 84, 173, 550); most of the 3% is the page's
+  counting of whole and part buttons at the bar's ends. Exact mathematics on a made-up layout, never evidence about the
+  world.
 - **F5. The interlock** (S10). Each read lays the K boxes afresh about its focus F (T81); what follows is one read's
   laying, and which box is which from one read to the next is a labelling, kept below and on the page. The paint is a
   function p(u, t) of u, a position along a line with no end (the unwrapped turn, not the toolbar's tangent line of F3
@@ -165,14 +167,15 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   (T43), not derived here.
 - **F7. The weight's uniqueness** (S11). On the signed turn, the doubling is θ → 2θ, taken a half turn round; the
   doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0 alone. Among weights
-  with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019, Lemma
-  6, state it for the handover s → ½(s − 1/s), which is the doubling a quarter turn on, since tan(2θ − π/2) = ½(s −
-  1/s), F3; with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2, so the handover and the doubling D are conjugate by a rotation,
-  which takes weights with a density to weights with a density and keeps the even turn, so uniqueness for one is
-  uniqueness for the other), so with the exchange as well it is the one weight S11 names. Whether a weight with no
-  density is unchanged by both is not settled here; the archived paper says "the one smooth rational weight". The
-  archived paper says "needing no premise about a weight" and "the weight is laid on them"; S11 keeps Tom's approved
-  wording.
+  with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019, arXiv
+  1908.04006: their Lemma 6 states the doubling ergodic for the even turn, and their Proposition 5 carries it to the
+  handover s → ½(s − 1/s), Newton's method on s² + 1; uniqueness among weights with a density follows from ergodicity, a
+  standard step taken here; the handover is the doubling a quarter turn on, since tan(2θ − π/2) = ½(s − 1/s), F3; with
+  h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2, so the handover and the doubling D are conjugate by a rotation, which takes
+  weights with a density to weights with a density and keeps the even turn, so uniqueness for one is uniqueness for the
+  other), so with the exchange as well it is the one weight S11 names. Whether a weight with no density is unchanged by
+  both is not settled here; the archived paper says "the one smooth rational weight". The archived paper says "needing
+  no premise about a weight" and "the weight is laid on them"; S11 keeps Tom's approved wording.
 
 ## 4. Open
 
@@ -411,3 +414,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
   F3 and cite T32 in D9, as Claude proposed.)
 - **T95.** "yes" (Asked, after the thirty-first cold read, 9 of 10, whether to mark D4's "the scale" open in §4, cite F2
   in §4, cite T37 and T55 beside T35 in S8 and cite S11 and D6 in F1, as Claude proposed.)
+- **T96.** "ok, I think we have fixed the foundation." (Asked, after the thirty-second cold read, 9 of 10, whether to
+  make four fixes: F7's citation, checked by Claude on arXiv, F1's premise for the thumb γ, F4's "touch at the focus"
+  and F2's range.)
