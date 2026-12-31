@@ -66,17 +66,24 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   button's paint should travel with the button, Tom said yes (T45). (Reading, F6: the paint is fixed along the line, and
   each button holds its stretch until it comes round.) The paint changes when the buttons are moved (T44). Each part of
   the continuous paint is given a button, but not literally, because K is discrete (T46).
+- **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn. It can be stated without an angle, as the
+  one smooth weight that the exchange of a and b (s → 1/s) and the doubling, a ratio composed with itself (s ⊕ s = 2s/(1
+  − s²)), leave unchanged. Each such statement moves the premise and none removes it. What is the relation space's own,
+  needing no premise, is the pair, its two ends, the nexus where a = b, and the exchange; the weight is laid on them.
+  (T48: as the archived *Reads and Writes* had it, "What it rests on",
+  `papers/archive/rw-2026-12-30/reads-and-writes.md`; the uniqueness under the doubling is classical, Chin, Jung and
+  Markowsky 2019.)
 
 ## 3. What follows
 
 Each is Claude's derivation from §1 and §2, with the classical piece named; none adds a ruling.
 
-- **F1. The Cauchy** (S6, S7; an assumption, §4). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, and assume θ
-  uniform: no S says which measure, and uniform in s or in a would give another law. F3 and F4 rest on the same
-  assumption. Then s = b/a has density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical).
-  With the thumb γ the density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median
-  (D6). The median needs no division: s = 1 is where a = b, found by order. Swapping a and b takes thumb γ to 1/γ; it
-  fixes the median only at γ = 1.
+- **F1. The Cauchy** (S6, S7, S11). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the even
+  turn of S11; uniform in s or in a would give another law. F3 and F4 rest on the same premise. Then s = b/a has density
+  2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, median s = 1, where a = b (classical). With the thumb γ the density is
+  2γ/(π(γ² + s²)) and the median is s = γ, so choosing the thumb is choosing the median (D6). The median needs no
+  division: s = 1 is where a = b, found by order. Swapping a and b takes thumb γ to 1/γ; it fixes the median only at γ =
+  1.
 - **F2. The two reads from one fact** (S5). Two independent Gaussian amounts, centred at 0, with the same spread, A = B:
   their mean is 0, and their ratio is exactly Cauchy, unsigned median 1 (classical). With unequal spreads the ratio is
   Cauchy with scale B/A; that B/A is the amounts', never the pair's, which carries no scale (D2). The points (A cos θ, B
@@ -111,10 +118,9 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 
 ## 4. Open
 
-- Whether the Cauchy mechanism (T21) is an even turn: F1, F3 and F4 assume the turn uniform; uniform in the slope or in
-  a would give another law.
-- What the read, the write, capacity, the Cauchy mechanism, anchored, home and the horizon are beyond what §1 and §2 say
-  (T18).
+
+- What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
+  and §2 say (T18).
 - What the error dial measures now that the write has gaps rather than breaking down (T33, T37): whether it is how much
   paint one button may hold (F6), and in which measure (F3: width in the line, or width over s).
 - What T36's "about 30 buttons" counts: draw's toolbar code calls the buttons in view K and all of them n; the note's K
@@ -234,3 +240,5 @@ by T25); T31 (R1982 archived). T1 to T4 are from before the note was begun.
   continuously to capture the complete system." (Answering Claude's question, after a cold read, whether T45 meant the
   paint fixed in place or fixed to each button.) Then, of item 9's sentence, Claude's reading, the page's reused buttons
   and the cold read's fixes, offered by Claude: "yes".
+- **T48.** "the archived paper discussed that" (asked whether the Cauchy mechanism means an even turn). Then, of S11 as
+  the archived paper had it, offered by Claude: "yes".
