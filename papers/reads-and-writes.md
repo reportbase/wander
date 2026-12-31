@@ -24,8 +24,8 @@ what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
 premise, the even turn (θ uniform, §3; reading: at thumb 1); with a thumb γ (§3's notation, the median's place in the
-paper's coordinates, not the read's) the law rests on the read being Cauchy with its median at the thumb (§3). [D5, S11,
-F1]
+paper's coordinates, not the read's) the law rests on the read being Cauchy with its median at the thumb together with a
+premise of Claude's, an even turn in s/γ (§3). [D5, S11, F1]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b is very important,
@@ -38,7 +38,7 @@ that is in the relation space.) [S6, S7]
 
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise), and the places can be laid only once the median is chosen, given K and places of equal share (§3)
-(Tom's later words replace the earlier "with a median, k follows naturally"). [D8, S8, S13, F2]
+(Tom's later words replace the earlier "with a median, k follows naturally"). [D8, S8, F2]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here) (for even K, whether
@@ -76,13 +76,13 @@ of boxes (K = 3 to 6) was checked numerically, and the gaps by `runs/fdk/check.p
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical). With the thumb γ (notation:
-the way (1, γ), in the paper's coordinates, not the read's), which rests on the read being Cauchy with its median at the
-thumb, not on the even turn alone (it is an even turn in s/γ, a premise, Claude's: a Cauchy with its median at γ does
-not alone fix it; the places below rest on it too), the density is 2γ/(π(γ² + s²)) and the median is s = γ, so choosing
-the thumb is choosing the median (taken as given, not derived here). The stage below rests on the even turn (reading: at
-thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0 gives none, since it cannot be normalized. Swapping
-a and b takes thumb γ to 1/γ, and fixes the median only at γ = 1. Here s and γ are the paper's coordinates on the
-relation space, not anything the read knows. [F1, D5, D6, S6]
+the way (1, γ), in the paper's coordinates, not the read's), which rests on a premise, Claude's, an even turn in s/γ,
+together with the read being Cauchy with its median at the thumb (those two alone do not fix it: a Cauchy centred off 0
+and cut to s ≥ 0 can also have its median at γ; the places below rest on the premise too), the density is 2γ/(π(γ² +
+s²)) and the median is s = γ, so choosing the thumb is choosing the median (taken as given, not derived here). The stage
+below rests on the even turn (reading: at thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0 gives
+none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the median only at γ = 1. Here s
+and γ are the paper's coordinates on the relation space, not anything the read knows. [F1, D5, D6, S6]
 
 **The places.** Given K and the median, K places holding equal shares (a premise; the stage below lays such places) have
 edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed only once the median is chosen. This is K split at its median
@@ -120,7 +120,8 @@ read; how distortion affects the embedded read and write is unique to each. The 
 on the toolbar, at about 30 buttons it is not noticeable (Tom, T36; an observation of that relation space and that
 toolbar, T53); the demo could be used to derive K (reading: `fisheye-dial.html`, its toolbar; reading: the 30 is of the
 toolbar Tom speaks of, not of that page, where at S = 896, w = 44 the page's layout at K = 30 leaves about 226 pixels of
-gaps, by `runs/fdk/check.py`; the first-order formula below gives 340, too high at small K). [D9, S8, F4]
+gaps, by `runs/fdk/check.py`; the first-order formula below gives 340, too high at small K, and at K = 30 outside the
+range where its series converges, K above about 32 here). [D9, S8, F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
@@ -246,5 +247,5 @@ Open, as the note lists them [§4]:
 No physics run, no demo beyond `fisheye-dial.html`, and nothing from the archived papers beyond what the note cites. A
 passage is added from the archive only when Tom asks, and only where the note allows it. Tom's "equal to each other by
 definition" and "of equal size by definition" are left out of the relation space's account (§1) pending Tom, Claude
-reading them as of the relations' size; the note's withdrawal does not cover them in words, and whether they stand is
-open (§8). [S1, §4]
+reading them as of the relations' size; the note's withdrawal (of the parts of Tom's earlier words that his later words
+say name nothing that exists) does not cover them in words, and whether they stand is open (§8). [S1, §4]

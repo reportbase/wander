@@ -30,7 +30,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   coordinates, not the read's.)
 - **D7. Near field and far field.** What the write defines by setting the median (T39). (Reading: the near field is a
   region of fixed size (T76) about the discrete thing, its immediate environment (T50), and the far field the rest;
-  where it sits is open, §4.)
+  where it sits in the note's coordinates is open, §4.)
 - **D8. K.** (Reading: the read's capacity, T52, T93.) Its median splits it (T93; it replaces T33's "with a median, k
   follows naturally", T98). (Reading: Tom's "k" is K, the count of the read's places.)
 - **D9. The error dial.** The write's second dial (T33; reading: the median the first, by T33's "other", a sentence of
@@ -80,8 +80,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   first-order formula gives 340, too high at small K); this demo could be used to derive K (T41; reading:
   `fisheye-dial.html`, its toolbar). Which way of laying cells to take is the dials question (T65's word; reading: the
   write takes it, from Claude's question in T65; one dial or both, from `fisheye-dial.html`'s two dials), unique to each
-  relation space and embedded read (T42, T65). How distortion affects the embedded read and write is unique to each
-  (T66).
+  relation space and embedded read (T65; T42 for the ways of laying cells). How distortion affects the embedded read and
+  write is unique to each (T66).
 - **S9. The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of
   any play. The play is continuous, which just means its start and end are unknowable (T43).
 - **S10. The interlock.** The buttons are discrete in count and continuous, because they loop around into a continuous
@@ -111,9 +111,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   median, half before and half after; T52 says a smaller median gives more of the read capacity to the near field and
   serves as a zoom. The embedded reader chooses a median that reflects its situation: a small median focuses its
   discrete capacity on things close to it, a large median on things far from it (T90). (Reading: the embedded reader
-  chooses the median and sets it by its write, T39, T70, T90.) (Note: F2 gives K/2 places each side of the median for
-  even K, the stage's split being open, §4; in a band of fixed size about the median a smaller median puts more places,
-  in a band in proportion to it the same, F2; which "close" is, is open, §4.)
+  chooses the median and sets it by its write, T39, T70, T90; approved, T92.) (Note: F2 gives K/2 places each side of
+  the median for even K, the stage's split being open, §4; in a band of fixed size about the median a smaller median
+  puts more places, in a band in proportion to it the same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
 - **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
   Claude's paraphrase of the archived paper, which T68 approves; it says "A read meets three members pair by pair" and
@@ -168,8 +168,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   Its own error against FDK's continuous form (K = 84, 173, 550 at these G; in G at K = 87, 171, 536 the formula is 9%,
   3% and 1.2% above it, the higher orders falling) then levels off: `runs/fdk/check.py`'s next term, −π²S/(3K²), is of
   the same order in 1/K as the first and smaller only by the fixed ratio 4w²/S², about 1% in G here, so the level it
-  settles to is set by n = S/w, not by K; most of the 3% is the page's counting of whole and part buttons at the bar's
-  ends. Exact mathematics on a made-up layout, never evidence about the world.
+  settles to is set by n = S/w, not by K. The series behind it, in the half-bar's x ≈ πS/(2wK), converges only for x <
+  1, here K above about 32, so at S8's K = 30 the first-order 340 is outside its range, not only high; most of the 3% is
+  the page's counting of whole and part buttons at the bar's ends. Exact mathematics on a made-up layout, never evidence
+  about the world.
 - **F5. The interlock** (S10, D10, F3; the seam as F6 names it). Each read lays the K boxes afresh about its focus F
   (T81); what follows is one read's laying, and which box is which from one read to the next is a labelling, kept below
   and on the page. The paint is a function p(u, t) of u, a position along a line with no end (the unwrapped turn, not
@@ -179,14 +181,15 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
   the line taken K at a time round a circle: ℝ → ℝ/Kℤ, continuous, and its places ℤ/Kℤ, discrete. The read lays its K
   boxes about F (D10, F3): box j covers [F + j − ½, F + j + ½), its turn jπ/K from the focus, for the K whole numbers j
   from −(K − 1)/2 to (K − 1)/2 for odd K, and from −K/2 + 1 to K/2 for even K. They are one run of the line about F: for
-  odd K it ends at F ± K/2, the seam (F6); for even K the box at j = K/2, ahead of F, is centred on the seam. On the
-  page's labelling, button k lies on the whole-number stretch [m − ½, m + ½), m = k + K·round((F − k)/K), the one of k,
-  k ± K, k ± 2K … within K/2 of F (a tie, when F is k + K/2 + nK, for any K, taken by the page's labelling, `lapOf`, to
-  the side ahead of F; the page's position rule, `slope`, takes the same tie behind, at the quarter turn, where it draws
-  no button, so a tied box is not shown); over successive reads, as F moves past k + K/2 + nK for any whole n, m steps
-  by K and button k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the K boxes
-  hold K whole-number stretches of the turn line (for even K the read's seam box, at the quarter turn, has no place on
-  the tangent bar; the page's box for it, moved back by F − round(F), is at that turn only when F is whole, where
+  odd K it ends at F ± K/2, the seam (F6); for even K the box at j = K/2, ahead of F, is centred on the seam. (What
+  follows of the page is a report of `fisheye-dial.html`'s code, checked against it, not a derivation.) On the page's
+  labelling, button k lies on the whole-number stretch [m − ½, m + ½), m = k + K·round((F − k)/K), the one of k, k ± K,
+  k ± 2K … within K/2 of F (a tie, when F is k + K/2 + nK, for any K, taken by the page's labelling, `lapOf`, to the
+  side ahead of F; the page's position rule, `slope`, takes the same tie behind, at the quarter turn, where it draws no
+  button, so a tied box is not shown); over successive reads, as F moves past k + K/2 + nK for any whole n, m steps by K
+  and button k takes a new stretch: the buttons are reused, and the paint each holds changes. At any F the K boxes hold
+  K whole-number stretches of the turn line (for even K the read's seam box, at the quarter turn, has no place on the
+  tangent bar; the page's box for it, moved back by F − round(F), is at that turn only when F is whole, where
   `fisheye-dial.html`'s `gaps` and `slope` skip it and the page draws K − 1, and otherwise lies far out on the bar, past
   the window), one run of the line about F, which, for odd K and for even K with F − round(F) ≥ 0, is the read's run
   moved back by F − round(F) (page centres round(F) + j, the read's F + j); for even K with F − round(F) < 0 the read's
