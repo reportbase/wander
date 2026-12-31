@@ -221,9 +221,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   the toolbars are correct, and §4's answer to where the wrap falls, taken from the toolbars, rests on this reading,
   which is stronger than T128's words, those neither saying yes nor no to the wrap a quarter turn from home; F8 reports
   them.)
-- **S18. The read's K and the viewport.** The read's K spans horizon to horizon, as the toolbar's buttons do (T130, "yes
-  it seems so"); the toolbar's viewport is its horizon (T130); the read's K is the number of buttons visible in the
-  viewport, n the whole array (T131, "yes" to Claude's question in those words).
+- **S18. The read's K and the viewport.** The read's K seems to span horizon to horizon, as the toolbar's buttons do
+  (T130, "yes it seems so"); the toolbar's viewport is its horizon (T130); the read's K is the number of buttons visible
+  in the viewport, n the whole array (T131, "yes" to Claude's question in those words).
 
 ## 3. What follows
 
@@ -394,10 +394,11 @@ draw's code (S17), not a derivation.
   at or below 0) or a large positive one where the tie stands a quarter turn ahead (n = 13, f = 0.5, button 7, which
   `fisheye-dial.html`'s `slope` labels behind); either way its place is off the bar and it is not drawn, as for any
   button whose place lies past the bar's ends; so the bar shows a window of the n. The viewport, the bar's two ends,
-  is the toolbar's horizon (T130): it ends at the turn arctan(W/2P) from the middle, W the bar's width, so it shows
-  about K = (2n/π)·arctan(W/2P) of the n buttons, the read's K (S18; n = 40, pitch 48 px, W = 896 px: P ≈ 610 px,
-  about 36° each way, K ≈ 16); the wrap, at π/2, lies past the viewport unless the viewport reaches it. A press reads
-  the button under the finger back by one arctangent, i₀ = f + (n/π)·arctan(d/P), d the press's place from the bar's
+  is the toolbar's horizon (T130): with no inset it ends at the turn arctan(W/2P) each way from the middle, W the
+  bar's width (with an inset the two ends are uneven, and a button partly shown is shown), so it shows about K =
+  (2n/π)·arctan(W/2P) of the n buttons, the read's K (S18; n = 40, pitch 48 px, W = 896 px: P ≈ 610 px, about 36° each
+  way, K ≈ 16); the wrap, at π/2, lies past the viewport, which as a finite bar never reaches it. A press reads the
+  button under the finger back by one arctangent, i₀ = f + (n/π)·arctan(d/P), d the press's place from the bar's
   middle (in the code, the pointer's window x, `clientX`, less the middle, which is measured from the strip's left
   edge, so d is the place from the middle when the strip starts at the window's left edge); a drag sets f = i₀ −
   (n/π)·arctan(d/P) at the finger's d, so that button stays under the finger and the ring turns under it; a throw
@@ -499,9 +500,10 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   there is none, D6). T108 and T109 answered questions about this line (whether the halves are on the read's line from
   home out to the horizon; whether the read counts from home out), but neither says yes or no to it. Answered by T112
   and T114: K capacity is laid from home to horizon, and there are no two sides, just home to the horizon: the second
-  layout, K places in all on one line (T111's median at a point away from home agrees; reading: T111's "yes" answered
-  whether the median is at home, its words "away from home" taken as the answer). Still open: whether the line is the
-  note's s or the read's own coordinate (F2). Also open: what T108's "other way around" turns round.
+  layout, K places in all on one line (since T130 against S18's horizon to horizon, the toolbar item below) (T111's
+  median at a point away from home agrees; reading: T111's "yes" answered whether the median is at home, its words "away
+  from home" taken as the answer). Still open: whether the line is the note's s or the read's own coordinate (F2). Also
+  open: what T108's "other way around" turns round.
 - Which count is K: D10, D12, F3, F5, F6 and S10's "same K slots" (T117) use K for all the slots sharing the half turn,
   which loop round, on the toolbar the array's n; S18 (T131) makes the read's K the buttons the viewport shows (about 16
   of 40, F8); so which count T117's reused slots are, and which K T112, T113 and T123 select (through F4 the page's
