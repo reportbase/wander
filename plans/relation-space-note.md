@@ -58,10 +58,11 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S3. Knowing a and b.** If a and b are known, the complete relation space is known (T2).
 - **S4.** Removed (T74, T75).
 - **S5. Counting and reading.** The unembedded counts; the read is always embedded (T70).
-- **S6. Embedded.** Embedded, one stands on a particular a/b with no idea which a or which b (T23). The read is Cauchy
-  and is always embedded (T70). a = b is of no concern to the embedded user: it has no idea what a and b are, and knows
-  only where it is standing (T89). (Reading: what the embedded read has is its capacity, K, split at its median (T93);
-  it knows where it stands (T89), not where that is in the relation space (T59, T87).)
+- **S6. Embedded.** Embedded, one stands on a particular a/b with no idea which a or which b (T23, "from inside";
+  "embedded" is T69's word). The read is Cauchy and is always embedded (T70). a = b is of no concern to the embedded
+  user: it has no idea what a and b are, and knows only where it is standing (T89). (Reading: what the embedded read has
+  is its capacity, K, split at its median (T93); it knows where it stands (T89), not where that is in the relation space
+  (T59, T87).)
 - **S7. The median.** Tom does not think the median is forced; it is needed for K, and a median is absolutely required
   somehow (T32). Half the read's capacity lies before it and half after (T52). Tom does not think a = b is preferred:
   the embedded reader has no idea where it is located in the relation space (T59, T87). The write sets the median, and
@@ -94,8 +95,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   without an angle, as the one weight the exchange and the doubling leave unchanged. (Reading: the exchange is s → 1/s;
   the doubling a ratio composed with itself, s ⊕ s = 2s/(1 − s²), which acts on the signed slope, a and b taken with a
   sign so that s runs over the whole line: more than D1, which T48 does not give; F7.) The relation space's own, needing
-  no premise, is the pair, the ends and the exchange (T48, T58, the wording Tom said yes to; taken from the archived
-  *Reads and Writes*, "What it rests on"; the note's F7 gives the classical uniqueness).
+  no premise, is the pair, the ends and the exchange (T48, T58, the wording Tom said yes to in T48, with "the nexus"
+  dropped by T58 and a reading added; taken from the archived *Reads and Writes*, "What it rests on"; the note's F7
+  gives the classical uniqueness).
 - **S12. Embedding.** Every discrete thing is embedded in a continuous environment, and must read that continuity in its
   own discrete terms (T49). The relation space's interaction with the larger environment is unique to each relation
   space (T62). (Reading: the read's K places on the relation space (D1, D5), and the K buttons on the paint (S10, F5),
@@ -113,9 +115,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   even K; in a band of fixed size about the median a smaller median puts more places, in a band in proportion to it the
   same, F2; which "close" is, is open, §4.)
 - **S14.** Removed (T74, T75).
-- **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68;
-  from the archived *Reads and Writes* §2, "K is a read's, and not three members' at once",
-  `papers/archive/rw-2026-12-30/reads-and-writes.md`, checked by `runs/k-for-three/check.py`).
+- **S15. Three members.** Three members are read pair by pair; a K that can be any whole number is a pair's read's (T68,
+  the archived paper's words, which T68 approves; from the archived *Reads and Writes* §2, "K is a read's, and not three
+  members' at once", `papers/archive/rw-2026-12-30/reads-and-writes.md`, checked by `runs/k-for-three/check.py`).
 
 ## 3. What follows
 
