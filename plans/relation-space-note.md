@@ -47,6 +47,10 @@ no R number is cited but R1982's, to say it is archived. The working that led he
    to b is said by their relation alone, with no division (T16, with §2's reading of "gravity can say"). T15 and T16 put
    a preferred position where a = b, "the unique position where a=b"; T32 makes the median a choice, and a = b is where
    it falls with the thumb at 1 (§3).
+9. **The write's toolkit.** Two dials. The median, made by the choice of a thumb; with a median, K follows naturally
+   (T33). And the error dial (T33), into which the fisheye distortion factors (T34). Where K is not laid seamlessly over
+   the read's horizon, the write does not break down: it has gaps, and in them it may write nonsense (T35, T37). The
+   toolbar is the example: at about 30 buttons the fisheye distortion is not noticeable (T36).
 
 ## 2. Tom's words
 
@@ -108,6 +112,13 @@ All of 30 December 2026, in order. T1 to T4 are from before the note was begun.
   for k. so the median is in the write toolkit. it's created by the choice of a thumb. the thumb and the median are the
   same idea. but a median is absolutely required somehow." (Asked whether the inside read's nexus still holds.) Then, of
   item 8's wording, offered by Claude: "yes".
+- **T33.** "with a median, k follows naturally. the other dial is at what error does the write break down." (Asked what
+  else is in the write's toolkit besides the median.)
+- **T34.** "the fish eye distortion factors in some how."
+- **T35.** "breaking down just means k is not seamlessly laid down over the reads horizon"
+- **T36.** "that's how the toolbar works, at about 30 buttons, the fish eye distortion is not noticable."
+- **T37.** "the write does not break down, its just has gaps. so maybe the the write will write nonsense". Then, of item
+  9's wording, offered by Claude: "yes".
 
 How §1 reads them, where they could be read two ways (Claude's readings; Tom to confirm or correct):
 
@@ -167,6 +178,15 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - **The first division.** The first thing a read from inside settles is which side of the median it is on: at K = 2, one
   bit. If the K places hold equal shares, K/2 lie on each side for even K, and for odd K the median lies inside the
   middle place.
+- **Where the gaps come.** In angle K's places are even, so there is no seam in it; on the slope the last place runs to
+  s = ∞ and has no finite width. Seamlessness is judged in a flat measure, where a place at s is about (π/2K)(1 + s²)
+  wide with the thumb at 1: the factor 1 + s² is the fisheye, the tangent's stretch sec²θ and the inverse of the
+  Cauchy's weight. It is worst at the horizon, so a K too small for the error leaves gaps there first and nearer in as K
+  falls; the median is the last place to go.
+- **About 30.** The archived `all-round.html` took K as the first count at which the fisheye added right round to the
+  join, (L/2π)(8K·tan(π/4K) − 2π) pixels for L pixels round, near π²L/(48K²), is under one pixel: K > π·√(L/48). For L
+  of about 4,000 to 6,000 pixels, a few screens round, that is K of about 29 to 34, as T36 has it. A check against an
+  archived page, not a ruling.
 - **A wrong scale costs one factor.** Given A = B, a scale put in wrong puts every length off by the same factor, which
   only something measured puts right.
 
@@ -179,7 +199,8 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
   is not said.
 - **Assume** (items 3, 7): both reads assume A = B (T29), which holds by definition (T30).
 - **The Gaussian mean** (item 3): named by Tom as the outside read; its content so far is Claude's reading in §3.
-- **Home and the horizon** (T18). **The paint, physical space and the bridge.**
+- **Home and the horizon** (T18; the horizon is used in item 9). **Seamlessly**, **noticeable**, **nonsense** (item 9).
+  **The paint, physical space and the bridge.**
 - **A full relation** (item 5, T21). **A position**; **H and V** (T8); **scale**, beyond that A and B are it (T26).
 - **T16's "this"** in "this is the median": item 8 reads it as the position T16 speaks of. **The thumb** (item 8, T32):
   the same idea as the median; what it is otherwise is not said.
@@ -191,8 +212,10 @@ How §1 reads them, where they could be read two ways (Claude's readings; Tom to
 - What the read with A ≠ B (item 5) is a read of, there being no relation space (T9).
 - How a read from inside, knowing neither which a nor which b (T23), finds where it stands against the median (item 8).
   §3's reading: by order alone.
-- What the write is, now that the median belongs to its toolkit (T32), and what else is in it.
+- What the write is, now that its toolkit holds the median and the error dial (T32, T33).
 - Why a median is required beyond K (T32: "absolutely required somehow"); §3 answers only for K.
+- What sets the error dial where there is no screen and no pixel (item 9).
+- What the write writes in a gap, and whether "may write nonsense" (T37) means sometimes or always.
 - Whether T16's "gravity can say" meant "we can say" or gravity.
 - Whether §2's readings stand, among them T23's "a/b" as a pair.
 - T7's cases, A known and B not, and neither known: where they stand in §1.
