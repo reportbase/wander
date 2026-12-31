@@ -93,12 +93,12 @@ with the thumb at 1, the stage's K places (reading: place k at the turn kπ/K fr
 tangent, each π/K of turn and centred on its turn) hold equal shares of the law, as any K places of equal turn do, and
 the focus is s = 1 in the paper's coordinates, which the read does not know; with the thumb γ, s/γ stands for s. Per
 unit of the tangent x (per pixel, divide by P, the tangent line's pixels per unit of x, §4) there are (K/π)/(1 + x²)
-places: the Cauchy density, K times. For even K the stage's turns are the places' edges, all but the seam's turn, which
-is the range's end; for odd K, their middles in angle (each place's median), not in slope. The toolbar lays out the
-stage (the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons are the
-stage's K places as drawn (reading). On the page each button is centred on its turn, so for odd K the buttons are the
-places, and for even K they stand half a place off them, the median inside the focus button and not on an edge. [F3,
-D10, D12]
+places: the Cauchy density, K times. For even K the stage's turns are the edges of the places of the law above (F2), all
+but the seam's turn, which is the range's end; for odd K, their middles in angle (each place's median), not in slope.
+The toolbar lays out the stage (the definition; reading: of Tom's "what you have created is the stage", said of the
+demo); its K buttons are the stage's K places as drawn (reading). On the page each button is centred on its turn, so for
+odd K the buttons are the places, and for even K they stand half a place off them, the median inside the focus button
+and not on an edge. [F3, D10, D12]
 
 ## 4. The write: the error dial and the toolbar's gaps
 
@@ -107,13 +107,13 @@ median in the write's toolkit) and the error dial its second: how much distortio
 The toolbar works fine with distortions; it is just not uniform. On a toolbar of square buttons the distortion would be
 the total space between the buttons. For the toolbar how much to allow is an aesthetic question; for other relation
 spaces it may be functional. Where K is not laid seamlessly over the read's horizon, the write has gaps (Claude's
-joining of the two), and maybe the write will write nonsense. Which way of laying cells the write takes is the dials
-question (reading: one dial or both), unique to each relation space and embedded read; how distortion affects the
-embedded read and write is unique to each. The fisheye distortion factors in somehow; on the toolbar, at about 30
+joining of the two), and maybe the write will write nonsense. Which way of laying cells to take is the dials question
+(reading: the write takes it; one dial or both), unique to each relation space and embedded read; how distortion affects
+the embedded read and write is unique to each. The fisheye distortion factors in somehow; on the toolbar, at about 30
 buttons it is not noticeable (Tom: an observation of that relation space and that toolbar, T53); the demo could be used
 to derive K (reading: `fisheye-dial.html`, its toolbar; reading: the 30 is of the toolbar Tom speaks of, not of that
 page, where at S = 896, w = 44 the page's layout at K = 30 leaves about 226 pixels of gaps, by `runs/fdk/check.py`; the
-first-order formula below gives 340, too high at small K). [D9, S8]
+first-order formula below gives 340, too high at small K). [D9, S8, F4]
 
 **The gaps, counted.** Buttons of one flat width w meet about the focus, the focus button centred on it, at P =
 w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit a width w
@@ -133,8 +133,9 @@ layout, never evidence about the world. [F4, S8, §4]
 ## 5. The interlock: the paint and the boxes
 
 **What is laid on what.** The paint is continuous; it is the world's, and it can move. The read's buttons are boxes laid
-on it, re-laid in every read; the paint changes when the buttons are moved; the paint a box holds changes when the boxes
-are re-laid (reading). There are two freedoms, the paint and the boxes, and each can be moved relative to the other. The
+on it, re-laid in every read; the paint changes when the buttons are moved (Tom's words); the paint a box holds changes
+when the boxes are re-laid (reading of those words: the paint itself, given on the turn, does not depend on where the
+boxes are, below). There are two freedoms, the paint and the boxes, and each can be moved relative to the other. The
 buttons are discrete in count and continuous, because they loop around into a continuous circle: that is the interlock.
 Written as mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a circle, ℝ → ℝ/Kℤ, is continuous, and
 its places, ℤ/Kℤ, discrete. The K buttons are reused and loop around to capture the complete system. Each part of the
@@ -153,10 +154,11 @@ round(F) (the page's centres round(F) + j, the read's F + j), and for even K wit
 ahead of F, is on the page the box at the other end, behind; and as F moves past k + K/2 + nK for any whole n, m steps
 by K and button k takes a new stretch. For even K the seam box, at a quarter turn, has no place on the tangent bar, and
 the page draws K − 1 boxes. If successive reads' F go along the line without bound both ways, each at most K from the
-last, every point is held in turn, by at most one button at a time. The seam is the stage's, set by the focus, not a
-mark in the play. `fisheye-dial.html` draws this, checked in a browser: turning the bar by 3 buttons carries the
-stretches with the buttons, by K buttons gives the same places new paint. (Reading: between two reads the paint can
-change and the next F can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
+last, every point is held in turn by the read's K boxes, by at most one at a time (on the page, for even K, steps of K
+can leave the undrawn seam box's stretch unshown). The seam is the stage's, set by the focus, not a mark in the play.
+`fisheye-dial.html` draws this, checked in a browser: turning the bar by 3 buttons carries the stretches with the
+buttons, by K buttons gives the same places new paint. (Reading: between two reads the paint can change and the next F
+can be anywhere, so a box can sit anywhere against the paint: the two freedoms.) [F5, F6]
 
 **The stage and the play.** Any play can be rotated through the stage, and it will connect the start and end of any
 play. The play is continuous, which just means its start and end are unknowable. This is stated, not derived; the circle
@@ -188,6 +190,7 @@ checked by `runs/k-for-three/check.py`). [S12, S15]
 
 Open, as the note lists them [§4]:
 
+- Whether Tom's "equal to each other by definition" and "of equal size by definition" stand (§9).
 - How the median being "needed for K" (§2) stands to a K the error dial gives without the median's value (§4).
 - How the median is chosen, beyond its reflecting the thing's situation.
 - How the logarithmic falloff of impact stands to the places' widths, 1 + s²: places even in log s are not the stage's;
@@ -195,7 +198,7 @@ Open, as the note lists them [§4]:
   whether the two disagree.
 - What a member is: not defined here.
 - Whether the read itself can have gaps (the note gives them to the write): the stage's places are of equal share and
-  touch end to end, so gaps come only from flat buttons laid on them.
+  touch end to end, so on the toolbar gaps come only from flat buttons laid on them.
 - What the read, the write, capacity, the Cauchy mechanism beyond §6, anchored, home and the horizon are beyond what §1
   and §2 say.
 - Gravity, and how a relation space interacts with the larger environment; a reading of Tom's word on gravity ("gravity
@@ -218,5 +221,6 @@ Open, as the note lists them [§4]:
 
 No physics run, no demo beyond `fisheye-dial.html`, and nothing from the archived papers beyond what the note cites. A
 passage is added from the archive only when Tom asks, and only where the note allows it. Tom's "equal to each other by
-definition" and "of equal size by definition" are left out of the relation space's account (§1), as speaking of the
-relations' size (Claude's reading); they are not to be put back without Tom. [S1]
+definition" and "of equal size by definition" are left out of the relation space's account (§1) pending Tom, Claude
+reading them as of the relations' size; they name no A or B, so the note's withdrawal does not cover them in words, and
+whether they stand is open (§8). [S1, §4]
