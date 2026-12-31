@@ -68,13 +68,12 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   each button holds its stretch until it comes round.) The paint changes when the buttons are moved (T44). Each part of
   the continuous paint is given a button, but not literally, because K is discrete (T46).
 - **S11. The weight.** The Cauchy mechanism rests on a premise, the even turn. It can be stated without an angle, as the
-  one smooth rational weight that the exchange of a and b (s → 1/s) and the handover leave unchanged; within the Cauchy
-  family the doubling, a ratio composed with itself (s ⊕ s = 2s/(1 − s²)), keeps only it, and its uniqueness over all
-  densities is classical (Chin, Jung and Markowsky 2019). (Claude's note: the doubling acts on the signed slope, the
-  whole line, not on D1's a, b ≥ 0 alone; the handover is the archived paper's term, §4.) Each such statement moves the
+  one weight that the exchange of a and b (s → 1/s) and the doubling, a ratio composed with itself (s ⊕ s = 2s/(1 −
+  s²)), leave unchanged; the uniqueness under the doubling is classical (Chin, Jung and Markowsky 2019). (Claude's note:
+  the doubling acts on the signed slope, the whole line, not on D1's a, b ≥ 0 alone.) Each such statement moves the
   premise and none removes it. What is the relation space's own, needing no premise, is the pair, its two ends, the
-  nexus where a = b, and the exchange; the weight is laid on them. (T48: as the archived *Reads and Writes* had it,
-  "What it rests on", `papers/archive/rw-2026-12-30/reads-and-writes.md`.)
+  nexus where a = b, and the exchange; the weight is laid on them. (T48: from the archived *Reads and Writes*, "What it
+  rests on", `papers/archive/rw-2026-12-30/reads-and-writes.md`.)
 
 ## 3. What follows
 
@@ -123,7 +122,7 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 ## 4. Open
 
 
-- The handover (S11), the archived paper's term: what it is here.
+
 - What the read, the write, capacity, the Cauchy mechanism beyond S11, anchored, home and the horizon are beyond what §1
   and §2 say (T18).
 - What the error dial measures now that the write has gaps rather than breaking down (T33, T37): whether it is how much
