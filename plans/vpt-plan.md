@@ -58,3 +58,30 @@ view's width and the second by K, and each doubling of K buys only a fixed amoun
 that is as good, to any set error, as a look with no places at all; a wider view needs more, and one without end would have none.
 The play is the same throughout: it runs on without a break, and the places are only the look's. In PRW the play went on from
 the places and lost its stretch. Here K and velocity's range (3 each way) are ours, and the error is put in, so no K is picked out by the table alone.
+
+## Run 2: the look laid as the toolbar
+
+31 Dec 2026. Tom: "do you use cauchy" (run 1 did not: its places were of one width and stopped at the view's edges); then, offered the
+same table with a Cauchy look: "see the games toolbar for how to do it." Written before the run.
+
+**The look.** As the toolbar (`draw.html` and `games.html`, `makeRing`; `fisheye-dial.html`; the note's F3, F4): K places share a half turn, place k
+at x = P·tan(kπ/K) from the focus, P = b/tan(π/K), so that the places next to the focus are b apart; across and down alike. P is the thumb. A ball is
+kept at its place's middle; one past the last place's inner edge is kept at that edge. Velocity as in run 1, the same for every look.
+Three looks of one K, run on by the same laws:
+- **cut**: run 1's flat view, w across, nothing outside;
+- **ruler**: K places of one width over the whole table;
+- **toolbar**: P = w/π, so its places at the focus are as fine as the cut view's; it takes in the whole table.
+
+**Asked of the middle only**: of the balls in the square ten across about the focus, how long until half are not told. Balls kept
+nearer than touching pass through each other until they are apart (run 1 left such places out). 12 tables, 3 focuses each, away from the cushions.
+
+**Predictions.** w = 20 and 40; K = 2⁸ to 2²⁶.
+- **C1.** With K = 2²⁰ at w = 20 the toolbar stays right about the middle at least 1.4 times as long as the cut view does with an exact look.
+- **C2.** At no K is the toolbar's time under the cut view's by more than 5%.
+- **C3.** It beats the ruler of the same K, at w = 20, by log₂(198/20) = 3.3 doublings' worth, 1.3 of a unit of time, within 35%, where both are over 2.
+- **C4.** Where the cut view's time stops, the toolbar's goes on rising, by 0.3 to 0.5 for each doubling, to K = 2²⁶.
+- **C5.** The thumb: at K = 2¹² and 2¹⁶, of thumbs P = ½, 1, 2, 4, 8, 16, 32 and 64, the best is neither the least nor the largest, and is the same at
+  both K to within one step. On paper: a ball s away is kept to (π/K)(P + s²/P), and has about s units of time before it
+  matters, in which the middle's own errors grow e^(1.7 s) times; so what is far costs little, and the best P is a few balls wide, set by the play and not by K.
+
+C1 or C2 failing kills the claim that the toolbar's look does better for the same K. C5 failing kills the reading of the thumb.
