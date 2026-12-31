@@ -25,10 +25,10 @@ only something embedded can write. Unembedded is the scale, embedded is the rela
 what it names now is open (§8). [D4, D5, S5]
 
 **The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
-premise, the even turn (θ, the way's angle, uniform; §3; reading: at thumb 1; the thumb γ is the way (1, γ), its median,
-defined in §3, D6); with a thumb other than 1 the thumb-γ law rests instead on a premise of Claude's, an even turn in
-s/γ (s = b/a and the thumb γ, both defined in §3); how such a read stands to the weight of §6 is open (§8). [D5, S11,
-F1, §4]
+premise, the even turn (θ, the way's angle, uniform; §3; reading: at thumb 1; the thumb γ is the way (1, γ), where the
+median would fall in the paper's coordinates, a description from outside, defined in §3, D6); with a thumb other than 1
+the thumb-γ law rests instead on a premise of Claude's, an even turn in s/γ (s = b/a and the thumb γ, both defined in
+§3); how such a read stands to the weight of §6 is open (§8). [D5, S11, F1, §4]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b (s = 1 in the paper's
@@ -42,15 +42,17 @@ median; it knows where it stands, not where that is in the relation space.) [S6,
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise of §3's; Tom's "a K … is selected" is below), and the places can be laid in s, the paper's coordinate
 from outside, only once the reader's median is chosen (§3), given K and places of equal share (§3) (Tom's later words
-replace the earlier "with a median, k follows naturally"). Tom: K capacity is laid from home to horizon (home and the
-horizon are not defined, §8); a K that collapses the fish eye distortion "to b below" is selected; the median is also
-set, which changes how much paint falls in each bucket. Asked whether "b below" meant "be below", Tom: "yes, the k slots
-most be laid in such a way that distortion is below the tolerance" (reading: the tolerance as the error dial; the gap of
-§4 is that of the toolbar's flat buttons, while the read's own places touch end to end, so what distortion it bounds for
-the read is open, §8; Tom: "that is the continuous k slots", reading: "that" taken as the toolbar; with the read's
-places being the toolbar's slots, whether those places have the gaps of §4, or touch end to end, is open, §8). (Reading,
-under the premises of §3: moving the median moves every edge, so each place covers another stretch of the paint.) [D8,
-S8, F2, D6, S7]
+replace the earlier "with a median, k follows naturally"). Tom: K capacity is laid from home to horizon (the horizon is
+not defined, §8; home is given only as below); a K that collapses the fish eye distortion "to b below" is selected; the
+median is also set, which changes how much paint falls in each bucket. Asked whether "b below" meant "be below", Tom:
+"yes, the k slots most be laid in such a way that distortion is below the tolerance" (reading: the tolerance as the
+error dial; the gap of §4 is that of the toolbar's flat buttons, while the read's own places touch end to end, so what
+distortion it bounds for the read is open, §8; Tom: "that is the continuous k slots", reading: "that" taken as the
+toolbar; with the read's places being the toolbar's slots, whether those places have the gaps of §4, or touch end to
+end, is open, §8). Tom: distortion means the discrete and continuous have a gap; a gap means that the discrete is not
+continuously drawn; asked whether a K is selected so that the total gap between the flat buttons and the curve stays
+below the tolerance, "yes" (reading: the gap of §4 is that gap). (Reading, under the premises of §3: moving the median
+moves every edge, so each place covers another stretch of the paint.) [D8, S8, F2, D6, S7]
 
 **The median splits K.** The read is all about its capacity, and its median is for K: it splits K (reading: K as the
 capacity), and half the capacity is before it and half after (two of Tom's statements, joined here; for even K, whether
@@ -123,13 +125,13 @@ things close to it, a large median on things far from it. The K capacity sits on
 where the read is embedded (reading: Tom's "we're" as "where"), the density is at its maximum (reading: on the line from
 home out, the density is largest at home, at its start, §3), so putting most of the K capacity near where the embedded
 read is located is zooming the near field. Tom says a smaller median gives more of the read capacity to the near field
-and serves as a zoom (Tom's word; an earlier word of his, after the zoom was first said, moved it to the open list; his
-later words speak to it, reading, and his picked point, reading (Claude's join of the near field to nearness to home and
-of a smaller median to a closer picked point), gives it in his own words: a closer picked point means more of the K
-capacity closer to home); whether a smaller median puts more of its places close depends on where "close" is counted
-from, and §3 (the places) works this out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses
-the median and sets it by its write; Tom approved this reading. Reading: the near field is a region of fixed size about
-the discrete thing, its immediate environment, and the far field the rest; where it sits is open, §8.) How the median is
+and serves as a zoom (Tom's word, T52; his T77, after the zoom was first said, moved it to the open list; his later
+words speak to it, reading, and his picked point, reading (Claude's join of the near field to nearness to home and of a
+smaller median to a closer picked point), gives it in his own words: a closer picked point means more of the K capacity
+closer to home); whether a smaller median puts more of its places close depends on where "close" is counted from, and §3
+(the places) works this out; which "close" is, is open (§8) [F2, §4]. (Reading: the embedded reader chooses the median
+and sets it by its write; Tom approved this reading. Reading: the near field is a region of fixed size about the
+discrete thing, its immediate environment, and the far field the rest; where it sits is open, §8.) How the median is
 chosen is otherwise unknown, and open (§8; reading: Tom's "dynamic choice", said of how capacity is laid between the
 near and far fields, taken for the median). [D6, D7, S7, S13, §4]
 
@@ -282,12 +284,13 @@ in count and continuous, because they loop around into a continuous circle: that
 interlock between the continuous and the discrete; they are both discrete and continuous, and are how the two worlds are
 bridged; the same K slots are reused in such a way that they seem to be continuous (Tom, answering "yes" when asked
 whether the read's K places and the toolbar's K slots are the same K slots); the wrap around is the gift of geometry: if
-it did not wrap, the discrete and the continuous would never be bridged (Tom). (Reading: discrete as K counted; whether
-they are continuous or seem so by their reuse is open, §8, and the formalism below does not decide it.) Written as
-mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a circle, ℝ → ℝ/Kℤ, is continuous, and its places,
-ℤ/Kℤ, discrete. The K buttons are reused, being discrete, and loop around continuously to capture the complete system.
-Each part of the paint is given a button, but not literally, because K is discrete: a button holds a stretch, not a
-part. [S10, F5]
+it did not wrap, the discrete and the continuous would never be bridged, the discrete would not interface with the
+continuous (Tom). The read's K places and the toolbar's K slots are the same K slots. (Reading: discrete as K counted;
+whether they are continuous or seem so by their reuse is open, §8; reading: the formalism below does not decide it.)
+Written as mathematics, the buttons are ℤ/Kℤ: the line taken K at a time round a circle, ℝ → ℝ/Kℤ, is continuous, and
+its places, ℤ/Kℤ, discrete. The K buttons are reused, being discrete, and loop around continuously to capture the
+complete system. Each part of the paint is given a button, but not literally, because K is discrete: a button holds a
+stretch, not a part. [S10, F5]
 
 **Written out.** The paint is p(u, t), u along a line with no end, the unwrapped turn (not the toolbar's tangent line
 of §3 and §4), in buttons for this read's K (K buttons to the stage's half turn, π, and K taken to be the same from
@@ -391,9 +394,9 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
 - What the unembedded is, which only counts, given that every discrete thing is embedded, and who, if not the embedded
   read, knows the relation space's start, end and size (Claude's reading of a tension, not a contradiction).
 - How the median and the error dial, as the write's two dials, stand to the page's two, the fisheye and the button size.
-- How a near field of fixed size stands to the proportional near field, and where it sits; how "close" stands to the
-  paper's coordinates: counted from s = 0 a smaller median puts more places within r; about the median, in a band in
-  proportion to it it does not, in a band of fixed size it does; the read knows only where it stands, and Tom's words
+- How a near field of fixed size (D7) stands to the proportional near field (D13), and where it sits; how "close" stands
+  to the paper's coordinates: counted from s = 0 a smaller median puts more places within r; about the median, in a band
+  in proportion to it it does not, in a band of fixed size it does; the read knows only where it stands, and Tom's words
   weigh against a fixed place in the relation space. Answered in part by Tom's picked point and his one line from home:
   counted from home, a closer picked point puts more of K near home (§3); which "close" he means is still open.
 - Over its own K, counted 1 to K, the reader's median is the middle of its places (reading; for even K an edge between
@@ -448,9 +451,14 @@ concerned how to lay its K); they are kept as the note's own [§4, D6].
   wrap (reading, resting on his answer to whether the wrap is the relation space's; to the wrap question itself he said
   neither yes nor no). On `fisheye-dial.html` the bar's focus is fixed at its middle and the press can be anywhere, so
   home is not the toolbar's focus there (reading); how the read's one line from home stands to the bar laid about its
-  focus is open. Open also: whether the K slots are continuous or seem so; and what distortion the tolerance bounds, the
-  gaps of §4 or the read's places, which on its line from home touch end to end, their swelling, 1 + (r/m)², not
-  changing with K.
+  focus is open. Open also: whether the K slots are continuous or seem so. What distortion the tolerance bounds is
+  answered by Tom: the gap between the discrete and the continuous, the gap of §4 between the flat buttons and the curve
+  (§2); the read's places, which on its line from home touch end to end, have none (reading), and their swelling, 1 +
+  (r/m)², is not a gap. Tensions not settled: the seam of §5 puts the wrap a quarter turn from the toolbar's focus,
+  while the reading above puts it on the line from home, and home need not be the focus; the read's places being the
+  toolbar's slots, while the reader has no ideas about the array of buttons (reading: it lays the slots without knowing
+  the array); "all it has to do is lay down k slots" beside the read's picked point and chosen median, asked of Tom; and
+  if Tom's "no" denied the wrap, it would stand against his word that the wrap is geometry's gift.
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
 - How the law's median stands to the relation space's, beyond falling at one point.
