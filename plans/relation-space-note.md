@@ -243,8 +243,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   question to ask is what geometry is revealed by the engineering (T135). The classical does not ask about K (T139, said
   after Claude's answer to T138, which called the geometry the toolbar reveals classical); the fact that K is both
   discrete and continuous is the insight (T140). The read has no idea of N (T142; N is not defined in the note, open,
-  §4). The read uses no arctan (T144); that it uses no geometry, π or N either is Claude's reading of T143 ("the read
-  does use geometry or pi or N", taken with T144 as a list of what it does not use).
+  §4). The read uses no arctan (T144, reading: a one-word answer to Claude's question whether the read does not use
+  geometry, π or N). T143 reads "the read does use geometry or pi or N"; whether that is meant, or "does not", is open,
+  §4; T145 sent Claude to the archived paper.
 
 ## 3. What follows
 
@@ -303,12 +304,12 @@ mathematics inside its items is derived.
   equal share and a premise of Claude's own, F1's even turn carried over to r/m, which T111's "the cautchy takes care of
   the rest" does not fix, r the distance from home and m the picked point): the places' edges are m·tan(πj/2K), half the
   places between home and m for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²), is
-  largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, T111's closer
-  point. Taken as F2's s, home at s = 0, where F3 puts the stage's seam and the relation space has an end, this would
-  fix the reader's place in it against T59, T61 and T89 (Claude's identification, not T111's or T112's); as the read's
-  own coordinate r ≥ 0, with no link to s, there is no such clash. T114 sets aside any second side: the K places are
-  this one line, on which T106's halves lie (reading of T114; S18's horizon to horizon, T130, pulls the other way, open,
-  §4).
+  largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, T111's closer point
+  (the π and arctangent here describe the line from outside; whether the read uses them is open against T144, §4). Taken
+  as F2's s, home at s = 0, where F3 puts the stage's seam and the relation space has an end, this would fix the
+  reader's place in it against T59, T61 and T89 (Claude's identification, not T111's or T112's); as the read's own
+  coordinate r ≥ 0, with no link to s, there is no such clash. T114 sets aside any second side: the K places are this
+  one line, on which T106's halves lie (reading of T114; S18's horizon to horizon, T130, pulls the other way, open, §4).
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -597,6 +598,10 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   the classical Cauchy, the continuous law, Tom said the read has no idea of N (T142). Reading: the classical builds its
   equal-share places from a known count N of items, and the read lays its K places with none; what N names (Claude asks:
   the number of items) is open.
+- What the read uses: T143 says it does use geometry or π or N, T144 says no arctan, and T121 and T127 make the wrap and
+  the geometry its; whether the read uses geometry, π or N is open (Claude's reading of T143 as "does not" is
+  withdrawn). F2's edges m·tan(πj/2K), D10's places at kπ/K and F2's K·(2/π)·arctan(r/m) are put in π and arctangent;
+  whether these are the read's operations or descriptions from outside is open.
 - K and N: the note reads the toolbar's n as the read's K (S8, F4, F9), but n is a known count of buttons, and on §4's
   reading of T142 a known count of items is N, of which the read has no idea; and T144 rules out the arctangent by which
   the toolbar reads a press back. Whether the toolbar's n is the read's K or an N is open.
