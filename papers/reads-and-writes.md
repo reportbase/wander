@@ -47,9 +47,9 @@ reader has no idea where it is located in the relation space. Nor has it any ide
 relation space, but has no idea where. (Reading: what the embedded read has is its capacity, K (§2), split at its
 median; it knows where it stands, not where that is in the relation space.) [S6, S7]
 
-Put in besides, and defined at their homes, though §2 already uses some of them, with s, γ and m, ahead of those homes:
-the near and far field and the proportional near field (§2), the error dial (§4), the stage, the play and the buttons
-(§3 and §5). [D7, D9, D10, D11, D12, D13]
+Put in besides, each defined at its home: the near and far field and the proportional near field (§2), the error dial
+(§4), the stage, the play and the buttons (§3 and §5). §2 uses some of these, and s = b/a, the thumb γ and the picked
+point m (all defined in §3), before their homes. [D7, D9, D10, D11, D12, D13]
 
 ## 2. The read's capacity and its median
 
@@ -379,28 +379,6 @@ know, open, §8), a quarter turn of the stage from the focus: there a button lea
 with the stretch K along; the circle has no end of its own, so the seam is the stage's. Tom: the wrap around is the
 discrete meeting the continuous (reading: the wrap around as this seam). [S9, S10, D11, F6]
 
-**The worked example: the shv toolbar.** The shv toolbar is to be used as the worked example (Tom). Tom: the toolbar is
-not shv, it is a mixture of things (T148) [S19]. Tom asked whether the toolbar could be rewritten as a true embedded
-reader (T149), and said yes to a demo page (T150). `shv-toolbar.html` lays a read's K places from home to the horizon,
-each edge by tangent addition from one tangent: one tangent τ, found by halving as the least τ whose K-fold sum from 0
-reaches the horizon (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m
-the median, at the slope 1 (the middle edge for even K; on the page it is dragged by hand, the page's comment calling it
-where the write sets it; who sets it is open, §8). A press is placed in its place by comparing its slope with the edges;
-where the paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which
-would need an arctangent (in the last place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no
-π, no N and no arctangent. Checked in a headless browser: the edges agree with tan(πj/2K), named from outside, to
-2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent can be had without
-π: it is the root the halving finds (Claude's derivation), one π-free way; how the read has it is open (§8). Beside it
-the same places as the read has them, each an equal share, and draw's ring layout, n = K, for comparison, its slopes
-worked out as tan(dπ/n), none at the horizon (outside the read's part): always the ring, with its own pitch and no
-inset, where draw's toolbar lies as a row while its buttons fit, so not draw's toolbar itself; there n = K buttons share
-the stage's half turn and the read's K places a quarter turn; under §3's map, σ = ½(s − 1/s), a button's π/n of the
-stage's turn is π/2n of the read's, one read place, so the count and the share agree (for even K offset by half a
-place); the page lays the row in σ without that map (Claude's derivation). The read's row ends in a last place open to
-the horizon and nothing on the page wraps, where the note makes the wrap geometry's (open, §8). Home is fixed at the
-row's left end, where the note has home where the finger is at the start of the pan (open, §8). `fisheye-dial.html`
-reads a press back by the same arctangent as draw. [S20, D15, F10, F9, F8, §5]
-
 **The toolbar, as draw lays it.** The toolbars are working, what they are doing is to be found by reverse engineering
 them, and they are the source of truth (Tom); what they do is read from draw's code (`makeRing` and `RING_CAUCHY` in
 `draw.html`), which `fisheye-dial.html` follows. Here σ is a button's slope, the tangent of its turn, which is §3's x;
@@ -515,6 +493,29 @@ reduces f mod n, so f takes every value on the circle of length n; the page's fo
 which the circle is taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction; and the turn
 itself is continuous in f. [S19, F9, F8, D5, F3, F6, F2, F4]
 
+**The worked example: the shv toolbar.** The shv toolbar is to be used as the worked example (Tom). Tom: the toolbar is
+not shv, it is a mixture of things (T148) [S19]. Tom asked whether the toolbar could be rewritten as a true embedded
+reader (T149), and said yes to a demo page (T150). `shv-toolbar.html` lays a read's K places from home to the horizon,
+each edge by tangent addition from one tangent: one tangent τ, closed on by halving from above (to within 2⁻⁸⁰) as the
+least τ whose K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ +
+τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the slope 1 (the middle edge for even K; on the page it is dragged by
+hand, the page's comment calling it where the write sets it; who sets it is open, §8). A press is placed in its place
+by comparing its slope with the edges; where the paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a
+laying inside the place, not its share, which would need an arctangent (in the last place, open to the horizon, by 1 −
+1/(1 + s − e_{K−1})); the read's part names no π, no N and no arctangent. Checked in a headless browser: the edges
+agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from
+2 to 48. So the one tangent needs no π: it is the root the halving finds (Claude's derivation), one π-free way; how the
+read has it is open (§8). Beside it the same places as the read has them, each an equal share, and draw's ring layout,
+n = K, for comparison, its slopes worked out as tan(dπ/n), none at the horizon (outside the read's part): always the
+ring, with its own pitch and no inset, where draw's toolbar lies as a row while its buttons fit, so not draw's toolbar
+itself; there n = K buttons share the stage's half turn and the read's K places a quarter turn; under §3's map, σ = ½(s
+− 1/s), a button's π/n of the stage's turn is π/2n of the read's, one read place, so the count and the share agree (for
+even K offset by half a place); the page lays the row in σ without that map (Claude's derivation). The read's row ends
+in a last place open to the horizon and nothing in the read's part wraps (the comparison row, draw's ring, does wrap),
+where the note makes the wrap geometry's (open, §8). Home is fixed at the row's left end, where the note has home where
+the finger is at the start of the pan (open, §8). `fisheye-dial.html` reads a press back by the same arctangent as
+draw. [S20, D15, F10, F9, F8, §5]
+
 ## 6. The weight
 
 The Cauchy mechanism, which rests on the even turn (reading: at thumb 1, §1), can be stated without an angle, as the one
@@ -553,9 +554,10 @@ nexus with three" for the first and "K is a read's, and not three members' at on
 
 ## 8. Where it stops
 
-Open, as the note lists them [§4], grouped by kind, with one the note marks open in F1. Items that ask what the relation
-space is, or who knows its start, end or size, are questions about the relation space, not ones the embedded read adds
-(reading: Tom says it adds none; it is only concerned how to lay its K); they are kept as the note's own [§4, D6].
+Open, as the note lists them [§4], in nearly the note's order, with one the note marks open in F1. Items that ask what
+the relation space is, or who knows its start, end or size, are questions about the relation space, not ones the
+embedded read adds (reading: Tom says it adds none; it is only concerned how to lay its K); they are kept as the note's
+own [§4, D6].
 
 - Whether Tom's "equal to each other by definition" and "of equal size by definition" stand (§9).
 - For even K, whether the read's split at the median is the places' (K/2 each side, the median on an edge) or the
