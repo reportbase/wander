@@ -270,17 +270,19 @@ the range's end; for odd K, their middles in angle (each place's median), not in
 (the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons are the
 stage's K places as drawn (reading), flat, agreeing with the places to first order (§4), and for even K, on the page,
 one fewer box shown when the focus is whole, the seam's box then standing at the quarter turn (when the focus is not
-whole that box lies past the bar's ends for K above about 7 at the page's sizes, and at smaller K can stand inside the
-bar, §5). On the page each button is centred on its turn, so for odd K the buttons are centred on the places' medians,
-their middles in turn (flat, so not the places themselves), and for even K they stand half a place off them (with the
-focus whole; between, the page's buttons sit f − round(f) off the stage's turns, f the page's focus, button k at the
-turn (k − f)π/K), the median inside the focus button and not on an edge. [F3, F4, F5, D10, D12]
+whole that box lies past the bar's ends for K above about 7 at the page's sizes, K here the page's count over the half
+turn, and at smaller K can stand inside the bar, §5). On the page each button is centred on its turn, so for odd K the
+buttons are centred on the places' medians, their middles in turn (flat, so not the places themselves), and for even K
+they stand half a place off them (with the focus whole; between, the page's buttons sit f − round(f) off the stage's
+turns, f the page's focus, button k at the turn (k − f)π/K), the median inside the focus button and not on an edge. [F3,
+F4, F5, D10, D12]
 
 ## 4. The error dial and the toolbar's gaps
 
 (Tom: a K is selected, and the slots must be laid so that the distortion is below the tolerance, and the median is set
 besides, §2; Tom said yes to a K selected so that the total gap stays below the tolerance (§2); how the toolbar's gap
-below stands to the read's line from home is open, §8.) [S8, §4]
+below stands to the read's line from home is open, §8, joining two of its items, the read's gaps and the toolbar against
+Tom's line from home.) [S8, §4]
 
 **Two dials.** The median is the write's first dial (reading, from Tom's "the other dial" for the error dial, the
 sentence of his that his later words leave standing, and the median in the write's "toolkit", Tom's word, read as the
@@ -310,11 +312,12 @@ a bar of length S centred on the focus, as the page lays it, the total gap is G 
 π·√(L³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal share, touch end to end. On the
 page `fisheye-dial.html`, at S = 896 and w = 44 (its bar on a 1100-pixel test window; S depends on the window), K is
 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a given
-G, by 0.5%, 2.2% and 3.1% (the 0.5% the difference of two larger errors of the same sign: the formula 4% above the
-continuous form in K, the page 3.6%); in gaps at a given K it is above the page by about 1% at K = 87, 5% at 171 and
-6.5% at 536, and far above at small K (29% at K = 40; 339.5 pixels against 226 at K = 30, the 226 from the script's
-page() evaluated at K = 30, which it does not print), so the excess is not steady in K. The 3.1% in K at G = 1 is
-mostly from the page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
+G, by 0.5%, 2.2% and 3.1% (the 0.5% the difference of two larger errors of the same sign, the formula's and the
+page's against the continuous form below: 4% and 3.6% in K); in gaps at a given K it is above the page by about 1% at
+K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K = 40; 339.5 pixels against 226 at K = 30, the
+226 from the script's page() evaluated at K = 30, which it does not print), so the excess is not steady in K. The
+3.1% in K at G = 1 is mostly from the page's counting of whole and part buttons at the bar's ends
+(`runs/fdk/check.py`). [F4, S8, D9]
 
 **The formula's own error.** A continuous form of the gaps is G = S − (2wK/π)·arctan X, with X = S·tan(π/K)/(2w)
 (`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1. In G at K = 87, 171 and 536 the formula is 9%,
@@ -394,9 +397,9 @@ Claude's reading of Tom's one-word answer, and the paper's §4 and §5 take K as
 reading, §8, while §3 leaves which count it is open), button k at the turn (k − f)π/n from the focus f (k − f taken mod
 n to its nearest representative), at the bar's middle, (W − inset)/2 from the strip's left edge, W its width and the
 inset the pinned menu button's room, each drawn flat at its own width, P·σ pixels from the middle, σ = tan((k − f)π/n),
-P = pitch/tan(π/n), the pitch the widest button as measured, cached (the code's comment: "a culled chip reports 0", so
-the pitch, and with it P, can come out narrower; 32 pixels where nothing measures), and 16 pixels, so the focus's
-neighbours stand a pitch apart. The slopes come from one tangent, τ = tan(π/n): the nearest button's own, σ₀ =
+P = pitch/tan(π/n), the pitch the widest button as measured, cached, plus 16 pixels (the code's comment: "a culled chip
+reports 0", so the pitch, and with it P, can come out narrower; 32 pixels for the widest where nothing measures), so the
+focus's neighbours stand a pitch apart. The slopes come from one tangent, τ = tan(π/n): the nearest button's own, σ₀ =
 tan((round(f) − f)π/n), then out by tangent addition, σ′ = (σ + τ)/(1 − στ) one way and (σ − τ)/(1 + στ) the other, for
 at most n/2 steps each way, stopping early where the denominator is at or below 0. Buttons are numbered mod n, so there
 is a wrap, and since the n buttons share a half turn, the steps stopping at n/2 or where the denominator is at or below
@@ -511,23 +514,24 @@ halvings, the bracket ceasing to shrink after 53 to 57 in double precision, by K
 reaches the horizon (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m
 the median, at the slope 1 (the middle edge for even K; on the page it is dragged by hand, the page's comment calling it
 where the write sets it; who sets it is open, §8). A press is placed in its place by comparing its slope with the edges;
-where the paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which
-the page does not compute (in the last place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no
-π, no N and no arctangent. Checked in a headless browser: the edges agree with tan(πj/2K), named from outside, to
-2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. The one tangent needs no π: it is
-defined by a condition on tangent sums, the least τ whose K-fold sum reaches the horizon, which the halving closes on
-without naming π (Claude's derivation); the check confirms its value. That is one π-free way; how the read has it is
-open (§8). Beside it the same places as equal shares (reading: as the read has them, the equal share Claude's premise),
-and draw's ring layout, n = K, for comparison, its slopes worked out as tan(dπ/n), none at the horizon (outside the
-read's part): always the ring, with its own pitch and no inset, where draw's toolbar lies as a row while its buttons
-fit, so not draw's toolbar itself; there n = K buttons share the stage's half turn and the read's K places a quarter
-turn; under §3's map, σ = ½(s − 1/s), a button's π/n of the stage's turn is π/2n of the read's, one read place, so the
-count and the share agree (with f whole; for even K offset by half a place, and by f − round(f) more as the comparison
-row is dragged), if the read's row is taken in the note's s, which §8 leaves open; the page lays the row in σ without
-that map, so its rows are not set against each other through it (Claude's derivation). The read's row ends in a last
-place open to the horizon and nothing in the read's part wraps (the comparison row, draw's ring, does wrap), where the
-note makes the wrap geometry's (open, §8). Home is fixed at the row's left end, where the note has home where the finger
-is at the start of the pan (open, §8). [S20, D15, F10, F9, F8, §5: T148–T150]
+where the paint falls inside its place is drawn by (r/m − eⱼ)/(eⱼ₊₁ − eⱼ), r/m the page's slope on its row (the paint's
+pixels over m, not taken as s, which is open, below), a laying inside the place, not its share, which the page does not
+compute (in the last place, open to the horizon, by 1 − 1/(1 + r/m − e_{K−1})); the read's part names no π, no N and no
+arctangent. Checked in a headless browser: the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative
+(the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. The one tangent needs no π: it is defined by a condition
+on tangent sums, the least τ whose K-fold sum reaches the horizon, which the halving closes on without naming π
+(Claude's derivation); the check confirms its value. That is one π-free way; how the read has it is open (§8). Beside it
+the same places as equal shares (reading: as the read has them, the equal share Claude's premise), and draw's ring
+layout, n = K, for comparison, its slopes worked out as tan(dπ/n), none at the horizon (outside the read's part): always
+the ring, with its own pitch and no inset, where draw's toolbar lies as a row while its buttons fit, so not draw's
+toolbar itself; there n = K buttons share the stage's half turn and the read's K places a quarter turn; under §3's map,
+σ = ½(s − 1/s), a button's π/n of the stage's turn is π/2n of the read's, one read place, so the count and the share
+agree (with f whole; for even K offset by half a place, and by f − round(f) more as the comparison row is dragged), if
+the read's row is taken in the note's s, which §8 leaves open; the page lays the row in σ without that map, so its rows
+are not set against each other through it (Claude's derivation). The read's row ends in a last place open to the horizon
+and nothing in the read's part wraps (the comparison row, draw's ring, does wrap), where the note makes the wrap
+geometry's (open, §8). Home is fixed at the row's left end, where the note has home where the finger is at the start of
+the pan (open, §8). [S20, D15, F10, F9, F8, §5: T148–T150]
 
 ## 6. The weight
 
