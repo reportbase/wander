@@ -218,44 +218,43 @@ none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, an
 where it falls on the relation space's. Here s is the paper's coordinate on the relation space and γ its parameter
 (reading: not anything the read knows as γ, though it knows its own picked point). [F1, D5, D6, S6, D14]
 
-**The places.** (The precise details are probably very different between relation spaces, Tom; reading: the details
-here are the scale m and the coordinate; whether the tangent layout is itself the universal geometry is open, §8.)
-Given K and the reader's median, K places holding equal shares (a premise; the stage below, derived under Claude's
-premises that it is linear in θ and the turn even, lays such places, so it is no independent support) have edges
+**The places.** (The precise details are probably very different between relation spaces, Tom; reading: the details here
+are the scale m and the coordinate; whether the tangent layout is itself the universal geometry is open, §8.) Given K
+and the reader's median, K places holding equal shares (a premise; the stage below, derived under Claude's premises that
+it is linear in θ and the turn even, lays such places, so it is no independent support, Claude's reading) have edges
 γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s only once the reader's median is chosen (in the stage's x, defined
-from s/γ, they do not depend on γ; on the reading of Tom's picked point, a line from home out, not s, they are laid
-from the point it picks). This is K split at its median (reading; for even K which split holds is open, §8): for even
-K, K/2 places lie on each side; for odd K the median falls inside the middle place, with (K − 1)/2 wholly on each side.
-Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median, the count between
-s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of fixed half-width d
-about it (d < γ) it is about K·(2/π)·(arctan(1 + d/γ) − arctan(1 − d/γ)) places, which grows as γ shrinks (0.52 of
-K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide,
-narrowest at s = 0 and widest toward s = ∞; its width over s is least at the median, π/K. On the two halves (Claude's
-mathematics, at K = 16, thumb 1): the edges against their count are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1
-before the median, a smooth rise, its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22,
-1.50, 1.87, 2.41, 3.30, 5.03, 10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each
-edge is near a fixed multiple of the last near the median (1.22 to 1.29) (reading: Tom's "logarithmic", open, §8);
-toward s = ∞ the rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the
-median from before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve,
-not to one half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s the
-half after is the mirror of the half before (reading: Tom's denominator and numerator that "switch places", at thumb 1;
-γ²/s otherwise). The same curve, every other edge, runs in the stage's |x| (the toolbar's; which layout the two halves
-are in is open, §8) from the focus (0, 0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03), where, when K is a multiple of 4, |x| =
-1 splits the K places laid from s = 0 into the K/2 nearest the focus and the K/2 farthest (the points of this curve at
-s = √2 − 1 and √2 + 1, the edges j = K/4 and j = 3K/4 of the places above when K is a multiple of 4, both needed for
-the split); it is not the reader's median (§2; an edge between two places for even K), which on the line from home out
-is at m, away from home (when K is a multiple of 4 the two points s = √2 ∓ 1 are both edges of the places above and
-centres of the stage's places, which §3 centres on its turns: the two sets of places differ); and s = 0 is the stage's
-seam. On the read's line from home (Claude's mathematics, under the premise of places of equal share and a premise of
-Claude's own, the even turn carried over to r/m, which Tom's "the cautchy takes care of the rest" does not fix, here in
-r/m, r the distance from home and m the picked point): the places' edges are m·tan(πj/2K), half the places between home
-and m for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²), is largest at home;
-within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, Tom's closer point (the π and arctangent describe
-the line from outside, since the read uses neither, §1; reading, §8). Taken as the paper's s, home at s = 0, where the
-stage has its seam and the relation space an end, this would fix the reader's place in it, which it has no idea of
-(Claude's identification, not Tom's words); as the read's own coordinate r ≥ 0, with no link to s, it would not. The
-two halves are on this line (against Tom's later horizon to horizon, open, §8; reading of Tom's "just home to the
-horizon"). [F2, F3, D6]
+from s/γ, they do not depend on γ; on the reading of Tom's picked point, a line from home out, not s, they are laid from
+the point it picks). This is K split at its median (reading; for even K which split holds is open, §8): for even K, K/2
+places lie on each side; for odd K the median falls inside the middle place, with (K − 1)/2 wholly on each side. Between
+s = 0 and s = r lie about K·(2/π)·arctan(r/γ) places, more as γ shrinks. About the median, the count between s/γ = 1/c
+and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of fixed half-width d about it (d
+< γ) it is about K·(2/π)·(arctan(1 + d/γ) − arctan(1 − d/γ)) places, which grows as γ shrinks (0.52 of K·(2/π) at γ = 1,
+0.91 at γ = 0.6, for d = 0.5). With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide, narrowest at s = 0 and
+widest toward s = ∞; its width over s is least at the median, π/K. On the two halves (Claude's mathematics, at K = 16,
+thumb 1): the edges against their count are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a smooth
+rise, its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03,
+10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a fixed multiple
+of the last near the median (1.22 to 1.29) (reading: Tom's "logarithmic", open, §8); toward s = ∞ the rise is faster, as
+1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from before it (0.41 to 0.53
+is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one half; the halves differ in s
+from 0, a smooth rise before and a very steep one after. Counted in 1/s the half after is the mirror of the half before
+(reading: Tom's denominator and numerator that "switch places", at thumb 1; γ²/s otherwise). The same curve, every other
+edge, runs in the stage's |x| (the toolbar's; which layout the two halves are in is open, §8) from the focus (0, 0.20,
+0.41, 0.67, 1, 1.50, 2.41, 5.03), where, when K is a multiple of 4, |x| = 1 splits the K places laid from s = 0 into the
+K/2 nearest the focus and the K/2 farthest (the points of this curve at s = √2 − 1 and √2 + 1, the edges j = K/4 and j =
+3K/4 of the places above when K is a multiple of 4, both needed for the split); it is not the reader's median (§2; an
+edge between two places for even K), which on the line from home out is at m, away from home (when K is a multiple of 4
+the two points s = √2 ∓ 1 are both edges of the places above and centres of the stage's places, which §3 centres on its
+turns: the two sets of places differ); and s = 0 is the stage's seam. On the read's line from home (Claude's
+mathematics, under the premise of places of equal share and a premise of Claude's own, the even turn carried over to
+r/m, which Tom's "the cautchy takes care of the rest" does not fix, here in r/m, r the distance from home and m the
+picked point): the places' edges are m·tan(πj/2K), half the places between home and m for even K (for odd K, m falls
+inside the middle place); the density, (2K/π)·m/(m² + r²), is largest at home; within r of home lie K·(2/π)·arctan(r/m)
+places, more as m shrinks, Tom's closer point (the π and arctangent describe the line from outside, since the read uses
+neither, §1; reading, §8). Taken as the paper's s, home at s = 0, where the stage has its seam and the relation space an
+end, this would fix the reader's place in it, which it has no idea of (Claude's identification, not Tom's words); as the
+read's own coordinate r ≥ 0, with no link to s, it would not. The two halves are on this line (against Tom's later
+horizon to horizon, open, §8; reading of Tom's "just home to the horizon"). [F2, F3, D6]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -473,31 +472,32 @@ point is ∞, it gives a large finite slope or none, as §5 reports) the orbit o
 generated by the turn π/n acting on σ, with no angle computed beyond τ and the nearest button's own tangent. (3) The
 spacing grows as 1 + σ², the tangent's derivative: even in the turn, widening in σ (§3's widths, §4's gaps). (4) The
 code reads a press back by one arctangent (the read uses no arctan, §1, and the toolbar is a mixture of things, Tom, so
-whether this read-back is geometry or the toolbar's engineering is open, §8; Claude's derivation: a point is placed
-without one, by comparing its slope with the place edges, which are tangents), and turning the ring changes f alone: the
-Cauchy's median stays at σ = 0, the bar's middle, and no turning changes its scale P; which button stands there changes.
-(5) The half turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon
-a reading of Tom's short answers; asked it, he did not understand the question, and asked whether the point is part of
-the geometry, he did not know), where the numbering mod n meets itself, the code's wrap (that the wrap is geometry is
-Tom's; that it falls here in the geometry is the same reading, left open when he was asked); that point is the seam of
-§5 and §3's s = 0 or ∞, and σ with it is a circle (the projective line). (6) P plays the Cauchy's scale (its value,
-pitch/tan(π/n), is the pitch, engineering, over a factor set by n, which on the reading of §8 is the read's K, which (7)
-sorts from the classical (reading); its role is geometry): P out is σ = ±1, §3's edges j = n/4 and 3n/4 (each n/4 from
-the focus's edge j = n/2) when n is a multiple of 4, and the button there when f is also whole. What the engineering
-does not reveal: whether the button pressed, held under the finger, is the read's home, and the median the write sets,
-since no control moves σ = 0. (7) K, discrete and continuous (the sorting Claude's, the mathematics derived): the
-density's shape, its median, quartiles and its scale in σ in (1) to (6) are the classical Cauchy's, the scale in σ (in
-pixels P carries n, (6)) (the classical does not ask about K, Tom; how this stands to n places of equal share and the
-group of order n being classical objects too is open, §8), and the count n and the group of order n in them are what (7)
-assigns to K; that the count n in them is what the toolbar adds, the read's K on §8's reading, is Claude's reading, put
-to Tom as a question that he answered with the insight, not a yes. K is discrete: n places, a count; the turn in steps
-of π/n, n of which close the cyclic group of (2); the numbering mod n, the wrap of (5); and flat buttons that leave gaps
-on the curve, the tolerance selecting the count (§2, §4). K is continuous: the places of equal share touch end to end,
-covering the line closed by (5)'s point with no gap and no overlap (§3, §4; that the point is the geometry's is (5)'s
-reading, open); the focus f takes every real value, as laid out at Tom's yes (Claude's narrowing from the code: it
-reduces f mod n, so f takes every value on the circle of length n; the page's focus in §5 runs on the unbounded line,
-which the circle is taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction; and the turn
-itself is continuous in f. [S19, F9, F8, D5, F3, F6, F2, F4]
+whether this read-back is geometry or the toolbar's engineering is open, §8; Claude's derivation: a point is placed in
+its place without one, by comparing its slope with the place edges, which are tangents; where inside the place, the
+fraction the drag needs, this does not give), and turning the ring changes f alone: the Cauchy's median stays at σ = 0,
+the bar's middle, and no turning changes its scale P; which button stands there changes. (5) The half turn closes: σ →
++∞ and σ → −∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon a reading of Tom's short
+answers; asked it, he did not understand the question, and asked whether the point is part of the geometry, he did not
+know), where the numbering mod n meets itself, the code's wrap (that the wrap is geometry is Tom's; that it falls here
+in the geometry is the same reading, left open when he was asked); that point is the seam of §5 and §3's s = 0 or ∞, and
+σ with it is a circle (the projective line). (6) P plays the Cauchy's scale (its value, pitch/tan(π/n), is the pitch,
+engineering, over a factor set by n, which on the reading of §8 is the read's K, which (7) sorts from the classical
+(reading); its role is geometry): P out is σ = ±1, §3's edges j = n/4 and 3n/4 (each n/4 from the focus's edge j = n/2)
+when n is a multiple of 4, and the button there when f is also whole. What the engineering does not reveal: whether the
+button pressed, held under the finger, is the read's home, and the median the write sets, since no control moves σ = 0.
+(7) K, discrete and continuous (the sorting Claude's, the mathematics derived): the density's shape, its median,
+quartiles and its scale in σ in (1) to (6) are the classical Cauchy's, the scale in σ (in pixels P carries n, (6)) (the
+classical does not ask about K, Tom; how this stands to n places of equal share and the group of order n being classical
+objects too is open, §8), and the count n and the group of order n in them are what (7) assigns to K; that the count n
+in them is what the toolbar adds, the read's K on §8's reading, is Claude's reading, put to Tom as a question that he
+answered with the insight, not a yes. K is discrete: n places, a count; the turn in steps of π/n, n of which close the
+cyclic group of (2); the numbering mod n, the wrap of (5); and flat buttons that leave gaps on the curve, the tolerance
+selecting the count (§2, §4). K is continuous: the places of equal share touch end to end, covering the line closed by
+(5)'s point with no gap and no overlap (§3, §4; that the point is the geometry's is (5)'s reading, open); the focus f
+takes every real value, as laid out at Tom's yes (Claude's narrowing from the code: it reduces f mod n, so f takes every
+value on the circle of length n; the page's focus in §5 runs on the unbounded line, which the circle is taken from), the
+nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction; and the turn itself is continuous in f. [S19, F9,
+F8, D5, F3, F6, F2, F4]
 
 **The worked example: the shv toolbar.** The shv toolbar is to be used as the worked example (Tom). Tom: the toolbar is
 not shv, it is a mixture of things (T148) [S19]. Tom asked whether the toolbar could be rewritten as a true embedded
@@ -507,9 +507,9 @@ ceasing to shrink after 53 to 57 in double precision, by K) as the least τ whos
 (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the
 slope 1 (the middle edge for even K; on the page it is dragged by hand, the page's comment calling it where the write
 sets it; who sets it is open, §8). A press is placed in its place by comparing its slope with the edges; where the paint
-falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which would need an
-arctangent (in the last place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no π, no N and no
-arctangent. Checked in a headless browser: the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative
+falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which the page does
+not compute (in the last place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no π, no N and
+no arctangent. Checked in a headless browser: the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative
 (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π: it is the root the halving
 finds (Claude's derivation), one π-free way; how the read has it is open (§8). Beside it the same places as equal shares
 (reading: as the read has them, the equal share Claude's premise), and draw's ring layout, n = K, for comparison, its
@@ -579,9 +579,9 @@ start and end are its own places, not the relation space's ends at s = 0 and ∞
   answered by Tom: a K is selected, the slots are laid so that the distortion is below the tolerance, and the median is
   set besides (reading: K selected by the distortion, joining the two). Tom orders it: first the slots are laid so that
   they seem continuous, then the median is set; conceptually, the details differing between relation spaces.
-- How the median is chosen, beyond its reflecting the thing's situation (reading: Tom's "dynamic choice", said of how
-  capacity is laid between the near and far fields, taken for the median: a dynamic choice, on factors known only to the
-  discrete thing).
+- How the median is chosen, beyond what Tom answered (small to focus near, large to focus far) and its reflecting the
+  thing's situation (reading: Tom's "dynamic choice", said of how capacity is laid between the near and far fields,
+  taken for the median: a dynamic choice, on factors known only to the discrete thing).
 - How the logarithmic falloff of impact stands to the places' widths, 1 + s²: places even in log s are not the stage's;
   whether "logarithmically" is loose, whether the falloff is the environment's and the Cauchy how the read meets it, or
   whether the two disagree.

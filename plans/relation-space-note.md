@@ -486,53 +486,55 @@ mathematics inside its items is derived.
   nearest button's own tangent σ₀ (F8). (3) The spacing grows as 1 + σ², the tangent's derivative: the places are even
   in the turn and widen in σ (F2's widths, F4's gaps). (4) The code reads a press back by one arctangent (the read uses
   no arctangent, D15, and the toolbar is a mixture of things, T148, so whether this read-back is geometry or the
-  toolbar's engineering is open, §4; Claude's derivation: a point is placed without one, by comparing its slope with the
-  place edges, which are tangents), and turning the ring changes f alone: the Cauchy's median stays at σ = 0, the bar's
-  middle, and no turning changes its scale P; which button stands there changes. (5) The half turn closes: σ → +∞ and σ
-  → −∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon a reading: asked it, Tom did not
-  understand the question, T136; asked whether the point is part of the geometry, he did not know, T137), where the
-  numbering mod n meets itself, the code's wrap (that the wrap is geometry is T121 and T127; that it falls here, in the
-  geometry, is the same reading, left open by T137); that point is F6's seam and F3's s = 0 or ∞, and σ with it is a
-  circle (the projective line). (6) P plays the Cauchy's scale (its value, pitch/tan(π/n), is the pitch, engineering,
-  over a factor set by n, which on the reading of §4 is the read's K, which (7) sorts from the classical (reading); its
-  role is geometry): P out is σ = ±1, F2's edges j = n/4 and 3n/4 (each n/4 from the focus's edge j = n/2) when n is a
-  multiple of 4, and the button there when f is also whole. What the engineering does not reveal: whether the button
-  pressed, held under the finger (F8), is the read's home (D6, §4), and the median the write sets (T39), since no
-  control moves σ = 0 (F8). (7) K, discrete and continuous (T140, laid out under T141; the sorting Claude's, the
-  mathematics derived): the density's shape, its median, quartiles and its scale in σ in (1) to (6) are the classical
-  Cauchy's, the scale in σ (in pixels P carries n, (6)) (the classical does not ask about K, T139; how this stands to n
-  places of equal share and the group of order n being classical objects too is open, §4), and the count n and the group
-  of order n in them are what (7) assigns to K; that the count n in them is what the toolbar adds, the read's K on §4's
-  reading, is Claude's reading, put to Tom as a question that T140 answered with the insight, not a yes. K is discrete:
-  n places, a count; the turn in steps of π/n, n of which close the cyclic group of (2); the numbering mod n, the wrap
-  of (5); and flat buttons that leave gaps on the curve, the tolerance selecting the count (S8, F4). K is continuous:
-  the places of equal share touch end to end, covering the line closed by (5)'s point with no gap and no overlap (F2,
-  F4; that the point is the geometry's is (5)'s reading, open); the focus f takes every real value, as laid out at
-  T141's yes (Claude's narrowing from the code: it reduces f mod n, so f takes every value on the circle of length n;
-  F5's F, on the page, runs on the unbounded line, which the circle is taken from), the nearest button's σ₀ =
-  tan((round(f) − f)π/n) carrying the fraction (F8); and the turn itself is continuous in f (F8).
+  toolbar's engineering is open, §4; Claude's derivation: a point is placed in its place without one, by comparing its
+  slope with the place edges, which are tangents; where inside the place, the fraction the drag needs, this does not
+  give), and turning the ring changes f alone: the Cauchy's median stays at σ = 0, the bar's middle, and no turning
+  changes its scale P; which button stands there changes. (5) The half turn closes: σ → +∞ and σ → −∞ are one point, the
+  code's horizon at π/2 (that it is the geometry's horizon a reading: asked it, Tom did not understand the question,
+  T136; asked whether the point is part of the geometry, he did not know, T137), where the numbering mod n meets itself,
+  the code's wrap (that the wrap is geometry is T121 and T127; that it falls here, in the geometry, is the same reading,
+  left open by T137); that point is F6's seam and F3's s = 0 or ∞, and σ with it is a circle (the projective line). (6)
+  P plays the Cauchy's scale (its value, pitch/tan(π/n), is the pitch, engineering, over a factor set by n, which on the
+  reading of §4 is the read's K, which (7) sorts from the classical (reading); its role is geometry): P out is σ = ±1,
+  F2's edges j = n/4 and 3n/4 (each n/4 from the focus's edge j = n/2) when n is a multiple of 4, and the button there
+  when f is also whole. What the engineering does not reveal: whether the button pressed, held under the finger (F8), is
+  the read's home (D6, §4), and the median the write sets (T39), since no control moves σ = 0 (F8). (7) K, discrete and
+  continuous (T140, laid out under T141; the sorting Claude's, the mathematics derived): the density's shape, its
+  median, quartiles and its scale in σ in (1) to (6) are the classical Cauchy's, the scale in σ (in pixels P carries n,
+  (6)) (the classical does not ask about K, T139; how this stands to n places of equal share and the group of order n
+  being classical objects too is open, §4), and the count n and the group of order n in them are what (7) assigns to K;
+  that the count n in them is what the toolbar adds, the read's K on §4's reading, is Claude's reading, put to Tom as a
+  question that T140 answered with the insight, not a yes. K is discrete: n places, a count; the turn in steps of π/n, n
+  of which close the cyclic group of (2); the numbering mod n, the wrap of (5); and flat buttons that leave gaps on the
+  curve, the tolerance selecting the count (S8, F4). K is continuous: the places of equal share touch end to end,
+  covering the line closed by (5)'s point with no gap and no overlap (F2, F4; that the point is the geometry's is (5)'s
+  reading, open); the focus f takes every real value, as laid out at T141's yes (Claude's narrowing from the code: it
+  reduces f mod n, so f takes every value on the circle of length n; F5's F, on the page, runs on the unbounded line,
+  which the circle is taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction (F8); and the
+  turn itself is continuous in f (F8).
 - **F10. The shv toolbar, the worked example** (D15, S20; D10, F2, F3, F8, F9). `shv-toolbar.html` lays a read's K
   places from home to the horizon, each edge by tangent addition from one tangent: one tangent τ, closed on by halving
-  from above (80 halvings, the bracket ceasing to shrink after 53 to 57 in double precision, by K) as the least τ whose
-  K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ),
-  in pixels m·eⱼ, m the median, at the slope 1 (the middle edge for even K; on the page it is dragged by hand, the
-  page's comment calling it where the write sets it; who sets it is open, §4). A press is placed in its place by
-  comparing its slope with the edges; where the paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying
-  inside the place, not its share, which would need an arctangent (in the last place, open to the horizon, by 1 − 1/(1 +
-  s − e_{K−1})); the read's part names no π, no N and no arctangent. Checked (headless browser, 1 Jan 2027): the edges
-  agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from
-  2 to 48. So the one tangent needs no π: it is the root the halving finds (Claude's derivation), which shows one π-free
-  way to have it; how the read has it is open (§4). Beside it the same places as equal shares (reading: as the read has
-  them, the equal share Claude's premise, F2, §4), and draw's ring layout, n = K, for comparison: always the ring, with
-  its own pitch and no inset, where draw's toolbar lies as a row while its buttons fit (F8), so not draw's toolbar
-  itself (the page works each slope out as tan(dπ/n) and gives none at the horizon). There n = K buttons share the
-  stage's half turn and the read's K places a quarter turn; under F3's map, σ = ½(s − 1/s), a button's π/n of the
-  stage's turn is π/2n of the read's, one read place, so the count and the share agree (with f whole, as F3 has it; for
-  even K offset by half a place, and by f − round(f) more as the comparison row is dragged), if the read's row is taken
-  in the note's s, which D6 and §4 leave open; the page lays the row in σ without that map, so its rows are not set
-  against each other through F3 (Claude's derivation). The read's row ends in a last place open to the horizon and
-  nothing in the read's part wraps (the comparison row, draw's ring, does wrap), where S10 makes the wrap geometry's
-  (open, §4). Home is fixed at the row's left end; by D6 home is where the finger is at the start of the pan (open, §4).
+  from above (80 halvings, the bracket ceasing to shrink after 53 to 57 in double precision, by K) as the least τ
+  whose K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1
+  − eⱼτ), in pixels m·eⱼ, m the median, at the slope 1 (the middle edge for even K; on the page it is dragged by hand,
+  the page's comment calling it where the write sets it; who sets it is open, §4). A press is placed in its place by
+  comparing its slope with the edges; where the paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a
+  laying inside the place, not its share, which the page does not compute (in the last place, open to the horizon, by
+  1 − 1/(1 + s − e_{K−1})); the read's part names no π, no N and no arctangent. Checked (headless browser, 1 Jan
+  2027): the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³
+  absolute) for K from 2 to 48. So the one tangent needs no π: it is the root the halving finds (Claude's derivation),
+  which shows one π-free way to have it; how the read has it is open (§4). Beside it the same places as equal shares
+  (reading: as the read has them, the equal share Claude's premise, F2, §4), and draw's ring layout, n = K, for
+  comparison: always the ring, with its own pitch and no inset, where draw's toolbar lies as a row while its buttons
+  fit (F8), so not draw's toolbar itself (the page works each slope out as tan(dπ/n) and gives none at the horizon).
+  There n = K buttons share the stage's half turn and the read's K places a quarter turn; under F3's map, σ = ½(s −
+  1/s), a button's π/n of the stage's turn is π/2n of the read's, one read place, so the count and the share agree
+  (with f whole, as F3 has it; for even K offset by half a place, and by f − round(f) more as the comparison row is
+  dragged), if the read's row is taken in the note's s, which D6 and §4 leave open; the page lays the row in σ without
+  that map, so its rows are not set against each other through F3 (Claude's derivation). The read's row ends in a last
+  place open to the horizon and nothing in the read's part wraps (the comparison row, draw's ring, does wrap), where
+  S10 makes the wrap geometry's (open, §4). Home is fixed at the row's left end; by D6 home is where the finger is at
+  the start of the pan (open, §4).
 
 ## 4. Open
 
