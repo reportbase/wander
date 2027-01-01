@@ -108,31 +108,31 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   is its capacity, K, split at its median (T93); it knows where it stands (T89), not where that is in the relation space
   (T59, T87).)
 - **S7. The median.** Tom does not think the median is forced; it is needed for K (how this stands to T93's "median
-  splits K", which T98 puts in place of T33's "K follows from the median", is open, §4), and a median is absolutely
-  required somehow (T32; reading: of the reader's median, which T99 leaves open, §4). Half the read's capacity lies
-  before it and half after (T52, T106). Before the median it is proportional in terms of home; after the median it is
-  logarithmic in terms of the horizon (T106; T108 is the later word on the halves, what its "other way around" turns
-  round being open, §4). After the median, the denominator and numerator switch places (T107; reading: the exchange
-  about the reader's median, in the note's coordinate s counted past it as γ²/s, which is 1/s only at thumb 1; s → 1/s
-  itself swaps about the relation space's median, D14, which the read does not know; what the read itself counts, having
-  no idea what a and b are, S6, is open, §4). Other way around: before the median it is a smooth proportional curve,
-  after the median a very steep logarithmic curve (T108; what "other way around" turns round is open, §4; reading: the
-  curve of where the places' edges fall against their count 1 to K, F2). The embedded read defines the median of the
-  tangent curve (T109). Asked whether the zoom is the read moving the median along the tangent curve, Tom said yes: the
-  embedded read splits the tangent curve, putting 1/2 boxes on each side (T110). (Reading: K fixes that half its boxes
-  lie on each side of the median; from outside, in the note's coordinate s (whether the line from home is s is open,
-  §4), the median shows as γ, where the curve γ·tan(πj/2K) passes s = γ; the curve has no kink or inflection there,
-  convex and steepening throughout, the median being where its ratio from edge to edge is least, F2; how the move shows
-  on the paint is open, §4; Claude's join of T110 to T111: what the read moves is the point it picks, D6, T110's median
-  moved and T111's point picked possibly differing.) The read picks a point away from home to define the median, and a
-  closer picked point means more of the K capacity is closer to home (T111). The median is also set, which changes how
-  much paint falls in each bucket (T112; reading, under F2's premises: moving m moves every edge m·tan(πj/2K), so each
-  place covers another stretch of the paint). (Reading, T109 with T39: by S13's reading approved in T92, the reader sets
-  its median by its own write.) Tom does not think a = b is preferred: the embedded reader has no idea where it is
-  located in the relation space (T59, T87). The write sets the median, and so defines the near field and the far field
-  for the read (T39). The embedded read has no idea where a = b is: it sits on the relation space, but has no idea where
-  (T87). a = b is very important, just not to the embedded read (T93). The read is all about its capacity; its median is
-  for K: it splits K (T93).
+  splits K", which T98 puts in place of T33's "with a median, k follows naturally", is open, §4), and a median is
+  absolutely required somehow (T32; reading: of the reader's median, which T99 leaves open, §4). Half the read's
+  capacity lies before it and half after (T52, T106). Before the median it is proportional in terms of home; after the
+  median it is logarithmic in terms of the horizon (T106; T108 is the later word on the halves, what its "other way
+  around" turns round being open, §4). After the median, the denominator and numerator switch places (T107; reading: the
+  exchange about the reader's median, in the note's coordinate s counted past it as γ²/s, which is 1/s only at thumb 1;
+  s → 1/s itself swaps about the relation space's median, D14, which the read does not know; what the read itself
+  counts, having no idea what a and b are, S6, is open, §4). Other way around: before the median it is a smooth
+  proportional curve, after the median a very steep logarithmic curve (T108; what "other way around" turns round is
+  open, §4; reading: the curve of where the places' edges fall against their count 1 to K, F2). The embedded read
+  defines the median of the tangent curve (T109). Asked whether the zoom is the read moving the median along the tangent
+  curve, Tom said yes: the embedded read splits the tangent curve, putting 1/2 boxes on each side (T110). (Reading: K
+  fixes that half its boxes lie on each side of the median; from outside, in the note's coordinate s (whether the line
+  from home is s is open, §4), the median shows as γ, where the curve γ·tan(πj/2K) passes s = γ; the curve has no kink
+  or inflection there, convex and steepening throughout, the median being where its ratio from edge to edge is least,
+  F2; how the move shows on the paint is open, §4; Claude's join of T110 to T111: what the read moves is the point it
+  picks, D6, T110's median moved and T111's point picked possibly differing.) The read picks a point away from home to
+  define the median, and a closer picked point means more of the K capacity is closer to home (T111). The median is also
+  set, which changes how much paint falls in each bucket (T112; reading, under F2's premises: moving m moves every edge
+  m·tan(πj/2K), so each place covers another stretch of the paint). (Reading, T109 with T39: by S13's reading approved
+  in T92, the reader sets its median by its own write.) Tom does not think a = b is preferred: the embedded reader has
+  no idea where it is located in the relation space (T59, T87). The write sets the median, and so defines the near field
+  and the far field for the read (T39). The embedded read has no idea where a = b is: it sits on the relation space, but
+  has no idea where (T87). a = b is very important, just not to the embedded read (T93). The read is all about its
+  capacity; its median is for K: it splits K (T93).
 - **S8. K and the error dial.** (Reading, D8: K is the read's capacity. On the page, the K the dial sets is the count of
   buttons sharing its half turn, which is the array's n of F8, the read's K by Claude's reading, open, §4; the count its
   bar shows is engineering by S18's reading of T134; the note keeps the page's name.) Its median splits it (T93,
@@ -511,28 +511,28 @@ mathematics inside its items is derived.
   reduces f mod n, so f takes every value on the circle of length n; F5's F, on the page, runs on the unbounded line,
   which the circle is taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction (F8); and the
   turn itself is continuous in f (F8).
-- **F10. The shv toolbar, the worked example** (D15, S20; D10, F2, F9). `shv-toolbar.html` lays a read's K places from
-  home to the horizon, each edge by tangent addition from one tangent: one tangent τ, closed on by halving from above
-  (80 halvings, to the last bit or two in double precision) as the least τ whose K-fold sum from 0 reaches the horizon
-  (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the
-  slope 1 (the middle edge for even K; on the page it is dragged by hand, the page's comment calling it where the write
-  sets it; who sets it is open, §4). A press is placed in its place by comparing its slope with the edges; where the
-  paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which would
-  need an arctangent (in the last place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no π,
-  no N and no arctangent. Checked (headless browser, 1 Jan 2027): the edges agree with tan(πj/2K), named from outside,
-  to 2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π: it
-  is the root the halving finds (Claude's derivation), which shows one π-free way to have it; how the read has it is
-  open (§4). Beside it the same places as equal shares (reading: as the read has them, the equal share Claude's premise,
-  F2, §4), and draw's ring layout, n = K, for comparison: always the ring, with its own pitch and no inset, where draw's
-  toolbar lies as a row while its buttons fit (F8), so not draw's toolbar itself (the page works each slope out as
-  tan(dπ/n) and gives none at the horizon). There n = K buttons share the stage's half turn and the read's K places a
-  quarter turn; under F3's map, σ = ½(s − 1/s), a button's π/n of the stage's turn is π/2n of the read's, one read
-  place, so the count and the share agree (with f whole, as F3 has it; for even K offset by half a place, and by f −
-  round(f) more as the comparison row is dragged), if the read's row is taken in the note's s, which D6 and §4 leave
-  open; the page lays the row in σ without that map, so its rows are not set against each other through F3 (Claude's
-  derivation). The read's row ends in a last place open to the horizon and nothing in the read's part wraps (the
-  comparison row, draw's ring, does wrap), where S10 makes the wrap geometry's (open, §4). Home is fixed at the row's
-  left end; by D6 home is where the finger is at the start of the pan (open, §4).
+- **F10. The shv toolbar, the worked example** (D15, S20; D10, F2, F3, F8, F9). `shv-toolbar.html` lays a read's K
+  places from home to the horizon, each edge by tangent addition from one tangent: one tangent τ, closed on by halving
+  from above (80 halvings, to the last bit or two in double precision) as the least τ whose K-fold sum from 0 reaches
+  the horizon (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the
+  median, at the slope 1 (the middle edge for even K; on the page it is dragged by hand, the page's comment calling it
+  where the write sets it; who sets it is open, §4). A press is placed in its place by comparing its slope with the
+  edges; where the paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its
+  share, which would need an arctangent (in the last place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's
+  part names no π, no N and no arctangent. Checked (headless browser, 1 Jan 2027): the edges agree with tan(πj/2K),
+  named from outside, to 2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one
+  tangent needs no π: it is the root the halving finds (Claude's derivation), which shows one π-free way to have it; how
+  the read has it is open (§4). Beside it the same places as equal shares (reading: as the read has them, the equal
+  share Claude's premise, F2, §4), and draw's ring layout, n = K, for comparison: always the ring, with its own pitch
+  and no inset, where draw's toolbar lies as a row while its buttons fit (F8), so not draw's toolbar itself (the page
+  works each slope out as tan(dπ/n) and gives none at the horizon). There n = K buttons share the stage's half turn and
+  the read's K places a quarter turn; under F3's map, σ = ½(s − 1/s), a button's π/n of the stage's turn is π/2n of the
+  read's, one read place, so the count and the share agree (with f whole, as F3 has it; for even K offset by half a
+  place, and by f − round(f) more as the comparison row is dragged), if the read's row is taken in the note's s, which
+  D6 and §4 leave open; the page lays the row in σ without that map, so its rows are not set against each other through
+  F3 (Claude's derivation). The read's row ends in a last place open to the horizon and nothing in the read's part wraps
+  (the comparison row, draw's ring, does wrap), where S10 makes the wrap geometry's (open, §4). Home is fixed at the
+  row's left end; by D6 home is where the finger is at the start of the pan (open, §4).
 
 ## 4. Open
 
