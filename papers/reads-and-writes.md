@@ -132,11 +132,12 @@ places (reading; for even K an edge between two), and what a small or large medi
 how much of its K it lays near home (Tom: the read simply picks a point away from home to define the median, the Cauchy,
 which is the tangent, takes care of the rest, and a closer picked point means more of the K capacity is closer to home)
 (Tom: the embedded read has no idea about the relation space, only its own K and how it laid it over the Cauchy density;
-it adds no questions about the relation space and is only concerned how to lay its K). The reader's median is relative
-to the location of the discrete thing, not to the relation space, and is created by the choice of a thumb: the thumb and
-the median are the same idea (reading: Tom's median in both these sentences, the one relative to the discrete thing and
-the one that is the thumb's idea, taken as the reader's, open, §8). (Reading: so the thing need not know where it is in
-the relation space to place it; it knows where it stands.) [S7, S16, D6, D14, §4]
+it adds no questions about the relation space and is only concerned how to lay its K). The median is relative to the
+read, not the relation space (Tom, T60). The reader's median is relative to the location of the discrete thing, not to
+the relation space, and is created by the choice of a thumb: the thumb and the median are the same idea (reading: Tom's
+median in both these sentences, the one relative to the discrete thing and the one that is the thumb's idea, taken as
+the reader's, open, §8). (Reading: so the thing need not know where it is in the relation space to place it; it knows
+where it stands.) [S7, S16, D6, D14, §4]
 
 **The relation space's median.** It is a different median. Where it is (reading, which Tom approved as "at a = b", known
 from outside; not known to the embedded read, from Tom's words that it has no idea where a = b is): the relation space's
@@ -378,17 +379,20 @@ with the stretch K along; the circle has no end of its own, so the seam is the s
 discrete meeting the continuous (reading: the wrap around as this seam). [S9, S10, D11, F6]
 
 **The worked example: the shv toolbar.** The shv toolbar is the worked example (Tom). Tom: the toolbar is not shv, it is
-a mixture of things; asked whether it could be rewritten as a true embedded reader, he approved a demo page.
-`shv-toolbar.html` lays a read's K places from home to the horizon by tangent addition alone: one tangent τ, found by
-halving as the least τ whose K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or below 0), and each edge
-eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, where the write sets it, at the slope 1 (the middle edge for
-even K). A press is placed in its place by comparing its slope with the edges; where the paint falls inside its place is
-drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which would need an arctangent; the read's part
-names no π, no N and no arctangent. Checked in a headless browser: the edges agree with tan(πj/2K), named from outside,
-to 2.6·10⁻¹⁴ relative (the worst, at K = 47) for K from 2 to 48. So the one tangent needs no π: it is the root the
-halving finds (Claude's derivation). Beside it the same places as the read has them, each an equal share, and draw's
-toolbar's buttons put where draw puts them, n = K, for comparison. Home is fixed at the row's left end, where the note
-has home where the finger is at the start of the pan (open, §8). Draw's toolbars are not changed (Tom).
+a mixture of things (T148). Tom asked whether the toolbar could be rewritten as a true embedded reader (T149), and said
+yes to a demo page (T150). `shv-toolbar.html` lays a read's K places from home to the horizon by tangent addition alone:
+one tangent τ, found by halving as the least τ whose K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or
+below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the slope 1 (the middle edge for
+even K; on the page it is dragged by hand; who sets it is open, §8). A press is placed in its place by comparing its
+slope with the edges; where the paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the
+place, not its share, which would need an arctangent (in the last place, open to the horizon, by 1 − 1/(1 + s −
+e_{K−1})); the read's part names no π, no N and no arctangent. Checked in a headless browser: the edges agree with
+tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So
+the one tangent needs no π: it is the root the halving finds (Claude's derivation). Beside it the same places as the
+read has them, each an equal share, and draw's toolbar's buttons put where draw puts them, n = K, for comparison; there
+n = K buttons share a half turn and the read's K places a quarter turn, so each button spans two of the read's places,
+not the same K slots (open, §8). Home is fixed at the row's left end, where the note has home where the finger is at the
+start of the pan (open, §8). Draw's toolbars are not to be changed (Tom, an instruction on the work).
 `fisheye-dial.html` reads a press back by the same arctangent as draw. [S20, D15, F10, F9, F8]
 
 **The toolbar, as draw lays it.** The toolbars are working, what they are doing is to be found by reverse engineering
@@ -648,6 +652,12 @@ space is, or who knows its start, end or size, are questions about the relation 
   read has no idea of N" a known count of items is N; and the read uses no arctangent, by which the toolbar reads a
   press back. The toolbar is not shv; it is a mixture of things (Tom). Whether its n is the read's K or an N is open.
   [§4, D15, S19, F9]
+- The toolbars as the source of truth: Tom's words make the toolbars the source of truth, read as their being correct
+  where the note differs on what they do; the toolbar is not shv, a mixture (Tom), and the read uses no π, N or arctan,
+  which draw's toolbar uses; whether draw's toolbar is the truth about the read or about what the toolbar does only, and
+  which toolbar is named, is open. [§4, S17, S19, D15]
+- The slots on the worked example's page: n = K buttons over a half turn against the read's K places over a quarter
+  turn, where the note has them the same K slots; which is meant is open. [§4, F10, S10]
 - Home in the worked example: `shv-toolbar.html` fixes home at the row's left end, where the note has home where the
   finger is at the start of the pan; how the worked example takes home from the finger is open. [§4, F10, D6]
 - Which count is K: open, asked of Tom. He made the read's K the count the viewport shows, then called that count
