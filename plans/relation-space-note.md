@@ -250,7 +250,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   N" (by T146 it does use geometry, its π-free part, and not π or N: reading); T144, "no arctan", answered Claude's
   question whether the read does not use geometry, π or N; T145 sent Claude to the archived paper when asked to record
   that.
-- **S20. The worked example.** The shv toolbar is the worked example (T151). Draw's toolbars are not changed (T153).
+- **S20. The worked example.** The shv toolbar is the worked example (T151). (T153, "don't change draw toolbars", is an
+  instruction on the work, not a statement of the physics; it withdrew the draw change T151's yes had been taken for.)
 
 ## 3. What follows
 
@@ -258,8 +259,8 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 premise of Claude's (F1's even turn in s/γ, and in r/m on the line from home, F2; F3's stage linear in θ, F5's K taken
 the same across reads; F2's K given and places of equal share) it says so, and what rests on it is conditional on it
 (open, §4); F4's and F5's comparisons with the page are checks against its code, not derivations, and F8 is a report of
-draw's code (S17), not a derivation; F9 sorts F8 into engineering and geometry by Claude's reading (S19); only the
-mathematics inside its items is derived.
+draw's code (S17), not a derivation; F10 is a report of a page, its one derivation the π-free root the halving finds; F9
+sorts F8 into engineering and geometry by Claude's reading (S19); only the mathematics inside its items is derived.
 
 - **F1. The Cauchy** (S11, D5, D6, D14). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the
   even turn of S11; uniform in a would give another law, and uniform in s on s ≥ 0 none, since it cannot be normalized.
@@ -506,17 +507,21 @@ mathematics inside its items is derived.
   runs on the unbounded line, which the circle is taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying
   the fraction (F8); and the turn itself is continuous in f (F8).
 - **F10. The shv toolbar, the worked example** (D15, T149, T150, S20; D10, F2, F9). `shv-toolbar.html` lays a read's K
-  places from home to the horizon by tangent addition alone: one tangent τ, found by halving as the least τ whose K-fold
-  sum from 0 reaches the horizon (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in
-  pixels m·eⱼ, m the median, where the write sets it, at the slope 1 (the middle edge for even K). A press is placed in
-  its place by comparing its slope with the edges; where the paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ −
-  eⱼ), a laying inside the place, not its share, which would need an arctangent; the read's part names no π, no N and no
-  arctangent. Checked (headless browser, 1 Jan 2027): the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴
-  relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π: it is the root
-  the halving finds (Claude's derivation), which answers §4's question how the read has it. Beside it the same places as
-  the read has them, each an equal share, and draw's toolbar's buttons put where F8 says draw puts them, n = K, for
-  comparison (the page works each slope out as tan(dπ/n) and gives none at the horizon). Home is fixed at the row's left
-  end; by D6 home is where the finger is at the start of the pan (open, §4).
+  places from home to the horizon by tangent addition alone: one tangent τ, found by halving as the least τ whose
+  K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 −
+  eⱼτ), in pixels m·eⱼ, m the median, at the slope 1 (the middle edge for even K; on the page it is dragged by hand,
+  the page's comment calling it where the write sets it; who sets it is open, §4). A press is placed in its place by
+  comparing its slope with the edges; where the paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a
+  laying inside the place, not its share, which would need an arctangent (in the last place, open to the horizon, by 1
+  − 1/(1 + s − e_{K−1})); the read's part names no π, no N and no arctangent. Checked (headless browser, 1 Jan 2027):
+  the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³
+  absolute) for K from 2 to 48. So the one tangent needs no π: it is the root the halving finds (Claude's derivation),
+  which answers §4's question how the read has it. Beside it the same places as the read has them, each an equal
+  share, and draw's toolbar's buttons put where F8 says draw puts them, n = K, for comparison (the page works each
+  slope out as tan(dπ/n) and gives none at the horizon). There n = K buttons share a half turn and the read's K places
+  a quarter turn, so each button spans the turn of two of the read's places: on this page the read's places and the
+  toolbar's slots are not the same K slots that S10 has them (open, §4). Home is fixed at the row's left end; by D6
+  home is where the finger is at the start of the pan (open, §4).
 
 ## 4. Open
 
@@ -625,6 +630,12 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   reading of T142 a known count of items is N, of which the read has no idea; and D15 (T146) rules out the arctangent by
   which the toolbar reads a press back. The toolbar is not shv; it is a mixture of things (T148). Whether its n is the
   read's K or an N is open.
+- The toolbars as the source of truth: S17 reads T129 as the toolbars being correct where the note differs on what they
+  do; T148 says the toolbar is not shv, a mixture, and D15 has the read use no π, N or arctan, which draw's toolbar
+  uses; whether T129 makes draw's toolbar the truth about the read, or about what the toolbar does only, and which
+  toolbar it now names, is open.
+- The slots on the worked example's page: its comparison row has n = K buttons over a half turn against the read's K
+  places over a quarter turn (F10), where S10 has them the same K slots; which is meant is open.
 - Home in the shv toolbar: `shv-toolbar.html` fixes home at the row's left end, where D6 (T118 to T120) has home where
   the finger is at the start of the pan; how the worked example takes home from the finger is open (F10).
 - Which count is K: open, asked of Tom. T131 made the read's K the count the viewport shows; T134 makes that count
