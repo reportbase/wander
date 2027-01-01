@@ -260,9 +260,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 premise of Claude's (F1's even turn in s/γ, and in r/m on the line from home, F2; F3's stage linear in θ, F5's K taken
 the same across reads; F2's K given and places of equal share) it says so, and what rests on it is conditional on it
 (open, §4); F4's and F5's comparisons with the page are checks against its code, not derivations, and F8 is a report of
-draw's code (S17), not a derivation; F10 is a report of a page, with two derivations of Claude's, the π-free root the
-halving closes on and, under F3's map, a button's share of the stage's turn as one read place; F9 sorts F8 into
-engineering and geometry by Claude's reading (S19); only the mathematics inside its items is derived.
+draw's code (S17), not a derivation; F10 is a report of a page, with three derivations of Claude's: the π-free root the
+halving closes on; under F3's map, a button's share of the stage's turn as one read place; and the page's rows not set
+against each other through that map; F9 sorts F8 into engineering and geometry by Claude's reading (S19); only the
+mathematics inside its items is derived.
 
 - **F1. The Cauchy** (S11, D5, D6, D14). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the
   even turn of S11; uniform in a would give another law, and uniform in s on s ≥ 0 none, since it cannot be normalized.
@@ -423,17 +424,17 @@ engineering and geometry by Claude's reading (S19); only the mathematics inside 
   representative), at the bar's middle, (W − inset)/2 from the strip's left edge, the inset the pinned menu button's
   room, each drawn flat at its own width, P·σ pixels from the middle, σ = tan((k − f)π/n), with P = pitch/tan(π/n), the
   pitch the widest button as measured and cached (the code's comment: "a culled chip reports 0", so a button not shown
-  can leave it narrower; 32 px where nothing measures wider) and 16 px, so the focus's neighbours stand a pitch apart.
-  The slopes come from one tangent, τ = tan(π/n): the nearest button's own σ₀ = tan((round(f) − f)π/n), then out by
-  tangent addition, σ′ = (σ + τ)/(1 − στ) one way and σ′ = (σ − τ)/(1 + στ) the other, for at most n/2 steps each way,
-  stopping early where the denominator is at or below 0. Button numbers are taken mod n, so there is a wrap, and since
-  the n buttons share a half turn and the steps stop at n/2 or where the denominator is at or below 0, it is at the turn
-  π/2 from the focus, where the code's half turn ends and its two far ends meet (the code's comment calls it "the
-  horizon": the steps stop "at the horizon (the denominator at or below 0)", and a button not reached is "round the back
-  of the turn"; the viewport has no horizon, T133): for even n with whole f the button n/2 ahead of the focus is the one
-  n/2 behind and falls there; otherwise the wrap falls between two buttons unless f puts one there. A button at the
-  horizon gets in floating point a slope of order 10¹⁵ (n = 12, f = 0), none (n = 40, f = 0, the rounded denominator at
-  or below 0) or a large positive one where the tie stands a quarter turn ahead (n = 13, f = 0.5, button 7, which
+  can leave it narrower; 32 px where nothing measures) and 16 px, so the focus's neighbours stand a pitch apart. The
+  slopes come from one tangent, τ = tan(π/n): the nearest button's own σ₀ = tan((round(f) − f)π/n), then out by tangent
+  addition, σ′ = (σ + τ)/(1 − στ) one way and σ′ = (σ − τ)/(1 + στ) the other, for at most n/2 steps each way, stopping
+  early where the denominator is at or below 0. Button numbers are taken mod n, so there is a wrap, and since the n
+  buttons share a half turn and the steps stop at n/2 or where the denominator is at or below 0, it is at the turn π/2
+  from the focus, where the code's half turn ends and its two far ends meet (the code's comment calls it "the horizon":
+  the steps stop "at the horizon (the denominator at or below 0)", and a button not reached is "round the back of the
+  turn"; the viewport has no horizon, T133): for even n with whole f the button n/2 ahead of the focus is the one n/2
+  behind and falls there; otherwise the wrap falls between two buttons unless f puts one there. A button at the horizon
+  gets in floating point a slope of order 10¹⁵ (n = 12, f = 0), none (n = 40, f = 0, the rounded denominator at or below
+  0) or a large positive one where the tie stands a quarter turn ahead (n = 13, f = 0.5, button 7, which
   `fisheye-dial.html`'s `slope` labels behind); either way its place is off the bar and it is not drawn, as for any
   button whose place lies past the bar's ends; so the bar shows a window of the n. The viewport, the bar's two ends, has
   an arbitrary width and no horizon (T133): with no inset it ends at the turn arctan(W/2P) each way from the middle, W
@@ -511,24 +512,24 @@ engineering and geometry by Claude's reading (S19); only the mathematics inside 
   the fraction (F8); and the turn itself is continuous in f (F8).
 - **F10. The shv toolbar, the worked example** (D15, S20; D10, F2, F9). `shv-toolbar.html` lays a read's K places from
   home to the horizon, each edge by tangent addition from one tangent: one tangent τ, closed on by halving from above
-  (to within 2⁻⁸⁰) as the least τ whose K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or below 0),
-  and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the slope 1 (the middle edge for even K; on
-  the page it is dragged by hand, the page's comment calling it where the write sets it; who sets it is open, §4). A
-  press is placed in its place by comparing its slope with the edges; where the paint falls inside its place is drawn by
-  (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which would need an arctangent (in the last place,
-  open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no π, no N and no arctangent. Checked
-  (headless browser, 1 Jan 2027): the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative (the worst,
-  at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π: it is the root the halving finds
-  (Claude's derivation), which shows one π-free way to have it; how the read has it is open (§4). Beside it the same
-  places as the read has them, each an equal share, and draw's ring layout, n = K, for comparison: always the ring, with
-  its own pitch and no inset, where draw's toolbar lies as a row while its buttons fit (F8), so not draw's toolbar
-  itself (the page works each slope out as tan(dπ/n) and gives none at the horizon). There n = K buttons share the
-  stage's half turn and the read's K places a quarter turn; under F3's map, σ = ½(s − 1/s), a button's π/n of the
-  stage's turn is π/2n of the read's, one read place, so the count and the share agree (for even K offset by half a
-  place, F3); the page lays the row in σ without that map, so its rows are not set against each other through F3
-  (Claude's derivation). The read's row ends in a last place open to the horizon and nothing in the read's part wraps
-  (the comparison row, draw's ring, does wrap), where S10 makes the wrap geometry's (open, §4). Home is fixed at the
-  row's left end; by D6 home is where the finger is at the start of the pan (open, §4).
+  (80 halvings, to the last bit or two in double precision) as the least τ whose K-fold sum from 0 reaches the horizon
+  (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the
+  slope 1 (the middle edge for even K; on the page it is dragged by hand, the page's comment calling it where the write
+  sets it; who sets it is open, §4). A press is placed in its place by comparing its slope with the edges; where the
+  paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which would
+  need an arctangent (in the last place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no π,
+  no N and no arctangent. Checked (headless browser, 1 Jan 2027): the edges agree with tan(πj/2K), named from outside,
+  to 2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π:
+  it is the root the halving finds (Claude's derivation), which shows one π-free way to have it; how the read has it is
+  open (§4). Beside it the same places as the read has them, each an equal share, and draw's ring layout, n = K, for
+  comparison: always the ring, with its own pitch and no inset, where draw's toolbar lies as a row while its buttons
+  fit (F8), so not draw's toolbar itself (the page works each slope out as tan(dπ/n) and gives none at the horizon).
+  There n = K buttons share the stage's half turn and the read's K places a quarter turn; under F3's map, σ = ½(s −
+  1/s), a button's π/n of the stage's turn is π/2n of the read's, one read place, so the count and the share agree (for
+  even K offset by half a place, F3); the page lays the row in σ without that map, so its rows are not set against each
+  other through F3 (Claude's derivation). The read's row ends in a last place open to the horizon and nothing in the
+  read's part wraps (the comparison row, draw's ring, does wrap), where S10 makes the wrap geometry's (open, §4). Home
+  is fixed at the row's left end; by D6 home is where the finger is at the start of the pan (open, §4).
 
 ## 4. Open
 

@@ -200,11 +200,11 @@ classical; the ergodicity behind the weight is classical, and the uniqueness fro
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
 falls where the relation space's median is (§2): the law is one of the weights the exchange leaves unchanged, and s = 1
 is a median of every such weight, so its median there comes from the exchange, the even turn only picking out this law
-(Claude's mathematics). Here and below a median is a law's, in the statistical sense, over s ≥ 0, which has no finite
-size; how that stands to a median needing a known start, end and size is open (§8). With the thumb γ (notation: the way
-(1, γ), in the paper's coordinates, not the read's), the law rests on a premise, Claude's, an even turn in s/γ, together
-with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone do not
-fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
+(Claude's mathematics). Here and in "The places" a median is a law's, in the statistical sense, over s ≥ 0, which has no
+finite size; how that stands to a median needing a known start, end and size is open (§8). With the thumb γ (notation:
+the way (1, γ), in the paper's coordinates, not the read's), the law rests on a premise, Claude's, an even turn in s/γ,
+together with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone
+do not fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
 premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median falls in the
 paper's coordinates, a description from outside (the read picks a point itself, away from home, Tom's later word; if the
 read's line from home is taken as s, the point is s = γ, the approved reading of a description from outside, given
@@ -425,6 +425,8 @@ the seam above is this wrap; where the note and the toolbars differ on what the 
 a reading stronger than Tom's words, §8.) The slopes were checked by running draw's code at n = 12 and 13, f = 0 and
 0.3: they equal tan((k − f)π/n) but for the button at the horizon at n = 12, f = 0. [S17, S18, F8, F3, F4, F6, D6]
 
+`fisheye-dial.html` reads a press back by the same arctangent as draw. [F8]
+
 **The viewport and K.** Asked whether the read's K spans horizon to horizon, as the toolbar's buttons do, Tom said "yes
 it seems so" (said when the viewport was his horizon, since taken back, as below, a reading; against the one line from
 home of §2, open, §8). The viewport has an arbitrary width with no horizon, and its width and the count of buttons it
@@ -496,25 +498,25 @@ itself is continuous in f. [S19, F9, F8, D5, F3, F6, F2, F4]
 **The worked example: the shv toolbar.** The shv toolbar is to be used as the worked example (Tom). Tom: the toolbar is
 not shv, it is a mixture of things (T148) [S19]. Tom asked whether the toolbar could be rewritten as a true embedded
 reader (T149), and said yes to a demo page (T150). `shv-toolbar.html` lays a read's K places from home to the horizon,
-each edge by tangent addition from one tangent: one tangent τ, closed on by halving from above (to within 2⁻⁸⁰) as the
-least τ whose K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ +
-τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the slope 1 (the middle edge for even K; on the page it is dragged by
-hand, the page's comment calling it where the write sets it; who sets it is open, §8). A press is placed in its place
-by comparing its slope with the edges; where the paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a
-laying inside the place, not its share, which would need an arctangent (in the last place, open to the horizon, by 1 −
-1/(1 + s − e_{K−1})); the read's part names no π, no N and no arctangent. Checked in a headless browser: the edges
-agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from
-2 to 48. So the one tangent needs no π: it is the root the halving finds (Claude's derivation), one π-free way; how the
-read has it is open (§8). Beside it the same places as the read has them, each an equal share, and draw's ring layout,
-n = K, for comparison, its slopes worked out as tan(dπ/n), none at the horizon (outside the read's part): always the
-ring, with its own pitch and no inset, where draw's toolbar lies as a row while its buttons fit, so not draw's toolbar
-itself; there n = K buttons share the stage's half turn and the read's K places a quarter turn; under §3's map, σ = ½(s
-− 1/s), a button's π/n of the stage's turn is π/2n of the read's, one read place, so the count and the share agree (for
-even K offset by half a place); the page lays the row in σ without that map (Claude's derivation). The read's row ends
-in a last place open to the horizon and nothing in the read's part wraps (the comparison row, draw's ring, does wrap),
-where the note makes the wrap geometry's (open, §8). Home is fixed at the row's left end, where the note has home where
-the finger is at the start of the pan (open, §8). `fisheye-dial.html` reads a press back by the same arctangent as
-draw. [S20, D15, F10, F9, F8, §5]
+each edge by tangent addition from one tangent: one tangent τ, closed on by halving from above (80 halvings, to the last
+bit or two in double precision) as the least τ whose K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or
+below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the slope 1 (the middle edge for
+even K; on the page it is dragged by hand, the page's comment calling it where the write sets it; who sets it is open,
+§8). A press is placed in its place by comparing its slope with the edges; where the paint falls inside its place is
+drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which would need an arctangent (in the last
+place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no π, no N and no arctangent. Checked in
+a headless browser: the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative (the worst, at K = 47;
+7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π: it is the root the halving finds (Claude's
+derivation), one π-free way; how the read has it is open (§8). Beside it the same places as the read has them, each an
+equal share, and draw's ring layout, n = K, for comparison, its slopes worked out as tan(dπ/n), none at the horizon
+(outside the read's part): always the ring, with its own pitch and no inset, where draw's toolbar lies as a row while
+its buttons fit, so not draw's toolbar itself; there n = K buttons share the stage's half turn and the read's K places a
+quarter turn; under §3's map, σ = ½(s − 1/s), a button's π/n of the stage's turn is π/2n of the read's, one read place,
+so the count and the share agree (for even K offset by half a place); the page lays the row in σ without that map, so
+its rows are not set against each other through it (Claude's derivation). The read's row ends in a last place open to
+the horizon and nothing in the read's part wraps (the comparison row, draw's ring, does wrap), where the note makes the
+wrap geometry's (open, §8). Home is fixed at the row's left end, where the note has home where the finger is at the
+start of the pan (open, §8). [S20, D15, F10, F9, F8, §5]
 
 ## 6. The weight
 
@@ -719,8 +721,8 @@ own [§4, D6].
   wrap, it would stand against his word that the wrap is geometry's gift (T121).
 - What the read counts past the median, where Tom's switch of denominator and numerator is read as the exchange, given
   that it has no idea what a and b are.
-- How the law's median stands to the relation space's, beyond falling at one point (marked open in the note's F1, not a
-  §4 item).
+- How the law's median stands to the relation space's, beyond falling at one point (marked open in the note's F1, not an
+  item of the note's §4). [F1]
 - How the reader's median and the relation space's are related, if at all; in part answered: they are different medians;
   the reader's is over its own K, which it knows, and s = γ is the paper's description of where it falls, from outside;
   the relation space's is at a = b, which the read does not know. Also open: which of the two medians Tom meant when he
