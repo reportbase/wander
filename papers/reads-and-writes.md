@@ -9,10 +9,11 @@ records them, where its T number is found (where no D or S records them, it cite
 "(Tom)" marks a statement given in his words, and a T number in the text names the words in the note's §5 that a
 statement rests on; what is not so marked and cites only a D or an S is the note's formalizing of his words. Nothing is
 taken from the archived papers (`papers/archive/rw-2026-12-30/`) except where the note itself cites them. The reader of
-this paper is an AI model that evaluates it or iterates on it: in each paragraph what is put in cites a D or an S, what
-follows cites an F (a reading drawn with the help of a derivation cites both), a § number inside square brackets is the
-note's, and [§4] marks what is open (outside brackets a § number is this paper's), where the note keeps mathematics
-inside a D the paper cites that D and marks it as Claude's, and where it stops is §8 and §9.*
+this paper is an AI model that evaluates it or iterates on it. Its rules of citation: (1) what is put in cites a D or an
+S; (2) what follows cites an F, and a reading drawn with the help of a derivation cites both; (3) a § number inside
+square brackets is the note's, and outside brackets the paper's; (4) [§4] marks what is open; (5) where the note keeps
+mathematics inside a D, the paper cites that D and marks the mathematics as Claude's; (6) where the paper stops is §8
+and §9.*
 
 ## 1. What is put in
 
@@ -28,11 +29,12 @@ this are left out pending him, §9). If a and b are known, the complete relation
 only something embedded can write. Unembedded is the scale, embedded is the relation; "the scale" is Tom's word, and
 what it names now is open (§8). [D4, D5, S5]
 
-**The read is Cauchy.** It is given as a definition, and §3 says what follows from it. The Cauchy mechanism rests on a
-premise, the even turn (θ, the way's angle, uniform; §3; reading: at thumb 1; the thumb γ is the way (1, γ), where the
-reader's median would fall in the paper's coordinates, a description from outside, defined in §3 [D6]); with a thumb
-other than 1 the thumb-γ law rests on the generalisation, a premise of Claude's, an even turn in s/γ (s = b/a and the
-thumb γ, both defined in §3); how such a read stands to the weight of §6 is open (§8). [D5, S11, F1, §4]
+**The read is Cauchy.** It is given as a definition, and §3 says what follows from it with the premises §3 names. The
+Cauchy mechanism rests on a premise, the even turn (θ, the way's angle, uniform; §3; reading: at thumb 1; the thumb γ is
+the way (1, γ), where the reader's median would fall in the paper's coordinates, a description from outside, defined in
+§3 [D6]); with a thumb other than 1 the thumb-γ law rests on the generalisation, a premise of Claude's, an even turn in
+s/γ (s = b/a and the thumb γ, both defined in §3); how such a read stands to the weight of §6 is open (§8). [D5, S11,
+F1, §4]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b (s = 1 in the paper's
@@ -240,11 +242,11 @@ centres on its turns: the two sets of places differ); and s = 0 is the stage's s
 over to r/m, which Tom's "the cautchy takes care of the rest" does not fix, here in r/m, r the distance from home and m
 the picked point): the places' edges are m·tan(πj/2K), half the places between home and m for even K (for odd K, m
 falls inside the middle place); the density, (2K/π)·m/(m² + r²), is largest at home; within r of home lie
-K·(2/π)·arctan(r/m) places, more as m shrinks, Tom's closer point. Taken as the paper's s, home at s = 0, where the
-stage has its seam and the relation space an end, this would fix the reader's place in it, which it has no idea of
-(Claude's identification, not Tom's words); as the read's own coordinate r ≥ 0, with no link to s, it would not. The
-two halves are on this line (against Tom's later horizon to horizon, open, §8; reading of Tom's "just home to the
-horizon"). [F2, F3, D6]
+K·(2/π)·arctan(r/m) places, more as m shrinks, Tom's closer point (the π and arctangent describe the line from outside;
+whether the read uses them is open, §8). Taken as the paper's s, home at s = 0, where the stage has its seam and the
+relation space an end, this would fix the reader's place in it, which it has no idea of (Claude's identification, not
+Tom's words); as the read's own coordinate r ≥ 0, with no link to s, it would not. The two halves are on this line
+(against Tom's later horizon to horizon, open, §8; reading of Tom's "just home to the horizon"). [F2, F3, D6]
 
 **The stage.** φ = 2θ − π/2 (a premise, Claude's: the stage's turn taken as linear in θ, its focus at s = 1 and its seam
 at s = 0 or ∞; any map linear in θ gives equal shares) takes the quarter turn evenly onto the half turn, and the slope
@@ -437,50 +439,50 @@ and the tolerance selects this K, §8). [S18, F8, §4]
 question to ask is what geometry is revealed by the engineering (T132, T135). After Claude's answer to T138 called this
 geometry classical, Tom said the classical does not ask about K (T139), and that the fact that K is both discrete and
 continuous is the insight (T140); (7) lays this out at his yes (T141). Asked then which classical he meant, he said the
-read has no idea of N (T142; N is not defined in the note, and is not this section's n, the array's count, open, §8),
-and that it uses no arctan (T144; that it uses no geometry, π or N is Claude's reading of T143, "the read does use
-geometry or pi or N", taken with T144). What follows is Claude's answer, a reading, open to Tom. Set aside as
-engineering, by Claude's sorting (Tom ruled only the viewport's width and, by reading, its count), the even row when the
-buttons fit, the pitch and its 16 pixels, the inset, the viewport's arbitrary width and the count it shows, buttons
-partly shown, floating point at the horizon, the pointer's window x, the throw and the wheel. What is left, geometry by
-Claude's reading except where (5) to (7) say it is open (§8): (1) n equal shares of a half turn, button k at the turn (k
-− f)π/n and the place σ = tan((k − f)π/n); equal shares of a turn carried by the tangent are the places of the Cauchy,
-(n/π)/(1 + σ²) buttons per unit σ, so the button centres stand at the n points of equal turn, each in one of the n
-places of equal share of a Cauchy in σ (the buttons themselves are flat, §3, §4), its median at the focus, σ = 0, and
-its quartiles at σ = ±1 (under §3's premise s = √2 ± 1, σ = +1 the larger, §3's edge 3n/4 when 4 divides n; when n is a
-multiple of 4 and f is whole, the buttons n/4 from the focus): the toolbar lays places as a Cauchy read lays them
-(reading: the read is said to be Cauchy, not how a read lays its places; that the toolbar is a read is not said, Tom's
-reader is the finger; its places are two-sided about its focus, its median there, where the read lies on one line from
-home with its median at a picked point, open, §8). (2) One tangent makes all the places: from τ = tan(π/n), each next by
-tangent addition, (Claude's abstraction; the code takes at most n/2 steps each way and never passes σ = ∞, so at a tie,
-where the orbit's point is ∞, it gives a large finite slope or none, as §5 reports) the orbit of σ₀ under the cyclic
-group of order n generated by the turn π/n acting on σ, with no angle computed beyond τ and the nearest button's own
-tangent. (3) The spacing grows as 1 + σ², the tangent's derivative: even in the turn, widening in σ (§3's widths, §4's
-gaps). (4) The code reads a press back by one arctangent (Tom: the read uses no arctan, so this is the code's; Claude's
-derivation: a point is placed without one, by comparing its slope with the place edges, which are tangents), and turning
-the ring changes f alone: the Cauchy's median stays at σ = 0, the bar's middle, and no turning changes its scale P;
-which button stands there changes. (5) The half turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2
-(that it is the geometry's horizon a reading of Tom's short answers; asked it, he did not understand the question, and
-asked whether the point is part of the geometry, he did not know), where the numbering mod n meets itself, the code's
-wrap (that the wrap is geometry is Tom's; that it falls here in the geometry is the same reading, left open when he was
-asked); that point is the seam of §5 and §3's s = 0 or ∞, and σ with it is a circle (the projective line). (6) P plays
-the Cauchy's scale (its value, pitch/tan(π/n), is the pitch, engineering, over a factor set by n, which on the reading
-of §8 is the read's K, which (7) sorts from the classical (reading); its role is geometry): P out is σ = ±1, the place
-n/4 from the focus when n is a multiple of 4 and f is whole. What the engineering does not reveal: whether the button
-pressed, held under the finger, is the read's home, and the median the write sets, since no control moves σ = 0. (7) K,
-discrete and continuous (the sorting Claude's, the mathematics derived): the density's shape, its median, quartiles and
-its scale in σ in (1) to (6) are the classical Cauchy's, the scale in σ (in pixels P carries n, (6)) (the classical does
-not ask about K, Tom; how this stands to n places of equal share and the group of order n being classical objects too is
-open, §8), and the count n and the group of order n in them are what (7) assigns to K; that the count n in them is what
-the toolbar adds, the read's K on §8's reading, is Claude's reading, put to Tom as a question that he answered with the
-insight, not a yes. K is discrete: n places, a count; the turn in steps of π/n, n of which close the cyclic group of
-(2); the numbering mod n, the wrap of (5); and flat buttons that leave gaps on the curve, the tolerance selecting the
-count (§2, §4). K is continuous: the places of equal share touch end to end, covering the line closed by (5)'s point
-with no gap and no overlap (§3, §4; that the point is the geometry's is (5)'s reading, open); the focus f takes every
-real value, as laid out at Tom's yes (Claude's narrowing from the code: it reduces f mod n, so f takes every value on
-the circle of length n; the page's focus in §5 runs on the unbounded line, which the circle is taken from), the nearest
-button's σ₀ = tan((round(f) − f)π/n) carrying the fraction; and the turn itself is continuous in f. [S19, F9, F8, D5,
-F3, F6, F2, F4]
+read has no idea of N (T142; N is not defined in the note; whether the array's count n is an N is open, §8). Asked
+whether he meant the read does not use geometry, π or N, he said "no arctan" (T144; reading: the read uses no
+arctangent); his T143 reads "the read does use geometry or pi or N", and whether that is meant is open, §8. What follows
+is Claude's answer, a reading, open to Tom. Set aside as engineering, by Claude's sorting (Tom ruled only the viewport's
+width and, by reading, its count), the even row when the buttons fit, the pitch and its 16 pixels, the inset, the
+viewport's arbitrary width and the count it shows, buttons partly shown, floating point at the horizon, the pointer's
+window x, the throw and the wheel. What is left, geometry by Claude's reading except where (5) to (7) say it is open
+(§8): (1) n equal shares of a half turn, button k at the turn (k − f)π/n and the place σ = tan((k − f)π/n); equal shares
+of a turn carried by the tangent are the places of the Cauchy, (n/π)/(1 + σ²) buttons per unit σ, so the button centres
+stand at the n points of equal turn, each in one of the n places of equal share of a Cauchy in σ (the buttons themselves
+are flat, §3, §4), its median at the focus, σ = 0, and its quartiles at σ = ±1 (under §3's premise s = √2 ± 1, σ = +1
+the larger, §3's edge 3n/4 when 4 divides n; when n is a multiple of 4 and f is whole, the buttons n/4 from the focus):
+the toolbar lays places as a Cauchy read lays them (reading: the read is said to be Cauchy, not how a read lays its
+places; that the toolbar is a read is not said, Tom's reader is the finger; its places are two-sided about its focus,
+its median there, where the read lies on one line from home with its median at a picked point, open, §8). (2) One
+tangent makes all the places: from τ = tan(π/n), each next by tangent addition, (Claude's abstraction; the code takes at
+most n/2 steps each way and never passes σ = ∞, so at a tie, where the orbit's point is ∞, it gives a large finite slope
+or none, as §5 reports) the orbit of σ₀ under the cyclic group of order n generated by the turn π/n acting on σ, with no
+angle computed beyond τ and the nearest button's own tangent. (3) The spacing grows as 1 + σ², the tangent's derivative:
+even in the turn, widening in σ (§3's widths, §4's gaps). (4) The code reads a press back by one arctangent (Tom: the
+read uses no arctan, so this is the code's; Claude's derivation: a point is placed without one, by comparing its slope
+with the place edges, which are tangents), and turning the ring changes f alone: the Cauchy's median stays at σ = 0, the
+bar's middle, and no turning changes its scale P; which button stands there changes. (5) The half turn closes: σ → +∞
+and σ → −∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon a reading of Tom's short answers;
+asked it, he did not understand the question, and asked whether the point is part of the geometry, he did not know),
+where the numbering mod n meets itself, the code's wrap (that the wrap is geometry is Tom's; that it falls here in the
+geometry is the same reading, left open when he was asked); that point is the seam of §5 and §3's s = 0 or ∞, and σ with
+it is a circle (the projective line). (6) P plays the Cauchy's scale (its value, pitch/tan(π/n), is the pitch,
+engineering, over a factor set by n, which on the reading of §8 is the read's K, which (7) sorts from the classical
+(reading); its role is geometry): P out is σ = ±1, the place n/4 from the focus when n is a multiple of 4 and f is
+whole. What the engineering does not reveal: whether the button pressed, held under the finger, is the read's home, and
+the median the write sets, since no control moves σ = 0. (7) K, discrete and continuous (the sorting Claude's, the
+mathematics derived): the density's shape, its median, quartiles and its scale in σ in (1) to (6) are the classical
+Cauchy's, the scale in σ (in pixels P carries n, (6)) (the classical does not ask about K, Tom; how this stands to n
+places of equal share and the group of order n being classical objects too is open, §8), and the count n and the group
+of order n in them are what (7) assigns to K; that the count n in them is what the toolbar adds, the read's K on §8's
+reading, is Claude's reading, put to Tom as a question that he answered with the insight, not a yes. K is discrete: n
+places, a count; the turn in steps of π/n, n of which close the cyclic group of (2); the numbering mod n, the wrap of
+(5); and flat buttons that leave gaps on the curve, the tolerance selecting the count (§2, §4). K is continuous: the
+places of equal share touch end to end, covering the line closed by (5)'s point with no gap and no overlap (§3, §4; that
+the point is the geometry's is (5)'s reading, open); the focus f takes every real value, as laid out at Tom's yes
+(Claude's narrowing from the code: it reduces f mod n, so f takes every value on the circle of length n; the page's
+focus in §5 runs on the unbounded line, which the circle is taken from), the nearest button's σ₀ = tan((round(f) −
+f)π/n) carrying the fraction; and the turn itself is continuous in f. [S19, F9, F8, D5, F3, F6, F2, F4]
 
 ## 6. The weight
 
@@ -617,6 +619,10 @@ space is, or who knows its start, end or size, are questions about the relation 
   order n acting on slopes are classical objects. Asked whether his "classical" means the classical Cauchy, the
   continuous law, Tom said the read has no idea of N. Reading: the classical builds its equal-share places from a known
   count N of items, and the read lays its K places with none; what N names is open. [§4, S19, F9]
+- What the read uses: Tom's words say it does use geometry or π or N, and no arctan, and make the wrap and the geometry
+  its; whether the read uses geometry, π or N is open. The edges m·tan(πj/2K), the places at kπ/K and the count
+  K·(2/π)·arctan(r/m) are put in π and arctangent; whether these are the read's operations or descriptions from outside
+  is open. [§4, S19, F2]
 - K and N: the toolbar's n is read as the read's K, but it is a known count of buttons, and on the reading of Tom's "the
   read has no idea of N" a known count of items is N; and the read uses no arctangent, by which the toolbar reads a
   press back. Whether the toolbar's n is the read's K or an N is open. [§4, S19, F9]
@@ -689,8 +695,8 @@ space is, or who knows its start, end or size, are questions about the relation 
 
 ## 9. Not in this draft
 
-No physics run, no demo beyond `fisheye-dial.html`, and nothing from the archived papers beyond what the note cites.
-Tom's "equal to each other by definition" and "of equal size by definition" are left out of the relation space's account
-(§1) pending Tom, Claude reading them as of the relations' size; the note's withdrawal (of the parts of Tom's earlier
-words that his later words say name nothing that exists) does not cover them in words, and whether they stand is open
-(§8). [S1, §4]
+No physics run, no demo beyond `fisheye-dial.html` (draw's code and the check scripts are reported, not demos), and
+nothing from the archived papers beyond what the note cites. Tom's "equal to each other by definition" and "of equal
+size by definition" are left out of the relation space's account (§1) pending Tom, Claude reading them as of the
+relations' size; the note's withdrawal (of the parts of Tom's earlier words that his later words say name nothing that
+exists) does not cover them in words, and whether they stand is open (§8). [S1, §4]
