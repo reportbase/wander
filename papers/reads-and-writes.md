@@ -502,27 +502,27 @@ F8, D5, F3, F6, F2, F4]
 **The worked example: the shv toolbar.** The shv toolbar is to be used as the worked example (Tom). Tom: the toolbar is
 not shv, it is a mixture of things (T148) [S19]. Tom asked whether the toolbar could be rewritten as a true embedded
 reader (T149), and said yes to a demo page (T150). `shv-toolbar.html` lays a read's K places from home to the horizon,
-each edge by tangent addition from one tangent: one tangent τ, closed on by halving from above (80 halvings, the bracket
-ceasing to shrink after 53 to 57 in double precision, by K) as the least τ whose K-fold sum from 0 reaches the horizon
-(the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the
-slope 1 (the middle edge for even K; on the page it is dragged by hand, the page's comment calling it where the write
-sets it; who sets it is open, §8). A press is placed in its place by comparing its slope with the edges; where the paint
-falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which the page does
-not compute (in the last place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no π, no N and
-no arctangent. Checked in a headless browser: the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative
-(the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π: it is the root the halving
-finds (Claude's derivation), one π-free way; how the read has it is open (§8). Beside it the same places as equal shares
-(reading: as the read has them, the equal share Claude's premise), and draw's ring layout, n = K, for comparison, its
-slopes worked out as tan(dπ/n), none at the horizon (outside the read's part): always the ring, with its own pitch and
-no inset, where draw's toolbar lies as a row while its buttons fit, so not draw's toolbar itself; there n = K buttons
-share the stage's half turn and the read's K places a quarter turn; under §3's map, σ = ½(s − 1/s), a button's π/n of
-the stage's turn is π/2n of the read's, one read place, so the count and the share agree (with f whole; for even K
-offset by half a place, and by f − round(f) more as the comparison row is dragged), if the read's row is taken in the
-note's s, which §8 leaves open; the page lays the row in σ without that map, so its rows are not set against each other
-through it (Claude's derivation). The read's row ends in a last place open to the horizon and nothing in the read's part
-wraps (the comparison row, draw's ring, does wrap), where the note makes the wrap geometry's (open, §8). Home is fixed
-at the row's left end, where the note has home where the finger is at the start of the pan (open, §8). [S20, D15, F10,
-F9, F8, §5: T148–T150]
+each edge by tangent addition from one tangent: one tangent τ, closed on by halving, the bracket's upper end taken (80
+halvings, the bracket ceasing to shrink after 53 to 57 in double precision, by K) as the least τ whose K-fold sum from 0
+reaches the horizon (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m
+the median, at the slope 1 (the middle edge for even K; on the page it is dragged by hand, the page's comment calling it
+where the write sets it; who sets it is open, §8). A press is placed in its place by comparing its slope with the edges;
+where the paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which
+the page does not compute (in the last place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no
+π, no N and no arctangent. Checked in a headless browser: the edges agree with tan(πj/2K), named from outside, to
+2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π: it is
+the root the halving finds (Claude's derivation), one π-free way; how the read has it is open (§8). Beside it the same
+places as equal shares (reading: as the read has them, the equal share Claude's premise), and draw's ring layout, n = K,
+for comparison, its slopes worked out as tan(dπ/n), none at the horizon (outside the read's part): always the ring, with
+its own pitch and no inset, where draw's toolbar lies as a row while its buttons fit, so not draw's toolbar itself;
+there n = K buttons share the stage's half turn and the read's K places a quarter turn; under §3's map, σ = ½(s − 1/s),
+a button's π/n of the stage's turn is π/2n of the read's, one read place, so the count and the share agree (with f
+whole; for even K offset by half a place, and by f − round(f) more as the comparison row is dragged), if the read's row
+is taken in the note's s, which §8 leaves open; the page lays the row in σ without that map, so its rows are not set
+against each other through it (Claude's derivation). The read's row ends in a last place open to the horizon and nothing
+in the read's part wraps (the comparison row, draw's ring, does wrap), where the note makes the wrap geometry's (open,
+§8). Home is fixed at the row's left end, where the note has home where the finger is at the start of the pan (open,
+§8). [S20, D15, F10, F9, F8, §5: T148–T150]
 
 ## 6. The weight
 
