@@ -377,17 +377,18 @@ Claude's reading (S19); only the mathematics inside its items is derived.
   K whole-number stretches of the turn line (for even K the read's seam box, at the quarter turn, has no place on the
   tangent bar; the page's box for it, moved back by F − round(F), is at that turn only when F is whole, where
   `fisheye-dial.html`'s `gaps` and `slope` skip it and the page draws K − 1, and otherwise, at the page's sizes for K
-  above about π√(S/4w), 7 at S = 896 and w = 44, lies past the bar's ends; at smaller K it can stand inside the bar, at
-  P·cot((F − round F)π/K) from the middle, 183 px at K = 4, F = 0.3), one run of the line about F, which, for odd K and
-  for even K with F − round(F) ≥ 0, is the read's run moved back by F − round(F) (page centres round(F) + j, the read's
-  F + j); for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other end,
-  behind (checked numerically, K = 3 to 6); if successive reads' F go along the line without bound both ways, each at
-  most K from the last, every point of it is held in turn by the read's K boxes, by at most one at a time (on the page,
-  for even K, steps of K can leave the undrawn seam box's stretch unshown): so, looping, the K buttons capture the whole
-  paint; but a button holds a stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html` draws
-  this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches with the buttons, by K
-  buttons gives the same places new paint; the page keeps a box on its stretch from one turn to the next until the seam,
-  which is that labelling, and draws the boxes on the whole-number grid, button k at the turn (k − f)π/K, so that
+  above about π√(S/4w), 7.09 at S = 896 and w = 44, so from K = 8 among the even K (a rough bound, leaving out the
+  half-button margin the page allows at each end), lies past the bar's ends; at smaller K it can stand inside the bar,
+  at P·cot((F − round F)π/K) from the middle, 183 px at K = 4, F = 0.3), one run of the line about F, which, for odd K
+  and for even K with F − round(F) ≥ 0, is the read's run moved back by F − round(F) (page centres round(F) + j, the
+  read's F + j); for even K with F − round(F) < 0 the read's seam box, ahead of F, is on the page the box at the other
+  end, behind (checked numerically, K = 3 to 6); if successive reads' F go along the line without bound both ways, each
+  at most K from the last, every point of it is held in turn by the read's K boxes, by at most one at a time (on the
+  page, for even K, steps of K can leave the undrawn seam box's stretch unshown): so, looping, the K buttons capture the
+  whole paint; but a button holds a stretch, not a part, because K is discrete: not literally (T46). `fisheye-dial.html`
+  draws this (31 Dec 2026), checked in a browser: turning the bar by 3 buttons carries the stretches with the buttons,
+  by K buttons gives the same places new paint; the page keeps a box on its stretch from one turn to the next until the
+  seam, which is that labelling, and draws the boxes on the whole-number grid, button k at the turn (k − f)π/K, so that
   between whole f its boxes sit f − round(f) behind the read's, with the even-K exception above. (Reading: between two
   reads the paint can change, p(u, t), and the next F can be anywhere, so a box can sit anywhere against the paint: the
   two freedoms of S10.)
