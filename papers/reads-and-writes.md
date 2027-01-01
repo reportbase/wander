@@ -23,8 +23,8 @@ to (0, 1) (reading: homogeneous coordinates, classical; a, b ≥ 0 from the rang
 b say how much of the one relation and how much of the other (reading); they carry no scale (Tom's words on a and b;
 reading: those words taken on their own, their contrast withdrawn, so what survives does not say it outright). The
 relation space is all the ways two relations stand to each other, and the relations are anchored to each other (two of
-Tom's phrases on this are left out pending him, §9). If a and b are known, the complete relation space is known. [D1,
-D2, S1, S3]
+Tom's phrases on this are left out pending him, open, §8, and listed in §9). If a and b are known, the complete relation
+space is known. [D1, D2, S1, S3]
 
 **Unembedded and embedded.** The unembedded does not read or write; it only counts. The read is always embedded, and
 only something embedded can write. Unembedded is the scale, embedded is the relation; "the scale" is Tom's word, and
@@ -68,7 +68,7 @@ in §5, and the shown buttons are those whose places lie between the bar's ends,
 the browser's window, except in the code's quoted comment, where it is the shown buttons. What the toolbar adds, the
 viewport, which count is K and what geometry the engineering reveals, is in §5, "The viewport and K", and §8. The
 vocabulary rule is the note's head and T25; where the paper uses "paint" in its own voice it is p(u, t) of §5. [D6, S10,
-§4]
+§4; the vocabulary rule: the note's head, §5, T25]
 
 **K.** (Reading: K is the read's capacity; reading: Tom's "k" is K, the count of its places.) Its median splits it; K is
 given (a premise of §3's; Tom's "a K … is selected" is below), and the places can be laid in s, the paper's coordinate
@@ -270,12 +270,12 @@ the range's end; for odd K, their middles in angle (each place's median), not in
 (the definition; reading: of Tom's "what you have created is the stage", said of the demo); its K buttons are the
 stage's K places as drawn (reading), flat, agreeing with the places to first order (§4), and for even K, on the page,
 one fewer box shown when the focus is whole, the seam's box then standing at the quarter turn (when the focus is not
-whole that box lies past the bar's ends for K above about 7 at the page's sizes, K here the page's count over the half
-turn, and at smaller K can stand inside the bar, §5). On the page each button is centred on its turn, so for odd K the
-buttons are centred on the places' medians, their middles in turn (flat, so not the places themselves), and for even K
-they stand half a place off them (with the focus whole; between, the page's buttons sit f − round(f) off the stage's
-turns, f the page's focus, button k at the turn (k − f)π/K), the median inside the focus button and not on an edge. [F3,
-F4, F5, D10, D12]
+whole that box lies past the bar's ends for K above about 7 at the page's sizes, K here switched to the page's count
+over the half turn, n, as §4 takes it, §3's own K staying open, and at smaller K can stand inside the bar, §5). On the
+page each button is centred on its turn, so for odd K the buttons are centred on the places' medians, their middles in
+turn (flat, so not the places themselves), and for even K they stand half a place off them (with the focus whole;
+between, the page's buttons sit f − round(f) off the stage's turns, f the page's focus, button k at the turn (k −
+f)π/K), the median inside the focus button and not on an edge. [F3, F4, F5, D10, D12]
 
 ## 4. The error dial and the toolbar's gaps
 
@@ -577,7 +577,8 @@ embedded read adds (reading: Tom says it adds none; it is only concerned how to 
 own [§4, D6].
 
 Answered by Tom's "it's own places counted" (1 to K, the wording of the question he answered, reading): the reader's
-start and end are its own places, not the relation space's ends at s = 0 and ∞ (§2). [§4]
+start and end are its own places, not (reading, from the same question) the relation space's ends at s = 0 and ∞ (§2).
+[§4]
 
 - Whether Tom's "equal to each other by definition" and "of equal size by definition" stand (§9).
 - For even K, whether the read's split at the median is the places' (K/2 each side, the median on an edge) or the
