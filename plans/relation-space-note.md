@@ -519,17 +519,18 @@ mathematics inside its items is derived.
   paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which would
   need an arctangent (in the last place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no π,
   no N and no arctangent. Checked (headless browser, 1 Jan 2027): the edges agree with tan(πj/2K), named from outside,
-  to 2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π:
-  it is the root the halving finds (Claude's derivation), which shows one π-free way to have it; how the read has it is
-  open (§4). Beside it the same places as the read has them, each an equal share, and draw's ring layout, n = K, for
-  comparison: always the ring, with its own pitch and no inset, where draw's toolbar lies as a row while its buttons
-  fit (F8), so not draw's toolbar itself (the page works each slope out as tan(dπ/n) and gives none at the horizon).
-  There n = K buttons share the stage's half turn and the read's K places a quarter turn; under F3's map, σ = ½(s −
-  1/s), a button's π/n of the stage's turn is π/2n of the read's, one read place, so the count and the share agree (for
-  even K offset by half a place, F3); the page lays the row in σ without that map, so its rows are not set against each
-  other through F3 (Claude's derivation). The read's row ends in a last place open to the horizon and nothing in the
-  read's part wraps (the comparison row, draw's ring, does wrap), where S10 makes the wrap geometry's (open, §4). Home
-  is fixed at the row's left end; by D6 home is where the finger is at the start of the pan (open, §4).
+  to 2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π: it
+  is the root the halving finds (Claude's derivation), which shows one π-free way to have it; how the read has it is
+  open (§4). Beside it the same places as equal shares (reading: as the read has them, the equal share Claude's premise,
+  F2, §4), and draw's ring layout, n = K, for comparison: always the ring, with its own pitch and no inset, where draw's
+  toolbar lies as a row while its buttons fit (F8), so not draw's toolbar itself (the page works each slope out as
+  tan(dπ/n) and gives none at the horizon). There n = K buttons share the stage's half turn and the read's K places a
+  quarter turn; under F3's map, σ = ½(s − 1/s), a button's π/n of the stage's turn is π/2n of the read's, one read
+  place, so the count and the share agree (for even K offset by half a place, F3), if the read's row is taken in the
+  note's s, which D6 and §4 leave open; the page lays the row in σ without that map, so its rows are not set against
+  each other through F3 (Claude's derivation). The read's row ends in a last place open to the horizon and nothing in
+  the read's part wraps (the comparison row, draw's ring, does wrap), where S10 makes the wrap geometry's (open, §4).
+  Home is fixed at the row's left end; by D6 home is where the finger is at the start of the pan (open, §4).
 
 ## 4. Open
 
@@ -722,9 +723,9 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
 ## 5. Tom's words
 
 Where these words mention an A or a B, that part is withdrawn and the rest stands: there is no such thing (T74, T75). 30
-and 31 December 2026, in order. Item numbers in the parentheses are those of the note before the 31 December rewrite.
-Not every entry is cited above: some are general, some superseded by later ones, and the parts that mention an A or a B
-are withdrawn. T1 to T4 are from before the note was begun.
+and 31 December 2026 and 1 January 2027, in order. Item numbers in the parentheses are those of the note before the 31
+December rewrite. Not every entry is cited above: some are general, some superseded by later ones, and the parts that
+mention an A or a B are withdrawn. T1 to T4 are from before the note was begun.
 
 - **T1.** "the relation space is this concept precisely."
 - **T2.** "let's work this out before contining. notice that if a and b are known, that the complete relation space is
