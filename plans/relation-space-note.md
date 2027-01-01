@@ -250,7 +250,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   N" (by T146 it does use geometry, its π-free part, and not π or N: reading); T144, "no arctan", answered Claude's
   question whether the read does not use geometry, π or N; T145 sent Claude to the archived paper when asked to record
   that.
-- **S20. The worked example.** The shv toolbar is to be used as the worked example (T151). (T153, "don't change draw
+- **S20. The worked example.** The shv toolbar is to be used as the worked example (T151; reading: T151 answered whether
+  to put it in draw, and its "worked example" is taken to stand apart from that placement). (T153, "don't change draw
   toolbars", said later, stands over T151's yes to putting it in draw in place of its toolbar; reading: it is an
   instruction on the work, not a statement of the physics.)
 
@@ -260,10 +261,10 @@ Each is Claude's derivation from §1 and §2, with the classical piece named; no
 premise of Claude's (F1's even turn in s/γ, and in r/m on the line from home, F2; F3's stage linear in θ, F5's K taken
 the same across reads; F2's K given and places of equal share) it says so, and what rests on it is conditional on it
 (open, §4); F4's and F5's comparisons with the page are checks against its code, not derivations, and F8 is a report of
-draw's code (S17), not a derivation; F10 is a report of a page, with three derivations of Claude's: the π-free root the
-halving closes on; under F3's map, a button's share of the stage's turn as one read place; and the page's rows not set
-against each other through that map; F9 sorts F8 into engineering and geometry by Claude's reading (S19); only the
-mathematics inside its items is derived.
+draw's code (S17), not a derivation; F10 is a report of a page, with two derivations of Claude's: the π-free root the
+halving closes on, and under F3's map a button's share of the stage's turn as one read place (that the page's rows are
+not set against each other through that map is a report of its code); F9 sorts F8 into engineering and geometry by
+Claude's reading (S19); only the mathematics inside its items is derived.
 
 - **F1. The Cauchy** (S11, D5, D6, D14). Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform, the
   even turn of S11; uniform in a would give another law, and uniform in s on s ≥ 0 none, since it cannot be normalized.
@@ -284,41 +285,42 @@ mathematics inside its items is derived.
   between relation spaces; reading: the details here are the scale m and the coordinate; whether the tangent layout is
   itself the universal geometry of T127 is open, §4) (S7, S8, D8, F1, D6, S13; D5 through F1). K is given (a premise)
   and the median splits it (S7, S8). K places holding equal shares (a premise here; F3 derives the stage's places from
-  D10 and F1 and finds them such, using F2 only to name the edges) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be
-  placed in s, the note's coordinate from outside, only once the reader's median (D6) is chosen (in F3's x, defined from
-  s/γ, they do not depend on γ; on D6's reading of T111, a line from home out, not s, they are laid from the point the
-  read picks). This is K split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K
-  the median falls inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about
-  K·(2/π)·arctan(r/γ) of them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ
-  stands for s, the count between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is;
-  in a band of fixed half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)],
-  which grows as γ shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put
-  more places. With the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞;
-  its width over s is least at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1):
-  the edges against their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a
-  smooth rise, its widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41,
-  3.30, 5.03, 10.2 after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a
-  fixed multiple of the last near the median (1.22, 1.23, 1.25, 1.29) (reading: T106's and T108's "logarithmic", open,
-  §4); toward s = ∞ the rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run
-  into the median from before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the
-  curve, not to one half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in
-  1/s, denominator and numerator switched (T107), the half after is the mirror of the half before. This curve runs from
-  s = 0; the same curve, every other edge, runs in the stage's |x| from the focus (the toolbar's, §4), tan(πk/K) = 0,
-  0.20, 0.41, 0.67, 1, 1.50, 2.41, 5.03, and |x| = 1, which falls on this curve at s = √2 − 1 and √2 + 1 (F2's edges j =
-  K/4 and j = 3K/4 when K is a multiple of 4, both needed for the split), splits F2's K/2 places nearest the focus from
-  the K/2 farthest, not D6's median (an edge between two places for even K), which on the line from home out (T114) is
-  at m, away from home (when K is a multiple of 4 the two points s = √2 ∓ 1 are both edges of F2's places, j = K/4 and
-  3K/4, and centres of the stage's places k = ∓K/4, which F3 centres on the turns kπ/K: the two sets of places differ);
-  and s = 0 is the stage's seam (F3). On D6's line from home (Claude's mathematics, under F2's premise of places of
-  equal share and a premise of Claude's own, F1's even turn carried over to r/m, which T111's "the cautchy takes care of
-  the rest" does not fix, r the distance from home and m the picked point): the places' edges are m·tan(πj/2K), half the
-  places between home and m for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²), is
-  largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, T111's closer point
-  (the π and arctangent here describe the line from outside, since the read uses neither, D15; reading, §4). Taken as
-  F2's s, home at s = 0, where F3 puts the stage's seam and the relation space has an end, this would fix the reader's
-  place in it against T59, T61 and T89 (Claude's identification, not T111's or T112's); as the read's own coordinate r ≥
-  0, with no link to s, there is no such clash. T114 sets aside any second side: the K places are this one line, on
-  which T106's halves lie (reading of T114; S18's horizon to horizon, T130, pulls the other way, open, §4).
+  D10 and F1 and finds them such, using F2 only to name the edges; so the stage is no independent support for the
+  equal-share premise, Claude's reading) have edges γ·tan(πj/2K), j = 1 … K − 1: they can be placed in s, the note's
+  coordinate from outside, only once the reader's median (D6) is chosen (in F3's x, defined from s/γ, they do not depend
+  on γ; on D6's reading of T111, a line from home out, not s, they are laid from the point the read picks). This is K
+  split at its median (reading, S7, D8): K/2 lie on each side of the median for even K; for odd K the median falls
+  inside the middle place, (K − 1)/2 lying wholly on each side. Between s = 0 and s = r lie about K·(2/π)·arctan(r/γ) of
+  them (the half-Cauchy's cumulative law, F1), more as γ shrinks. About the median, where s/γ stands for s, the count
+  between s/γ = 1/c and s/γ = c, a band in proportion to the median, is the same whatever γ is; in a band of fixed
+  half-width d about the median (d < γ) it is about K·(2/π)·[arctan(1 + d/γ) − arctan(1 − d/γ)], which grows as γ
+  shrinks (0.52 of K·(2/π) at γ = 1, 0.91 at γ = 0.6, for d = 0.5), so there a smaller median does put more places. With
+  the thumb at 1 a place at s is about (π/2K)(1 + s²) wide: narrowest at s = 0, widest toward s = ∞; its width over s is
+  least at the median, π/K. On S7's halves (S7; Claude's mathematics, checked at K = 16, thumb 1): the edges against
+  their count, tan(πj/2K), are 0, 0.10, 0.20, 0.30, 0.41, 0.53, 0.67, 0.82, 1 before the median, a smooth rise, its
+  widths growing by a factor of 1.8 across the half (0.098 to 0.179), and 1, 1.22, 1.50, 1.87, 2.41, 3.30, 5.03, 10.2
+  after it, reaching s = ∞ at the last place, a very steep rise. Past the median each edge is near a fixed multiple of
+  the last near the median (1.22, 1.23, 1.25, 1.29) (reading: T106's and T108's "logarithmic", open, §4); toward s = ∞
+  the rise is faster, as 1 over the places left (1.37, 1.53, 2.02). The same near-fixed ratios run into the median from
+  before it (0.41 to 0.53 is 1.29, then 1.25, 1.23, 1.22 to 1), so they belong to the middle of the curve, not to one
+  half; the halves differ in s from 0, a smooth rise before and a very steep one after. Counted in 1/s, denominator and
+  numerator switched (T107), the half after is the mirror of the half before. This curve runs from s = 0; the same
+  curve, every other edge, runs in the stage's |x| from the focus (the toolbar's, §4), tan(πk/K) = 0, 0.20, 0.41, 0.67,
+  1, 1.50, 2.41, 5.03, and |x| = 1, which falls on this curve at s = √2 − 1 and √2 + 1 (F2's edges j = K/4 and j = 3K/4
+  when K is a multiple of 4, both needed for the split), splits F2's K/2 places nearest the focus from the K/2 farthest,
+  not D6's median (an edge between two places for even K), which on the line from home out (T114) is at m, away from
+  home (when K is a multiple of 4 the two points s = √2 ∓ 1 are both edges of F2's places, j = K/4 and 3K/4, and centres
+  of the stage's places k = ∓K/4, which F3 centres on the turns kπ/K: the two sets of places differ); and s = 0 is the
+  stage's seam (F3). On D6's line from home (Claude's mathematics, under F2's premise of places of equal share and a
+  premise of Claude's own, F1's even turn carried over to r/m, which T111's "the cautchy takes care of the rest" does
+  not fix, r the distance from home and m the picked point): the places' edges are m·tan(πj/2K), half the places between
+  home and m for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²), is largest at
+  home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, T111's closer point (the π and
+  arctangent here describe the line from outside, since the read uses neither, D15; reading, §4). Taken as F2's s, home
+  at s = 0, where F3 puts the stage's seam and the relation space has an end, this would fix the reader's place in it
+  against T59, T61 and T89 (Claude's identification, not T111's or T112's); as the read's own coordinate r ≥ 0, with no
+  link to s, there is no such clash. T114 sets aside any second side: the K places are this one line, on which T106's
+  halves lie (reading of T114; S18's horizon to horizon, T130, pulls the other way, open, §4).
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -396,24 +398,25 @@ mathematics inside its items is derived.
   a button leaves at one end and comes in at the other with the stretch K along. The circle has no end of its own, so
   the seam is the stage's, set by the focus, and not a mark in the play. That the stage connects the start and end of
   any play is S9 (T43), not derived here.
-- **F7. The weight's uniqueness** (S11). On the signed turn, the doubling is θ → 2θ, taken a half turn round; the
-  doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0 alone. Among weights
-  with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019, arXiv
-  1908.04006: their Lemma 6 states the doubling ergodic for the even turn, and their Proposition 5 carries it to the
-  handover s → ½(s − 1/s), Newton's method on s² + 1 (both checked against Chin, Jung and Markowsky's paper, 31 Dec
-  2026; the archived paper cites Lemma 6 for the handover's invariance, which is Proposition 5's); uniqueness among
-  weights with a density follows from ergodicity, a standard step taken here; the handover is the doubling a quarter
-  turn on, since tan(2θ − π/2) = ½(s − 1/s), F3; with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2, so the handover and the
-  doubling D are conjugate by a rotation, which takes weights with a density to weights with a density and keeps the
-  even turn, so uniqueness for one is uniqueness for the other), so with the exchange as well it is the one weight S11
-  names. With the exchange the density is not needed (Claude's derivation, checked by hand): a weight unchanged by D and
-  by the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = M∘D(θ), M(θ) = −θ (M, the mirror, is not the count N),
-  so by M, and so by M∘R(θ) = θ + π/2, a quarter turn on; D takes back each interval of 2^−n of the half turn to two of
-  half its length a quarter turn apart, which that shift exchanges, so each holds half its weight, and every such
-  interval holds its share: the even turn, of any weight, with or without a density. The archived paper says "the one
-  smooth rational weight", of the exchange and the handover (S11 says the doubling, as T48 approved, and "smooth
-  rational" is narrower than "with a density"). The archived paper says "needing no premise about a weight" and "the
-  weight is laid on them"; S11 keeps Tom's approved wording.
+- **F7. The weight's uniqueness** (S11). (Every equation here is mod π, and the induction below runs on the dyadic
+  intervals [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn; Claude's wording.) On the signed turn, the doubling is θ → 2θ, taken
+  a half turn round; the doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0
+  alone. Among weights with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and
+  Markowsky 2019, arXiv 1908.04006: their Lemma 6 states the doubling ergodic for the even turn, and their Proposition 5
+  carries it to the handover s → ½(s − 1/s), Newton's method on s² + 1 (both checked against Chin, Jung and Markowsky's
+  paper, 31 Dec 2026; the archived paper cites Lemma 6 for the handover's invariance, which is Proposition 5's);
+  uniqueness among weights with a density follows from ergodicity, a standard step taken here; the handover is the
+  doubling a quarter turn on, since tan(2θ − π/2) = ½(s − 1/s), F3; with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2, so the
+  handover and the doubling D are conjugate by a rotation, which takes weights with a density to weights with a density
+  and keeps the even turn, so uniqueness for one is uniqueness for the other), so with the exchange as well it is the
+  one weight S11 names. With the exchange the density is not needed (Claude's derivation, checked by hand): a weight
+  unchanged by D and by the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = M∘D(θ), M(θ) = −θ (M, the mirror, is
+  not the count N), so by M, and so by M∘R(θ) = θ + π/2, a quarter turn on; D takes back each interval of 2^−n of the
+  half turn to two of half its length a quarter turn apart, which that shift exchanges, so each holds half its weight,
+  and every such interval holds its share: the even turn, of any weight, with or without a density. The archived paper
+  says "the one smooth rational weight", of the exchange and the handover (S11 says the doubling, as T48 approved, and
+  "smooth rational" is narrower than "with a density"). The archived paper says "needing no premise about a weight" and
+  "the weight is laid on them"; S11 keeps Tom's approved wording.
 - **F8. The toolbar, as draw's code lays it** (S17, S18; T126; D10, F3, F4, F5, F6). Read from `makeRing` and
   `RING_CAUCHY` in draw's `draw.html`, which `fisheye-dial.html` follows. Here σ is a button's slope, the tangent of its
   turn, which is F3's x; s keeps its meaning, b/a. n buttons on a bar that fit side by side stand in one row with even
@@ -513,28 +516,29 @@ mathematics inside its items is derived.
   which the circle is taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction (F8); and the
   turn itself is continuous in f (F8).
 - **F10. The shv toolbar, the worked example** (D15, S20; D10, F2, F3, F8, F9). `shv-toolbar.html` lays a read's K
-  places from home to the horizon, each edge by tangent addition from one tangent: one tangent τ, closed on by
-  halving, the bracket's upper end taken (80 halvings, the bracket ceasing to shrink after 53 to 57 in double
-  precision, by K) as the least τ whose K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or below 0),
-  and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the slope 1 (the middle edge for even K;
-  on the page it is dragged by hand, the page's comment calling it where the write sets it; who sets it is open, §4).
-  A press is placed in its place by comparing its slope with the edges; where the paint falls inside its place is
-  drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which the page does not compute (in the
-  last place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no π, no N and no arctangent.
-  Checked (headless browser, 1 Jan 2027): the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative
-  (the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π: it is the root the
-  halving finds (Claude's derivation), which shows one π-free way to have it; how the read has it is open (§4). Beside
-  it the same places as equal shares (reading: as the read has them, the equal share Claude's premise, F2, §4), and
-  draw's ring layout, n = K, for comparison: always the ring, with its own pitch and no inset, where draw's toolbar
-  lies as a row while its buttons fit (F8), so not draw's toolbar itself (the page works each slope out as tan(dπ/n)
-  and gives none at the horizon). There n = K buttons share the stage's half turn and the read's K places a quarter
-  turn; under F3's map, σ = ½(s − 1/s), a button's π/n of the stage's turn is π/2n of the read's, one read place, so
-  the count and the share agree (with f whole, as F3 has it; for even K offset by half a place, and by f − round(f)
-  more as the comparison row is dragged), if the read's row is taken in the note's s, which D6 and §4 leave open; the
-  page lays the row in σ without that map, so its rows are not set against each other through F3 (Claude's
-  derivation). The read's row ends in a last place open to the horizon and nothing in the read's part wraps (the
-  comparison row, draw's ring, does wrap), where S10 makes the wrap geometry's (open, §4). Home is fixed at the row's
-  left end; by D6 home is where the finger is at the start of the pan (open, §4).
+  places from home to the horizon, each edge by tangent addition from one tangent: one tangent τ, closed on by halving,
+  the bracket's upper end taken (80 halvings, the bracket ceasing to shrink after 53 to 57 in double precision, by K) as
+  the least τ whose K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ =
+  (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the slope 1 (the middle edge for even K; on the page it is
+  dragged by hand, the page's comment calling it where the write sets it; who sets it is open, §4). A press is placed in
+  its place by comparing its slope with the edges; where the paint falls inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ −
+  eⱼ), a laying inside the place, not its share, which the page does not compute (in the last place, open to the
+  horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no π, no N and no arctangent. Checked (headless browser, 1
+  Jan 2027): the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative (the worst, at K = 47; 7.6·10⁻¹³
+  absolute) for K from 2 to 48. The one tangent needs no π: it is defined by a condition on tangent sums, the least τ
+  whose K-fold sum reaches the horizon, which the halving closes on without naming π (Claude's derivation); the check
+  confirms its value. That is one π-free way to have it; how the read has it is open (§4). Beside it the same places as
+  equal shares (reading: as the read has them, the equal share Claude's premise, F2, §4), and draw's ring layout, n = K,
+  for comparison: always the ring, with its own pitch and no inset, where draw's toolbar lies as a row while its buttons
+  fit (F8), so not draw's toolbar itself (the page works each slope out as tan(dπ/n) and gives none at the horizon).
+  There n = K buttons share the stage's half turn and the read's K places a quarter turn; under F3's map, σ = ½(s −
+  1/s), a button's π/n of the stage's turn is π/2n of the read's, one read place, so the count and the share agree (with
+  f whole, as F3 has it; for even K offset by half a place, and by f − round(f) more as the comparison row is dragged),
+  if the read's row is taken in the note's s, which D6 and §4 leave open; the page lays the row in σ without that map,
+  so its rows are not set against each other through F3 (Claude's derivation). The read's row ends in a last place open
+  to the horizon and nothing in the read's part wraps (the comparison row, draw's ring, does wrap), where S10 makes the
+  wrap geometry's (open, §4). Home is fixed at the row's left end; by D6 home is where the finger is at the start of the
+  pan (open, §4).
 
 ## 4. Open
 
@@ -651,7 +655,9 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
 - The wrap on the worked example's page: its read's row ends in a last place open to the horizon and nothing wraps
   (F10), where S10 (T121, T127) makes the wrap geometry's gift; how the worked example has the wrap is open.
 - Home in the shv toolbar: `shv-toolbar.html` fixes home at the row's left end, where D6 (T118 to T120) has home where
-  the finger is at the start of the pan; how the worked example takes home from the finger is open (F10).
+  the finger is at the start of the pan; how the worked example takes home from the finger is open (F10). On the same
+  page a press picks a place and the median is a separate handle dragged by hand, so the page's press is not D6's picked
+  point (T111), which sets the median: how the two stand is open (F10).
 - Which count is K: open, asked of Tom. T131 made the read's K the count the viewport shows; T134 makes that count
   engineering, which need not stop it being the read's K. Claude's reading takes the read's K as the geometry's count,
   that over the half turn, which D10, D12, F3, F5, F6 and S10's "same K slots" (T117) use, on the toolbar the array's n
