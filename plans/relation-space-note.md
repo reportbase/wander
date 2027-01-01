@@ -422,47 +422,47 @@ sorts F8 into engineering and geometry by Claude's reading (S19); only the mathe
   representative), at the bar's middle, (W − inset)/2 from the strip's left edge, the inset the pinned menu button's
   room, each drawn flat at its own width, P·σ pixels from the middle, σ = tan((k − f)π/n), with P = pitch/tan(π/n), the
   pitch the widest button as measured and cached (the code's comment: "a culled chip reports 0", so a button not shown
-  can leave it narrower) and 16 px, so the focus's neighbours stand a pitch apart. The slopes come from one tangent, τ =
-  tan(π/n): the nearest button's own σ₀ = tan((round(f) − f)π/n), then out by tangent addition, σ′ = (σ + τ)/(1 − στ)
-  one way and σ′ = (σ − τ)/(1 + στ) the other, for at most n/2 steps each way, stopping early where the denominator is
-  at or below 0. Button numbers are taken mod n, so there is a wrap, and since the n buttons share a half turn and the
-  steps stop at n/2 or where the denominator is at or below 0, it is at the turn π/2 from the focus, where the code's
-  half turn ends and its two far ends meet (the code's comment calls it "the horizon": the steps stop "at the horizon
-  (the denominator at or below 0)", and a button not reached is "round the back of the turn"; the viewport has no
-  horizon, T133): for even n with whole f the button n/2 ahead of the focus is the one n/2 behind and falls there;
-  otherwise the wrap falls between two buttons unless f puts one there. A button at the horizon gets in floating point a
-  slope of order 10¹⁵ (n = 12, f = 0), none (n = 40, f = 0, the rounded denominator at or below 0) or a large positive
-  one where the tie stands a quarter turn ahead (n = 13, f = 0.5, button 7, which `fisheye-dial.html`'s `slope` labels
-  behind); either way its place is off the bar and it is not drawn, as for any button whose place lies past the bar's
-  ends; so the bar shows a window of the n. The viewport, the bar's two ends, has an arbitrary width and no horizon
-  (T133): with no inset it ends at the turn arctan(W/2P) each way from the middle, W the bar's width (with an inset the
-  two ends are uneven, and a button partly shown is shown), so it shows about (2n/π)·arctan(W/2P) of the n buttons,
-  T131's count, engineering (S18, T134; at n = 40, f = 0 this gives 16.1, and the buttons whose centres lie inside are
-  17, k = −8 to 8, the 8th at 36° inside 36.3°, none more partly shown; for large n, P ≈ pitch·n/π and the count tends
-  to W/pitch, 18.7 here, the code's comment's "whatever n" holding only in that limit; n = 40, pitch 48 px, W = 896 px:
-  P ≈ 610 px, about 36° each way); the wrap, at π/2, lies past the viewport, which as a finite bar never reaches it. A
-  press reads the button under the finger back by one arctangent, i₀ = f + (n/π)·arctan(d/P), d the press's place from
-  the bar's middle (in the code, the pointer's window x, `clientX`, less the middle, which is measured from the strip's
-  left edge, so d is the place from the middle when the strip starts at the window's left edge); a drag sets f = i₀ −
-  (n/π)·arctan(d/P) at the finger's d, so that button stays under the finger and the ring turns under it; a throw turns
-  on and slows; the wheel turns f by its pixels over the pitch (`f += px / itemExtent()`). The centres stand P·σ from
-  the middle, so the spacing of the flat buttons grows as 1 + σ² out from the focus (n = 40, pitch 48 px: 48.0, 48.6,
-  49.8, 51.7, 54.5, 58.1 px), F4's gap between the flat buttons and the curve. In F3's terms (its premise, the stage
-  linear in θ), σ = ½(s − 1/s): the focus, σ = 0, is s = 1, the law's median, inside the focus button when f is whole
-  (at f = k + ½ between two buttons: in draw in the gap between them, about 16 px (15.9 at n = 40 for the widest
-  buttons, more for narrower ones), on `fisheye-dial.html` about on their shared edge, the two overlapping by about
-  w(π/n)²/4), with the buttons split about it as F3 says; σ = ±1, P pixels out, is s = √2 ± 1, and when n is a multiple
-  of 4 and f is whole it is the button n/4 from the focus and F2's edges j = 3n/4 and n/4 in F2's count, met on the half
-  turn through F3's stage; and F3's seam, s = 0 or ∞, is σ → ∓∞, the two ends of the code's half turn, which meet at the
-  wrap. No control moves P or the point σ = 0 (a resize of the strip moves the middle in pixels and can change the
-  widest button, so P): turning the ring changes f, which buttons stand at the bar's middle, and P changes only with n
-  and the widest button. (Readings: home at the start of the pan, D6 and T119, is the button pressed, held under the
-  finger, while the bar stays laid about its middle; F6's seam is this wrap; T129 read as: where the note and the
-  toolbars differ on what the toolbars do, the toolbars are correct.) Checked by running draw's slope code: the slopes
-  equal tan((k − f)π/n) at n = 12 with f = 0 and 0.3, and at n = 13 with f = 0 and 0.3, but for the button at the
-  horizon at n = 12, f = 0; and against `fisheye-dial.html`, whose `slope` computes the same tangents directly, except
-  at the horizon, where it gives none, and `chipsAt` reads a press back by the same arctangent, with the pitch the
-  button itself (no 16 px), and a bar across and a bar down, each with its own K.
+  can leave it narrower; 32 px where nothing measures wider) and 16 px, so the focus's neighbours stand a pitch apart.
+  The slopes come from one tangent, τ = tan(π/n): the nearest button's own σ₀ = tan((round(f) − f)π/n), then out by
+  tangent addition, σ′ = (σ + τ)/(1 − στ) one way and σ′ = (σ − τ)/(1 + στ) the other, for at most n/2 steps each way,
+  stopping early where the denominator is at or below 0. Button numbers are taken mod n, so there is a wrap, and since
+  the n buttons share a half turn and the steps stop at n/2 or where the denominator is at or below 0, it is at the turn
+  π/2 from the focus, where the code's half turn ends and its two far ends meet (the code's comment calls it "the
+  horizon": the steps stop "at the horizon (the denominator at or below 0)", and a button not reached is "round the back
+  of the turn"; the viewport has no horizon, T133): for even n with whole f the button n/2 ahead of the focus is the one
+  n/2 behind and falls there; otherwise the wrap falls between two buttons unless f puts one there. A button at the
+  horizon gets in floating point a slope of order 10¹⁵ (n = 12, f = 0), none (n = 40, f = 0, the rounded denominator at
+  or below 0) or a large positive one where the tie stands a quarter turn ahead (n = 13, f = 0.5, button 7, which
+  `fisheye-dial.html`'s `slope` labels behind); either way its place is off the bar and it is not drawn, as for any
+  button whose place lies past the bar's ends; so the bar shows a window of the n. The viewport, the bar's two ends, has
+  an arbitrary width and no horizon (T133): with no inset it ends at the turn arctan(W/2P) each way from the middle, W
+  the bar's width (with an inset the two ends are uneven, and a button partly shown is shown), so it shows about
+  (2n/π)·arctan(W/2P) of the n buttons, T131's count, engineering (S18, T134; at n = 40, f = 0 this gives 16.1, and the
+  buttons whose centres lie inside are 17, k = −8 to 8, the 8th at 36° inside 36.3°, none more partly shown; for large
+  n, P ≈ pitch·n/π and the count tends to W/pitch, 18.7 here, the code's comment's "whatever n" holding only in that
+  limit; n = 40, pitch 48 px, W = 896 px: P ≈ 610 px, about 36° each way); the wrap, at π/2, lies past the viewport,
+  which as a finite bar never reaches it. A press reads the button under the finger back by one arctangent, i₀ = f +
+  (n/π)·arctan(d/P), d the press's place from the bar's middle (in the code, the pointer's window x, `clientX`, less the
+  middle, which is measured from the strip's left edge, so d is the place from the middle when the strip starts at the
+  window's left edge); a drag sets f = i₀ − (n/π)·arctan(d/P) at the finger's d, so that button stays under the finger
+  and the ring turns under it; a throw turns on and slows; the wheel turns f by its pixels over the pitch (`f += px /
+  itemExtent()`). The centres stand P·σ from the middle, so the spacing of the flat buttons grows as 1 + σ² out from the
+  focus (n = 40, pitch 48 px: 48.0, 48.6, 49.8, 51.7, 54.5, 58.1 px), F4's gap between the flat buttons and the curve.
+  In F3's terms (its premise, the stage linear in θ), σ = ½(s − 1/s): the focus, σ = 0, is s = 1, the law's median,
+  inside the focus button when f is whole (at f = k + ½ between two buttons: in draw in the gap between them, about 16
+  px (15.9 at n = 40 for the widest buttons, more for narrower ones), on `fisheye-dial.html` about on their shared edge,
+  the two overlapping by about w(π/n)²/4), with the buttons split about it as F3 says; σ = ±1, P pixels out, is s = √2 ±
+  1, and when n is a multiple of 4 and f is whole it is the button n/4 from the focus and F2's edges j = 3n/4 and n/4 in
+  F2's count, met on the half turn through F3's stage; and F3's seam, s = 0 or ∞, is σ → ∓∞, the two ends of the code's
+  half turn, which meet at the wrap. No control moves P or the point σ = 0 (a resize of the strip moves the middle in
+  pixels and can change the widest button, so P): turning the ring changes f, which buttons stand at the bar's middle,
+  and P changes only with n and the widest button. (Readings: home at the start of the pan, D6 and T119, is the button
+  pressed, held under the finger, while the bar stays laid about its middle; F6's seam is this wrap; T129 read as: where
+  the note and the toolbars differ on what the toolbars do, the toolbars are correct.) Checked by running draw's slope
+  code: the slopes equal tan((k − f)π/n) at n = 12 with f = 0 and 0.3, and at n = 13 with f = 0 and 0.3, but for the
+  button at the horizon at n = 12, f = 0; and against `fisheye-dial.html`, whose `slope` computes the same tangents
+  directly, except at the horizon, where it gives none, and `chipsAt` reads a press back by the same arctangent, with
+  the pitch the button itself (no 16 px), and a bar across and a bar down, each with its own K.
 - **F9. The geometry the toolbar reveals** (S19, F8; D5, F1, F2, F3, F4, F6; Claude's answer to T135's question, a
   reading, open to Tom). Set aside what Claude takes to be engineering in F8's report (Tom ruled only the viewport's
   width and, on S18's reading, its count): the even row when the buttons fit, the pitch and its 16 px, the inset, the
@@ -521,10 +521,12 @@ sorts F8 into engineering and geometry by Claude's reading (S19); only the mathe
   way to have it; how the read has it is open (§4). Beside it the same places as the read has them, each an equal share,
   and draw's ring layout, n = K, for comparison: always the ring, with its own pitch and no inset, where draw's toolbar
   lies as a row while its buttons fit (F8), so not draw's toolbar itself (the page works each slope out as tan(dπ/n) and
-  gives none at the horizon). There n = K buttons share a half turn and the read's K places a quarter turn, so each
-  button spans the turn of two of the read's places: on this page the read's places and the toolbar's slots are not the
-  same K slots that S10 has them (open, §4). Home is fixed at the row's left end; by D6 home is where the finger is at
-  the start of the pan (open, §4).
+  gives none at the horizon). There n = K buttons share the stage's half turn and the read's K places a quarter turn;
+  under F3's map, σ = ½(s − 1/s), a button's π/n of the stage's turn is π/2n of the read's, one read place, so the count
+  and the share agree (for even K offset by half a place, F3); the page lays the row in σ without that map, so its rows
+  are not set against each other through F3 (Claude's derivation). The read's row ends in a last place open to the
+  horizon and nothing on the page wraps, where S10 makes the wrap geometry's (open, §4). Home is fixed at the row's left
+  end; by D6 home is where the finger is at the start of the pan (open, §4).
 
 ## 4. Open
 
@@ -637,8 +639,8 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   do; T148 says the toolbar is not shv, a mixture, and D15 has the read use no π, N or arctan, which draw's toolbar
   uses; whether T129 makes draw's toolbar the truth about the read, or about what the toolbar does only, and which
   toolbar it now names, is open.
-- The slots on the worked example's page: its comparison row has n = K buttons over a half turn against the read's K
-  places over a quarter turn (F10), where S10 has them the same K slots; which is meant is open.
+- The wrap on the worked example's page: its read's row ends in a last place open to the horizon and nothing wraps
+  (F10), where S10 (T121, T127) makes the wrap geometry's gift; how the worked example has the wrap is open.
 - Home in the shv toolbar: `shv-toolbar.html` fixes home at the row's left end, where D6 (T118 to T120) has home where
   the finger is at the start of the pan; how the worked example takes home from the finger is open (F10).
 - Which count is K: open, asked of Tom. T131 made the read's K the count the viewport shows; T134 makes that count
