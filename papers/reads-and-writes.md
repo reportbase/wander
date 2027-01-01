@@ -193,8 +193,8 @@ in section 5, and F7 in section 6; in §4–§6 a paragraph cites an F for any p
 it is definitions and statements drawn from Tom's words and reports of the page's code (some, like §5's stage and play,
 stated and not derived). The mathematics is Claude's derivation, with the classical piece named where there is one. The
 law is classical; the ergodicity behind the weight is classical, and the uniqueness from it a standard step taken here
-(§6 [F7]); the stage's tangent identity is checked numerically, the page's run of boxes where §5 reports it, and the
-gaps by `runs/fdk/check.py` [F3, F4, F5].
+(§6 [F7]); the stage's tangent identity is exact, tan(2θ − π/2) = (tan²θ − 1)/(2 tan θ), and was also checked
+numerically, the page's run of boxes where §5 reports it, and the gaps by `runs/fdk/check.py` [F3, F4, F5].
 
 **The law.** Take the ways (a, b) = (cos θ, sin θ), θ from 0 to π/2, with θ uniform: the even turn. Then s = b/a has
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
@@ -419,13 +419,13 @@ buttons split about it as §3 says; σ = ±1, P pixels out, is s = √2 ± 1, σ
 a multiple of 4, whatever f, and the buttons n/4 from the focus when f is also whole; and the stage's seam, s = 0 or ∞,
 is σ → ∓∞, the two ends of the code's half turn, which meet at the wrap. No control moves P or the point σ = 0 (a resize
 moves the middle in pixels and can change the widest button, so P): turning the ring changes which buttons stand at the
-middle, and P changes only with n and the widest button. `fisheye-dial.html` computes the same tangents directly and
-reads a press back by the same arctangent, with the pitch the button itself (draw adds 16 pixels), and has a bar across
-and a bar down, each with its own K. (Readings: home at the start of the pan is the button pressed, held under the
-finger, while the bar stays laid about its middle; the seam above is this wrap; where the note and the toolbars differ
-on what the toolbars do, the toolbars are correct, a reading stronger than Tom's words, §8.) The slopes were checked by
-running draw's code at n = 12 and 13, f = 0 and 0.3: they equal tan((k − f)π/n) but for the button at the horizon at n =
-12, f = 0. [S17, S18, F8, F3, F4, F6, D6]
+middle, and P changes only with n and the widest button. `fisheye-dial.html` computes the same tangents directly, except
+at the horizon, where it gives none, and reads a press back by the same arctangent, with the pitch the button itself
+(draw adds 16 pixels), and has a bar across and a bar down, each with its own K. (Readings: home at the start of the pan
+is the button pressed, held under the finger, while the bar stays laid about its middle; the seam above is this wrap;
+where the note and the toolbars differ on what the toolbars do, the toolbars are correct, a reading stronger than Tom's
+words, §8.) The slopes were checked by running draw's code at n = 12 and 13, f = 0 and 0.3: they equal tan((k − f)π/n)
+but for the button at the horizon at n = 12, f = 0. [S17, S18, F8, F3, F4, F6, D6]
 
 **The viewport and K.** Asked whether the read's K spans horizon to horizon, as the toolbar's buttons do, Tom said "yes
 it seems so" (said when the viewport was his horizon, since taken back, as below, a reading; against the one line from
@@ -532,20 +532,20 @@ quarter turn on, §3's identity; below it appears in the citation, where Proposi
 over to it, and in the conjugacy that follows it. [F7, S11] The doubling sends s > 1 below 0, so it needs the signed
 slope over the whole line, more than the quarter turn of §1, which Tom's approved words do not give (reading). There the
 even turn is uniform on the signed turn, and the doubling D is θ → 2θ, taken a half turn round (mod π) [F7]; every
-equation below is mod π (F7 takes the doubling a half turn round, which is mod π). Among weights with a density, only
-the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv 1908.04006, Lemma 6, the
-doubling ergodic for the even turn, and Proposition 5, which carries that ergodicity over to the handover s → ½(s −
-1/s), Newton's method on s² + 1 (both checked against Chin, Jung and Markowsky's paper, 31 Dec 2026; the archived paper
-had cited Lemma 6 for the handover); uniqueness from ergodicity is a standard step taken here). The handover is the
-doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn and takes weights with a density to
-weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other.
-The exchange leaves the even turn unchanged as well, so it is the one weight named above. With the exchange the density
-is not needed (Claude's derivation, checked by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 −
-θ is unchanged by D∘R(θ) = −2θ = M∘D(θ), M(θ) = −θ (M, the mirror, is not the count N), so, being unchanged by D, by M,
-and so by M∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to
-two of the grid one level down, of half its length, a quarter turn apart, which that shift exchanges, so each holds half
-its weight: by induction on the level, from the half turn's whole weight, every such interval holds its share, and the
-weight is the even turn, with or without a density. [S11, F7]
+equation below is mod π (Claude's clarification: F7 takes the doubling a half turn round, which is mod π). Among weights
+with a density, only the even turn is unchanged by the doubling (classical: Chin, Jung and Markowsky 2019, arXiv
+1908.04006, Lemma 6, the doubling ergodic for the even turn, and Proposition 5, which carries that ergodicity over to
+the handover s → ½(s − 1/s), Newton's method on s² + 1 (both checked against Chin, Jung and Markowsky's paper, 31 Dec
+2026; the archived paper had cited Lemma 6 for the handover); uniqueness from ergodicity is a standard step taken here).
+The handover is the doubling a quarter turn on, conjugate to it by a rotation that keeps the even turn and takes weights
+with a density to weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is
+uniqueness for the other. The exchange leaves the even turn unchanged as well, so it is the one weight named above. With
+the exchange the density is not needed (Claude's derivation, checked by hand): a weight unchanged by the doubling D and
+the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = M∘D(θ), M(θ) = −θ (M, the mirror, is not the count N), so,
+being unchanged by D, by M, and so by M∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ)
+of the half turn (mod π) to two of the grid one level down, of half its length, a quarter turn apart, which that shift
+exchanges, so each holds half its weight: by induction on the level, from the half turn's whole weight, every such
+interval holds its share, and the weight is the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 

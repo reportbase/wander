@@ -332,30 +332,30 @@ mathematics inside its items is derived.
   they stand half a place off them (all this with the focus whole; between, the page's buttons sit f − round(f) off the
   stage's turns, F5), the median inside the focus button and not on an edge; with the thumb γ, s/γ stands for s. Per
   unit of the tangent x (per pixel, divide by P) there are (K/π)/(1 + x²) places: the Cauchy density, K times.
-- **F4. The toolbar's gaps** (S8, D9, D10, F3; K here is the page's count over its half turn, the array's n,
-  Claude's name in the question T131 said yes to, S18). Buttons of one flat width w meet about the focus, the focus
-  button centred on it, P = w/tan(π/K): the focus's neighbours a width w from it, as the page sets P (the focus
-  place itself is then 2P·tan(π/2K), a little under w; flat buttons and places agree to first order). The place at x
-  (x the tangent, pixels over P, F3) spans about w(1 + x²), so its gap is about w·x²; over a bar of length S centred
-  on the focus (as the page lays it, its half-length from the focus each way) the total space between the buttons is
-  G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button widths, L = S/w (the bar's length, not its count of
-  buttons) and g = G/w, K ≈ π·√(L³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal share,
-  touch end to end. Checked by `runs/fdk/check.py` (FDK): at S = 896, w = 44, the page's K is 87, 171, 536 for G =
-  40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: in K at a given G the formula runs above the page by 0.5%, 2.2%
-  and 3.1%; in G at a given K, by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above it at small K (29% at
-  K = 40; S8: 339.5 against 226 at K = 30), so the excess is not steady in K. Its own error against FDK's continuous
-  form, G = S − (2wK/π)·arctan X with X below (K = 84, 173, 550 at these G; in G at K = 87, 171, 536 the formula is
-  9%, 3% and 1.2% above it, the higher orders falling) then levels off: `runs/fdk/check.py`'s next term, −π²S/(3K²)
-  (from expanding tan(π/K) inside the first term, not from the series' X⁵ term, which is of order 1/K⁴), is of the
-  same order in 1/K as the first and smaller only by the fixed ratio 4w²/S², about 1% in G here, so the level it
-  settles to is set by L = S/w, not by K. The series behind it, in X = S·tan(π/K)/(2w) (about πS/(2wK)), converges
-  only for X ≤ 1, here K ≥ 33; at any K, X − X³/3 ≤ arctan X ≤ X − X³/3 + X⁵/5 bounds the continuous form, so at
-  S8's K = 30 the continuous form lies between 104 and 340 (it is 207.5); the first-order formula is close to that
-  upper bound (339.5 against 340.0 at K = 30, but 280.6 against 280.5 at K = 33, so the bound does not dominate it)
-  and lies above the continuous form at every K from 3 to 4999 here, checked numerically, not by the inequality;
-  most of the 3.1% in K at G = 1 is the page's counting of whole and part buttons at the bar's ends (at G = 40 the
-  0.5% is the difference of two larger errors of the same sign: the formula 4% above the continuous form in K, the
-  page 3.6%). Exact mathematics on a made-up layout, never evidence about the world.
+- **F4. The toolbar's gaps** (S8, D9, D10, F3; K here is the page's count over its half turn, the array's n: the other
+  reading from the one T131 said yes to, where K is the count visible and n the whole array; which is meant is open,
+  S18, §4). Buttons of one flat width w meet about the focus, the focus button centred on it, P = w/tan(π/K): the
+  focus's neighbours a width w from it, as the page sets P (the focus place itself is then 2P·tan(π/2K), a little under
+  w; flat buttons and places agree to first order). The place at x (x the tangent, pixels over P, F3) spans about w(1 +
+  x²), so its gap is about w·x²; over a bar of length S centred on the focus (as the page lays it, its half-length from
+  the focus each way) the total space between the buttons is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button
+  widths, L = S/w (the bar's length, not its count of buttons) and g = G/w, K ≈ π·√(L³/(12g)). Only equal flat cells
+  have gaps: places even in angle, or of equal share, touch end to end. Checked by `runs/fdk/check.py` (FDK): at S =
+  896, w = 44, the page's K is 87, 171, 536 for G = 40, 10, 1 pixels, the formula 87.4, 174.8, 552.8: in K at a given G
+  the formula runs above the page by 0.5%, 2.2% and 3.1%; in G at a given K, by about 1% at K = 87, 5% at 171 and 6.5%
+  at 536, and far above it at small K (29% at K = 40; S8: 339.5 against 226 at K = 30), so the excess is not steady in
+  K. Its own error against FDK's continuous form, G = S − (2wK/π)·arctan X with X below (K = 84, 173, 550 at these G; in
+  G at K = 87, 171, 536 the formula is 9%, 3% and 1.2% above it, the higher orders falling) then levels off:
+  `runs/fdk/check.py`'s next term, −π²S/(3K²) (from expanding tan(π/K) inside the first term, not from the series' X⁵
+  term, which is of order 1/K⁴), is of the same order in 1/K as the first and smaller only by the fixed ratio 4w²/S²,
+  about 1% in G here, so the level it settles to is set by L = S/w, not by K. The series behind it, in X =
+  S·tan(π/K)/(2w) (about πS/(2wK)), converges only for X ≤ 1, here K ≥ 33; at any K, X − X³/3 ≤ arctan X ≤ X − X³/3 +
+  X⁵/5 bounds the continuous form, so at S8's K = 30 the continuous form lies between 104 and 340 (it is 207.5); the
+  first-order formula is close to that upper bound (339.5 against 340.0 at K = 30, but 280.6 against 280.5 at K = 33, so
+  the bound does not dominate it) and lies above the continuous form at every K from 3 to 4999 here, checked
+  numerically, not by the inequality; most of the 3.1% in K at G = 1 is the page's counting of whole and part buttons at
+  the bar's ends (at G = 40 the 0.5% is the difference of two larger errors of the same sign: the formula 4% above the
+  continuous form in K, the page 3.6%). Exact mathematics on a made-up layout, never evidence about the world.
 - **F5. The interlock** (S10, D10, F3; the seam as F6 names it). Each read lays the K boxes afresh about its focus F
   (T81); what follows is one read's laying, and which box is which from one read to the next is a labelling, kept below
   and on the page. The paint is a function p(u, t) of u, a position along a line with no end (the unwrapped turn, not
