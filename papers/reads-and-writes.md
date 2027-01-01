@@ -1,19 +1,19 @@
 # Reads and Writes
 
-*First draft, 31 December 2026, begun from `plans/relation-space-note.md`. The note governs: where this paper and the
-note differ, the note is correct, and this paper is changed to match; within the note, where its §1 or §2 differ from
-Tom's words in its §5, §5 stands, and Tom's later word stands over his earlier. Every statement here cites the note's
-item in square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by mathematics; Tom's own
-words are in the note's §5, by T number, and a statement drawn from his words cites, in square brackets, the D or S that
-records them, where its T number is found (where no D or S records them, it cites the note's §5 by T number); "Tom:" or
-"(Tom)" marks a statement given in his words, and a T number in the text names the words in the note's §5 that a
-statement rests on; what is not so marked and cites only a D or an S is the note's formalizing of his words. Nothing is
-taken from the archived papers (`papers/archive/rw-2026-12-30/`) except where the note itself cites them. The reader of
-this paper is an AI model that evaluates it or iterates on it. Its rules of citation: (1) what is put in cites a D or an
-S; (2) what follows cites an F, and a reading drawn with the help of a derivation cites both; (3) a § number inside
-square brackets is the note's, and outside brackets the paper's; (4) [§4] marks what is open; (5) where the note keeps
-mathematics inside a D, the paper cites that D and marks the mathematics as Claude's; (6) where the paper stops is §8
-and §9.*
+*First draft, 31 December 2026 (to 1 January 2027), begun from `plans/relation-space-note.md`. The note governs: where
+this paper and the note differ, the note is correct, and this paper is changed to match; within the note, where its §1
+or §2 differ from Tom's words in its §5, §5 stands, and Tom's later word stands over his earlier. Every statement here
+cites the note's item in square brackets, [D1] for a definition, [S7] for what holds, [F2] for what follows by
+mathematics; Tom's own words are in the note's §5, by T number, and a statement drawn from his words cites, in square
+brackets, the D or S that records them, where its T number is found (where no D or S records them, it cites the note's
+§5 by T number); "Tom:" or "(Tom)" marks a statement given in his words, and a T number in the text names the words in
+the note's §5 that a statement rests on; what is not so marked and cites only a D or an S is the note's formalizing of
+his words. Nothing is taken from the archived papers (`papers/archive/rw-2026-12-30/`) except where the note itself
+cites them. The reader of this paper is an AI model that evaluates it or iterates on it. Its rules of citation: (1) what
+is put in cites a D or an S; (2) what follows cites an F, and a reading drawn with the help of a derivation cites both;
+(3) a § number inside square brackets is the note's, and outside brackets the paper's; (4) [§4] marks what is open; (5)
+where the note keeps mathematics inside a D, the paper cites that D and marks the mathematics as Claude's; (6) where the
+paper stops is §8 and §9.*
 
 ## 1. What is put in
 
@@ -37,7 +37,7 @@ s/γ (s = b/a and the thumb γ, both defined in §3); how such a read stands to 
 F1, §4]
 
 **The read is shv.** The read is shv (Tom). It uses the π-free part of geometry, tangent addition, and no π, no N and no
-arctan (Tom's yes to Claude's question in those words). [D15]
+arctan (Tom's yes to Claude's question in those words; N is not defined in the note, open, §8). [D15, S19]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b (s = 1 in the paper's
@@ -377,6 +377,20 @@ know, open, §8), a quarter turn of the stage from the focus: there a button lea
 with the stretch K along; the circle has no end of its own, so the seam is the stage's. Tom: the wrap around is the
 discrete meeting the continuous (reading: the wrap around as this seam). [S9, S10, D11, F6]
 
+**The worked example: the shv toolbar.** The shv toolbar is the worked example (Tom). Tom: the toolbar is not shv, it is
+a mixture of things; asked whether it could be rewritten as a true embedded reader, he approved a demo page.
+`shv-toolbar.html` lays a read's K places from home to the horizon by tangent addition alone: one tangent τ, found by
+halving as the least τ whose K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or below 0), and each edge
+eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, where the write sets it, at the slope 1 (the middle edge for
+even K). A press is placed in its place by comparing its slope with the edges; where the paint falls inside its place is
+drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which would need an arctangent; the read's part
+names no π, no N and no arctangent. Checked in a headless browser: the edges agree with tan(πj/2K), named from outside,
+to 2.6·10⁻¹⁴ relative (the worst, at K = 47) for K from 2 to 48. So the one tangent needs no π: it is the root the
+halving finds (Claude's derivation). Beside it the same places as the read has them, each an equal share, and draw's
+toolbar's buttons put where draw puts them, n = K, for comparison. Home is fixed at the row's left end, where the note
+has home where the finger is at the start of the pan (open, §8). Draw's toolbars are not changed (Tom).
+`fisheye-dial.html` reads a press back by the same arctangent as draw. [S20, D15, F10, F9, F8]
+
 **The toolbar, as draw lays it.** The toolbars are working, what they are doing is to be found by reverse engineering
 them, and they are the source of truth (Tom); what they do is read from draw's code (`makeRing` and `RING_CAUCHY` in
 `draw.html`), which `fisheye-dial.html` follows. Here σ is a button's slope, the tangent of its turn, which is §3's x;
@@ -457,11 +471,11 @@ tangent are the places of the Cauchy, (n/π)/(1 + σ²) buttons per unit σ, so 
 equal turn, each in one of the n places of equal share of a Cauchy in σ (the buttons themselves are flat, §3, §4), its
 median at the focus, σ = 0, and its quartiles at σ = ±1 (under §3's premise s = √2 ± 1, σ = +1 the larger, §3's edge
 3n/4 when 4 divides n; when n is a multiple of 4 and f is whole, the buttons n/4 from the focus): the toolbar lays
-places as a Cauchy read lays them (reading: the read is said to be Cauchy, not how a read lays its places; that the
-toolbar is a read is not said, Tom's reader is the finger; its places are two-sided about its focus, its median there,
-where the read lies on one line from home with its median at a picked point, open, §8). (2) One tangent makes all the
-places: from τ = tan(π/n), each next by tangent addition, (Claude's abstraction; the code takes at most n/2 steps each
-way and never passes σ = ∞, so at a tie, where the orbit's point is ∞, it gives a large finite slope or none, as §5
+places at the places a Cauchy read lays (reading: the read is said to be Cauchy, not how a read lays its places; that
+the toolbar is a read is not said, Tom's reader is the finger; its places are two-sided about its focus, its median
+there, where the read lies on one line from home with its median at a picked point, open, §8). (2) One tangent makes all
+the places: from τ = tan(π/n), each next by tangent addition, (Claude's abstraction; the code takes at most n/2 steps
+each way and never passes σ = ∞, so at a tie, where the orbit's point is ∞, it gives a large finite slope or none, as §5
 reports) the orbit of σ₀ under the cyclic group of order n generated by the turn π/n acting on σ, with no angle computed
 beyond τ and the nearest button's own tangent. (3) The spacing grows as 1 + σ², the tangent's derivative: even in the
 turn, widening in σ (§3's widths, §4's gaps). (4) The code reads a press back by one arctangent (the read uses no
@@ -490,17 +504,6 @@ the point is the geometry's is (5)'s reading, open); the focus f takes every rea
 focus in §5 runs on the unbounded line, which the circle is taken from), the nearest button's σ₀ = tan((round(f) −
 f)π/n) carrying the fraction; and the turn itself is continuous in f. [S19, F9, F8, D5, F3, F6, F2, F4]
 
-**The shv toolbar.** Tom: the toolbar is not shv, it is a mixture of things; asked whether it could be rewritten as a
-true embedded reader, he approved a demo page. `shv-toolbar.html` lays a read's K places from home to the horizon by
-tangent addition alone: one tangent τ, found by halving as the least τ whose K-fold sum from 0 reaches the horizon (the
-denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, where the
-write sets it, at the slope 1. A press is placed by comparing its slope with the edges, where in its place by the ratio
-of slopes; the read's part names no π, no N and no arctangent. Checked in a headless browser: the edges agree with
-tan(πj/2K), named from outside, to 1.4·10⁻¹⁴ for K from 2 to 48. So the one tangent needs no π: it is the root the
-halving finds (Claude's derivation). Beside it the same places as the read has them, each an equal share, and draw's
-toolbar, n = K, for comparison. `fisheye-dial.html` reads a press back by the same arctangent as draw. [D15, F10, F9,
-F8]
-
 ## 6. The weight
 
 The Cauchy mechanism, which rests on the even turn (reading: at thumb 1, §1), can be stated without an angle, as the one
@@ -522,11 +525,11 @@ doubling a quarter turn on, conjugate to it by a rotation that keeps the even tu
 weights with a density (with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2), so uniqueness for one is uniqueness for the other.
 The exchange leaves the even turn unchanged as well, so it is the one weight named above. With the exchange the density
 is not needed (Claude's derivation, checked by hand): a weight unchanged by the doubling D and the exchange R(θ) = π/2 −
-θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so, being unchanged by D, by N, and so by N∘R, the shift by a
-quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to two of the grid one level
-down, of half its length, a quarter turn apart, which that shift exchanges, so each holds half its weight: by induction
-on the level, from the half turn's whole weight, every such interval holds its share, and the weight is the even turn,
-with or without a density. [S11, F7]
+θ is unchanged by D∘R(θ) = −2θ = M∘D(θ), M(θ) = −θ (M, the mirror, is not the count N), so, being unchanged by D, by M,
+and so by M∘R, the shift by a quarter turn; D takes back each interval [kπ/2ⁿ, (k + 1)π/2ⁿ) of the half turn (mod π) to
+two of the grid one level down, of half its length, a quarter turn apart, which that shift exchanges, so each holds half
+its weight: by induction on the level, from the half turn's whole weight, every such interval holds its share, and the
+weight is the even turn, with or without a density. [S11, F7]
 
 ## 7. Embedding and members
 
@@ -645,6 +648,8 @@ space is, or who knows its start, end or size, are questions about the relation 
   read has no idea of N" a known count of items is N; and the read uses no arctangent, by which the toolbar reads a
   press back. The toolbar is not shv; it is a mixture of things (Tom). Whether its n is the read's K or an N is open.
   [§4, D15, S19, F9]
+- Home in the worked example: `shv-toolbar.html` fixes home at the row's left end, where the note has home where the
+  finger is at the start of the pan; how the worked example takes home from the finger is open. [§4, F10, D6]
 - Which count is K: open, asked of Tom. He made the read's K the count the viewport shows, then called that count
   engineering, which need not stop it being the read's K. Claude's reading takes the read's K as the geometry's count,
   that over the half turn, which §3's stage, §5 and the same K slots of §5 use, on the toolbar the array's n (reading:
@@ -714,8 +719,8 @@ space is, or who knows its start, end or size, are questions about the relation 
 
 ## 9. Not in this draft
 
-No physics run, no demo beyond `fisheye-dial.html` (draw's code and the check scripts are reported, not demos), and
-nothing from the archived papers beyond what the note cites. Tom's "equal to each other by definition" and "of equal
-size by definition" are left out of the relation space's account (§1) pending Tom, Claude reading them as of the
-relations' size; the note's withdrawal (of the parts of Tom's earlier words that his later words say name nothing that
-exists) does not cover them in words, and whether they stand is open (§8). [S1, §4]
+No physics run, no demo beyond `fisheye-dial.html` and `shv-toolbar.html` (draw's code and the check scripts are
+reported, not demos), and nothing from the archived papers beyond what the note cites. Tom's "equal to each other by
+definition" and "of equal size by definition" are left out of the relation space's account (§1) pending Tom, Claude
+reading them as of the relations' size; the note's withdrawal (of the parts of Tom's earlier words that his later words
+say name nothing that exists) does not cover them in words, and whether they stand is open (§8). [S1, §4]
