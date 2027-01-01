@@ -89,6 +89,9 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   and the exchange need no premise); a median of the range itself, with no weight, is not defined in s; in s the range
   has no finite size, so in what sense it has the size T100 asks is open, §4; known from outside, not to the embedded
   read, T87, T89; who knows it is open, §4.)
+- **D15. The read is shv.** The read is shv (T147), the single vantage of T13, in whose vocabulary there are only a and
+  b (T13, its part on a and b). It uses the π-free part of geometry, tangent addition, and no π, no N and no arctan
+  (T146, Tom's yes to Claude's question in those words).
 
 ## 2. What holds
 
@@ -243,9 +246,10 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   question to ask is what geometry is revealed by the engineering (T135). The classical does not ask about K (T139, said
   after Claude's answer to T138, which called the geometry the toolbar reveals classical); the fact that K is both
   discrete and continuous is the insight (T140). The read has no idea of N (T142; N is not defined in the note, open,
-  §4). The read uses no arctan (T144, reading: a one-word answer to Claude's question whether the read does not use
-  geometry, π or N). T143 reads "the read does use geometry or pi or N"; whether that is meant, or "does not", is open,
-  §4; T145 sent Claude to the archived paper.
+  §4). The read is shv and uses the π-free part of geometry, tangent addition, and no π, N or arctan (D15: T146, T147).
+  Before T146: T143 reads "the read does use geometry or pi or N" (by T146 it does use geometry, its π-free part, and
+  not π or N: reading); T144, "no arctan", answered Claude's question whether the read does not use geometry, π or N;
+  T145 sent Claude to the archived paper when asked to record that.
 
 ## 3. What follows
 
@@ -305,11 +309,11 @@ mathematics inside its items is derived.
   the rest" does not fix, r the distance from home and m the picked point): the places' edges are m·tan(πj/2K), half the
   places between home and m for even K (for odd K, m falls inside the middle place); the density, (2K/π)·m/(m² + r²), is
   largest at home, as T104 says; within r of home lie K·(2/π)·arctan(r/m) places, more as m shrinks, T111's closer point
-  (the π and arctangent here describe the line from outside; whether the read uses them is open against T144, §4). Taken
-  as F2's s, home at s = 0, where F3 puts the stage's seam and the relation space has an end, this would fix the
-  reader's place in it against T59, T61 and T89 (Claude's identification, not T111's or T112's); as the read's own
-  coordinate r ≥ 0, with no link to s, there is no such clash. T114 sets aside any second side: the K places are this
-  one line, on which T106's halves lie (reading of T114; S18's horizon to horizon, T130, pulls the other way, open, §4).
+  (the π and arctangent here describe the line from outside, since the read uses neither, D15; reading, §4). Taken as
+  F2's s, home at s = 0, where F3 puts the stage's seam and the relation space has an end, this would fix the reader's
+  place in it against T59, T61 and T89 (Claude's identification, not T111's or T112's); as the read's own coordinate r ≥
+  0, with no link to s, there is no such clash. T114 sets aside any second side: the K places are this one line, on
+  which T106's halves lie (reading of T114; S18's horizon to horizon, T130, pulls the other way, open, §4).
 - **F3. The stage is the Cauchy** (D10, F1, F2, S6; S11 through F1). φ = 2θ − π/2 (a premise, Claude's: the stage's turn
   taken as linear in θ, its focus at s = 1 and its seam at s = 0 or ∞; any map linear in θ gives equal shares) takes the
   quarter turn evenly onto the half turn, and the slope to tan φ = ½(b/a − a/b) (since tan(2θ − π/2) = (tan²θ − 1)/(2
@@ -391,19 +395,20 @@ mathematics inside its items is derived.
   doubling sends s > 1 below 0, so it acts on the signed slope, the whole line, not on a, b ≥ 0 alone. Among weights
   with a density, only the even turn is unchanged by the doubling alone (classical; Chin, Jung and Markowsky 2019, arXiv
   1908.04006: their Lemma 6 states the doubling ergodic for the even turn, and their Proposition 5 carries it to the
-  handover s → ½(s − 1/s), Newton's method on s² + 1 (both checked against the paper, 31 Dec 2026; the archived paper
-  cites Lemma 6 for the handover's invariance, which is Proposition 5's); uniqueness among weights with a density
-  follows from ergodicity, a standard step taken here; the handover is the doubling a quarter turn on, since tan(2θ −
-  π/2) = ½(s − 1/s), F3; with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2, so the handover and the doubling D are conjugate by
-  a rotation, which takes weights with a density to weights with a density and keeps the even turn, so uniqueness for
-  one is uniqueness for the other), so with the exchange as well it is the one weight S11 names. With the exchange the
-  density is not needed (Claude's derivation, checked by hand): a weight unchanged by D and by the exchange R(θ) = π/2 −
-  θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so by N, and so by N∘R(θ) = θ + π/2, a quarter turn on; D takes
-  back each interval of 2^−n of the half turn to two of half its length a quarter turn apart, which that shift
-  exchanges, so each holds half its weight, and every such interval holds its share: the even turn, of any weight, with
-  or without a density. The archived paper says "the one smooth rational weight", of the exchange and the handover (S11
-  says the doubling, as T48 approved, and "smooth rational" is narrower than "with a density"). The archived paper says
-  "needing no premise about a weight" and "the weight is laid on them"; S11 keeps Tom's approved wording.
+  handover s → ½(s − 1/s), Newton's method on s² + 1 (both checked against Chin, Jung and Markowsky's paper, 31 Dec
+  2026; the archived paper cites Lemma 6 for the handover's invariance, which is Proposition 5's); uniqueness among
+  weights with a density follows from ergodicity, a standard step taken here; the handover is the doubling a quarter
+  turn on, since tan(2θ − π/2) = ½(s − 1/s), F3; with h(θ) = θ − π/2, h⁻¹∘D∘h(θ) = 2θ − π/2, so the handover and the
+  doubling D are conjugate by a rotation, which takes weights with a density to weights with a density and keeps the
+  even turn, so uniqueness for one is uniqueness for the other), so with the exchange as well it is the one weight S11
+  names. With the exchange the density is not needed (Claude's derivation, checked by hand): a weight unchanged by D and
+  by the exchange R(θ) = π/2 − θ is unchanged by D∘R(θ) = −2θ = N∘D(θ), N(θ) = −θ, so by N, and so by N∘R(θ) = θ + π/2,
+  a quarter turn on; D takes back each interval of 2^−n of the half turn to two of half its length a quarter turn apart,
+  which that shift exchanges, so each holds half its weight, and every such interval holds its share: the even turn, of
+  any weight, with or without a density. The archived paper says "the one smooth rational weight", of the exchange and
+  the handover (S11 says the doubling, as T48 approved, and "smooth rational" is narrower than "with a density"). The
+  archived paper says "needing no premise about a weight" and "the weight is laid on them"; S11 keeps Tom's approved
+  wording.
 - **F8. The toolbar, as draw's code lays it** (S17, S18; T126; D10, F3, F4, F5, F6). Read from `makeRing` and
   `RING_CAUCHY` in draw's `draw.html`, which `fisheye-dial.html` follows. Here σ is a button's slope, the tangent of its
   turn, which is F3's x; s keeps its meaning, b/a. n buttons on a bar that fit side by side stand in one row with even
@@ -474,7 +479,7 @@ mathematics inside its items is derived.
   of σ₀ under the cyclic group of order n generated by the turn π/n acting on σ, and in the layout no angle is computed
   beyond τ and the nearest button's own tangent σ₀ (F8). (3) The spacing grows as 1 + σ², the tangent's derivative: the
   places are even in the turn and widen in σ (F2's widths, F4's gaps). (4) The code reads a press back by one arctangent
-  (the read uses no arctangent, T144, so this is the code's; Claude's derivation: a point is placed without one, by
+  (the read uses no arctangent, D15, so this is the code's; Claude's derivation: a point is placed without one, by
   comparing its slope with the place edges, which are tangents), and turning the ring changes f alone: the Cauchy's
   median stays at σ = 0, the bar's middle, and no turning changes its scale P; which button stands there changes. (5)
   The half turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon a
@@ -598,13 +603,14 @@ the relation space, not ones the embedded read adds (T105: it adds none); they a
   the classical Cauchy, the continuous law, Tom said the read has no idea of N (T142). Reading: the classical builds its
   equal-share places from a known count N of items, and the read lays its K places with none; what N names (Claude asks:
   the number of items) is open.
-- What the read uses: T143 says it does use geometry or π or N, T144 says no arctan, and T121 and T127 make the wrap and
-  the geometry its; whether the read uses geometry, π or N is open (Claude's reading of T143 as "does not" is
-  withdrawn). F2's edges m·tan(πj/2K), D10's places at kπ/K and F2's K·(2/π)·arctan(r/m) are put in π and arctangent;
-  whether these are the read's operations or descriptions from outside is open.
+- What the read uses: answered by T146 (D15): the π-free part of geometry, tangent addition, no π, N or arctan. So F2's
+  edges m·tan(πj/2K), D10's places at kπ/K and F2's K·(2/π)·arctan(r/m), put in π and arctangent, describe the read from
+  outside (reading): the read lays its edges from one tangent by tangent addition, and writing that tangent as tan(π/2K)
+  names it in π. How the read has that one tangent without π is open.
 - K and N: the note reads the toolbar's n as the read's K (S8, F4, F9), but n is a known count of buttons, and on §4's
-  reading of T142 a known count of items is N, of which the read has no idea; and T144 rules out the arctangent by which
-  the toolbar reads a press back. Whether the toolbar's n is the read's K or an N is open.
+  reading of T142 a known count of items is N, of which the read has no idea; and D15 (T146) rules out the arctangent by
+  which the toolbar reads a press back. So the toolbar, in those two, is not shv (reading); whether the toolbar's n is
+  the read's K or an N, and what the toolbar is, are open.
 - Which count is K: open, asked of Tom. T131 made the read's K the count the viewport shows; T134 makes that count
   engineering, which need not stop it being the read's K. Claude's reading takes the read's K as the geometry's count,
   that over the half turn, which D10, D12, F3, F5, F6 and S10's "same K slots" (T117) use, on the toolbar the array's n
@@ -1005,3 +1011,6 @@ are withdrawn. T1 to T4 are from before the note was begun.
 - **T144.** "no arctan" (To Claude's question: did Tom mean that the read does not use geometry, π or N?)
 - **T145.** "read the archived paper" (To Claude's question: should the note say, as Tom's words, that the read does not
   use geometry, π, N or arctan?)
+- **T146.** "yes" (To Claude's question: does the read use the π-free part of geometry, tangent addition, but no π, N or
+  arctan?)
+- **T147.** "the read. is shv" (Said after Claude set out how T146 would be recorded; no question pending.)
