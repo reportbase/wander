@@ -77,7 +77,8 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
   laid on a line by its tangent.)
 - **D11. The play.** Continuous, which just means its start and end are unknowable; any play can be rotated through the
   stage (T43, S9).
-- **D12. The buttons.** The K buttons (T44, T47). (Reading: the stage's K places as drawn on the toolbar.)
+- **D12. The buttons.** The K buttons (T44, T47; "k buttons" T47's). (Reading: the stage's K places as drawn on the
+  toolbar.)
 - **D13. The proportional near field.** The immediate environment of a discrete thing, where its read capacity must be
   focused, because it has the most impact (T50; reading: T50's "this" taken as the environment, not the focusing).
 - **D14. The relation space's median.** Different from the embedded reader's (T99). (Reading, T100, approved in T101 as
@@ -101,7 +102,7 @@ metaphors (T25). The note before this rewrite, with its working, is in the repos
 - **S2.** Removed (T74, T75).
 - **S3. Knowing a and b.** If a and b are known, the complete relation space is known (T2).
 - **S4.** Removed (T74, T75).
-- **S5. Counting and reading.** The unembedded counts; the read is always embedded (T70).
+- **S5. Counting and reading.** The unembedded only counts; the read is always embedded (T70).
 - **S6. Embedded.** Embedded, one stands on a particular a/b with no idea which a or which b (T23, "from inside";
   "embedded" is T69's word). The read is Cauchy and is always embedded (T70). a = b is of no concern to the embedded
   user: it has no idea what a and b are, and knows only where it is standing (T89). (Reading: what the embedded read has
@@ -516,7 +517,7 @@ Claude's reading (S19); only the mathematics inside its items is derived.
   reduces f mod n, so f takes every value on the circle of length n; F5's F, on the page, runs on the unbounded line,
   which the circle is taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction (F8); and the
   turn itself is continuous in f (F8).
-- **F10. The shv toolbar, the worked example** (D15, S20; D10, F2, F3, F8, F9). `shv-toolbar.html` lays a read's K
+- **F10. The shv toolbar, the worked example** (D15, S20; D6, D10, F2, F3, F8, F9). `shv-toolbar.html` lays a read's K
   places from home to the horizon, each edge by tangent addition from one tangent: one tangent τ, closed on by
   halving, the bracket's upper end taken (80 halvings, the bracket ceasing to shrink after 53 to 57 in double
   precision, by K) as the least τ whose K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or below 0),
