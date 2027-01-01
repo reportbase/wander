@@ -38,7 +38,7 @@ s/γ (s = b/a and the thumb γ, both defined in §3); how such a read stands to 
 F1, §4]
 
 **The read is shv.** The read is shv (Tom). It uses the π-free part of geometry, tangent addition, and no π, no N and no
-arctan (Tom's yes to Claude's question in those words; N is not defined in the note, open, §8). [D15, S19]
+arctan (Tom's yes to Claude's question in those words; N is not defined here, open, §8). [D15, S19, §4]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b (s = 1 in the paper's
@@ -200,21 +200,22 @@ gaps by `runs/fdk/check.py` [F3, F4, F5].
 density 2/(π(1 + s²)) on s ≥ 0, the half-Cauchy, with median s = 1, where a = b (classical): the law's median, which
 falls where the relation space's median is (§2): the law is one of the weights the exchange leaves unchanged, and s = 1
 is a median of every such weight, so its median there comes from the exchange, the even turn only picking out this law
-(Claude's mathematics). Here and in "The places" a median is a law's, in the statistical sense, over s ≥ 0, which has no
-finite size; how that stands to a median needing a known start, end and size is open (§8). With the thumb γ (notation:
-the way (1, γ), in the paper's coordinates, not the read's), the law rests on a premise, Claude's, an even turn in s/γ,
-together with the read being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone
-do not fix it, since a Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the
-premise too. Under it the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median falls in the
-paper's coordinates, a description from outside (the read picks a point itself, away from home, Tom's later word; if the
-read's line from home is taken as s, the point is s = γ, the approved reading of a description from outside, given
-before Tom's word that there is just home to the horizon; whether the line is s is open, §8; as a reading, the read
-knows its point in its own terms but not where it falls in s); so choosing the thumb places the reader's median there
-(that the thumb and the median are one idea is taken as given from D6; that the law's median is at s = γ follows under
-the premise). The stage below rests on the even turn (reading: at thumb 1). Uniform in a would give another law; uniform
-in s on s ≥ 0 gives none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the law's
-median only at γ = 1, where it falls on the relation space's. Here s is the paper's coordinate on the relation space and
-γ its parameter (reading: not anything the read knows as γ, though it knows its own picked point). [F1, D5, D6, S6, D14]
+(Claude's mathematics; how the law's median stands to the relation space's, beyond falling at one point, is open, §8).
+Here and in "The places" a median is a law's, in the statistical sense, over s ≥ 0, which has no finite size; how that
+stands to a median needing a known start, end and size is open (§8). With the thumb γ (notation: the way (1, γ), in the
+paper's coordinates, not the read's), the law rests on a premise, Claude's, an even turn in s/γ, together with the read
+being Cauchy and its median at the thumb; the read being Cauchy and its median at the thumb alone do not fix it, since a
+Cauchy centred off 0 and cut to s ≥ 0 can also have its median at γ; the places below rest on the premise too. Under it
+the density is 2γ/(π(γ² + s²)) and its median is s = γ: where the reader's median falls in the paper's coordinates, a
+description from outside (the read picks a point itself, away from home, Tom's later word; if the read's line from home
+is taken as s, the point is s = γ, the approved reading of a description from outside, given before Tom's word that
+there is just home to the horizon; whether the line is s is open, §8; as a reading, the read knows its point in its own
+terms but not where it falls in s); so choosing the thumb places the reader's median there (that the thumb and the
+median are one idea is taken as given from D6; that the law's median is at s = γ follows under the premise). The stage
+below rests on the even turn (reading: at thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0 gives
+none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the law's median only at γ = 1,
+where it falls on the relation space's. Here s is the paper's coordinate on the relation space and γ its parameter
+(reading: not anything the read knows as γ, though it knows its own picked point). [F1, D5, D6, S6, D14]
 
 **The places.** (The precise details are probably very different between relation spaces, Tom; reading: the details here
 are the scale m and the coordinate; whether the tangent layout is itself the universal geometry is open, §8.) Given K
@@ -445,8 +446,8 @@ and the tolerance selects this K, §8). [S18, F8, §4]
 question to ask is what geometry is revealed by the engineering (T132, T135). After Claude's answer to T138 called this
 geometry classical, Tom said the classical does not ask about K (T139), and that the fact that K is both discrete and
 continuous is the insight (T140); (7) lays this out at his yes (T141). Asked whether his classical was the classical
-Cauchy, the continuous law, he said the read has no idea of N (T142; N is not defined in the note; Claude asked whether
-it is the number of items, and T143 was said while that was pending; whether the array's count n is an N is open, §8).
+Cauchy, the continuous law, he said the read has no idea of N (T142; N is not defined here, §8; Claude asked whether it
+is the number of items, and T143 was said while that was pending; whether the array's count n is an N is open, §8).
 Asked whether he meant the read does not use geometry, π or N, he said "no arctan" (T144); asked to record that, he sent
 Claude to the archived paper (T145); asked whether the read uses the π-free part of geometry, tangent addition, but no
 π, N or arctan, he said yes (T146), and that the read is shv (T147). His earlier T143 reads "the read does use geometry
