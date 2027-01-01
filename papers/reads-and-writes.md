@@ -36,9 +36,8 @@ the way (1, γ), where the reader's median would fall in the paper's coordinates
 s/γ (s = b/a and the thumb γ, both defined in §3); how such a read stands to the weight of §6 is open (§8). [D5, S11,
 F1, §4]
 
-**The read is shv.** The read is shv (Tom), the single vantage in whose vocabulary there are only a and b. It uses the
-π-free part of geometry, tangent addition, and no π, no N and no arctan (Tom's yes to Claude's question in those words).
-[D15]
+**The read is shv.** The read is shv (Tom). It uses the π-free part of geometry, tangent addition, and no π, no N and no
+arctan (Tom's yes to Claude's question in those words). [D15]
 
 **The embedded read.** Embedded, one stands on a particular a/b with no idea which a or which b. a = b is of no concern
 to the embedded user: it has no idea what a and b are, and knows only where it is standing. a = b (s = 1 in the paper's
@@ -294,22 +293,22 @@ the toolbar Tom speaks of, not of that page; what that page leaves at K = 30, co
 shows about 15.6 buttons; whether Tom's 30 were those in view or all round is left open), is in the next paragraph. [D9,
 S8, F4]
 
-**The gaps, counted.** (K in this section is the page's count of buttons over its half turn, which is the array's n of
-§5, the read's K by Claude's reading, open, §8; the count the bar shows is engineering [S8, S18].) Buttons of one flat
-width w meet about the focus, the focus button centred on it, at P = w/tan(π/K), P the tangent line's pixels per unit of
-x, as the page sets it so that the focus's neighbours sit a width w from it (the focus place itself is then
-2P·tan(π/2K), a little under w; flat buttons and places agree to first order). The place at x (x the tangent, pixels
-over P, §3) spans about w(1 + x²), so its gap is about w·x². Over a bar of length S centred on the focus, as the page
-lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈ (π/w)·√(S³/(12G)); in button widths, with L = S/w (the bar's length,
-not its count of buttons) and g = G/w, K ≈ π·√(L³/(12g)). Only equal flat cells have gaps: places even in angle, or of
-equal share, touch end to end. On the page `fisheye-dial.html`, at S = 896 and w = 44 (its bar on a 1100-pixel test
-window; S depends on the window), K is 87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and
-552.8, above the page in K, at a given G, by 0.5%, 2.2% and 3.1% (the 0.5% the difference of two larger errors of the
-same sign: the formula 4% above the continuous form below in K, the page 3.6%); in gaps at a given K it is above the
-page by about 1% at K = 87, 5% at 171 and 6.5% at 536, and far above at small K (29% at K = 40; 339.5 pixels against 226
-at K = 30, the 226 from the script's page() evaluated at K = 30, which it does not print), so the excess is not steady
-in K. The 3.1% in K at G = 1 is mostly from the page's counting of whole and part buttons at the bar's ends
-(`runs/fdk/check.py`). [F4, S8, D9]
+**The gaps, counted.** (K in this section is the page's count of buttons over its half turn, which is the array's n
+of §5, the read's K by Claude's reading, open, §8; the count the bar shows is engineering, by Claude's reading of
+Tom's one-word answer [S8, S18].) Buttons of one flat width w meet about the focus, the focus button centred on it,
+at P = w/tan(π/K), P the tangent line's pixels per unit of x, as the page sets it so that the focus's neighbours sit
+a width w from it (the focus place itself is then 2P·tan(π/2K), a little under w; flat buttons and places agree to
+first order). The place at x (x the tangent, pixels over P, §3) spans about w(1 + x²), so its gap is about w·x². Over
+a bar of length S centred on the focus, as the page lays it, the total gap is G ≈ π²S³/(12w²K²), so K ≈
+(π/w)·√(S³/(12G)); in button widths, with L = S/w (the bar's length, not its count of buttons) and g = G/w, K ≈
+π·√(L³/(12g)). Only equal flat cells have gaps: places even in angle, or of equal share, touch end to end. On the
+page `fisheye-dial.html`, at S = 896 and w = 44 (its bar on a 1100-pixel test window; S depends on the window), K is
+87, 171 and 536 for G = 40, 10 and 1 pixels; the formula gives 87.4, 174.8 and 552.8, above the page in K, at a given
+G, by 0.5%, 2.2% and 3.1% (the 0.5% the difference of two larger errors of the same sign: the formula 4% above the
+continuous form below in K, the page 3.6%); in gaps at a given K it is above the page by about 1% at K = 87, 5% at
+171 and 6.5% at 536, and far above at small K (29% at K = 40; 339.5 pixels against 226 at K = 30, the 226 from the
+script's page() evaluated at K = 30, which it does not print), so the excess is not steady in K. The 3.1% in K at G =
+1 is mostly from the page's counting of whole and part buttons at the bar's ends (`runs/fdk/check.py`). [F4, S8, D9]
 
 **The formula's own error.** A continuous form of the gaps is G = S − (2wK/π)·arctan X, with X = S·tan(π/K)/(2w)
 (`runs/fdk/check.py`). It gives K = 84, 173 and 550 at G = 40, 10 and 1. In G at K = 87, 171 and 536 the formula is 9%,
@@ -442,9 +441,10 @@ and the tolerance selects this K, §8). [S18, F8, §4]
 **The geometry the toolbar reveals.** Tom: the engineering is to be separated from the underlying geometry, and the
 question to ask is what geometry is revealed by the engineering (T132, T135). After Claude's answer to T138 called this
 geometry classical, Tom said the classical does not ask about K (T139), and that the fact that K is both discrete and
-continuous is the insight (T140); (7) lays this out at his yes (T141). Asked then which classical he meant, he said the
-read has no idea of N (T142; N is not defined in the note; whether the array's count n is an N is open, §8). Asked
-whether he meant the read does not use geometry, π or N, he said "no arctan" (T144); asked to record that, he sent
+continuous is the insight (T140); (7) lays this out at his yes (T141). Asked whether his classical was the classical
+Cauchy, the continuous law, he said the read has no idea of N (T142; N is not defined in the note; Claude asked whether
+it is the number of items, and T143 was said while that was pending; whether the array's count n is an N is open, §8).
+Asked whether he meant the read does not use geometry, π or N, he said "no arctan" (T144); asked to record that, he sent
 Claude to the archived paper (T145); asked whether the read uses the π-free part of geometry, tangent addition, but no
 π, N or arctan, he said yes (T146), and that the read is shv (T147). His earlier T143 reads "the read does use geometry
 or pi or N"; by T146 it uses geometry, its π-free part, and not π or N (reading). What follows is Claude's answer, a
@@ -465,30 +465,41 @@ way and never passes σ = ∞, so at a tie, where the orbit's point is ∞, it g
 reports) the orbit of σ₀ under the cyclic group of order n generated by the turn π/n acting on σ, with no angle computed
 beyond τ and the nearest button's own tangent. (3) The spacing grows as 1 + σ², the tangent's derivative: even in the
 turn, widening in σ (§3's widths, §4's gaps). (4) The code reads a press back by one arctangent (the read uses no
-arctan, §1, so this is the code's; Claude's derivation: a point is placed without one, by comparing its slope with the
-place edges, which are tangents), and turning the ring changes f alone: the Cauchy's median stays at σ = 0, the bar's
-middle, and no turning changes its scale P; which button stands there changes. (5) The half turn closes: σ → +∞ and σ →
-−∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon a reading of Tom's short answers; asked
-it, he did not understand the question, and asked whether the point is part of the geometry, he did not know), where the
-numbering mod n meets itself, the code's wrap (that the wrap is geometry is Tom's; that it falls here in the geometry is
-the same reading, left open when he was asked); that point is the seam of §5 and §3's s = 0 or ∞, and σ with it is a
-circle (the projective line). (6) P plays the Cauchy's scale (its value, pitch/tan(π/n), is the pitch, engineering, over
-a factor set by n, which on the reading of §8 is the read's K, which (7) sorts from the classical (reading); its role is
-geometry): P out is σ = ±1, the place n/4 from the focus when n is a multiple of 4 and f is whole. What the engineering
-does not reveal: whether the button pressed, held under the finger, is the read's home, and the median the write sets,
-since no control moves σ = 0. (7) K, discrete and continuous (the sorting Claude's, the mathematics derived): the
-density's shape, its median, quartiles and its scale in σ in (1) to (6) are the classical Cauchy's, the scale in σ (in
-pixels P carries n, (6)) (the classical does not ask about K, Tom; how this stands to n places of equal share and the
-group of order n being classical objects too is open, §8), and the count n and the group of order n in them are what (7)
-assigns to K; that the count n in them is what the toolbar adds, the read's K on §8's reading, is Claude's reading, put
-to Tom as a question that he answered with the insight, not a yes. K is discrete: n places, a count; the turn in steps
-of π/n, n of which close the cyclic group of (2); the numbering mod n, the wrap of (5); and flat buttons that leave gaps
-on the curve, the tolerance selecting the count (§2, §4). K is continuous: the places of equal share touch end to end,
-covering the line closed by (5)'s point with no gap and no overlap (§3, §4; that the point is the geometry's is (5)'s
-reading, open); the focus f takes every real value, as laid out at Tom's yes (Claude's narrowing from the code: it
-reduces f mod n, so f takes every value on the circle of length n; the page's focus in §5 runs on the unbounded line,
-which the circle is taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction; and the turn
-itself is continuous in f. [S19, F9, F8, D5, F3, F6, F2, F4]
+arctan, §1, and the toolbar is a mixture of things, Tom; Claude's derivation: a point is placed without one, by
+comparing its slope with the place edges, which are tangents), and turning the ring changes f alone: the Cauchy's median
+stays at σ = 0, the bar's middle, and no turning changes its scale P; which button stands there changes. (5) The half
+turn closes: σ → +∞ and σ → −∞ are one point, the code's horizon at π/2 (that it is the geometry's horizon a reading of
+Tom's short answers; asked it, he did not understand the question, and asked whether the point is part of the geometry,
+he did not know), where the numbering mod n meets itself, the code's wrap (that the wrap is geometry is Tom's; that it
+falls here in the geometry is the same reading, left open when he was asked); that point is the seam of §5 and §3's s =
+0 or ∞, and σ with it is a circle (the projective line). (6) P plays the Cauchy's scale (its value, pitch/tan(π/n), is
+the pitch, engineering, over a factor set by n, which on the reading of §8 is the read's K, which (7) sorts from the
+classical (reading); its role is geometry): P out is σ = ±1, the place n/4 from the focus when n is a multiple of 4 and
+f is whole. What the engineering does not reveal: whether the button pressed, held under the finger, is the read's home,
+and the median the write sets, since no control moves σ = 0. (7) K, discrete and continuous (the sorting Claude's, the
+mathematics derived): the density's shape, its median, quartiles and its scale in σ in (1) to (6) are the classical
+Cauchy's, the scale in σ (in pixels P carries n, (6)) (the classical does not ask about K, Tom; how this stands to n
+places of equal share and the group of order n being classical objects too is open, §8), and the count n and the group
+of order n in them are what (7) assigns to K; that the count n in them is what the toolbar adds, the read's K on §8's
+reading, is Claude's reading, put to Tom as a question that he answered with the insight, not a yes. K is discrete: n
+places, a count; the turn in steps of π/n, n of which close the cyclic group of (2); the numbering mod n, the wrap of
+(5); and flat buttons that leave gaps on the curve, the tolerance selecting the count (§2, §4). K is continuous: the
+places of equal share touch end to end, covering the line closed by (5)'s point with no gap and no overlap (§3, §4; that
+the point is the geometry's is (5)'s reading, open); the focus f takes every real value, as laid out at Tom's yes
+(Claude's narrowing from the code: it reduces f mod n, so f takes every value on the circle of length n; the page's
+focus in §5 runs on the unbounded line, which the circle is taken from), the nearest button's σ₀ = tan((round(f) −
+f)π/n) carrying the fraction; and the turn itself is continuous in f. [S19, F9, F8, D5, F3, F6, F2, F4]
+
+**The shv toolbar.** Tom: the toolbar is not shv, it is a mixture of things; asked whether it could be rewritten as a
+true embedded reader, he approved a demo page. `shv-toolbar.html` lays a read's K places from home to the horizon by
+tangent addition alone: one tangent τ, found by halving as the least τ whose K-fold sum from 0 reaches the horizon (the
+denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, where the
+write sets it, at the slope 1. A press is placed by comparing its slope with the edges, where in its place by the ratio
+of slopes; the read's part names no π, no N and no arctangent. Checked in a headless browser: the edges agree with
+tan(πj/2K), named from outside, to 1.4·10⁻¹⁴ for K from 2 to 48. So the one tangent needs no π: it is the root the
+halving finds (Claude's derivation). Beside it the same places as the read has them, each an equal share, and draw's
+toolbar, n = K, for comparison. `fisheye-dial.html` reads a press back by the same arctangent as draw. [D15, F10, F9,
+F8]
 
 ## 6. The weight
 
@@ -627,12 +638,13 @@ space is, or who knows its start, end or size, are questions about the relation 
   count N of items, and the read lays its K places with none; what N names is open. [§4, S19, F9]
 - What the read uses: answered by Tom (§1): the π-free part of geometry, tangent addition, no π, N or arctan. So the
   edges m·tan(πj/2K), the places at kπ/K and the count K·(2/π)·arctan(r/m), put in π and arctangent, describe the read
-  from outside (reading): the read lays its edges from one tangent by tangent addition, and writing that tangent as
-  tan(π/2K) names it in π. How the read has that one tangent without π is open. [§4, D15, F2]
+  from outside (reading), as do §3's densities in π and §6's even turn over π/2: the read lays its edges from one
+  tangent by tangent addition, and writing that tangent as tan(π/2K) names it in π. How the read has that one tangent
+  without π: by halving, §5. [§4, D15, F2]
 - K and N: the toolbar's n is read as the read's K, but it is a known count of buttons, and on the reading of Tom's "the
   read has no idea of N" a known count of items is N; and the read uses no arctangent, by which the toolbar reads a
-  press back. So the toolbar, in those two, is not shv (reading); whether its n is the read's K or an N, and what the
-  toolbar is, are open. [§4, D15, S19, F9]
+  press back. The toolbar is not shv; it is a mixture of things (Tom). Whether its n is the read's K or an N is open.
+  [§4, D15, S19, F9]
 - Which count is K: open, asked of Tom. He made the read's K the count the viewport shows, then called that count
   engineering, which need not stop it being the read's K. Claude's reading takes the read's K as the geometry's count,
   that over the half turn, which §3's stage, §5 and the same K slots of §5 use, on the toolbar the array's n (reading:
