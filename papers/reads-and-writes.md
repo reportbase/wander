@@ -211,7 +211,7 @@ description from outside (the read picks a point itself, away from home, Tom's l
 is taken as s, the point is s = γ, the approved reading of a description from outside, given before Tom's word that
 there is just home to the horizon; whether the line is s is open, §8; as a reading, the read knows its point in its own
 terms but not where it falls in s); so choosing the thumb places the reader's median there (that the thumb and the
-median are one idea is taken as given from D6; that the law's median is at s = γ follows under the premise). The stage
+median are one idea is taken as given [D6]; that the law's median is at s = γ follows under the premise). The stage
 below rests on the even turn (reading: at thumb 1). Uniform in a would give another law; uniform in s on s ≥ 0 gives
 none, since it cannot be normalized. Swapping a and b takes thumb γ to 1/γ, and fixes the law's median only at γ = 1,
 where it falls on the relation space's. Here s is the paper's coordinate on the relation space and γ its parameter
@@ -395,37 +395,37 @@ pitch, and with it P, can come out narrower; 32 pixels where nothing measures), 
 stand a pitch apart. The slopes come from one tangent, τ = tan(π/n): the nearest button's own, σ₀ = tan((round(f) −
 f)π/n), then out by tangent addition, σ′ = (σ + τ)/(1 − στ) one way and (σ − τ)/(1 + στ) the other, for at most n/2
 steps each way, stopping early where the denominator is at or below 0. Buttons are numbered mod n, so there is a wrap,
-and since the n buttons share a half turn it is at the turn π/2 from the focus, where the code's half turn ends and its
-two far ends meet (the code's comment calls it "the horizon"; the viewport has none, Tom) (for even n with whole f the
-one n/2 ahead is the one n/2 behind and falls there; otherwise the wrap falls between two buttons unless f puts one
-there); a button there gets in floating point a slope of order 10¹⁵ (n = 12, f = 0), none (n = 40, f = 0), or a large
-one labelled ahead (n = 13, f = 0.5, button 7, which `fisheye-dial.html` labels behind), and, like any button past the
-bar's ends, is not drawn, its place lying off the bar. A press reads the button under the finger back by one arctangent,
-i₀ = f + (n/π)·arctan(d/P), d the press's place from the bar's middle (in the code, the window x less the middle
-measured from the strip's left edge, so this holds when the strip starts at the window's left edge); a drag sets f = i₀
-− (n/π)·arctan(d/P), so that button stays under the finger and the ring turns under it; a throw turns on and slows; the
-wheel turns f by its pixels over the pitch. The viewport, the bar's two ends, has an arbitrary width and no horizon
-(Tom): with no inset it ends at the turn arctan(W/2P) each way from the middle, W the bar's width (with an inset the
-ends are uneven, and a button partly shown is shown), so it shows about (2n/π)·arctan(W/2P) of the n buttons, a count
-Tom calls engineering (reading of his one-word answer) (16.1 at n = 40, f = 0, and 17 by their centres, the 8th out at
-36°, inside 36.3°; for large n the count tends to W/pitch, 18.7 here, the code's "whatever n" holding only in that
-limit) (n = 40, pitch 48 pixels, W = 896: about 36° each way); the wrap, at π/2, lies past the viewport, which as a
-finite bar never reaches it. The flat buttons' spacing grows as 1 + σ² out from the focus (n = 40, pitch 48 pixels:
-48.0, 48.6, 49.8, 51.7, 54.5, 58.1), the gap of §4. In §3's terms, under its premise and at thumb 1 (with thumb γ, s/γ
-for s), σ = ½(s − 1/s): the focus is s = 1, the law's median, inside the focus button when f is whole (at f = k + ½
-between two buttons, in draw in the gap between them, 15.9 pixels at n = 40 for buttons of the widest's width and more
-for narrower ones, on `fisheye-dial.html` about on their shared edge, the two overlapping by about w(π/n)²/4), with the
-buttons split about it as §3 says; σ = ±1, P pixels out, is s = √2 ± 1, σ = −1 and +1 §3's edges n/4 and 3n/4 when n is
-a multiple of 4, whatever f, and the buttons n/4 from the focus when f is also whole; and the stage's seam, s = 0 or ∞,
-is σ → ∓∞, the two ends of the code's half turn, which meet at the wrap. No control moves P or the point σ = 0 (a resize
-moves the middle in pixels and can change the widest button, so P): turning the ring changes which buttons stand at the
-middle, and P changes only with n and the widest button. `fisheye-dial.html` computes the same tangents directly, except
-at the horizon, where it gives none, and reads a press back by the same arctangent, with the pitch the button itself
-(draw adds 16 pixels), and has a bar across and a bar down, each with its own K. (Readings: home at the start of the pan
-is the button pressed, held under the finger, while the bar stays laid about its middle; the seam above is this wrap;
-where the note and the toolbars differ on what the toolbars do, the toolbars are correct, a reading stronger than Tom's
-words, §8.) The slopes were checked by running draw's code at n = 12 and 13, f = 0 and 0.3: they equal tan((k − f)π/n)
-but for the button at the horizon at n = 12, f = 0. [S17, S18, F8, F3, F4, F6, D6]
+and since the n buttons share a half turn, the steps stopping at n/2 or where the denominator is at or below 0, it is at
+the turn π/2 from the focus, where the code's half turn ends and its two far ends meet (the code's comment calls it "the
+horizon"; the viewport has none, Tom) (for even n with whole f the one n/2 ahead is the one n/2 behind and falls there;
+otherwise the wrap falls between two buttons unless f puts one there); a button there gets in floating point a slope of
+order 10¹⁵ (n = 12, f = 0), none (n = 40, f = 0), or a large one labelled ahead (n = 13, f = 0.5, button 7, which
+`fisheye-dial.html` labels behind), and, like any button past the bar's ends, is not drawn, its place lying off the bar.
+A press reads the button under the finger back by one arctangent, i₀ = f + (n/π)·arctan(d/P), d the press's place from
+the bar's middle (in the code, the window x less the middle measured from the strip's left edge, so this holds when the
+strip starts at the window's left edge); a drag sets f = i₀ − (n/π)·arctan(d/P), so that button stays under the finger
+and the ring turns under it; a throw turns on and slows; the wheel turns f by its pixels over the pitch. The viewport,
+the bar's two ends, has an arbitrary width and no horizon (Tom): with no inset it ends at the turn arctan(W/2P) each way
+from the middle, W the bar's width (with an inset the ends are uneven, and a button partly shown is shown), so it shows
+about (2n/π)·arctan(W/2P) of the n buttons, a count Tom calls engineering (reading of his one-word answer) (16.1 at n =
+40, f = 0, and 17 by their centres, the 8th out at 36°, inside 36.3°; for large n the count tends to W/pitch, 18.7 here,
+the code's "whatever n" holding only in that limit) (n = 40, pitch 48 pixels, W = 896: about 36° each way); the wrap, at
+π/2, lies past the viewport, which as a finite bar never reaches it. The flat buttons' spacing grows as 1 + σ² out from
+the focus (n = 40, pitch 48 pixels: 48.0, 48.6, 49.8, 51.7, 54.5, 58.1), the gap of §4. In §3's terms, under its premise
+and at thumb 1 (with thumb γ, s/γ for s), σ = ½(s − 1/s): the focus is s = 1, the law's median, inside the focus button
+when f is whole (at f = k + ½ between two buttons, in draw in the gap between them, 15.9 pixels at n = 40 for buttons of
+the widest's width and more for narrower ones, on `fisheye-dial.html` about on their shared edge, the two overlapping by
+about w(π/n)²/4), with the buttons split about it as §3 says; σ = ±1, P pixels out, is s = √2 ± 1, σ = −1 and +1 §3's
+edges n/4 and 3n/4 when n is a multiple of 4, whatever f, and the buttons n/4 from the focus when f is also whole; and
+the stage's seam, s = 0 or ∞, is σ → ∓∞, the two ends of the code's half turn, which meet at the wrap. No control moves
+P or the point σ = 0 (a resize moves the middle in pixels and can change the widest button, so P): turning the ring
+changes which buttons stand at the middle, and P changes only with n and the widest button. `fisheye-dial.html` computes
+the same tangents directly, except at the horizon, where it gives none, and reads a press back by the same arctangent,
+with the pitch the button itself (draw adds 16 pixels), and has a bar across and a bar down, each with its own K.
+(Readings: home at the start of the pan is the button pressed, held under the finger, while the bar stays laid about its
+middle; the seam above is this wrap; where the note and the toolbars differ on what the toolbars do, the toolbars are
+correct, a reading stronger than Tom's words, §8.) The slopes were checked by running draw's code at n = 12 and 13, f =
+0 and 0.3: they equal tan((k − f)π/n) but for the button at the horizon at n = 12, f = 0. [S17, S18, F8, F3, F4, F6, D6]
 
 **The viewport and K.** Asked whether the read's K spans horizon to horizon, as the toolbar's buttons do, Tom said "yes
 it seems so" (said when the viewport was his horizon, since taken back, as below, a reading; against the one line from
@@ -479,46 +479,47 @@ the geometry, he did not know), where the numbering mod n meets itself, the code
 Tom's; that it falls here in the geometry is the same reading, left open when he was asked); that point is the seam of
 §5 and §3's s = 0 or ∞, and σ with it is a circle (the projective line). (6) P plays the Cauchy's scale (its value,
 pitch/tan(π/n), is the pitch, engineering, over a factor set by n, which on the reading of §8 is the read's K, which (7)
-sorts from the classical (reading); its role is geometry): P out is σ = ±1, §3's edge n/4 from the focus when n is a
-multiple of 4, and the button there when f is also whole. What the engineering does not reveal: whether the button
-pressed, held under the finger, is the read's home, and the median the write sets, since no control moves σ = 0. (7) K,
-discrete and continuous (the sorting Claude's, the mathematics derived): the density's shape, its median, quartiles and
-its scale in σ in (1) to (6) are the classical Cauchy's, the scale in σ (in pixels P carries n, (6)) (the classical does
-not ask about K, Tom; how this stands to n places of equal share and the group of order n being classical objects too is
-open, §8), and the count n and the group of order n in them are what (7) assigns to K; that the count n in them is what
-the toolbar adds, the read's K on §8's reading, is Claude's reading, put to Tom as a question that he answered with the
-insight, not a yes. K is discrete: n places, a count; the turn in steps of π/n, n of which close the cyclic group of
-(2); the numbering mod n, the wrap of (5); and flat buttons that leave gaps on the curve, the tolerance selecting the
-count (§2, §4). K is continuous: the places of equal share touch end to end, covering the line closed by (5)'s point
-with no gap and no overlap (§3, §4; that the point is the geometry's is (5)'s reading, open); the focus f takes every
-real value, as laid out at Tom's yes (Claude's narrowing from the code: it reduces f mod n, so f takes every value on
-the circle of length n; the page's focus in §5 runs on the unbounded line, which the circle is taken from), the nearest
-button's σ₀ = tan((round(f) − f)π/n) carrying the fraction; and the turn itself is continuous in f. [S19, F9, F8, D5,
-F3, F6, F2, F4]
+sorts from the classical (reading); its role is geometry): P out is σ = ±1, §3's edges j = n/4 and 3n/4 (each n/4 from
+the focus's edge j = n/2) when n is a multiple of 4, and the button there when f is also whole. What the engineering
+does not reveal: whether the button pressed, held under the finger, is the read's home, and the median the write sets,
+since no control moves σ = 0. (7) K, discrete and continuous (the sorting Claude's, the mathematics derived): the
+density's shape, its median, quartiles and its scale in σ in (1) to (6) are the classical Cauchy's, the scale in σ (in
+pixels P carries n, (6)) (the classical does not ask about K, Tom; how this stands to n places of equal share and the
+group of order n being classical objects too is open, §8), and the count n and the group of order n in them are what (7)
+assigns to K; that the count n in them is what the toolbar adds, the read's K on §8's reading, is Claude's reading, put
+to Tom as a question that he answered with the insight, not a yes. K is discrete: n places, a count; the turn in steps
+of π/n, n of which close the cyclic group of (2); the numbering mod n, the wrap of (5); and flat buttons that leave gaps
+on the curve, the tolerance selecting the count (§2, §4). K is continuous: the places of equal share touch end to end,
+covering the line closed by (5)'s point with no gap and no overlap (§3, §4; that the point is the geometry's is (5)'s
+reading, open); the focus f takes every real value, as laid out at Tom's yes (Claude's narrowing from the code: it
+reduces f mod n, so f takes every value on the circle of length n; the page's focus in §5 runs on the unbounded line,
+which the circle is taken from), the nearest button's σ₀ = tan((round(f) − f)π/n) carrying the fraction; and the turn
+itself is continuous in f. [S19, F9, F8, D5, F3, F6, F2, F4]
 
 **The worked example: the shv toolbar.** The shv toolbar is to be used as the worked example (Tom). Tom: the toolbar is
 not shv, it is a mixture of things (T148) [S19]. Tom asked whether the toolbar could be rewritten as a true embedded
 reader (T149), and said yes to a demo page (T150). `shv-toolbar.html` lays a read's K places from home to the horizon,
-each edge by tangent addition from one tangent: one tangent τ, closed on by halving from above (80 halvings, to the last
-bit or two in double precision) as the least τ whose K-fold sum from 0 reaches the horizon (the denominator 1 − eτ at or
-below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the slope 1 (the middle edge for
-even K; on the page it is dragged by hand, the page's comment calling it where the write sets it; who sets it is open,
-§8). A press is placed in its place by comparing its slope with the edges; where the paint falls inside its place is
-drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which would need an arctangent (in the last
-place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no π, no N and no arctangent. Checked in
-a headless browser: the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative (the worst, at K = 47;
-7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π: it is the root the halving finds (Claude's
-derivation), one π-free way; how the read has it is open (§8). Beside it the same places as equal shares (reading: as
-the read has them, the equal share Claude's premise), and draw's ring layout, n = K, for comparison, its slopes worked
-out as tan(dπ/n), none at the horizon (outside the read's part): always the ring, with its own pitch and no inset, where
-draw's toolbar lies as a row while its buttons fit, so not draw's toolbar itself; there n = K buttons share the stage's
-half turn and the read's K places a quarter turn; under §3's map, σ = ½(s − 1/s), a button's π/n of the stage's turn is
-π/2n of the read's, one read place, so the count and the share agree (with f whole; for even K offset by half a place,
-and by f − round(f) more as the comparison row is dragged), if the read's row is taken in the note's s, which §8 leaves
-open; the page lays the row in σ without that map, so its rows are not set against each other through it (Claude's
-derivation). The read's row ends in a last place open to the horizon and nothing in the read's part wraps (the
-comparison row, draw's ring, does wrap), where the note makes the wrap geometry's (open, §8). Home is fixed at the row's
-left end, where the note has home where the finger is at the start of the pan (open, §8). [S20, D15, F10, F9, F8, §5]
+each edge by tangent addition from one tangent: one tangent τ, closed on by halving from above (80 halvings, the bracket
+ceasing to shrink after about 54 in double precision) as the least τ whose K-fold sum from 0 reaches the horizon (the
+denominator 1 − eτ at or below 0), and each edge eⱼ₊₁ = (eⱼ + τ)/(1 − eⱼτ), in pixels m·eⱼ, m the median, at the slope 1
+(the middle edge for even K; on the page it is dragged by hand, the page's comment calling it where the write sets it;
+who sets it is open, §8). A press is placed in its place by comparing its slope with the edges; where the paint falls
+inside its place is drawn by (s − eⱼ)/(eⱼ₊₁ − eⱼ), a laying inside the place, not its share, which would need an
+arctangent (in the last place, open to the horizon, by 1 − 1/(1 + s − e_{K−1})); the read's part names no π, no N and no
+arctangent. Checked in a headless browser: the edges agree with tan(πj/2K), named from outside, to 2.6·10⁻¹⁴ relative
+(the worst, at K = 47; 7.6·10⁻¹³ absolute) for K from 2 to 48. So the one tangent needs no π: it is the root the halving
+finds (Claude's derivation), one π-free way; how the read has it is open (§8). Beside it the same places as equal shares
+(reading: as the read has them, the equal share Claude's premise), and draw's ring layout, n = K, for comparison, its
+slopes worked out as tan(dπ/n), none at the horizon (outside the read's part): always the ring, with its own pitch and
+no inset, where draw's toolbar lies as a row while its buttons fit, so not draw's toolbar itself; there n = K buttons
+share the stage's half turn and the read's K places a quarter turn; under §3's map, σ = ½(s − 1/s), a button's π/n of
+the stage's turn is π/2n of the read's, one read place, so the count and the share agree (with f whole; for even K
+offset by half a place, and by f − round(f) more as the comparison row is dragged), if the read's row is taken in the
+note's s, which §8 leaves open; the page lays the row in σ without that map, so its rows are not set against each other
+through it (Claude's derivation). The read's row ends in a last place open to the horizon and nothing in the read's part
+wraps (the comparison row, draw's ring, does wrap), where the note makes the wrap geometry's (open, §8). Home is fixed
+at the row's left end, where the note has home where the finger is at the start of the pan (open, §8). [S20, D15, F10,
+F9, F8, §5: T148–T150]
 
 ## 6. The weight
 
